@@ -371,16 +371,18 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const drawAuto = () => {
       const box = $("#ib-auto", view); if (!box) return;
       const on = !!run.auto_publish, mx = run.auto_max_per_day || 40;
+      const limits = [10, 20, 40, 80, 150, 300].concat([mx]).filter((v, i, a) => a.indexOf(v) === i).sort((a, b) => a - b);
       box.className = "card ib-auto" + (on ? " on" : "");
-      box.innerHTML = `<div class="ib-aut-h"><div class="ib-aut-t"><h2 style="margin:0">🤖 Auto-publish <span class="pill ${on ? "pr-verified" : "pr-pending"}">${on ? "ON" : "OFF"}</span></h2>
-        <p class="muted" style="margin:6px 0 0">${on
+      box.innerHTML = `<h2 class="ib-aut-t">🤖 Auto-publish <span class="pill ${on ? "pr-verified" : "pr-pending"}">${on ? "ON" : "OFF"}</span></h2>
+        <p class="ib-aut-p">${on
           ? `On since <b>${esc(fmtDT(run.auto_since))}</b>. Every new story found after that moment is published as an article automatically, about a minute after its draft is ready — pictures copied, other language translated, topic chosen, source link kept. Nobody has to press anything. <b>Duplicates and “similar” stories are not published</b> — they stay in New for you. No push notification is sent for them.`
-          : `Off — every story waits until a person presses <b>Review &amp; publish</b>. Switch it on and each new ready story is published by itself, without waiting for an admin. Only stories found <b>after</b> you switch it on are published; the stories already waiting are never touched.`}</p></div>
-        ${isOwner ? `<label class="ib-sw ib-aut-sw"><input type="checkbox" id="au-sw" ${on ? "checked" : ""} aria-label="Auto-publish"> ${on ? "On" : "Off"}</label>` : ""}</div>
-      ${on ? `<div class="ib-aut-opts"><span>Published automatically: <b>${fmtN(au.day)}</b> in the last 24 hours · <b>${fmtN(au.total)}</b> in total</span>
-          ${isOwner ? `<label class="ib-sw">Daily limit <select class="sel" id="au-max" aria-label="Daily limit">${[10, 20, 40, 80, 150, 300].concat([mx]).filter((v, i, a) => a.indexOf(v) === i).sort((a, b) => a - b).map((v) => `<option value="${v}"${v === mx ? " selected" : ""}>${v} articles</option>`).join("")}</select></label>` : `<span class="muted">Daily limit ${fmtN(mx)}</span>`}</div>
-        ${run.auto_last_at ? `<p class="muted" style="margin:6px 0 0">Last: ${esc(rel(run.auto_last_at))} — ${esc(run.auto_last_note || "")}</p>` : ""}` : ""}
-      ${isOwner ? "" : `<p class="muted" style="margin:8px 0 0">Only the owner can switch this on or off.</p>`}`;
+          : `Off — every story waits until a person presses <b>Review &amp; publish</b>. Switch it on and each new ready story is published by itself, without waiting for an admin. Only stories found <b>after</b> you switch it on are published; the stories already waiting are never touched.`}</p>
+        <div class="ib-aut-panel">
+          ${isOwner ? `<label class="ib-aut-row ib-aut-sw" for="au-sw"><span class="ib-aut-lbl">Auto-publish<small>${on ? "Publishing new stories now" : "Switched off"}</small></span><input type="checkbox" id="au-sw" ${on ? "checked" : ""} aria-label="Auto-publish"></label>` : `<div class="ib-aut-row"><span class="ib-aut-lbl">Auto-publish<small>${on ? "On" : "Off"} — only the owner can change this</small></span></div>`}
+          ${on ? `<div class="ib-aut-stats"><div><b>${fmtN(au.day)}</b><span>Last 24 hours</span></div><div><b>${fmtN(au.total)}</b><span>In total</span></div></div>
+          <div class="ib-aut-row"><label class="ib-aut-lbl" for="au-max">Daily limit<small>Stops after this many articles in 24 hours</small></label>${isOwner ? `<select class="sel" id="au-max" aria-label="Daily limit">${limits.map((v) => `<option value="${v}"${v === mx ? " selected" : ""}>${v}</option>`).join("")}</select>` : `<b>${fmtN(mx)}</b>`}</div>
+          ${run.auto_last_at ? `<div class="ib-aut-last">Last: ${esc(rel(run.auto_last_at))} — ${esc(run.auto_last_note || "")}</div>` : `<div class="ib-aut-last">Nothing published yet — waiting for new stories to arrive.</div>`}` : ""}
+        </div>`;
     };
     const loadAuto = async () => {
       try {
