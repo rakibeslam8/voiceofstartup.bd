@@ -909,3 +909,12 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 .ib-good { color: #1b7a3a; font-weight: 700; }
 .ib-bad { color: #b3261e; font-weight: 700; }
 @media (max-width: 720px) { .ib-srow { grid-template-columns: 1fr; } .ib-srow > :nth-child(4) { grid-column: auto; } }
+
+/* news inbox: auto-publish card */
+.ib-auto { margin: 0 0 12px; border-left: 4px solid #cfc8bd; }
+.ib-auto.on { border-left-color: var(--green); }
+.ib-aut-h { display: flex; gap: 14px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+.ib-aut-t { flex: 1 1 340px; min-width: 0; }
+.ib-aut-sw { font-weight: 700; white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; }
+.ib-aut-sw input { width: 22px; height: 22px; }
+.ib-aut-opts { display: flex; gap: 12px 18px; align-items: center; flex-wrap: wrap; margin-top: 10px; }

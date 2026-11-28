@@ -209,11 +209,14 @@ function fromStory(doc: any, base: string, pageUrl: string, ogTitle: string, sit
       }
     }
   }
-  const md = blocks.join("\n\n").slice(0, 80000);
+  let md = blocks.join("\n\n").slice(0, 80000);
   if (clean(md.replace(/!\[[^\]]*\]\([^)]*\)/g, "")).length < 120) return null;
   const title = clean(story.headline || ogTitle || "");
-  const cover = pic(story["hero-image-s3-key"]) || "";
-  const coverAlt = cap(story["hero-image-caption"], story["hero-image-attribution"], story["hero-image-alt-text"]);
+  let cover = pic(story["hero-image-s3-key"]) || "";
+  let coverAlt = cap(story["hero-image-caption"], story["hero-image-attribution"], story["hero-image-alt-text"]);
+  // many stories have no separate hero picture: the first picture of the story IS the cover (it must not stay inside the text); a hero repeated as the first picture is dropped from the text too
+  const lead = md.match(/!\[([^\]]*)\]\(([^)\s]+)\)/);
+  if (lead && (!cover || lead[2] === cover)) { if (!cover) cover = lead[2]; if (!coverAlt) coverAlt = lead[1]; md = (md.slice(0, lead.index) + md.slice(lead.index! + lead[0].length)).replace(/ {2,}/g, " ").replace(/\n{3,}/g, "\n\n").trim(); }
   const plain = md.replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[#>*\-]/g, " ");
   const sample = title + " " + plain.slice(0, 1500);
   const bn = (sample.match(BN) || []).length, lat = (sample.match(/[A-Za-z]/g) || []).length;

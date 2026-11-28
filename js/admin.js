@@ -1144,6 +1144,8 @@
       if (pics.length) { btn.textContent = "Copying pictures…"; note.textContent = `Copying pictures 0/${pics.length}…`; await Promise.all([worker(), worker(), worker()]); }
       d.markdown = String(d.markdown || "").replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (m, alt, u) => (got.has(u) ? `![${alt}](${got.get(u)})` : "")).replace(/\n{3,}/g, "\n\n").trim();
       d.cover = got.get(d.cover) || ""; d.imagesSaved = got.size; d.imagesFound = pics.length;
+      /* the first picture of the story is the cover, it must not stay inside the text (also repairs drafts prepared before this rule existed) */
+      { const lead = d.markdown.match(/!\[([^\]]*)\]\(([^)\s]+)\)/); if (lead && (!d.cover || lead[2] === d.cover)) { if (!d.cover) d.cover = lead[2]; if (!d.coverAlt) d.coverAlt = lead[1]; d.markdown = (d.markdown.slice(0, lead.index) + d.markdown.slice(lead.index + lead[0].length)).replace(/ {2,}/g, " ").replace(/\n{3,}/g, "\n\n").trim(); } }
       Object.assign(ed, { ["title_" + L]: d.title || "", ["excerpt_" + L]: d.excerpt || "", ["body_" + L]: d.markdown || "", ["image_alt_" + L]: d.coverAlt || "",
         ["title_" + O]: "", ["excerpt_" + O]: "", ["body_" + O]: "", ["image_alt_" + O]: "",
         image_url: d.cover || "", source: d.siteName || ed.source, source_url: d.sourceUrl || "", author: (d.author || "").trim() || ed.author || "VOSB Desk",

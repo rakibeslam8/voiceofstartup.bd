@@ -353,7 +353,8 @@ window.VOSB_ADMIN_TOOLS = function (X) {
 
     view.innerHTML = head("News inbox", `<div class="ib-headbtns"><button type="button" class="b b-line b-sm" id="ib-csv">⬇ CSV</button><button type="button" class="b b-orange b-sm" id="ib-check">🔄 Check now</button></div>`) + `
       <div id="ib-run"></div>
-      <div class="card ib-note"><b>How this works.</b> Every 30 minutes the site checks the chosen sections and lists each new story here — headline, link and time only. Nothing is published automatically. Stories marked <b>✅ Ready</b> have already been imported for you (title, summary, cover, text, pictures): press <b>Review &amp; publish</b>, read it, rewrite it in your own words, check the pictures and publish. The source link is kept. Stories that match an article you already have are flagged, and exact repeats are moved to <b>Duplicates</b> by themselves. Only publish what you have the right to publish.</div>
+      <div class="card ib-auto" id="ib-auto"></div>
+      <div class="card ib-note"><b>How this works.</b> Every 30 minutes the site checks the chosen sections and lists each new story here — headline, link and time only. Unless <b>Auto-publish</b> above is switched on, nothing is published by itself. Stories marked <b>✅ Ready</b> have already been imported for you (title, summary, cover, text, pictures): press <b>Review &amp; publish</b>, read it, rewrite it in your own words, check the pictures and publish. The source link is kept. Stories that match an article you already have are flagged, and exact repeats are moved to <b>Duplicates</b> by themselves. Only publish what you have the right to publish.</div>
       <div class="ib-ctl"><div class="seg" id="ib-st"></div><div class="ib-chips" id="ib-sec"></div></div>
       <div class="ib-ctl"><input class="inp" id="ib-q" type="search" placeholder="Search headlines…" aria-label="Search headlines" value="${esc(inb.q)}" autocomplete="off"><label class="ib-sw"><input type="checkbox" id="ib-rd" ${inb.ready ? "checked" : ""}> Ready drafts only</label></div>
       <div id="ib-bulk"></div><div id="ib-list"></div><div id="ib-more"></div>
@@ -365,6 +366,29 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         : run.last_ok === false ? `<div class="msg err">The last check had a problem (${esc(rel(run.last_run_at))}): ${esc(run.last_note || "")}. It tries again every 30 minutes.</div>`
         : old ? `<div class="msg err">The automatic check has not run for over 3 hours (last: ${esc(rel(run.last_run_at))}). Press “Check now”; if it keeps happening, tell the developer.</div>`
         : `<p class="muted ib-last">Last checked <b>${esc(rel(run.last_run_at))}</b> · ${esc(run.last_note || "")}</p>`;
+    };
+    let au = { day: 0, total: 0 };
+    const drawAuto = () => {
+      const box = $("#ib-auto", view); if (!box) return;
+      const on = !!run.auto_publish, mx = run.auto_max_per_day || 40;
+      box.className = "card ib-auto" + (on ? " on" : "");
+      box.innerHTML = `<div class="ib-aut-h"><div class="ib-aut-t"><h2 style="margin:0">🤖 Auto-publish <span class="pill ${on ? "pr-verified" : "pr-pending"}">${on ? "ON" : "OFF"}</span></h2>
+        <p class="muted" style="margin:6px 0 0">${on
+          ? `On since <b>${esc(fmtDT(run.auto_since))}</b>. Every new story found after that moment is published as an article automatically, about a minute after its draft is ready — pictures copied, other language translated, topic chosen, source link kept. Nobody has to press anything. <b>Duplicates and “similar” stories are not published</b> — they stay in New for you. No push notification is sent for them.`
+          : `Off — every story waits until a person presses <b>Review &amp; publish</b>. Switch it on and each new ready story is published by itself, without waiting for an admin. Only stories found <b>after</b> you switch it on are published; the stories already waiting are never touched.`}</p></div>
+        ${isOwner ? `<label class="ib-sw ib-aut-sw"><input type="checkbox" id="au-sw" ${on ? "checked" : ""} aria-label="Auto-publish"> ${on ? "On" : "Off"}</label>` : ""}</div>
+      ${on ? `<div class="ib-aut-opts"><span>Published automatically: <b>${fmtN(au.day)}</b> in the last 24 hours · <b>${fmtN(au.total)}</b> in total</span>
+          ${isOwner ? `<label class="ib-sw">Daily limit <select class="sel" id="au-max" aria-label="Daily limit">${[10, 20, 40, 80, 150, 300].concat([mx]).filter((v, i, a) => a.indexOf(v) === i).sort((a, b) => a - b).map((v) => `<option value="${v}"${v === mx ? " selected" : ""}>${v} articles</option>`).join("")}</select></label>` : `<span class="muted">Daily limit ${fmtN(mx)}</span>`}</div>
+        ${run.auto_last_at ? `<p class="muted" style="margin:6px 0 0">Last: ${esc(rel(run.auto_last_at))} — ${esc(run.auto_last_note || "")}</p>` : ""}` : ""}
+      ${isOwner ? "" : `<p class="muted" style="margin:8px 0 0">Only the owner can switch this on or off.</p>`}`;
+    };
+    const loadAuto = async () => {
+      try {
+        const base = () => sb.from("news_inbox").select("id", { count: "exact", head: true }).not("auto_post_id", "is", null);
+        const [a, b, r] = await Promise.all([base().gte("auto_at", new Date(Date.now() - 864e5).toISOString()), base(), sb.from("news_run").select("*").eq("id", 1).maybeSingle()]);
+        au = { day: a.count || 0, total: b.count || 0 }; if (r.data) run = r.data;
+      } catch (e) { /* keep what we have */ }
+      drawAuto();
     };
     const TOPICS = (window.VOSB && window.VOSB.categories) || [];
     const topicOpts = (cur) => `<option value="">(no default topic)</option>` + TOPICS.map((c) => `<option value="${esc(c.id)}"${c.id === cur ? " selected" : ""}>${c.icon} ${esc(c.en)}</option>`).join("");
@@ -408,13 +432,15 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const dupLine = (r) => !r.dup_kind || !r.dup_post_id ? "" : r.dup_kind === "same_link"
       ? `<div class="ib-dup same">Already on your site: <a href="#/edit/${esc(r.dup_post_id)}">${esc(r.dup_title || "open article")}</a></div>`
       : `<div class="ib-dup">⚠ Similar to your article: <a href="#/edit/${esc(r.dup_post_id)}">${esc(r.dup_title || "open article")}</a> <span class="muted">(${Math.round(Number(r.dup_score || 0) * 100)}% match)</span></div>`;
+    const autoLine = (r) => r.auto_post_id ? `<div class="ib-dup same">🤖 Published automatically — <a href="#/edit/${esc(r.auto_post_id)}">open the article</a>${r.auto_note ? ` <span class="muted">(${esc(r.auto_note)})</span>` : ""}</div>`
+      : r.auto_note && r.status === "new" ? `<div class="ib-dup">⚠ ${esc(r.auto_note)} <span class="muted">You can still use Review &amp; publish.</span></div>` : "";
     const prepPill = (r) => r.status === "duplicate" ? `<span class="pill pr-cancelled">Duplicate</span>` : r.draft_ready ? `<span class="pill pr-verified">✅ Ready</span>`
       : r.prep_note && /^Could not/.test(r.prep_note) ? `<span class="pill pr-rejected" title="${esc(r.prep_note)}">Could not prepare</span>` : r.status === "new" ? `<span class="pill pr-pending">Preparing…</span>` : "";
     const row = (r) => `<div class="ib-row${r.status === "duplicate" ? " dupe" : ""}" data-id="${esc(r.id)}">
       <label class="ib-ck"><input type="checkbox" data-sel="${esc(r.id)}" ${sel.has(r.id) ? "checked" : ""} aria-label="Select this story"></label>
       ${r.image_url ? `<img class="ib-img" src="${esc(r.image_url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : `<div class="ib-img"></div>`}
       <div class="ib-main"><a class="ib-t" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title || "(headline still loading — open the link)")}</a>
-        <div class="ib-meta">${prepPill(r)}<span class="pill pr-confirmed">${esc(secName(r.section))}</span>${r.subsection ? `<span class="muted">${esc(r.subsection)}</span>` : ""}${r.published_at ? `<span class="muted">${esc(fmtDT(r.published_at))}</span>` : ""}${r.handled_by ? `<span class="muted">· ${esc(r.status)} by ${esc(r.handled_by)}</span>` : ""}</div>${dupLine(r)}</div>
+        <div class="ib-meta">${prepPill(r)}<span class="pill pr-confirmed">${esc(secName(r.section))}</span>${r.subsection ? `<span class="muted">${esc(r.subsection)}</span>` : ""}${r.published_at ? `<span class="muted">${esc(fmtDT(r.published_at))}</span>` : ""}${r.handled_by ? `<span class="muted">· ${esc(r.status)} by ${esc(r.handled_by)}</span>` : ""}</div>${dupLine(r)}${autoLine(r)}</div>
       <div class="ib-act">${r.status === "new" || r.status === "skipped" ? `<button type="button" class="b b-orange b-sm" data-ib="write">✍ Review &amp; publish</button>` : ""}${r.status === "new" ? `<button type="button" class="b b-line b-sm" data-ib="skip">Skip</button>` : r.status === "duplicate" ? `<button type="button" class="b b-line b-sm" data-ib="back">Not a duplicate — move to New</button>` : `<button type="button" class="b b-line b-sm" data-ib="back">Move back to New</button>`}</div></div>`;
     const drawList = () => {
       $("#ib-list", view).innerHTML = rows.length ? `<label class="ib-all"><input type="checkbox" id="ib-all" ${rows.every((r) => sel.has(r.id)) ? "checked" : ""}> Select all shown</label>` + rows.map(row).join("")
@@ -427,7 +453,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       const cnt = (st) => filt(sb.from("news_inbox").select("id", { count: "exact", head: true }).eq("status", st));
       try {
         const [m, a, b, c, d] = await Promise.all([
-          filt(sb.from("news_inbox").select("id,section,subsection,url,title,image_url,published_at,status,handled_by,draft_ready,prep_note,dup_kind,dup_title,dup_post_id,dup_score", { count: "exact" }).eq("status", inb.status)).order("published_at", { ascending: false, nullsFirst: false }).range(0, inb.n - 1),
+          filt(sb.from("news_inbox").select("id,section,subsection,url,title,image_url,published_at,status,handled_by,draft_ready,prep_note,dup_kind,dup_title,dup_post_id,dup_score,auto_post_id,auto_note", { count: "exact" }).eq("status", inb.status)).order("published_at", { ascending: false, nullsFirst: false }).range(0, inb.n - 1),
           cnt("new"), cnt("used"), cnt("skipped"), cnt("duplicate")]);
         if (m.error) throw new Error(errMsg(m.error));
         rows = m.data || []; total = m.count || rows.length; counts = { new: a.count || 0, used: b.count || 0, skipped: c.count || 0, duplicate: d.count || 0 };
@@ -439,7 +465,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     }
     const setStatus = (ids, st) => busy(null, async () => { must(await sb.rpc("news_inbox_set", { p_ids: ids, p_status: st })); ids.forEach((i) => sel.delete(i)); await load(); });
 
-    drawRun(); drawSrc(); drawCtl(); await load();
+    drawRun(); drawAuto(); drawSrc(); drawCtl(); loadAuto(); await load();
 
     view.addEventListener("click", (e) => {
       const st = e.target.closest("[data-st]"); if (st) { inb.status = st.dataset.st; inb.n = 50; sel.clear(); return load(); }
@@ -504,6 +530,11 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     view.addEventListener("change", (e) => {
       const c = e.target.closest("[data-sel]"); if (c) { c.checked ? sel.add(c.dataset.sel) : sel.delete(c.dataset.sel); const all = $("#ib-all", view); if (all) all.checked = rows.length > 0 && rows.every((r) => sel.has(r.id)); return drawBulk(); }
       if (e.target.id === "ib-all") { rows.forEach((r) => (e.target.checked ? sel.add(r.id) : sel.delete(r.id))); $$("[data-sel]", view).forEach((x) => { x.checked = e.target.checked; }); return drawBulk(); }
+      if (e.target.id === "au-sw") { const sw = e.target, want = sw.checked; (async () => {
+        if (want && !(await modal({ title: "Publish new stories automatically?", body: "From now on, every new story that gets a ready draft is published on your website by itself, about a minute later, without anyone reading or rewriting it. Its text and pictures come from the source website, with the source link kept. Duplicates and similar stories are skipped, no push notification is sent, and the daily limit applies. You can switch it off at any time and it stops at once. Only continue if you are allowed to publish content from your sources.", ok: "Turn on auto-publish" }))) { sw.checked = false; return; }
+        busy(sw, async () => { try { must(await sb.rpc("news_auto_set", { p_on: want, p_max: null })); toast(want ? "Auto-publish is ON — new stories are published automatically" : "Auto-publish is OFF", "ok"); } catch (er) { sw.checked = !want; throw er; } await loadAuto(); });
+      })(); return; }
+      if (e.target.id === "au-max") { const sel2 = e.target; return busy(sel2, async () => { must(await sb.rpc("news_auto_set", { p_on: !!run.auto_publish, p_max: Number(sel2.value) })); toast("Daily limit saved", "ok"); await loadAuto(); }); }
       if (e.target.id === "ib-rd") { inb.ready = e.target.checked; inb.n = 50; sel.clear(); return load(); }
       const tp = e.target.closest("[data-stopic]"); if (tp) { const r = src.find((x) => x.id === tp.dataset.stopic); const was = r ? r.topic || "" : ""; return busy(tp, async () => { try { must(await sb.rpc("news_source_edit", { p_id: tp.dataset.stopic, p_label_en: null, p_topic: tp.value || null })); if (r) r.topic = tp.value || null; toast("Default topic saved", "ok"); } catch (er) { tp.value = was; throw er; } }); }
       const sw = e.target.closest("[data-src]"); if (sw) { const was = !sw.checked; busy(sw, async () => { try { must(await sb.rpc("news_source_set", { p_id: sw.dataset.src, p_active: sw.checked })); const r = src.find((x) => x.id === sw.dataset.src); if (r) r.active = sw.checked; toast(sw.checked ? "Section switched on" : "Section switched off", "ok"); } catch (er) { sw.checked = was; throw er; } }); }
