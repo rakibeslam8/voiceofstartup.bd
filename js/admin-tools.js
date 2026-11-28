@@ -366,10 +366,36 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         : old ? `<div class="msg err">The automatic check has not run for over 3 hours (last: ${esc(rel(run.last_run_at))}). Press “Check now”; if it keeps happening, tell the developer.</div>`
         : `<p class="muted ib-last">Last checked <b>${esc(rel(run.last_run_at))}</b> · ${esc(run.last_note || "")}</p>`;
     };
+    const TOPICS = (window.VOSB && window.VOSB.categories) || [];
+    const topicOpts = (cur) => `<option value="">(no default topic)</option>` + TOPICS.map((c) => `<option value="${esc(c.id)}"${c.id === cur ? " selected" : ""}>${c.icon} ${esc(c.en)}</option>`).join("");
+    const METH = { quintype: "section sitemap", feed: "RSS feed", sitemap: "sitemap" };
+    const srcState = (r) => r.last_error ? `<span class="ib-bad">⚠ ${esc(r.last_error)}</span>` : r.last_checked_at ? `<span class="muted">checked ${esc(rel(r.last_checked_at))} · ${fmtN(r.last_found || 0)} stor${r.last_found === 1 ? "y" : "ies"} seen</span>` : `<span class="muted">not checked yet</span>`;
     const drawSrc = () => {
       if (!isOwner) return;
-      $("#ib-src", view).innerHTML = `<h2 style="margin:0 0 6px">Sections followed</h2><p class="muted" style="margin:0 0 10px">Switch a section off to stop collecting it (stories already collected stay in the list). Other sections or websites can be added by the developer.</p>
-        <div class="ib-srcs">${src.map((r) => `<label class="ib-sw"><input type="checkbox" data-src="${esc(r.id)}" ${r.active ? "checked" : ""}> <b>${esc(r.label_en || r.section)}</b> <span class="muted">${esc(r.site)}/${esc(r.section)}</span></label>`).join("")}</div>`;
+      $("#ib-src", view).innerHTML = `<h2 style="margin:0 0 6px">News sources</h2>
+        <p class="muted" style="margin:0 0 10px">Every source below is checked every 30 minutes. Switch one off to stop collecting it (stories already collected stay in the list). <b>Default topic</b> is used when a story gives no clear hint; the system still picks the best topic for each story by itself.</p>
+        <div class="ib-slist">${src.map((r) => `<div class="ib-srow${r.active ? "" : " off"}"><label class="ib-sw"><input type="checkbox" data-src="${esc(r.id)}" ${r.active ? "checked" : ""}> <b>${esc(r.label_en || r.section)}</b></label>
+          <span class="muted ib-surl">${esc(r.host || r.site)}${esc(r.method === "quintype" ? "/" + r.section : r.path_prefix || "")} · ${esc(METH[r.method] || r.method)}</span>
+          <select class="sel ib-stopic" data-stopic="${esc(r.id)}" aria-label="Default topic for ${esc(r.label_en || r.section)}">${topicOpts(r.topic)}</select>${srcState(r)}</div>`).join("")}</div>
+        <h3 style="margin:18px 0 4px">Add a news source</h3>
+        <p class="muted" style="margin:0 0 8px">Paste the address of a news website or of one of its sections, for example <code>https://www.example.com/business</code>. The system finds out by itself how to read it (RSS feed or sitemap), shows you a preview, and from then on collects its new stories and prepares ready drafts just like the Prothom Alo sections. Only public pages are read, and a website's robots.txt is respected.</p>
+        <div class="ib-add"><input class="inp" id="sa-url" type="url" inputmode="url" autocomplete="off" autocapitalize="off" placeholder="https://…" aria-label="News website or section address"><button type="button" class="b b-orange b-sm" id="sa-check">Check this website</button></div>
+        <div id="sa-out" aria-live="polite"></div>`;
+    };
+    let saRes = null;
+    const drawSa = () => {
+      const box = $("#sa-out", view); if (!box) return;
+      if (!saRes) { box.innerHTML = ""; return; }
+      if (!saRes.ok) { box.innerHTML = `<div class="msg err">${esc(saRes.error || "This website could not be checked.")}</div>`; return; }
+      const o = saRes.options || [];
+      box.innerHTML = `<div class="ib-sa"><p style="margin:0 0 8px"><b>${esc(saRes.host)}${esc(saRes.path_prefix || "")}</b> can be read automatically.</p>
+        ${o.map((x, i) => `<label class="ib-opt"><input type="radio" name="sa-opt" value="${i}" ${i === 0 ? "checked" : ""}> <span><b>${esc(METH[x.method] || x.method)}</b> — ${fmtN(x.count)} recent stor${x.count === 1 ? "y" : "ies"}${x.path_prefix ? ` under <code>${esc(x.path_prefix)}</code>` : ""}<br><span class="muted">${esc(x.note || "")}</span>
+          ${x.trial ? `<br>${x.trial.ok ? `<span class="ib-good">✓ The article text can be read automatically (about ${fmtN(x.trial.words)} words, ${fmtN(x.trial.pictures)} picture${x.trial.pictures === 1 ? "" : "s"} in a test story).</span>` : `<span class="ib-bad">⚠ Headlines and links will be collected, but the article text could not be read in a test${x.trial.note ? " (" + esc(x.trial.note) + ")" : ""}. Ready drafts may be empty; you can still paste the text yourself.</span>`}` : ""}
+          <ul class="ib-samp">${(x.sample || []).map((t) => `<li><a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">${esc(t.title)}</a></li>`).join("")}</ul></span></label>`).join("")}
+        <div class="ib-add2"><label class="fld"><span>Name shown in the inbox</span><input class="inp" id="sa-label" maxlength="80" value="${esc(saRes.label_en || "")}"></label>
+          <label class="fld"><span>Default topic</span><select class="sel" id="sa-topic">${topicOpts(saRes.topic)}</select></label></div>
+        <p class="muted" style="margin:6px 0 10px">${saRes.topic_fit === "weak" ? "The topic could not be guessed from the sample — please choose one." : "Default topic suggested from the sample headlines."} Each story still gets its own best-fitting topic automatically.</p>
+        <button type="button" class="b b-orange" id="sa-add">Add this source</button></div>`;
     };
     const drawCtl = () => {
       $("#ib-st", view).innerHTML = [["new", "New"], ["duplicate", "Duplicates"], ["used", "Used"], ["skipped", "Skipped"]].map(([k, l]) => `<button type="button" data-st="${k}" class="${inb.status === k ? "on" : ""}">${l} <span class="ib-n">${fmtN(counts[k] || 0)}</span></button>`).join("");
@@ -427,6 +453,25 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         toast(r.skipped ? "Already checked a moment ago" : `Checked — ${r.added || 0} new ${r.added === 1 ? "story" : "stories"}`, "ok");
         const rr = await sb.from("news_run").select("*").eq("id", 1).maybeSingle(); if (rr.data) run = rr.data; drawRun(); await load();
       }).finally(() => { b.textContent = "🔄 Check now"; }); }
+      if (e.target.closest("#sa-check")) { const b = e.target.closest("#sa-check"); return busy(b, async () => {
+        const url = ($("#sa-url", view).value || "").trim(); if (!url) throw new Error("Paste a website or section address first.");
+        b.textContent = "Checking… up to a minute"; saRes = null; $("#sa-out", view).innerHTML = `<p class="muted">Looking for the website's feed or sitemap and reading a test story…</p>`;
+        const { data, error } = await sb.functions.invoke("news-source-check", { body: { url } });
+        let r = data; if (error && !r) { try { r = await error.context.json(); } catch (x) { r = { ok: false, error: errMsg(error) }; } }
+        saRes = r || { ok: false, error: "The check did not answer. Try again." }; drawSa();
+      }).finally(() => { b.textContent = "Check this website"; }); }
+      if (e.target.closest("#sa-add")) { const b = e.target.closest("#sa-add"); return busy(b, async () => {
+        if (!saRes || !saRes.ok) return;
+        const pick = $("input[name=sa-opt]:checked", view); const x = (saRes.options || [])[pick ? Number(pick.value) : 0]; if (!x) throw new Error("Choose how to read this website.");
+        const label = ($("#sa-label", view).value || "").trim() || saRes.label_en || saRes.host;
+        must(await sb.rpc("news_source_add", { p_host: saRes.host, p_method: x.method, p_feed_url: x.feed_url, p_path_prefix: x.path_prefix || "", p_label_en: label, p_label_bn: null, p_topic: $("#sa-topic", view).value || null }));
+        src = must(await sb.from("news_sources").select("*").order("section")) || [];
+        saRes = null; drawSrc(); drawCtl(); toast("Source added ✓ — collecting its stories now", "ok");
+        try { const { data: d2, error: e2 } = await sb.functions.invoke("news-collect", { body: {} }); let r2 = d2; if (e2 && !r2) { try { r2 = await e2.context.json(); } catch (x2) { r2 = null; } }
+          if (r2 && r2.ok && !r2.skipped) toast(`${r2.added || 0} new ${r2.added === 1 ? "story" : "stories"} found`, "ok"); } catch (x3) { /* the schedule will collect them */ }
+        const rr = await sb.from("news_run").select("*").eq("id", 1).maybeSingle(); if (rr.data) run = rr.data; drawRun();
+        src = must(await sb.from("news_sources").select("*").order("section")) || src; drawSrc(); await load();
+      }); }
       if (e.target.closest("#ib-csv")) {
         const q = (v) => { v = String(v == null ? "" : v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
         const head = ["Headline", "Section", "Subsection", "Published (Dhaka)", "Status", "Link"];
@@ -460,6 +505,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       const c = e.target.closest("[data-sel]"); if (c) { c.checked ? sel.add(c.dataset.sel) : sel.delete(c.dataset.sel); const all = $("#ib-all", view); if (all) all.checked = rows.length > 0 && rows.every((r) => sel.has(r.id)); return drawBulk(); }
       if (e.target.id === "ib-all") { rows.forEach((r) => (e.target.checked ? sel.add(r.id) : sel.delete(r.id))); $$("[data-sel]", view).forEach((x) => { x.checked = e.target.checked; }); return drawBulk(); }
       if (e.target.id === "ib-rd") { inb.ready = e.target.checked; inb.n = 50; sel.clear(); return load(); }
+      const tp = e.target.closest("[data-stopic]"); if (tp) { const r = src.find((x) => x.id === tp.dataset.stopic); const was = r ? r.topic || "" : ""; return busy(tp, async () => { try { must(await sb.rpc("news_source_edit", { p_id: tp.dataset.stopic, p_label_en: null, p_topic: tp.value || null })); if (r) r.topic = tp.value || null; toast("Default topic saved", "ok"); } catch (er) { tp.value = was; throw er; } }); }
       const sw = e.target.closest("[data-src]"); if (sw) { const was = !sw.checked; busy(sw, async () => { try { must(await sb.rpc("news_source_set", { p_id: sw.dataset.src, p_active: sw.checked })); const r = src.find((x) => x.id === sw.dataset.src); if (r) r.active = sw.checked; toast(sw.checked ? "Section switched on" : "Section switched off", "ok"); } catch (er) { sw.checked = was; throw er; } }); }
     });
     let qt; view.addEventListener("input", (e) => { if (e.target.id !== "ib-q") return; clearTimeout(qt); qt = setTimeout(() => { inb.q = e.target.value; inb.n = 50; load(); }, 350); });

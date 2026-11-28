@@ -83,6 +83,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/lifestyle</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>

@@ -60,6 +60,7 @@ window.VOSB = {
     { id: "guide",         slug: "entrepreneur-guides",    icon: "📘", bn: "উদ্যোক্তাদের গাইড",      en: "Entrepreneur Guides" },
     { id: "international", slug: "international-startups", icon: "🌍", bn: "আন্তর্জাতিক স্টার্টআপ",   en: "International Startups" },
     { id: "interview",     slug: "interviews-opinion",     icon: "🎙️", bn: "সাক্ষাৎকার ও মতামত",     en: "Interviews & Opinion" },
+    { id: "lifestyle",     slug: "lifestyle",              icon: "🌿", bn: "লাইফস্টাইল",              en: "Lifestyle" },
   ],
 
   // ---- Company Directory (listing, reviews, investor interest) ----

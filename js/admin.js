@@ -893,7 +893,7 @@
           </div>
           <div class="card">
             <h2>Details</h2>
-            <div class="fld"><label for="f-cat">Topic</label><select class="sel" id="f-cat">${cats.map((c) => `<option value="${c.id}">${c.icon} ${esc(c.en)} — ${esc(c.bn)}</option>`).join("")}</select></div>
+            <div class="fld"><label for="f-cat">Topic</label><select class="sel" id="f-cat">${cats.map((c) => `<option value="${c.id}">${c.icon} ${esc(c.en)} — ${esc(c.bn)}</option>`).join("")}</select><span class="hint" id="cat-hint" aria-live="polite"></span></div>
             <div class="fld"><label for="f-date">Publish date & time <span class="hint">(Bangladesh time)</span></label>
               <input class="inp" id="f-date" type="datetime-local">
               <div style="display:flex;gap:6px;flex-wrap:wrap"><button type="button" class="b b-line b-sm" id="now">Now</button><button type="button" class="b b-line b-sm" data-add="60">+1 hour</button><button type="button" class="b b-line b-sm" data-add="1440">Tomorrow</button></div>
@@ -978,7 +978,7 @@
     function fillLangTabsOnly() { $$("#lt button").forEach((b) => b.classList.toggle("has", !!(ed["title_" + b.dataset.l] || ed["body_" + b.dataset.l]))); }
     $f("f-ex").oninput = (e) => { set("excerpt_" + tab, e.target.value); touched[tab] = true; counts(); };
     $f("f-body").oninput = (e) => { set("body_" + tab, e.target.value); touched[tab] = true; counts(); fillLangTabsOnly(); saveBar(); };
-    $f("f-cat").onchange = (e) => set("category", e.target.value);
+    $f("f-cat").onchange = (e) => { set("category", e.target.value); catHint(); };
     $f("f-date").oninput = (e) => { set("publish_at", e.target.value); dateHint(); saveBar(); };
     $f("now").onclick = () => { set("publish_at", nowLocalInput()); $f("f-date").value = ed.publish_at; dateHint(); saveBar(); };
     $$("[data-add]").forEach((b) => (b.onclick = () => { const d = new Date(Date.now() + (+b.dataset.add) * 60000).toISOString(); set("publish_at", toLocalInput(d)); $f("f-date").value = ed.publish_at; dateHint(); saveBar(); }));
@@ -1114,6 +1114,14 @@
 
     /* the text exactly as imported (after our own picture links are in): lets Publish warn if it was not rewritten */
     let impOrig = null;
+    let catAuto = null;
+    const catHint = () => {
+      const h = $f("cat-hint"); if (!h) return;
+      if (!catAuto) { h.textContent = ""; return; }
+      const c = cats.find((x) => x.id === catAuto.id), cur = ed.category === catAuto.id;
+      h.className = "hint" + (catAuto.fit === "weak" && cur ? " warn" : "");
+      h.textContent = !cur ? "Changed by you (the system suggested " + (c ? c.en : catAuto.id) + ")." : catAuto.fit === "weak" ? "⚠ Picked automatically, but no topic fits clearly — please check it. " + catAuto.why : "✓ Picked automatically — " + catAuto.why + ". Change it if you like.";
+    };
     /* fills the editor from an imported article (from a link, or a ready draft prepared in the News inbox) */
     async function applyImport(d) {
       const note = $f("imp-note"), btn = $f("imp-go");
@@ -1140,9 +1148,12 @@
         ["title_" + O]: "", ["excerpt_" + O]: "", ["body_" + O]: "", ["image_alt_" + O]: "",
         image_url: d.cover || "", source: d.siteName || ed.source, source_url: d.sourceUrl || "", author: (d.author || "").trim() || ed.author || "VOSB Desk",
         slug: "", slugTouched: false, auto_translated_bn: false, auto_translated_en: false });
+      /* topic chosen automatically from the headline, the publisher's keywords and the section (server side, no AI) */
+      catAuto = null;
+      if (d.category && cats.some((c) => c.id === d.category)) { ed.category = d.category; catAuto = { id: d.category, fit: d.categoryFit === "weak" ? "weak" : "good", why: String(d.categoryWhy || "") }; }
       touched[L] = true; touched[O] = false; tab = L; dirty = true; persist();
       impOrig = { L, body: ed["body_" + L] };
-      fillStatic(); fillLang(); cover(); counts(); renderPv(); slugUrl(); dateHint(); saveBar();
+      fillStatic(); fillLang(); cover(); counts(); renderPv(); slugUrl(); dateHint(); saveBar(); catHint();
       const missed = (d.imagesFound || 0) - (d.imagesSaved || 0);
       note.textContent = `Imported from ${d.siteName || "the website"}: ${d.imagesSaved || 0} of ${d.imagesFound || 0} pictures copied${missed > 0 ? ` (${missed} could not be copied: ${[...why][0] || "unknown reason"} — add them with the Image button)` : ""}. Translating to ${LN[O]}…`;
       btn.textContent = "Translating…";

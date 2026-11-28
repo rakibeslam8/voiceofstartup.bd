@@ -69,6 +69,12 @@ CATS = [
       h1bn="সাক্ষাৎকার ও <span class='r'>মতামত</span>", h1en="Interviews &amp; <span class='r'>opinion</span>",
       pbn="ফাউন্ডার, বিনিয়োগকারী ও নীতিনির্ধারকদের সাক্ষাৎকার এবং স্টার্টআপ ইকোসিস্টেম নিয়ে বিশেষজ্ঞ মতামত।",
       pen="Interviews with founders, investors and policymakers, plus expert opinion on the startup ecosystem."),
+ dict(id="lifestyle", slug="lifestyle", bn="লাইফস্টাইল", en="Lifestyle",
+      title="Lifestyle | Voice of Startup Bangladesh",
+      desc="Lifestyle stories from Bangladesh — health, food, travel, fashion, shopping and everyday life. জীবনযাপন, স্বাস্থ্য, খাবার, ভ্রমণ ও ফ্যাশনের গল্প।",
+      h1bn="লাইফ<span class='g'>স্টাইল</span>", h1en="Life<span class='g'>style</span>",
+      pbn="স্বাস্থ্য, খাবার, ভ্রমণ, ফ্যাশন, কেনাকাটা ও প্রতিদিনের জীবনযাপনের কাজের গল্প ও পরামর্শ।",
+      pen="Health, food, travel, fashion, shopping and everyday life — useful stories and tips."),
 ]
 
 TEMPLATE = """<!doctype html>
@@ -126,7 +132,7 @@ TEMPLATE = """<!doctype html>
 </html>
 """
 
-ICONS = {"funding":"🏆","founder":"💡","business":"📈","opportunity":"🚀","tech":"🤖","market":"📊","events":"🎤","guide":"📘","international":"🌍","interview":"🎙️"}
+ICONS = {"funding":"🏆","founder":"💡","business":"📈","opportunity":"🚀","tech":"🤖","market":"📊","events":"🎤","guide":"📘","international":"🌍","interview":"🎙️","lifestyle":"🌿"}
 
 for c in CATS:
     ld = json.dumps({

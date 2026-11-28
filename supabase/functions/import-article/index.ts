@@ -4,6 +4,7 @@
 // (post-images bucket — done by the writer's browser, which also compresses them) and returns a draft in the editor's Markdown-lite format. Nothing is saved to the articles table here.
 // Safety: owner/editor accounts only; http/https only; private & internal addresses are refused (also after redirects); size and time limits.
 import { extract, absUrl } from "./extract.ts";
+import { pickTopic } from "./topic.ts";
 
 const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const ADMIN_EMAIL = "rakib@voiceofstartup.bd", ADMIN_ID = "c9c7d62e-08ee-4b0b-a3d8-572b7ac66d38";
@@ -128,10 +129,11 @@ Deno.serve(async (req) => {
       throw e;
     }
     const images = ex.images.slice(0, MAX_IMAGES);
+    const tp = pickTopic({ title: ex.title, keywords: "", text: ex.markdown || ex.excerpt || "", subsection: null, sourceTopic: null }, ["funding", "founder", "business", "opportunity", "tech", "market", "events", "guide", "international", "interview", "lifestyle"]);
     return json(req, {
       ok: true, lang: ex.lang, title: ex.title, excerpt: ex.excerpt, markdown: ex.markdown, cover: ex.cover, coverAlt: ex.coverAlt, author: ex.author,
       siteName: ex.siteName, sourceUrl: ex.canonical && absUrl(ex.canonical, page.href) ? absUrl(ex.canonical, page.href) : (res.url || page.href), publishedAt: ex.publishedAt,
-      images, pageUrl: page.href,
+      images, pageUrl: page.href, category: tp.id, categoryFit: tp.fit, categoryWhy: tp.why,
     });
   } catch (e) {
     const m = (e as Error).message || "";
