@@ -384,11 +384,5 @@ li.co-hasav.re .co-av { width: 30px; height: 30px; font-size: .8rem; }
 /* ---------- one-click "Open to invest" filter (pill in front of the industry chips + the matching stat tile) ---------- */
 .co-chiprow { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .co-chiprow .co-chips { flex: 1 1 auto; min-width: 0; }
-.co-inv { flex: none; display: inline-flex; align-items: center; gap: 7px; border: 1.5px solid var(--green); background: rgba(11, 138, 75, .08); color: var(--green); border-radius: 999px; padding: 7px 14px; font: 800 .9rem var(--font-body); cursor: pointer; white-space: nowrap; transition: background .15s, color .15s; }
-.co-inv b { background: var(--green); color: #fff; border-radius: 999px; padding: 0 8px; font-size: .78rem; line-height: 1.55; }
-.co-inv:hover { background: rgba(11, 138, 75, .16); }
-.co-inv.on { background: var(--green); color: #fff; } .co-inv.on b { background: #fff; color: var(--green); }
-.co-inv:focus-visible { outline: 3px solid rgba(11, 138, 75, .35); outline-offset: 2px; }
 button.co-stat-btn { font: inherit; width: 100%; cursor: pointer; color: inherit; }
 .co-stat-btn:hover { border-color: var(--green); } .co-stat-btn.on { border-color: var(--green); background: rgba(11, 138, 75, .08); }
-@media (max-width: 640px) { .co-inv { padding: 6px 11px; font-size: .85rem; } }
