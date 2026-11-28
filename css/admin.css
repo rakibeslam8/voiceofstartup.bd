@@ -882,3 +882,8 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
   .ib-img { width: 64px; height: 48px; }
   .ib-act { grid-column: 1 / -1; justify-content: flex-start; }
 }
+
+.ib-row.dupe { opacity: .78; }
+.ib-dup { margin-top: 6px; font-size: .84rem; color: #8a5a00; background: #fff1d6; border-radius: 8px; padding: 4px 9px; display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+.ib-dup.same { color: #555; background: #eee; }
+.ib-dup a { color: inherit; font-weight: 800; }

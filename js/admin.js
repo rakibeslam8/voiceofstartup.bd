@@ -1112,21 +1112,12 @@
       btn.disabled = false; btn.textContent = "🌐 Auto-translate this tab";
     };
 
-    /* a story chosen in News inbox: fill the link in (the writer still presses "Import article") */
-    try { const pre = sessionStorage.getItem("vosb-imp-url"); if (pre && isNew) { sessionStorage.removeItem("vosb-imp-url"); $f("imp-url").value = pre; $f("imp-note").textContent = "Link filled in from the News inbox. Press “Import article”, then check and rewrite it in your own words. The original link is kept as the Source link."; } } catch (e) { /* storage blocked */ }
-
-    /* import from a link */
-    $f("imp-go").onclick = async () => {
-      const url = $f("imp-url").value.trim(); const note = $f("imp-note"), btn = $f("imp-go");
-      if (!url) return toast("Paste an article link first", "err");
-      if ((ed.title_bn.trim() || ed.title_en.trim() || ed.body_bn.trim() || ed.body_en.trim()) && !(await modal({ title: "Replace this article's text?", body: "The title, summary, content and cover image on this page will be replaced by the imported article (both languages). Nothing is saved until you press Publish or Save draft.", ok: "Import & replace" }))) return;
-      btn.disabled = true; btn.textContent = "Reading the page…"; note.textContent = "Reading the page and copying its pictures — this can take up to a minute.";
-      let d;
-      try {
-        const { data, error } = await sb.functions.invoke("import-article", { body: { url } });
-        if (error) { let m = ""; try { m = (await error.context.json()).error; } catch (e) {} throw new Error(m || "The import service did not answer. Try again."); }
-        d = data; if (!d || !d.ok) throw new Error((d && d.error) || "Could not import this link.");
-      } catch (e) { btn.disabled = false; btn.textContent = "Import article"; note.textContent = String(e.message || e); return toast(String(e.message || e).slice(0, 200), "err"); }
+    /* the text exactly as imported (after our own picture links are in): lets Publish warn if it was not rewritten */
+    let impOrig = null;
+    /* fills the editor from an imported article (from a link, or a ready draft prepared in the News inbox) */
+    async function applyImport(d) {
+      const note = $f("imp-note"), btn = $f("imp-go");
+      btn.disabled = true;
       const L = d.lang === "en" ? "en" : "bn", O = L === "bn" ? "en" : "bn";
       /* copy every picture (cover + inside the article) into our own storage: the server relays it, this browser compresses it exactly like a normal upload */
       const sniff = (h) => (h[0] === 0xff && h[1] === 0xd8 ? "image/jpeg" : h[0] === 0x89 && h[1] === 0x50 ? "image/png" : h[0] === 0x47 && h[1] === 0x49 ? "image/gif"
@@ -1150,6 +1141,7 @@
         image_url: d.cover || "", source: d.siteName || ed.source, source_url: d.sourceUrl || "", author: (d.author || "").trim() || ed.author || "VOSB Desk",
         slug: "", slugTouched: false, auto_translated_bn: false, auto_translated_en: false });
       touched[L] = true; touched[O] = false; tab = L; dirty = true; persist();
+      impOrig = { L, body: ed["body_" + L] };
       fillStatic(); fillLang(); cover(); counts(); renderPv(); slugUrl(); dateHint(); saveBar();
       const missed = (d.imagesFound || 0) - (d.imagesSaved || 0);
       note.textContent = `Imported from ${d.siteName || "the website"}: ${d.imagesSaved || 0} of ${d.imagesFound || 0} pictures copied${missed > 0 ? ` (${missed} could not be copied: ${[...why][0] || "unknown reason"} — add them with the Image button)` : ""}. Translating to ${LN[O]}…`;
@@ -1170,7 +1162,41 @@
       }
       dirty = true; persist(); fillLang(); fillLangTabsOnly(); saveBar(); counts(); renderPv();
       btn.disabled = false; btn.textContent = "Import article"; $f("imp-url").value = "";
+    }
+
+    /* import from a link */
+    $f("imp-go").onclick = async () => {
+      const url = $f("imp-url").value.trim(); const note = $f("imp-note"), btn = $f("imp-go");
+      if (!url) return toast("Paste an article link first", "err");
+      if ((ed.title_bn.trim() || ed.title_en.trim() || ed.body_bn.trim() || ed.body_en.trim()) && !(await modal({ title: "Replace this article's text?", body: "The title, summary, content and cover image on this page will be replaced by the imported article (both languages). Nothing is saved until you press Publish or Save draft.", ok: "Import & replace" }))) return;
+      btn.disabled = true; btn.textContent = "Reading the page…"; note.textContent = "Reading the page and copying its pictures — this can take up to a minute.";
+      let d;
+      try {
+        const { data, error } = await sb.functions.invoke("import-article", { body: { url } });
+        if (error) { let m = ""; try { m = (await error.context.json()).error; } catch (e) {} throw new Error(m || "The import service did not answer. Try again."); }
+        d = data; if (!d || !d.ok) throw new Error((d && d.error) || "Could not import this link.");
+      } catch (e) { btn.disabled = false; btn.textContent = "Import article"; note.textContent = String(e.message || e); return toast(String(e.message || e).slice(0, 200), "err"); }
+      await applyImport(d);
     };
+
+    /* a story chosen in News inbox: a READY draft is loaded from the database; otherwise only the link is filled in (the writer presses "Import article") */
+    try {
+      const pre = sessionStorage.getItem("vosb-imp-url"), preId = sessionStorage.getItem("vosb-imp-draft");
+      if (isNew) {
+        if (preId) {
+          sessionStorage.removeItem("vosb-imp-draft");
+          $f("imp-note").textContent = "Loading the ready draft from the News inbox…";
+          sb.from("news_inbox").select("draft,url").eq("id", preId).maybeSingle().then(async (r) => {
+            const dr = r && r.data && r.data.draft;
+            if (dr && dr.ok) { try { await applyImport(dr); } catch (e) { $f("imp-note").textContent = "Could not open the draft: " + String((e && e.message) || e); $f("imp-go").disabled = false; } }
+            else { $f("imp-note").textContent = "The ready draft is no longer stored. " + (r && r.data && r.data.url ? "Press “Import article” to read the page again." : ""); if (r && r.data && r.data.url) $f("imp-url").value = r.data.url; }
+          });
+        } else if (pre) {
+          sessionStorage.removeItem("vosb-imp-url"); $f("imp-url").value = pre;
+          $f("imp-note").textContent = "Link filled in from the News inbox. Press “Import article”, then check and rewrite it in your own words. The original link is kept as the Source link.";
+        }
+      }
+    } catch (e) { /* storage blocked */ }
 
     /* save */
     async function save(status) {
@@ -1178,6 +1204,8 @@
       const t = ed.title_bn.trim() || ed.title_en.trim();
       if (!t) return toast("Please write a title first", "err");
       if (status === "published" && !(ed.body_bn.trim() || ed.body_en.trim())) return toast("Add some article content before publishing", "err");
+      if (status === "published" && impOrig && ed.source_url && String(ed["body_" + impOrig.L] || "").trim() === String(impOrig.body || "").trim()
+        && !(await modal({ title: "The text is still exactly the original", body: "This article's text has not been changed since it was imported from " + (ed.source || "another website") + ". Please rewrite it in your own words (keeping the source link) before you publish. Publish it anyway?", ok: "Publish anyway", cancel: "Go back and edit" }))) return;
       if (!ed.publish_at) return toast("Choose a publish date & time", "err");
       let slug = (ed.slug || "").replace(/^-+|-+$/g, "");
       const autoSlug = !slug;   // no address typed: build a readable one from the English title (after translation)

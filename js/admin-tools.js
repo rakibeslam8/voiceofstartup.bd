@@ -334,7 +334,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   /* ================= NEWS INBOX (owner + editors) =================
      Stories collected every 30 minutes by the edge function news-collect from the publisher's public sitemaps.
      Only headline, link, section, time and picture link are stored. Nothing is published from here. */
-  const inb = { status: "new", section: "all", q: "", n: 50 };
+  const inb = { status: "new", section: "all", q: "", n: 50, ready: false };
   const SECN = { business: "Business", chakri: "Jobs", lifestyle: "Lifestyle" };
   const rel = (iso) => { if (!iso) return "never"; const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4); return m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 1440 ? Math.floor(m / 60) + " h ago" : Math.floor(m / 1440) + " day(s) ago"; };
   async function inboxCount() { try { const r = await sb.from("news_inbox").select("id", { count: "exact", head: true }).eq("status", "new"); return r.error ? 0 : (r.count || 0); } catch (e) { return 0; } }
@@ -349,13 +349,13 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     if (!view.isConnected) return;
     const isOwner = role === "owner";
     const secName = (k) => { const r = src.find((x) => x.section === k); return (r && r.label_en) || SECN[k] || k; };
-    let rows = [], total = 0, counts = { new: 0, used: 0, skipped: 0 }; const sel = new Set();
+    let rows = [], total = 0, counts = { new: 0, duplicate: 0, used: 0, skipped: 0 }; const sel = new Set();
 
     view.innerHTML = head("News inbox", `<div class="ib-headbtns"><button type="button" class="b b-line b-sm" id="ib-csv">⬇ CSV</button><button type="button" class="b b-orange b-sm" id="ib-check">🔄 Check now</button></div>`) + `
       <div id="ib-run"></div>
-      <div class="card ib-note"><b>How this works.</b> Every 30 minutes the site checks the chosen sections and lists each new story here — headline, link and time only. Nothing is published automatically. Press <b>Write from this</b> to start an article (the link is filled into “Import from a link”), then check it, put it in your own words and keep the source link. Only publish what you have the right to publish.</div>
+      <div class="card ib-note"><b>How this works.</b> Every 30 minutes the site checks the chosen sections and lists each new story here — headline, link and time only. Nothing is published automatically. Stories marked <b>✅ Ready</b> have already been imported for you (title, summary, cover, text, pictures): press <b>Review &amp; publish</b>, read it, rewrite it in your own words, check the pictures and publish. The source link is kept. Stories that match an article you already have are flagged, and exact repeats are moved to <b>Duplicates</b> by themselves. Only publish what you have the right to publish.</div>
       <div class="ib-ctl"><div class="seg" id="ib-st"></div><div class="ib-chips" id="ib-sec"></div></div>
-      <div class="ib-ctl"><input class="inp" id="ib-q" type="search" placeholder="Search headlines…" aria-label="Search headlines" value="${esc(inb.q)}" autocomplete="off"></div>
+      <div class="ib-ctl"><input class="inp" id="ib-q" type="search" placeholder="Search headlines…" aria-label="Search headlines" value="${esc(inb.q)}" autocomplete="off"><label class="ib-sw"><input type="checkbox" id="ib-rd" ${inb.ready ? "checked" : ""}> Ready drafts only</label></div>
       <div id="ib-bulk"></div><div id="ib-list"></div><div id="ib-more"></div>
       ${isOwner ? `<div class="card" id="ib-src"></div>` : ""}`;
 
@@ -372,34 +372,39 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         <div class="ib-srcs">${src.map((r) => `<label class="ib-sw"><input type="checkbox" data-src="${esc(r.id)}" ${r.active ? "checked" : ""}> <b>${esc(r.label_en || r.section)}</b> <span class="muted">${esc(r.site)}/${esc(r.section)}</span></label>`).join("")}</div>`;
     };
     const drawCtl = () => {
-      $("#ib-st", view).innerHTML = [["new", "New"], ["used", "Used"], ["skipped", "Skipped"]].map(([k, l]) => `<button type="button" data-st="${k}" class="${inb.status === k ? "on" : ""}">${l} <span class="ib-n">${fmtN(counts[k] || 0)}</span></button>`).join("");
+      $("#ib-st", view).innerHTML = [["new", "New"], ["duplicate", "Duplicates"], ["used", "Used"], ["skipped", "Skipped"]].map(([k, l]) => `<button type="button" data-st="${k}" class="${inb.status === k ? "on" : ""}">${l} <span class="ib-n">${fmtN(counts[k] || 0)}</span></button>`).join("");
       $("#ib-sec", view).innerHTML = [["all", "All sections"], ...src.map((r) => [r.section, r.label_en || r.section])].map(([k, l]) => `<button type="button" data-sec="${esc(k)}" class="ib-chip${inb.section === k ? " on" : ""}">${esc(l)}</button>`).join("");
     };
     const drawBulk = () => {
       const n = sel.size; const box = $("#ib-bulk", view);
       box.innerHTML = n ? `<div class="ib-bulk"><b>${n} selected</b>${inb.status !== "skipped" ? `<button type="button" class="b b-line b-sm" data-ib="bulk-skipped">Skip</button>` : ""}${inb.status !== "used" ? `<button type="button" class="b b-line b-sm" data-ib="bulk-used">Mark used</button>` : ""}${inb.status !== "new" ? `<button type="button" class="b b-line b-sm" data-ib="bulk-new">Move back to New</button>` : ""}<button type="button" class="b b-line b-sm" data-ib="clear">Clear</button></div>` : "";
     };
-    const row = (r) => `<div class="ib-row" data-id="${esc(r.id)}">
+    const dupLine = (r) => !r.dup_kind || !r.dup_post_id ? "" : r.dup_kind === "same_link"
+      ? `<div class="ib-dup same">Already on your site: <a href="#/edit/${esc(r.dup_post_id)}">${esc(r.dup_title || "open article")}</a></div>`
+      : `<div class="ib-dup">⚠ Similar to your article: <a href="#/edit/${esc(r.dup_post_id)}">${esc(r.dup_title || "open article")}</a> <span class="muted">(${Math.round(Number(r.dup_score || 0) * 100)}% match)</span></div>`;
+    const prepPill = (r) => r.status === "duplicate" ? `<span class="pill pr-cancelled">Duplicate</span>` : r.draft_ready ? `<span class="pill pr-verified">✅ Ready</span>`
+      : r.prep_note && /^Could not/.test(r.prep_note) ? `<span class="pill pr-rejected" title="${esc(r.prep_note)}">Could not prepare</span>` : r.status === "new" ? `<span class="pill pr-pending">Preparing…</span>` : "";
+    const row = (r) => `<div class="ib-row${r.status === "duplicate" ? " dupe" : ""}" data-id="${esc(r.id)}">
       <label class="ib-ck"><input type="checkbox" data-sel="${esc(r.id)}" ${sel.has(r.id) ? "checked" : ""} aria-label="Select this story"></label>
       ${r.image_url ? `<img class="ib-img" src="${esc(r.image_url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : `<div class="ib-img"></div>`}
       <div class="ib-main"><a class="ib-t" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title || "(headline still loading — open the link)")}</a>
-        <div class="ib-meta"><span class="pill pr-confirmed">${esc(secName(r.section))}</span>${r.subsection ? `<span class="muted">${esc(r.subsection)}</span>` : ""}${r.published_at ? `<span class="muted">${esc(fmtDT(r.published_at))}</span>` : ""}${r.handled_by ? `<span class="muted">· ${esc(r.status)} by ${esc(r.handled_by)}</span>` : ""}</div></div>
-      <div class="ib-act">${r.status !== "used" ? `<button type="button" class="b b-orange b-sm" data-ib="write">✍ Write from this</button>` : ""}${r.status === "new" ? `<button type="button" class="b b-line b-sm" data-ib="skip">Skip</button>` : `<button type="button" class="b b-line b-sm" data-ib="back">Move back to New</button>`}</div></div>`;
+        <div class="ib-meta">${prepPill(r)}<span class="pill pr-confirmed">${esc(secName(r.section))}</span>${r.subsection ? `<span class="muted">${esc(r.subsection)}</span>` : ""}${r.published_at ? `<span class="muted">${esc(fmtDT(r.published_at))}</span>` : ""}${r.handled_by ? `<span class="muted">· ${esc(r.status)} by ${esc(r.handled_by)}</span>` : ""}</div>${dupLine(r)}</div>
+      <div class="ib-act">${r.status === "new" || r.status === "skipped" ? `<button type="button" class="b b-orange b-sm" data-ib="write">✍ Review &amp; publish</button>` : ""}${r.status === "new" ? `<button type="button" class="b b-line b-sm" data-ib="skip">Skip</button>` : r.status === "duplicate" ? `<button type="button" class="b b-line b-sm" data-ib="back">Not a duplicate — move to New</button>` : `<button type="button" class="b b-line b-sm" data-ib="back">Move back to New</button>`}</div></div>`;
     const drawList = () => {
       $("#ib-list", view).innerHTML = rows.length ? `<label class="ib-all"><input type="checkbox" id="ib-all" ${rows.every((r) => sel.has(r.id)) ? "checked" : ""}> Select all shown</label>` + rows.map(row).join("")
-        : `<div class="card"><p class="muted" style="margin:0">${inb.q ? "No story matches this search." : inb.status === "new" ? "Nothing new to review. 🎉 New stories appear here automatically." : "Nothing here."}</p></div>`;
+        : `<div class="card"><p class="muted" style="margin:0">${inb.q ? "No story matches this search." : inb.ready ? "No ready draft in this list yet — they are prepared one by one, about one a minute." : inb.status === "new" ? "Nothing new to review. 🎉 New stories appear here automatically." : "Nothing here."}</p></div>`;
       $("#ib-more", view).innerHTML = total > rows.length ? `<div style="text-align:center;margin:12px 0"><button type="button" class="b b-line" data-ib="more">Show more (${fmtN(total - rows.length)} left)</button></div>` : "";
       drawBulk();
     };
     async function load() {
-      const filt = (r) => { r = inb.section !== "all" ? r.eq("section", inb.section) : r; const t = inb.q.trim().replace(/[%_,()\\]/g, " ").trim(); return t ? r.ilike("title", "%" + t + "%") : r; };
+      const filt = (r) => { r = inb.section !== "all" ? r.eq("section", inb.section) : r; r = inb.ready ? r.eq("draft_ready", true) : r; const t = inb.q.trim().replace(/[%_,()\\]/g, " ").trim(); return t ? r.ilike("title", "%" + t + "%") : r; };
       const cnt = (st) => filt(sb.from("news_inbox").select("id", { count: "exact", head: true }).eq("status", st));
       try {
-        const [m, a, b, c] = await Promise.all([
-          filt(sb.from("news_inbox").select("id,section,subsection,url,title,image_url,published_at,status,handled_by", { count: "exact" }).eq("status", inb.status)).order("published_at", { ascending: false, nullsFirst: false }).range(0, inb.n - 1),
-          cnt("new"), cnt("used"), cnt("skipped")]);
+        const [m, a, b, c, d] = await Promise.all([
+          filt(sb.from("news_inbox").select("id,section,subsection,url,title,image_url,published_at,status,handled_by,draft_ready,prep_note,dup_kind,dup_title,dup_post_id,dup_score", { count: "exact" }).eq("status", inb.status)).order("published_at", { ascending: false, nullsFirst: false }).range(0, inb.n - 1),
+          cnt("new"), cnt("used"), cnt("skipped"), cnt("duplicate")]);
         if (m.error) throw new Error(errMsg(m.error));
-        rows = m.data || []; total = m.count || rows.length; counts = { new: a.count || 0, used: b.count || 0, skipped: c.count || 0 };
+        rows = m.data || []; total = m.count || rows.length; counts = { new: a.count || 0, used: b.count || 0, skipped: c.count || 0, duplicate: d.count || 0 };
       } catch (e) { toast(errMsg(e), "err"); }
       if (!view.isConnected) return;
       [...sel].forEach((id) => { if (!rows.some((r) => r.id === id)) sel.delete(id); });
@@ -435,8 +440,16 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       if (a === "skip") return setStatus([id], "skipped");
       if (a === "back") return setStatus([id], "new");
       if (a === "write") { const r = rows.find((x) => x.id === id); if (!r) return; return busy(b, async () => {
-        try { sessionStorage.setItem("vosb-imp-url", r.url); } catch (x) { /* storage blocked: copy the link instead */ copyText(r.url); toast("Link copied — paste it into “Import from a link”", "ok"); }
+        let ready = !!r.draft_ready;
+        if (!ready) {   /* not prepared yet (or the background run failed): prepare this one right now */
+          b.textContent = "Preparing…";
+          try { const { data, error } = await sb.functions.invoke("news-prepare", { body: { id } }); let o = data; if (error && !o) { try { o = await error.context.json(); } catch (x) { o = null; } } ready = !!(o && o.ready); } catch (x) { ready = false; }
+          b.textContent = "✍ Review & publish";
+        }
+        try { sessionStorage.removeItem("vosb-imp-url"); sessionStorage.removeItem("vosb-imp-draft"); sessionStorage.setItem(ready ? "vosb-imp-draft" : "vosb-imp-url", ready ? id : r.url); }
+        catch (x) { /* storage blocked: copy the link instead */ copyText(r.url); toast("Link copied — paste it into “Import from a link”", "ok"); }
         if (r.status === "new") await sb.rpc("news_inbox_set", { p_ids: [id], p_status: "used" });
+        if (!ready) toast("The ready draft could not be made, so the link is filled in — press “Import article”.", "ok");
         location.hash = "#/edit/new";
       }); }
       if (a.indexOf("bulk-") === 0) { const st = a.slice(5), ids = [...sel]; if (!ids.length) return;
@@ -446,6 +459,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     view.addEventListener("change", (e) => {
       const c = e.target.closest("[data-sel]"); if (c) { c.checked ? sel.add(c.dataset.sel) : sel.delete(c.dataset.sel); const all = $("#ib-all", view); if (all) all.checked = rows.length > 0 && rows.every((r) => sel.has(r.id)); return drawBulk(); }
       if (e.target.id === "ib-all") { rows.forEach((r) => (e.target.checked ? sel.add(r.id) : sel.delete(r.id))); $$("[data-sel]", view).forEach((x) => { x.checked = e.target.checked; }); return drawBulk(); }
+      if (e.target.id === "ib-rd") { inb.ready = e.target.checked; inb.n = 50; sel.clear(); return load(); }
       const sw = e.target.closest("[data-src]"); if (sw) { const was = !sw.checked; busy(sw, async () => { try { must(await sb.rpc("news_source_set", { p_id: sw.dataset.src, p_active: sw.checked })); const r = src.find((x) => x.id === sw.dataset.src); if (r) r.active = sw.checked; toast(sw.checked ? "Section switched on" : "Section switched off", "ok"); } catch (er) { sw.checked = was; throw er; } }); }
     });
     let qt; view.addEventListener("input", (e) => { if (e.target.id !== "ib-q") return; clearTimeout(qt); qt = setTimeout(() => { inb.q = e.target.value; inb.n = 50; load(); }, 350); });
