@@ -9,7 +9,7 @@ const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE
 const ADMIN_EMAIL = "rakib@voiceofstartup.bd", ADMIN_ID = "c9c7d62e-08ee-4b0b-a3d8-572b7ac66d38";
 const ORIGINS = ["https://www.voiceofstartup.bd", "https://voiceofstartup.bd"];
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
-const MAX_HTML = 3_000_000, MAX_IMG = 9_000_000, MAX_IMAGES = 14;
+const MAX_HTML = 14_000_000, MAX_IMG = 9_000_000, MAX_IMAGES = 14;   // news sites (e.g. Prothom Alo) ship 3 MB+ of page data around the article, so the page limit is generous
 
 const cors = (req: Request) => ({
   "Access-Control-Allow-Origin": ORIGINS.includes(req.headers.get("origin") || "") ? req.headers.get("origin")! : ORIGINS[0],
@@ -47,16 +47,27 @@ async function safeFetch(start: string, init: RequestInit, ms: number): Promise<
   }
   throw new Error("too-many-redirects");
 }
-async function readCapped(res: Response, max: number): Promise<Uint8Array> {
-  const len = Number(res.headers.get("content-length") || 0); if (len && len > max) throw new Error("too-big");
+/* soft = a page bigger than the cap is not refused: we read the first `max` bytes (the article is almost always near the top) */
+async function readCapped(res: Response, max: number, soft = false): Promise<Uint8Array> {
+  const len = Number(res.headers.get("content-length") || 0); if (len && len > max && !soft) throw new Error("too-big");
   const reader = res.body!.getReader(); const parts: Uint8Array[] = []; let n = 0;
-  for (;;) { const { done, value } = await reader.read(); if (done) break; n += value.length; if (n > max) { try { await reader.cancel(); } catch { /* */ } throw new Error("too-big"); } parts.push(value); }
+  for (;;) {
+    const { done, value } = await reader.read(); if (done) break;
+    if (n + value.length > max) { try { await reader.cancel(); } catch { /* */ } if (!soft) throw new Error("too-big"); const keep = max - n; if (keep > 0) { parts.push(value.slice(0, keep)); n += keep; } break; }
+    n += value.length; parts.push(value);
+  }
   const out = new Uint8Array(n); let o = 0; for (const p of parts) { out.set(p, o); o += p.length; } return out;
 }
 function decode(bytes: Uint8Array, contentType: string): string {
   let cs = (contentType.match(/charset=([^;\s]+)/i) || [])[1];
   if (!cs) cs = (new TextDecoder("latin1").decode(bytes.slice(0, 3000)).match(/<meta[^>]+charset=["']?([\w-]+)/i) || [])[1];
   try { return new TextDecoder((cs || "utf-8").toLowerCase()).decode(bytes); } catch { return new TextDecoder("utf-8").decode(bytes); }
+}
+/* a huge page is mostly inline scripts/styles (ads, trackers): drop the code before parsing so the article text is found fast.
+   JSON data blocks are KEPT (type="application/json", JSON-LD, #static-page) — Quintype sites such as Prothom Alo keep the whole story in one. */
+function slim(html: string): string {
+  if (html.length < 2_000_000) return html;
+  return html.replace(/<script\b(?![^>]*(?:application\/(?:ld\+)?json|id=["']?static-page))[^>]*>[\s\S]*?<\/script>/gi, "").replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "").replace(/<!--[\s\S]*?-->/g, "");
 }
 
 /* ---------- one picture, relayed to the admin's browser (which compresses it and stores it in our own bucket) ---------- */
@@ -96,7 +107,7 @@ Deno.serve(async (req) => {
     if (!res.ok) return json(req, { ok: false, error: `The website answered with an error (${res.status}). Check the link and try again.` });
     const ct = res.headers.get("content-type") || "";
     if (ct && !/html|xml/i.test(ct)) return json(req, { ok: false, error: "That link is not a web page (it is a file or video). Paste the link of an article page." });
-    const html = decode(await readCapped(res, MAX_HTML), ct);
+    const html = slim(decode(await readCapped(res, MAX_HTML, true), ct));
     let ex; try { ex = extract(html, res.url || page.href); } catch (e) {
       if ((e as Error).message === "no-article") return json(req, { ok: false, error: "Could not find the article text on this page. It may load its text with JavaScript or be behind a sign-in. Open it, copy the text and paste it into the editor." });
       throw e;
