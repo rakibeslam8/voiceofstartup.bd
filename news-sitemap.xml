@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/recruitment-in-trust-bank-apply-even-at-the-age-of-45-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T19:20:00.000Z</news:publication_date>
+      <news:title>ট্রাস্ট ব্যাংকে নিয়োগ, ৪৫ বছর বয়সেও আবেদন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/recruitment-in-trust-bank-apply-even-at-the-age-of-45-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T19:20:00.000Z</news:publication_date>
+      <news:title>Recruitment in Trust Bank, apply even at the age of 45 years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/icab-awards-35-companies-best-of-the-best-bsrm-steels</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T19:14:00.000Z</news:publication_date>
+      <news:title>আইসিএবির পুরস্কার পেল ৩৫ প্রতিষ্ঠান, সেরাদের সেরা বিএসআরএম স্টিলস</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/icab-awards-35-companies-best-of-the-best-bsrm-steels</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T19:14:00.000Z</news:publication_date>
+      <news:title>ICAB awards 35 companies, best of the best BSRM steels</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/job-opportunities-in-bangladesh-army-as-soldier-general-and-technical</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T19:11:00.000Z</news:publication_date>
+      <news:title>বাংলাদেশ সেনাবাহিনীতে সৈনিক পদে চাকরি, সাধারণ ও টেকনিক্যাল ট্রেডে সুযোগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/job-opportunities-in-bangladesh-army-as-soldier-general-and-technical</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T19:11:00.000Z</news:publication_date>
+      <news:title>Job opportunities in Bangladesh army as soldier, general and technical trade</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/new-tariff-on-60-countries-is-10-percent-on-united-states-bangladesh</loc>
     <news:news>
       <news:publication>
