@@ -477,7 +477,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         const { data, error } = await sb.functions.invoke("news-collect", { body: {} });
         let r = data; if (error && !r) { try { r = await error.context.json(); } catch (x) { r = { ok: false, error: errMsg(error) }; } }
         b.textContent = "🔄 Check now";
-        if (!r || !r.ok) throw new Error((r && r.error) || "The check did not answer. Try again in a minute.");
+        if (!r || !r.ok) throw new Error(r && r.error === "Not allowed" ? "Your sign-in has expired. Sign out, sign in again, then press Check now." : (r && r.error) || "The check did not answer. Try again in a minute.");
         toast(r.skipped ? "Already checked a moment ago" : `Checked — ${r.added || 0} new ${r.added === 1 ? "story" : "stories"}`, "ok");
         const rr = await sb.from("news_run").select("*").eq("id", 1).maybeSingle(); if (rr.data) run = rr.data; drawRun(); await load();
       }).finally(() => { b.textContent = "🔄 Check now"; }); }

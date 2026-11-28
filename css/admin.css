@@ -1024,3 +1024,12 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
   .bottom-nav .nbadge { top: 2px; right: calc(50% - 25px); min-width: 16px; height: 16px; font-size: .62rem; line-height: 16px; padding: 0 3px; }
   .bottom-nav .bn-dot { top: 6px; right: calc(50% - 17px); min-width: 9px; width: 9px; height: 9px; padding: 0; }
 }
+
+/* Round 8 — News inbox tabs on a phone: never clip a tab when the counts get long (e.g. "Duplicates 128") */
+#ib-st { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+#ib-st::-webkit-scrollbar { display: none; }
+#ib-st button { flex: 1 0 auto; white-space: nowrap; }
+@media (max-width: 520px) {
+  #ib-st button { padding: 9px 7px; font-size: .86rem; }
+  #ib-st .ib-n { margin-left: 3px; }
+}

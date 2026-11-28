@@ -70,6 +70,33 @@
     auth: { storageKey: "vosb-admin-auth", persistSession: true, autoRefreshToken: true, detectSessionInUrl: false },
   });
 
+  /* Calls to the edge functions (Check now, import, prepare…) must carry a LIVE sign-in token.
+     A phone browser pauses the page in the background, so the token can be expired when the button is pressed
+     and the function answers 403 "Not allowed". Refresh a token that is about to expire first, and if the
+     function still says 401/403, refresh once and try again. */
+  (function () {
+    try {
+      const d = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(sb), "functions");
+      if (!d || typeof d.get !== "function") return;
+      const base = () => d.get.call(sb);
+      const fresh = async (force) => {
+        try {
+          const { data } = await sb.auth.getSession(); const s = data && data.session; if (!s) return false;
+          if (force || (s.expires_at || 0) * 1000 - Date.now() < 120000) { const r = await sb.auth.refreshSession(); return !r.error && !!(r.data && r.data.session); }
+          return true;
+        } catch (e) { return false; }
+      };
+      const invoke = async (name, opts) => {
+        await fresh(false);
+        let r = await base().invoke(name, opts);
+        const st = r && r.error && r.error.context && r.error.context.status;
+        if ((st === 401 || st === 403) && await fresh(true)) r = await base().invoke(name, opts);
+        return r;
+      };
+      Object.defineProperty(sb, "functions", { configurable: true, get: () => ({ invoke }) });
+    } catch (e) { /* keep the plain client */ }
+  })();
+
   const cats = C.categories;
   const catOf = (id) => cats.find((c) => c.id === id) || cats[0];
   const SOURCES = ["VOSB", ...C.sources.map((s) => s.short), "Other"];
