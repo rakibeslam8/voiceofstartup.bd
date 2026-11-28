@@ -337,7 +337,13 @@ function injectHeadlines(posts) {
 /* ---- main ---- */
 (async () => {
   const posts = await fetchPosts();
-  const companies = await fetchCompanies();
+  let companies = await fetchCompanies();
+  // Safety net: if the database answers but looks (almost) empty — a new/blank/restoring project — never wipe the pages that already exist.
+  const countHtml = (d) => { const x = path.join(ROOT, d); return fs.existsSync(x) ? fs.readdirSync(x).filter((f) => f.endsWith(".html")).length : 0; };
+  const have = countHtml("read");
+  if (process.env.FORCE_BUILD !== "1" && have >= 5 && posts.length < have * 0.5) { console.error(`REFUSING TO BUILD: the database returned ${posts.length} article(s) but ${have} pages exist. Looks like missing data, not a real deletion. Re-run with FORCE_BUILD=1 if this is intended.`); process.exit(1); }
+  const haveCo = countHtml("company");
+  if (companies && process.env.FORCE_BUILD !== "1" && haveCo >= 5 && companies.length < haveCo * 0.5) { console.warn(`Companies: ${companies.length} returned vs ${haveCo} pages — keeping the existing company pages.`); companies = null; }
   let changed = 0;
   const keep = new Set();
   for (const r of posts) {
