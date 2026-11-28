@@ -70,8 +70,16 @@ Deno.serve(async (req) => {
     await pull("auth_identities", (off) => db.rpc("_backup_auth_identities", { off, lim: PAGE }));
     await pull("storage_files", (off) => db.rpc("_backup_storage", { off, lim: PAGE }));
 
+    // database structure (tables, functions, security rules, triggers, scheduled jobs, buckets) as one SQL script
+    const sch = await db.rpc("_backup_schema");
+    if (sch.error) errors["_schema"] = sch.error.message;
+    // secrets: the database vault (push keys, cron secrets …) and this project's edge-function secrets (e-mail keys …). Only ever stored inside the ENCRYPTED backup.
+    const vlt = await db.rpc("_backup_vault");
+    if (vlt.error) errors["_vault"] = vlt.error.message;
+    const edgeSecrets = Object.fromEntries(Object.entries(Deno.env.toObject()).filter(([k]) => !/^(SUPABASE_|SB_|DENO_|EDGE_|LANG$|PATH$|HOME$|HOSTNAME$|PWD$|TZ$|NODE_)/.test(k)));
+
     const created = new Date().toISOString();
-    const payload = { format: "vosb-backup", version: 1, created, counts, errors, data: out };
+    const payload = { format: "vosb-backup", version: 2, created, counts, errors, project: { url: URL_ }, schema_sql: sch.data || "", secrets: { vault: vlt.data || [], edge_function_secrets: edgeSecrets }, data: out };
     const raw = await gzip(new TextEncoder().encode(JSON.stringify(payload)));
 
     const aes = await crypto.subtle.generateKey({ name: "AES-GCM", length: 256 }, true, ["encrypt"]);

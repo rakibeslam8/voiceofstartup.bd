@@ -54,3 +54,8 @@ grant execute on function public.admin_backup_set_key(jsonb, text), public.admin
 -- Third migration "backup_add_analytics_tables": _backup_table whitelist now also covers the visitor / page-view / dashboard data and notification data:
 -- site_visits, site_visitors, post_views, stats_daily_dim, company_view_days, company_view_stats, app_events, notifications, notif_state, push_subscriptions, push_outbox, admin_meta, admin_field_defs
 -- (deliberately NOT backed up: rate_limits [temporary], posts_excerpt_backup and posts_title_en_backup_20261119 [old manual copies]).
+
+-- Fourth migration "backup_schema_and_vault": _backup_schema() returns the whole database STRUCTURE as one SQL script (extensions, types, tables, functions,
+-- constraints, indexes, RLS + policies [public + storage], triggers, views, grants, sequences, realtime, cron jobs, storage buckets);
+-- _backup_vault() returns the vault secrets (name, description, secret). Both: service role only (revoked from public, anon, authenticated).
+-- Full bodies: see the applied migration. Tested 29 Nov: 60 tables + 489 constraint/index/policy statements ran with 0 errors in a scratch schema.
