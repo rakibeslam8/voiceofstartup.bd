@@ -99,8 +99,16 @@ async function publishOne(db: any, row: any, dry = false) {
   const T = (l: string, a: string, b: string) => (l === L ? a : b);
   const altL = coverAlt.slice(0, 300);
   const nowIso = new Date().toISOString();
+  // every 5th automatically published article becomes the homepage top story (only if it has a cover picture; otherwise the next one with a cover takes the slot)
+  let feat = false, featN = 0;
+  if (!dry && cover) {
+    const { count: kPub } = await db.from("news_inbox").select("id", { count: "exact", head: true }).not("auto_post_id", "is", null);
+    const { data: rn } = await db.from("news_run").select("auto_feat_n").eq("id", 1).maybeSingle();
+    featN = Number(rn?.auto_feat_n) || 0;
+    feat = featN < Math.floor(((kPub || 0) + 1) / 5);
+  }
   const post = {
-    slug, category: TOPICS.includes(d.category) ? d.category : "business", status: dry ? "draft" : "published", publish_at: nowIso, featured: false,
+    slug, category: TOPICS.includes(d.category) ? d.category : "business", status: dry ? "draft" : "published", publish_at: nowIso, featured: feat,
     title_bn: T("bn", titleL, titleO), title_en: T("en", titleL, titleO),
     excerpt_bn: T("bn", excerptL.slice(0, 300), excerptO), excerpt_en: T("en", excerptL.slice(0, 300), excerptO),
     body_bn: T("bn", md, bodyO), body_en: T("en", md, bodyO),
@@ -114,7 +122,8 @@ async function publishOne(db: any, row: any, dry = false) {
   if (dry) return { dry: true, saved_as_draft: true, post_id: ins.data.id, slug: ins.data.slug, translated, pictures: `${got.size}/${pics.length}`, cover: !!cover, note, why: [...why] };
   const pnote = [note, pics.length && got.size < pics.length ? `${pics.length - got.size} of ${pics.length} pictures could not be copied (${[...why][0] || "unknown reason"}).` : ""].filter(Boolean).join(" ");
   await db.from("news_inbox").update({ status: "used", handled_by: "auto-publish", handled_at: nowIso, auto_post_id: ins.data.id, auto_at: nowIso, auto_note: pnote || null }).eq("id", row.id);
-  return { published: true, slug: ins.data.slug, translated, pictures: `${got.size}/${pics.length}` };
+  if (feat) await db.from("news_run").update({ auto_feat_n: featN + 1 }).eq("id", 1);
+  return { published: true, top_story: feat, slug: ins.data.slug, translated, pictures: `${got.size}/${pics.length}` };
 }
 
 Deno.serve(async (req) => {
@@ -156,7 +165,7 @@ Deno.serve(async (req) => {
 
   try {
     const r = await publishOne(db, row);
-    await db.from("news_run").update({ auto_last_at: new Date().toISOString(), auto_last_note: r.published ? `Published: ${row.title || r.slug}`.slice(0, 200) : "Skipped a duplicate" }).eq("id", 1);
+    await db.from("news_run").update({ auto_last_at: new Date().toISOString(), auto_last_note: r.published ? `Published${r.top_story ? " (★ top story)" : ""}: ${row.title || r.slug}`.slice(0, 200) : "Skipped a duplicate" }).eq("id", 1);
     return json(req, { ok: true, ...r });
   } catch (e) {
     const m = String((e as Error).message || e).slice(0, 200);
