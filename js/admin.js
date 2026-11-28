@@ -268,8 +268,8 @@
   const NAV_EDITOR = [{ r: "posts", t: "Articles", s: "Posts" }, { r: "edit/new", t: "New article", s: "New" }, { r: "inbox", t: "News inbox", s: "Inbox", badge: true }];
   const navList = () => (ROLE === "editor" ? NAV_EDITOR : NAV_OWNER);
   const homeRoute = () => (ROLE === "editor" ? "#/posts" : "#/today");
-  /* phone / tablet bottom bar: 4 main tabs + "More" (a sheet with every other page). An editor has only 3 pages, so no "More". */
-  const BN_MAIN = ["today", "posts", "edit/new", "inbox"];
+  /* phone / tablet bottom bar: 7 main tabs + "More" (a sheet with every other page). An editor has only 3 pages, so no "More". */
+  const BN_MAIN = ["today", "dashboard", "posts", "edit/new", "inbox", "ads", "companies"];
   const bottomNav = () => {
     const L = navList(), badge = (n) => (n.badge ? `<i class="nbadge" data-badge="${n.r}" hidden></i>` : "");
     const main = ROLE === "editor" ? L : L.filter((n) => BN_MAIN.includes(n.r)).sort((a, b) => BN_MAIN.indexOf(a.r) - BN_MAIN.indexOf(b.r));
