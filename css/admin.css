@@ -800,3 +800,17 @@ html[data-theme="dark"] .pill.pr-cancelled, html[data-theme="dark"] .pill.pr-non
 .al-new { background: #fff3e6; }
 .al-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #ff7522; align-self: center; margin-right: 6px; }
 @media (prefers-reduced-motion: reduce) { .bell-btn.has .ic { animation: none; } }
+
+/* Customers (Ads & PR) — one expandable card per customer with every service they bought */
+.cu-row { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); min-width: 0; overflow: hidden; }
+.cu-row > summary { list-style: none; cursor: pointer; padding: 12px 14px; display: block; }
+.cu-row > summary::-webkit-details-marker { display: none; }
+.cu-row > summary::after { content: "▾ details"; float: right; font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.cu-row[open] > summary::after { content: "▴ hide"; }
+.cu-row .ti h3 { font-size: 1rem; font-family: var(--font-body); font-weight: 700; }
+.cu-row .meta { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: .8rem; color: var(--muted); margin-top: 4px; align-items: center; }
+.cu-row[open] > summary { border-bottom: 1px solid var(--line); }
+.cu-t { margin: 0; }
+.cu-t td, .cu-t th { vertical-align: top; }
+.cu-row:focus-within { outline: 2px solid rgba(255, 117, 34, .35); }
+@media (max-width: 640px) { .cu-row > summary::after { float: none; display: block; margin-top: 6px; } }

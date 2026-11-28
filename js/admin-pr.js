@@ -86,12 +86,13 @@ window.VOSB_ADMIN_PR = function (X) {
     const a = await attention(force), n = a ? a.total : 0;
     $$("[data-badge='ads']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); });
   }
-  const TABS = [["ads", "Ads", "#/ads"], ["orders", "PR orders", "#/pr"], ["revenue", "Revenue & charges", "#/pr/revenue"], ["schedule", "Schedule", "#/pr/schedule"], ["services", "Services", "#/pr/services"], ["coupons", "Coupons", "#/pr/coupons"], ["campaigns", "Free campaigns", "#/pr/campaigns"], ["settings", "Page & stats", "#/pr/settings"]];
+  const TABS = [["ads", "Ads", "#/ads"], ["orders", "PR orders", "#/pr"], ["customers", "Customers", "#/pr/customers"], ["revenue", "Revenue & charges", "#/pr/revenue"], ["schedule", "Schedule", "#/pr/schedule"], ["services", "Services", "#/pr/services"], ["coupons", "Coupons", "#/pr/coupons"], ["campaigns", "Free campaigns", "#/pr/campaigns"], ["settings", "Page & stats", "#/pr/settings"]];
   const tabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Ads and PR">${TABS.map(([k, t, h]) => `<a href="${h}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${k === "orders" && attn && attn.total ? `<i>${attn.total > 99 ? "99+" : attn.total}</i>` : ""}</a>`).join("")}</div>`;
 
   const handles = (h) => h === "pr" || h.indexOf("pr/") === 0 || h === "company-coupons";
   function render(h, view) {
     if (h === "pr") return viewOrders(view);
+    if (h === "pr/customers") return viewCustomers(view);
     if (h === "pr/revenue") return viewRevenue(view);
     if (h === "pr/schedule") return viewSchedule(view);
     if (h === "pr/services") return viewServices(view);
@@ -541,6 +542,87 @@ window.VOSB_ADMIN_PR = function (X) {
   /* ---------------- REVENUE & CHARGES: every source counts; ads / admin charges are subtracted to show the net ---------------- */
   const CH_KINDS = [["ads", "Ads / boost spend"], ["admin", "Admin charge"], ["other", "Other"]];
   const CH_L = Object.fromEntries(CH_KINDS);
+  /* ---------------- CUSTOMERS: everyone who bought a service (PR order or company listing), what they bought and what they paid ---------------- */
+  async function viewCustomers(view) {
+    bind(view);
+    view.innerHTML = head("Customers") + tabs("customers") + loadingCard();
+    let ords, lps, bks, cos, profs = [];
+    try {
+      [ords, lps, bks, cos] = await Promise.all([
+        fetchAll(() => sb.from("pr_orders").select("*").is("deleted_at", null).order("created_at", { ascending: false }).order("id")),
+        fetchAll(() => sb.from("listing_payments").select("id,invoice_no,company_id,user_id,user_email,method,amount,sender_msisdn,trx_id,status,created_at,verified_at").order("created_at", { ascending: false }).order("id")),
+        fetchAll(() => sb.from("pr_bookings").select("order_id,day").order("day").order("id")),
+        fetchAll(() => sb.from("companies").select("id,name").order("id"))]);
+      ords = must(ords) || []; lps = must(lps) || []; bks = must(bks) || []; cos = must(cos) || [];
+      const ids = [...new Set(ords.map((o) => o.user_id).concat(lps.map((x) => x.user_id)).filter(Boolean))];
+      if (ids.length) { try { profs = must(await sb.from("profiles").select("id,full_name,phone").in("id", ids)) || []; } catch (e) { profs = []; } }
+    } catch (e) { view.innerHTML = head("Customers") + tabs("customers") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    const prof = {}; profs.forEach((x) => (prof[x.id] = x));
+    const coName = {}; cos.forEach((c) => (coName[c.id] = c.name));
+    const days = {}; bks.forEach((b) => (days[b.order_id] = days[b.order_id] || []).push(b.day));
+    const C = new Map();
+    const get = (uid, email) => { const k = uid || ("e:" + (email || "?").toLowerCase()); if (!C.has(k)) C.set(k, { key: k, uid, email: email || "", name: "", phone: "", brands: new Set(), lines: [], paid: 0, due: 0, first: null, last: null }); const c = C.get(k); if (email && !c.email) c.email = email; return c; };
+    ords.forEach((o) => {
+      const c = get(o.user_id, o.user_email), br = o.brief || {}, dead = ["cancelled", "rejected"].includes(o.status);
+      if (!c.name && br.name) c.name = br.name; if (!c.phone && br.phone) c.phone = br.phone; if (br.brand) c.brands.add(br.brand);
+      const amt = o.kind === "free" ? 0 : Number(o.amount || 0);
+      c.lines.push({ t: "pr", at: o.created_at, ref: o.order_no, title: o.service_name_en + (o.qty > 1 ? " × " + o.qty : ""), brand: br.brand || "", unit: o.unit_price, discount: Number(o.discount || 0), coupon: o.coupon_code, amount: o.kind === "quote" && o.amount == null ? null : amt, kind: o.kind, pay: o.pay_status, status: o.status, trx: o.trx_id, method: o.pay_method, dates: days[o.id] || [], dead });
+      if (!dead) { if (o.pay_status === "verified" && o.kind !== "free") c.paid += amt; else if (o.kind === "paid" && amt > 0) c.due += amt; }
+    });
+    lps.forEach((x) => {
+      const c = get(x.user_id, x.user_email); if (!c.phone && x.sender_msisdn) c.phone = x.sender_msisdn;
+      const nm = coName[x.company_id] || ""; if (nm) c.brands.add(nm);
+      const dead = x.status === "rejected";
+      c.lines.push({ t: "listing", at: x.created_at, ref: x.invoice_no, title: "Company listing" + (nm ? " — " + nm : ""), brand: nm, amount: Number(x.amount || 0), pay: x.status, status: x.status, trx: x.trx_id, method: x.method, dates: [], dead });
+      if (!dead) { if (x.status === "verified") c.paid += Number(x.amount || 0); else c.due += Number(x.amount || 0); }
+    });
+    C.forEach((c) => { const p = c.uid && prof[c.uid]; if (p) { if (!c.name && p.full_name) c.name = p.full_name; if (!c.phone && p.phone) c.phone = p.phone; } c.live = c.lines.filter((l) => !l.dead); c.lines.sort((a, b) => (b.at || "").localeCompare(a.at || "")); c.first = c.lines.length ? c.lines[c.lines.length - 1].at : null; c.last = c.lines.length ? c.lines[0].at : null; });
+    const all = [...C.values()].filter((c) => c.lines.length);
+    const payers = all.filter((c) => c.paid > 0), totalPaid = all.reduce((n, c) => n + c.paid, 0), repeat = all.filter((c) => c.live.length >= 2).length;
+    const st = { q: "", o: "paid", f: "all" };
+    const top = payers.slice().sort((a, b) => b.paid - a.paid).slice(0, Math.max(1, Math.ceil(payers.length / 5))).map((c) => c.key);   // top 20% of paying customers = "valuable"
+    view.innerHTML = head("Customers", `<span class="exp-row"><button type="button" class="b b-line b-sm" id="cu-csv" title="One row per customer: contact, total paid, number of services">⬇ Customers (CSV)</button><button type="button" class="b b-line b-sm" id="cu-csv2" title="One row per service bought, with price, payment and status">⬇ Every service (CSV)</button></span>`) + tabs("customers") + `
+      <div class="tiles">
+        <div class="tile"><small>Customers</small><b>${fmtN(all.length)}</b></div>
+        <div class="tile g"><small>Paying customers</small><b>${fmtN(payers.length)}</b></div>
+        <div class="tile g"><small>Total paid (verified)</small><b>${esc(bdt(totalPaid))}</b></div>
+        <div class="tile k"><small>Bought 2+ services</small><b>${fmtN(repeat)}</b></div>
+      </div>
+      <div class="msg info">Everyone who placed a PR order or paid a company listing fee. <b>Paid</b> counts only verified payments; <b>Awaiting</b> is money not yet verified. ⭐ marks the top 20% of paying customers. Open a customer to see every service, its price, coupon, payment, status and publish dates.</div>
+      <div class="co-filters pr-filters"><input class="inp" id="cq" type="search" placeholder="Search name, brand, phone, e-mail, order no.…" aria-label="Search" autocomplete="off">
+        <select class="sel" id="co" aria-label="Sort"><option value="paid">Most paid first</option><option value="n">Most services first</option><option value="recent">Most recent first</option></select>
+        <select class="sel" id="cf" aria-label="Show"><option value="all">All customers</option><option value="paying">Paying customers only</option><option value="repeat">Bought 2+ services</option><option value="due">Has unpaid / waiting</option></select></div>
+      <p class="muted co-count" id="cnt" aria-live="polite"></p><div class="rows" id="list"></div>`;
+    const lineHtml = (l) => `<tr><td>${esc(fmtDT(l.at))}</td><td><b>${esc(l.ref || "")}</b></td><td>${esc(l.title)}${l.brand && l.t === "pr" ? `<br><small class="muted">${esc(l.brand)}</small>` : ""}${(l.dates || []).length ? `<br><small>📅 ${l.dates.map((d) => esc(fmtDayS(d))).join(" · ")}</small>` : ""}</td>
+      <td class="n">${l.amount == null ? `<span class="pill pr-pending">Needs price</span>` : l.kind === "free" ? "Free" : esc(bdt(l.amount))}${l.discount ? `<br><small class="muted">${esc(l.coupon || "coupon")} −${esc(bdt(l.discount))}</small>` : ""}</td>
+      <td>${l.kind === "free" ? pill("verified", "Free campaign") : pill(l.pay === "verified" ? "verified" : l.pay === "pending" ? "pending" : l.pay === "rejected" ? "rejected" : "none", PAY_L[l.pay] || l.pay)}${l.trx ? `<br><small>${esc(String(l.method || "").toUpperCase())} <code class="co-trx">${esc(l.trx)}</code></small>` : ""}</td>
+      <td>${l.t === "pr" ? pill(l.status, ORD_L[l.status] || l.status) : "Listing"}</td></tr>`;
+    const paint = () => {
+      const q = st.q.toLowerCase();
+      let l = all.filter((c) => (st.f === "all" || (st.f === "paying" && c.paid > 0) || (st.f === "repeat" && c.live.length >= 2) || (st.f === "due" && c.due > 0))
+        && (!q || [c.name, c.email, c.phone, [...c.brands].join(" "), c.lines.map((x) => x.ref).join(" ")].some((x) => (x || "").toLowerCase().includes(q))));
+      l = l.sort((a, b) => st.o === "n" ? b.live.length - a.live.length || b.paid - a.paid : st.o === "recent" ? (b.last || "").localeCompare(a.last || "") : b.paid - a.paid || b.live.length - a.live.length);
+      $("#cnt", view).textContent = `${l.length} customer${l.length === 1 ? "" : "s"}`;
+      $("#list", view).innerHTML = l.length ? l.map((c) => `<details class="cu-row"><summary class="cu-sum"><div class="ti"><h3>${top.includes(c.key) ? "⭐ " : ""}${esc(c.name || c.email || "Customer")} <small>· <b>${esc(bdt(c.paid))}</b> paid</small>${c.due > 0 ? ` <span class="pill pr-pending">${esc(bdt(c.due))} awaiting</span>` : ""}</h3>
+          <div class="meta"><span>${c.brands.size ? esc([...c.brands].join(", ")) : "—"}</span><span>${c.phone ? `<a href="tel:${esc(c.phone)}">${esc(c.phone)}</a>` : ""}</span><span>${c.email ? `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : ""}</span></div>
+          <div class="meta"><span><b>${fmtN(c.live.length)}</b> service${c.live.length === 1 ? "" : "s"}</span><span>First: ${esc(fmtDT(c.first))}</span><span>Last: ${esc(fmtDT(c.last))}</span></div></div></summary>
+        <table class="t cu-t"><thead><tr><th>Date</th><th>Ref</th><th>Service</th><th class="n">Price</th><th>Payment</th><th>Status</th></tr></thead><tbody>${c.lines.map(lineHtml).join("")}</tbody></table></details>`).join("") : `<div class="empty"><b>No customers</b>Nothing matches these filters.</div>`;
+    };
+    paint();
+    $("#cq", view).addEventListener("input", (e) => { st.q = e.target.value.trim(); paint(); });
+    $("#co", view).addEventListener("change", (e) => { st.o = e.target.value; paint(); });
+    $("#cf", view).addEventListener("change", (e) => { st.f = e.target.value; paint(); });
+    const csv = (name, rows) => {
+      if (!rows.length) return toast("Nothing to export yet", "err");
+      const cols = Object.keys(rows[0]), cell = (v) => { v = v == null ? "" : String(v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+      const blob = new Blob(["﻿" + [cols.map((k) => cell(k.replace(/_/g, " "))).join(",")].concat(rows.map((r) => cols.map((k) => cell(r[k])).join(","))).join("\r\n")], { type: "text/csv;charset=utf-8" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `vosb-${name}-${new Date().toISOString().slice(0, 10)}.csv`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); toast(`${fmtN(rows.length)} rows exported`, "ok");
+    };
+    $("#cu-csv", view).addEventListener("click", () => csv("customers", all.slice().sort((a, b) => b.paid - a.paid).map((c) => ({ name: c.name, brand_or_company: [...c.brands].join(" | "), phone: c.phone, email: c.email, total_paid: c.paid, awaiting_payment: c.due, services: c.live.length, first_order: c.first, last_order: c.last, valuable: top.includes(c.key) ? "yes" : "" }))));
+    $("#cu-csv2", view).addEventListener("click", () => csv("customer-services", all.flatMap((c) => c.lines.map((l) => ({ customer: c.name, phone: c.phone, email: c.email, date: l.at, ref: l.ref, type: l.t === "pr" ? "PR order" : "Company listing", service: l.title, brand: l.brand, price: l.amount == null ? "needs price" : l.kind === "free" ? 0 : l.amount, discount: l.discount || "", coupon: l.coupon || "", payment: l.kind === "free" ? "free campaign" : (PAY_L[l.pay] || l.pay), status: l.status, trx_id: l.trx || "", publish_dates: (l.dates || []).join(" ") })))));
+  }
+
   async function viewRevenue(view) {
     bind(view);
     view.innerHTML = head("Revenue & charges") + tabs("revenue") + loadingCard();
