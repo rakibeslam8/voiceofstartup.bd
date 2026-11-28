@@ -246,6 +246,7 @@
     out: '<path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M15 8l4 4-4 4M19 12H9"/>',
     dl: '<path d="M12 4v10m0 0 4-4m-4 4-4-4"/><path d="M5 19h14"/>',
     bell: '<path d="M6 9a6 6 0 0 1 12 0c0 6 2.500 7.500 2.500 7.500h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/>',
+    inbox: '<path d="M4 13l2.500-7h11L20 13"/><path d="M4 13v5a1.500 1.500 0 0 0 1.500 1.500h13A1.500 1.500 0 0 0 20 18v-5h-4.500a3.500 3.500 0 0 1-7 0z"/>',
     site: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>',
   };
   const svg = (k, cls) => `<svg class="ic ${cls || ""}" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
@@ -256,13 +257,14 @@
     { r: "visitors", t: "Visitors", s: "Visits" },
     { r: "posts", t: "Articles", s: "Posts" },
     { r: "edit/new", t: "New article", s: "New" },
+    { r: "inbox", t: "News inbox", s: "Inbox", badge: true },
     { r: "ads", t: "Ads & PR", s: "Ads", badge: true },
     { r: "subscribers", t: "Subscribers", s: "Mail" },
     { r: "companies", t: "Companies", s: "Firms", badge: true },
     { r: "users", t: "Users" },
     { r: "settings", t: "Settings", s: "Setup" },
   ];
-  const NAV_EDITOR = [{ r: "posts", t: "Articles", s: "Posts" }, { r: "edit/new", t: "New article", s: "New" }];
+  const NAV_EDITOR = [{ r: "posts", t: "Articles", s: "Posts" }, { r: "edit/new", t: "New article", s: "New" }, { r: "inbox", t: "News inbox", s: "Inbox", badge: true }];
   const navList = () => (ROLE === "editor" ? NAV_EDITOR : NAV_OWNER);
   const homeRoute = () => (ROLE === "editor" ? "#/posts" : "#/today");
   async function roleOf(user) {
@@ -401,6 +403,7 @@
     startAdminApp();
     if (CO) { try { CO.refreshBadges(true); } catch (e) {} }
     if (PR) { try { PR.refreshBadges(true); } catch (e) {} }
+    if (TL) { const ib = () => TL.inboxCount().then((n) => { $$("[data-badge='inbox']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); }); }); ib(); if (!window.__ibT) window.__ibT = setInterval(() => { if (session && document.visibilityState === "visible") ib(); }, 180000); }
     if (TL && ROLE === "owner") { const tb = () => TL.todayCount().then((n) => { $$("[data-badge='today']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); }); }); tb(); if (!window.__tdT) window.__tdT = setInterval(() => { if (session && document.visibilityState === "visible") tb(); }, 120000); }
   }
 
@@ -415,7 +418,7 @@
     if (!session) return;
     if (!shellOn) shell();
     let h = (location.hash || homeRoute()).replace(/^#\/?/, "") || homeRoute().slice(2);
-    if (ROLE === "editor" && !(h === "posts" || h.startsWith("edit/"))) { location.hash = "#/posts"; h = "posts"; }
+    if (ROLE === "editor" && !(h === "posts" || h === "inbox" || h.startsWith("edit/"))) { location.hash = "#/posts"; h = "posts"; }
     const old = $("#view");
     const view = old.cloneNode(false);   // fresh container so event listeners never pile up
     old.replaceWith(view);
@@ -424,7 +427,7 @@
     // every page: keep stat-tile numbers fitting (and add the short "≈ 1.2M" hint) whenever tiles are drawn
     try { let tm; new MutationObserver(() => { clearTimeout(tm); tm = setTimeout(() => fitTiles(view), 30); }).observe(view, { childList: true, subtree: true }); } catch (e) {}
     try {
-      if (TL && ROLE === "owner" && TL.handles(h)) await TL.render(h, view);
+      if (TL && (ROLE === "owner" || h === "inbox") && TL.handles(h)) await TL.render(h, view);
       else if (h === "dashboard") await viewDashboard(view);
       else if (h === "visitors") await viewVisitors(view);
       else if (h === "ads") await viewAds(view);
@@ -1108,6 +1111,9 @@
       } catch (e) { toast("Translation service is unavailable right now. Try again in a minute.", "err"); }
       btn.disabled = false; btn.textContent = "🌐 Auto-translate this tab";
     };
+
+    /* a story chosen in News inbox: fill the link in (the writer still presses "Import article") */
+    try { const pre = sessionStorage.getItem("vosb-imp-url"); if (pre && isNew) { sessionStorage.removeItem("vosb-imp-url"); $f("imp-url").value = pre; $f("imp-note").textContent = "Link filled in from the News inbox. Press “Import article”, then check and rewrite it in your own words. The original link is kept as the Source link."; } } catch (e) { /* storage blocked */ }
 
     /* import from a link */
     $f("imp-go").onclick = async () => {

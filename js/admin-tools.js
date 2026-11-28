@@ -1,16 +1,16 @@
 /* Voice of Startup Bangladesh — admin tools (loaded before admin.js; admin.js calls window.VOSB_ADMIN_TOOLS(context) once)
-   Routes: today (what is waiting + weekly summary) · search · activity (change log) · team (editors) · backup.
+   Routes: today (what is waiting + weekly summary) · search · activity (change log) · team (editors) · backup · inbox (news inbox, owner + editors).
    Also the follow-up notes / reminder panel that the Customers and "Not submitted" lists use (crm).
    Security: this file is only a UI. Every read/write is checked by the database (is_admin(), is_editor() and the admin_* functions). */
 window.VOSB_ADMIN_TOOLS = function (X) {
   "use strict";
-  const { sb, esc, toast, copyText, fmtDT, fmtN, $, $$, fetchAll } = X;
+  const { sb, esc, toast, modal, copyText, fmtDT, fmtN, $, $$, fetchAll } = X;
   const errMsg = (e) => String((e && (e.message || e.details)) || e || "Something went wrong");
   const must = (res) => { if (res && res.error) throw new Error(errMsg(res.error)); return res ? res.data : null; };
   const bdt = (n) => "৳" + Number(n || 0).toLocaleString("en-IN", { maximumFractionDigits: 0 });
   const ORIGIN = "https://www.voiceofstartup.bd";
   async function busy(b, fn) { if (b) b.disabled = true; try { await fn(); } catch (e) { toast(errMsg(e), "err"); } finally { if (b && b.isConnected) b.disabled = false; } }
-  const handles = (h) => h === "today" || h === "search" || h.indexOf("search/") === 0 || h === "activity" || h === "team" || h === "backup";
+  const handles = (h) => h === "today" || h === "search" || h.indexOf("search/") === 0 || h === "activity" || h === "team" || h === "backup" || h === "inbox";
   const head = (title, extra) => `<div class="page-h"><h1>${esc(title)}</h1>${extra || ""}</div>`;
   const loading = () => `<div class="card"><p class="muted">Loading…</p></div>`;
   const errCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
@@ -122,7 +122,8 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   async function viewToday(view) {
     view.innerHTML = head("Today") + loading();
     let t, d;
-    try { [t, d] = await Promise.all([sb.rpc("admin_today"), sb.rpc("admin_digest", { p_days: 7 })]); t = must(t) || {}; d = must(d) || {}; await crmLoad(); } catch (e) { view.innerHTML = head("Today") + errCard(e); return; }
+    let inboxNew = 0;
+    try { [t, d] = await Promise.all([sb.rpc("admin_today"), sb.rpc("admin_digest", { p_days: 7 })]); t = must(t) || {}; d = must(d) || {}; await crmLoad(); inboxNew = await inboxCount(); } catch (e) { view.innerHTML = head("Today") + errCard(e); return; }
     if (!view.isConnected) return;
     const bcfg = await bkCfg(), autoOn = !!(bcfg && bcfg.key_id), autoDays = autoOn && bcfg.last_run_at ? Math.floor((Date.now() - new Date(bcfg.last_run_at).getTime()) / 864e5) : null;
     const autoBad = autoOn && autoDays !== null && (autoDays > 9 || !/^ok/.test(bcfg.last_status || ""));
@@ -138,7 +139,8 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       ["Valuation requests", t.valuations, "#/valuations", "Owners asked for an updated valuation."],
       ["Company delete requests", t.delete_requests, "#/companies", "Approve or reject."],
       ["New investor interest", t.investor_new, "#/interests", "Investors who wrote to a company."],
-      ["Investment deals to verify", t.deals, "#/deals", "Proposed or confirmed, not verified yet."]];
+      ["Investment deals to verify", t.deals, "#/deals", "Proposed or confirmed, not verified yet."],
+      ["News stories to review", inboxNew, "#/inbox", "New stories collected from your chosen sections — pick the ones to write about."]];
     const hot = cards.filter((c) => Number(c[1]) > 0), calm = cards.filter((c) => !(Number(c[1]) > 0));
     const card = (c) => `<a class="td-card${Number(c[1]) > 0 ? " hot" : ""}" href="${c[2]}"${c[4] ? ` data-open="${c[4]}"` : ""}><b>${fmtN(c[1] || 0)}</b><span>${esc(c[0])}</span>${c[3] && Number(c[1]) > 0 ? `<small>${esc(c[3])}</small>` : ""}</a>`;
     const fu = Array.isArray(t.followups) ? t.followups : [];
@@ -328,13 +330,135 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     }));
   }
 
+
+  /* ================= NEWS INBOX (owner + editors) =================
+     Stories collected every 30 minutes by the edge function news-collect from the publisher's public sitemaps.
+     Only headline, link, section, time and picture link are stored. Nothing is published from here. */
+  const inb = { status: "new", section: "all", q: "", n: 50 };
+  const SECN = { business: "Business", chakri: "Jobs", lifestyle: "Lifestyle" };
+  const rel = (iso) => { if (!iso) return "never"; const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4); return m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 1440 ? Math.floor(m / 60) + " h ago" : Math.floor(m / 1440) + " day(s) ago"; };
+  async function inboxCount() { try { const r = await sb.from("news_inbox").select("id", { count: "exact", head: true }).eq("status", "new"); return r.error ? 0 : (r.count || 0); } catch (e) { return 0; } }
+
+  async function viewInbox(view) {
+    view.innerHTML = head("News inbox") + loading();
+    let src, run, role;
+    try {
+      [src, run, role] = await Promise.all([sb.from("news_sources").select("*").order("section"), sb.from("news_run").select("*").eq("id", 1).maybeSingle(), sb.rpc("my_admin_role")]);
+      src = must(src) || []; run = must(run) || {}; role = must(role);
+    } catch (e) { view.innerHTML = head("News inbox") + errCard(e); return; }
+    if (!view.isConnected) return;
+    const isOwner = role === "owner";
+    const secName = (k) => { const r = src.find((x) => x.section === k); return (r && r.label_en) || SECN[k] || k; };
+    let rows = [], total = 0, counts = { new: 0, used: 0, skipped: 0 }; const sel = new Set();
+
+    view.innerHTML = head("News inbox", `<div class="ib-headbtns"><button type="button" class="b b-line b-sm" id="ib-csv">⬇ CSV</button><button type="button" class="b b-orange b-sm" id="ib-check">🔄 Check now</button></div>`) + `
+      <div id="ib-run"></div>
+      <div class="card ib-note"><b>How this works.</b> Every 30 minutes the site checks the chosen sections and lists each new story here — headline, link and time only. Nothing is published automatically. Press <b>Write from this</b> to start an article (the link is filled into “Import from a link”), then check it, put it in your own words and keep the source link. Only publish what you have the right to publish.</div>
+      <div class="ib-ctl"><div class="seg" id="ib-st"></div><div class="ib-chips" id="ib-sec"></div></div>
+      <div class="ib-ctl"><input class="inp" id="ib-q" type="search" placeholder="Search headlines…" aria-label="Search headlines" value="${esc(inb.q)}" autocomplete="off"></div>
+      <div id="ib-bulk"></div><div id="ib-list"></div><div id="ib-more"></div>
+      ${isOwner ? `<div class="card" id="ib-src"></div>` : ""}`;
+
+    const drawRun = () => {
+      const old = run.last_run_at ? Date.now() - new Date(run.last_run_at).getTime() > 3 * 3600e3 : true;
+      $("#ib-run", view).innerHTML = !run.last_run_at ? `<div class="msg info">Not checked yet — the first check runs within 30 minutes, or press “Check now”.</div>`
+        : run.last_ok === false ? `<div class="msg err">The last check had a problem (${esc(rel(run.last_run_at))}): ${esc(run.last_note || "")}. It tries again every 30 minutes.</div>`
+        : old ? `<div class="msg err">The automatic check has not run for over 3 hours (last: ${esc(rel(run.last_run_at))}). Press “Check now”; if it keeps happening, tell the developer.</div>`
+        : `<p class="muted ib-last">Last checked <b>${esc(rel(run.last_run_at))}</b> · ${esc(run.last_note || "")}</p>`;
+    };
+    const drawSrc = () => {
+      if (!isOwner) return;
+      $("#ib-src", view).innerHTML = `<h2 style="margin:0 0 6px">Sections followed</h2><p class="muted" style="margin:0 0 10px">Switch a section off to stop collecting it (stories already collected stay in the list). Other sections or websites can be added by the developer.</p>
+        <div class="ib-srcs">${src.map((r) => `<label class="ib-sw"><input type="checkbox" data-src="${esc(r.id)}" ${r.active ? "checked" : ""}> <b>${esc(r.label_en || r.section)}</b> <span class="muted">${esc(r.site)}/${esc(r.section)}</span></label>`).join("")}</div>`;
+    };
+    const drawCtl = () => {
+      $("#ib-st", view).innerHTML = [["new", "New"], ["used", "Used"], ["skipped", "Skipped"]].map(([k, l]) => `<button type="button" data-st="${k}" class="${inb.status === k ? "on" : ""}">${l} <span class="ib-n">${fmtN(counts[k] || 0)}</span></button>`).join("");
+      $("#ib-sec", view).innerHTML = [["all", "All sections"], ...src.map((r) => [r.section, r.label_en || r.section])].map(([k, l]) => `<button type="button" data-sec="${esc(k)}" class="ib-chip${inb.section === k ? " on" : ""}">${esc(l)}</button>`).join("");
+    };
+    const drawBulk = () => {
+      const n = sel.size; const box = $("#ib-bulk", view);
+      box.innerHTML = n ? `<div class="ib-bulk"><b>${n} selected</b>${inb.status !== "skipped" ? `<button type="button" class="b b-line b-sm" data-ib="bulk-skipped">Skip</button>` : ""}${inb.status !== "used" ? `<button type="button" class="b b-line b-sm" data-ib="bulk-used">Mark used</button>` : ""}${inb.status !== "new" ? `<button type="button" class="b b-line b-sm" data-ib="bulk-new">Move back to New</button>` : ""}<button type="button" class="b b-line b-sm" data-ib="clear">Clear</button></div>` : "";
+    };
+    const row = (r) => `<div class="ib-row" data-id="${esc(r.id)}">
+      <label class="ib-ck"><input type="checkbox" data-sel="${esc(r.id)}" ${sel.has(r.id) ? "checked" : ""} aria-label="Select this story"></label>
+      ${r.image_url ? `<img class="ib-img" src="${esc(r.image_url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : `<div class="ib-img"></div>`}
+      <div class="ib-main"><a class="ib-t" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title || "(headline still loading — open the link)")}</a>
+        <div class="ib-meta"><span class="pill pr-confirmed">${esc(secName(r.section))}</span>${r.subsection ? `<span class="muted">${esc(r.subsection)}</span>` : ""}${r.published_at ? `<span class="muted">${esc(fmtDT(r.published_at))}</span>` : ""}${r.handled_by ? `<span class="muted">· ${esc(r.status)} by ${esc(r.handled_by)}</span>` : ""}</div></div>
+      <div class="ib-act">${r.status !== "used" ? `<button type="button" class="b b-orange b-sm" data-ib="write">✍ Write from this</button>` : ""}${r.status === "new" ? `<button type="button" class="b b-line b-sm" data-ib="skip">Skip</button>` : `<button type="button" class="b b-line b-sm" data-ib="back">Move back to New</button>`}</div></div>`;
+    const drawList = () => {
+      $("#ib-list", view).innerHTML = rows.length ? `<label class="ib-all"><input type="checkbox" id="ib-all" ${rows.every((r) => sel.has(r.id)) ? "checked" : ""}> Select all shown</label>` + rows.map(row).join("")
+        : `<div class="card"><p class="muted" style="margin:0">${inb.q ? "No story matches this search." : inb.status === "new" ? "Nothing new to review. 🎉 New stories appear here automatically." : "Nothing here."}</p></div>`;
+      $("#ib-more", view).innerHTML = total > rows.length ? `<div style="text-align:center;margin:12px 0"><button type="button" class="b b-line" data-ib="more">Show more (${fmtN(total - rows.length)} left)</button></div>` : "";
+      drawBulk();
+    };
+    async function load() {
+      const filt = (r) => { r = inb.section !== "all" ? r.eq("section", inb.section) : r; const t = inb.q.trim().replace(/[%_,()\\]/g, " ").trim(); return t ? r.ilike("title", "%" + t + "%") : r; };
+      const cnt = (st) => filt(sb.from("news_inbox").select("id", { count: "exact", head: true }).eq("status", st));
+      try {
+        const [m, a, b, c] = await Promise.all([
+          filt(sb.from("news_inbox").select("id,section,subsection,url,title,image_url,published_at,status,handled_by", { count: "exact" }).eq("status", inb.status)).order("published_at", { ascending: false, nullsFirst: false }).range(0, inb.n - 1),
+          cnt("new"), cnt("used"), cnt("skipped")]);
+        if (m.error) throw new Error(errMsg(m.error));
+        rows = m.data || []; total = m.count || rows.length; counts = { new: a.count || 0, used: b.count || 0, skipped: c.count || 0 };
+      } catch (e) { toast(errMsg(e), "err"); }
+      if (!view.isConnected) return;
+      [...sel].forEach((id) => { if (!rows.some((r) => r.id === id)) sel.delete(id); });
+      drawCtl(); drawList();
+      inboxCount().then((n) => $$("[data-badge='inbox']").forEach((x) => { x.hidden = !n; x.textContent = n > 99 ? "99+" : String(n); }));
+    }
+    const setStatus = (ids, st) => busy(null, async () => { must(await sb.rpc("news_inbox_set", { p_ids: ids, p_status: st })); ids.forEach((i) => sel.delete(i)); await load(); });
+
+    drawRun(); drawSrc(); drawCtl(); await load();
+
+    view.addEventListener("click", (e) => {
+      const st = e.target.closest("[data-st]"); if (st) { inb.status = st.dataset.st; inb.n = 50; sel.clear(); return load(); }
+      const sc = e.target.closest("[data-sec]"); if (sc) { inb.section = sc.dataset.sec; inb.n = 50; sel.clear(); return load(); }
+      if (e.target.closest("#ib-check")) { const b = e.target.closest("#ib-check"); return busy(b, async () => {
+        b.textContent = "Checking…";
+        const { data, error } = await sb.functions.invoke("news-collect", { body: {} });
+        let r = data; if (error && !r) { try { r = await error.context.json(); } catch (x) { r = { ok: false, error: errMsg(error) }; } }
+        b.textContent = "🔄 Check now";
+        if (!r || !r.ok) throw new Error((r && r.error) || "The check did not answer. Try again in a minute.");
+        toast(r.skipped ? "Already checked a moment ago" : `Checked — ${r.added || 0} new ${r.added === 1 ? "story" : "stories"}`, "ok");
+        const rr = await sb.from("news_run").select("*").eq("id", 1).maybeSingle(); if (rr.data) run = rr.data; drawRun(); await load();
+      }).finally(() => { b.textContent = "🔄 Check now"; }); }
+      if (e.target.closest("#ib-csv")) {
+        const q = (v) => { v = String(v == null ? "" : v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+        const head = ["Headline", "Section", "Subsection", "Published (Dhaka)", "Status", "Link"];
+        const out = [head.map(q).join(",")].concat(rows.map((r) => [r.title, secName(r.section), r.subsection, r.published_at ? fmtDT(r.published_at) : "", r.status, r.url].map(q).join(",")));
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + out.join("\r\n")], { type: "text/csv;charset=utf-8" })); a.download = `news-inbox-${inb.status}-${dhaka()}.csv`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); return;
+      }
+      const b = e.target.closest("[data-ib]"); if (!b) return;
+      const rowEl = b.closest(".ib-row"), id = rowEl && rowEl.dataset.id, a = b.dataset.ib;
+      if (a === "more") { inb.n += 50; return load(); }
+      if (a === "clear") { sel.clear(); drawList(); return; }
+      if (a === "skip") return setStatus([id], "skipped");
+      if (a === "back") return setStatus([id], "new");
+      if (a === "write") { const r = rows.find((x) => x.id === id); if (!r) return; return busy(b, async () => {
+        try { sessionStorage.setItem("vosb-imp-url", r.url); } catch (x) { /* storage blocked: copy the link instead */ copyText(r.url); toast("Link copied — paste it into “Import from a link”", "ok"); }
+        if (r.status === "new") await sb.rpc("news_inbox_set", { p_ids: [id], p_status: "used" });
+        location.hash = "#/edit/new";
+      }); }
+      if (a.indexOf("bulk-") === 0) { const st = a.slice(5), ids = [...sel]; if (!ids.length) return;
+        if (st === "skipped" && ids.length > 5) return modal({ title: "Skip " + ids.length + " stories?", body: "They move to the Skipped list. You can bring them back any time.", ok: "Skip them" }).then((ok) => { if (ok) setStatus(ids, st); });
+        return setStatus(ids, st); }
+    });
+    view.addEventListener("change", (e) => {
+      const c = e.target.closest("[data-sel]"); if (c) { c.checked ? sel.add(c.dataset.sel) : sel.delete(c.dataset.sel); const all = $("#ib-all", view); if (all) all.checked = rows.length > 0 && rows.every((r) => sel.has(r.id)); return drawBulk(); }
+      if (e.target.id === "ib-all") { rows.forEach((r) => (e.target.checked ? sel.add(r.id) : sel.delete(r.id))); $$("[data-sel]", view).forEach((x) => { x.checked = e.target.checked; }); return drawBulk(); }
+      const sw = e.target.closest("[data-src]"); if (sw) { const was = !sw.checked; busy(sw, async () => { try { must(await sb.rpc("news_source_set", { p_id: sw.dataset.src, p_active: sw.checked })); const r = src.find((x) => x.id === sw.dataset.src); if (r) r.active = sw.checked; toast(sw.checked ? "Section switched on" : "Section switched off", "ok"); } catch (er) { sw.checked = was; throw er; } }); }
+    });
+    let qt; view.addEventListener("input", (e) => { if (e.target.id !== "ib-q") return; clearTimeout(qt); qt = setTimeout(() => { inb.q = e.target.value; inb.n = 50; load(); }, 350); });
+  }
+
   function render(h, view) {
     if (h === "today") return viewToday(view);
     if (h === "search" || h.indexOf("search/") === 0) return viewSearch(view, decodeURIComponent(h.slice(7)));
     if (h === "activity") return viewActivity(view);
     if (h === "team") return viewTeam(view);
     if (h === "backup") return viewBackup(view);
+    if (h === "inbox") return viewInbox(view);
   }
   async function todayCount() { try { const t = must(await sb.rpc("admin_today")) || {}; return ["pr_payments", "listing_payments", "quotes", "new_orders", "applications", "valuations", "delete_requests", "investor_new", "deals", "followups_due"].reduce((n, k) => n + Number(t[k] || 0), 0); } catch (e) { return 0; } }
-  return { handles, render, crmLoad, crmPanel: panel, crmBadge: badge, bindCrm, todayCount };
+  return { handles, render, crmLoad, crmPanel: panel, crmBadge: badge, bindCrm, todayCount, inboxCount };
 };
