@@ -1,0 +1,285 @@
+/* Voice of Startup Bangladesh — admin tools (loaded before admin.js; admin.js calls window.VOSB_ADMIN_TOOLS(context) once)
+   Routes: today (what is waiting + weekly summary) · search · activity (change log) · team (editors) · backup.
+   Also the follow-up notes / reminder panel that the Customers and "Not submitted" lists use (crm).
+   Security: this file is only a UI. Every read/write is checked by the database (is_admin(), is_editor() and the admin_* functions). */
+window.VOSB_ADMIN_TOOLS = function (X) {
+  "use strict";
+  const { sb, esc, toast, copyText, fmtDT, fmtN, $, $$, fetchAll } = X;
+  const errMsg = (e) => String((e && (e.message || e.details)) || e || "Something went wrong");
+  const must = (res) => { if (res && res.error) throw new Error(errMsg(res.error)); return res ? res.data : null; };
+  const bdt = (n) => "৳" + Number(n || 0).toLocaleString("en-IN", { maximumFractionDigits: 0 });
+  const ORIGIN = "https://www.voiceofstartup.bd";
+  async function busy(b, fn) { if (b) b.disabled = true; try { await fn(); } catch (e) { toast(errMsg(e), "err"); } finally { if (b && b.isConnected) b.disabled = false; } }
+  const handles = (h) => h === "today" || h === "search" || h.indexOf("search/") === 0 || h === "activity" || h === "team" || h === "backup";
+  const head = (title, extra) => `<div class="page-h"><h1>${esc(title)}</h1>${extra || ""}</div>`;
+  const loading = () => `<div class="card"><p class="muted">Loading…</p></div>`;
+  const errCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
+  const dhaka = () => new Date(Date.now() + 6 * 3600e3).toISOString().slice(0, 10);
+  const lget = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const lset = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* private mode */ } };
+
+  /* ================= CRM: status, next follow-up, notes, reminders ================= */
+  const ST = { new: "New", contacted: "Contacted", follow_up: "Follow up", won: "Won", lost: "Lost" };
+  const stCls = { new: "new", contacted: "confirmed", follow_up: "pending", won: "verified", lost: "cancelled" };
+  const store = { recs: {}, notes: {}, loaded: false };
+  async function crmLoad(force) {
+    if (store.loaded && !force) return store;
+    const [r, n] = await Promise.all([
+      fetchAll(() => sb.from("admin_crm").select("*").order("subject_key")),
+      fetchAll(() => sb.from("admin_crm_notes").select("id,subject_key,body,created_at,created_by").is("deleted_at", null).order("created_at", { ascending: false }).order("id"))]);
+    store.recs = {}; store.notes = {};
+    (must(r) || []).forEach((x) => (store.recs[x.subject_key] = x));
+    (must(n) || []).forEach((x) => (store.notes[x.subject_key] = store.notes[x.subject_key] || []).push(x));
+    store.loaded = true; return store;
+  }
+  const badge = (key) => { const r = store.recs[key]; const st = r ? r.status : "new"; const due = r && r.next_follow_up && r.next_follow_up <= dhaka() && !["won", "lost"].includes(st);
+    return `<span data-crm-badge="${esc(key)}">${r && (st !== "new" || (store.notes[key] || []).length) ? `<span class="pill pr-${stCls[st]}">${ST[st]}</span>` : ""}${due ? ` <span class="pill pr-pending">Follow up due</span>` : ""}${(store.notes[key] || []).length ? ` <span class="muted-w" title="Notes">📝 ${(store.notes[key] || []).length}</span>` : ""}</span>`; };
+  /* ctx: { kind: "due" | "draft" | "general", service, amount, ref, svcKey, brand } */
+  function panel(key, name, phone, email, ctx) {
+    const r = store.recs[key] || {}, notes = store.notes[key] || [];
+    return `<div class="crm" data-ck="${esc(key)}" data-name="${esc(name || "")}" data-phone="${esc(phone || "")}" data-email="${esc(email || "")}" data-ctx="${esc(JSON.stringify(ctx || {}))}">
+      <div class="crm-row">
+        <label>Status <select class="sel" data-crm="status">${Object.keys(ST).map((s) => `<option value="${s}"${(r.status || "new") === s ? " selected" : ""}>${ST[s]}</option>`).join("")}</select></label>
+        <label>Next follow-up <input class="inp" type="date" data-crm="date" value="${esc(r.next_follow_up || "")}"></label>
+        <button type="button" class="b b-line b-sm" data-crm="remind">💬 Remind / contact</button>
+        ${r.last_reminded_at ? `<span class="muted crm-rem">Last reminded ${esc(fmtDT(r.last_reminded_at))}</span>` : ""}
+      </div>
+      <div class="crm-notes">${notes.length ? notes.map((x) => `<div class="crm-note"><span>${esc(x.body)}</span><small>${esc(fmtDT(x.created_at))}${x.created_by ? " · " + esc(String(x.created_by).split("@")[0]) : ""}</small><button type="button" class="crm-x" data-crm="delnote" data-id="${esc(x.id)}" title="Remove this note" aria-label="Remove note">✕</button></div>`).join("") : `<p class="muted crm-none">No notes yet.</p>`}</div>
+      <div class="crm-add"><input class="inp" type="text" maxlength="1000" data-crm="newnote" placeholder="Add a note — e.g. called, will pay on Friday" aria-label="New note"><button type="button" class="b b-orange b-sm" data-crm="addnote">Add note</button></div></div>`;
+  }
+  const refreshPanel = (el) => {
+    const key = el.dataset.ck, ctx = JSON.parse(el.dataset.ctx || "{}");
+    const t = document.createElement("div"); t.innerHTML = panel(key, el.dataset.name, el.dataset.phone, el.dataset.email, ctx);
+    el.replaceWith(t.firstElementChild);
+    $$(`[data-crm-badge="${CSS.escape(key)}"]`).forEach((b) => { const s = document.createElement("div"); s.innerHTML = badge(key); b.replaceWith(s.firstElementChild); });
+  };
+  const waNum = (p) => { let d = String(p || "").replace(/\D/g, ""); if (/^01\d{9}$/.test(d)) d = "88" + d; return d; };
+  function messages(ctx, name) {
+    const nm = (name || "").trim() || "there", nmb = (name || "").trim() || "জনাব/জনাবা";
+    if (ctx.kind === "due") return {
+      en: `Hello ${nm}, this is Voice of Startup Bangladesh. Your order ${ctx.ref || ""} (${ctx.service || "PR service"}) of ${bdt(ctx.amount)} is still waiting for payment. You can pay any time from “My orders”: ${ORIGIN}/pr#orders . If you need any help, just reply to this message. Thank you!`,
+      bn: `আস্সালামু আলাইকুম ${nmb}, আমি Voice of Startup Bangladesh থেকে বলছি। আপনার অর্ডার ${ctx.ref || ""} (${ctx.service || "PR সেবা"}) এর ${bdt(ctx.amount)} পেমেন্ট এখনও বাকি আছে। “আমার অর্ডার” থেকে যেকোনো সময় পেমেন্ট করতে পারবেন: ${ORIGIN}/pr#orders । কোনো সাহায্য লাগলে এই মেসেজে রিপ্লাই দিন। ধন্যবাদ!` };
+    if (ctx.kind === "draft") return {
+      en: `Hello ${nm}, this is Voice of Startup Bangladesh. We noticed you started an order for “${ctx.service || "a PR service"}”${ctx.brand ? " (" + ctx.brand + ")" : ""} but did not finish. Would you like any help? You can continue here: ${ORIGIN}/pr${ctx.svcKey ? "#order/" + encodeURIComponent(ctx.svcKey) : ""} . Thank you!`,
+      bn: `আস্সালামু আলাইকুম ${nmb}, আমি Voice of Startup Bangladesh থেকে বলছি। আপনি “${ctx.service || "PR সেবা"}”${ctx.brand ? " (" + ctx.brand + ")" : ""} এর অর্ডার শুরু করেছিলেন কিন্তু শেষ করেননি। কোনো সাহায্য লাগলে জানাবেন। এখান থেকে চালিয়ে যেতে পারেন: ${ORIGIN}/pr${ctx.svcKey ? "#order/" + encodeURIComponent(ctx.svcKey) : ""} । ধন্যবাদ!` };
+    return {
+      en: `Hello ${nm}, this is Voice of Startup Bangladesh. Thank you for working with us. Is there anything else we can help you promote? Just reply to this message. Thank you!`,
+      bn: `আস্সালামু আলাইকুম ${nmb}, আমি Voice of Startup Bangladesh থেকে বলছি। আমাদের সাথে থাকার জন্য ধন্যবাদ। আর কিছু প্রচার করতে চাইলে এই মেসেজে জানান। ধন্যবাদ!` };
+  }
+  function remindDialog(el) {
+    const key = el.dataset.ck, name = el.dataset.name, phone = el.dataset.phone, email = el.dataset.email, ctx = JSON.parse(el.dataset.ctx || "{}");
+    const M = messages(ctx, name);
+    const bg = document.createElement("div"); bg.className = "modal-bg";
+    bg.innerHTML = `<div class="modal wide" role="dialog" aria-modal="true" aria-label="Send a reminder"><h2>Remind / contact ${esc(name || "this person")}</h2>
+      <p class="muted">Pick a language, edit the message if you like, then send it from your own WhatsApp or e-mail. Nothing is sent automatically.</p>
+      <div class="fld"><label for="rm-l">Language</label><select class="sel" id="rm-l"><option value="bn">বাংলা</option><option value="en">English</option></select></div>
+      <div class="fld"><label for="rm-t">Message</label><textarea class="txt" id="rm-t" rows="7" maxlength="1500">${esc(M.bn)}</textarea></div>
+      <div class="acts"><button type="button" class="b b-line" data-x="0">Close</button>
+        <button type="button" class="b b-line" data-r="copy">Copy message</button>
+        ${email ? `<button type="button" class="b b-line" data-r="mail">✉ E-mail</button>` : ""}
+        ${phone ? `<button type="button" class="b b-green" data-r="wa">WhatsApp</button>` : ""}</div>
+      ${!phone && !email ? `<p class="muted">No phone or e-mail on record for this person — copy the message and send it another way.</p>` : ""}</div>`;
+    const close = () => { bg.remove(); document.removeEventListener("keydown", onKey); };
+    const onKey = (e) => { if (e.key === "Escape") close(); };
+    document.addEventListener("keydown", onKey); document.body.appendChild(bg);
+    const ta = $("#rm-t", bg);
+    $("#rm-l", bg).addEventListener("change", (e) => { ta.value = M[e.target.value]; });
+    const mark = async () => {
+      try { const cur = store.recs[key]; must(await sb.rpc("admin_crm_set", { p_key: key, p: { reminded: true, name: name || null, status: !cur || cur.status === "new" ? "contacted" : cur.status } })); await crmLoad(true); const live = document.querySelector(`.crm[data-ck="${CSS.escape(key)}"]`); if (live) refreshPanel(live); } catch (e) { toast(errMsg(e), "err"); }
+    };
+    bg.addEventListener("click", async (e) => {
+      if (e.target === bg || e.target.closest("[data-x='0']")) return close();
+      const b = e.target.closest("[data-r]"); if (!b) return;
+      const msg = ta.value.trim(); if (!msg) return;
+      if (b.dataset.r === "copy") { await copyText(msg); toast("Message copied", "ok"); }
+      else if (b.dataset.r === "wa") window.open(`https://wa.me/${waNum(phone)}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+      else if (b.dataset.r === "mail") { const a = document.createElement("a"); a.href = `mailto:${email}?subject=${encodeURIComponent("Voice of Startup Bangladesh")}&body=${encodeURIComponent(msg)}`; document.body.appendChild(a); a.click(); a.remove(); }
+      await mark();
+    });
+  }
+  /* one delegated listener per view: status, date, notes, remind */
+  function bindCrm(view) {
+    if (view._crmBound) return; view._crmBound = true;
+    view.addEventListener("change", (e) => {
+      const t = e.target.closest("[data-crm]"), el = e.target.closest(".crm"); if (!t || !el) return;
+      if (t.dataset.crm !== "status" && t.dataset.crm !== "date") return;
+      const key = el.dataset.ck, p = { name: el.dataset.name || null };
+      if (t.dataset.crm === "status") p.status = t.value; else p.next_follow_up = t.value || "";
+      busy(t, async () => { must(await sb.rpc("admin_crm_set", { p_key: key, p })); await crmLoad(true); const live = view.querySelector(`.crm[data-ck="${CSS.escape(key)}"]`); if (live) refreshPanel(live); toast("Saved", "ok"); });
+    });
+    view.addEventListener("click", (e) => {
+      const t = e.target.closest("[data-crm]"), el = e.target.closest(".crm"); if (!t || !el) return;
+      const a = t.dataset.crm, key = el.dataset.ck;
+      if (a === "remind") { e.preventDefault(); remindDialog(el); }
+      else if (a === "addnote") { e.preventDefault(); const i = $("[data-crm=newnote]", el), v = (i.value || "").trim(); if (!v) { i.focus(); return; }
+        busy(t, async () => { must(await sb.rpc("admin_crm_note_add", { p_key: key, p_body: v })); await crmLoad(true); const live = view.querySelector(`.crm[data-ck="${CSS.escape(key)}"]`); if (live) refreshPanel(live); toast("Note added", "ok"); }); }
+      else if (a === "delnote") { e.preventDefault(); busy(t, async () => { must(await sb.rpc("admin_crm_note_del", { p_id: t.dataset.id })); await crmLoad(true); const live = view.querySelector(`.crm[data-ck="${CSS.escape(key)}"]`); if (live) refreshPanel(live); }); }
+    });
+    view.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.matches && e.target.matches("[data-crm=newnote]")) { e.preventDefault(); const b = e.target.closest(".crm").querySelector("[data-crm=addnote]"); if (b) b.click(); } });
+  }
+
+  /* ================= TODAY ================= */
+  async function viewToday(view) {
+    view.innerHTML = head("Today") + loading();
+    let t, d;
+    try { [t, d] = await Promise.all([sb.rpc("admin_today"), sb.rpc("admin_digest", { p_days: 7 })]); t = must(t) || {}; d = must(d) || {}; await crmLoad(); } catch (e) { view.innerHTML = head("Today") + errCard(e); return; }
+    if (!view.isConnected) return;
+    const lastBk = Number(lget("vosb-last-backup") || 0), bkDays = lastBk ? Math.floor((Date.now() - lastBk) / 864e5) : null;
+    const cards = [
+      ["Payments to verify (PR)", t.pr_payments, "#/pr", "Match the TrxID in bKash, then press Verify."],
+      ["Company listing payments to verify", t.listing_payments, "#/payments", "Listing fees waiting for your check."],
+      ["Quotes to price", t.quotes, "#/pr", "Buyers are waiting for a price."],
+      ["New PR orders", t.new_orders, "#/pr", "Confirm and schedule them."],
+      ["Unpaid PR orders (over 1 day)", t.unpaid_orders, "#/pr/customers", t.unpaid_amount ? bdt(t.unpaid_amount) + " not paid yet — send a reminder." : "", "due"],
+      ["Unsubmitted PR forms", t.drafts, "#/pr", "People who started an order and left — contact them.", "drafts"],
+      ["Company applications to review", t.applications, "#/companies", "Submitted and waiting for review."],
+      ["Valuation requests", t.valuations, "#/valuations", "Owners asked for an updated valuation."],
+      ["Company delete requests", t.delete_requests, "#/companies", "Approve or reject."],
+      ["New investor interest", t.investor_new, "#/interests", "Investors who wrote to a company."],
+      ["Investment deals to verify", t.deals, "#/deals", "Proposed or confirmed, not verified yet."]];
+    const hot = cards.filter((c) => Number(c[1]) > 0), calm = cards.filter((c) => !(Number(c[1]) > 0));
+    const card = (c) => `<a class="td-card${Number(c[1]) > 0 ? " hot" : ""}" href="${c[2]}"${c[4] ? ` data-open="${c[4]}"` : ""}><b>${fmtN(c[1] || 0)}</b><span>${esc(c[0])}</span>${c[3] && Number(c[1]) > 0 ? `<small>${esc(c[3])}</small>` : ""}</a>`;
+    const fu = Array.isArray(t.followups) ? t.followups : [];
+    view.innerHTML = head("Today", `<span class="muted">${esc(t.today || dhaka())}</span>`) + `
+      ${hot.length ? `<h2 class="td-h">Needs your attention <span class="pill pr-pending">${hot.length}</span></h2><div class="td-grid">${hot.map(card).join("")}</div>` : `<div class="msg ok">🎉 Nothing is waiting for you right now.</div>`}
+      <h2 class="td-h">Follow-ups due <span class="pill ${fu.length ? "pr-pending" : "pr-none"}">${fu.length}</span></h2>
+      ${fu.length ? `<div class="card td-fu">${fu.map((f) => `<div class="td-fur"><b>${esc(f.name)}</b><span class="pill pr-${stCls[f.status] || "new"}">${esc(ST[f.status] || f.status)}</span><span class="muted">due ${esc(f.next_follow_up)}</span><a class="b b-line b-sm" href="#/pr/customers" data-open="cust" data-q="${esc(f.name)}">Open</a></div>`).join("")}</div>` : `<p class="muted">No follow-up dates are due. Set one on a customer or an unsubmitted form.</p>`}
+      ${calm.length ? `<h2 class="td-h">All clear</h2><div class="td-grid calm">${calm.map(card).join("")}</div>` : ""}
+      <h2 class="td-h">Last ${esc(d.days || 7)} days</h2>
+      <div class="tiles">
+        <div class="tile"><small>Page views</small><b>${fmtN(d.page_views || 0)}</b></div>
+        <div class="tile"><small>Visitors</small><b>${fmtN(d.visitors || 0)}</b></div>
+        <div class="tile"><small>New members</small><b>${fmtN(d.new_members || 0)}</b></div>
+        <div class="tile"><small>New subscribers</small><b>${fmtN(d.new_subscribers || 0)}</b></div>
+        <div class="tile g"><small>PR revenue</small><b>${esc(bdt(d.pr_revenue))}</b></div>
+        <div class="tile g"><small>Listing revenue</small><b>${esc(bdt(d.listing_revenue))}</b></div>
+        <div class="tile"><small>Articles published</small><b>${fmtN(d.articles_published || 0)}</b></div>
+        <div class="tile"><small>New PR orders</small><b>${fmtN(d.pr_orders || 0)}</b></div>
+      </div>
+      <div class="card td-mail"><div><b>Weekly summary e-mail</b><p class="muted">Every Sunday morning the numbers above are e-mailed to you automatically. Press the button to send one right now as a test.</p></div><button type="button" class="b b-line" id="td-mail">✉ Send test now</button></div>
+      <div class="card td-mail"><div><b>Backup</b><p class="muted">${lastBk ? `Last backup downloaded ${bkDays === 0 ? "today" : bkDays + " day" + (bkDays === 1 ? "" : "s") + " ago"}.` : "You have not downloaded a backup yet."} Keep a recent copy of your data outside Supabase.${bkDays === null || bkDays > 30 ? " <b>A new backup is due.</b>" : ""}</p></div><a class="b ${bkDays === null || bkDays > 30 ? "b-orange" : "b-line"}" href="#/backup">Open Backup</a></div>`;
+    view.addEventListener("click", (e) => {
+      const a = e.target.closest("[data-open]"); if (a) { window.VOSB_PR_OPEN = a.dataset.open === "drafts" ? { mode: "drafts" } : a.dataset.open === "cust" ? { q: a.dataset.q || "" } : a.dataset.open === "due" ? { filter: "due" } : null; }
+      const m = e.target.closest("#td-mail"); if (!m) return;
+      busy(m, async () => {
+        const { data, error } = await sb.functions.invoke("admin-digest", { body: {} });
+        let r = data; if (error && !r) { try { r = await error.context.json(); } catch (x) { r = { ok: false, error: errMsg(error) }; } }
+        if (r && r.ok) toast("Sent to " + r.to + " ✓", "ok"); else toast((r && r.error) || "Could not send", "err");
+      });
+    });
+  }
+
+  /* ================= SEARCH ================= */
+  async function viewSearch(view, q0) {
+    view.innerHTML = head("Search") + `<div class="card"><input class="inp se-in" id="se-q" type="search" placeholder="Search a person, company, order no., TrxID, phone, e-mail or article title…" autocomplete="off" aria-label="Search everything" value="${esc(q0 || "")}"><p class="muted se-hint">Searches articles, companies, members, PR orders, payments, unsubmitted forms and subscribers.</p></div><div id="se-out"></div>`;
+    const out = $("#se-out", view), inp = $("#se-q", view); let tm, seq = 0;
+    const row = (href, a, b, open) => `<a class="se-row" href="${href}"${open ? ` data-open='${esc(JSON.stringify(open))}'` : ""}><b>${esc(a)}</b><span>${esc(b)}</span></a>`;
+    const grp = (title, items) => items && items.length ? `<h3 class="td-h">${esc(title)} <span class="pill pr-none">${items.length}</span></h3><div class="card se-grp">${items.join("")}</div>` : "";
+    const run = async () => {
+      const q = inp.value.trim(); const my = ++seq;
+      if (q.length < 2) { out.innerHTML = ""; return; }
+      out.innerHTML = `<p class="muted">Searching…</p>`;
+      try {
+        const r = must(await sb.rpc("admin_search", { p_q: q })) || {}; if (my !== seq || !view.isConnected) return;
+        const html = grp("Articles", (r.posts || []).map((x) => row("#/edit/" + x.id, x.title || "(untitled)", `${x.status}${x.publish_at ? " · " + fmtDT(x.publish_at) : ""}`)))
+          + grp("Companies", (r.companies || []).map((x) => row("#/companies/" + x.id, x.name, `${x.status || ""}${x.category ? " · " + x.category : ""}`)))
+          + grp("Members", (r.people || []).map((x) => row("#/users", x.full_name || x.email || "—", [x.email, x.phone].filter(Boolean).join(" · "))))
+          + grp("PR orders", (r.orders || []).map((x) => row("#/pr", `${x.order_no} · ${x.service}`, [x.brand, x.name, x.status, x.pay_status, x.amount != null ? bdt(x.amount) : ""].filter(Boolean).join(" · "), { q: x.order_no })))
+          + grp("Unsubmitted PR forms", (r.drafts || []).map((x) => row("#/pr", `${x.brand || x.name || "—"} · ${x.service}`, "not submitted", { mode: "drafts" })))
+          + grp("Company listing payments", (r.payments || []).map((x) => row("#/payments", `${x.invoice_no} · ${bdt(x.amount)}`, [x.status, x.trx_id, x.user_email].filter(Boolean).join(" · "))))
+          + grp("Subscribers", (r.subscribers || []).map((x) => row("#/subscribers", x.email, x.status)));
+        out.innerHTML = html || `<div class="empty"><b>No results</b>Nothing matches “${esc(q)}”.</div>`;
+      } catch (e) { if (my === seq) out.innerHTML = errCard(e); }
+    };
+    inp.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(run, 250); });
+    view.addEventListener("click", (e) => { const a = e.target.closest("[data-open]"); if (a) { try { window.VOSB_PR_OPEN = JSON.parse(a.dataset.open); } catch (x) { /* none */ } } });
+    inp.focus(); if (q0) run();
+  }
+
+  /* ================= ACTIVITY (change log) ================= */
+  const TBL = { posts: "Article", pr_orders: "PR order", pr_services: "PR service", pr_coupons: "Coupon", pr_campaigns: "Free campaign", pr_slot_groups: "PR schedule", pr_blackouts: "PR blocked day", companies: "Company", listing_payments: "Listing payment", company_valuations: "Valuation", company_investments: "Investment deal", company_interests: "Investor interest", valuation_requests: "Valuation request", company_delete_requests: "Delete request", ads: "Ad", admin_charges: "Charge", site_settings: "Setting", post_comments: "Article comment", company_reviews: "Review", company_comments: "Company comment", admin_crm: "Customer follow-up", admin_crm_notes: "Customer note", admin_team: "Team", pr_order_drafts: "Unsubmitted form" };
+  async function viewActivity(view) {
+    view.innerHTML = head("Activity log") + `<div class="msg info">Every change made from the admin — who did it, when, and what changed (old → new). Long texts such as article bodies only show “changed”. This list cannot be edited or deleted.</div>
+      <div class="co-filters pr-filters"><select class="sel" id="ac-t" aria-label="What"><option value="">Everything</option>${Object.keys(TBL).map((k) => `<option value="${k}">${esc(TBL[k])}</option>`).join("")}</select>
+        <select class="sel" id="ac-a" aria-label="Action"><option value="">All actions</option><option value="insert">Created</option><option value="update">Changed</option><option value="delete">Deleted</option></select>
+        <input class="inp" id="ac-q" type="search" placeholder="Search name, order no., who…" aria-label="Search"></div>
+      <div class="rows" id="ac-list"></div><p class="center"><button type="button" class="b b-line" id="ac-more" hidden>Load more</button></p>`;
+    const list = $("#ac-list", view), more = $("#ac-more", view), PAGE = 60; let off = 0, busyF = false, shown = 0;
+    const one = (r) => {
+      const ch = r.changes && typeof r.changes === "object" ? Object.keys(r.changes).slice(0, 8).map((k) => { const v = r.changes[k]; return Array.isArray(v) ? `<span class="ac-ch"><i>${esc(k.replace(/_/g, " "))}</i> ${esc(v[0] || "—")} <b>→</b> ${esc(v[1] || "—")}</span>` : `<span class="ac-ch"><i>${esc(k.replace(/_/g, " "))}</i> ${esc(String(v))}</span>`; }).join("") : "";
+      const act = r.action === "insert" ? ["verified", "Created"] : r.action === "delete" ? ["rejected", "Deleted"] : ["new", "Changed"];
+      return `<div class="row ac-row"><div class="ti"><h3><span class="pill pr-${act[0]}">${act[1]}</span> ${esc(TBL[r.table_name] || r.table_name)} · ${esc(r.label || r.row_id || "")}</h3><div class="meta"><span>${esc(fmtDT(r.at))}</span><span>${esc(r.actor_email || "system")}</span></div>${ch ? `<div class="ac-chs">${ch}</div>` : ""}</div></div>`;
+    };
+    async function load(reset) {
+      if (busyF) return; busyF = true; if (reset) { off = 0; shown = 0; list.innerHTML = `<p class="muted">Loading…</p>`; }
+      try {
+        let q = sb.from("admin_audit_log").select("*").order("at", { ascending: false }).order("id", { ascending: false }).range(off, off + PAGE - 1);
+        const t = $("#ac-t", view).value, a = $("#ac-a", view).value, s = $("#ac-q", view).value.trim();
+        if (t) q = q.eq("table_name", t); if (a) q = q.eq("action", a);
+        if (s) { const e = s.replace(/[%_,()]/g, " "); q = q.or(`label.ilike.%${e}%,actor_email.ilike.%${e}%`); }
+        const rows = must(await q) || [];
+        if (reset) list.innerHTML = "";
+        list.insertAdjacentHTML("beforeend", rows.map(one).join("")); shown += rows.length; off += rows.length;
+        if (!shown) list.innerHTML = `<div class="empty"><b>No activity yet</b>Changes you make from now on will appear here.</div>`;
+        more.hidden = rows.length < PAGE;
+      } catch (e) { list.innerHTML = errCard(e); }
+      busyF = false;
+    }
+    let tm; $("#ac-t", view).addEventListener("change", () => load(true)); $("#ac-a", view).addEventListener("change", () => load(true));
+    $("#ac-q", view).addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => load(true), 300); });
+    more.addEventListener("click", () => load(false));
+    load(true);
+  }
+
+  /* ================= TEAM (editors) ================= */
+  async function viewTeam(view) {
+    view.innerHTML = head("Team") + loading();
+    let rows;
+    try { rows = must(await sb.from("admin_team").select("*").order("added_at", { ascending: false })) || []; } catch (e) { view.innerHTML = head("Team") + errCard(e); return; }
+    const draw = () => {
+      view.innerHTML = head("Team") + `<div class="msg info"><b>Editors</b> can sign in to the admin with their own e-mail and password, then write, edit and publish articles and upload article pictures. They <b>cannot</b> see payments, customers, members, companies, PR orders, settings or the activity log, and they cannot delete articles. Everything they change is recorded in the Activity log. (They cannot use “Import from a link” yet.)</div>
+        <div class="card"><h2>Add an editor</h2><form id="tm-f" class="tm-f"><input class="inp" type="email" id="tm-e" placeholder="Their e-mail address" required autocomplete="off" aria-label="E-mail"><button class="b b-orange" type="submit">Add editor</button></form><p class="muted">The person must first create a free account on the website with that e-mail.</p></div>
+        <h2 class="td-h">Current team <span class="pill pr-none">${rows.filter((r) => r.active).length}</span></h2>
+        <div class="rows">${rows.length ? rows.map((r) => `<div class="row ac-row"><div class="ti"><h3>${esc(r.email)} <span class="pill pr-${r.active ? "verified" : "cancelled"}">${r.active ? "Editor" : "Removed"}</span></h3><div class="meta"><span>Added ${esc(fmtDT(r.added_at))}</span>${r.added_by ? `<span>by ${esc(r.added_by)}</span>` : ""}</div></div><div class="acts">${r.active ? `<button type="button" class="b b-red b-sm" data-rm="${esc(r.user_id)}">Remove access</button>` : `<button type="button" class="b b-line b-sm" data-back="${esc(r.email)}">Add again</button>`}</div></div>`).join("") : `<div class="empty"><b>No editors yet</b>You are the only person with admin access.</div>`}</div>`;
+      $("#tm-f", view).addEventListener("submit", (e) => { e.preventDefault(); const b = e.target.querySelector("button"); busy(b, async () => { must(await sb.rpc("admin_team_add", { p_email: $("#tm-e", view).value.trim() })); toast("Editor added ✓", "ok"); rows = must(await sb.from("admin_team").select("*").order("added_at", { ascending: false })) || []; draw(); }); });
+      $$("[data-rm]", view).forEach((b) => b.addEventListener("click", () => busy(b, async () => { if (!confirm("Remove this editor's access? They will no longer be able to open the admin.")) return; must(await sb.rpc("admin_team_remove", { p_uid: b.dataset.rm })); toast("Access removed", "ok"); rows = must(await sb.from("admin_team").select("*").order("added_at", { ascending: false })) || []; draw(); })));
+      $$("[data-back]", view).forEach((b) => b.addEventListener("click", () => busy(b, async () => { must(await sb.rpc("admin_team_add", { p_email: b.dataset.back })); toast("Editor added ✓", "ok"); rows = must(await sb.from("admin_team").select("*").order("added_at", { ascending: false })) || []; draw(); })));
+    };
+    draw();
+  }
+
+  /* ================= BACKUP ================= */
+  const BK = ["posts", "post_comments", "companies", "company_private", "company_financials", "company_valuations", "company_investments", "company_interests", "company_reviews", "company_comments", "company_documents", "listing_payments", "valuation_requests", "company_delete_requests", "pr_services", "pr_campaigns", "pr_coupons", "pr_slot_groups", "pr_blackouts", "pr_bookings", "pr_orders", "pr_order_private", "pr_order_drafts", "profiles", "subscribers", "ads", "admin_charges", "site_settings", "admin_crm", "admin_crm_notes", "admin_team", "admin_audit_log"];
+  async function viewBackup(view) {
+    const last = Number(lget("vosb-last-backup") || 0);
+    view.innerHTML = head("Backup") + `<div class="msg info">Download one file with a copy of your important data (articles, companies, orders, payments, customers, members, subscribers, settings, notes and the activity log). Keep it somewhere safe and private — it contains personal details and payment records. Do it about once a month.</div>
+      <div class="card"><p>${last ? `Last backup downloaded: <b>${esc(fmtDT(new Date(last).toISOString()))}</b>` : "No backup downloaded from this browser yet."}</p><button type="button" class="b b-orange" id="bk-go">⬇ Download full backup (JSON)</button><div id="bk-log" class="bk-log" aria-live="polite"></div>
+      <p class="muted">Uploaded pictures and files are not inside this file — they stay in Supabase Storage. To restore, the JSON can be re-imported table by table.</p></div>`;
+    $("#bk-go", view).addEventListener("click", (e) => busy(e.currentTarget, async () => {
+      const log = $("#bk-log", view); log.innerHTML = ""; const out = { app: "Voice of Startup Bangladesh", made_at: new Date().toISOString(), made_by: "admin", tables: {}, errors: {} };
+      for (const t of BK) {
+        log.insertAdjacentHTML("beforeend", `<div data-t="${t}">${esc(t)} …</div>`);
+        try { const rows = must(await fetchAll(() => sb.from(t).select("*").order("created_at", { ascending: true, nullsFirst: true }))) || []; out.tables[t] = rows; $(`[data-t="${t}"]`, log).textContent = `✓ ${t} — ${rows.length} rows`; }
+        catch (er) {
+          try { const rows = must(await fetchAll(() => sb.from(t).select("*"))) || []; out.tables[t] = rows; $(`[data-t="${t}"]`, log).textContent = `✓ ${t} — ${rows.length} rows`; }
+          catch (er2) { out.errors[t] = errMsg(er2); $(`[data-t="${t}"]`, log).textContent = `⚠ ${t} — skipped (${errMsg(er2)})`; }
+        }
+      }
+      const blob = new Blob([JSON.stringify(out)], { type: "application/json" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `vosb-backup-${new Date().toISOString().slice(0, 10)}.json`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 800);
+      lset("vosb-last-backup", String(Date.now()));
+      const n = Object.values(out.tables).reduce((s, r) => s + r.length, 0), bad = Object.keys(out.errors).length;
+      toast(`Backup downloaded — ${fmtN(n)} rows${bad ? `, ${bad} table(s) skipped` : ""}`, bad ? "err" : "ok");
+    }));
+  }
+
+  function render(h, view) {
+    if (h === "today") return viewToday(view);
+    if (h === "search" || h.indexOf("search/") === 0) return viewSearch(view, decodeURIComponent(h.slice(7)));
+    if (h === "activity") return viewActivity(view);
+    if (h === "team") return viewTeam(view);
+    if (h === "backup") return viewBackup(view);
+  }
+  async function todayCount() { try { const t = must(await sb.rpc("admin_today")) || {}; return ["pr_payments", "listing_payments", "quotes", "new_orders", "applications", "valuations", "delete_requests", "investor_new", "deals", "followups_due"].reduce((n, k) => n + Number(t[k] || 0), 0); } catch (e) { return 0; } }
+  return { handles, render, crmLoad, crmPanel: panel, crmBadge: badge, bindCrm, todayCount };
+};

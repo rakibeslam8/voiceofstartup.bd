@@ -8,6 +8,7 @@ window.VOSB_ADMIN_PR = function (X) {
   const { sb, esc, toast, modal, copyText, fmtDT, fmtN, $, $$, fetchAll } = X;
   const F = window.VOSB_PRF || { F: {}, SETS: {}, SET_OF: {}, OVR: {}, CORE: [] };
 
+  const TLS = () => (X.tools ? X.tools() : null);
   const errMsg = (e) => String((e && (e.message || e.details)) || e || "Something went wrong");
   const must = (res) => { if (res && res.error) throw new Error(errMsg(res.error)); return res ? res.data : null; };
   const bdt = (n) => (n === null || n === undefined || n === "" ? "—" : "৳" + Number(n).toLocaleString("en-IN", { maximumFractionDigits: 2 }));
@@ -130,12 +131,14 @@ window.VOSB_ADMIN_PR = function (X) {
     } catch (e) { view.innerHTML = head("PR orders") + tabs("orders") + errorCard(e); return; }
     if (!view.isConnected) return;
     await attention(true); refreshBadges();
+    const TL = TLS(); if (TL) { try { await TL.crmLoad(); TL.bindCrm(view); } catch (e) { /* notes are optional */ } }
     const ico = {}; svcs.forEach((s) => (ico[s.id] = s.icon));
     const bks = {}; bkAll.forEach((b) => (bks[b.order_id] = bks[b.order_id] || []).push(b));
     const live = rows.filter((o) => !["cancelled", "rejected"].includes(o.status));
     const paidSum = rows.filter((o) => o.pay_status === "verified" && o.kind !== "free").reduce((n, o) => n + Number(o.amount || 0), 0);
     const waiting = rows.filter((o) => o.pay_status === "pending").length, quotes = rows.filter((o) => o.kind === "quote" && o.amount == null && o.status === "new").length;
-    const st = { q: "", s: "all", p: "all", v: "all", m: "orders" }, keepMode = view._prm || "orders";
+    const pre = window.VOSB_PR_OPEN || {}; window.VOSB_PR_OPEN = null;
+    const st = { q: pre.q || "", s: "all", p: "all", v: "all", m: "orders" }, keepMode = pre.mode || view._prm || "orders";
     const svcNames = [...new Map(rows.concat(drafts).map((o) => [o.service_key, o.service_name_en])).entries()];
     view.innerHTML = head("PR orders", `<span class="exp-row"><button type="button" class="b b-line b-sm" data-exp="pr_clients" data-act="1" title="Clients with an order that is not cancelled or rejected">⬇ Active clients (CSV)</button><button type="button" class="b b-line b-sm" data-exp="pr_clients" data-act="0">⬇ All clients (CSV)</button><button type="button" class="b b-line b-sm" data-exp="pr_drafts" data-act="0" title="People who started an order but did not submit it (name, e-mail, phone)">⬇ Not submitted (CSV)</button></span>`) + tabs("orders") + `
       <div class="tiles">
@@ -147,7 +150,7 @@ window.VOSB_ADMIN_PR = function (X) {
       </div>
       <div class="exp-row pr-mode" role="tablist" aria-label="Orders or unsubmitted forms"><button type="button" class="b b-sm b-orange" data-m="orders" role="tab" aria-selected="true">Orders <span class="muted-w">${fmtN(rows.length)}</span></button><button type="button" class="b b-sm b-line" data-m="drafts" role="tab" aria-selected="false">Not submitted <span class="muted-w">${fmtN(drafts.length)}</span></button></div>
       <div class="msg info">bKash “Send Money” cannot be confirmed automatically: open your bKash app/SMS, find the TrxID shown below with the same amount, then press <b>Verify</b>. For quote orders, press <b>Manage</b> and type the price — the buyer is notified and can pay from their “My orders” page.</div>
-      <div class="co-filters pr-filters"><input class="inp" id="q" type="search" placeholder="Search order no., brand, name, phone, e-mail, TrxID…" aria-label="Search" autocomplete="off">
+      <div class="co-filters pr-filters"><input class="inp" id="q" type="search" placeholder="Search order no., brand, name, phone, e-mail, TrxID…" aria-label="Search" autocomplete="off" value="${esc(st.q)}">
         <select class="sel" id="fs" aria-label="Order status"><option value="all">All statuses</option>${ORD_ST.map((s) => `<option value="${s}">${ORD_L[s]}</option>`).join("")}</select>
         <select class="sel" id="fp" aria-label="Payment"><option value="all">All payments</option>${PAY_ST.map((s) => `<option value="${s}">${PAY_L[s]}</option>`).join("")}</select>
         <select class="sel" id="fv" aria-label="Service"><option value="all">All services</option>${svcNames.map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join("")}</select></div>
@@ -162,7 +165,8 @@ window.VOSB_ADMIN_PR = function (X) {
         return `<div class="row pr-row"><div class="th co-logo">${esc(ico[d.service_id] || "📣")}</div><div class="ti"><h3>${esc(d.service_name_en)}${d.qty > 1 ? " × " + d.qty : ""} ${pill("draft", "Not submitted")}</h3>
           <div class="meta"><span>${esc(br.brand || "—")}</span><span>${esc(br.name || "")}</span><span>${br.phone ? `<a href="tel:${esc(br.phone)}">${esc(br.phone)}</a>` : ""}</span><span>${br.email ? `<a href="mailto:${esc(br.email)}">${esc(br.email)}</a>` : d.user_email ? `<a href="mailto:${esc(d.user_email)}">${esc(d.user_email)}</a>` : ""}</span><span>Last edited ${esc(fmtDT(d.updated_at))}</span></div>
           ${br.what ? `<div class="meta"><span>${esc(String(br.what).slice(0, 240))}${String(br.what).length > 240 ? "…" : ""}</span></div>` : ""}
-          <div class="meta">${dts.length ? `<span>📅 ${dts.map((x) => esc(fmtDayS(x))).join(" · ")}</span>` : ""}${d.coupon ? `<span>Coupon <b>${esc(d.coupon)}</b></span>` : ""}${nx ? `<span>${nx} extra answer${nx === 1 ? "" : "s"}</span>` : ""}</div></div>
+          <div class="meta">${dts.length ? `<span>📅 ${dts.map((x) => esc(fmtDayS(x))).join(" · ")}</span>` : ""}${d.coupon ? `<span>Coupon <b>${esc(d.coupon)}</b></span>` : ""}${nx ? `<span>${nx} extra answer${nx === 1 ? "" : "s"}</span>` : ""}</div>
+          ${TL ? `<details class="crm-d"><summary>Follow-up &amp; notes ${TL.crmBadge(d.user_id)}</summary>${TL.crmPanel(d.user_id, br.name || br.brand || d.user_email, br.phone, br.email || d.user_email, { kind: "draft", service: d.service_name_en, brand: br.brand, svcKey: d.service_key })}</details>` : ""}</div>
           <div class="acts"><button type="button" class="b b-line b-sm" data-a="dismiss" data-id="${esc(d.id)}" title="Hide this from the list (kept in the database)">Dismiss</button></div></div>`;
       }).join("") : `<div class="empty"><b>No unsubmitted forms</b>When someone fills in the order form but does not submit it, it shows up here with their contact details.</div>`;
     };
@@ -547,6 +551,7 @@ window.VOSB_ADMIN_PR = function (X) {
     bind(view);
     view.innerHTML = head("Customers") + tabs("customers") + loadingCard();
     let ords, lps, bks, cos, profs = [];
+    const pre = window.VOSB_PR_OPEN || {}; window.VOSB_PR_OPEN = null;
     try {
       [ords, lps, bks, cos] = await Promise.all([
         fetchAll(() => sb.from("pr_orders").select("*").is("deleted_at", null).order("created_at", { ascending: false }).order("id")),
@@ -558,6 +563,7 @@ window.VOSB_ADMIN_PR = function (X) {
       if (ids.length) { try { profs = must(await sb.from("profiles").select("id,full_name,phone").in("id", ids)) || []; } catch (e) { profs = []; } }
     } catch (e) { view.innerHTML = head("Customers") + tabs("customers") + errorCard(e); return; }
     if (!view.isConnected) return;
+    const TL = TLS(); if (TL) { try { await TL.crmLoad(); TL.bindCrm(view); } catch (e) { /* notes are optional */ } }
     const prof = {}; profs.forEach((x) => (prof[x.id] = x));
     const coName = {}; cos.forEach((c) => (coName[c.id] = c.name));
     const days = {}; bks.forEach((b) => (days[b.order_id] = days[b.order_id] || []).push(b.day));
@@ -580,7 +586,7 @@ window.VOSB_ADMIN_PR = function (X) {
     C.forEach((c) => { const p = c.uid && prof[c.uid]; if (p) { if (!c.name && p.full_name) c.name = p.full_name; if (!c.phone && p.phone) c.phone = p.phone; } c.live = c.lines.filter((l) => !l.dead); c.lines.sort((a, b) => (b.at || "").localeCompare(a.at || "")); c.first = c.lines.length ? c.lines[c.lines.length - 1].at : null; c.last = c.lines.length ? c.lines[0].at : null; });
     const all = [...C.values()].filter((c) => c.lines.length);
     const payers = all.filter((c) => c.paid > 0), totalPaid = all.reduce((n, c) => n + c.paid, 0), repeat = all.filter((c) => c.live.length >= 2).length;
-    const st = { q: "", o: "paid", f: "all" };
+    const st = { q: pre.q || "", o: "paid", f: pre.filter || "all" };
     const top = payers.slice().sort((a, b) => b.paid - a.paid).slice(0, Math.max(1, Math.ceil(payers.length / 5))).map((c) => c.key);   // top 20% of paying customers = "valuable"
     view.innerHTML = head("Customers", `<span class="exp-row"><button type="button" class="b b-line b-sm" id="cu-csv" title="One row per customer: contact, total paid, number of services">⬇ Customers (CSV)</button><button type="button" class="b b-line b-sm" id="cu-csv2" title="One row per service bought, with price, payment and status">⬇ Every service (CSV)</button></span>`) + tabs("customers") + `
       <div class="tiles">
@@ -590,9 +596,9 @@ window.VOSB_ADMIN_PR = function (X) {
         <div class="tile k"><small>Bought 2+ services</small><b>${fmtN(repeat)}</b></div>
       </div>
       <div class="msg info">Everyone who placed a PR order or paid a company listing fee. <b>Paid</b> counts only verified payments; <b>Awaiting</b> is money not yet verified. ⭐ marks the top 20% of paying customers. Open a customer to see every service, its price, coupon, payment, status and publish dates.</div>
-      <div class="co-filters pr-filters"><input class="inp" id="cq" type="search" placeholder="Search name, brand, phone, e-mail, order no.…" aria-label="Search" autocomplete="off">
+      <div class="co-filters pr-filters"><input class="inp" id="cq" type="search" placeholder="Search name, brand, phone, e-mail, order no.…" aria-label="Search" autocomplete="off" value="${esc(st.q)}">
         <select class="sel" id="co" aria-label="Sort"><option value="paid">Most paid first</option><option value="n">Most services first</option><option value="recent">Most recent first</option></select>
-        <select class="sel" id="cf" aria-label="Show"><option value="all">All customers</option><option value="paying">Paying customers only</option><option value="repeat">Bought 2+ services</option><option value="due">Has unpaid / waiting</option></select></div>
+        <select class="sel" id="cf" aria-label="Show"><option value="all">All customers</option><option value="paying">Paying customers only</option><option value="repeat">Bought 2+ services</option><option value="due"${st.f === "due" ? " selected" : ""}>Has unpaid / waiting</option></select></div>
       <p class="muted co-count" id="cnt" aria-live="polite"></p><div class="rows" id="list"></div>`;
     const lineHtml = (l) => `<tr><td>${esc(fmtDT(l.at))}</td><td><b>${esc(l.ref || "")}</b></td><td>${esc(l.title)}${l.brand && l.t === "pr" ? `<br><small class="muted">${esc(l.brand)}</small>` : ""}${(l.dates || []).length ? `<br><small>📅 ${l.dates.map((d) => esc(fmtDayS(d))).join(" · ")}</small>` : ""}</td>
       <td class="n">${l.amount == null ? `<span class="pill pr-pending">Needs price</span>` : l.kind === "free" ? "Free" : esc(bdt(l.amount))}${l.discount ? `<br><small class="muted">${esc(l.coupon || "coupon")} −${esc(bdt(l.discount))}</small>` : ""}</td>
@@ -604,10 +610,11 @@ window.VOSB_ADMIN_PR = function (X) {
         && (!q || [c.name, c.email, c.phone, [...c.brands].join(" "), c.lines.map((x) => x.ref).join(" ")].some((x) => (x || "").toLowerCase().includes(q))));
       l = l.sort((a, b) => st.o === "n" ? b.live.length - a.live.length || b.paid - a.paid : st.o === "recent" ? (b.last || "").localeCompare(a.last || "") : b.paid - a.paid || b.live.length - a.live.length);
       $("#cnt", view).textContent = `${l.length} customer${l.length === 1 ? "" : "s"}`;
-      $("#list", view).innerHTML = l.length ? l.map((c) => `<details class="cu-row"><summary class="cu-sum"><div class="ti"><h3>${top.includes(c.key) ? "⭐ " : ""}${esc(c.name || c.email || "Customer")} <small>· <b>${esc(bdt(c.paid))}</b> paid</small>${c.due > 0 ? ` <span class="pill pr-pending">${esc(bdt(c.due))} awaiting</span>` : ""}</h3>
+      $("#list", view).innerHTML = l.length ? l.map((c) => `<details class="cu-row"><summary class="cu-sum"><div class="ti"><h3>${top.includes(c.key) ? "⭐ " : ""}${esc(c.name || c.email || "Customer")} <small>· <b>${esc(bdt(c.paid))}</b> paid</small>${c.due > 0 ? ` <span class="pill pr-pending">${esc(bdt(c.due))} awaiting</span>` : ""} ${TL ? TL.crmBadge(c.key) : ""}</h3>
           <div class="meta"><span>${c.brands.size ? esc([...c.brands].join(", ")) : "—"}</span><span>${c.phone ? `<a href="tel:${esc(c.phone)}">${esc(c.phone)}</a>` : ""}</span><span>${c.email ? `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : ""}</span></div>
           <div class="meta"><span><b>${fmtN(c.live.length)}</b> service${c.live.length === 1 ? "" : "s"}</span><span>First: ${esc(fmtDT(c.first))}</span><span>Last: ${esc(fmtDT(c.last))}</span></div></div></summary>
-        <table class="t cu-t"><thead><tr><th>Date</th><th>Ref</th><th>Service</th><th class="n">Price</th><th>Payment</th><th>Status</th></tr></thead><tbody>${c.lines.map(lineHtml).join("")}</tbody></table></details>`).join("") : `<div class="empty"><b>No customers</b>Nothing matches these filters.</div>`;
+        <table class="t cu-t"><thead><tr><th>Date</th><th>Ref</th><th>Service</th><th class="n">Price</th><th>Payment</th><th>Status</th></tr></thead><tbody>${c.lines.map(lineHtml).join("")}</tbody></table>
+        ${TL ? `<div class="cu-crm">${TL.crmPanel(c.key, c.name || c.email, c.phone, c.email, c.due > 0 ? (() => { const u = c.lines.find((x) => !x.dead && x.t === "pr" && x.kind === "paid" && x.pay === "none"); return u ? { kind: "due", service: u.title, amount: u.amount, ref: u.ref } : { kind: "general" }; })() : { kind: "general" })}</div>` : ""}</details>`).join("") : `<div class="empty"><b>No customers</b>Nothing matches these filters.</div>`;
     };
     paint();
     $("#cq", view).addEventListener("input", (e) => { st.q = e.target.value.trim(); paint(); });

@@ -209,7 +209,8 @@
         btn.disabled = false; btn.textContent = "Sign in"; $("#p").value = ""; $("#p").focus();
         return;
       }
-      if ((data.session.user.email || "").toLowerCase() !== ADMIN_EMAIL) {
+      ROLE = await roleOf(data.session.user);
+      if (!ROLE) {
         await sb.auth.signOut();
         msg.innerHTML = `<div class="msg err">This account is not an administrator.</div>`;
         btn.disabled = false; btn.textContent = "Sign in";
@@ -236,6 +237,8 @@
     "edit/new": '<path d="M4 20h4L19.500 8.500a2.100 2.100 0 0 0-3-3L5 17z"/><path d="m14.500 7.500 3 3"/>',
     ads: '<path d="M3.500 10v4a1 1 0 0 0 1 1H7l5.500 4V5L7 9H4.500a1 1 0 0 0-1 1z"/><path d="M16 9.200a4 4 0 0 1 0 5.600M18.500 6.700a7.500 7.500 0 0 1 0 10.600"/>',
     subscribers: '<rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="m3.500 7.500 8.500 6 8.500-6"/>',
+    today: '<rect x="3.500" y="5" width="17" height="15" rx="2.500"/><path d="M8 3v4M16 3v4M3.500 10h17"/><path d="m9 15 2 2 4-4"/>',
+    search: '<circle cx="11" cy="11" r="6.500"/><path d="m20 20-4.200-4.200"/>',
     settings: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.200"/><circle cx="9" cy="17" r="2.200"/>',
     companies: '<path d="M4 20V6.500A1.500 1.500 0 0 1 5.500 5H13a1.500 1.500 0 0 1 1.500 1.500V20"/><path d="M14.500 10H18a2 2 0 0 1 2 2v8"/><path d="M3 20h18M8 9h3M8 12.500h3M8 16h3"/>',
     users: '<circle cx="12" cy="8" r="3.600"/><path d="M4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6"/>',
@@ -245,7 +248,9 @@
     site: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>',
   };
   const svg = (k, cls) => `<svg class="ic ${cls || ""}" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
-  const NAV = [
+  let ROLE = "owner";   // "owner" or "editor" (an editor added in Admin → Team can only write articles)
+  const NAV_OWNER = [
+    { r: "today", t: "Today", s: "Today", badge: true },
     { r: "dashboard", t: "Dashboard", s: "Home" },
     { r: "visitors", t: "Visitors", s: "Visits" },
     { r: "posts", t: "Articles", s: "Posts" },
@@ -256,10 +261,21 @@
     { r: "users", t: "Users" },
     { r: "settings", t: "Settings", s: "Setup" },
   ];
+  const NAV_EDITOR = [{ r: "posts", t: "Articles", s: "Posts" }, { r: "edit/new", t: "New article", s: "New" }];
+  const navList = () => (ROLE === "editor" ? NAV_EDITOR : NAV_OWNER);
+  const homeRoute = () => (ROLE === "editor" ? "#/posts" : "#/today");
+  async function roleOf(user) {
+    const em = (user && user.email || "").toLowerCase();
+    if (em === ADMIN_EMAIL) return "owner";
+    try { const { data, error } = await sb.rpc("my_admin_role"); if (!error && data === "editor") return "editor"; } catch (e) { /* not a team member */ }
+    return null;
+  }
   /* Company Directory control centre (js/admin-co.js): users, applications, payments, reviews, investor interest */
+  /* Admin tools (js/admin-tools.js): Today, search, activity log, team, backup, follow-up notes */
+  const TL = typeof window.VOSB_ADMIN_TOOLS === "function" ? window.VOSB_ADMIN_TOOLS({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
   const CO = typeof window.VOSB_ADMIN_CO === "function" ? window.VOSB_ADMIN_CO({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
   /* Paid promotion (PR) control centre (js/admin-pr.js): orders, services, coupons, free campaigns, page stats */
-  const PR = typeof window.VOSB_ADMIN_PR === "function" ? window.VOSB_ADMIN_PR({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll, coTabs: (a) => (CO ? CO.tabsHtml(a) : "") }) : null;
+  const PR = typeof window.VOSB_ADMIN_PR === "function" ? window.VOSB_ADMIN_PR({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll, coTabs: (a) => (CO ? CO.tabsHtml(a) : ""), tools: () => TL }) : null;
   /* Push notifications (js/admin-push.js): subscribed devices, automatic article alerts, announcements */
   const PU = typeof window.VOSB_ADMIN_PUSH === "function" ? window.VOSB_ADMIN_PUSH({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
 
@@ -336,6 +352,7 @@
   let updTimer = 0, alTimer = 0;
   function startAdminApp() {
     try { if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {}); } catch (e) {}
+    if (ROLE !== "owner") { shellOn = true; return; }   // editors: no alerts, push or update checks
     const P = window.VOSB_PUSH; if (P) { try { P.setRpc((n, a) => sb.rpc(n, a)); P.sync(true); } catch (e) {} }   // links this device to the admin account
     paintInstall(); paintAlertBar();
     refreshAlerts(); if (!alTimer) { alTimer = setInterval(refreshAlerts, 60000); document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && session) refreshAlerts(); }); }
@@ -350,27 +367,28 @@
     const ini = (email.trim()[0] || "A").toUpperCase();
     app.innerHTML = `
       <header class="topbar"><div class="topbar-in">
-        <a class="brand" href="#/dashboard" aria-label="Dashboard"><img src="/assets/logo.png" alt="Voice of Startup Bangladesh" width="90" height="36"></a>
+        <a class="brand" href="${homeRoute()}" aria-label="Dashboard"><img src="/assets/logo.png" alt="Voice of Startup Bangladesh" width="90" height="36"></a>
         <span class="tag">Admin</span>
-        <nav class="tabs" id="tabs" aria-label="Admin">${NAV.map((n) => `<a href="#/${n.r}" data-r="${n.r}" title="${n.t}">${svg(n.r)}<span class="lbl">${n.t}</span>${n.badge ? '<i class="nbadge" data-badge="${n.r}" hidden></i>' : ""}</a>`).join("")}</nav>
+        <nav class="tabs" id="tabs" aria-label="Admin">${navList().map((n) => `<a href="#/${n.r}" data-r="${n.r}" title="${n.t}">${svg(n.r)}<span class="lbl">${n.t}</span>${n.badge ? `<i class="nbadge" data-badge="${n.r}" hidden></i>` : ""}</a>`).join("")}</nav>
         <span class="sp"></span>
-        <a class="bell-btn" href="#/alerts" id="alertBell" title="Admin alerts" aria-label="Admin alerts">${svg("bell")}<i id="alertBadge" hidden></i></a>
+        ${ROLE === "owner" ? `<a class="bell-btn" href="#/search" id="searchBtn" title="Search everything" aria-label="Search everything">${svg("search")}</a>` : ""}
+        <a class="bell-btn"${ROLE === "owner" ? "" : " hidden"} href="#/alerts" id="alertBell" title="Admin alerts" aria-label="Admin alerts">${svg("bell")}<i id="alertBadge" hidden></i></a>
         <button type="button" class="inst-btn" data-install hidden title="Install the admin as an app">${svg("dl", "sm")}<span>Install app</span></button>
         <a class="site-link" href="/" target="_blank" rel="noopener" title="Open the public website">${svg("site", "sm")}<span>View site</span></a>
         <div class="acct" id="acct">
           <button class="acct-btn" id="acctBtn" aria-haspopup="true" aria-expanded="false" aria-label="Account menu"><span class="av">${esc(ini)}</span><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
           <div class="acct-menu" id="acctMenu" role="menu" hidden>
-            <div class="acct-id"><span class="av lg">${esc(ini)}</span><div><b>Administrator</b><small title="${esc(email)}">${esc(email)}</small></div></div>
+            <div class="acct-id"><span class="av lg">${esc(ini)}</span><div><b>${ROLE === "editor" ? "Editor" : "Administrator"}</b><small title="${esc(email)}">${esc(email)}</small></div></div>
             <a role="menuitem" href="/" target="_blank" rel="noopener">${svg("site", "sm")}View website</a>
             <button role="menuitem" type="button" data-install hidden>${svg("dl", "sm")}Install admin app</button>
-            <a role="menuitem" href="#/settings">${svg("settings", "sm")}Settings</a>
+            ${ROLE === "owner" ? `<a role="menuitem" href="#/activity">${svg("dashboard", "sm")}Activity log</a><a role="menuitem" href="#/team">${svg("visitors", "sm")}Team</a><a role="menuitem" href="#/backup">${svg("dl", "sm")}Backup</a><a role="menuitem" href="#/settings">${svg("settings", "sm")}Settings</a>` : ""}
             <button role="menuitem" class="danger" id="out">${svg("out", "sm")}Sign out</button>
           </div>
         </div>
       </div></header>
       <div class="adm-bars"><div class="alert-bar" id="alertBar" hidden></div><div class="alert-bar upd" id="updBar" hidden></div></div>
       <main class="main" id="view"></main>
-      <nav class="bottom-nav" id="bnav" aria-label="Admin">${NAV.map((n) => `<a href="#/${n.r}" data-r="${n.r}">${svg(n.r)}<em>${n.s || n.t}</em>${n.badge ? '<i class="nbadge" data-badge="${n.r}" hidden></i>' : ""}</a>`).join("")}</nav>`;
+      <nav class="bottom-nav" id="bnav" aria-label="Admin">${navList().map((n) => `<a href="#/${n.r}" data-r="${n.r}">${svg(n.r)}<em>${n.s || n.t}</em>${n.badge ? `<i class="nbadge" data-badge="${n.r}" hidden></i>` : ""}</a>`).join("")}</nav>`;
     const btn = $("#acctBtn"), menu = $("#acctMenu");
     const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
     btn.onclick = (e) => { e.stopPropagation(); const open = menu.hidden; menu.hidden = !open; btn.setAttribute("aria-expanded", String(open)); };
@@ -382,10 +400,11 @@
     startAdminApp();
     if (CO) { try { CO.refreshBadges(true); } catch (e) {} }
     if (PR) { try { PR.refreshBadges(true); } catch (e) {} }
+    if (TL && ROLE === "owner") { const tb = () => TL.todayCount().then((n) => { $$("[data-badge='today']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); }); }); tb(); if (!window.__tdT) window.__tdT = setInterval(() => { if (session && document.visibilityState === "visible") tb(); }, 120000); }
   }
 
   function markNav(r) {
-    const base = r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r.startsWith("newsletter") ? "subscribers"
+    const base = r.startsWith("search") || r === "activity" || r === "team" || r === "backup" ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r.startsWith("newsletter") ? "subscribers"
       : (r === "companies" || r.startsWith("companies/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "valuations", "deals", "trash"].includes(r)) ? "companies"
       : (r === "users" || r === "deletions" || r === "active") ? "users" : r === "push" ? "subscribers" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
@@ -394,7 +413,8 @@
   async function router() {
     if (!session) return;
     if (!shellOn) shell();
-    const h = (location.hash || "#/dashboard").replace(/^#\/?/, "") || "dashboard";
+    let h = (location.hash || homeRoute()).replace(/^#\/?/, "") || homeRoute().slice(2);
+    if (ROLE === "editor" && !(h === "posts" || h.startsWith("edit/"))) { location.hash = "#/posts"; h = "posts"; }
     const old = $("#view");
     const view = old.cloneNode(false);   // fresh container so event listeners never pile up
     old.replaceWith(view);
@@ -403,7 +423,8 @@
     // every page: keep stat-tile numbers fitting (and add the short "≈ 1.2M" hint) whenever tiles are drawn
     try { let tm; new MutationObserver(() => { clearTimeout(tm); tm = setTimeout(() => fitTiles(view), 30); }).observe(view, { childList: true, subtree: true }); } catch (e) {}
     try {
-      if (h === "dashboard") await viewDashboard(view);
+      if (TL && ROLE === "owner" && TL.handles(h)) await TL.render(h, view);
+      else if (h === "dashboard") await viewDashboard(view);
       else if (h === "visitors") await viewVisitors(view);
       else if (h === "ads") await viewAds(view);
       else if (h === "subscribers") await viewSubscribers(view);
@@ -415,7 +436,7 @@
       else if (PU && PU.handles(h)) await PU.render(h, view);
       else if (PR && PR.handles(h)) await PR.render(h, view);
       else if (CO && CO.handles(h)) await CO.render(h, view);
-      else { location.hash = "#/dashboard"; }
+      else { location.hash = homeRoute(); }
     } catch (e) {
       console.error(e);
       if (/JWT|expired|401/i.test(String(e.message || e))) { logout("Session expired. Please sign in again."); return; }
@@ -2053,7 +2074,7 @@
   /* ---------------- boot ---------------- */
   function start() {
     shellOn = false;
-    if (!location.hash || location.hash === "#") location.hash = "#/dashboard";
+    if (!location.hash || location.hash === "#") location.hash = homeRoute();
     router();
   }
   window.addEventListener("hashchange", router);
@@ -2064,7 +2085,8 @@
   (async function init() {
     try {
       const { data } = await sb.auth.getSession();
-      if (data.session && (data.session.user.email || "").toLowerCase() === ADMIN_EMAIL) { session = data.session; start(); }
+      const rl = data.session ? await roleOf(data.session.user) : null;
+      if (data.session && rl) { ROLE = rl; session = data.session; start(); }
       else { if (data.session) await sb.auth.signOut(); renderLogin(); }
     } catch (e) { renderLogin(); }
   })();

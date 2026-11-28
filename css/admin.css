@@ -814,3 +814,34 @@ html[data-theme="dark"] .pill.pr-cancelled, html[data-theme="dark"] .pill.pr-non
 .cu-t td, .cu-t th { vertical-align: top; }
 .cu-row:focus-within { outline: 2px solid rgba(255, 117, 34, .35); }
 @media (max-width: 640px) { .cu-row > summary::after { float: none; display: block; margin-top: 6px; } }
+
+/* Admin tools: Today, search, activity, team, backup, follow-up notes */
+.td-h { font-size: 1.05rem; margin: 22px 0 10px; display: flex; align-items: center; gap: 8px; font-family: var(--font-body); font-weight: 800; }
+.td-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.td-card { display: grid; gap: 3px; align-content: start; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; text-decoration: none; color: inherit; box-shadow: var(--shadow); min-width: 0; transition: transform .12s, border-color .12s; }
+.td-card:hover { transform: translateY(-1px); border-color: var(--orange); }
+.td-card b { font-size: 1.9rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.td-card span { font-weight: 700; font-size: .92rem; overflow-wrap: anywhere; }
+.td-card small { color: var(--muted); font-size: .8rem; }
+.td-card.hot { border-color: var(--orange); background: var(--orange-soft); } .td-card.hot b { color: #b45309; }
+.td-grid.calm .td-card { box-shadow: none; opacity: .78; } .td-grid.calm .td-card b { font-size: 1.3rem; }
+.td-fu { display: grid; gap: 8px; } .td-fur { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; } .td-fur .b { margin-left: auto; }
+.td-mail { display: flex; gap: 14px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-top: 14px; } .td-mail p { margin: 4px 0 0; }
+.se-in { width: 100%; font-size: 1.05rem; padding: 12px 14px; } .se-hint { margin: 8px 0 0; }
+.se-grp { padding: 4px 6px; display: grid; }
+.se-row { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; padding: 10px 10px; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; min-width: 0; }
+.se-row:last-child { border-bottom: 0; } .se-row:hover { background: rgba(255, 117, 34, .08); }
+.se-row b { overflow-wrap: anywhere; } .se-row span { color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
+.ac-chs { display: grid; gap: 3px; margin-top: 6px; font-size: .82rem; } .ac-ch { overflow-wrap: anywhere; } .ac-ch i { font-style: normal; font-weight: 700; color: var(--muted); margin-right: 4px; } .ac-ch b { color: var(--orange); }
+.tm-f { display: flex; gap: 8px; flex-wrap: wrap; } .tm-f .inp { flex: 1 1 260px; }
+.bk-log { margin: 14px 0; display: grid; gap: 3px; font-size: .88rem; font-family: ui-monospace, monospace; }
+.crm { display: grid; gap: 10px; margin-top: 8px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 12px; background: rgba(0, 0, 0, .02); }
+.crm-row { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: end; } .crm-row label { display: grid; gap: 3px; font-size: .78rem; font-weight: 700; color: var(--muted); }
+.crm-rem { font-size: .78rem; }
+.crm-notes { display: grid; gap: 6px; } .crm-none { margin: 0; font-size: .85rem; }
+.crm-note { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; padding: 6px 8px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; font-size: .9rem; min-width: 0; } .crm-note span { flex: 1 1 200px; overflow-wrap: anywhere; } .crm-note small { color: var(--muted); }
+.crm-x { border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: .9rem; padding: 2px 6px; } .crm-x:hover { color: #a11b19; }
+.crm-add { display: flex; gap: 8px; flex-wrap: wrap; } .crm-add .inp { flex: 1 1 220px; }
+.cu-crm { padding: 0 14px 14px; } .crm-d { margin-top: 8px; } .crm-d > summary { cursor: pointer; font-size: .85rem; font-weight: 700; color: var(--orange); } .muted-w { color: var(--muted); font-weight: 600; font-size: .8rem; }
+@media (max-width: 640px) { .td-grid { grid-template-columns: 1fr 1fr; } .td-card b { font-size: 1.5rem; } .td-fur .b { margin-left: 0; } }
+html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
