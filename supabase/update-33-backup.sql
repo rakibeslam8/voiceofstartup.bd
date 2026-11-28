@@ -50,3 +50,7 @@ grant execute on function public.admin_backup_set_key(jsonb, text), public.admin
 -- _backup_auth_identities(off, lim): id, user_id, provider_id, provider, identity_data, last_sign_in_at, created_at, updated_at
 -- both: revoke all from public, anon, authenticated.
 -- Pictures & files: edge function mode {"files":true} returns signed links; tools/backup_files.mjs (run by the GitHub Action) zips + encrypts them.
+
+-- Third migration "backup_add_analytics_tables": _backup_table whitelist now also covers the visitor / page-view / dashboard data and notification data:
+-- site_visits, site_visitors, post_views, stats_daily_dim, company_view_days, company_view_stats, app_events, notifications, notif_state, push_subscriptions, push_outbox, admin_meta, admin_field_defs
+-- (deliberately NOT backed up: rate_limits [temporary], posts_excerpt_backup and posts_title_en_backup_20261119 [old manual copies]).

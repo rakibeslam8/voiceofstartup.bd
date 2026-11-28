@@ -9,8 +9,10 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
 const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
 
-const TABLES = ["posts", "post_comments", "post_likes", "companies", "company_private", "company_financials", "company_valuations", "company_investments", "company_interests", "company_reviews", "company_comments", "company_documents", "company_admin_notes", "company_delete_requests", "valuation_requests", "listing_payments", "pr_services", "pr_campaigns", "pr_coupons", "pr_slot_groups", "pr_blackouts", "pr_bookings", "pr_orders", "pr_order_private", "pr_order_drafts", "profiles", "subscribers", "campaigns", "campaign_sends", "ads", "admin_charges", "site_settings", "admin_crm", "admin_crm_notes", "admin_team", "admin_audit_log", "account_deletions", "stats_daily", "user_activity_daily", "social_accounts", "social_posts", "social_targets", "social_log"];
-const PAGE = 500;
+const TABLES = ["posts", "post_comments", "post_likes", "companies", "company_private", "company_financials", "company_valuations", "company_investments", "company_interests", "company_reviews", "company_comments", "company_documents", "company_admin_notes", "company_delete_requests", "valuation_requests", "listing_payments", "pr_services", "pr_campaigns", "pr_coupons", "pr_slot_groups", "pr_blackouts", "pr_bookings", "pr_orders", "pr_order_private", "pr_order_drafts", "profiles", "subscribers", "campaigns", "campaign_sends", "ads", "admin_charges", "site_settings", "admin_crm", "admin_crm_notes", "admin_team", "admin_audit_log", "account_deletions", "stats_daily", "user_activity_daily", "social_accounts", "social_posts", "social_targets", "social_log",
+  // visitors, page views, dashboard numbers, notifications
+  "site_visits", "site_visitors", "post_views", "stats_daily_dim", "company_view_days", "company_view_stats", "app_events", "notifications", "notif_state", "push_subscriptions", "push_outbox", "admin_meta", "admin_field_defs"];
+const PAGE = 1000;
 
 function b64(u: Uint8Array) { let s = ""; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode(...u.subarray(i, i + 0x8000)); return btoa(s); }
 async function gzip(u: Uint8Array) { const cs = new CompressionStream("gzip"); const w = cs.writable.getWriter(); w.write(u); w.close(); return new Uint8Array(await new Response(cs.readable).arrayBuffer()); }
