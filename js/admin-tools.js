@@ -257,7 +257,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   const GH_RUN = "https://github.com/rakibeslam8/voiceofstartup.bd/actions/workflows/backup.yml";
   const GH_SECRET = "https://github.com/rakibeslam8/voiceofstartup.bd/settings/secrets/actions/new";
   async function bkCfg() { try { return must(await sb.from("backup_config").select("*").eq("id", 1).maybeSingle()); } catch (e) { return null; } }
-  async function bkIndex() { try { const r = await fetch(RAW + "index.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) return []; const ix = await r.json(), a = ix.backups || []; a.files = ix.files || []; return a; } catch (e) { return null; } }
+  async function bkIndex() { try { const r = await fetch(RAW + "index.json?t=" + Date.now()); if (!r.ok) return []; const ix = await r.json(), a = ix.backups || []; a.files = ix.files || []; return a; } catch (e) { return null; } }
   const ago = (iso) => { if (!iso) return "never"; const d = Math.floor((Date.now() - new Date(iso).getTime()) / 864e5); return d <= 0 ? "today" : d + " day" + (d === 1 ? "" : "s") + " ago"; };
   const fsize = (b) => b > 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1024)) + " KB";
 

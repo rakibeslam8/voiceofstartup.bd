@@ -11,10 +11,10 @@
 
   async function loadList() {
     try {
-      var r = await fetch(BASE + "index.json?t=" + Date.now(), { cache: "no-store" });
+      var r = await fetch(BASE + "index.json?t=" + Date.now());
       if (!r.ok) throw new Error(r.status === 404 ? "No backup has been saved yet." : "HTTP " + r.status);
       var ix = await r.json(); list = ix.backups || []; fl = ix.files || [];
-    } catch (e) { list = []; listErr = e.message || "Could not load the list."; }
+    } catch (e) { list = []; fl = []; listErr = (/load failed|failed to fetch|networkerror/i.test(e.message || "") ? "Could not reach GitHub (" + e.message + "). Check the internet connection and press “Try again”." : e.message) || "Could not load the list."; }
   }
   function readText(file) { return new Promise(function (res, rej) { var fr = new FileReader(); fr.onload = function () { res(String(fr.result)); }; fr.onerror = function () { rej(new Error("Could not read the file.")); }; fr.readAsText(file); }); }
 
@@ -25,7 +25,7 @@
       '<input type="file" id="rs-key" accept=".json,application/json" aria-label="Backup key file">' + (key ? '<p class="msg ok">Key loaded · ID ' + esc(key.kid) + "</p>" : "") + "</section>" +
       '<section class="card"><h2>2 · Choose a backup</h2>' + (list === null ? "<p>Loading the list…</p>" : list.length ? '<div class="tw"><table><thead><tr><th>Saved</th><th class="n">Rows</th><th class="n">Size</th><th></th></tr></thead><tbody>' +
         list.map(function (b, i) { return "<tr><td>" + esc(when(b.created)) + (b.skipped && b.skipped.length ? ' <span class="muted">· skipped: ' + esc(b.skipped.join(", ")) + "</span>" : "") + '</td><td class="n">' + Number(b.rows || 0).toLocaleString("en-IN") + '</td><td class="n">' + size(b.bytes || 0) + '</td><td><div class="row row0"><button class="b b-orange b-sm" data-open="' + i + '"' + (key ? "" : " disabled") + '>Open</button><a class="b b-sm" href="' + esc(BASE + b.file) + '" download>Encrypted file</a></div></td></tr>'; }).join("") + "</tbody></table></div>"
-        : '<p class="msg info">' + esc(listErr || "No backups found yet.") + "</p>") +
+        : '<p class="msg info">' + esc(listErr || "No backups found yet.") + '</p><button class="b b-sm" id="rs-retry">Try again</button>') +
       '<p class="muted">Or open an encrypted file you saved earlier:</p><input type="file" id="rs-file" accept=".json,application/json" aria-label="Encrypted backup file"' + (key ? "" : " disabled") + ">" + (key ? "" : '<p class="muted">Load your key file first.</p>') + "</section>" +
       (fl.length ? '<section class="card"><h2>3 · Pictures &amp; files</h2><p class="muted">Article pictures, company logos, documents and profile photos — one ZIP per week, locked with the same key.</p><div class="tw"><table><thead><tr><th>Saved</th><th class="n">Files</th><th class="n">Size</th><th></th></tr></thead><tbody>' +
         fl.map(function (f, i) { return "<tr><td>" + esc(when(f.created)) + '</td><td class="n">' + Number(f.count || 0).toLocaleString("en-IN") + '</td><td class="n">' + size(f.bytes || 0) + '</td><td><div class="row row0"><button class="b b-orange b-sm" data-zip="' + i + '"' + (key ? "" : " disabled") + '>Unlock &amp; download ZIP</button><a class="b b-sm" href="' + esc(BASE + f.file) + '" download>Encrypted file</a></div></td></tr>'; }).join("") + "</tbody></table></div></section>" : "");
@@ -37,20 +37,21 @@
       b.onclick = async function () {
         var item = fl[Number(b.dataset.zip)]; b.disabled = true; note("Downloading " + size(item.bytes || 0) + " … then unlocking (this can take a minute).");
         try {
-          var mr = await fetch(BASE + item.meta, { cache: "no-store" }); if (!mr.ok) throw new Error("Download failed (HTTP " + mr.status + ").");
-          var er = await fetch(BASE + item.file, { cache: "no-store" }); if (!er.ok) throw new Error("Download failed (HTTP " + er.status + ").");
+          var mr = await fetch(BASE + item.meta + "?t=" + Date.now()); if (!mr.ok) throw new Error("Download failed (HTTP " + mr.status + ").");
+          var er = await fetch(BASE + item.file + "?t=" + Date.now()); if (!er.ok) throw new Error("Download failed (HTTP " + er.status + ").");
           var zip = await BK.decryptFiles(await mr.json(), await er.arrayBuffer(), key);
           BK.save("vosb-pictures-and-files-" + String(item.created).slice(0, 10) + ".zip", zip, "application/zip"); note("ZIP downloaded ✓ — open it on your computer; folders are the storage buckets (post-images, company-logos, company-docs, avatars).", "ok");
         } catch (er) { note(er.message || String(er), "err"); }
         b.disabled = false;
       };
     });
+    var rt = document.getElementById("rs-retry"); if (rt) rt.onclick = function () { list = null; listErr = ""; draw(); loadList().then(function () { if (!opened) draw(); }); };
     var ff = document.getElementById("rs-file");
     if (ff) ff.onchange = async function (e) { var f = e.target.files[0]; if (!f) return; try { await openEnv(JSON.parse(await readText(f))); } catch (er) { note(er.message || "That file could not be read.", "err"); } };
     Array.prototype.forEach.call(app.querySelectorAll("[data-open]"), function (b) {
       b.onclick = async function () {
         var item = list[Number(b.dataset.open)]; b.disabled = true; note("Downloading…");
-        try { var r = await fetch(BASE + item.file, { cache: "no-store" }); if (!r.ok) throw new Error("Download failed (HTTP " + r.status + ")."); await openEnv(await r.json()); }
+        try { var r = await fetch(BASE + item.file + "?t=" + Date.now()); if (!r.ok) throw new Error("Download failed (HTTP " + r.status + ")."); await openEnv(await r.json()); }
         catch (er) { note(er.message || String(er), "err"); b.disabled = false; }
       };
     });
