@@ -257,7 +257,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   const GH_RUN = "https://github.com/rakibeslam8/voiceofstartup.bd/actions/workflows/backup.yml";
   const GH_SECRET = "https://github.com/rakibeslam8/voiceofstartup.bd/settings/secrets/actions/new";
   async function bkCfg() { try { return must(await sb.from("backup_config").select("*").eq("id", 1).maybeSingle()); } catch (e) { return null; } }
-  async function bkIndex() { try { const r = await fetch(RAW + "index.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) return []; return (await r.json()).backups || []; } catch (e) { return null; } }
+  async function bkIndex() { try { const r = await fetch(RAW + "index.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) return []; const ix = await r.json(), a = ix.backups || []; a.files = ix.files || []; return a; } catch (e) { return null; } }
   const ago = (iso) => { if (!iso) return "never"; const d = Math.floor((Date.now() - new Date(iso).getTime()) / 864e5); return d <= 0 ? "today" : d + " day" + (d === 1 ? "" : "s") + " ago"; };
   const fsize = (b) => b > 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1024)) + " KB";
 
@@ -274,10 +274,11 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       <ol class="bk-steps">${steps.map((x) => `<li class="${x[0] ? "done" : ""}"><b>${x[0] ? "✓ " : ""}${esc(x[1])}</b><br><span class="muted">${x[2]}</span></li>`).join("")}</ol>
       <div id="bk-key-box">${keyOn ? "" : `<button type="button" class="b b-orange" id="bk-key">🔑 Create backup key</button>`}</div>
       ${keyOn ? `<div class="bk-row"><button type="button" class="b b-line" id="bk-tok">Show GitHub secret code</button><a class="b b-line" href="${GH_SECRET}" target="_blank" rel="noopener">Open GitHub secret page ↗</a><a class="b b-line" href="${GH_RUN}" target="_blank" rel="noopener">Run backup now (GitHub) ↗</a><a class="b b-line" href="/restore" target="_blank" rel="noopener">Open restore page ↗</a></div><div id="bk-tok-box"></div>` : ""}
+      ${keyOn && saved.length ? `<p class="muted">Pictures &amp; files: ${saved.files && saved.files[0] ? `latest copy ${esc(fmtDT(saved.files[0].created))} — ${fmtN(saved.files[0].count || 0)} files, ${esc(fsize(saved.files[0].bytes || 0))}` : "<b>not saved yet</b> (it is created with the next weekly run)"}</p>` : ""}
       ${keyOn && cfg.last_run_at ? `<p class="muted">Supabase last prepared a backup ${esc(ago(cfg.last_run_at))} — ${fmtN(cfg.last_rows || 0)} rows, ${esc(fsize(Number(cfg.last_bytes || 0)))} · status: ${esc(cfg.last_status || "")}</p>` : ""}
       ${Array.isArray(idx) && saved.length ? `<details><summary>Saved copies on GitHub (${saved.length})</summary><div class="tw"><table class="tbl"><thead><tr><th>Saved</th><th>Rows</th><th>Size</th><th>Key</th></tr></thead><tbody>${saved.map((b) => `<tr><td>${esc(fmtDT(b.created))}</td><td>${fmtN(b.rows || 0)}</td><td>${esc(fsize(b.bytes || 0))}</td><td>${esc(b.kid || "")}</td></tr>`).join("")}</tbody></table></div></details>` : idx === null ? `<p class="muted">Could not reach GitHub to list the saved copies right now.</p>` : ""}
       ${keyOn ? `<details><summary>Replace the key</summary><p class="muted">Only if the old key file is lost or leaked. Older copies still need the OLD key file; new copies use the new key.</p><button type="button" class="b b-line b-sm" id="bk-newkey">Create a new key</button></details>` : ""}
-      <p class="muted"><b>Not inside the backup:</b> uploaded pictures/files (only their names are listed) and member passwords (people would use “forgot password”). <b>Keep the key file in two safe places</b> (for example your Google Drive and a USB stick) — without it the backups cannot be opened by anyone.</p></div>`;
+      <p class="muted"><b>What is saved:</b> all your data, member accounts (passwords only as unreadable one-way codes) and every uploaded picture and file (a separate ZIP each week, newest 4 kept). <b>Keep the key file in two safe places</b> (for example your Google Drive and a USB stick) — without it the backups cannot be opened by anyone.</p></div>`;
   }
   function bindAuto(view) {
     const makeKey = (btn) => busy(btn, async () => {
@@ -306,7 +307,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     view.innerHTML = head("Backup") + loading();
     const [cfg, idx] = await Promise.all([bkCfg(), bkIndex()]);
     if (!view.isConnected) return;
-    view.innerHTML = head("Backup") + autoCard(cfg, idx) + `<div class="card"><h2 style="margin:0 0 6px">Download a copy now (this device)</h2><p class="muted">One readable JSON file with your important data (articles, companies, orders, payments, customers, members, subscribers, settings, notes and the activity log). Keep it private — it contains personal details and payment records.</p>
+    view.innerHTML = head("Backup") + autoCard(cfg, idx) + `<div class="card"><h2 style="margin:0 0 6px">Download a copy now (this device)</h2><p class="muted">One readable JSON file with your important data (no pictures, no passwords — the weekly backup above has those) (articles, companies, orders, payments, customers, members, subscribers, settings, notes and the activity log). Keep it private — it contains personal details and payment records.</p>
       <p>${last ? `Last downloaded here: <b>${esc(fmtDT(new Date(last).toISOString()))}</b>` : "Nothing downloaded from this browser yet."}</p><button type="button" class="b b-line" id="bk-go">⬇ Download full backup (JSON)</button><div id="bk-log" class="bk-log" aria-live="polite"></div></div>`;
     bindAuto(view);
     $("#bk-go", view).addEventListener("click", (e) => busy(e.currentTarget, async () => {

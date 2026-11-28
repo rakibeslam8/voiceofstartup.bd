@@ -27,18 +27,27 @@
     return new Uint8Array(await new Response(ds.readable).arrayBuffer());
   }
 
-  /* env = parsed *.enc.json ; keyFile = parsed private key file → backup object { created, counts, errors, data:{table:[rows]} } */
-  async function decrypt(env, keyFile) {
-    if (!env || env.format !== "vosb-backup-enc") throw new Error("That is not an encrypted VOSB backup file.");
+  async function unwrapAes(env, keyFile) {
     if (env.kid && keyFile.kid && env.kid !== keyFile.kid) throw new Error("This backup was locked with a different key (" + env.kid + "). Use the key file with that ID — yours is " + keyFile.kid + ".");
     var jwk = { kty: "RSA", n: keyFile.jwk.n, e: keyFile.jwk.e, d: keyFile.jwk.d, p: keyFile.jwk.p, q: keyFile.jwk.q, dp: keyFile.jwk.dp, dq: keyFile.jwk.dq, qi: keyFile.jwk.qi, alg: "RSA-OAEP-256", ext: false, key_ops: ["decrypt"] };
     var priv = await crypto.subtle.importKey("jwk", jwk, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["decrypt"]);
     var raw;
     try { raw = await crypto.subtle.decrypt({ name: "RSA-OAEP" }, priv, b64d(env.wrapped_key)); } catch (e) { throw new Error("The key file could not open this backup. Make sure it is the key you created in Admin → Backup."); }
-    var aes = await crypto.subtle.importKey("raw", raw, { name: "AES-GCM" }, false, ["decrypt"]);
-    var plain;
+    return crypto.subtle.importKey("raw", raw, { name: "AES-GCM" }, false, ["decrypt"]);
+  }
+
+  /* env = parsed *.enc.json ; keyFile = parsed private key file → backup object { created, counts, errors, data:{table:[rows]} } */
+  async function decrypt(env, keyFile) {
+    if (!env || env.format !== "vosb-backup-enc") throw new Error("That is not an encrypted VOSB backup file.");
+    var aes = await unwrapAes(env, keyFile), plain;
     try { plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64d(env.iv) }, aes, b64d(env.data)); } catch (e) { throw new Error("The backup file is damaged (it failed its integrity check)."); }
     return JSON.parse(td.decode(await gunzip(new Uint8Array(plain))));
+  }
+  /* pictures & files: meta = parsed *.meta.json, bytes = ArrayBuffer of the matching *.enc → ArrayBuffer of the .zip */
+  async function decryptFiles(meta, bytes, keyFile) {
+    if (!meta || meta.format !== "vosb-files-enc") throw new Error("That is not a VOSB pictures-and-files backup.");
+    var aes = await unwrapAes(meta, keyFile);
+    try { return await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64d(meta.iv) }, aes, bytes); } catch (e) { throw new Error("The pictures-and-files backup is damaged (it failed its integrity check)."); }
   }
 
   function csvCell(v) {
@@ -59,5 +68,5 @@
     var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type: type || "text/plain" })); a.download = name;
     document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800);
   }
-  window.VOSB_BK = { makeKeyPair: makeKeyPair, parseKeyFile: parseKeyFile, decrypt: decrypt, toCSV: toCSV, save: save, kidOf: kidOf };
+  window.VOSB_BK = { makeKeyPair: makeKeyPair, parseKeyFile: parseKeyFile, decrypt: decrypt, decryptFiles: decryptFiles, toCSV: toCSV, save: save, kidOf: kidOf };
 })();

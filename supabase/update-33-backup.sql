@@ -44,3 +44,9 @@ end $$;
 -- (full bodies: see the applied migration "backup_export_support")
 revoke all on function public.admin_backup_set_key(jsonb, text), public.backup_token_ok(text), public.admin_backup_token() from public, anon;
 grant execute on function public.admin_backup_set_key(jsonb, text), public.admin_backup_token() to authenticated;
+
+-- Second migration "backup_auth_with_passwords": member accounts WITH password hashes + identities (service role only, ends up inside the ENCRYPTED backup)
+-- _backup_auth_users(off, lim): id, instance_id, aud, role, email, encrypted_password, email_confirmed_at, phone, phone_confirmed_at, raw_app_meta_data, raw_user_meta_data, is_super_admin, created_at, updated_at, last_sign_in_at, banned_until, is_anonymous
+-- _backup_auth_identities(off, lim): id, user_id, provider_id, provider, identity_data, last_sign_in_at, created_at, updated_at
+-- both: revoke all from public, anon, authenticated.
+-- Pictures & files: edge function mode {"files":true} returns signed links; tools/backup_files.mjs (run by the GitHub Action) zips + encrypts them.

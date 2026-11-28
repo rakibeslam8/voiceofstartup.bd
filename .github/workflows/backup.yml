@@ -1,10 +1,11 @@
 name: Weekly encrypted backup
 
 # Every Sunday (and on demand: Actions -> "Weekly encrypted backup" -> Run workflow) this asks the Supabase function
-# "backup-export" for an ENCRYPTED copy of the database and keeps the newest 12 copies on the "backups" branch.
-# The copies are unreadable without the private key file the owner downloaded from Admin -> Backup.
+# "backup-export" for an ENCRYPTED copy of the database AND of all uploaded pictures/files, and keeps them on the "backups" branch
+# (data: newest 12 copies, pictures & files: newest 4 copies).
+# Everything is unreadable without the private key file the owner downloaded from Admin -> Backup.
 # Download them any time, without logging in, from https://www.voiceofstartup.bd/restore
-# One-time setup: repo Settings -> Secrets and variables -> Actions -> New repository secret -> BACKUP_TOKEN (value shown once in Admin -> Backup).
+# One-time setup: repo Settings -> Secrets and variables -> Actions -> New repository secret -> BACKUP_TOKEN (value shown in Admin -> Backup).
 on:
   schedule:
     - cron: "17 21 * * 6"   # Saturday 21:17 UTC = Sunday 03:17 Bangladesh time
@@ -20,18 +21,27 @@ concurrency:
 jobs:
   backup:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       FN_URL: https://hpanuojuazdqolgkafqg.supabase.co/functions/v1/backup-export
       KEEP: "12"
+      KEEP_FILES: "4"
     steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: tools
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "20"
+
       - name: Check the secret
         env:
           BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
         run: |
           if [ -z "$BACKUP_TOKEN" ]; then echo "::error::The repository secret BACKUP_TOKEN is missing. Add it (see Admin -> Backup)."; exit 1; fi
 
-      - name: Export (encrypted)
+      - name: Export database (encrypted)
+        id: data
         env:
           BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
         run: |
@@ -43,6 +53,14 @@ jobs:
             if (e.format !== "vosb-backup-enc" || !e.wrapped_key || !e.iv || !e.data) { console.error("Not a valid encrypted backup"); process.exit(1); }
             console.log("OK:", e.rows, "rows,", e.tables, "tables, key", e.kid, e.failed && e.failed.length ? "SKIPPED: " + e.failed.join(",") : "");
           '
+
+      - name: Export pictures and files (encrypted)
+        id: files
+        continue-on-error: true
+        env:
+          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
+          OUT_DIR: filesout
+        run: node tools/backup_files.mjs
 
       - name: Save on the backups branch
         env:
@@ -57,21 +75,28 @@ jobs:
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           if git ls-remote --exit-code --heads origin backups >/dev/null 2>&1; then
             git fetch -q --depth=1 origin backups
-            git checkout -q -b backups FETCH_HEAD
-          else
-            git checkout -q --orphan backups
+            git checkout -q -b old FETCH_HEAD
           fi
+          # always a fresh single commit that carries the kept files over, so old copies do not pile up in the repository history
+          git checkout -q --orphan backups
           cp ../backup.json "vosb-backup-${stamp}.enc.json"
-          # keep only the newest $KEEP files
+          if [ "${{ steps.files.outcome }}" = "success" ]; then cp ../filesout/vosb-files-* . ; fi
           ls -1 vosb-backup-*.enc.json | sort -r | tail -n +$((KEEP + 1)) | xargs -r rm -f
+          for old in $(ls -1 vosb-files-*.enc 2>/dev/null | sort -r | tail -n +$((KEEP_FILES + 1))); do rm -f "$old" "${old%.enc}.meta.json"; done
           node -e '
             const fs = require("fs");
-            const files = fs.readdirSync(".").filter((f) => /^vosb-backup-.*\.enc\.json$/.test(f)).sort().reverse();
-            const list = files.map((f) => { const e = JSON.parse(fs.readFileSync(f, "utf8")); return { file: f, created: e.created, rows: e.rows, tables: e.tables, kid: e.kid, bytes: fs.statSync(f).size, skipped: e.failed || [] }; });
-            fs.writeFileSync("index.json", JSON.stringify({ updated: new Date().toISOString(), backups: list }, null, 1));
+            const list = fs.readdirSync(".").filter((f) => /^vosb-backup-.*\.enc\.json$/.test(f)).sort().reverse().map((f) => { const e = JSON.parse(fs.readFileSync(f, "utf8")); return { file: f, created: e.created, rows: e.rows, tables: e.tables, kid: e.kid, bytes: fs.statSync(f).size, skipped: e.failed || [] }; });
+            const files = fs.readdirSync(".").filter((f) => /^vosb-files-.*\.meta\.json$/.test(f)).sort().reverse().map((f) => { const m = JSON.parse(fs.readFileSync(f, "utf8")); const enc = f.replace(".meta.json", ".enc"); return { meta: f, file: enc, created: m.created, count: m.count, kid: m.kid, bytes: fs.existsSync(enc) ? fs.statSync(enc).size : 0 }; });
+            fs.writeFileSync("index.json", JSON.stringify({ updated: new Date().toISOString(), backups: list, files }, null, 1));
           '
           printf '%s\n' "# Encrypted backups" "" "These files are encrypted. Only the private key file kept by the owner can open them." "Restore page: https://www.voiceofstartup.bd/restore" > README.md
           git add -A
           git commit -q -m "Encrypted backup ${stamp}"
           git push -q --force origin backups
-          echo "Saved vosb-backup-${stamp}.enc.json"
+          echo "Saved backup ${stamp}"; ls -la
+
+      - name: Report a problem with the pictures/files step
+        if: steps.files.outcome == 'failure'
+        run: |
+          echo "::error::The database backup was saved, but the pictures-and-files backup FAILED. See the 'Export pictures and files' step."
+          exit 1
