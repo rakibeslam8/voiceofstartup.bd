@@ -85,16 +85,16 @@
     const P = 24, SORTS = { feat: "featured.desc,verified.desc,published_at.desc", rated: "rating_avg.desc,rating_count.desc,published_at.desc", new: "published_at.desc", verified: "verified.desc,featured.desc,published_at.desc", valued: "vosb_valuation.desc.nullslast,published_at.desc" };
     const SLAB = { feat: ["বাছাইকৃত", "Featured first"], rated: ["সর্বোচ্চ রেটিং", "Top rated"], new: ["নতুন", "Newest"], verified: ["ভেরিফাইড আগে", "Verified first"], valued: ["VOSB ভ্যালুয়েশন", "VOSB-valued"] };
     const u = new URLSearchParams(location.search);
-    const st = { q: (u.get("q") || "").slice(0, 60), cat: u.get("cat") || "", stage: u.get("stage") || "", div: u.get("div") || "", sort: SORTS[u.get("sort")] ? u.get("sort") : "feat", items: [], total: 0, state: "loading" };
+    const st = { q: (u.get("q") || "").slice(0, 60), cat: u.get("cat") || "", stage: u.get("stage") || "", div: u.get("div") || "", inv: u.get("invest") === "1", sort: SORTS[u.get("sort")] ? u.get("sort") : "feat", items: [], total: 0, state: "loading" };
     const clean = (s) => String(s).replace(/[,()*%\\"'`:;.<>&=#?]/g, " ").replace(/\s+/g, " ").trim();
-    const sync = () => { const p = new URLSearchParams(); if (st.q) p.set("q", st.q); if (st.cat) p.set("cat", st.cat); if (st.stage) p.set("stage", st.stage); if (st.div) p.set("div", st.div); if (st.sort !== "feat") p.set("sort", st.sort); try { history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : "")); } catch (e) {} };
+    const sync = () => { const p = new URLSearchParams(); if (st.q) p.set("q", st.q); if (st.cat) p.set("cat", st.cat); if (st.stage) p.set("stage", st.stage); if (st.div) p.set("div", st.div); if (st.inv) p.set("invest", "1"); if (st.sort !== "feat") p.set("sort", st.sort); try { history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : "")); } catch (e) {} };
     const sel = (id, ph, list, val) => `<label class="co-sel"><span class="sr">${ph}</span><select id="${id}"><option value="">${ph}</option>${list.map((o) => `<option value="${esc(o[0])}"${o[0] === val ? " selected" : ""}>${esc(o[1])}</option>`).join("")}</select></label>`;
     function drawFilters() {
-      fbox.innerHTML = `<div class="co-chips" role="group" aria-label="${T("বিষয়", "Industry")}"><button type="button" class="${st.cat ? "" : "on"}" data-cat="">${T("সব", "All")}</button>${(CO.industries || []).map((i) => `<button type="button" class="${st.cat === i.id ? "on" : ""}" data-cat="${esc(i.id)}">${esc(pickL(i))}</button>`).join("")}</div>
+      fbox.innerHTML = `<div class="co-chiprow"><button type="button" class="co-inv${st.inv ? " on" : ""}" data-inv aria-pressed="${st.inv ? "true" : "false"}" title="${T("শুধু যেসব কোম্পানি এখন বিনিয়োগ নিচ্ছে", "Only companies that are seeking investment now")}">💼 ${T("বিনিয়োগে উন্মুক্ত", "Open to invest")}${stats.open != null ? ` <b>${nd(stats.open)}</b>` : ""}</button><div class="co-chips" role="group" aria-label="${T("বিষয়", "Industry")}"><button type="button" class="${st.cat ? "" : "on"}" data-cat="">${T("সব", "All")}</button>${(CO.industries || []).map((i) => `<button type="button" class="${st.cat === i.id ? "on" : ""}" data-cat="${esc(i.id)}">${esc(pickL(i))}</button>`).join("")}</div></div>
         <div class="co-selrow">${sel("co-stage", T("সব ধাপ", "Any stage"), (CO.stages || []).map((s) => [s.id, pickL(s)]), st.stage)}${sel("co-div", T("সব বিভাগ", "Any division"), Object.keys(CO.divisions || {}).map((d) => [d, d]), st.div)}
         <label class="co-sel"><span class="sr">${T("সাজান", "Sort")}</span><select id="co-sort">${Object.keys(SORTS).map((k) => `<option value="${k}"${k === st.sort ? " selected" : ""}>${T(SLAB[k][0], SLAB[k][1])}</option>`).join("")}</select></label></div>`;
     }
-    function drawBar() { bar.innerHTML = st.state === "ready" ? `<span>${T(`${nd(st.total)}টি কোম্পানি`, `${st.total} ${st.total === 1 ? "company" : "companies"}`)}${st.q ? ` · “${esc(st.q)}”` : ""}</span>${st.q || st.cat || st.stage || st.div ? `<button type="button" class="co-clear" data-co-clear>${T("ফিল্টার মুছুন", "Clear filters")}</button>` : ""}` : ""; }
+    function drawBar() { bar.innerHTML = st.state === "ready" ? `<span>${T(`${nd(st.total)}টি কোম্পানি`, `${st.total} ${st.total === 1 ? "company" : "companies"}`)}${st.q ? ` · “${esc(st.q)}”` : ""}</span>${st.q || st.cat || st.stage || st.div || st.inv ? `<button type="button" class="co-clear" data-co-clear>${T("ফিল্টার মুছুন", "Clear filters")}</button>` : ""}` : ""; }
     function drawGrid() {
       grid.setAttribute("aria-busy", st.state === "loading" ? "true" : "false");
       grid.innerHTML = st.state === "error" ? errHtml() : st.items.length ? st.items.map(card).join("") + (st.state === "loading" ? skel(3) : "") : st.state === "loading" ? skel(6) : emptyHtml();
@@ -109,22 +109,24 @@
       if (st.cat) path += "&category=eq." + encodeURIComponent(st.cat);
       if (st.stage) path += "&stage=eq." + encodeURIComponent(st.stage);
       if (st.div) path += "&division=eq." + encodeURIComponent(st.div);
+      if (st.inv) path += "&invest_open=eq.true";
       const q = clean(st.q); if (q) path += `&or=(name.ilike.*${encodeURIComponent(q)}*,name_bn.ilike.*${encodeURIComponent(q)}*,tagline.ilike.*${encodeURIComponent(q)}*,tagline_bn.ilike.*${encodeURIComponent(q)}*,tagline_en.ilike.*${encodeURIComponent(q)}*)`;
       try { const r = await rest(path, true); st.items = st.items.concat(r.rows); st.total = Math.max(r.total, st.items.length); st.state = "ready"; } catch (e) { st.state = "error"; }
       drawGrid();
     }
     const draw = () => { drawFilters(); drawGrid(); const n = $("#co-note"); if (n) n.textContent = T(`৳${nd(CO.fee || 1000)} একবারের ফি — চিরকালের জন্য লিস্টেড`, `৳${CO.fee || 1000} one-time — listed forever`); if (qin) qin.value = st.q; };
-    fbox.addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (!b) return; st.cat = b.dataset.cat; sync(); drawFilters(); load(true); });
+    fbox.addEventListener("click", (e) => { if (e.target.closest("[data-inv]")) { st.inv = !st.inv; sync(); drawFilters(); drawStats(); load(true); return; } const b = e.target.closest("[data-cat]"); if (!b) return; st.cat = b.dataset.cat; sync(); drawFilters(); load(true); });
     fbox.addEventListener("change", (e) => { if (e.target.id === "co-stage") st.stage = e.target.value; else if (e.target.id === "co-div") st.div = e.target.value; else if (e.target.id === "co-sort") st.sort = e.target.value; else return; sync(); load(true); });
     form.addEventListener("submit", (e) => { e.preventDefault(); st.q = qin.value.trim().slice(0, 60); sync(); load(true); });
     more.addEventListener("click", () => load(false));
     document.addEventListener("click", (e) => {
       if (e.target.closest("[data-co-retry]")) load(true);
-      if (e.target.closest("[data-co-clear]")) { st.q = st.cat = st.stage = st.div = ""; st.sort = "feat"; sync(); draw(); load(true); }
+      if (e.target.closest("[data-co-clear]")) { st.q = st.cat = st.stage = st.div = ""; st.inv = false; st.sort = "feat"; sync(); draw(); drawStats(); load(true); }
+      const tile = e.target.closest("[data-inv-tile]"); if (tile) { st.inv = !st.inv; sync(); drawFilters(); drawStats(); load(true); if (st.inv) { const f = $("#co-filters"); if (f && f.scrollIntoView) f.scrollIntoView({ behavior: "smooth", block: "center" }); } }
     });
     const stats = { n: null, open: null, val: null };
-    const drawStats = () => { const el = $("#co-stats"); if (!el) return; if (stats.n == null) { el.innerHTML = ""; return; } el.innerHTML = [[stats.n, T("লিস্টেড কোম্পানি", "Listed companies")], [stats.open, T("বিনিয়োগে উন্মুক্ত", "Open to invest")], [stats.val, T("ভ্যালুয়েশনসহ", "With valuation")]].map((x) => `<div class="co-stat"><b>${nd(x[0] || 0)}</b><span>${x[1]}</span></div>`).join(""); };
-    (async () => { try { const base = "companies?select=id&status=eq.published&limit=1"; const [a, b, c] = await Promise.all([rest(base, true), rest(base + "&invest_open=eq.true", true), rest(base + "&vosb_valuation=not.is.null", true)]); stats.n = a.total; stats.open = b.total; stats.val = c.total; drawStats(); } catch (e) { /* stats are optional */ } })();
+    const drawStats = () => { const el = $("#co-stats"); if (!el) return; if (stats.n == null) { el.innerHTML = ""; return; } el.innerHTML = [[stats.n, T("লিস্টেড কোম্পানি", "Listed companies")], [stats.open, T("বিনিয়োগে উন্মুক্ত", "Open to invest"), 1], [stats.val, T("ভ্যালুয়েশনসহ", "With valuation")]].map((x) => x[2] ? `<button type="button" class="co-stat co-stat-btn${st.inv ? " on" : ""}" data-inv-tile aria-pressed="${st.inv ? "true" : "false"}"><b>${nd(x[0] || 0)}</b><span>${x[1]}</span></button>` : `<div class="co-stat"><b>${nd(x[0] || 0)}</b><span>${x[1]}</span></div>`).join(""); };
+    (async () => { try { const base = "companies?select=id&status=eq.published&limit=1"; const [a, b, c] = await Promise.all([rest(base, true), rest(base + "&invest_open=eq.true", true), rest(base + "&vosb_valuation=not.is.null", true)]); stats.n = a.total; stats.open = b.total; stats.val = c.total; drawStats(); drawFilters(); } catch (e) { /* stats are optional */ } })();
     U().onRender(() => { draw(); drawStats(); });
     draw(); load(true);
   }
