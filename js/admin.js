@@ -247,6 +247,7 @@
     dl: '<path d="M12 4v10m0 0 4-4m-4 4-4-4"/><path d="M5 19h14"/>',
     bell: '<path d="M6 9a6 6 0 0 1 12 0c0 6 2.500 7.500 2.500 7.500h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/>',
     inbox: '<path d="M4 13l2.500-7h11L20 13"/><path d="M4 13v5a1.500 1.500 0 0 0 1.500 1.500h13A1.500 1.500 0 0 0 20 18v-5h-4.500a3.500 3.500 0 0 1-7 0z"/>',
+    more: '<circle cx="5" cy="12" r="1.700" fill="currentColor"/><circle cx="12" cy="12" r="1.700" fill="currentColor"/><circle cx="19" cy="12" r="1.700" fill="currentColor"/>',
     site: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>',
   };
   const svg = (k, cls) => `<svg class="ic ${cls || ""}" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
@@ -267,6 +268,16 @@
   const NAV_EDITOR = [{ r: "posts", t: "Articles", s: "Posts" }, { r: "edit/new", t: "New article", s: "New" }, { r: "inbox", t: "News inbox", s: "Inbox", badge: true }];
   const navList = () => (ROLE === "editor" ? NAV_EDITOR : NAV_OWNER);
   const homeRoute = () => (ROLE === "editor" ? "#/posts" : "#/today");
+  /* phone / tablet bottom bar: 4 main tabs + "More" (a sheet with every other page). An editor has only 3 pages, so no "More". */
+  const BN_MAIN = ["today", "posts", "edit/new", "inbox"];
+  const bottomNav = () => {
+    const L = navList(), badge = (n) => (n.badge ? `<i class="nbadge" data-badge="${n.r}" hidden></i>` : "");
+    const main = ROLE === "editor" ? L : L.filter((n) => BN_MAIN.includes(n.r)).sort((a, b) => BN_MAIN.indexOf(a.r) - BN_MAIN.indexOf(b.r));
+    const rest = ROLE === "editor" ? [] : L.filter((n) => !BN_MAIN.includes(n.r));
+    const tab = (n) => `<a href="#/${n.r}" data-r="${n.r}"${n.r === "edit/new" ? ' class="bn-new"' : ""}><span class="bn-ic">${svg(n.r)}</span><em>${n.s || n.t}</em>${badge(n)}</a>`;
+    return `<nav class="bottom-nav" id="bnav" aria-label="Admin">${main.map(tab).join("")}${rest.length ? `<button type="button" class="bn-more" id="bnMore" aria-haspopup="dialog" aria-expanded="false" aria-controls="bnSheet"><span class="bn-ic">${svg("more")}</span><em>More</em><i class="nbadge bn-dot" id="bnMoreDot" hidden></i></button>` : ""}</nav>
+      ${rest.length ? `<div class="bn-sheet" id="bnSheet" hidden><div class="bn-bg" data-bn-close></div><div class="bn-panel" role="dialog" aria-modal="true" aria-label="All admin pages"><div class="bn-grab" aria-hidden="true"></div><div class="bn-grid">${rest.map((n) => `<a href="#/${n.r}" data-r="${n.r}"><span class="bn-ic">${svg(n.r)}</span><span class="bn-l">${n.t}</span>${badge(n)}</a>`).join("")}<a href="#/activity" data-r="activity"><span class="bn-ic">${svg("dashboard")}</span><span class="bn-l">Activity log</span></a><a href="/" target="_blank" rel="noopener"><span class="bn-ic">${svg("site")}</span><span class="bn-l">View website</span></a></div></div></div>` : ""}`;
+  };
   async function roleOf(user) {
     const em = (user && user.email || "").toLowerCase();
     if (em === ADMIN_EMAIL) return "owner";
@@ -391,9 +402,19 @@
       </div></header>
       <div class="adm-bars"><div class="alert-bar" id="alertBar" hidden></div><div class="alert-bar upd" id="updBar" hidden></div></div>
       <main class="main" id="view"></main>
-      <nav class="bottom-nav" id="bnav" aria-label="Admin">${navList().map((n) => `<a href="#/${n.r}" data-r="${n.r}">${svg(n.r)}<em>${n.s || n.t}</em>${n.badge ? `<i class="nbadge" data-badge="${n.r}" hidden></i>` : ""}</a>`).join("")}</nav>`;
+      ${bottomNav()}`;
     const btn = $("#acctBtn"), menu = $("#acctMenu");
     const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
+    { const sheet = $("#bnSheet"), more = $("#bnMore");
+      if (sheet && more) {
+        const setSheet = (open) => { sheet.hidden = !open; more.setAttribute("aria-expanded", String(open)); document.body.classList.toggle("bn-lock", open); };
+        more.onclick = () => setSheet(sheet.hidden);
+        sheet.addEventListener("click", (e) => { if (e.target.closest("[data-bn-close]") || e.target.closest("a")) setSheet(false); });
+        document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !sheet.hidden) { setSheet(false); more.focus(); } });
+        window.addEventListener("hashchange", () => setSheet(false));
+        const dot = () => { const d = $("#bnMoreDot"); if (d) d.hidden = !$$("#bnSheet .nbadge").some((b) => !b.hidden); };
+        setInterval(dot, 2500); setTimeout(dot, 1000);
+      } }
     btn.onclick = (e) => { e.stopPropagation(); const open = menu.hidden; menu.hidden = !open; btn.setAttribute("aria-expanded", String(open)); };
     menu.addEventListener("click", (e) => { if (e.target.closest("a")) close(); });
     document.addEventListener("click", (e) => { if (!menu.hidden && !e.target.closest("#acct")) close(); });
@@ -412,6 +433,7 @@
       : (r === "companies" || r.startsWith("companies/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "valuations", "deals", "trash"].includes(r)) ? "companies"
       : (r === "users" || r === "deletions" || r === "active") ? "users" : r === "push" ? "subscribers" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
+    { const mo = $("#bnMore"); if (mo) mo.classList.toggle("on", !!$("#bnSheet [data-r].on")); }
   }
 
   async function router() {
