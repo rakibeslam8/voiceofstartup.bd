@@ -1,8 +1,8 @@
 // Voice of Startup Bangladesh — "Import from link" for the admin article editor.
-// The signed-in ADMIN pastes a web address; this function reads the page on the server (browsers cannot, because of CORS),
+// The signed-in owner or editor pastes a web address; this function reads the page on the server (browsers cannot, because of CORS),
 // extracts title / summary / cover / article text / links / pictures + captions, copies the pictures into our own storage
-// (post-images bucket — done by the admin's browser, which also compresses them) and returns a draft in the editor's Markdown-lite format. Nothing is saved to the articles table here.
-// Safety: admin only; http/https only; private & internal addresses are refused (also after redirects); size and time limits.
+// (post-images bucket — done by the writer's browser, which also compresses them) and returns a draft in the editor's Markdown-lite format. Nothing is saved to the articles table here.
+// Safety: owner/editor accounts only; http/https only; private & internal addresses are refused (also after redirects); size and time limits.
 import { extract, absUrl } from "./extract.ts";
 
 const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
@@ -16,6 +16,23 @@ const cors = (req: Request) => ({
   "Access-Control-Allow-Headers": "authorization, content-type, apikey, x-client-info", "Access-Control-Allow-Methods": "POST, OPTIONS", "Vary": "Origin",
 });
 const json = (req: Request, body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors(req), "Content-Type": "application/json" } });
+
+/* ---------- who is calling: the owner, or an active editor on the team list (admin_team). Anyone else is refused. ---------- */
+async function whoIs(tok: string): Promise<"owner" | "editor" | null> {
+  if (!tok) return null;
+  try {
+    const u = await fetch(`${URL_}/auth/v1/user`, { headers: { apikey: KEY, Authorization: "Bearer " + tok } });
+    if (!u.ok) return null;
+    const j = await u.json(); const id = String(j?.id || "");
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) return null;
+    if (String(j?.email || "").toLowerCase() === ADMIN_EMAIL && id === ADMIN_ID) return "owner";
+    const r = await fetch(`${URL_}/rest/v1/admin_team?select=user_id&user_id=eq.${id}&active=eq.true&role=eq.editor&limit=1`,
+      { headers: { apikey: KEY, ...(KEY.startsWith("eyJ") ? { Authorization: "Bearer " + KEY } : {}) } });
+    if (!r.ok) return null;
+    const rows = await r.json();
+    return Array.isArray(rows) && rows.length ? "editor" : null;
+  } catch { return null; }
+}
 
 /* ---------- address safety ---------- */
 function privateIp(ip: string): boolean {
@@ -87,11 +104,9 @@ async function relayImage(req: Request, src: string, page: string): Promise<Resp
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors(req) });
   if (req.method !== "POST") return json(req, { ok: false, error: "POST only" }, 405);
-  // admin only
+  // owner or active editor only
   const tok = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
-  let admin = false;
-  if (tok) { try { const u = await fetch(`${URL_}/auth/v1/user`, { headers: { apikey: KEY, Authorization: "Bearer " + tok } }); if (u.ok) { const j = await u.json(); admin = String(j?.email || "").toLowerCase() === ADMIN_EMAIL && j?.id === ADMIN_ID; } } catch { /* */ } }
-  if (!admin) return json(req, { ok: false, error: "Admin sign-in required." }, 401);
+  if (!(await whoIs(tok))) return json(req, { ok: false, error: "Sign in with your admin or editor account to import." }, 401);
 
   let payload: any = {}; try { payload = await req.json(); } catch { /* */ }
   if (payload && payload.image) {
