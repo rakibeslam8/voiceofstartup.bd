@@ -1,0 +1,63 @@
+/* Voice of Startup Bangladesh — /restore : open an encrypted weekly backup without logging in. Needs the private key file made in Admin → Backup. */
+(function () {
+  "use strict";
+  var BASE = "https://raw.githubusercontent.com/rakibeslam8/voiceofstartup.bd/backups/";
+  var app = document.getElementById("rs-app"), BK = window.VOSB_BK;
+  var key = null, list = null, listErr = "", opened = null;
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function when(iso) { try { return new Date(iso).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Dhaka" }) + " (BD)"; } catch (e) { return iso || ""; } }
+  function size(b) { return b > 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1024)) + " KB"; }
+  function note(msg, kind) { var n = document.getElementById("rs-note"); if (n) n.innerHTML = msg ? '<p class="msg ' + (kind || "info") + '" role="status">' + esc(msg) + "</p>" : ""; }
+
+  async function loadList() {
+    try {
+      var r = await fetch(BASE + "index.json?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) throw new Error(r.status === 404 ? "No backup has been saved yet." : "HTTP " + r.status);
+      list = (await r.json()).backups || [];
+    } catch (e) { list = []; listErr = e.message || "Could not load the list."; }
+  }
+  function readText(file) { return new Promise(function (res, rej) { var fr = new FileReader(); fr.onload = function () { res(String(fr.result)); }; fr.onerror = function () { rej(new Error("Could not read the file.")); }; fr.readAsText(file); }); }
+
+  function draw() {
+    if (opened) return drawResult();
+    app.innerHTML = '<div id="rs-note"></div>' +
+      '<section class="card"><h2>1 · Your key file</h2><p class="muted">The file you downloaded when you pressed “Create backup key” (named like <b>vosb-backup-KEY-…json</b>). Without it nobody — not even us — can open a backup.</p>' +
+      '<input type="file" id="rs-key" accept=".json,application/json" aria-label="Backup key file">' + (key ? '<p class="msg ok">Key loaded · ID ' + esc(key.kid) + "</p>" : "") + "</section>" +
+      '<section class="card"><h2>2 · Choose a backup</h2>' + (list === null ? "<p>Loading the list…</p>" : list.length ? '<div class="tw"><table><thead><tr><th>Saved</th><th class="n">Rows</th><th class="n">Size</th><th></th></tr></thead><tbody>' +
+        list.map(function (b, i) { return "<tr><td>" + esc(when(b.created)) + (b.skipped && b.skipped.length ? ' <span class="muted">· skipped: ' + esc(b.skipped.join(", ")) + "</span>" : "") + '</td><td class="n">' + Number(b.rows || 0).toLocaleString("en-IN") + '</td><td class="n">' + size(b.bytes || 0) + '</td><td><div class="row row0"><button class="b b-orange b-sm" data-open="' + i + '"' + (key ? "" : " disabled") + '>Open</button><a class="b b-sm" href="' + esc(BASE + b.file) + '" download>Encrypted file</a></div></td></tr>'; }).join("") + "</tbody></table></div>"
+        : '<p class="msg info">' + esc(listErr || "No backups found yet.") + "</p>") +
+      '<p class="muted">Or open an encrypted file you saved earlier:</p><input type="file" id="rs-file" accept=".json,application/json" aria-label="Encrypted backup file"' + (key ? "" : " disabled") + ">" + (key ? "" : '<p class="muted">Load your key file first.</p>') + "</section>";
+    document.getElementById("rs-key").onchange = async function (e) {
+      var f = e.target.files[0]; if (!f) return;
+      try { key = BK.parseKeyFile(await readText(f)); draw(); note("Key loaded.", "ok"); } catch (er) { key = null; note(er.message, "err"); }
+    };
+    var ff = document.getElementById("rs-file");
+    if (ff) ff.onchange = async function (e) { var f = e.target.files[0]; if (!f) return; try { await openEnv(JSON.parse(await readText(f))); } catch (er) { note(er.message || "That file could not be read.", "err"); } };
+    Array.prototype.forEach.call(app.querySelectorAll("[data-open]"), function (b) {
+      b.onclick = async function () {
+        var item = list[Number(b.dataset.open)]; b.disabled = true; note("Downloading…");
+        try { var r = await fetch(BASE + item.file, { cache: "no-store" }); if (!r.ok) throw new Error("Download failed (HTTP " + r.status + ")."); await openEnv(await r.json()); }
+        catch (er) { note(er.message || String(er), "err"); b.disabled = false; }
+      };
+    });
+  }
+  async function openEnv(env) {
+    note("Unlocking… (a few seconds)");
+    opened = await BK.decrypt(env, key); draw();
+  }
+  function drawResult() {
+    var d = opened.data || {}, names = Object.keys(d).sort(), total = names.reduce(function (s, k) { return s + d[k].length; }, 0), bad = Object.keys(opened.errors || {});
+    app.innerHTML = '<div id="rs-note"></div><section class="card"><h2>Backup opened ✓</h2><p>Saved <b>' + esc(when(opened.created)) + "</b> · " + total.toLocaleString("en-IN") + " rows in " + names.length + " tables.</p>" +
+      (bad.length ? '<p class="msg err">These tables could not be read: ' + esc(bad.join(", ")) + "</p>" : "") +
+      '<div class="row"><button class="b b-orange" id="rs-all">⬇ Download everything (JSON)</button><button class="b" id="rs-back">← Open another</button></div>' +
+      '<p class="muted">Passwords are not in a backup (members would use “forgot password”). Uploaded pictures and files are not inside it — only their names are listed under <b>storage_files</b>. Keep the downloaded files private: they hold personal details and payment records.</p></section>' +
+      '<section class="card"><h2>Tables</h2><div class="tw"><table><thead><tr><th>Table</th><th class="n">Rows</th><th></th></tr></thead><tbody>' +
+      names.map(function (k) { return "<tr><td>" + esc(k) + '</td><td class="n">' + d[k].length.toLocaleString("en-IN") + '</td><td>' + (d[k].length ? '<button class="b b-sm" data-csv="' + esc(k) + '">CSV</button>' : "") + "</td></tr>"; }).join("") + "</tbody></table></div></section>";
+    document.getElementById("rs-all").onclick = function () { BK.save("vosb-backup-" + String(opened.created).slice(0, 10) + ".json", JSON.stringify(opened), "application/json"); };
+    document.getElementById("rs-back").onclick = function () { opened = null; draw(); };
+    Array.prototype.forEach.call(app.querySelectorAll("[data-csv]"), function (b) { b.onclick = function () { BK.save(b.dataset.csv + "-" + String(opened.created).slice(0, 10) + ".csv", BK.toCSV(d[b.dataset.csv]), "text/csv"); }; });
+  }
+
+  if (!BK || !window.crypto || !crypto.subtle) { app.innerHTML = '<p class="msg err">This browser cannot open backups. Use a current Chrome, Edge, Firefox or Safari (and an https:// address).</p>'; return; }
+  draw(); loadList().then(function () { if (!opened) draw(); });
+})();

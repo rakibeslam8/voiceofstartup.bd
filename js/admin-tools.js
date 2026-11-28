@@ -124,6 +124,8 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     let t, d;
     try { [t, d] = await Promise.all([sb.rpc("admin_today"), sb.rpc("admin_digest", { p_days: 7 })]); t = must(t) || {}; d = must(d) || {}; await crmLoad(); } catch (e) { view.innerHTML = head("Today") + errCard(e); return; }
     if (!view.isConnected) return;
+    const bcfg = await bkCfg(), autoOn = !!(bcfg && bcfg.key_id), autoDays = autoOn && bcfg.last_run_at ? Math.floor((Date.now() - new Date(bcfg.last_run_at).getTime()) / 864e5) : null;
+    const autoBad = autoOn && autoDays !== null && (autoDays > 9 || !/^ok/.test(bcfg.last_status || ""));
     const lastBk = Number(lget("vosb-last-backup") || 0), bkDays = lastBk ? Math.floor((Date.now() - lastBk) / 864e5) : null;
     const cards = [
       ["Payments to verify (PR)", t.pr_payments, "#/pr", "Match the TrxID in bKash, then press Verify."],
@@ -157,7 +159,8 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         <div class="tile"><small>New PR orders</small><b>${fmtN(d.pr_orders || 0)}</b></div>
       </div>
       <div class="card td-mail"><div><b>Weekly summary e-mail</b><p class="muted">Every Sunday morning the numbers above are e-mailed to you automatically. Press the button to send one right now as a test.</p></div><button type="button" class="b b-line" id="td-mail">✉ Send test now</button></div>
-      <div class="card td-mail"><div><b>Backup</b><p class="muted">${lastBk ? `Last backup downloaded ${bkDays === 0 ? "today" : bkDays + " day" + (bkDays === 1 ? "" : "s") + " ago"}.` : "You have not downloaded a backup yet."} Keep a recent copy of your data outside Supabase.${bkDays === null || bkDays > 30 ? " <b>A new backup is due.</b>" : ""}</p></div><a class="b ${bkDays === null || bkDays > 30 ? "b-orange" : "b-line"}" href="#/backup">Open Backup</a></div>`;
+      ${autoOn ? `<div class="card td-mail"><div><b>Automatic weekly backup</b><p class="muted">${autoDays === null ? "It is switched on but has not run yet — finish the GitHub step in Backup." : `Last export ${autoDays === 0 ? "today" : autoDays + " day" + (autoDays === 1 ? "" : "s") + " ago"} · ${fmtN(bcfg.last_rows || 0)} rows.`}${autoBad ? ` <b>${autoDays !== null && autoDays > 9 ? "No new backup for over 9 days — check it." : "The last run reported a problem."}</b>` : ""}</p></div><a class="b ${autoBad ? "b-orange" : "b-line"}" href="#/backup">Open Backup</a></div>`
+      : `<div class="card td-mail"><div><b>Backup</b><p class="muted">${lastBk ? `Last backup downloaded ${bkDays === 0 ? "today" : bkDays + " day" + (bkDays === 1 ? "" : "s") + " ago"}.` : "You have not downloaded a backup yet."} Switch on the automatic weekly backup so a copy exists outside Supabase.${bkDays === null || bkDays > 30 ? " <b>A new backup is due.</b>" : ""}</p></div><a class="b b-orange" href="#/backup">Set up backup</a></div>`}`;
     view.addEventListener("click", (e) => {
       const a = e.target.closest("[data-open]"); if (a) { window.VOSB_PR_OPEN = a.dataset.open === "drafts" ? { mode: "drafts" } : a.dataset.open === "cust" ? { q: a.dataset.q || "" } : a.dataset.open === "due" ? { filter: "due" } : null; }
       const m = e.target.closest("#td-mail"); if (!m) return;
@@ -250,11 +253,62 @@ window.VOSB_ADMIN_TOOLS = function (X) {
 
   /* ================= BACKUP ================= */
   const BK = ["posts", "post_comments", "companies", "company_private", "company_financials", "company_valuations", "company_investments", "company_interests", "company_reviews", "company_comments", "company_documents", "listing_payments", "valuation_requests", "company_delete_requests", "pr_services", "pr_campaigns", "pr_coupons", "pr_slot_groups", "pr_blackouts", "pr_bookings", "pr_orders", "pr_order_private", "pr_order_drafts", "profiles", "subscribers", "ads", "admin_charges", "site_settings", "admin_crm", "admin_crm_notes", "admin_team", "admin_audit_log"];
+  const RAW = "https://raw.githubusercontent.com/rakibeslam8/voiceofstartup.bd/backups/";
+  const GH_RUN = "https://github.com/rakibeslam8/voiceofstartup.bd/actions/workflows/backup.yml";
+  const GH_SECRET = "https://github.com/rakibeslam8/voiceofstartup.bd/settings/secrets/actions/new";
+  async function bkCfg() { try { return must(await sb.from("backup_config").select("*").eq("id", 1).maybeSingle()); } catch (e) { return null; } }
+  async function bkIndex() { try { const r = await fetch(RAW + "index.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) return []; return (await r.json()).backups || []; } catch (e) { return null; } }
+  const ago = (iso) => { if (!iso) return "never"; const d = Math.floor((Date.now() - new Date(iso).getTime()) / 864e5); return d <= 0 ? "today" : d + " day" + (d === 1 ? "" : "s") + " ago"; };
+  const fsize = (b) => b > 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1024)) + " KB";
+
+  function autoCard(cfg, idx) {
+    const keyOn = !!(cfg && cfg.key_id), saved = Array.isArray(idx) ? idx : [], newest = saved[0];
+    const stale = newest ? (Date.now() - new Date(newest.created).getTime()) / 864e5 > 9 : false;
+    const steps = [
+      [keyOn, "Create your backup key", keyOn ? `Key <b>${esc(cfg.key_id)}</b> made ${esc(fmtDT(cfg.key_set_at))}.` : "Makes a lock for your backups. You keep the only key (a small file)."],
+      [saved.length > 0, "Add the secret code on GitHub", saved.length ? "Done — backups are arriving." : "One time: copy the code below into GitHub so the weekly job may ask Supabase for the data."],
+      [saved.length > 0, "Run the first backup", saved.length ? `Latest copy: <b>${esc(fmtDT(newest.created))}</b> (${ago(newest.created)}).` : "Press “Run workflow” on GitHub once. After that it runs by itself every Sunday."]];
+    return `<div class="card" id="bk-auto"><h2 style="margin:0 0 6px">Automatic weekly backup</h2>
+      <p class="muted">Every Sunday a locked (encrypted) copy of your data is saved on GitHub — separate from Supabase. If Supabase is ever lost or hacked, open <a href="/restore" target="_blank" rel="noopener"><b>voiceofstartup.bd/restore</b></a> — <b>no login needed</b> — choose the key file and download everything. The newest 12 copies are kept.</p>
+      ${stale ? `<div class="msg warn">The newest backup is older than 9 days. Open the GitHub “Run workflow” page below and check for an error.</div>` : ""}
+      <ol class="bk-steps">${steps.map((x) => `<li class="${x[0] ? "done" : ""}"><b>${x[0] ? "✓ " : ""}${esc(x[1])}</b><br><span class="muted">${x[2]}</span></li>`).join("")}</ol>
+      <div id="bk-key-box">${keyOn ? "" : `<button type="button" class="b b-orange" id="bk-key">🔑 Create backup key</button>`}</div>
+      ${keyOn ? `<div class="bk-row"><button type="button" class="b b-line" id="bk-tok">Show GitHub secret code</button><a class="b b-line" href="${GH_SECRET}" target="_blank" rel="noopener">Open GitHub secret page ↗</a><a class="b b-line" href="${GH_RUN}" target="_blank" rel="noopener">Run backup now (GitHub) ↗</a><a class="b b-line" href="/restore" target="_blank" rel="noopener">Open restore page ↗</a></div><div id="bk-tok-box"></div>` : ""}
+      ${keyOn && cfg.last_run_at ? `<p class="muted">Supabase last prepared a backup ${esc(ago(cfg.last_run_at))} — ${fmtN(cfg.last_rows || 0)} rows, ${esc(fsize(Number(cfg.last_bytes || 0)))} · status: ${esc(cfg.last_status || "")}</p>` : ""}
+      ${Array.isArray(idx) && saved.length ? `<details><summary>Saved copies on GitHub (${saved.length})</summary><div class="tw"><table class="tbl"><thead><tr><th>Saved</th><th>Rows</th><th>Size</th><th>Key</th></tr></thead><tbody>${saved.map((b) => `<tr><td>${esc(fmtDT(b.created))}</td><td>${fmtN(b.rows || 0)}</td><td>${esc(fsize(b.bytes || 0))}</td><td>${esc(b.kid || "")}</td></tr>`).join("")}</tbody></table></div></details>` : idx === null ? `<p class="muted">Could not reach GitHub to list the saved copies right now.</p>` : ""}
+      ${keyOn ? `<details><summary>Replace the key</summary><p class="muted">Only if the old key file is lost or leaked. Older copies still need the OLD key file; new copies use the new key.</p><button type="button" class="b b-line b-sm" id="bk-newkey">Create a new key</button></details>` : ""}
+      <p class="muted"><b>Not inside the backup:</b> uploaded pictures/files (only their names are listed) and member passwords (people would use “forgot password”). <b>Keep the key file in two safe places</b> (for example your Google Drive and a USB stick) — without it the backups cannot be opened by anyone.</p></div>`;
+  }
+  function bindAuto(view) {
+    const makeKey = (btn) => busy(btn, async () => {
+      if (!window.VOSB_BK || !(window.crypto && crypto.subtle)) throw new Error("This browser cannot create a key. Use a current Chrome/Edge/Safari.");
+      toast("Creating the key… a few seconds", "ok");
+      const k = await window.VOSB_BK.makeKeyPair();
+      window.VOSB_BK.save(`vosb-backup-KEY-${k.kid}.json`, JSON.stringify(k.keyFile, null, 1), "application/json");
+      const box = $("#bk-key-box", view);
+      box.innerHTML = `<div class="msg warn"><b>Your key file was just downloaded</b> (vosb-backup-KEY-${esc(k.kid)}.json). Save it in two safe places now — it is shown only this once.</div>
+        <label class="bk-ck"><input type="checkbox" id="bk-ok"> I saved the key file safely (outside this browser).</label><br><button type="button" class="b b-orange" id="bk-on" disabled>Turn on automatic backups</button>`;
+      $("#bk-ok", view).addEventListener("change", (e) => { $("#bk-on", view).disabled = !e.target.checked; });
+      $("#bk-on", view).addEventListener("click", (e) => busy(e.currentTarget, async () => { must(await sb.rpc("admin_backup_set_key", { p_jwk: k.publicJwk, p_kid: k.kid })); toast("Backup key saved ✓", "ok"); viewBackup(view); }));
+    });
+    const kb = $("#bk-key", view); if (kb) kb.addEventListener("click", (e) => makeKey(e.currentTarget));
+    const nk = $("#bk-newkey", view); if (nk) nk.addEventListener("click", (e) => { if (!confirm("Create a NEW key? Copies made from now on need the new key file; old copies still need the old one.")) return; $("#bk-key-box", view).innerHTML = ""; makeKey(e.currentTarget); });
+    const tk = $("#bk-tok", view);
+    if (tk) tk.addEventListener("click", (e) => busy(e.currentTarget, async () => {
+      const t = must(await sb.rpc("admin_backup_token")); if (!t) throw new Error("No secret code found.");
+      $("#bk-tok-box", view).innerHTML = `<div class="msg info"><p>On the GitHub page: <b>Name</b> = <code>BACKUP_TOKEN</code>, <b>Secret</b> = the code below, then “Add secret”.</p><div class="bk-tokrow"><input class="inp" id="bk-tokv" readonly value="${esc(t)}" aria-label="Secret code"><button type="button" class="b b-orange b-sm" id="bk-cp">Copy</button></div><p class="muted">Keep it private. Anyone with this code can ask for an (encrypted, unreadable) copy; they still cannot open it without your key file.</p></div>`;
+      $("#bk-cp", view).addEventListener("click", () => { copyText(t); toast("Copied ✓", "ok"); });
+    }));
+  }
+
   async function viewBackup(view) {
     const last = Number(lget("vosb-last-backup") || 0);
-    view.innerHTML = head("Backup") + `<div class="msg info">Download one file with a copy of your important data (articles, companies, orders, payments, customers, members, subscribers, settings, notes and the activity log). Keep it somewhere safe and private — it contains personal details and payment records. Do it about once a month.</div>
-      <div class="card"><p>${last ? `Last backup downloaded: <b>${esc(fmtDT(new Date(last).toISOString()))}</b>` : "No backup downloaded from this browser yet."}</p><button type="button" class="b b-orange" id="bk-go">⬇ Download full backup (JSON)</button><div id="bk-log" class="bk-log" aria-live="polite"></div>
-      <p class="muted">Uploaded pictures and files are not inside this file — they stay in Supabase Storage. To restore, the JSON can be re-imported table by table.</p></div>`;
+    view.innerHTML = head("Backup") + loading();
+    const [cfg, idx] = await Promise.all([bkCfg(), bkIndex()]);
+    if (!view.isConnected) return;
+    view.innerHTML = head("Backup") + autoCard(cfg, idx) + `<div class="card"><h2 style="margin:0 0 6px">Download a copy now (this device)</h2><p class="muted">One readable JSON file with your important data (articles, companies, orders, payments, customers, members, subscribers, settings, notes and the activity log). Keep it private — it contains personal details and payment records.</p>
+      <p>${last ? `Last downloaded here: <b>${esc(fmtDT(new Date(last).toISOString()))}</b>` : "Nothing downloaded from this browser yet."}</p><button type="button" class="b b-line" id="bk-go">⬇ Download full backup (JSON)</button><div id="bk-log" class="bk-log" aria-live="polite"></div></div>`;
+    bindAuto(view);
     $("#bk-go", view).addEventListener("click", (e) => busy(e.currentTarget, async () => {
       const log = $("#bk-log", view); log.innerHTML = ""; const out = { app: "Voice of Startup Bangladesh", made_at: new Date().toISOString(), made_by: "admin", tables: {}, errors: {} };
       for (const t of BK) {

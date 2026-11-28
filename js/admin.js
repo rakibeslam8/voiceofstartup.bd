@@ -185,6 +185,7 @@
       <div class="fld"><label for="p">Password</label><div class="pw"><input class="inp" id="p" type="password" name="password" autocomplete="current-password" required><button type="button" class="b b-ghost b-sm" id="show">Show</button></div></div>
       <button class="b b-orange" style="width:100%" id="go" type="submit">Sign in</button>
       <p class="lock-note">🔒 Protected connection · Auto sign-out after 30 min idle</p>
+      <p class="lock-note"><a href="/restore" target="_blank" rel="noopener">Lost access to the database? Restore a backup</a></p>
       <p class="lock-note"><button type="button" class="b b-line b-sm" data-install hidden>${svg("dl", "sm")} Install admin app</button></p>
     </form></div>`;
     paintInstall();

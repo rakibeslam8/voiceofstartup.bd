@@ -1,0 +1,62 @@
+// Voice of Startup Bangladesh — backup-export (Supabase Edge Function)
+// Called once a week by the GitHub Action (.github/workflows/backup.yml) with the header x-backup-token (checked against the database vault).
+// Reads every important table, compresses it, encrypts it with a fresh AES-256-GCM key and wraps that key with the owner's RSA PUBLIC key
+// (saved in Admin → Backup). Only the owner's private key file can open the result. Returns one JSON envelope; nothing is stored here.
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
+
+const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
+const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
+
+const TABLES = ["posts", "post_comments", "post_likes", "companies", "company_private", "company_financials", "company_valuations", "company_investments", "company_interests", "company_reviews", "company_comments", "company_documents", "company_admin_notes", "company_delete_requests", "valuation_requests", "listing_payments", "pr_services", "pr_campaigns", "pr_coupons", "pr_slot_groups", "pr_blackouts", "pr_bookings", "pr_orders", "pr_order_private", "pr_order_drafts", "profiles", "subscribers", "campaigns", "campaign_sends", "ads", "admin_charges", "site_settings", "admin_crm", "admin_crm_notes", "admin_team", "admin_audit_log", "account_deletions", "stats_daily", "user_activity_daily", "social_accounts", "social_posts", "social_targets", "social_log"];
+const PAGE = 500;
+
+function b64(u: Uint8Array) { let s = ""; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode(...u.subarray(i, i + 0x8000)); return btoa(s); }
+async function gzip(u: Uint8Array) { const cs = new CompressionStream("gzip"); const w = cs.writable.getWriter(); w.write(u); w.close(); return new Uint8Array(await new Response(cs.readable).arrayBuffer()); }
+
+Deno.serve(async (req) => {
+  if (req.method !== "POST") return json({ ok: false, error: "POST only" }, 405);
+  const db = createClient(URL_, KEY, { auth: { persistSession: false, autoRefreshToken: false } });
+  const tok = req.headers.get("x-backup-token") || "";
+  const { data: ok } = tok ? await db.rpc("backup_token_ok", { p: tok }) : { data: false };
+  if (ok !== true) return json({ ok: false, error: "Not allowed" }, 403);
+
+  const { data: cfg } = await db.from("backup_config").select("public_key,key_id").eq("id", 1).maybeSingle();
+  if (!cfg?.public_key) return json({ ok: false, error: "No backup key yet. Open Admin → Backup and press “Create backup key”." }, 409);
+
+  try {
+    const out: Record<string, unknown> = {}, counts: Record<string, number> = {}, errors: Record<string, string> = {};
+    let rows = 0;
+    const pull = async (name: string, fn: (off: number) => PromiseLike<{ data: unknown; error: { message: string } | null }>) => {
+      const all: unknown[] = [];
+      for (let off = 0; ; off += PAGE) {
+        const { data, error } = await fn(off);
+        if (error) { errors[name] = error.message; break; }
+        const a = (data as unknown[]) || [];
+        all.push(...a);
+        if (a.length < PAGE) break;
+      }
+      out[name] = all; counts[name] = all.length; rows += all.length;
+    };
+    for (const t of TABLES) await pull(t, (off) => db.rpc("_backup_table", { t, off, lim: PAGE }));
+    await pull("auth_users", (off) => db.rpc("_backup_auth_users", { off, lim: PAGE }));
+    await pull("storage_files", (off) => db.rpc("_backup_storage", { off, lim: PAGE }));
+
+    const created = new Date().toISOString();
+    const payload = { format: "vosb-backup", version: 1, created, counts, errors, data: out };
+    const raw = await gzip(new TextEncoder().encode(JSON.stringify(payload)));
+
+    const aes = await crypto.subtle.generateKey({ name: "AES-GCM", length: 256 }, true, ["encrypt"]);
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, aes, raw));
+    const pub = await crypto.subtle.importKey("jwk", cfg.public_key, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["encrypt"]);
+    const wrapped = new Uint8Array(await crypto.subtle.encrypt({ name: "RSA-OAEP" }, pub, new Uint8Array(await crypto.subtle.exportKey("raw", aes))));
+
+    const env = { v: 1, format: "vosb-backup-enc", alg: "RSA-OAEP-256+AES-256-GCM+gzip", kid: cfg.key_id, created, rows, tables: Object.keys(counts).length, failed: Object.keys(errors), wrapped_key: b64(wrapped), iv: b64(iv), data: b64(ct) };
+    const body = JSON.stringify(env);
+    await db.rpc("_backup_mark", { p_status: Object.keys(errors).length ? "ok (some tables skipped: " + Object.keys(errors).join(", ") + ")" : "ok", p_bytes: body.length, p_rows: rows });
+    return new Response(body, { headers: { "Content-Type": "application/json" } });
+  } catch (e) {
+    await db.rpc("_backup_mark", { p_status: "failed: " + String((e as Error)?.message || e), p_bytes: 0, p_rows: 0 });
+    return json({ ok: false, error: "Backup failed: " + String((e as Error)?.message || e) }, 500);
+  }
+});

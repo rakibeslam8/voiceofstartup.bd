@@ -845,3 +845,10 @@ html[data-theme="dark"] .pill.pr-cancelled, html[data-theme="dark"] .pill.pr-non
 .cu-crm { padding: 0 14px 14px; } .crm-d { margin-top: 8px; } .crm-d > summary { cursor: pointer; font-size: .85rem; font-weight: 700; color: var(--orange); } .muted-w { color: var(--muted); font-weight: 600; font-size: .8rem; }
 @media (max-width: 640px) { .td-grid { grid-template-columns: 1fr 1fr; } .td-card b { font-size: 1.5rem; } .td-fur .b { margin-left: 0; } }
 html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
+
+/* ---------- automatic backup ---------- */
+.bk-steps { margin: 12px 0 12px 22px; display: grid; gap: 8px; } .bk-steps li.done b { color: var(--green-dark); }
+.bk-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.bk-tokrow { display: flex; gap: 8px; margin: 8px 0; } .bk-tokrow .inp { flex: 1; min-width: 0; font-family: ui-monospace, monospace; font-size: .8rem; }
+.bk-ck { display: inline-flex; gap: 8px; align-items: center; margin: 10px 0; }
+#bk-auto details { margin: 10px 0; } #bk-auto summary { cursor: pointer; font-weight: 600; }
