@@ -379,6 +379,7 @@
         <form class="pr-form ac-card ac-form" id="pr-form" novalidate autocomplete="on">
           <div class="pr-svc"><span class="pr-ic" aria-hidden="true">${esc(s.icon || "📣")}</span><div><h2>${esc(T(s.name_bn, s.name_en))}</h2><p>${esc(T(s.desc_bn, s.desc_en))}</p></div></div>
           ${note ? `<div class="ac-note pr-notice">ℹ️ ${esc(note)}</div>` : ""}
+          ${o.restored ? `<div class="ac-note pr-notice">💾 ${T("আপনার আগের সংরক্ষিত তথ্য ফিরিয়ে আনা হয়েছে।", "We restored what you had typed earlier.")}</div>` : ""}
           <fieldset><legend>${T("১. আপনার তথ্য", "1. About you")}</legend><div class="ac-grid2">${F.CORE.map((k) => fieldHtml(k, s.key)).join("")}</div></fieldset>
           <fieldset><legend>${T("২. কী প্রচার করবেন", "2. What to promote")}</legend><div class="ac-grid2">${fieldHtml("what", s.key)}${set.map((k) => fieldHtml(k, s.key)).join("")}${fieldHtml("notes", s.key)}</div></fieldset>
           ${xf.length ? `<fieldset><legend>${num()}${T("এই সেবার জন্য আরও তথ্য", "More details for this service")}</legend><div class="ac-grid2">${xf.map(xfHtml).join("")}</div></fieldset>` : ""}
@@ -457,6 +458,34 @@
     if (!o.agree) { const a = $("#pr-agree"); if (a) a.focus(); return T("এগোতে নিচের শর্তে টিক দিন।", "Please tick the agreement to continue."); }
     void set; return "";
   }
+  /* ---------- draft autosave: what the buyer has typed is saved on the server, so the team can follow up if the order is never submitted ---------- */
+  function briefOf(s, o) {
+    const brief = {}, keys = F.CORE.concat(["what"], (F.SETS[F.SET_OF[s.key] || "other"] || []).filter((k) => !(s.slot_group && k === "date")), ["notes"]);
+    keys.forEach((k) => { const x = String(o.vals[k] || "").trim(); if (x) brief[k] = x; });
+    if (brief.phone) brief.phone = en(brief.phone).replace(/[\s-]/g, "");
+    const ex = {}; (Array.isArray(s.extra_fields) ? s.extra_fields : []).forEach((f) => { const x = String(o.extra[f.id] || "").trim(); if (x) ex[f.id] = x; });
+    return { brief, extra: ex };
+  }
+  let dT = null;
+  function queueDraft() { clearTimeout(dT); dT = setTimeout(saveDraft, 2500); }
+  async function saveDraft() {
+    clearTimeout(dT);
+    const o = st.o; if (!o || o.busy || st.done || !A().isIn()) return;
+    const s = svcByKey(o.key); if (!s) return;
+    const b = briefOf(s, o); if (!b.brief.brand && !b.brief.what) return;
+    try { await rpc("pr_save_draft", { p: { service: s.id, qty: o.qty, coupon: o.coupon || "", brief: b.brief, extra: b.extra, dates: s.slot_group ? datesList() : [] } }); } catch (e) { /* a draft is a convenience — never bother the buyer */ }
+  }
+  async function loadDraft(o, s) {
+    if (!A().isIn()) return;
+    try {
+      const c = await sb();
+      const { data } = await c.from("pr_order_drafts").select("brief,extra,qty,updated_at").eq("user_id", A().user().id).eq("service_id", s.id).is("submitted_at", null).is("deleted_at", null).maybeSingle();
+      if (!data || st.o !== o || o.touched || o.busy) return;
+      const b = data.brief || {}; Object.keys(b).forEach((k) => { if (F.F[k]) o.vals[k] = b[k]; });
+      o.extra = Object.assign({}, data.extra || {}); if (data.qty && s.min_qty != null) o.qty = Math.max(s.min_qty || 1, Math.min(s.max_qty || 1, data.qty));
+      o.restored = true; render(true);
+    } catch (e) { /* no draft — fine */ }
+  }
   async function submit(payNow) {
     const s = svcByKey(st.o.key), o = st.o; if (o.busy) return;
     let m = validate(s), t = totals(s);
@@ -478,7 +507,7 @@
     if (payNow && t.kind === "paid" && t.amount > 0) { p.method = P.method; p.sender = P.sender; p.trx = P.trx; }
     try {
       const r = await rpc("pr_submit_order", { p });
-      st.done = { r, s, brief }; st.o = null; P.trx = ""; await Promise.all([loadOrders(), loadSlots()]); cta(); heroCard(); render(true);
+      clearTimeout(dT); st.done = { r, s, brief }; st.o = null; P.trx = ""; await Promise.all([loadOrders(), loadSlots()]); cta(); heroCard(); render(true);
     } catch (e) {
       o.busy = false; o.msg = prErr(e);
       if (/PR:\s*date_(full|invalid)/i.test(String((e && e.message) || e))) { await loadSlots(); const g = grp(s); if (g) Object.keys(o.dates).forEach((k) => { if (leftOf(g, k) < (o.dates[k] || 0)) delete o.dates[k]; }); refreshCal(); heroCard(); }
@@ -573,7 +602,7 @@
       if (!s) { root.innerHTML = `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🔎</div><p>${T("সেবাটি পাওয়া যায়নি।", "That service was not found.")}</p><p><a class="btn btn-orange" href="#services">${T("সব সেবা", "All services")}</a></p></div>`; return; }
       if (st.done) root.innerHTML = doneHtml();
       else {
-        if (!st.o || st.o.key !== s.key) st.o = newOrder(s);
+        if (!st.o || st.o.key !== s.key) { st.o = newOrder(s); loadDraft(st.o, s); }
         root.innerHTML = orderHtml(s); grow();
         if (changed && s.slot_group) loadSlots().then(() => { refreshCal(); heroCard(); });   // always show the freshest free dates
       }
@@ -626,6 +655,7 @@
   document.addEventListener("input", (e) => {
     const t = e.target; if (!root.contains(t) || !st.o && !t.id.startsWith("pay-")) return;
     if (t.tagName === "TEXTAREA") grow(t);
+    if (st.o && (t.dataset.bf || t.dataset.xf)) { st.o.touched = true; queueDraft(); }
     if (t.dataset.bf && st.o) { st.o.vals[t.dataset.bf] = t.value; const er = $(`[data-err="${t.dataset.bf}"]`); if (er) er.textContent = ""; }
     else if (t.dataset.xf && st.o) { st.o.extra[t.dataset.xf] = t.value; const er = $(`[data-err="xf-${t.dataset.xf}"]`); if (er) er.textContent = ""; }
     else if (t.id === "pr-qty") { const n = Number(en(t.value).replace(/\D/g, "")); if (n) { clearTimeout(qT); qT = setTimeout(() => setQty(n), 400); } }
@@ -635,6 +665,7 @@
   });
   document.addEventListener("change", (e) => {
     const t = e.target; if (!root.contains(t)) return;
+    if (st.o && (t.dataset.bf || t.dataset.xf)) { st.o.touched = true; queueDraft(); }
     if (t.dataset.bf && st.o) st.o.vals[t.dataset.bf] = t.value;
     else if (t.id === "pr-agree" && st.o) st.o.agree = t.checked;
     else if (t.id === "pr-free" && st.o) { st.o.free = t.checked; if (t.checked) { st.o.applied = ""; st.o.quote = null; } const sv = svcByKey(st.o.key); if (sv && sv.slot_group) trimDates(sv); render(true); }
@@ -642,6 +673,8 @@
     else if (t.id === "pr-qty") setQty(en(t.value).replace(/\D/g, ""));
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.id === "pr-cpn") { e.preventDefault(); const b = $('[data-act="cpn-on"]'); if (b) b.click(); } });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") saveDraft(); });
+  window.addEventListener("pagehide", () => { saveDraft(); });
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && A().isIn() && route().v === "orders" && !st.payFor) loadOrders().then(() => render(true)); });
 
   async function boot() {

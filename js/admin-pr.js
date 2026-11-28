@@ -122,10 +122,10 @@ window.VOSB_ADMIN_PR = function (X) {
   async function viewOrders(view) {
     bind(view);
     view.innerHTML = head("PR orders") + tabs("orders") + loadingCard();
-    let rows, svcs, bkAll;
+    let rows, svcs, bkAll, drafts;
     try {
-      [rows, svcs, bkAll] = await Promise.all([fetchAll(() => sb.from("pr_orders").select("*").is("deleted_at", null).order("created_at", { ascending: false }).order("id")), sb.from("pr_services").select("id,icon,key"), fetchAll(() => sb.from("pr_bookings").select("id,order_id,day,slot_group").order("day").order("id"))]);
-      rows = must(rows) || []; svcs = must(svcs) || []; bkAll = must(bkAll) || [];
+      [rows, svcs, bkAll, drafts] = await Promise.all([fetchAll(() => sb.from("pr_orders").select("*").is("deleted_at", null).order("created_at", { ascending: false }).order("id")), sb.from("pr_services").select("id,icon,key"), fetchAll(() => sb.from("pr_bookings").select("id,order_id,day,slot_group").order("day").order("id")), fetchAll(() => sb.from("pr_order_drafts").select("*").is("submitted_at", null).is("deleted_at", null).order("updated_at", { ascending: false }).order("id"))]);
+      rows = must(rows) || []; svcs = must(svcs) || []; bkAll = must(bkAll) || []; drafts = must(drafts) || [];
     } catch (e) { view.innerHTML = head("PR orders") + tabs("orders") + errorCard(e); return; }
     if (!view.isConnected) return;
     await attention(true); refreshBadges();
@@ -134,15 +134,17 @@ window.VOSB_ADMIN_PR = function (X) {
     const live = rows.filter((o) => !["cancelled", "rejected"].includes(o.status));
     const paidSum = rows.filter((o) => o.pay_status === "verified" && o.kind !== "free").reduce((n, o) => n + Number(o.amount || 0), 0);
     const waiting = rows.filter((o) => o.pay_status === "pending").length, quotes = rows.filter((o) => o.kind === "quote" && o.amount == null && o.status === "new").length;
-    const st = { q: "", s: "all", p: "all", v: "all" };
-    const svcNames = [...new Map(rows.map((o) => [o.service_key, o.service_name_en])).entries()];
-    view.innerHTML = head("PR orders", `<span class="exp-row"><button type="button" class="b b-line b-sm" data-exp="pr_clients" data-act="1" title="Clients with an order that is not cancelled or rejected">⬇ Active clients (CSV)</button><button type="button" class="b b-line b-sm" data-exp="pr_clients" data-act="0">⬇ All clients (CSV)</button></span>`) + tabs("orders") + `
+    const st = { q: "", s: "all", p: "all", v: "all", m: "orders" }, keepMode = view._prm || "orders";
+    const svcNames = [...new Map(rows.concat(drafts).map((o) => [o.service_key, o.service_name_en])).entries()];
+    view.innerHTML = head("PR orders", `<span class="exp-row"><button type="button" class="b b-line b-sm" data-exp="pr_clients" data-act="1" title="Clients with an order that is not cancelled or rejected">⬇ Active clients (CSV)</button><button type="button" class="b b-line b-sm" data-exp="pr_clients" data-act="0">⬇ All clients (CSV)</button><button type="button" class="b b-line b-sm" data-exp="pr_drafts" data-act="0" title="People who started an order but did not submit it (name, e-mail, phone)">⬇ Not submitted (CSV)</button></span>`) + tabs("orders") + `
       <div class="tiles">
         <div class="tile r"><small>Payments to verify</small><b>${fmtN(waiting)}</b></div>
         <div class="tile"><small>Quotes to price</small><b>${fmtN(quotes)}</b></div>
         <div class="tile g"><small>Revenue (verified)</small><b>${esc(bdt(paidSum))}</b></div>
         <div class="tile k"><small>Active orders</small><b>${fmtN(live.length)}</b></div>
+        <div class="tile"><small>Not submitted</small><b>${fmtN(drafts.length)}</b></div>
       </div>
+      <div class="exp-row pr-mode" role="tablist" aria-label="Orders or unsubmitted forms"><button type="button" class="b b-sm b-orange" data-m="orders" role="tab" aria-selected="true">Orders <span class="muted-w">${fmtN(rows.length)}</span></button><button type="button" class="b b-sm b-line" data-m="drafts" role="tab" aria-selected="false">Not submitted <span class="muted-w">${fmtN(drafts.length)}</span></button></div>
       <div class="msg info">bKash “Send Money” cannot be confirmed automatically: open your bKash app/SMS, find the TrxID shown below with the same amount, then press <b>Verify</b>. For quote orders, press <b>Manage</b> and type the price — the buyer is notified and can pay from their “My orders” page.</div>
       <div class="co-filters pr-filters"><input class="inp" id="q" type="search" placeholder="Search order no., brand, name, phone, e-mail, TrxID…" aria-label="Search" autocomplete="off">
         <select class="sel" id="fs" aria-label="Order status"><option value="all">All statuses</option>${ORD_ST.map((s) => `<option value="${s}">${ORD_L[s]}</option>`).join("")}</select>
@@ -150,7 +152,21 @@ window.VOSB_ADMIN_PR = function (X) {
         <select class="sel" id="fv" aria-label="Service"><option value="all">All services</option>${svcNames.map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join("")}</select></div>
       <p class="muted co-count" id="cnt" aria-live="polite"></p><div class="rows" id="list"></div>`;
     const rank = (o) => (o.pay_status === "pending" ? 0 : o.kind === "quote" && o.amount == null && o.status === "new" ? 1 : o.status === "new" ? 2 : ["confirmed", "in_progress"].includes(o.status) ? 3 : 4);
+    const paintDrafts = () => {
+      const q = st.q.toLowerCase();
+      const l = drafts.filter((d) => (st.v === "all" || d.service_key === st.v) && (!q || [d.user_email, d.brief && d.brief.brand, d.brief && d.brief.name, d.brief && d.brief.phone, d.brief && d.brief.email].some((x) => (x || "").toLowerCase().includes(q))));
+      $("#cnt", view).textContent = `${l.length} unsubmitted form${l.length === 1 ? "" : "s"} — the person started the order form but did not press submit`;
+      $("#list", view).innerHTML = l.length ? l.map((d) => {
+        const br = d.brief || {}, nx = Object.keys(d.extra || {}).length, dts = Array.isArray(d.dates) ? d.dates : [];
+        return `<div class="row pr-row"><div class="th co-logo">${esc(ico[d.service_id] || "📣")}</div><div class="ti"><h3>${esc(d.service_name_en)}${d.qty > 1 ? " × " + d.qty : ""} ${pill("draft", "Not submitted")}</h3>
+          <div class="meta"><span>${esc(br.brand || "—")}</span><span>${esc(br.name || "")}</span><span>${br.phone ? `<a href="tel:${esc(br.phone)}">${esc(br.phone)}</a>` : ""}</span><span>${br.email ? `<a href="mailto:${esc(br.email)}">${esc(br.email)}</a>` : d.user_email ? `<a href="mailto:${esc(d.user_email)}">${esc(d.user_email)}</a>` : ""}</span><span>Last edited ${esc(fmtDT(d.updated_at))}</span></div>
+          ${br.what ? `<div class="meta"><span>${esc(String(br.what).slice(0, 240))}${String(br.what).length > 240 ? "…" : ""}</span></div>` : ""}
+          <div class="meta">${dts.length ? `<span>📅 ${dts.map((x) => esc(fmtDayS(x))).join(" · ")}</span>` : ""}${d.coupon ? `<span>Coupon <b>${esc(d.coupon)}</b></span>` : ""}${nx ? `<span>${nx} extra answer${nx === 1 ? "" : "s"}</span>` : ""}</div></div>
+          <div class="acts"><button type="button" class="b b-line b-sm" data-a="dismiss" data-id="${esc(d.id)}" title="Hide this from the list (kept in the database)">Dismiss</button></div></div>`;
+      }).join("") : `<div class="empty"><b>No unsubmitted forms</b>When someone fills in the order form but does not submit it, it shows up here with their contact details.</div>`;
+    };
     const paint = () => {
+      if (st.m === "drafts") return paintDrafts();
       const q = st.q.toLowerCase();
       const l = rows.filter((o) => (st.s === "all" || o.status === st.s) && (st.p === "all" || o.pay_status === st.p) && (st.v === "all" || o.service_key === st.v)
         && (!q || [o.order_no, o.user_email, o.trx_id, o.sender_msisdn, o.brief && o.brief.brand, o.brief && o.brief.name, o.brief && o.brief.phone, o.brief && o.brief.email].some((x) => (x || "").toLowerCase().includes(q))))
@@ -168,12 +184,23 @@ window.VOSB_ADMIN_PR = function (X) {
     };
     paint();
     $("#q", view).addEventListener("input", (e) => { st.q = e.target.value.trim(); paint(); });
+    $$("[data-m]", view).forEach((b) => b.addEventListener("click", () => {
+      st.m = view._prm = b.dataset.m;
+      $$("[data-m]", view).forEach((x) => { const on = x === b; x.classList.toggle("b-orange", on); x.classList.toggle("b-line", !on); x.setAttribute("aria-selected", on ? "true" : "false"); });
+      $("#fs", view).style.display = $("#fp", view).style.display = st.m === "drafts" ? "none" : "";
+      paint();
+    }));
     $("#fs", view).addEventListener("change", (e) => { st.s = e.target.value; paint(); });
     $("#fp", view).addEventListener("change", (e) => { st.p = e.target.value; paint(); });
     $("#fv", view).addEventListener("change", (e) => { st.v = e.target.value; paint(); });
+    if (keepMode === "drafts") { const mb = $('[data-m="drafts"]', view); if (mb) mb.click(); }
     const reload = async () => { const y = window.scrollY; await viewOrders(view); window.scrollTo(0, y); refreshBadges(true); };
     const byId = (id) => rows.find((o) => o.id === id);
     view._h.copy = (b) => copyText(b.dataset.v).then(() => toast("Copied", "ok"));
+    view._h.dismiss = (b) => busy(b, async () => {
+      if (!(await modal({ title: "Hide this unsubmitted form?", body: "It disappears from this list. It stays in the database and comes back if the person edits the form again.", ok: "Hide" }))) return;
+      must(await sb.rpc("admin_pr_dismiss_draft", { p_id: b.dataset.id })); toast("Hidden", "ok"); await reload();
+    });
     view._h.verify = (b) => busy(b, async () => {
       if (!(await modal({ title: "Confirm payment received?", body: "Only verify after you see this exact TrxID and amount in the bKash account.", ok: "Yes, verified" }))) return;
       must(await sb.rpc("admin_pr_set_order", { p_id: b.dataset.id, p: { pay_status: "verified" } }));
