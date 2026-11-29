@@ -1088,3 +1088,8 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
   .an-now { align-self: stretch; }
   .an-st li { flex-wrap: wrap; gap: 2px 12px; }
 }
+
+/* Articles page: "missing translation" notice */
+.tr-note { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: #fff3e6; border: 1px solid #ffc999; border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; font-size: .92rem; line-height: 1.5; }
+.tr-note > span { flex: 1 1 280px; min-width: 0; }
+@media (max-width: 520px) { .tr-note .b { width: 100%; } }

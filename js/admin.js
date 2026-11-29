@@ -809,7 +809,7 @@
     if (!view.isConnected) return;
     const f = { q: "", st: "all", cat: "all", sort: "new" };
     view.innerHTML = `
-      <div class="page-h"><h1>Articles <span class="muted" style="font-size:1rem">(${posts.length})</span></h1><span style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="b b-line" id="fixtr" title="Translate picture captions and cover descriptions that were left in the other language in older articles">🌐 Repair translations</button><a class="b b-orange" href="#/edit/new">✍️ Write new article</a></span></div>
+      <div class="page-h"><h1>Articles <span class="muted" style="font-size:1rem">(${posts.length})</span></h1><span style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="b b-line" id="fixtr" title="Translate a missing English or Bangla version (title, summary, text) and picture captions that were left in the other language">🌐 Repair translations</button><a class="b b-orange" href="#/edit/new">✍️ Write new article</a></span></div>
       <div class="filters">
         <input class="inp" id="q" type="search" placeholder="Search title…" aria-label="Search">
         <select class="sel" id="st" aria-label="Status"><option value="all">All status</option><option value="live">Live</option><option value="sched">Scheduled</option><option value="draft">Drafts</option></select>
@@ -830,36 +830,64 @@
     $("#st").onchange = (e) => { f.st = e.target.value; draw(); };
     $("#ct").onchange = (e) => { f.cat = e.target.value; draw(); };
     $("#so").onchange = (e) => { f.sort = e.target.value; draw(); };
-    $("#fixtr").onclick = async () => {
+    /* 🌐 Repair translations: (1) translates a language that is MISSING (or was left in the wrong language) for the title, summary and text,
+       (2) translates picture captions / cover descriptions left in the other language. Runs in this browser with the same translator as the editor. */
+    const hasTx = (t) => !!String(t || "").trim();
+    const bnShare = (t) => { const x = String(t || "").replace(/\]\([^)]*\)/g, "]").replace(/https?:\/\/\S+/g, ""); const bn = (x.match(/[ঀ-৿]/g) || []).length, la = (x.match(/[A-Za-z]/g) || []).length; return bn + la ? bn / (bn + la) : 0; };
+    const needsLang = (tgt, t) => !hasTx(t) || (tgt === "en" ? bnShare(t) > 0.2 : bnShare(t) < 0.2 && (String(t).match(/[A-Za-z]/g) || []).length >= 12);
+    const withRetry = async (fn) => { let e; for (let i = 0; i < 3; i++) { try { return await fn(); } catch (x) { e = x; await new Promise((r) => setTimeout(r, 1500 * (i + 1))); } } throw e; };
+    const langGaps = (r) => { const g = []; [["en", "bn"], ["bn", "en"]].forEach(([t, f]) => { if (hasTx(r["title_" + f]) && needsLang(t, r["title_" + t])) g.push(t + ":title"); if (hasTx(r["body_" + f]) && needsLang(t, r["body_" + t])) g.push(t + ":body"); if (hasTx(r["excerpt_" + f]) && needsLang(t, r["excerpt_" + t])) g.push(t + ":excerpt"); }); return g; };
+    const missingTitles = posts.filter((p) => hasTx(p.title_bn) && needsLang("en", p.title_en) || hasTx(p.title_en) && needsLang("bn", p.title_bn));
+    if (missingTitles.length) {
+      const n = missingTitles.length;
+      view.querySelector(".page-h").insertAdjacentHTML("afterend", `<div class="msg warn tr-note" id="trnote" role="status"><span>⚠ <b>${n} article${n === 1 ? " has" : "s have"} no proper English (or Bangla) version yet.</b> Press <b>Translate them now</b> — it translates in this browser (keep this page open until it finishes).</span><button type="button" class="b b-orange b-sm" id="trgo">🌐 Translate them now</button></div>`);
+    }
+    const fixTranslations = async () => {
       const TR = window.VOSB_TR; if (!TR) return toast("Translator not loaded", "err");
-      if (!(await modal({ title: "Repair translations of all articles?", body: "Looks at every article and translates only what was left in the wrong language: picture captions inside the text and the cover image description. Nothing else is changed and nothing is deleted. This can take a few minutes — keep this page open.", ok: "Start repair" }))) return;
-      const btn = $("#fixtr"); btn.disabled = true;
-      let fixed = 0, failed = 0, done = 0;
+      const btn = $("#fixtr"), go = $("#trgo");
+      const { data, error } = await sb.from("posts").select("id,status,title_bn,title_en,excerpt_bn,excerpt_en,body_bn,body_en,image_alt,image_alt_bn,image_alt_en,auto_translated_bn,auto_translated_en").order("publish_at", { ascending: false });
+      if (error) return toast("Could not read the articles: " + (error.message || error), "err");
+      const todo = data.filter((r) => langGaps(r).length || /!\[[^\]]*\]\(/.test((r.body_en || "") + (r.body_bn || "")) || (r.image_alt || r.image_alt_bn || r.image_alt_en));
+      const gapCount = data.filter((r) => langGaps(r).length).length;
+      if (!(await modal({ title: "Repair translations?", body: `${gapCount ? gapCount + " article" + (gapCount === 1 ? " is" : "s are") + " missing a language and will be translated (title, summary and text). " : "No article is missing a language. "}Picture captions and cover descriptions left in the wrong language are also translated. Nothing is deleted, web addresses (slugs) do not change. It can take a few minutes — keep this page open.`, ok: "Start" }))) return;
+      [btn, go].forEach((x) => x && (x.disabled = true));
+      let fixed = 0, failed = 0, done = 0; const failedWhy = [];
       try {
-        const { data, error } = await sb.from("posts").select("id,body_bn,body_en,image_alt,image_alt_bn,image_alt_en").order("publish_at", { ascending: false });
-        if (error) throw error;
-        for (const r of data) {
-          btn.textContent = `Repairing… ${++done}/${data.length}`;
+        for (const r of todo) {
+          const label = `Translating… ${++done}/${todo.length}`; [btn, go].forEach((x) => x && (x.textContent = label));
           const upd = {};
           try {
-            const en = await TR.altsOnly(r.body_en, "bn", "en"); if (en.changed) upd.body_en = en.text;
-            const bn = await TR.altsOnly(r.body_bn, "en", "bn"); if (bn.changed) upd.body_bn = bn.text;
+            for (const [t, f] of [["en", "bn"], ["bn", "en"]]) {
+              let did = false;
+              if (hasTx(r["title_" + f]) && needsLang(t, r["title_" + t])) { upd["title_" + t] = String(await withRetry(() => TR.headline(r["title_" + f], f, t))).slice(0, 300); did = true; }
+              if (hasTx(r["excerpt_" + f]) && needsLang(t, r["excerpt_" + t])) { upd["excerpt_" + t] = String(await withRetry(() => TR.title(r["excerpt_" + f], f, t))).slice(0, 300); did = true; }
+              if (hasTx(r["body_" + f]) && needsLang(t, r["body_" + t])) { upd["body_" + t] = await withRetry(() => TR.markdown(r["body_" + f], f, t)); did = true; }
+              if (did) upd["auto_translated_" + t] = true;
+              for (const k of ["title_", "excerpt_", "body_"]) if (upd[k + t] != null && needsLang(t, upd[k + t])) throw new Error("the translation came back in the wrong language");
+            }
+            const body_en = upd.body_en != null ? upd.body_en : r.body_en, body_bn = upd.body_bn != null ? upd.body_bn : r.body_bn;
+            const en = await withRetry(() => TR.altsOnly(body_en, "bn", "en")); if (en.changed) upd.body_en = en.text;
+            const bn = await withRetry(() => TR.altsOnly(body_bn, "en", "bn")); if (bn.changed) upd.body_bn = bn.text;
             let aBn = (r.image_alt_bn || "").trim(), aEn = (r.image_alt_en || "").trim();
-            const legacy = (r.image_alt || "").trim(), isBn = (t) => /[ঀ-৿]/.test(t);
+            const legacy = (r.image_alt || "").trim(), isBn = (x) => /[ঀ-৿]/.test(x);
             if (!aBn && legacy && isBn(legacy)) aBn = legacy;
             if (!aEn && legacy && !isBn(legacy)) aEn = legacy;
-            if (aBn && !aEn) aEn = (await TR.title(aBn, "bn", "en")).slice(0, 160);
-            else if (aEn && !aBn) aBn = (await TR.title(aEn, "en", "bn")).slice(0, 160);
+            if (aBn && !aEn) aEn = (await withRetry(() => TR.title(aBn, "bn", "en"))).slice(0, 160);
+            else if (aEn && !aBn) aBn = (await withRetry(() => TR.title(aEn, "en", "bn"))).slice(0, 160);
             if (aBn !== (r.image_alt_bn || "").trim()) upd.image_alt_bn = aBn;
             if (aEn !== (r.image_alt_en || "").trim()) upd.image_alt_en = aEn;
-          } catch (e) { failed++; continue; }
-          if (Object.keys(upd).length) { const { error: e2 } = await sb.from("posts").update(upd).eq("id", r.id); if (e2) failed++; else fixed++; }
+          } catch (e) { failed++; failedWhy.push(String(e.message || e).slice(0, 80)); continue; }
+          if (Object.keys(upd).length) { const { error: e2 } = await sb.from("posts").update(upd).eq("id", r.id); if (e2) { failed++; failedWhy.push(e2.message); } else fixed++; }
+          await new Promise((res) => setTimeout(res, 400));
         }
         postsLoaded = false;
-        toast(`Repair finished: ${fixed} article${fixed === 1 ? "" : "s"} updated${failed ? `, ${failed} could not be translated (run again later)` : ""}. Live pages refresh within 15 minutes.`, failed ? "err" : "ok");
-      } catch (e) { toast("Repair stopped: " + (e.message || e), "err"); }
-      btn.disabled = false; btn.textContent = "🌐 Repair translations";
+        toast(`Done: ${fixed} article${fixed === 1 ? "" : "s"} translated/updated${failed ? `, ${failed} could not be translated (${failedWhy[0]}) — press the button again later` : ""}. Live pages refresh within 15 minutes.`, failed ? "err" : "ok");
+        if (!failed) { const n = $("#trnote"); if (n) n.remove(); }
+      } catch (e) { toast("Stopped: " + (e.message || e), "err"); }
+      if (btn) { btn.disabled = false; btn.textContent = "🌐 Repair translations"; }
+      if (go && go.isConnected) { go.disabled = false; go.textContent = "🌐 Translate them now"; }
     };
+    $("#fixtr").onclick = fixTranslations; const trgo = $("#trgo"); if (trgo) trgo.onclick = fixTranslations;
     draw();
     wireRows($("#rows"));
   }
