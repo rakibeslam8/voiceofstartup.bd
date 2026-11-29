@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:33:02 GMT</lastBuildDate>
+    <item>
+      <title>খোলা বাজারে ডলারের দর ১৩০ টাকা ছাড়িয়েছে, ব্যাঙ্ক রেট থেকে ৫ টাকা বেশি</title>
+      <link>https://www.voiceofstartup.bd/read/dollar-rate-crosses-tk130-in-open-market-tk5-above-bank-rates</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dollar-rate-crosses-tk130-in-open-market-tk5-above-bank-rates</guid>
+      <pubDate>Sun, 29 Nov 2026 15:33:02 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্যাংকাররা বলছেন, কেন্দ্রীয় ব্যাংকের রেট ক্যাপ ক্রেতাদেরকে খোলা বাজারের দিকে ঠেলে দিয়েছে, যেখানে মৌসুমি চাহিদা চাপ বাড়াচ্ছে।</description>
+    </item>
+    <item>
+      <title>গোপালগঞ্জে প্রায় ১ লাখ ৭০ হাজার মোবাইল ব্যাংকিং অ্যাকাউন্ট জব্দ করেছে বাংলাদেশ ব্যাংক</title>
+      <link>https://www.voiceofstartup.bd/read/around-1-70-lakh-mobile-banking-accounts-frozen-in-gopalganj-banglades</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/around-1-70-lakh-mobile-banking-accounts-frozen-in-gopalganj-banglades</guid>
+      <pubDate>Sun, 29 Nov 2026 15:32:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিকাশ এবং নগদ সহ বিভিন্ন প্ল্যাটফর্মে গ্রাহকরা এই অ্যাকাউন্টগুলি থেকে টাকা পাঠাতে বা তুলতে পারছেন না</description>
+    </item>
     <item>
       <title>ওডোমো ইয়ুথ সামিটে ৬০০ তরুণ পরিবর্তনকামীর সমাগম</title>
       <link>https://www.voiceofstartup.bd/read/odommo-youth-summit-brings-together-600-young-changemakers</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 08:02:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>একসময় চট্টগ্রাম বন্দরে জাহাজ থেকে খালাস হতো বিদেশ থেকে আমদানি করা সিমেন্টের বস্তা।</description>
-    </item>
-    <item>
-      <title>শুধু নির্দিষ্ট এলাকায় নয়, ঢাকাজুড়েই নাভানার আবাসনের উদ্যোগ</title>
-      <link>https://www.voiceofstartup.bd/read/post-mx1iv7xxsdt</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mx1iv7xxsdt</guid>
-      <pubDate>Sun, 29 Nov 2026 07:33:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>নাভানা গ্রুপের চেয়ারম্যান শফিউল ইসলামের নেতৃত্বে ১৯৯৬ সালে নাভানা রিয়েল এস্টেট লিমিটেডের যাত্রা শুরু হয়।</description>
-    </item>
-    <item>
-      <title>খুলনা কর আপিল অঞ্চলে চাকরি, ১০ জেলার আবেদনকারীদের সুযোগ</title>
-      <link>https://www.voiceofstartup.bd/read/post-mx1itzbc4p5</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mx1itzbc4p5</guid>
-      <pubDate>Sun, 29 Nov 2026 07:32:05 GMT</pubDate>
-      <category>সুযোগ ও কাজের তথ্য</category>
-      <description>খুলনা কর আপিল অঞ্চলে বিভিন্ন গ্রেডের ১০টি শূন্য পদে নিয়োগ বিজ্ঞপ্তি প্রকাশ; আবেদন শুরু ৩০ নভেম্বর ২০২৬।</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dollar-rate-crosses-tk130-in-open-market-tk5-above-bank-rates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:33:02.573Z</news:publication_date>
+      <news:title>খোলা বাজারে ডলারের দর ১৩০ টাকা ছাড়িয়েছে, ব্যাঙ্ক রেট থেকে ৫ টাকা বেশি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dollar-rate-crosses-tk130-in-open-market-tk5-above-bank-rates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:33:02.573Z</news:publication_date>
+      <news:title>Dollar rate crosses Tk130 in open market, Tk5 above bank rates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/around-1-70-lakh-mobile-banking-accounts-frozen-in-gopalganj-banglades</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:32:06.542Z</news:publication_date>
+      <news:title>গোপালগঞ্জে প্রায় ১ লাখ ৭০ হাজার মোবাইল ব্যাংকিং অ্যাকাউন্ট জব্দ করেছে বাংলাদেশ ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/around-1-70-lakh-mobile-banking-accounts-frozen-in-gopalganj-banglades</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:32:06.542Z</news:publication_date>
+      <news:title>Around 1.70 lakh mobile banking accounts frozen in Gopalganj: Bangladesh Bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/odommo-youth-summit-brings-together-600-young-changemakers</loc>
     <news:news>
       <news:publication>
