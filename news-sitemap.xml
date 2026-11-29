@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mx24atisv6h</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:33:02.916Z</news:publication_date>
+      <news:title>দেশের পুঁজিবাজারে প্রথম অরেঞ্জ বন্ডের যাত্রা শুরু, সুবিধা কারা পাবেন, কী কাজে লাগবে এই অর্থ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mx249jsah5w</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:32:03.648Z</news:publication_date>
+      <news:title>শ্রমিকদের বিক্ষোভ কমছে, কারখানায় উৎপাদন শুরু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mx249jsah5w</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:32:03.648Z</news:publication_date>
+      <news:title>Workers&#39; protests subside, production begins in factories</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/sme-fair-purchase-orders-hit-record-tk-20cr</loc>
     <news:news>
       <news:publication>
