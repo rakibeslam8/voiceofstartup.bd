@@ -619,6 +619,7 @@
     const PER = 12;
     const pages = Math.max(1, Math.ceil(items.length / PER));
     ST.page = Math.min(Math.max(1, ST.page), pages);
+    currentItemsCount = () => items.length;
     const pageItems = items.slice(0, ST.page * PER);                 // "Read more" adds the next batch under the ones already shown
     const filtered = !!(ST.q || ST.month);
 
@@ -662,17 +663,32 @@
     }
     const more = $("#load-more");
     if (more) {
-      const left = ready && ST.page < pages;
+      const left = ready && (ST.page < pages || (!OLD.done && POSTS.length >= 200));   // after the loaded stories, "Read more" fetches older ones from the server
       more.hidden = !left;
       more.textContent = T("আরও পড়ুন", "Read more");
       if (!more.dataset.wired) {
         more.dataset.wired = "1";
-        more.addEventListener("click", () => { ST.page += 1; syncUrl(); renderNews(); });
+        more.addEventListener("click", async () => {
+          if (ST.page * PER_PAGE < currentItemsCount() || OLD.done || OLD.busy) { ST.page += 1; syncUrl(); renderNews(); return; }
+          OLD.busy = true; more.disabled = true;
+          try {
+            const oldest = POSTS.reduce((m, p) => (toDate(p.date) < m ? toDate(p.date) : m), new Date());
+            const rows = await API.listOlder(oldest.toISOString(), 60);
+            const have = new Set(POSTS.map((p) => p.slug));
+            rows.forEach((p) => { if (!have.has(p.slug)) POSTS.push(p); });
+            if (rows.length < 60) OLD.done = true;
+          } catch (e) { /* try again on the next click */ }
+          OLD.busy = false; more.disabled = false;
+          ST.page += 1; syncUrl(); renderNews();
+        });
       }
     }
     const pg = $("#pager"); if (pg) { pg.hidden = true; pg.innerHTML = ""; }
   }
   if (!window.__vosbMq) { window.__vosbMq = window.matchMedia("(max-width: 760px)"); const f = () => { if (document.getElementById("news-list")) renderNews(); }; (window.__vosbMq.addEventListener ? window.__vosbMq.addEventListener("change", f) : window.__vosbMq.addListener(f)); }
+  const OLD = { done: false, busy: false };      // older stories beyond the first 200 are fetched on demand
+  const PER_PAGE = 12;
+  let currentItemsCount = () => 0;
   const ST = { init: false, q: "", sort: "new", month: "", page: 1, server: [], serverQ: "" };
   const searchEmpty = () => `<div class="empty-state"><div class="es-ic" aria-hidden="true">🔍</div>
       <h3>${T("কোনো ফলাফল পাওয়া যায়নি", "No matching stories")}</h3>

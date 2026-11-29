@@ -52,6 +52,14 @@
     return (await res.json()).map(normalize);
   }
 
+  /* older stories: the list above loads only the newest 200; this fetches the next older batch (used by "Read more" on the news page) */
+  async function listOlder(beforeIso, limit) {
+    if (!configured || !beforeIso) return [];
+    const res = await rest(`posts?select=${LIST_COLS}&publish_at=lt.${encodeURIComponent(beforeIso)}&order=publish_at.desc&limit=${Math.min(limit || 60, 100)}`);
+    if (!res.ok) throw new Error("posts " + res.status);
+    return (await res.json()).map(normalize);
+  }
+
   /* server-side search - only used once the site has more stories than the list loads up front */
   async function searchPosts(q) {
     if (!configured) return [];
@@ -201,5 +209,5 @@
     return res.json();
   }
 
-  window.VOSB_API = { configured, normalize, listPosts, searchPosts, getPost, trackView, trackShare, trackVisit, trackApp, listAds, cachedAds, adImpression, adClick, subscribe, unsubscribe };
+  window.VOSB_API = { configured, normalize, listPosts, listOlder, searchPosts, getPost, trackView, trackShare, trackVisit, trackApp, listAds, cachedAds, adImpression, adClick, subscribe, unsubscribe };
 })();
