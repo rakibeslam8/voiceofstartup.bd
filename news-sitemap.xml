@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/sme-fair-purchase-orders-hit-record-tk-20cr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:08:03.343Z</news:publication_date>
+      <news:title>SME fair purchase orders hit record Tk 20cr</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sme-fair-purchase-orders-hit-record-tk-20cr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:08:03.343Z</news:publication_date>
+      <news:title>SME fair purchase orders hit record Tk 20cr</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bb-enlists-five-firms-to-settle-npl-disputes-outside-court</loc>
     <news:news>
       <news:publication>
@@ -8,7 +30,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T17:06:02.743Z</news:publication_date>
-      <news:title>BB enlists five firms to settle NPL disputes outside court</news:title>
+      <news:title>আদালতের বাইরে এনপিএল বিরোধ নিষ্পত্তির জন্য বিবি পাঁচটি সংস্থাকে তালিকাভুক্ত করেছে</news:title>
     </news:news>
   </url>
   <url>
@@ -30,7 +52,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T17:05:08.767Z</news:publication_date>
-      <news:title>Kerb dollar tops Tk 130 ahead of December demand</news:title>
+      <news:title>ডিসেম্বরের চাহিদার আগে কার্ব ডলার 130 টাকায় শীর্ষে</news:title>
     </news:news>
   </url>
   <url>
@@ -52,7 +74,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T17:04:02.604Z</news:publication_date>
-      <news:title>Overdue export bills surge at six state banks</news:title>
+      <news:title>ছয়টি রাষ্ট্রীয় ব্যাংকে অতিরিক্ত রপ্তানি বিল বেড়েছে</news:title>
     </news:news>
   </url>
   <url>
@@ -2814,28 +2836,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T15:23:00.000Z</news:publication_date>
       <news:title>Forced out of school, Razia now changes other women&#39;s lives</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nctb-to-teach-pipquest-curriculum-in-stories-and-games-to-overcome-mob</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:10:00.000Z</news:publication_date>
-      <news:title>মোবাইল গেমসের আসক্তি কাটিয়ে গল্প ও খেলায় এনসিটিবি পাঠ্যক্রম শেখাবে ‘পিপকোয়েস্ট’ (PipQuest)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nctb-to-teach-pipquest-curriculum-in-stories-and-games-to-overcome-mob</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:10:00.000Z</news:publication_date>
-      <news:title>NCTB to teach &#39;PipQuest&#39; curriculum in stories and games to overcome mobile games addiction</news:title>
     </news:news>
   </url>
 </urlset>
