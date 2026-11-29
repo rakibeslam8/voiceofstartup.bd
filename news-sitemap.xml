@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-bangla-flight-aborts-take-off-over-technical-warning</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:34:03.325Z</news:publication_date>
+      <news:title>US-Bangla flight aborts take-off over technical warning</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-bangla-flight-aborts-take-off-over-technical-warning</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:34:03.325Z</news:publication_date>
+      <news:title>US-Bangla flight aborts take-off over technical warning</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/uk-ministry-to-make-millions-of-payments-despite-cyberattack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:33:02.925Z</news:publication_date>
+      <news:title>UK ministry to make millions of payments despite cyberattack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/uk-ministry-to-make-millions-of-payments-despite-cyberattack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:33:02.925Z</news:publication_date>
+      <news:title>UK ministry to make millions of payments despite cyberattack</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-s-first-orange-bond-raises-tk-127-crore-to-empower-women</loc>
     <news:news>
       <news:publication>
@@ -8,7 +52,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T13:32:04.689Z</news:publication_date>
-      <news:title>Bangladesh&#39;s first orange bond raises Tk 127 crore to empower women</news:title>
+      <news:title>বাংলাদেশের প্রথম কমলা বন্ড নারীর ক্ষমতায়নে 127 কোটি টাকা সংগ্রহ করেছে</news:title>
     </news:news>
   </url>
   <url>
