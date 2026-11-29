@@ -8,7 +8,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T13:05:02.977Z</news:publication_date>
-      <news:title>15th Chattogram Furniture Exhibition begins Tuesday, 26 firms to participate</news:title>
+      <news:title>১৫তম চট্টগ্রাম ফার্নিচার প্রদর্শনী মঙ্গলবার থেকে শুরু হচ্ছে, ২৬টি প্রতিষ্ঠান অংশ নেবে</news:title>
     </news:news>
   </url>
   <url>
@@ -31,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-11-29T13:04:03.414Z</news:publication_date>
       <news:title>খেলাপি ঋণ আদায়ে মধ্যস্থতা করতে পাঁচ প্রতিষ্ঠান নিয়োগ, কী করবে তারা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mx1uow8auf0</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:04:03.414Z</news:publication_date>
+      <news:title>Appointing five organizations to mediate in recovery of defaulted loans, what will they do?</news:title>
     </news:news>
   </url>
   <url>
