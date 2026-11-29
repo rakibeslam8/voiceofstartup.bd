@@ -1,0 +1,55 @@
+{
+ "updated": "2026-11-29T07:48:20.119Z",
+ "backups": [
+  {
+   "file": "vosb-backup-2026-11-29.enc.json",
+   "created": "2026-11-29T07:46:17.502Z",
+   "rows": 64809,
+   "tables": 64,
+   "kid": "4a658df12685",
+   "bytes": 5112206,
+   "skipped": []
+  },
+  {
+   "file": "vosb-backup-2026-11-28.enc.json",
+   "created": "2026-11-28T18:13:58.889Z",
+   "rows": 63957,
+   "tables": 59,
+   "kid": "4a658df12685",
+   "bytes": 4385962,
+   "skipped": []
+  }
+ ],
+ "files": [
+  {
+   "meta": "vosb-files-2026-11-29-p1.meta.json",
+   "file": "vosb-files-2026-11-29-p1.enc",
+   "created": "2026-11-29T07:46:27.685Z",
+   "part": 1,
+   "of": 2,
+   "count": 564,
+   "kid": "4a658df12685",
+   "bytes": 62957943
+  },
+  {
+   "meta": "vosb-files-2026-11-29-p2.meta.json",
+   "file": "vosb-files-2026-11-29-p2.enc",
+   "created": "2026-11-29T07:46:27.685Z",
+   "part": 2,
+   "of": 2,
+   "count": 145,
+   "kid": "4a658df12685",
+   "bytes": 15161315
+  },
+  {
+   "meta": "vosb-files-2026-11-28.meta.json",
+   "file": "vosb-files-2026-11-28.enc",
+   "created": "2026-11-28T18:15:10.383Z",
+   "part": 1,
+   "of": 1,
+   "count": 459,
+   "kid": "4a658df12685",
+   "bytes": 55553971
+  }
+ ]
+}
