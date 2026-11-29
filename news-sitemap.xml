@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-aims-to-build-diversified-energy-structure-to-reduce-import-depen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:03:03.136Z</news:publication_date>
+      <news:title>আমদানি নির্ভরতা কমাতে বৈচিত্র্যময় জ্বালানি কাঠামো গড়ে তোলার লক্ষ্য সরকারের: তিতুমীর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-aims-to-build-diversified-energy-structure-to-reduce-import-depen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:03:03.136Z</news:publication_date>
+      <news:title>Govt aims to build diversified energy structure to reduce import dependence: Titumir</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/sea-pearl-beach-resort-incurs-tk7-96cr-loss-in-jul-sep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:02:02.035Z</news:publication_date>
+      <news:title>জুলাই-সেপ্টেম্বরে সী পার্ল বিচ রিসোর্টের ক্ষতি হয়েছে ৭.৯৬ কোটি টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sea-pearl-beach-resort-incurs-tk7-96cr-loss-in-jul-sep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:02:02.035Z</news:publication_date>
+      <news:title>Sea Pearl Beach Resort incurs Tk7.96cr loss in Jul-Sep</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/energypac-power-incurs-tk60cr-loss-in-q1-despite-37-revenue-jump</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:01:04.760Z</news:publication_date>
+      <news:title>এনার্জিপ্যাক পাওয়ার 37% রাজস্ব বৃদ্ধি সত্ত্বেও প্রথম প্রান্তিকে Tk60cr লোকসান করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/energypac-power-incurs-tk60cr-loss-in-q1-despite-37-revenue-jump</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:01:04.760Z</news:publication_date>
+      <news:title>Energypac Power incurs Tk60cr loss in Q1 despite 37% revenue jump</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dollar-rate-crosses-tk130-in-open-market-tk5-above-bank-rates</loc>
     <news:news>
       <news:publication>
