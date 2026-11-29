@@ -45,14 +45,15 @@ window.VOSB_ADMIN_PUSH = function (X) {
     }
     view._h = {};
     view.innerHTML = `<div class="page-h"><h1>Push notifications</h1><a class="b b-line" href="#/subscribers">← Subscribers</a></div><div class="card"><p class="muted">Loading…</p></div>`;
-    let S, rows, posts;
+    let S, rows, posts, PL;
     try {
-      [S, rows, posts] = await Promise.all([
+      [S, rows, posts, PL] = await Promise.all([
         sb.rpc("admin_push_stats"),
         sb.from("push_outbox").select("id,kind,audience,title_bn,title_en,url,status,sent_n,failed_n,total_n,created_at,sent_at").order("created_at", { ascending: false }).limit(30),
         sb.from("posts").select("slug,title_bn,title_en,excerpt_bn,excerpt_en,publish_at").eq("status", "published").lte("publish_at", new Date().toISOString()).order("publish_at", { ascending: false }).limit(12),
+        sb.rpc("admin_push_art_plan"),
       ]);
-      S = must(S) || {}; rows = must(rows) || []; posts = must(posts) || [];
+      S = must(S) || {}; rows = must(rows) || []; posts = must(posts) || []; PL = must(PL) || {};
     } catch (e) { view.innerHTML = `<div class="page-h"><h1>Push notifications</h1></div><div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`; return; }
     if (!view.isConnected) return;
     const P = window.VOSB_PUSH; if (P && P.setRpc) P.setRpc((n, a) => sb.rpc(n, a));
@@ -71,8 +72,11 @@ window.VOSB_ADMIN_PUSH = function (X) {
         <label class="chk" style="margin:6px 0 8px"><input type="checkbox" id="pa-all"${cfg.auto_admin === false ? "" : " checked"}> <span><b>Send me admin alerts</b></span></label>
         <div class="pa-grid" id="pa-grid">${ACAT.map(([k, ic, t]) => `<label class="chk pa-i"><input type="checkbox" data-ac="${k}"${(cfg.admin_off || []).includes(k) ? "" : " checked"}> <span>${ic} ${esc(t)}</span></label>`).join("")}</div>
         <p class="muted" style="margin:10px 0 0">Changes save when you tick or untick. If a burst arrives (more than 15 in 5 minutes) the rest stay in the in-app list so your phone is not flooded.</p></div>
+      <div class="card an-card" style="margin-top:16px" id="an-card"><h2>📰 Article notifications</h2>
+        <p class="muted an-lead">Choose how readers are told about new articles — separately for articles the auto-publisher posts and for articles you or an editor publish. Every change saves by itself.</p>
+        <div class="an-grid" id="an-grid"></div>
+        <p class="muted an-foot">All times are Bangladesh time (Dhaka). A set time that was missed by more than 30 minutes (for example if you add a time that has already passed today) is skipped, never sent late. Orders, payments, member updates, admin alerts and announcements are not affected by these settings.</p></div>
       <div class="card" style="margin-top:16px"><h2>Automatic notifications</h2>
-        <label class="chk" style="margin:6px 0 4px"><input type="checkbox" id="pn-art"${cfg.auto_articles === false ? "" : " checked"}> <span><b>New articles</b> — everyone gets a notification about a minute after an article goes live (scheduled articles when their time comes; old or back-dated articles are skipped).</span></label>
         <label class="chk" style="margin:6px 0 0"><input type="checkbox" id="pn-mem"${cfg.auto_members === false ? "" : " checked"}> <span><b>Member updates</b> — order, payment, quote, company and deal updates reach that member's own devices (and yours for admin alerts).</span></label>
         <p class="muted" style="margin:10px 0 0">Changes save when you tick or untick.</p></div>
       <div class="card" style="margin-top:16px"><h2>This device</h2>
@@ -110,8 +114,60 @@ window.VOSB_ADMIN_PUSH = function (X) {
     const saveAdm = (b) => busy(b, async () => { must(await sb.rpc("admin_push_set", { p: { auto_admin: $("#pa-all", view).checked, admin_off: [...view.querySelectorAll("[data-ac]")].filter((x) => !x.checked).map((x) => x.dataset.ac) } })); toast("Saved", "ok"); });
     $("#pa-all", view).addEventListener("change", (e) => { view.querySelectorAll("[data-ac]").forEach((x) => (x.disabled = !e.target.checked)); saveAdm(e.target); });
     view.querySelectorAll("[data-ac]").forEach((x) => { x.disabled = !$("#pa-all", view).checked; x.addEventListener("change", () => saveAdm(x)); });
-    const saveCfg = (b) => busy(b, async () => { must(await sb.rpc("admin_push_set", { p: { auto_articles: $("#pn-art", view).checked, auto_members: $("#pn-mem", view).checked } })); toast("Saved", "ok"); });
-    $("#pn-art", view).addEventListener("change", (e) => saveCfg(e.target)); $("#pn-mem", view).addEventListener("change", (e) => saveCfg(e.target));
+    const saveCfg = (b) => busy(b, async () => { must(await sb.rpc("admin_push_set", { p: { auto_members: $("#pn-mem", view).checked } })); toast("Saved", "ok"); });
+    $("#pn-mem", view).addEventListener("change", (e) => saveCfg(e.target));
+
+    /* ---------- Article notifications: auto-published + normal articles, on/off, at once / at set times ---------- */
+    const T12 = (hhmm) => { const [h, m] = String(hhmm).split(":").map(Number); return (h % 12 || 12) + ":" + String(m).padStart(2, "0") + (h < 12 ? " am" : " pm"); };
+    const dkDay = (d) => new Date(d.getTime() + 6 * 3600e3).toISOString().slice(0, 10);
+    const whenTxt = (iso) => { if (!iso) return ""; const d = new Date(iso); return (dkDay(d) === dkDay(new Date()) ? "Today " : "Tomorrow ") + T12(new Date(d.getTime() + 6 * 3600e3).toISOString().slice(11, 16)); };
+    const plural = (n, a, b) => fmtN(n) + " " + (n === 1 ? a : b);
+    const normTimes = (a) => [...new Set(a.filter((t) => /^([01]\d|2[0-3]):[0-5]\d$/.test(t)))].sort();
+    const anChips = (k, p) => p.times.map((t, i) => `<span class="an-chip"><input type="time" class="an-t" data-k="${k}" data-i="${i}" value="${esc(t)}" aria-label="Notification time ${i + 1}"><button type="button" class="an-x" data-a="an-del" data-k="${k}" data-i="${i}" aria-label="Remove ${esc(T12(t))}"${p.times.length < 2 ? " disabled" : ""}>×</button></span>`).join("");
+    const anPanel = (k) => {
+      const p = PL[k] || { on: false, mode: "times", times: [] }, auto = k === "auto", on = !!p.on, times = p.mode === "times", waiting = Number(p.waiting || 0);
+      const desc = auto ? "One notification at each set time, covering every auto-published article since the last one. It shows the ★ top story (or the newest article with a picture) and “+N more new stories”. If nothing new was published, nothing is sent."
+        : times ? "Articles you or an editor publish wait for the next set time and then go out as one notification (the lead article plus “+N more”)."
+        : "Everyone gets a notification about a minute after an article goes live (scheduled articles when their time comes; old or back-dated articles are skipped).";
+      let st = "";
+      if (!on) st = `<p class="an-off">Switched off — no notification is sent for ${auto ? "auto-published" : "normal"} articles.${auto ? " Articles auto-published while this is off are not announced later." : ""}</p>`;
+      else if (times) st = `<ul class="an-st"><li><span>⏭ Next notification</span><b>${esc(whenTxt(p.next_at) || "—")}</b></li><li><span>📥 Waiting for it</span><b>${plural(waiting, "article", "articles")}</b></li><li><span>✓ Last notification</span><b>${p.last_sent_at ? esc(ago(p.last_sent_at)) + " · " + plural(Number(p.last_n || 0), "article", "articles") : "none yet"}</b></li></ul>
+        <button type="button" class="b b-line b-sm an-now" data-a="an-now" data-k="${k}"${waiting ? "" : " disabled"}>📣 Send the ${waiting ? fmtN(waiting) + " waiting " : "waiting "}now</button>`;
+      else st = `<p class="an-note">Sent automatically as each article goes live.</p>`;
+      return `<section class="an-p${on ? "" : " is-off"}" aria-labelledby="an-h-${k}">
+        <div class="an-ph"><div class="an-pt"><span class="an-ic" aria-hidden="true">${auto ? "🤖" : "✍️"}</span><div><h3 id="an-h-${k}">${auto ? "Auto-published articles" : "Normal articles"}</h3><small>${auto ? "Stories the auto-publisher posts from the News inbox" : "Articles you or an editor write or import"}</small></div></div>
+          <button type="button" class="an-sw${on ? " on" : ""}" role="switch" aria-checked="${on}" aria-label="${auto ? "Auto-published" : "Normal"} article notifications" data-a="an-sw" data-k="${k}"><span>${on ? "On" : "Off"}</span><i></i></button></div>
+        ${auto ? "" : `<div class="an-seg" role="group" aria-label="When to send normal article notifications"><button type="button" data-a="an-mode" data-k="${k}" data-m="now" aria-pressed="${!times}" class="${times ? "" : "on"}">⚡ At once</button><button type="button" data-a="an-mode" data-k="${k}" data-m="times" aria-pressed="${times}" class="${times ? "on" : ""}">🕒 At set times</button></div>`}
+        <p class="an-d">${esc(desc)}</p>
+        ${times ? `<div class="an-times"><div class="an-lab">Send at <span class="muted">· up to 8 a day</span></div><div class="an-chips">${anChips(k, p)}</div><button type="button" class="b b-line b-sm" data-a="an-add" data-k="${k}"${p.times.length >= 8 ? " disabled" : ""}>＋ Add a time</button></div>` : ""}
+        ${st}</section>`;
+    };
+    const drawAn = () => { const g = $("#an-grid", view); if (g) g.innerHTML = anPanel("auto") + anPanel("manual"); };
+    const refreshAn = async () => { try { PL = must(await sb.rpc("admin_push_art_plan")) || PL; } catch (e) { /* keep what is shown */ } drawAn(); };
+    const saveAn = async (k, patch) => {
+      const prev = JSON.parse(JSON.stringify(PL[k] || {}));
+      PL[k] = Object.assign({}, PL[k], patch); if (patch.times) PL[k].times = normTimes(patch.times); drawAn();
+      try { must(await sb.rpc("admin_push_set", { p: { ["art_" + k]: { on: !!PL[k].on, mode: PL[k].mode, times: PL[k].times } } })); toast("Saved", "ok"); await refreshAn(); }
+      catch (e) { PL[k] = prev; drawAn(); toast(errMsg(e), "err"); }
+    };
+    drawAn();
+    view._h["an-sw"] = (b) => saveAn(b.dataset.k, { on: !PL[b.dataset.k].on });
+    view._h["an-mode"] = (b) => { if (PL[b.dataset.k].mode !== b.dataset.m) saveAn(b.dataset.k, { mode: b.dataset.m }); };
+    view._h["an-del"] = (b) => { const k = b.dataset.k, t = PL[k].times.slice(); if (t.length < 2) return; t.splice(Number(b.dataset.i), 1); saveAn(k, { times: t }); };
+    view._h["an-add"] = (b) => { const k = b.dataset.k, t = PL[k].times.slice(); if (t.length >= 8) return; const pick = ["12:00", "09:00", "15:00", "19:00", "23:00", "06:00", "11:00", "20:00"].find((x) => !t.includes(x)) || "10:30"; t.push(pick); saveAn(k, { times: t }); };
+    $("#an-grid", view).addEventListener("change", (e) => {
+      const i = e.target.closest && e.target.closest(".an-t"); if (!i) return;
+      const k = i.dataset.k, t = PL[k].times.slice(); if (!i.value) { drawAn(); return; }
+      t[Number(i.dataset.i)] = i.value; if (new Set(t).size !== t.length) { toast("That time is already in the list", "err"); drawAn(); return; }
+      saveAn(k, { times: t });
+    });
+    view._h["an-now"] = (b) => busy(b, async () => {
+      const k = b.dataset.k, w = Number((PL[k] || {}).waiting || 0), n = Number(S.active || 0);
+      if (!w) return;
+      if (!(await modal({ title: "Send the waiting articles now?", body: `${plural(w, "article is", "articles are")} waiting. They go out as ONE notification to ${plural(n, "device", "devices")} within a minute, and the next set time starts from now. It cannot be unsent.`, ok: "Send now" }))) return;
+      const sent = must(await sb.rpc("admin_push_art_now", { k }));
+      toast(sent ? "Sending — it reaches devices within a minute" : "Nothing was sent (no device has notifications on)", sent ? "ok" : "err"); await refreshAn(); setTimeout(reload, 5000);
+    });
     view._h["here-on"] = (b) => busy(b, async () => { const r = await P.enable(); if (!r.ok) { toast(r.reason === "denied" ? "Blocked in this browser — allow notifications in the site settings." : "Could not turn on — " + r.reason, "err"); return; } toast("Turned on for this device", "ok"); reload(); });
     view._h.test = (b) => busy(b, async () => { must(await sb.rpc("admin_push_send", { p: { test: true, title_bn: "টেস্ট নোটিফিকেশন ✓", title_en: "Test notification ✓", body_bn: "এটি আপনার ডিভাইসে পৌঁছেছে।", body_en: "This reached your device.", url: "/admin" } })); toast("Test sent — it should arrive in a few seconds", "ok"); setTimeout(reload, 6000); });
     view._h["send-test"] = (b) => busy(b, async () => { err(""); try { must(await sb.rpc("admin_push_send", { p: body(true) })); } catch (e) { err(errMsg(e)); return; } toast("Sent to your devices", "ok"); setTimeout(reload, 6000); });
