@@ -4,7 +4,7 @@
 // Table: img_remap_todo (one row per stored picture; done/note filled in here).
 import type { SupabaseClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
 import { fetchPicture, okHost, publicHost } from "./img.ts";
-import { shrink, look } from "./shrink.ts";
+import { look } from "./shrink.ts";
 
 
 // ---- reading one story page (same safety rules as the news inbox: https, public host, redirects checked, size/time limit, robots.txt respected)
@@ -162,19 +162,15 @@ export async function remapOne(db: SupabaseClient, dry: boolean, t0: number, onl
   for (const m of mine) {
     const b = m.best; const n = m.row.name.slice(-14);
     if (!b) { await mark([m.row.name], `no match (${tried} of ${urls.length} pictures tried)`); res.push({ n, note: "no-match" }); continue; }
-    let bytes = b.bytes, w = b.w;
-    if (b.type !== m.type || bytes.length > 600000) {
-      const s = await shrink(bytes, b.type, "same", m.type);
-      if (!s) { await mark([m.row.name], "could not convert"); res.push({ n, note: "convert-failed" }); continue; }
-      bytes = s.bytes; w = s.w;
-    }
-    if (w < m.w * 0.97 || !(bytes.length > m.bytes * 1.08 || w > m.w)) { await mark([m.row.name], `not better (ours ${m.w}px ${Math.round(m.bytes / 1024)}KB, theirs ${b.w}px)`); res.push({ n, d: +b.d.toFixed(1), note: "not-better", ours: m.w, theirs: b.w }); continue; }
+    // Owner decision (29 Nov): the publisher's file is stored exactly as it is - never shrunk or re-encoded.
+    // Replace ours only if the publisher's file is clearly bigger (= more detail) and not narrower.
+    if (b.w < m.w * 0.97 || !(b.bytes.length > m.bytes * 1.02)) { await mark([m.row.name], `exact or not better (ours ${m.w}px ${Math.round(m.bytes / 1024)}KB, theirs ${b.w}px ${Math.round(b.bytes.length / 1024)}KB)`); res.push({ n, d: +b.d.toFixed(1), note: "same-or-not-better", ours: m.w, theirs: b.w }); continue; }
     if (!dry) {
-      const up = await db.storage.from("post-images").upload(m.row.name, bytes, { contentType: m.type, cacheControl: "31536000", upsert: true });
+      const up = await db.storage.from("post-images").upload(m.row.name, b.bytes, { contentType: b.type, cacheControl: "31536000", upsert: true });
       if (up.error) { await mark([m.row.name], "upload error: " + String(up.error.message).slice(0, 50)); res.push({ n, note: "upload-error" }); continue; }
-      await mark([m.row.name], `restored ${w}px ${Math.round(bytes.length / 1024)}KB (was ${m.w}px ${Math.round(m.bytes / 1024)}KB, match ${b.d.toFixed(1)})`);
+      await mark([m.row.name], `restored exact ${b.w}px ${Math.round(b.bytes.length / 1024)}KB (was ${m.w}px ${Math.round(m.bytes / 1024)}KB, match ${b.d.toFixed(1)})`);
     }
-    res.push({ n, d: +b.d.toFixed(1), from: `${m.w}px/${Math.round(m.bytes / 1024)}KB`, to: `${w}px/${Math.round(bytes.length / 1024)}KB`, note: dry ? "dry-restore" : "restored" });
+    res.push({ n, d: +b.d.toFixed(1), from: `${m.w}px/${Math.round(m.bytes / 1024)}KB`, to: `${b.w}px/${Math.round(b.bytes.length / 1024)}KB`, note: dry ? "dry-restore" : "restored" });
   }
   return { ok: true, post: pid, candidates: urls.length, tried, res, ...(dry ? { dbg } : {}) };
 }

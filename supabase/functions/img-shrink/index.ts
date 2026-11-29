@@ -6,7 +6,7 @@
 // mode "remap": for stories imported by hand (picture address not saved) finds the originals again on the story page, checks they look the same (fingerprint) and puts them back.
 // mode "restore": puts back the ORIGINAL picture (fetched again from the publisher, address in img_restore_map) over a file that was made too small on 29 Nov (1280 px / q76).
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
-import { shrink, dims } from "./shrink.ts";
+import { dims } from "./shrink.ts";
 import { fetchPicture } from "./img.ts";
 import { remapOne } from "./remap.ts";
 
@@ -49,8 +49,7 @@ Deno.serve(async (req) => {
       if (Date.now() - t0 > 90000) break;
       try {
         const p = await fetchPicture(r.src, r.referer || "");
-        let bytes = p.bytes, type = p.type, note = "original";
-        if (bytes.length > 600000) { const s = await shrink(bytes, type, "same"); if (s && s.bytes.length < bytes.length) { bytes = s.bytes; type = s.type; note = "hq"; } }
+        const bytes = p.bytes, type = p.type, note = "original";   // exactly as the publisher sends it: never shrunk (owner decision 29 Nov)
         if (!body.dry) {
           const up = await db.storage.from("post-images").upload(r.name, bytes, { contentType: type, cacheControl: "31536000", upsert: true });
           if (up.error) throw new Error("upload: " + String(up.error.message).slice(0, 60));
@@ -66,35 +65,6 @@ Deno.serve(async (req) => {
     return json({ ok: true, mode: "restore", took_ms: Date.now() - t0, res: out });
   }
 
-  const { data: todo, error: qe } = await db.rpc("img_shrink_todo", { p_limit: limit });
-  if (qe) return json({ ok: false, error: String(qe.message).slice(0, 200) }, 500);
-  const files = (todo || []) as { name: string; size: number }[];
-  if (!files.length) return json({ ok: true, done: true, left: 0 });
-
-  const res: unknown[] = [];
-  for (const f of files) {
-    if (Date.now() - t0 > 90000) break;                          // stay far below the time limit; the next run continues
-    try {
-      const dl = await db.storage.from("post-images").download(f.name);
-      if (dl.error || !dl.data) throw new Error("download: " + String(dl.error?.message || "empty").slice(0, 60));
-      const orig = new Uint8Array(await dl.data.arrayBuffer());
-      const type = dl.data.type || (f.name.endsWith(".png") ? "image/png" : f.name.endsWith(".webp") ? "image/webp" : "image/jpeg");
-      const s = await shrink(orig, type, "same");
-      let after = orig.length, note = "kept";
-      if (s && s.bytes.length <= orig.length * 0.88) {
-        if (!body.dry) {
-          const up = await db.storage.from("post-images").upload(f.name, s.bytes, { contentType: s.type, cacheControl: "31536000", upsert: true });
-          if (up.error) throw new Error("upload: " + String(up.error.message).slice(0, 60));
-        }
-        after = s.bytes.length; note = body.dry ? "dry" : "shrunk";
-      } else if (!s) note = "skipped";
-      if (!body.dry) await db.from("img_shrink_log").upsert({ name: f.name, before_bytes: orig.length, after_bytes: after, note });
-      res.push({ n: f.name.slice(-18), before: orig.length, after, note });
-    } catch (e) {
-      const msg = String((e as Error).message || e).slice(0, 80);
-      if (!body.dry) await db.from("img_shrink_log").upsert({ name: f.name, before_bytes: f.size, after_bytes: f.size, note: "error: " + msg });
-      res.push({ n: f.name.slice(-18), error: msg });
-    }
-  }
-  return json({ ok: true, done: false, took_ms: Date.now() - t0, res });
+  // Shrinking pictures is switched off (owner decision 29 Nov 2026): pictures are kept exactly as the publisher sends them.
+  return json({ ok: false, error: "Shrinking is switched off. Pictures are stored as the publisher sends them." }, 410);
 });
