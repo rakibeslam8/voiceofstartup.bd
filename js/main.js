@@ -1210,6 +1210,24 @@
     try { POSTS = await API.listPosts(); postsState = "ready"; }
     catch (e) { postsState = "error"; }
     refresh();
+    loadAllOlder();
+  }
+
+  /* the first request carries the newest 200 stories (fast first paint); on the News page the rest are fetched right after, in batches, so every story is in the list, the archive and the counts */
+  async function loadAllOlder() {
+    if (postsState !== "ready" || OLD.done || OLD.busy || POSTS.length < 200 || !API || !API.listOlder || !document.getElementById("news-list")) return;
+    OLD.busy = true;
+    try {
+      for (let guard = 0; guard < 400 && !OLD.done; guard++) {
+        const oldest = POSTS.reduce((m, p) => (toDate(p.date) < m ? toDate(p.date) : m), new Date());
+        const rows = await API.listOlder(oldest.toISOString(), 100);
+        const have = new Set(POSTS.map((p) => p.slug));
+        let added = 0; rows.forEach((p) => { if (!have.has(p.slug)) { POSTS.push(p); added++; } });
+        if (rows.length < 100 || !added) OLD.done = true;
+      }
+    } catch (e) { /* the "Read more" button keeps working as a fallback */ }
+    OLD.busy = false;
+    if (document.getElementById("news-list")) renderNews();
   }
 
   document.addEventListener("click", (e) => { if (e.target.closest("[data-retry]")) loadPosts(); });
