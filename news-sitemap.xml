@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mx1umbknite</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:02:03.341Z</news:publication_date>
+      <news:title>আগামী বছর ব্যাংকে ছুটি ৩০ দিন, বেশি ছুটি কোন মাসে</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/rangsx-unveils-electric-two-wheeler-brand-rx</loc>
     <news:news>
       <news:publication>

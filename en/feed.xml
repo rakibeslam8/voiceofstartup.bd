@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:05:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:02:03 GMT</lastBuildDate>
+    <item>
+      <title>আগামী বছর ব্যাংকে ছুটি ৩০ দিন, বেশি ছুটি কোন মাসে</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mx1umbknite</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mx1umbknite</guid>
+      <pubDate>Sun, 29 Nov 2026 13:02:03 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>আগামী বছরের জন্য ব্যাংকের ছুটির তালিকা প্রকাশ করেছে বাংলাদেশ ব্যাংক। তাতে মোট ৩১ দিনের ছুটির তালিকা করা হয়েছে। তবে এর মধ্যে ১ দিন ছুটি থাকবে শুধু তিন পার্বত্য অঞ্চলে। এর বাইরে ৩০ দিন থাকবে সবার জন্য সরকারি ছুটি।</description>
+    </item>
     <item>
       <title>RangsX unveils electric two-wheeler brand RX</title>
       <link>https://www.voiceofstartup.bd/en/read/rangsx-unveils-electric-two-wheeler-brand-rx</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 05:01:02 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Import-Export diagram</description>
-    </item>
-    <item>
-      <title>EV market shifts into high gear as BYD sales cross 3,000 mark</title>
-      <link>https://www.voiceofstartup.bd/en/read/ev-market-shifts-into-high-gear-as-byd-sales-cross-3-000-mark</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ev-market-shifts-into-high-gear-as-byd-sales-cross-3-000-mark</guid>
-      <pubDate>Sun, 29 Nov 2026 05:00:08 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>EV brands expand model line-ups, showrooms, charging networks as buyers increasingly look beyond fuel-powered cars.</description>
     </item>
   </channel>
 </rss>
