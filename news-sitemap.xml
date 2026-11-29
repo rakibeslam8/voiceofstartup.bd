@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-first-orange-bond-raises-tk-127-crore-to-empower-women</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:32:04.689Z</news:publication_date>
+      <news:title>Bangladesh&#39;s first orange bond raises Tk 127 crore to empower women</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-first-orange-bond-raises-tk-127-crore-to-empower-women</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:32:04.689Z</news:publication_date>
+      <news:title>Bangladesh&#39;s first orange bond raises Tk 127 crore to empower women</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/15th-chattogram-furniture-exhibition-begins-tuesday-26-firms-to-partic</loc>
     <news:news>
       <news:publication>
