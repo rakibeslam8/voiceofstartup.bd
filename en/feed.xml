@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:23:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:24:16 GMT</lastBuildDate>
+    <item>
+      <title>Jobs of the week</title>
+      <link>https://www.voiceofstartup.bd/en/read/jobs-of-the-week</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/jobs-of-the-week</guid>
+      <pubDate>Sun, 29 Nov 2026 09:24:16 GMT</pubDate>
+      <category>Opportunities &amp; Resources</category>
+      <description>Here are our picks for jobs of the week. Check out the article for more details.</description>
+    </item>
     <item>
       <title>Trust and confidence are our greatest assets</title>
       <link>https://www.voiceofstartup.bd/en/read/trust-and-confidence-are-our-greatest-assets</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 04:47:03 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Pubali Bank PLC has won the ‘Best Islamic Banking Window in Bangladesh – 2026’ award at the 12th Islamic Retail Banking Awards (IRBA), organised by UK-based CAMBRIDGE IFA.</description>
-    </item>
-    <item>
-      <title>Mercantile Bank organises training on AML &amp; CFT in Barishal</title>
-      <link>https://www.voiceofstartup.bd/en/read/mercantile-bank-organises-training-on-aml-cft-in-barishal</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/mercantile-bank-organises-training-on-aml-cft-in-barishal</guid>
-      <pubDate>Sun, 29 Nov 2026 04:46:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Mercantile Bank PLC recently organised a comprehensive training programme on the “Prevention of Money Laundering and Combating the Financing of Terrorism” at BRAC Learning Centre in Barishal to raise awareness and strengthen the capacity of bank officials to prevent financial crimes.</description>
     </item>
   </channel>
 </rss>

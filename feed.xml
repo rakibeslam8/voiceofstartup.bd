@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:23:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:24:16 GMT</lastBuildDate>
+    <item>
+      <title>সপ্তাহের চাকরিগুলি</title>
+      <link>https://www.voiceofstartup.bd/read/jobs-of-the-week</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/jobs-of-the-week</guid>
+      <pubDate>Sun, 29 Nov 2026 09:24:16 GMT</pubDate>
+      <category>সুযোগ ও কাজের তথ্য</category>
+      <description>এই সপ্তাহের চাকরির জন্য আমাদের বাছাই করা চাকরিগুলো এখানে দেওয়া হল। আরও বিশদ বিবরণের জন্য নিবন্ধটি দেখুন।</description>
+    </item>
     <item>
       <title>আস্থা ও বিশ্বাস আমাদের সবচেয়ে বড় মূলধন</title>
       <link>https://www.voiceofstartup.bd/read/trust-and-confidence-are-our-greatest-assets</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 04:47:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>যুক্তরাজ্যভিত্তিক কেমব্রিজ আইএফএ আয়োজিত ১২তম ইসলামিক রিটেইল ব্যাংকিং অ্যাওয়ার্ডসে (আইআরবিএ) ‘বাংলাদেশের সেরা ইসলামিক ব্যাংকিং উইন্ডো–২০২৬’ পুরস্কার পেয়েছে পূবালী ব্যাংক পিএলসি।</description>
-    </item>
-    <item>
-      <title>বরিশালে অর্থ পাচার প্রতিরোধ ও সন্ত্রাসে অর্থায়ন রোধে মার্কেন্টাইল ব্যাংকের প্রশিক্ষণ</title>
-      <link>https://www.voiceofstartup.bd/read/mercantile-bank-organises-training-on-aml-cft-in-barishal</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/mercantile-bank-organises-training-on-aml-cft-in-barishal</guid>
-      <pubDate>Sun, 29 Nov 2026 04:46:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আর্থিক অপরাধ প্রতিরোধে ব্যাংক কর্মকর্তাদের সচেতনতা ও সক্ষমতা বাড়াতে মার্কেন্টাইল ব্যাংক পিএলসি সম্প্রতি বরিশালের ব্র্যাক লার্নিং সেন্টারে “মানি লন্ডারিং প্রতিরোধ ও সন্ত্রাসে অর্থায়ন রোধ” বিষয়ে সমন্বিত প্রশিক্ষণ কর্মসূচির আয়োজন করেছে।</description>
     </item>
   </channel>
 </rss>
