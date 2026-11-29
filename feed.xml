@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:03:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:32:06 GMT</lastBuildDate>
+    <item>
+      <title>চীনের বার্ধক্যজনিত গ্রামগুলো এআই ট্যালেন্ট হাবের আয়োজক</title>
+      <link>https://www.voiceofstartup.bd/read/china-s-ageing-villages-play-host-to-ai-talent-hubs</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/china-s-ageing-villages-play-host-to-ai-talent-hubs</guid>
+      <pubDate>Sun, 29 Nov 2026 16:32:06 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>সাংহাইয়ের চাষের শহরতলিতে গমের ক্ষেতের পাশে একটি মসৃণ লাইব্রেরিতে, এক ডজন সহস্রাব্দ ল্যাপটপে ব্যস্তভাবে কাজ করে, অনেকে AI ব্যবহার করে, বেশিরভাগ অবসরপ্রাপ্তদের এই গ্রামে স্বাগত জানায়।</description>
+    </item>
     <item>
       <title>আমদানি নির্ভরতা কমাতে বৈচিত্র্যময় জ্বালানি কাঠামো গড়ে তোলার লক্ষ্য সরকারের: তিতুমীর</title>
       <link>https://www.voiceofstartup.bd/read/govt-aims-to-build-diversified-energy-structure-to-reduce-import-depen</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 09:23:00 GMT</pubDate>
       <category>সাক্ষাৎকার ও মতামত</category>
       <description>সাক্ষাৎকার</description>
-    </item>
-    <item>
-      <title>পাকিস্তান থেকে চাল, ডাল, আলু, পেঁয়াজ, তেল আনতে নতুন সমঝোতা বাংলাদেশের</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-signs-a-new-agreement-to-import-rice-lentils-potatoes-onion</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-signs-a-new-agreement-to-import-rice-lentils-potatoes-onion</guid>
-      <pubDate>Sun, 29 Nov 2026 09:22:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আজ রোববার ট্রেডিং করপোরেশন অব বাংলাদেশ (টিসিবি) ও ট্রেডিং করপোরেশন অব পাকিস্তানের (টিসিপি) মধ্যে পাঁচ বছর মেয়াদি একটি সমঝোতা স্মারক (এমওইউ) স্বাক্ষরিত হয়েছে।</description>
     </item>
   </channel>
 </rss>
