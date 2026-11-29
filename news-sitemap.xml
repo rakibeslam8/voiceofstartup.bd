@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/trust-and-confidence-are-our-greatest-assets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T09:23:15.898Z</news:publication_date>
+      <news:title>আস্থা ও বিশ্বাস আমাদের সবচেয়ে বড় মূলধন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/trust-and-confidence-are-our-greatest-assets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T09:23:15.898Z</news:publication_date>
+      <news:title>Trust and confidence are our greatest assets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-signs-a-new-agreement-to-import-rice-lentils-potatoes-onion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T09:22:16.536Z</news:publication_date>
+      <news:title>পাকিস্তান থেকে চাল, ডাল, আলু, পেঁয়াজ, তেল আনতে নতুন সমঝোতা বাংলাদেশের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-signs-a-new-agreement-to-import-rice-lentils-potatoes-onion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T09:22:16.536Z</news:publication_date>
+      <news:title>Bangladesh signs a new agreement to import rice, lentils, potatoes, onions, and oil from Pakistan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/imported-inflation-beyond-govt-control-finance-minister</loc>
     <news:news>
       <news:publication>

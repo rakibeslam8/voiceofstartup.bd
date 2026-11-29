@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:32:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:23:15 GMT</lastBuildDate>
+    <item>
+      <title>Trust and confidence are our greatest assets</title>
+      <link>https://www.voiceofstartup.bd/en/read/trust-and-confidence-are-our-greatest-assets</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/trust-and-confidence-are-our-greatest-assets</guid>
+      <pubDate>Sun, 29 Nov 2026 09:23:15 GMT</pubDate>
+      <category>Interviews &amp; Opinion</category>
+      <description>Interview</description>
+    </item>
+    <item>
+      <title>Bangladesh signs a new agreement to import rice, lentils, potatoes, onions, and oil from Pakistan</title>
+      <link>https://www.voiceofstartup.bd/en/read/bangladesh-signs-a-new-agreement-to-import-rice-lentils-potatoes-onion</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-signs-a-new-agreement-to-import-rice-lentils-potatoes-onion</guid>
+      <pubDate>Sun, 29 Nov 2026 09:22:16 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>A five-year Memorandum of Understanding (MoU) was signed today, Sunday, between the Trading Corporation of Bangladesh (TCB) and the Trading Corporation of Pakistan (TCP).</description>
+    </item>
     <item>
       <title>Imported inflation beyond govt control: finance minister</title>
       <link>https://www.voiceofstartup.bd/en/read/imported-inflation-beyond-govt-control-finance-minister</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 04:46:03 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Mercantile Bank PLC recently organised a comprehensive training programme on the “Prevention of Money Laundering and Combating the Financing of Terrorism” at BRAC Learning Centre in Barishal to raise awareness and strengthen the capacity of bank officials to prevent financial crimes.</description>
-    </item>
-    <item>
-      <title>Mutual Trust Bank celebrates Tk 7,000cr net deposit growth milestone</title>
-      <link>https://www.voiceofstartup.bd/en/read/mutual-trust-bank-celebrates-tk-7-000cr-net-deposit-growth-milestone</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/mutual-trust-bank-celebrates-tk-7-000cr-net-deposit-growth-milestone</guid>
-      <pubDate>Sun, 29 Nov 2026 04:45:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Mutual Trust Bank PLC has surpassed Tk 7,000 crore in net deposit growth, driven by growing customer trust, steady business momentum and strong branch-led mobilisation.</description>
-    </item>
-    <item>
-      <title>Switzerland, Canada, and Italy warn of AI-agent cyberattacks</title>
-      <link>https://www.voiceofstartup.bd/en/read/switzerland-canada-and-italy-warn-of-ai-agent-cyberattacks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/switzerland-canada-and-italy-warn-of-ai-agent-cyberattacks</guid>
-      <pubDate>Sun, 29 Nov 2026 04:44:03 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Switzerland, Canada, and Italy have each warned that attackers are using AI agents to hack organisations faster than before, and have urged tighter defences.</description>
     </item>
   </channel>
 </rss>

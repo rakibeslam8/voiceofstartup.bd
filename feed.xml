@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:32:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:23:15 GMT</lastBuildDate>
+    <item>
+      <title>আস্থা ও বিশ্বাস আমাদের সবচেয়ে বড় মূলধন</title>
+      <link>https://www.voiceofstartup.bd/read/trust-and-confidence-are-our-greatest-assets</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/trust-and-confidence-are-our-greatest-assets</guid>
+      <pubDate>Sun, 29 Nov 2026 09:23:15 GMT</pubDate>
+      <category>সাক্ষাৎকার ও মতামত</category>
+      <description>সাক্ষাৎকার</description>
+    </item>
+    <item>
+      <title>পাকিস্তান থেকে চাল, ডাল, আলু, পেঁয়াজ, তেল আনতে নতুন সমঝোতা বাংলাদেশের</title>
+      <link>https://www.voiceofstartup.bd/read/bangladesh-signs-a-new-agreement-to-import-rice-lentils-potatoes-onion</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-signs-a-new-agreement-to-import-rice-lentils-potatoes-onion</guid>
+      <pubDate>Sun, 29 Nov 2026 09:22:16 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আজ রোববার ট্রেডিং করপোরেশন অব বাংলাদেশ (টিসিবি) ও ট্রেডিং করপোরেশন অব পাকিস্তানের (টিসিপি) মধ্যে পাঁচ বছর মেয়াদি একটি সমঝোতা স্মারক (এমওইউ) স্বাক্ষরিত হয়েছে।</description>
+    </item>
     <item>
       <title>আমদানিজনিত মূল্যস্ফীতি সরকারের নিয়ন্ত্রণের বাইরে: অর্থমন্ত্রী</title>
       <link>https://www.voiceofstartup.bd/read/imported-inflation-beyond-govt-control-finance-minister</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 04:46:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আর্থিক অপরাধ প্রতিরোধে ব্যাংক কর্মকর্তাদের সচেতনতা ও সক্ষমতা বাড়াতে মার্কেন্টাইল ব্যাংক পিএলসি সম্প্রতি বরিশালের ব্র্যাক লার্নিং সেন্টারে “মানি লন্ডারিং প্রতিরোধ ও সন্ত্রাসে অর্থায়ন রোধ” বিষয়ে সমন্বিত প্রশিক্ষণ কর্মসূচির আয়োজন করেছে।</description>
-    </item>
-    <item>
-      <title>মিউচুয়াল ট্রাস্ট ব্যাংকের নিট আমানত ৭ হাজার কোটি টাকা ছাড়াল</title>
-      <link>https://www.voiceofstartup.bd/read/mutual-trust-bank-celebrates-tk-7-000cr-net-deposit-growth-milestone</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/mutual-trust-bank-celebrates-tk-7-000cr-net-deposit-growth-milestone</guid>
-      <pubDate>Sun, 29 Nov 2026 04:45:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>গ্রাহকের ক্রমবর্ধমান আস্থা, স্থিতিশীল ব্যবসায়িক গতি ও শাখাভিত্তিক শক্তিশালী আমানত সংগ্রহের ফলে মিউচুয়াল ট্রাস্ট ব্যাংক পিএলসির নিট আমানত ৭ হাজার কোটি টাকা ছাড়িয়েছে।</description>
-    </item>
-    <item>
-      <title>এআই এজেন্ট দিয়ে সাইবার হামলা নিয়ে সতর্ক করল সুইজারল্যান্ড, কানাডা ও ইতালি</title>
-      <link>https://www.voiceofstartup.bd/read/switzerland-canada-and-italy-warn-of-ai-agent-cyberattacks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/switzerland-canada-and-italy-warn-of-ai-agent-cyberattacks</guid>
-      <pubDate>Sun, 29 Nov 2026 04:44:03 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>সুইজারল্যান্ড, কানাডা ও ইতালি আলাদাভাবে সতর্ক করেছে, হ্যাকাররা এখন এআই এজেন্ট ব্যবহার করে আগের চেয়ে দ্রুত বিভিন্ন প্রতিষ্ঠানে হামলা চালাচ্ছে। তিন দেশই প্রতিরক্ষা আরও জোরদার করার আহ্বান জানিয়েছে।</description>
     </item>
   </channel>
 </rss>
