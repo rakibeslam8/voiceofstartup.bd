@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/rangsx-unveils-electric-two-wheeler-brand-rx</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:05:03.995Z</news:publication_date>
+      <news:title>RangsX unveils electric two-wheeler brand RX</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rangsx-unveils-electric-two-wheeler-brand-rx</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:05:03.995Z</news:publication_date>
+      <news:title>RangsX unveils electric two-wheeler brand RX</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/changan-launches-locally-made-cs75-pro-unveils-electric-nevo-q05</loc>
     <news:news>
       <news:publication>
@@ -8,7 +30,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T12:04:03.206Z</news:publication_date>
-      <news:title>Changan launches locally made CS75 Pro, unveils electric Nevo Q05</news:title>
+      <news:title>Changan স্থানীয়ভাবে তৈরি CS75 Pro চালু করেছে, বৈদ্যুতিক Nevo Q05 উন্মোচন করেছে</news:title>
     </news:news>
   </url>
   <url>
@@ -30,7 +52,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T12:03:02.403Z</news:publication_date>
-      <news:title>ACI Motors launches two models to tap premium bike market</news:title>
+      <news:title>এসিআই মোটরস প্রিমিয়াম বাইকের বাজার টোকা দিতে দুটি মডেল লঞ্চ করেছে৷</news:title>
     </news:news>
   </url>
   <url>
@@ -53,6 +75,17 @@
       </news:publication>
       <news:publication_date>2026-11-29T12:02:06.942Z</news:publication_date>
       <news:title>‘ব্যাংকিং ডায়নামিকস’ বইয়ের মোড়ক উন্মোচন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mx1sh8k43db</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:02:06.942Z</news:publication_date>
+      <news:title>Unveiling of &#39;Banking Dynamics&#39; book</news:title>
     </news:news>
   </url>
   <url>
