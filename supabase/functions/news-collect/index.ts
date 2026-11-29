@@ -80,7 +80,11 @@ async function readQuintype(host: string, site: string, sections: string[], note
         else { if (!old.title && it.title) old.title = it.title; if (!old.img && it.img) { old.img = it.img; old.cap = old.cap || it.cap; } if (it.title && it.date) old.date = it.date; if (!old.keywords) old.keywords = it.keywords; }
       }
       scanned += 1;
-    } catch (e) { note.push(f.split("/").pop() + ": " + (e as Error).message); }
+    } catch (e) {
+      /* today's daily sitemap may not exist yet (404) — harmless, the other sitemaps already cover it */
+      const m = (e as Error).message;
+      if (!(m === "answered 404" && /sitemap-daily-/.test(f))) note.push(f.split("/").pop() + ": " + m);
+    }
   }
   if (!scanned) throw new Error(`none of the sitemaps of ${host} could be read (` + note.join("; ") + ")");
   return { items: Array.from(found.values()), scanned };
@@ -135,7 +139,7 @@ Deno.serve(async (req) => {
   if (byHand && run?.last_run_at && Date.now() - new Date(run.last_run_at).getTime() < 45_000) return json(req, { ok: true, skipped: true, note: "Just checked a moment ago." });
 
   const t0 = Date.now();
-  const note: string[] = []; let scanned = 0, added = 0, titled = 0, ok = true;
+  const note: string[] = []; let scanned = 0, added = 0, titled = 0, seen = 0, ok = true;
   try {
     const { data: srcAll, error: se } = await db.from("news_sources").select("id,site,section,method,host,feed_url,path_prefix,active,last_checked_at").order("last_checked_at", { ascending: true, nullsFirst: true });
     if (se) throw new Error("could not read the source list: " + se.message);
@@ -165,6 +169,7 @@ Deno.serve(async (req) => {
         catch (e) { const m = String((e as Error).message || e).slice(0, 200); note.push(`${s.host || s.section}: ${m}`); stat.set(s.id, { found: 0, err: m }); }
       }));
     }
+    seen = items.size;
     if (!scanned) throw new Error("no source could be read (" + note.join("; ") + ")");
 
     /* 3) what we already have (recent rows) */
@@ -208,7 +213,7 @@ Deno.serve(async (req) => {
     for (const [id, st] of stat) await db.from("news_sources").update({ last_checked_at: now, last_found: st.found, last_error: st.err }).eq("id", id);
   } catch (e) { ok = false; note.push((e as Error).message); }
 
-  const summary = (ok ? `${added} new` + (titled ? `, ${titled} headlines filled in` : "") : "problem") + (note.length ? " · " + note.join("; ").slice(0, 300) : "");
+  const summary = (ok ? `${added} new` + (seen ? ` (${seen} stories on the sites, ${Math.max(0, seen - added)} already in the list)` : "") + (titled ? `, ${titled} headlines filled in` : "") : "problem") + (note.length ? " · " + note.join("; ").slice(0, 300) : "");
   await db.from("news_run").update({ last_run_at: new Date().toISOString(), last_ok: ok, last_note: summary, last_scanned: scanned, last_added: added }).eq("id", 1);
   return json(req, { ok, added, titled, scanned, note });
 });

@@ -2,7 +2,7 @@ name: Weekly encrypted backup
 
 # Every Sunday (and on demand: Actions -> "Weekly encrypted backup" -> Run workflow) this asks the Supabase function
 # "backup-export" for an ENCRYPTED copy of the database AND of all uploaded pictures/files, and keeps them on the "backups" branch
-# (data: newest 12 copies, pictures & files: newest 4 copies).
+# (data: newest 12 copies, pictures & files: newest 2 copies; each pictures copy is split into parts of at most 60 MB because GitHub refuses files over 100 MB).
 # Everything is unreadable without the private key file the owner downloaded from Admin -> Backup.
 # Download them any time, without logging in, from https://www.voiceofstartup.bd/restore
 # One-time setup: repo Settings -> Secrets and variables -> Actions -> New repository secret -> BACKUP_TOKEN (value shown in Admin -> Backup).
@@ -25,7 +25,7 @@ jobs:
     env:
       FN_URL: https://hpanuojuazdqolgkafqg.supabase.co/functions/v1/backup-export
       KEEP: "12"
-      KEEP_FILES: "4"
+      KEEP_FILES: "2"
     steps:
       - uses: actions/checkout@v7
         with:
@@ -82,11 +82,12 @@ jobs:
           cp ../backup.json "vosb-backup-${stamp}.enc.json"
           if [ "${{ steps.files.outcome }}" = "success" ]; then cp ../filesout/vosb-files-* . ; fi
           ls -1 vosb-backup-*.enc.json | sort -r | tail -n +$((KEEP + 1)) | xargs -r rm -f
-          for old in $(ls -1 vosb-files-*.enc 2>/dev/null | sort -r | tail -n +$((KEEP_FILES + 1))); do rm -f "$old" "${old%.enc}.meta.json"; done
+          # pictures & files: keep the newest KEEP_FILES dates (every part of a date is kept or removed together)
+          for d in $(ls -1 vosb-files-*.meta.json 2>/dev/null | sed -E 's/^vosb-files-([0-9]{4}-[0-9]{2}-[0-9]{2}).*/\1/' | sort -ur | tail -n +$((KEEP_FILES + 1))); do rm -f vosb-files-${d}*; done
           node -e '
             const fs = require("fs");
             const list = fs.readdirSync(".").filter((f) => /^vosb-backup-.*\.enc\.json$/.test(f)).sort().reverse().map((f) => { const e = JSON.parse(fs.readFileSync(f, "utf8")); return { file: f, created: e.created, rows: e.rows, tables: e.tables, kid: e.kid, bytes: fs.statSync(f).size, skipped: e.failed || [] }; });
-            const files = fs.readdirSync(".").filter((f) => /^vosb-files-.*\.meta\.json$/.test(f)).sort().reverse().map((f) => { const m = JSON.parse(fs.readFileSync(f, "utf8")); const enc = f.replace(".meta.json", ".enc"); return { meta: f, file: enc, created: m.created, count: m.count, kid: m.kid, bytes: fs.existsSync(enc) ? fs.statSync(enc).size : 0 }; });
+            const files = fs.readdirSync(".").filter((f) => /^vosb-files-.*\.meta\.json$/.test(f)).map((f) => { const m = JSON.parse(fs.readFileSync(f, "utf8")); const enc = f.replace(".meta.json", ".enc"); return { meta: f, file: enc, created: m.created, part: m.part || 1, of: m.of || 1, count: m.count, kid: m.kid, bytes: fs.existsSync(enc) ? fs.statSync(enc).size : 0 }; }).sort((a, b) => (a.created < b.created ? 1 : a.created > b.created ? -1 : a.part - b.part));
             fs.writeFileSync("index.json", JSON.stringify({ updated: new Date().toISOString(), backups: list, files }, null, 1));
           '
           printf '%s\n' "# Encrypted backups" "" "These files are encrypted. Only the private key file kept by the owner can open them." "Restore page: https://www.voiceofstartup.bd/restore" > README.md

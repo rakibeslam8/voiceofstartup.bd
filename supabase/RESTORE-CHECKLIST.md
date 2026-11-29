@@ -4,7 +4,7 @@
 - **Database copy** (`vosb-backup-DATE.enc.json`): every table's rows (articles, companies, orders, payments, members, subscribers, CRM, audit log, visitor/page-view logs, push subscriptions …), member accounts incl. password hashes, and
   - `schema_sql` → button "Database structure (schema.sql)": tables, functions, security rules (RLS), triggers, grants, scheduled jobs (pg_cron), storage buckets.
   - `secrets` → button "Secrets (JSON)": database-vault secrets (web-push keys `vapid_private`/`vapid_public`, cron secrets, `backup_token`) and the edge-function secrets (e-mail provider key, MAIL_FROM, …).
-- **Pictures & files ZIP** (`vosb-files-DATE.enc`): every file in every storage bucket.
+- **Pictures & files ZIP** (`vosb-files-DATE-pN.enc`, split into parts of at most 60 MB — open every part): every file in every storage bucket.
 
 ## NOT in the backup — keep these yourself
 - **Supabase Authentication settings** (Authentication → URL Configuration: Site URL + redirect URLs; Providers; SMTP / e-mail templates; rate limits). Take screenshots once. The two e-mail templates are in this repo: `supabase/email-templates/`.

@@ -1098,7 +1098,15 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 .ib-tr { margin: 0 0 12px; border-left: 4px solid #cfc8bd; }
 .ib-tr.ok { border-left-color: var(--green); }
 .ib-tr .ib-aut-t { margin: 0; font-size: 1.15rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.ib-tr .ib-aut-panel { max-width: 640px; }
+.ib-tr .ib-aut-panel { max-width: none; }
+/* desktop / tablet: numbers on the left, last run on the right, note underneath — fills the whole card width like Auto-publish */
+@media (min-width: 760px) {
+  .ib-tr .ib-aut-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+  .ib-tr .ib-aut-panel > .ib-aut-stats, .ib-tr .ib-aut-panel > .ib-aut-row { border-top: 0; }
+  .ib-tr .ib-aut-panel > .ib-aut-row { border-left: 1px solid var(--line); }
+  .ib-tr .ib-aut-panel > .ib-aut-stats > div { align-content: center; padding: 14px 18px; }
+  .ib-tr .ib-aut-panel > .ib-aut-last { grid-column: 1 / -1; border-top: 1px solid var(--line); }
+}
 .ib-tr-btns { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 .ib-tr-setup { margin-top: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 0 14px; }
 .ib-tr-setup > summary { cursor: pointer; font-weight: 800; padding: 12px 0; min-height: 44px; display: flex; align-items: center; }
