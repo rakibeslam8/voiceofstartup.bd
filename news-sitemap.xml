@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ific-bank-develops-in-house-ecl-framework-for-ifrs-9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:37:03.266Z</news:publication_date>
+      <news:title>IFIC ব্যাঙ্ক IFRS 9-এর জন্য ইন-হাউস ECL ফ্রেমওয়ার্ক তৈরি করে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ific-bank-develops-in-house-ecl-framework-for-ifrs-9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:37:03.266Z</news:publication_date>
+      <news:title>IFIC Bank develops in-house ECL framework for IFRS 9</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-finance-gets-new-chairman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:35:03.459Z</news:publication_date>
+      <news:title>বাংলাদেশ ফাইন্যান্সের নতুন চেয়ারম্যান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-finance-gets-new-chairman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:35:03.459Z</news:publication_date>
+      <news:title>Bangladesh Finance gets new chairman</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/us-online-black-friday-spending-jumps-to-new-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:33:02.721Z</news:publication_date>
+      <news:title>মার্কিন অনলাইন ব্ল্যাক ফ্রাইডে খরচ নতুন উচ্চতায় লাফিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-online-black-friday-spending-jumps-to-new-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:33:02.721Z</news:publication_date>
+      <news:title>US online Black Friday spending jumps to new high</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/china-s-ageing-villages-play-host-to-ai-talent-hubs</loc>
     <news:news>
       <news:publication>
