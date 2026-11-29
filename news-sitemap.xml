@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bail-in-the-borrowers-too</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:42:05.098Z</news:publication_date>
+      <news:title>ঋণগ্রহীতাদেরও জামিন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bail-in-the-borrowers-too</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:42:05.098Z</news:publication_date>
+      <news:title>Bail in the borrowers, too</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/gree-global-bangladesh-holds-annual-partners-conference</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:40:05.262Z</news:publication_date>
+      <news:title>Gree Global Bangladesh holds annual partners’ conference</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/gree-global-bangladesh-holds-annual-partners-conference</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:40:05.262Z</news:publication_date>
+      <news:title>Gree Global Bangladesh holds annual partners’ conference</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/community-bank-yamaha-partner-to-expand-motorcycle-financing-for-polic</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:39:03.148Z</news:publication_date>
+      <news:title>Community Bank, Yamaha partner to expand motorcycle financing for police</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/community-bank-yamaha-partner-to-expand-motorcycle-financing-for-polic</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:39:03.148Z</news:publication_date>
+      <news:title>Community Bank, Yamaha partner to expand motorcycle financing for police</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/trust-bank-publishes-second-annual-sustainability-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:38:04.573Z</news:publication_date>
+      <news:title>Trust Bank publishes second annual sustainability report</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/trust-bank-publishes-second-annual-sustainability-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:38:04.573Z</news:publication_date>
+      <news:title>Trust Bank publishes second annual sustainability report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ific-bank-develops-in-house-ecl-framework-for-ifrs-9</loc>
     <news:news>
       <news:publication>
@@ -2660,28 +2748,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T17:10:00.000Z</news:publication_date>
       <news:title>NCTB to teach &#39;PipQuest&#39; curriculum in stories and games to overcome mobile games addiction</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladeshi-startup-sayoni-replaces-traditional-matchmaking-with-profe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T16:43:00.000Z</news:publication_date>
-      <news:title>প্রথাগত ঘটকালি বদলে পেশাদার ম্যাচমেকিংয়ে বাংলাদেশি স্টার্টআপ &#39;সাইয়োনি&#39;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladeshi-startup-sayoni-replaces-traditional-matchmaking-with-profe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T16:43:00.000Z</news:publication_date>
-      <news:title>Bangladeshi startup &#39;Sayoni&#39; replaces traditional matchmaking with professional matchmaking</news:title>
     </news:news>
   </url>
 </urlset>
