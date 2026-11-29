@@ -316,7 +316,7 @@
   const TL = typeof window.VOSB_ADMIN_TOOLS === "function" ? window.VOSB_ADMIN_TOOLS({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
   const CO = typeof window.VOSB_ADMIN_CO === "function" ? window.VOSB_ADMIN_CO({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
   /* Paid promotion (PR) control centre (js/admin-pr.js): orders, services, coupons, free campaigns, page stats */
-  const PR = typeof window.VOSB_ADMIN_PR === "function" ? window.VOSB_ADMIN_PR({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll, coTabs: (a) => (CO ? CO.tabsHtml(a) : ""), tools: () => TL }) : null;
+  const PR = typeof window.VOSB_ADMIN_PR === "function" ? window.VOSB_ADMIN_PR({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll, coTabs: (a) => (CO ? CO.tabsHtml(a) : ""), userTabs: (a) => (CO ? CO.userTabsHtml(a) : ""), tools: () => TL }) : null;
   /* Push notifications (js/admin-push.js): subscribed devices, automatic article alerts, announcements */
   const PU = typeof window.VOSB_ADMIN_PUSH === "function" ? window.VOSB_ADMIN_PUSH({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
 
@@ -457,8 +457,8 @@
 
   function markNav(r) {
     const base = r.startsWith("search") || r === "activity" || r === "team" || r === "backup" ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r.startsWith("newsletter") ? "subscribers"
-      : (r === "companies" || r.startsWith("companies/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "valuations", "deals", "trash"].includes(r)) ? "companies"
-      : (r === "users" || r === "deletions" || r === "active") ? "users" : r === "push" ? "subscribers" : r;
+      : (r === "companies" || r.startsWith("companies/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "valuations", "deals", "trash"].includes(r)) ? "companies"
+      : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r === "push" ? "subscribers" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
     { const mo = $("#bnMore"); if (mo) mo.classList.toggle("on", !!$("#bnSheet [data-r].on")); }
   }

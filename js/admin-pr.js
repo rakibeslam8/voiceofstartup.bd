@@ -90,10 +90,12 @@ window.VOSB_ADMIN_PR = function (X) {
   const TABS = [["ads", "Ads", "#/ads"], ["orders", "PR orders", "#/pr"], ["customers", "Customers", "#/pr/customers"], ["revenue", "Revenue & charges", "#/pr/revenue"], ["schedule", "Schedule", "#/pr/schedule"], ["services", "Services", "#/pr/services"], ["coupons", "Coupons", "#/pr/coupons"], ["campaigns", "Free campaigns", "#/pr/campaigns"], ["settings", "Page & stats", "#/pr/settings"]];
   const tabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Ads and PR">${TABS.map(([k, t, h]) => `<a href="${h}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${k === "orders" && attn && attn.total ? `<i>${attn.total > 99 ? "99+" : attn.total}</i>` : ""}</a>`).join("")}</div>`;
 
-  const handles = (h) => h === "pr" || h.indexOf("pr/") === 0 || h === "company-coupons";
+  const handles = (h) => h === "pr" || h.indexOf("pr/") === 0 || h === "company-coupons" || h === "company-customers" || h === "people-customers";
   function render(h, view) {
     if (h === "pr") return viewOrders(view);
     if (h === "pr/customers") return viewCustomers(view);
+    if (h === "company-customers") return viewCustomers(view, "co");      // same list, shown inside the Companies tabs
+    if (h === "people-customers") return viewCustomers(view, "users");   // same list, shown inside the People tabs
     if (h === "pr/revenue") return viewRevenue(view);
     if (h === "pr/schedule") return viewSchedule(view);
     if (h === "pr/services") return viewServices(view);
@@ -547,9 +549,12 @@ window.VOSB_ADMIN_PR = function (X) {
   const CH_KINDS = [["ads", "Ads / boost spend"], ["admin", "Admin charge"], ["other", "Other"]];
   const CH_L = Object.fromEntries(CH_KINDS);
   /* ---------------- CUSTOMERS: everyone who bought a service (PR order or company listing), what they bought and what they paid ---------------- */
-  async function viewCustomers(view) {
+  async function viewCustomers(view, host) {
     bind(view);
-    view.innerHTML = head("Customers") + tabs("customers") + loadingCard();
+    // the tab strip depends on where the list is opened from: Ads & PR (default), Companies or People
+    const tb = async () => (host === "co" && X.coTabs ? await X.coTabs("cust") : host === "users" && X.userTabs ? await X.userTabs("cust") : tabs("customers"));
+    const tbHtml = await tb();
+    view.innerHTML = head("Customers") + tbHtml + loadingCard();
     let ords, lps, bks, cos, profs = [];
     const pre = window.VOSB_PR_OPEN || {}; window.VOSB_PR_OPEN = null;
     try {
@@ -561,7 +566,7 @@ window.VOSB_ADMIN_PR = function (X) {
       ords = must(ords) || []; lps = must(lps) || []; bks = must(bks) || []; cos = must(cos) || [];
       const ids = [...new Set(ords.map((o) => o.user_id).concat(lps.map((x) => x.user_id)).filter(Boolean))];
       if (ids.length) { try { profs = must(await sb.from("profiles").select("id,full_name,phone").in("id", ids)) || []; } catch (e) { profs = []; } }
-    } catch (e) { view.innerHTML = head("Customers") + tabs("customers") + errorCard(e); return; }
+    } catch (e) { view.innerHTML = head("Customers") + tbHtml + errorCard(e); return; }
     if (!view.isConnected) return;
     const TL = TLS(); if (TL) { try { await TL.crmLoad(); TL.bindCrm(view); } catch (e) { /* notes are optional */ } }
     const prof = {}; profs.forEach((x) => (prof[x.id] = x));
@@ -588,7 +593,7 @@ window.VOSB_ADMIN_PR = function (X) {
     const payers = all.filter((c) => c.paid > 0), totalPaid = all.reduce((n, c) => n + c.paid, 0), repeat = all.filter((c) => c.live.length >= 2).length;
     const st = { q: pre.q || "", o: "paid", f: pre.filter || "all" };
     const top = payers.slice().sort((a, b) => b.paid - a.paid).slice(0, Math.max(1, Math.ceil(payers.length / 5))).map((c) => c.key);   // top 20% of paying customers = "valuable"
-    view.innerHTML = head("Customers", `<span class="exp-row"><button type="button" class="b b-line b-sm" id="cu-csv" title="One row per customer: contact, total paid, number of services">⬇ Customers (CSV)</button><button type="button" class="b b-line b-sm" id="cu-csv2" title="One row per service bought, with price, payment and status">⬇ Every service (CSV)</button></span>`) + tabs("customers") + `
+    view.innerHTML = head("Customers", `<span class="exp-row"><button type="button" class="b b-line b-sm" id="cu-csv" title="One row per customer: contact, total paid, number of services">⬇ Customers (CSV)</button><button type="button" class="b b-line b-sm" id="cu-csv2" title="One row per service bought, with price, payment and status">⬇ Every service (CSV)</button></span>`) + tbHtml + `
       <div class="tiles">
         <div class="tile"><small>Customers</small><b>${fmtN(all.length)}</b></div>
         <div class="tile g"><small>Paying customers</small><b>${fmtN(payers.length)}</b></div>
