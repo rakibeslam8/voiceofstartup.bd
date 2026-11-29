@@ -126,7 +126,7 @@ export function parseFeed(xml: string, base: string): Entry[] | null {
     const html = rawTag(b, "content:encoded") || rawTag(b, "description") || rawTag(b, "summary") || rawTag(b, "content");
     const img = attr(b, "media:content", "url") || attr(b, "media:thumbnail", "url") || (b.match(/<enclosure\b[^>]*type=["']image[^"']*["'][^>]*\burl=["']([^"']+)["']/i) || b.match(/<enclosure\b[^>]*\burl=["']([^"']+)["'][^>]*type=["']image/i) || [])[1] || (html.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i) || [])[1] || "";
     const cats = Array.from(b.matchAll(/<category\b[^>]*?(?:term=["']([^"']+)["'][^>]*\/?>|>([\s\S]*?)<\/category>)/gi)).map((x) => txt(x[1] || x[2] || "")).filter(Boolean);
-    out.push({ url: u.href, title: tag(b, "title").slice(0, 400), date: tag(b, "pubDate") || tag(b, "dc:date") || tag(b, "published") || tag(b, "updated"), keywords: cats.join(", ").slice(0, 500), img: httpsOnly(absu(img, base)), cap: "" });
+    out.push({ url: u.href, title: tag(b, "title").slice(0, 400), date: tag(b, "pubDate") || tag(b, "dc:date") || tag(b, "published") || tag(b, "updated"), keywords: cats.join(", ").slice(0, 500), img: img ? httpsOnly(absu(img, base)) : "", cap: "" });   // an empty image must stay empty (absu("") would return the feed address itself)
   }
   return out;
 }
