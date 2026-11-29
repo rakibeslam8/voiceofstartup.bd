@@ -406,7 +406,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       const lead = never
         ? `Every auto-published article is saved at once in its own language; the other language (Bangla ↔ English) is added automatically a few minutes later by a small helper that runs on GitHub — no paid service, no key. <b>It has not run yet — finish the 2-minute setup below.</b>`
         : stale ? `The helper has not reported for <b>${esc(rel(tr.last_run_at))}</b>. Open GitHub → Actions → “Translate auto-published articles” and look for a red mark, or press <b>Run workflow</b>.`
-        : `Every auto-published article is saved at once; the other language is added automatically a few minutes later (checked every 15 minutes). Readers who choose English or Bangla get a full article.`;
+        : `Every auto-published article is saved at once; the other language is added automatically a few minutes later (checked every few minutes). Readers who choose English or Bangla get a full article.`;
       box.innerHTML = `<h2 class="ib-aut-t">🌐 Translation <span class="pill ${pill[0]}">${pill[1]}</span></h2>
         <p class="ib-aut-p">${lead}</p>
         <div class="ib-aut-panel">
@@ -418,7 +418,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
           <ol class="ib-tr-steps">
             <li>Press <b>Show &amp; copy key</b> below.</li>
             <li>Open <a href="${GH}/settings/secrets/actions/new" target="_blank" rel="noopener">GitHub → New repository secret</a>. Name: <code>TRANSLATE_TOKEN</code> · Secret: paste the key · Add secret.</li>
-            <li>Open <a href="${GH}/actions/workflows/translate.yml" target="_blank" rel="noopener">Actions → Translate auto-published articles</a> → <b>Run workflow</b>. After that it runs by itself every 15 minutes.</li>
+            <li>Open <a href="${GH}/actions/workflows/translate.yml" target="_blank" rel="noopener">Actions → Translate auto-published articles</a> → <b>Run workflow</b>. After that it keeps running by itself, about every 5 minutes.</li>
           </ol>
           <div class="ib-tr-key"><button type="button" class="b b-line b-sm" id="tr-tok">🔑 Show &amp; copy key</button><code id="tr-tokv" hidden></code></div>
           <p class="muted ib-tr-warn">Keep the key private — it only lets the helper hand translations to this site. The page you are reading is the only place that shows it.</p>

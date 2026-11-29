@@ -1,8 +1,10 @@
 name: Build article pages & sitemap
 
 # Turns the articles published in the admin panel into plain HTML pages (read/<slug>, en/read/<slug>),
-# sitemap.xml and RSS feeds so Google can index them. Runs every 15 minutes and on demand
-# (GitHub -> Actions -> "Build article pages & sitemap" -> Run workflow).
+# sitemap.xml and RSS feeds so Google can index them. Runs on demand (GitHub -> Actions -> "Build article pages & sitemap" -> Run workflow)
+# AND keeps itself going: GitHub's own "every 15 minutes" timer is only best-effort (in practice it fired every 6-8 hours), so each round
+# waits ~5 minutes and then starts the next round itself. The timer below is only a safety net that restarts the chain if it ever stops.
+# The same chain also starts the weekly backup when it is overdue.
 on:
   schedule:
     - cron: "*/15 * * * *"
@@ -18,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: build-static
@@ -26,6 +29,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -47,3 +54,25 @@ jobs:
           else
             echo "No changes."
           fi
+
+      - name: Start the weekly backup if it is overdue (no attempt for 8 days, none in the last 6 hours)
+        if: always()
+        continue-on-error: true
+        run: |
+          last=$(gh run list --workflow backup.yml --limit 1 --json createdAt --jq '.[0].createdAt // ""')
+          ok=$(gh run list --workflow backup.yml --status success --limit 1 --json createdAt --jq '.[0].createdAt // ""')
+          now=$(date +%s)
+          t_last=0; [ -n "$last" ] && t_last=$(date -d "$last" +%s)
+          t_ok=0; [ -n "$ok" ] && t_ok=$(date -d "$ok" +%s)
+          if [ $((now - t_ok)) -gt $((8*86400)) ] && [ $((now - t_last)) -gt $((6*3600)) ]; then
+            echo "Backup overdue (last success: ${ok:-never}) - starting it."
+            gh workflow run backup.yml --ref main
+          else
+            echo "Backup is fine (last success: ${ok:-never})."
+          fi
+
+      - name: Wait, then start the next round (keeps this workflow running by itself)
+        if: always()
+        run: |
+          sleep 270
+          gh workflow run build-static.yml --ref main

@@ -1,6 +1,8 @@
 name: Translate auto-published articles
 
-# Every 15 minutes (and on demand: Actions -> "Translate auto-published articles" -> Run workflow) this finds auto-published articles that
+# Keeps itself running (about every 5 minutes: GitHub's own timer is only best-effort and fired far less often) and on demand
+# (Actions -> "Translate auto-published articles" -> Run workflow). Each round waits ~5 minutes and starts the next round itself;
+# the timer below is only a safety net that restarts the chain if it ever stops. Each round finds auto-published articles that
 # still miss Bangla or English and translates them with the same translator code as the admin editor (js/translate.js). No paid API, no key.
 # The result is checked and saved by the Supabase function "translate-queue"; Admin -> News inbox -> Translation shows how it is going.
 # One-time setup: repo Settings -> Secrets and variables -> Actions -> New repository secret -> TRANSLATE_TOKEN (value shown in Admin -> News inbox -> Translation).
@@ -11,6 +13,7 @@ on:
 
 permissions:
   contents: read
+  actions: write
 
 concurrency:
   group: translate-articles
@@ -19,9 +22,10 @@ concurrency:
 jobs:
   translate:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       FN_URL: https://hpanuojuazdqolgkafqg.supabase.co/functions/v1/translate-queue
+      GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -42,3 +46,11 @@ jobs:
             exit 0
           fi
           node tools/translate_worker.mjs
+
+      - name: Wait, then start the next round (keeps this workflow running by itself)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 270
+          gh workflow run translate.yml --ref main
