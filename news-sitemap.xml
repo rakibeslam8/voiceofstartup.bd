@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mx1o6wstd50</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:02:06.703Z</news:publication_date>
+      <news:title>নিরাপদ ও পরিবেশবান্ধব আবাসন দিচ্ছি</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/navana-real-estate</loc>
     <news:news>
       <news:publication>
@@ -51,7 +62,7 @@
         <news:name>Voice of Startup Bangladesh</news:name>
         <news:language>bn</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T09:23:15.898Z</news:publication_date>
+      <news:publication_date>2026-11-29T09:23:00.000Z</news:publication_date>
       <news:title>আস্থা ও বিশ্বাস আমাদের সবচেয়ে বড় মূলধন</news:title>
     </news:news>
   </url>
@@ -62,7 +73,7 @@
         <news:name>Voice of Startup Bangladesh</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-29T09:23:15.898Z</news:publication_date>
+      <news:publication_date>2026-11-29T09:23:00.000Z</news:publication_date>
       <news:title>Trust and credibility are our greatest capital</news:title>
     </news:news>
   </url>
