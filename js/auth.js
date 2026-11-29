@@ -345,7 +345,7 @@
   const ago = (d) => { const m = Math.max(1, Math.round((Date.now() - new Date(d)) / 60000)); const nd = (n) => (UI().bnDigits ? UI().bnDigits(String(n)) : n); return m < 60 ? T(nd(m) + " মিনিট আগে", m + "m ago") : m < 1440 ? T(nd(Math.round(m / 60)) + " ঘণ্টা আগে", Math.round(m / 60) + "h ago") : T(nd(Math.round(m / 1440)) + " দিন আগে", Math.round(m / 1440) + "d ago"); };
   async function loadNotifs() {
     if (!user) { notif = { unread: 0, items: [], loaded: false }; return; }
-    try { const r = await rpcR("my_notifications", { p_limit: 30, p_news: true }); if (!r.error && r.data) { notif = { unread: r.data.unread || 0, items: r.data.items || [], loaded: true }; paintBell(); } } catch (e) {}
+    try { const r = await rpcR("my_notifications", { p_limit: 60, p_news: true }); if (!r.error && r.data) { notif = { unread: r.data.unread || 0, items: r.data.items || [], loaded: true }; paintBell(); } } catch (e) {}
   }
   function paintBell() { document.querySelectorAll("[data-bell]").forEach((b) => { const n = notif.unread; b.querySelector(".au-dot").textContent = n > 9 ? "9+" : String(n); b.querySelector(".au-dot").hidden = !n; b.setAttribute("aria-label", T("নোটিফিকেশন", "Notifications") + (n ? " (" + n + ")" : "")); }); }
   /* keep the bell fresh: new articles are pushed to phones every few minutes, so the bell re-checks when the tab comes back and every 2 minutes while it is open */
