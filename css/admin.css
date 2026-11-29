@@ -1093,3 +1093,18 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 .tr-note { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: #fff3e6; border: 1px solid #ffc999; border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; font-size: .92rem; line-height: 1.5; }
 .tr-note > span { flex: 1 1 280px; min-width: 0; }
 @media (max-width: 520px) { .tr-note .b { width: 100%; } }
+
+/* Round 9: Translation card (News inbox) */
+.ib-tr { margin: 0 0 12px; border-left: 4px solid #cfc8bd; }
+.ib-tr.ok { border-left-color: var(--green); }
+.ib-tr .ib-aut-t { margin: 0; font-size: 1.15rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ib-tr .ib-aut-panel { max-width: 640px; }
+.ib-tr-btns { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.ib-tr-setup { margin-top: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 0 14px; }
+.ib-tr-setup > summary { cursor: pointer; font-weight: 800; padding: 12px 0; min-height: 44px; display: flex; align-items: center; }
+.ib-tr-steps { margin: 0 0 12px; padding-left: 20px; display: grid; gap: 8px; line-height: 1.5; font-size: .92rem; }
+.ib-tr-steps code, .ib-tr-key code { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: .85rem; }
+.ib-tr-key { display: grid; gap: 8px; margin-bottom: 8px; }
+.ib-tr-key code { display: block; word-break: break-all; padding: 8px 10px; user-select: all; }
+.ib-tr-warn { margin: 0 0 12px; font-size: .82rem; }
+@media (max-width: 560px) { .ib-tr .ib-aut-row { flex-wrap: wrap; } .ib-tr-btns { justify-content: flex-start; } }

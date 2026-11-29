@@ -1,0 +1,44 @@
+name: Translate auto-published articles
+
+# Every 15 minutes (and on demand: Actions -> "Translate auto-published articles" -> Run workflow) this finds auto-published articles that
+# still miss Bangla or English and translates them with the same translator code as the admin editor (js/translate.js). No paid API, no key.
+# The result is checked and saved by the Supabase function "translate-queue"; Admin -> News inbox -> Translation shows how it is going.
+# One-time setup: repo Settings -> Secrets and variables -> Actions -> New repository secret -> TRANSLATE_TOKEN (value shown in Admin -> News inbox -> Translation).
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: translate-articles
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      FN_URL: https://hpanuojuazdqolgkafqg.supabase.co/functions/v1/translate-queue
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            tools
+            js/translate.js
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "20"
+
+      - name: Translate
+        env:
+          TRANSLATE_TOKEN: ${{ secrets.TRANSLATE_TOKEN }}
+        run: |
+          if [ -z "$TRANSLATE_TOKEN" ]; then
+            echo "::warning::The repository secret TRANSLATE_TOKEN is missing, so nothing was translated. Add it (see Admin -> News inbox -> Translation)."
+            exit 0
+          fi
+          node tools/translate_worker.mjs

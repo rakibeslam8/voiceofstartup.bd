@@ -74,21 +74,24 @@ async function publishOne(db: any, row: any, dry = false) {
   const lead = md.match(/!\[([^\]]*)\]\(([^)\s]+)\)/);
   if (lead && (!cover || lead[2] === cover)) { if (!cover) cover = lead[2]; if (!coverAlt) coverAlt = lead[1]; md = (md.slice(0, lead.index) + md.slice(lead.index! + lead[0].length)).replace(/ {2,}/g, " ").replace(/\n{3,}/g, "\n\n").trim(); }
 
-  // 2) the other language (same translator as the editor); if the free translation services are down it is retried next minute, and on the last try the article goes out in its own language only
+  // 2) the other language: one quick try with the same translator as the editor. The free translators often block server addresses, so this is only a bonus:
+  //    if it fails the article is published AT ONCE in its own language and the translation worker (GitHub, tools/translate_worker.mjs, every 15 minutes)
+  //    adds the other language a few minutes later. Nothing waits and nothing is retried here.
   const titleL = String(d.title || row.title || "").replace(/\s+/g, " ").trim();
   if (!titleL) throw new Skip("no headline");
   const excerptL = String(d.excerpt || "").trim() || plainExcerpt(md);
   let titleO = "", bodyO = "", excerptO = "", altO = "", translated = false, note = "";
   try {
     if (!TR) throw new Error("translator not loaded");
-    titleO = await TR.headline(titleL, L, O);
-    bodyO = await TR.markdown(md, L, O);
-    excerptO = (await TR.title(excerptL, L, O)).slice(0, 300) || plainExcerpt(bodyO);
-    altO = coverAlt ? String(await TR.title(coverAlt, L, O)).slice(0, 160) : "";
+    const quick = { fetch: (u: string, i?: RequestInit) => fetch(u, { ...(i || {}), signal: AbortSignal.timeout(8000) }) };
+    titleO = await TR.headline(titleL, L, O, quick);
+    bodyO = await TR.markdown(md, L, O, quick);
+    excerptO = (await TR.title(excerptL, L, O, quick)).slice(0, 300) || plainExcerpt(bodyO);
+    altO = coverAlt ? String(await TR.title(coverAlt, L, O, quick)).slice(0, 160) : "";
     translated = true;
-  } catch (e) {
-    if (row.auto_tries < MAX_TRIES) throw new Error("translation service unavailable (" + String((e as Error).message || e).slice(0, 80) + ") — trying again");
-    note = `Published in ${L === "bn" ? "Bangla" : "English"} only: the translation service was unavailable.`;
+  } catch (_e) {
+    titleO = ""; bodyO = ""; excerptO = ""; altO = "";
+    note = `Published in ${L === "bn" ? "Bangla" : "English"} first; the ${L === "bn" ? "English" : "Bangla"} version is added automatically by the translation worker.`;
   }
 
   // 3) the article

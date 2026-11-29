@@ -354,6 +354,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     view.innerHTML = head("News inbox", `<div class="ib-headbtns"><button type="button" class="b b-line b-sm" id="ib-csv">⬇ CSV</button><button type="button" class="b b-orange b-sm" id="ib-check">🔄 Check now</button></div>`) + `
       <div id="ib-run"></div>
       <div class="card ib-auto" id="ib-auto"></div>
+      <div class="card ib-tr" id="ib-tr"></div>
       <div class="card ib-note"><b>How this works.</b> Every 30 minutes the site checks the chosen sections and lists each new story here — headline, link and time only. Unless <b>Auto-publish</b> above is switched on, nothing is published by itself. Stories marked <b>✅ Ready</b> have already been imported for you (title, summary, cover, text, pictures): press <b>Review &amp; publish</b>, read it, rewrite it in your own words, check the pictures and publish. The source link is kept. Stories that match an article you already have are flagged, and exact repeats are moved to <b>Duplicates</b> by themselves. Only publish what you have the right to publish.</div>
       <div class="ib-ctl"><div class="seg" id="ib-st"></div><div class="ib-chips" id="ib-sec"></div></div>
       <div class="ib-ctl"><input class="inp" id="ib-q" type="search" placeholder="Search headlines…" aria-label="Search headlines" value="${esc(inb.q)}" autocomplete="off"><label class="ib-sw"><input type="checkbox" id="ib-rd" ${inb.ready ? "checked" : ""}> Ready drafts only</label></div>
@@ -392,6 +393,50 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       } catch (e) { /* keep what we have */ }
       drawAuto();
     };
+    /* Translation: every auto-published article gets its other language (Bangla <-> English) from the GitHub worker; this card shows how it is going */
+    let tr = null, trErr = "";
+    const GH = "https://github.com/rakibeslam8/voiceofstartup.bd";
+    const drawTr = () => {
+      const box = $("#ib-tr", view); if (!box) return;
+      if (!tr) { box.innerHTML = `<h2 class="ib-aut-t">🌐 Translation <span class="pill pr-pending">…</span></h2><p class="ib-aut-p">${trErr ? esc(trErr) : "Loading…"}</p>`; return; }
+      const age = tr.last_run_at ? Date.now() - new Date(tr.last_run_at).getTime() : Infinity;
+      const never = !tr.last_run_at, stale = !never && age > 60 * 60e3, bad = tr.failed > 0;
+      const pill = never ? ["pr-pending", "NOT SET UP"] : stale ? ["pr-pending", "NOT RUNNING"] : bad ? ["pr-pending", "NEEDS A LOOK"] : ["pr-verified", "WORKING"];
+      box.className = "card ib-tr" + (pill[0] === "pr-verified" ? " ok" : "");
+      const lead = never
+        ? `Every auto-published article is saved at once in its own language; the other language (Bangla ↔ English) is added automatically a few minutes later by a small helper that runs on GitHub — no paid service, no key. <b>It has not run yet — finish the 2-minute setup below.</b>`
+        : stale ? `The helper has not reported for <b>${esc(rel(tr.last_run_at))}</b>. Open GitHub → Actions → “Translate auto-published articles” and look for a red mark, or press <b>Run workflow</b>.`
+        : `Every auto-published article is saved at once; the other language is added automatically a few minutes later (checked every 15 minutes). Readers who choose English or Bangla get a full article.`;
+      box.innerHTML = `<h2 class="ib-aut-t">🌐 Translation <span class="pill ${pill[0]}">${pill[1]}</span></h2>
+        <p class="ib-aut-p">${lead}</p>
+        <div class="ib-aut-panel">
+          <div class="ib-aut-stats ib-tr-stats"><div><b>${fmtN(tr.waiting || 0)}${tr.capped ? "+" : ""}</b><span>Waiting for translation</span></div><div><b>${fmtN(tr.failed || 0)}</b><span>Could not be translated yet</span></div></div>
+          <div class="ib-aut-row"><span class="ib-aut-lbl">Last run<small>${tr.last_run_at ? esc(rel(tr.last_run_at)) + " — " + fmtN(tr.last_done || 0) + " translated, " + fmtN(tr.last_failed || 0) + " failed" : "Never"}</small></span><span class="ib-tr-btns"><button type="button" class="b b-line b-sm" id="tr-refresh">↻ Refresh</button>${tr.failed > 0 ? `<button type="button" class="b b-orange b-sm" id="tr-retry">Try failed again</button>` : ""}</span></div>
+          ${tr.last_note ? `<div class="ib-aut-last">${esc(tr.last_note)}</div>` : ""}
+        </div>
+        ${isOwner ? `<details class="ib-tr-setup"${never || stale ? " open" : ""}><summary>Setup (one time) — GitHub key</summary>
+          <ol class="ib-tr-steps">
+            <li>Press <b>Show &amp; copy key</b> below.</li>
+            <li>Open <a href="${GH}/settings/secrets/actions/new" target="_blank" rel="noopener">GitHub → New repository secret</a>. Name: <code>TRANSLATE_TOKEN</code> · Secret: paste the key · Add secret.</li>
+            <li>Open <a href="${GH}/actions/workflows/translate.yml" target="_blank" rel="noopener">Actions → Translate auto-published articles</a> → <b>Run workflow</b>. After that it runs by itself every 15 minutes.</li>
+          </ol>
+          <div class="ib-tr-key"><button type="button" class="b b-line b-sm" id="tr-tok">🔑 Show &amp; copy key</button><code id="tr-tokv" hidden></code></div>
+          <p class="muted ib-tr-warn">Keep the key private — it only lets the helper hand translations to this site. The page you are reading is the only place that shows it.</p>
+        </details>` : ""}`;
+    };
+    const loadTr = async () => {
+      try { tr = must(await sb.rpc("admin_translate_status")) || {}; trErr = ""; } catch (e) { tr = null; trErr = "Could not load the translation status (" + errMsg(e) + ")."; }
+      drawTr();
+    };
+    view.addEventListener("click", (e) => {
+      if (e.target.closest("#tr-refresh")) { const b = e.target.closest("#tr-refresh"); return busy(b, loadTr); }
+      if (e.target.closest("#tr-retry")) { const b = e.target.closest("#tr-retry"); return busy(b, async () => { const n = must(await sb.rpc("admin_translate_retry")); toast(`${n || 0} article${n === 1 ? "" : "s"} will be tried again at the next run`, "ok"); await loadTr(); }); }
+      if (e.target.closest("#tr-tok")) { const b = e.target.closest("#tr-tok"); return busy(b, async () => {
+        const t = must(await sb.rpc("admin_translate_token")); const v = $("#tr-tokv", view); if (v && t) { v.hidden = false; v.textContent = t; }
+        let ok = false; try { ok = await copyText(t); } catch (x) { /* shown on screen anyway */ }
+        toast(ok === false ? "Key shown — select and copy it" : "Key copied ✓ — paste it into GitHub", "ok");
+      }); }
+    });
     const TOPICS = (window.VOSB && window.VOSB.categories) || [];
     const topicOpts = (cur) => `<option value="">(no default topic)</option>` + TOPICS.map((c) => `<option value="${esc(c.id)}"${c.id === cur ? " selected" : ""}>${c.icon} ${esc(c.en)}</option>`).join("");
     const METH = { quintype: "section sitemap", feed: "RSS feed", sitemap: "sitemap" };
@@ -467,7 +512,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     }
     const setStatus = (ids, st) => busy(null, async () => { must(await sb.rpc("news_inbox_set", { p_ids: ids, p_status: st })); ids.forEach((i) => sel.delete(i)); await load(); });
 
-    drawRun(); drawAuto(); drawSrc(); drawCtl(); loadAuto(); await load();
+    drawRun(); drawAuto(); drawTr(); drawSrc(); drawCtl(); loadAuto(); loadTr(); await load();
 
     view.addEventListener("click", (e) => {
       const st = e.target.closest("[data-st]"); if (st) { inb.status = st.dataset.st; inb.n = 50; sel.clear(); return load(); }
