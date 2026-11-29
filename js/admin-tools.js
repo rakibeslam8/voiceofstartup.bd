@@ -211,7 +211,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       <div class="rows" id="ac-list"></div><p class="center"><button type="button" class="b b-line" id="ac-more" hidden>Load more</button></p>`;
     const list = $("#ac-list", view), more = $("#ac-more", view), PAGE = 60; let off = 0, busyF = false, shown = 0;
     const one = (r) => {
-      const ch = r.changes && typeof r.changes === "object" ? Object.keys(r.changes).slice(0, 8).map((k) => { const v = r.changes[k]; return Array.isArray(v) ? `<span class="ac-ch"><i>${esc(k.replace(/_/g, " "))}</i> ${esc(v[0] || "—")} <b>→</b> ${esc(v[1] || "—")}</span>` : `<span class="ac-ch"><i>${esc(k.replace(/_/g, " "))}</i> ${esc(String(v))}</span>`; }).join("") : "";
+      const ch = r.changes && typeof r.changes === "object" ? Object.keys(r.changes).slice(0, 8).map((k) => { const v = r.changes[k]; return Array.isArray(v) ? `<span class="ac-ch"><i>${esc(k.replace(/_/g, " "))}</i><span class="ac-v">${esc(v[0] || "—")} <b>→</b> ${esc(v[1] || "—")}</span></span>` : `<span class="ac-ch"><i>${esc(k.replace(/_/g, " "))}</i><span class="ac-v">${esc(String(v))}</span></span>`; }).join("") : "";
       const act = r.action === "insert" ? ["verified", "Created"] : r.action === "delete" ? ["rejected", "Deleted"] : ["new", "Changed"];
       return `<div class="row ac-row"><div class="ti"><h3><span class="pill pr-${act[0]}">${act[1]}</span> ${esc(TBL[r.table_name] || r.table_name)} · ${esc(r.label || r.row_id || "")}</h3><div class="meta"><span>${esc(fmtDT(r.at))}</span><span>${esc(r.actor_email || "system")}</span></div>${ch ? `<div class="ac-chs">${ch}</div>` : ""}</div></div>`;
     };

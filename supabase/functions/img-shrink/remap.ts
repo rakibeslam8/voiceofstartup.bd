@@ -4,7 +4,7 @@
 // Table: img_remap_todo (one row per stored picture; done/note filled in here).
 import type { SupabaseClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
 import { fetchPicture, okHost, publicHost } from "./img.ts";
-import { shrink, dims, fingerprint } from "./shrink.ts";
+import { shrink, look } from "./shrink.ts";
 
 
 // ---- reading one story page (same safety rules as the news inbox: https, public host, redirects checked, size/time limit, robots.txt respected)
@@ -84,18 +84,33 @@ export function candidates(p: PageScan, pageUrl: string): string[] {
   return out.slice(0, 40);
 }
 
+// picture size read from the file header only (no decoding): JPEG and PNG. null = unknown (then the picture is decoded)
+function headerSize(b: Uint8Array): { w: number; h: number } | null {
+  if (b[0] === 0x89 && b[1] === 0x50 && b.length > 24) return { w: (b[16] << 24) | (b[17] << 16) | (b[18] << 8) | b[19], h: (b[20] << 24) | (b[21] << 16) | (b[22] << 8) | b[23] };
+  if (b[0] === 0xff && b[1] === 0xd8) {
+    let i = 2;
+    while (i + 9 < b.length) {
+      if (b[i] !== 0xff) { i++; continue; }
+      const m = b[i + 1];
+      if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return { h: (b[i + 5] << 8) | b[i + 6], w: (b[i + 7] << 8) | b[i + 8] };
+      if (m === 0xd8 || (m >= 0xd0 && m <= 0xd7) || m === 0x01) { i += 2; continue; }
+      i += 2 + ((b[i + 2] << 8) | b[i + 3]);
+    }
+  }
+  return null;
+}
 const dist = (a: number[], b: number[]) => (a.length === 256 && b.length === 256 ? a.reduce((s, v, i) => s + Math.abs(v - b[i]), 0) / 256 : 999);
 type Row = { name: string; post_id: string; kind: string; source_url: string };
 type Mine = { row: Row; bytes: number; type: string; w: number; h: number; fp: number[]; best: { d: number; url: string; bytes: Uint8Array; type: string; w: number; h: number } | null };
 
-export async function remapOne(db: SupabaseClient, dry: boolean, t0: number, only?: string): Promise<unknown> {
+export async function remapOne(db: SupabaseClient, dry: boolean, t0: number, only?: string, per = 3): Promise<unknown> {
   let q = db.from("img_remap_todo").select("post_id,source_url").eq("done", false); if (only) q = q.eq("post_id", only);
   const { data: first } = await q.limit(1);
   if (!first || !first.length) return { ok: true, done: true, left: 0 };
   const pid = (first[0] as { post_id: string }).post_id, src = (first[0] as { source_url: string }).source_url;
   const { data: rows } = await db.from("img_remap_todo").select("name,post_id,kind,source_url").eq("done", false).eq("post_id", pid);
   const mark = async (names: string[], note: string) => { if (!dry) await db.from("img_remap_todo").update({ done: true, note: note.slice(0, 120), at: new Date().toISOString() }).in("name", names); };
-  const all = (rows || []) as Row[]; const names = all.map((r) => r.name);
+  const all = ((rows || []) as Row[]).slice(0, Math.max(1, Math.min(3, per))); const names = all.map((r) => r.name);
 
   const scan: PageScan = { head: "", generic: "", cdn: "", keys: [] }; let carry = "";
   const sink = (s: string) => {
@@ -119,7 +134,7 @@ export async function remapOne(db: SupabaseClient, dry: boolean, t0: number, onl
       const dl = await db.storage.from("post-images").download(r.name); if (dl.error || !dl.data) throw new Error("download");
       const b = new Uint8Array(await dl.data.arrayBuffer());
       const type = dl.data.type || (r.name.endsWith(".png") ? "image/png" : r.name.endsWith(".webp") ? "image/webp" : "image/jpeg");
-      const d = await dims(b); mine.push({ row: r, bytes: b.length, type, w: d.w, h: d.h, fp: await fingerprint(b), best: null });
+      const d = await look(b); mine.push({ row: r, bytes: b.length, type, w: d.w, h: d.h, fp: d.fp, best: null });
     } catch { await mark([r.name], "error: could not read our picture"); }
   }
   if (!mine.length) return { ok: true, post: pid, note: "nothing to do" };
@@ -130,7 +145,11 @@ export async function remapOne(db: SupabaseClient, dry: boolean, t0: number, onl
     try {
       const p = await fetchPicture(u, src); tried++;
       if (p.type === "image/gif" || p.bytes.length < 15000) continue;
-      const d = await dims(p.bytes), fp = await fingerprint(p.bytes);
+      if (p.bytes.length > 2_500_000) { if (dbg.length < 14) dbg.push({ u: u.slice(-60), kb: Math.round(p.bytes.length / 1024), skip: "heavy" }); continue; }   // a very big original would use too much server memory to compare
+      const hs = headerSize(p.bytes);
+      if (hs && hs.w * hs.h > 6_000_000) { if (dbg.length < 14) dbg.push({ u: u.slice(-60), w: hs.w, h: hs.h, skip: "huge" }); continue; }
+      if (hs && !mine.some((m) => { const ar = (hs.w / hs.h) / (m.w / m.h); return ar > 0.97 && ar < 1.03; })) { if (dbg.length < 14) dbg.push({ u: u.slice(-60), w: hs.w, h: hs.h, skip: "shape" }); continue; }   // cannot be one of ours: not decoded at all
+      const d = await look(p.bytes), fp = d.fp;
       if (dbg.length < 14) dbg.push({ u: u.slice(-95), w: d.w, h: d.h, kb: Math.round(p.bytes.length / 1024), d: +dist(mine[0].fp, fp).toFixed(1) });
       for (const m of mine) {
         const dd = dist(m.fp, fp), ar = (d.w / d.h) / (m.w / m.h);

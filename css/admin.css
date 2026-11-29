@@ -832,7 +832,18 @@ html[data-theme="dark"] .pill.pr-cancelled, html[data-theme="dark"] .pill.pr-non
 .se-row { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; padding: 10px 10px; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; min-width: 0; }
 .se-row:last-child { border-bottom: 0; } .se-row:hover { background: rgba(255, 117, 34, .08); }
 .se-row b { overflow-wrap: anywhere; } .se-row span { color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
-.ac-chs { display: grid; gap: 3px; margin-top: 6px; font-size: .82rem; } .ac-ch { overflow-wrap: anywhere; } .ac-ch i { font-style: normal; font-weight: 700; color: var(--muted); margin-right: 4px; } .ac-ch b { color: var(--orange); }
+/* Activity log entries: full width (the generic .row grid has a 76px picture column that squeezed the text) */
+.row.ac-row { grid-template-columns: minmax(0, 1fr); align-items: start; padding: 14px 16px; }
+.ac-row .ti h3 { display: block; -webkit-line-clamp: unset; overflow: visible; font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; }
+.ac-row .ti h3 .pill { margin-right: 8px; vertical-align: 1px; }
+.ac-row .meta { margin-top: 3px; }
+.ac-row .meta span + span::before { content: "·"; margin-right: 12px; color: var(--muted); }
+.ac-chs { display: grid; gap: 0; margin-top: 10px; font-size: .86rem; border-top: 1px solid var(--line); }
+.ac-ch { display: grid; grid-template-columns: minmax(96px, 150px) minmax(0, 1fr); gap: 4px 14px; padding: 7px 0; border-bottom: 1px dashed var(--line); overflow-wrap: anywhere; line-height: 1.45; }
+.ac-ch:last-child { border-bottom: 0; padding-bottom: 0; }
+.ac-ch i { font-style: normal; font-weight: 700; color: var(--muted); text-transform: capitalize; margin: 0; }
+.ac-ch b { color: var(--orange); margin: 0 4px; }
+@media (max-width: 560px) { .ac-ch { grid-template-columns: minmax(0, 1fr); gap: 1px; } }
 .tm-f { display: flex; gap: 8px; flex-wrap: wrap; } .tm-f .inp { flex: 1 1 260px; }
 .bk-log { margin: 14px 0; display: grid; gap: 3px; font-size: .88rem; font-family: ui-monospace, monospace; }
 .crm { display: grid; gap: 10px; margin-top: 8px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 12px; background: rgba(0, 0, 0, .02); }

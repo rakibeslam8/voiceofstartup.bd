@@ -26,7 +26,7 @@ Deno.serve(async (req) => {
   }
   if (!allowed) return json({ ok: false, error: "Not allowed" }, 403);
 
-  const body = await req.json().catch(() => ({})) as { limit?: number; dry?: boolean; probe?: string[]; mode?: string; post?: string };
+  const body = await req.json().catch(() => ({})) as { limit?: number; dry?: boolean; probe?: string[]; mode?: string; post?: string; n?: number };
   // owner/test only: {probe:[urls]} reports size, type and pixel size of pictures as the publisher serves them (nothing is saved)
   if (Array.isArray(body.probe)) {
     const out: unknown[] = [];
@@ -39,7 +39,7 @@ Deno.serve(async (req) => {
   const limit = Math.max(1, Math.min(20, Number(body.limit) || 8));
   const t0 = Date.now();
 
-  if (body.mode === "remap") return json({ ...(await remapOne(db, !!body.dry, t0, body.post) as object), took_ms: Date.now() - t0 });
+  if (body.mode === "remap") return json({ ...(await remapOne(db, !!body.dry, t0, body.post, Number(body.n) || 3) as object), took_ms: Date.now() - t0 });
 
   if (body.mode === "restore") {
     const { data: rows } = await db.from("img_restore_map").select("name,src,referer").eq("done", false).limit(Math.min(limit, 4));

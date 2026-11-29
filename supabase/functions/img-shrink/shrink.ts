@@ -50,4 +50,14 @@ export async function fingerprint(bytes: Uint8Array): Promise<number[]> {
   });
   return out;
 }
+// size AND fingerprint with ONE decode of the picture (less memory than calling dims() and fingerprint() separately)
+export async function look(bytes: Uint8Array): Promise<{ w: number; h: number; fp: number[] }> {
+  await init(); const fp: number[] = []; let w = 0, h = 0;
+  ImageMagick.read(bytes, (img) => {
+    img.autoOrient(); w = img.width; h = img.height;
+    const g = new MagickGeometry(16, 16); g.ignoreAspectRatio = true; img.resize(g);
+    img.getPixels((px) => { const a = px.toByteArray(0, 0, 16, 16, "RGB") || []; for (let i = 0; i + 2 < a.length; i += 3) fp.push(0.299 * a[i] + 0.587 * a[i + 1] + 0.114 * a[i + 2]); });
+  });
+  return { w, h, fp };
+}
 export const sameLook = (a: number[], b: number[]) => a.length === 256 && b.length === 256 && a.reduce((s, v, i) => s + Math.abs(v - b[i]), 0) / 256 < 14;
