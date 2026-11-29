@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:24:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:32:13 GMT</lastBuildDate>
+    <item>
+      <title>Navana Real Estate</title>
+      <link>https://www.voiceofstartup.bd/en/read/navana-real-estate</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/navana-real-estate</guid>
+      <pubDate>Sun, 29 Nov 2026 09:32:13 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Navana Real Estate&#39;s residential project ‘The Onyx Residences’ is being developed with open spaces and modern amenities in densely populated areas like Hazaribagh, a traditional neighborhood of Old Dhaka.</description>
+    </item>
     <item>
       <title>Jobs of the week</title>
       <link>https://www.voiceofstartup.bd/en/read/jobs-of-the-week</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 04:48:03 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The Western Zone Gas Company Ltd (PGCL) reported a 31.46 percent year-on-year increase in revenue to Tk 231.51 crore in the 2025-26 fiscal year, selling 1,427.211 million standard cubic metres of gas.</description>
-    </item>
-    <item>
-      <title>Pubali Bank wins international award for Islamic banking</title>
-      <link>https://www.voiceofstartup.bd/en/read/pubali-bank-wins-international-award-for-islamic-banking</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/pubali-bank-wins-international-award-for-islamic-banking</guid>
-      <pubDate>Sun, 29 Nov 2026 04:47:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Pubali Bank PLC has won the ‘Best Islamic Banking Window in Bangladesh – 2026’ award at the 12th Islamic Retail Banking Awards (IRBA), organised by UK-based CAMBRIDGE IFA.</description>
     </item>
   </channel>
 </rss>

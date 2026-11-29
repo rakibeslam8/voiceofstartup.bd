@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:24:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:32:13 GMT</lastBuildDate>
+    <item>
+      <title>নাভানা রিয়েল এস্টেট</title>
+      <link>https://www.voiceofstartup.bd/read/navana-real-estate</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/navana-real-estate</guid>
+      <pubDate>Sun, 29 Nov 2026 09:32:13 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>পুরান ঢাকার ঐতিহ্যবাহী জনপদ হাজারীবাগের মতো ঘনবসতিপূর্ণ এলাকায় খোলামেলা পরিসর ও আধুনিক সুবিধা নিয়ে গড়ে উঠছে নাভানা রিয়েল এস্টেটের আবাসিক প্রকল্প ‘দি অনিক্স রেসিডেন্সেস’।</description>
+    </item>
     <item>
       <title>সপ্তাহের চাকরিগুলি</title>
       <link>https://www.voiceofstartup.bd/read/jobs-of-the-week</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 04:48:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>২০২৫-২৬ অর্থবছরে পশ্চিমাঞ্চল গ্যাস কোম্পানি লিমিটেডের (পিজিসিএল) আয় আগের বছরের তুলনায় ৩১ দশমিক ৪৬ শতাংশ বেড়ে ২৩১ কোটি ৫১ লাখ টাকায় দাঁড়িয়েছে। এ সময় কোম্পানিটি ১ হাজার ৪২৭ দশমিক ২১১ মিলিয়ন স্ট্যান্ডার্ড ঘনমিটার গ্যাস বিক্রি করেছে।</description>
-    </item>
-    <item>
-      <title>ইসলামী ব্যাংকিংয়ে আন্তর্জাতিক পুরস্কার পেল পূবালী ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/pubali-bank-wins-international-award-for-islamic-banking</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/pubali-bank-wins-international-award-for-islamic-banking</guid>
-      <pubDate>Sun, 29 Nov 2026 04:47:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>যুক্তরাজ্যভিত্তিক কেমব্রিজ আইএফএ আয়োজিত ১২তম ইসলামিক রিটেইল ব্যাংকিং অ্যাওয়ার্ডসে (আইআরবিএ) ‘বাংলাদেশের সেরা ইসলামিক ব্যাংকিং উইন্ডো–২০২৬’ পুরস্কার পেয়েছে পূবালী ব্যাংক পিএলসি।</description>
     </item>
   </channel>
 </rss>
