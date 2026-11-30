@@ -3652,48 +3652,4 @@
       <news:title>Why Elon Musk wants to put a million satellite data centres in orbit</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/elon-musk-will-gift-shares-of-spacex-to-every-child-in-the-united-stat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:29:00.000Z</news:publication_date>
-      <news:title>ইলন মাস্ক যুক্তরাষ্ট্রের প্রতিটি শিশুকে স্পেসএক্সের শেয়ার উপহার দেবেন, শেয়ারের দাম কত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/elon-musk-will-gift-shares-of-spacex-to-every-child-in-the-united-stat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:29:00.000Z</news:publication_date>
-      <news:title>Musk to gift SpaceX shares to every US child: what are they worth?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/migway-approves-more-than-tk-200-crore-immigration-loan-in-a-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:27:00.000Z</news:publication_date>
-      <news:title>মাইগভে এক বছরে ২০০ কোটি টাকার বেশি অভিবাসন ঋণ অনুমোদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/migway-approves-more-than-tk-200-crore-immigration-loan-in-a-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:27:00.000Z</news:publication_date>
-      <news:title>Over Tk 200 crore in migration loans approved through MyGov in a year</news:title>
-    </news:news>
-  </url>
 </urlset>
