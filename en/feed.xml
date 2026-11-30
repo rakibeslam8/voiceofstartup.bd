@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:31:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:03:08 GMT</lastBuildDate>
+    <item>
+      <title>Digital security is an economic imperative</title>
+      <link>https://www.voiceofstartup.bd/en/read/digital-security-is-an-economic-imperative</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/digital-security-is-an-economic-imperative</guid>
+      <pubDate>Mon, 30 Nov 2026 13:03:08 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>How much of our everyday economic activity could continue if the digital systems we increasingly take for granted were to fail or become compromised?</description>
+    </item>
+    <item>
+      <title>Bangladesh is under the most pressure in South Asia in terms of food security</title>
+      <link>https://www.voiceofstartup.bd/en/read/bangladesh-is-under-the-most-pressure-in-south-asia-in-terms-of-food-s</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-is-under-the-most-pressure-in-south-asia-in-terms-of-food-s</guid>
+      <pubDate>Mon, 30 Nov 2026 13:02:09 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>World Bank report</description>
+    </item>
     <item>
       <title>Illegal gold trade worth $9 billion a year worldwide</title>
       <link>https://www.voiceofstartup.bd/en/read/illegal-gold-trade-worth-9-billion-a-year-worldwide</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 17:32:03 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Garment factories are returning to normal after more than four weeks of protests over wages, though dozens of units remain shut and owners fear the shipment backlog.</description>
-    </item>
-    <item>
-      <title>SME fair purchase orders hit record Tk 20cr</title>
-      <link>https://www.voiceofstartup.bd/en/read/sme-fair-purchase-orders-hit-record-tk-20cr</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/sme-fair-purchase-orders-hit-record-tk-20cr</guid>
-      <pubDate>Sun, 29 Nov 2026 17:08:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Entrepreneurs secured purchase orders worth Tk 20.43 crore at the 13th National SME Product Fair, the highest since the event began in 2012 and nearly 28 percent more than last year.</description>
-    </item>
-    <item>
-      <title>BB enlists five firms to settle NPL disputes outside court</title>
-      <link>https://www.voiceofstartup.bd/en/read/bb-enlists-five-firms-to-settle-npl-disputes-outside-court</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bb-enlists-five-firms-to-settle-npl-disputes-outside-court</guid>
-      <pubDate>Sun, 29 Nov 2026 17:06:02 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The Bangladesh Bank has enlisted five institutions to help banks and borrowers settle disputes over defaulted loans through mediation rather than lengthy court proceedings, in a move aimed at accelerating loan recovery.</description>
     </item>
   </channel>
 </rss>

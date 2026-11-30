@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/digital-security-is-an-economic-imperative</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:03:08.247Z</news:publication_date>
+      <news:title>ডিজিটাল নিরাপত্তা একটি অর্থনৈতিক বাধ্যতামূলক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/digital-security-is-an-economic-imperative</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:03:08.247Z</news:publication_date>
+      <news:title>Digital security is an economic imperative</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-is-under-the-most-pressure-in-south-asia-in-terms-of-food-s</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:02:09.866Z</news:publication_date>
+      <news:title>খাদ্যনিরাপত্তায় দক্ষিণ এশিয়ায় বাংলাদেশ সবচেয়ে বেশি চাপের মুখে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-is-under-the-most-pressure-in-south-asia-in-terms-of-food-s</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:02:09.866Z</news:publication_date>
+      <news:title>Bangladesh is under the most pressure in South Asia in terms of food security</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/illegal-gold-trade-worth-9-billion-a-year-worldwide</loc>
     <news:news>
       <news:publication>
