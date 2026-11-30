@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-keys-to-our-nation-s-front-door-bangladesh-signs-15-year-deal-with</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:33:06.026Z</news:publication_date>
+      <news:title>&#39;আমাদের দেশের সদর দরজার চাবিকাঠি&#39;: ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল পরিচালনার জন্য জাপানি কনসোর্টিয়ামের সাথে বাংলাদেশ 15 বছরের চুক্তি স্বাক্ষর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-keys-to-our-nation-s-front-door-bangladesh-signs-15-year-deal-with</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:33:06.026Z</news:publication_date>
+      <news:title>‘The keys to our nation’s front door’: Bangladesh signs 15-year deal with Japanese consortium to operate Dhaka airport’s third terminal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/will-start-going-paperless-by-december-whatever-happens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:32:07.078Z</news:publication_date>
+      <news:title>ডিসেম্বরের মধ্যে কাগজবিহীন কার্যক্রম শুরু করবে, কী হবে তাতে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/will-start-going-paperless-by-december-whatever-happens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:32:07.078Z</news:publication_date>
+      <news:title>Will start going paperless by December, whatever happens</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/jamuna-oil-profit-plunges-31-in-jul-sep-as-interest-income-drops</loc>
     <news:news>
       <news:publication>
