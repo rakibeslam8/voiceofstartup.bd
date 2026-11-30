@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:41:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:02:05 GMT</lastBuildDate>
+    <item>
+      <title>Bangladesh Bank introduces BARTA platform for foreign currency inland LC transactions</title>
+      <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-introduces-barta-platform-for-foreign-currency-inland</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-bank-introduces-barta-platform-for-foreign-currency-inland</guid>
+      <pubDate>Mon, 30 Nov 2026 18:02:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Banks must use the electronic messaging system to communicate and transmit trade-related messages for inland letters of credit denominated in foreign currencies.</description>
+    </item>
     <item>
       <title>Transcom Digital brings latest Hitachi refrigerators</title>
       <link>https://www.voiceofstartup.bd/en/read/transcom-digital-brings-latest-hitachi-refrigerators</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 13:33:03 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Third National Risk Assessment on money laundering approved; authorities step up preparations for 2027-28 APG evaluation.</description>
-    </item>
-    <item>
-      <title>Investment in youth key to Bangladesh&#39;s demographic dividend: UNFPA report</title>
-      <link>https://www.voiceofstartup.bd/en/read/investment-in-youth-key-to-bangladesh-s-demographic-dividend-unfpa-rep</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/investment-in-youth-key-to-bangladesh-s-demographic-dividend-unfpa-rep</guid>
-      <pubDate>Mon, 30 Nov 2026 13:32:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The UNFPA&#39;s State of World Population Report 2026 calls for urgent investment in skills, employment, healthcare and youth participation in policymaking to turn the country&#39;s demographic opportunity into sustainable gains.</description>
     </item>
   </channel>
 </rss>

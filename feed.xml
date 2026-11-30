@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:41:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:02:05 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশ ব্যাংক বৈদেশিক মুদ্রার অভ্যন্তরীণ এলসি লেনদেনের জন্য BARTA প্ল্যাটফর্ম চালু করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/bangladesh-bank-introduces-barta-platform-for-foreign-currency-inland</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-bank-introduces-barta-platform-for-foreign-currency-inland</guid>
+      <pubDate>Mon, 30 Nov 2026 18:02:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বৈদেশিক মুদ্রায় অভ্যন্তরীণ ক্রেডিট অক্ষরগুলির জন্য বাণিজ্য-সম্পর্কিত বার্তা যোগাযোগ এবং প্রেরণের জন্য ব্যাঙ্কগুলিকে অবশ্যই ইলেকট্রনিক মেসেজিং সিস্টেম ব্যবহার করতে হবে।</description>
+    </item>
     <item>
       <title>ট্রান্সকম ডিজিটালের বাজারে হিটাচির নতুন রেফ্রিজারেটর</title>
       <link>https://www.voiceofstartup.bd/read/transcom-digital-brings-latest-hitachi-refrigerators</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 13:33:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>মানি লন্ডারিং সংক্রান্ত তৃতীয় জাতীয় ঝুঁকি মূল্যায়ন অনুমোদিত; কর্তৃপক্ষ 2027-28 APG মূল্যায়নের জন্য প্রস্তুতি বাড়াচ্ছে।</description>
-    </item>
-    <item>
-      <title>বাংলাদেশের জনসংখ্যাগত লভ্যাংশের মূল চাবিকাঠি তরুণদের বিনিয়োগ: UNFPA রিপোর্ট</title>
-      <link>https://www.voiceofstartup.bd/read/investment-in-youth-key-to-bangladesh-s-demographic-dividend-unfpa-rep</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/investment-in-youth-key-to-bangladesh-s-demographic-dividend-unfpa-rep</guid>
-      <pubDate>Mon, 30 Nov 2026 13:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>UNFPA এর স্টেট অফ ওয়ার্ল্ড পপুলেশন রিপোর্ট 2026 দেশের জনসংখ্যার সুযোগকে টেকসই লাভে পরিণত করতে দক্ষতা, কর্মসংস্থান, স্বাস্থ্যসেবা এবং নীতিনির্ধারণে যুবদের অংশগ্রহণে জরুরি বিনিয়োগের আহ্বান জানিয়েছে।</description>
     </item>
   </channel>
 </rss>
