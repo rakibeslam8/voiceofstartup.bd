@@ -3938,26 +3938,4 @@
       <news:title>Seven dietary changes essential to control fatty liver</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-to-make-dragon-fruit-dry-fruits-see-recipe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:47:00.000Z</news:publication_date>
-      <news:title>ড্রাগন ফলের ড্রাই ফ্রুটস বানাবেন যেভাবে, দেখুন রেসিপি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-to-make-dragon-fruit-dry-fruits-see-recipe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:47:00.000Z</news:publication_date>
-      <news:title>How to make dried dragon fruit at home: recipe</news:title>
-    </news:news>
-  </url>
 </urlset>
