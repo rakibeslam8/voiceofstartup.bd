@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-orders-faster-legal-action-to-recover-laundered-assets-abroad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:33:03.849Z</news:publication_date>
+      <news:title>বিদেশে পাচারকৃত সম্পদ পুনরুদ্ধারের জন্য সরকার দ্রুত আইনি পদক্ষেপের নির্দেশ দিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-orders-faster-legal-action-to-recover-laundered-assets-abroad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:33:03.849Z</news:publication_date>
+      <news:title>Govt orders faster legal action to recover laundered assets abroad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/investment-in-youth-key-to-bangladesh-s-demographic-dividend-unfpa-rep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:32:06.943Z</news:publication_date>
+      <news:title>বাংলাদেশের জনসংখ্যাগত লভ্যাংশের মূল চাবিকাঠি তরুণদের বিনিয়োগ: UNFPA রিপোর্ট</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/investment-in-youth-key-to-bangladesh-s-demographic-dividend-unfpa-rep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:32:06.943Z</news:publication_date>
+      <news:title>Investment in youth key to Bangladesh&#39;s demographic dividend: UNFPA report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/digital-security-is-an-economic-imperative</loc>
     <news:news>
       <news:publication>
