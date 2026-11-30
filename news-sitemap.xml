@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/transcom-digital-brings-latest-hitachi-refrigerators</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:41:05.903Z</news:publication_date>
+      <news:title>ট্রান্সকম ডিজিটাল নিয়ে এলো লেটেস্ট হিটাচি রেফ্রিজারেটর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/transcom-digital-brings-latest-hitachi-refrigerators</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:41:05.903Z</news:publication_date>
+      <news:title>Transcom Digital brings latest Hitachi refrigerators</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/spacex-and-tesla-near-merger-deal-wsj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:40:04.533Z</news:publication_date>
+      <news:title>স্পেসএক্স এবং টেসলা একীকরণ চুক্তির কাছাকাছি: WSJ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/spacex-and-tesla-near-merger-deal-wsj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:40:04.533Z</news:publication_date>
+      <news:title>SpaceX and Tesla near merger deal: WSJ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-faces-us-tariff-test</loc>
     <news:news>
       <news:publication>
