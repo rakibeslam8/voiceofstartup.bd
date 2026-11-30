@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:32:06 GMT</lastBuildDate>
+    <item>
+      <title>Experts call for risk-sharing to turn city waste into energy</title>
+      <link>https://www.voiceofstartup.bd/en/read/experts-call-for-risk-sharing-to-turn-city-waste-into-energy</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/experts-call-for-risk-sharing-to-turn-city-waste-into-energy</guid>
+      <pubDate>Mon, 30 Nov 2026 06:32:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Speakers at COP31 side event say waste-to-energy projects in Bangladesh can scale only if project risks are shared and stakeholders work together</description>
+    </item>
     <item>
       <title>Chips, China, espionage: Nvidia boss to face scrutiny from US Congress</title>
       <link>https://www.voiceofstartup.bd/en/read/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 15:32:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Customers have been unable to send or withdraw money from these accounts across platforms including bKash and Nagad</description>
-    </item>
-    <item>
-      <title>Odommo Youth Summit brings together 600 young changemakers</title>
-      <link>https://www.voiceofstartup.bd/en/read/odommo-youth-summit-brings-together-600-young-changemakers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/odommo-youth-summit-brings-together-600-young-changemakers</guid>
-      <pubDate>Sun, 29 Nov 2026 14:32:04 GMT</pubDate>
-      <category>Events &amp; Workshops</category>
-      <description>Mojar School, an initiative of Odommo Bangladesh Foundation, organised the summit</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:32:06 GMT</lastBuildDate>
+    <item>
+      <title>বিশেষজ্ঞরা শহরের বর্জ্যকে শক্তিতে পরিণত করার জন্য ঝুঁকি ভাগাভাগি করার আহ্বান জানিয়েছেন</title>
+      <link>https://www.voiceofstartup.bd/read/experts-call-for-risk-sharing-to-turn-city-waste-into-energy</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/experts-call-for-risk-sharing-to-turn-city-waste-into-energy</guid>
+      <pubDate>Mon, 30 Nov 2026 06:32:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>COP31 সাইড ইভেন্টে বক্তারা বলেছেন যে বাংলাদেশে বর্জ্য থেকে শক্তি প্রকল্পগুলি কেবলমাত্র প্রকল্পের ঝুঁকিগুলি ভাগ করে নেওয়া এবং স্টেকহোল্ডাররা একসাথে কাজ করলেই মাপতে পারে৷</description>
+    </item>
     <item>
       <title>চিপস, চীন, গুপ্তচরবৃত্তি: এনভিডিয়া বসকে মার্কিন কংগ্রেসের তদন্তের মুখোমুখি হতে হবে</title>
       <link>https://www.voiceofstartup.bd/read/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 15:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বিকাশ ও নগদসহ বিভিন্ন প্ল্যাটফর্মে এসব অ্যাকাউন্ট থেকে গ্রাহকেরা টাকা পাঠাতে বা তুলতে পারছেন না।</description>
-    </item>
-    <item>
-      <title>ওডোমো ইয়ুথ সামিটে ৬০০ তরুণ পরিবর্তনকামীর সমাগম</title>
-      <link>https://www.voiceofstartup.bd/read/odommo-youth-summit-brings-together-600-young-changemakers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/odommo-youth-summit-brings-together-600-young-changemakers</guid>
-      <pubDate>Sun, 29 Nov 2026 14:32:04 GMT</pubDate>
-      <category>ইভেন্ট ও ওয়ার্কশপ</category>
-      <description>ওডোমো বাংলাদেশ ফাউন্ডেশনের উদ্যোগ মোজার স্কুল এই সম্মেলনের আয়োজন করে</description>
     </item>
   </channel>
 </rss>
