@@ -3564,26 +3564,4 @@
       <news:title>Why has Diabari&#39;s Boubazar gone so viral?</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx0w7w6e0vf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:59:03.288Z</news:publication_date>
-      <news:title>৩০ নভেম্বর শেষ সহস্রাধিক সরকারি চাকরির আবেদন, সার্ভার জটিলতা এড়াতে করুন আবেদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx0w7w6e0vf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:59:03.288Z</news:publication_date>
-      <news:title>Applications for over 1,000 government jobs close on November 30: apply early to avoid server problems</news:title>
-    </news:news>
-  </url>
 </urlset>
