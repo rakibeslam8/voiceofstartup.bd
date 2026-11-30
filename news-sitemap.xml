@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T06:03:05.975Z</news:publication_date>
+      <news:title>চিপস, চীন, গুপ্তচরবৃত্তি: এনভিডিয়া বসকে মার্কিন কংগ্রেসের তদন্তের মুখোমুখি হতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T06:03:05.975Z</news:publication_date>
+      <news:title>Chips, China, espionage: Nvidia boss to face scrutiny from US Congress</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T06:02:06.275Z</news:publication_date>
+      <news:title>মধ্যপ্রাচ্যের রপ্তানিতে পাঁচ বছরের মধ্যে প্রথম মাসিক ক্ষতির মুখে পড়েছে তেল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T06:02:06.275Z</news:publication_date>
+      <news:title>Oil heads for first monthly loss in five on Middle East exports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/after-a-one-day-break-the-price-of-gold-rose-again-by-tk-2-099</loc>
     <news:news>
       <news:publication>

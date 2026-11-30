@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:03:05 GMT</lastBuildDate>
+    <item>
+      <title>চিপস, চীন, গুপ্তচরবৃত্তি: এনভিডিয়া বসকে মার্কিন কংগ্রেসের তদন্তের মুখোমুখি হতে হবে</title>
+      <link>https://www.voiceofstartup.bd/read/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress</guid>
+      <pubDate>Mon, 30 Nov 2026 06:03:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>একাধিক বিষয়ে পদত্যাগ করার মাত্র 11 দিন পর হুয়াংয়ের প্রত্যাবর্তন রিপাবলিকান এবং ডেমোক্র্যাট উভয়ের কাছ থেকে শক্তিশালী এআই চিপগুলিতে উত্তর এবং কঠোর রপ্তানি নিয়ন্ত্রণের দাবিকে তীব্র করেছে।</description>
+    </item>
+    <item>
+      <title>মধ্যপ্রাচ্যের রপ্তানিতে পাঁচ বছরের মধ্যে প্রথম মাসিক ক্ষতির মুখে পড়েছে তেল</title>
+      <link>https://www.voiceofstartup.bd/read/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports</guid>
+      <pubDate>Mon, 30 Nov 2026 06:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্রেন্ট ক্রুড ফিউচার 76 সেন্ট বা 0.80 শতাংশ বেড়ে 96.20 ডলার প্রতি ব্যারেল হয়েছে</description>
+    </item>
     <item>
       <title>এক দিন বিরতি দিয়ে সোনার দাম আবার বাড়ল ভরিতে ২,০৯৯ টাকা</title>
       <link>https://www.voiceofstartup.bd/read/after-a-one-day-break-the-price-of-gold-rose-again-by-tk-2-099</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 14:32:04 GMT</pubDate>
       <category>ইভেন্ট ও ওয়ার্কশপ</category>
       <description>ওডোমো বাংলাদেশ ফাউন্ডেশনের উদ্যোগ মোজার স্কুল এই সম্মেলনের আয়োজন করে</description>
-    </item>
-    <item>
-      <title>সপ্তাহে তিন দিন রাত ১০টা পর্যন্ত দোকানপাট খোলা থাকবে</title>
-      <link>https://www.voiceofstartup.bd/read/post-mx1wriae9ah</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mx1wriae9ah</guid>
-      <pubDate>Sun, 29 Nov 2026 14:02:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সপ্তাহে তিন দিন রাত ১০টা ও অন্য তিন দিন রাত ৮টা পর্যন্ত দোকানপাট ও বিপণিবিতান খোলা রাখা যাবে। বিপণিবিতানে সৌরবিদ্যুতের ব্যবস্থা করতে ৫ শতাংশ সুদে ঋণ দেবে সরকার।</description>
-    </item>
-    <item>
-      <title>যান্ত্রিক সতর্কসংকেতে টেক-অফ বাতিল করল ইউএস-বাংলার ফ্লাইট</title>
-      <link>https://www.voiceofstartup.bd/read/us-bangla-flight-aborts-take-off-over-technical-warning</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/us-bangla-flight-aborts-take-off-over-technical-warning</guid>
-      <pubDate>Sun, 29 Nov 2026 13:34:03 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>যন্ত্রের সংকেতে অসঙ্গতি দেখা দেওয়ায় উড্ডয়ন স্থগিত করেন পাইলট; আগুন লাগেনি, সব যাত্রী নিরাপদ আছেন বলে জানিয়েছে বিমান সংস্থা</description>
     </item>
   </channel>
 </rss>
