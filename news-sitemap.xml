@@ -3696,26 +3696,4 @@
       <news:title>Over Tk 200 crore in migration loans approved through MyGov in a year</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/razia-has-changed-herself-now-she-is-changing-the-lives-of-other-women</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:23:00.000Z</news:publication_date>
-      <news:title>নিজে বদলেছেন, এখন অন্য নারীদের জীবন বদলাচ্ছেন রাজিয়া</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/razia-has-changed-herself-now-she-is-changing-the-lives-of-other-women</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:23:00.000Z</news:publication_date>
-      <news:title>Forced out of school, Razia now changes other women&#39;s lives</news:title>
-    </news:news>
-  </url>
 </urlset>
