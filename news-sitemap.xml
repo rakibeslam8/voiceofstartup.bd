@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cyber-security-agency-warns-of-rising-cyberattack-risk-to-government-b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T14:34:07.775Z</news:publication_date>
+      <news:title>সাইবার সিকিউরিটি এজেন্সি সরকারি সংস্থা, ব্যাঙ্ক এবং নাগরিকদের সাইবার আক্রমণের ঝুঁকি বাড়ার বিষয়ে সতর্ক করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cyber-security-agency-warns-of-rising-cyberattack-risk-to-government-b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T14:34:07.775Z</news:publication_date>
+      <news:title>Cyber security agency warns of rising cyberattack risk to government bodies, banks and citizens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/udyog-application-deadline-extended-to-december-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T14:33:04.830Z</news:publication_date>
+      <news:title>UDYOG আবেদনের সময়সীমা 30 ডিসেম্বর পর্যন্ত বাড়ানো হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/udyog-application-deadline-extended-to-december-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T14:33:04.830Z</news:publication_date>
+      <news:title>UDYOG application deadline extended to December 30</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-aims-for-third-employment-revolution</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T14:32:08.552Z</news:publication_date>
+      <news:title>তৃতীয় কর্মসংস্থান বিপ্লবের লক্ষ্য সরকারের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-aims-for-third-employment-revolution</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T14:32:08.552Z</news:publication_date>
+      <news:title>Govt aims for third employment revolution</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/hackers-set-up-fake-bangladesh-government-websites-in-global-spying-ca</loc>
     <news:news>
       <news:publication>
