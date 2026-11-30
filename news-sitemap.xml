@@ -250,7 +250,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T17:06:05.578Z</news:publication_date>
-      <news:title>ব্র্যাক ব্যাংক বিইজি অটোস গাড়ি কেনার জন্য ফি মওকুফ, পুরস্কার প্রদান করে</news:title>
+      <news:title>বিইজি অটোসের গাড়ি কিনলে ঋণের ফি মওকুফ ও পুরস্কার দিচ্ছে ব্র্যাক ব্যাংক</news:title>
     </news:news>
   </url>
   <url>
@@ -272,7 +272,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T17:03:04.086Z</news:publication_date>
-      <news:title>ঢাকায় লেদারটেক এক্সপো শুরু হচ্ছে ৩ ডিসেম্বর</news:title>
+      <news:title>ঢাকায় ৩ ডিসেম্বর শুরু হচ্ছে লেদারটেক বাংলাদেশ এক্সপো</news:title>
     </news:news>
   </url>
   <url>
@@ -558,7 +558,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T14:33:04.830Z</news:publication_date>
-      <news:title>UDYOG আবেদনের সময়সীমা 30 ডিসেম্বর পর্যন্ত বাড়ানো হয়েছে</news:title>
+      <news:title>‘উদ্যোগ’ কর্মসূচিতে আবেদনের সময় ৩০ ডিসেম্বর পর্যন্ত বাড়ল</news:title>
     </news:news>
   </url>
   <url>
@@ -3914,28 +3914,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T20:23:00.000Z</news:publication_date>
       <news:title>9.5% policy rate &quot;not reasonable&quot;, should come down to 7%: Titumir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/seven-dietary-changes-that-are-essential-to-control-fatty-liver</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:49:00.000Z</news:publication_date>
-      <news:title>ফ্যাটি লিভার নিয়ন্ত্রণে খাদ্যাভ্যাসে যে সাত পরিবর্তন জরুরি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/seven-dietary-changes-that-are-essential-to-control-fatty-liver</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:49:00.000Z</news:publication_date>
-      <news:title>Seven dietary changes essential to control fatty liver</news:title>
     </news:news>
   </url>
 </urlset>
