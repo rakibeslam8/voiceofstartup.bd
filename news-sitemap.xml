@@ -1,6 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-faces-us-tariff-test</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:38:06.616Z</news:publication_date>
+      <news:title>যুক্তরাষ্ট্রের শুল্ক পরীক্ষার মুখোমুখি বাংলাদেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-faces-us-tariff-test</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:38:06.616Z</news:publication_date>
+      <news:title>Bangladesh faces US tariff test</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/india-growth-beats-forecasts-but-inflation-risks-loom</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:37:05.769Z</news:publication_date>
+      <news:title>ভারতের প্রবৃদ্ধি পূর্বাভাসকে ছাড়িয়ে গেছে, কিন্তু মুদ্রাস্ফীতির ঝুঁকি কম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/india-growth-beats-forecasts-but-inflation-risks-loom</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:37:05.769Z</news:publication_date>
+      <news:title>India growth beats forecasts, but inflation risks loom</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/can-1-25-cash-rewards-overcome-bangladesh-s-investment-barriers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:36:10.966Z</news:publication_date>
+      <news:title>1.25% নগদ পুরস্কার কি বাংলাদেশের বিনিয়োগ বাধা অতিক্রম করতে পারে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/can-1-25-cash-rewards-overcome-bangladesh-s-investment-barriers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:36:10.966Z</news:publication_date>
+      <news:title>Can 1.25% cash rewards overcome Bangladesh’s investment barriers?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-could-lose-30-of-farmland-to-climate-threats</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:35:06.819Z</news:publication_date>
+      <news:title>জলবায়ু হুমকিতে বাংলাদেশ 30% কৃষিজমি হারাতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-could-lose-30-of-farmland-to-climate-threats</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:35:06.819Z</news:publication_date>
+      <news:title>Bangladesh could lose 30% of farmland to climate threats</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ctg-port-urges-stakeholders-to-ensure-24-hour-operations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:34:07.374Z</news:publication_date>
+      <news:title>সিটিজি পোর্ট স্টেকহোল্ডারদের 24 ঘন্টা অপারেশন নিশ্চিত করার আহ্বান জানিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ctg-port-urges-stakeholders-to-ensure-24-hour-operations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:34:07.374Z</news:publication_date>
+      <news:title>Ctg port urges stakeholders to ensure 24-hour operations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-faces-south-asia-s-worst-food-insecurity</loc>
     <news:news>
       <news:publication>
