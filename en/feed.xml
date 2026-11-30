@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:31:07 GMT</lastBuildDate>
+    <item>
+      <title>Illegal gold trade worth $9 billion a year worldwide</title>
+      <link>https://www.voiceofstartup.bd/en/read/illegal-gold-trade-worth-9-billion-a-year-worldwide</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/illegal-gold-trade-worth-9-billion-a-year-worldwide</guid>
+      <pubDate>Mon, 30 Nov 2026 12:31:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The United Arab Emirates (UAE) is one of the main destinations for gold smuggled from conflict zones in Africa. According to the SwissAid report, at least 591 tons of gold came from the country in 2024.</description>
+    </item>
     <item>
       <title>Business news you may have missed today</title>
       <link>https://www.voiceofstartup.bd/en/read/business-news-you-may-have-missed-today</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 17:06:02 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The Bangladesh Bank has enlisted five institutions to help banks and borrowers settle disputes over defaulted loans through mediation rather than lengthy court proceedings, in a move aimed at accelerating loan recovery.</description>
-    </item>
-    <item>
-      <title>Kerb dollar tops Tk 130 ahead of December demand</title>
-      <link>https://www.voiceofstartup.bd/en/read/kerb-dollar-tops-tk-130-ahead-of-december-demand</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/kerb-dollar-tops-tk-130-ahead-of-december-demand</guid>
-      <pubDate>Sun, 29 Nov 2026 17:05:08 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>The US dollar has crossed Tk 130 in the kerb market amid rising demand ahead of December, as more people prepare for overseas holidays, medical treatment and education expenses.</description>
     </item>
   </channel>
 </rss>

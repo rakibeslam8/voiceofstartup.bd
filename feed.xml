@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:31:07 GMT</lastBuildDate>
+    <item>
+      <title>বিশ্বজুড়ে বছরে ৯ হাজার কোটি ডলারের অবৈধ সোনার বাণিজ্য</title>
+      <link>https://www.voiceofstartup.bd/read/illegal-gold-trade-worth-9-billion-a-year-worldwide</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/illegal-gold-trade-worth-9-billion-a-year-worldwide</guid>
+      <pubDate>Mon, 30 Nov 2026 12:31:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আফ্রিকার সংঘাতপূর্ণ অঞ্চল থেকে অবৈধভাবে আসা সোনার অন্যতম প্রধান গন্তব্য সংযুক্ত আরব আমিরাত (ইউএই)। সুইসএইডের প্রতিবেদনে বলা হয়েছে, ২০২৪ সালে দেশটি থেকে অন্তত ৫৯১ টন সোনা এসেছে।</description>
+    </item>
     <item>
       <title>ব্যবসার খবর আপনি আজ মিস করতে পারেন</title>
       <link>https://www.voiceofstartup.bd/read/business-news-you-may-have-missed-today</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 17:06:02 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ঋণ আদায় ত্বরান্বিত করতে দীর্ঘ আদালতি প্রক্রিয়ার বদলে মধ্যস্থতার মাধ্যমে খেলাপি ঋণের বিরোধ নিষ্পত্তিতে ব্যাংক ও ঋণগ্রহীতাদের সহায়তার জন্য পাঁচটি প্রতিষ্ঠানকে তালিকাভুক্ত করেছে বাংলাদেশ ব্যাংক।</description>
-    </item>
-    <item>
-      <title>ডিসেম্বরের আগে চাহিদা বাড়ায় খোলাবাজারে ডলার ১৩০ টাকার ওপরে</title>
-      <link>https://www.voiceofstartup.bd/read/kerb-dollar-tops-tk-130-ahead-of-december-demand</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/kerb-dollar-tops-tk-130-ahead-of-december-demand</guid>
-      <pubDate>Sun, 29 Nov 2026 17:05:08 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>বিদেশে ছুটি কাটানো, চিকিৎসা ও পড়াশোনার খরচ মেটাতে মানুষের প্রস্তুতির কারণে ডিসেম্বরের আগে চাহিদা বাড়ায় খোলাবাজারে মার্কিন ডলারের দাম ১৩০ টাকা ছাড়িয়েছে।</description>
     </item>
   </channel>
 </rss>
