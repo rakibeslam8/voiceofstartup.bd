@@ -3300,48 +3300,4 @@
       <news:title>From secondary school to a degree behind bars: a novel inspired by his life</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx0xi74qkq8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T21:35:03.662Z</news:publication_date>
-      <news:title>দেশে-বিদেশে যেখানে যাই কাস্টমস ও এনবিআর নিয়ে কথা শুনতে হয়: অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx0xi74qkq8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T21:35:03.662Z</news:publication_date>
-      <news:title>Everywhere I go, I hear complaints about customs and NBR: finance minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx0xfmlcd2p</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T21:33:03.731Z</news:publication_date>
-      <news:title>দেশের ভেতরের এলসির তথ্য আর বেলজিয়াম ঘুরে আসতে হবে না, বাঁচবে ৬০–৭০ লাখ ডলার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx0xfmlcd2p</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T21:33:03.731Z</news:publication_date>
-      <news:title>No more trips to Belgium for domestic LC data, saving $6-7 million</news:title>
-    </news:news>
-  </url>
 </urlset>
