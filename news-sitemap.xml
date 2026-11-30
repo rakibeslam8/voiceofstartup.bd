@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/student-banking-accounts-up-50-in-a-year-amid-policy-initiatives</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T10:03:04.770Z</news:publication_date>
+      <news:title>নীতিগত উদ্যোগের মধ্যে ছাত্রদের ব্যাঙ্কিং অ্যাকাউন্ট এক বছরে 50% বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/student-banking-accounts-up-50-in-a-year-amid-policy-initiatives</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T10:03:04.770Z</news:publication_date>
+      <news:title>Student banking accounts up 50% in a year amid policy initiatives</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/how-to-go-to-europe-including-london-rome-from-dhaka-and-chattogram-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T10:02:06.461Z</news:publication_date>
+      <news:title>এয়ার অ্যারাবিয়ায় ঢাকা ও চট্টগ্রাম থেকে লন্ডন, রোমসহ ইউরোপে যাবেন যেভাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-to-go-to-europe-including-london-rome-from-dhaka-and-chattogram-in</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T10:02:06.461Z</news:publication_date>
+      <news:title>How to go to Europe including London, Rome from Dhaka and Chattogram in Air Arabia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/amazon-launches-new-ai-native-tools-for-aws-quick</loc>
     <news:news>
       <news:publication>
