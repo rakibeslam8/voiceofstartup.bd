@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/today-s-exchange-rate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T07:33:05.838Z</news:publication_date>
+      <news:title>আজকের বিনিময় হার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/today-s-exchange-rate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T07:33:05.838Z</news:publication_date>
+      <news:title>Today&#39;s exchange rate</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/in-november-oil-prices-in-the-world-market-fell-by-20-percent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T07:32:08.539Z</news:publication_date>
+      <news:title>নভেম্বরে বিশ্ববাজারে তেলের দাম কমেছে ২০ শতাংশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/in-november-oil-prices-in-the-world-market-fell-by-20-percent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T07:32:08.539Z</news:publication_date>
+      <news:title>In November, oil prices in the world market fell by 20 percent</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/experts-call-for-risk-sharing-to-turn-city-waste-into-energy</loc>
     <news:news>
       <news:publication>
