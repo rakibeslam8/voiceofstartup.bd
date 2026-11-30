@@ -580,7 +580,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T14:32:08.552Z</news:publication_date>
-      <news:title>তৃতীয় কর্মসংস্থান বিপ্লবের লক্ষ্য সরকারের</news:title>
+      <news:title>&#39;তৃতীয় কর্মসংস্থান বিপ্লব&#39; ঘটাতে চায় সরকার: তিতুমীর</news:title>
     </news:news>
   </url>
   <url>
@@ -602,7 +602,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T14:02:05.779Z</news:publication_date>
-      <news:title>হ্যাকাররা বিশ্বব্যাপী গুপ্তচরবৃত্তি অভিযানে বাংলাদেশ সরকারের ভুয়া ওয়েবসাইট সেট আপ করেছে, সাইবার এজেন্সি সতর্ক করেছে</news:title>
+      <news:title>বিশ্বব্যাপী গুপ্তচরবৃত্তি অভিযানে বাংলাদেশ সরকারের ভুয়া ওয়েবসাইট বানিয়েছে হ্যাকাররা, সতর্ক করল সাইবার সংস্থা</news:title>
     </news:news>
   </url>
   <url>
@@ -624,7 +624,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T14:01:05.130Z</news:publication_date>
-      <news:title>নেসলে, সিঙ্গার অংশীদার সমন্বিত রান্নার সমাধান অফার করবে</news:title>
+      <news:title>নেসলে ও সিঙ্গার মিলে আনছে সমন্বিত রান্নার সমাধান</news:title>
     </news:news>
   </url>
   <url>
@@ -646,7 +646,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T13:33:03.849Z</news:publication_date>
-      <news:title>বিদেশে পাচারকৃত সম্পদ পুনরুদ্ধারের জন্য সরকার দ্রুত আইনি পদক্ষেপের নির্দেশ দিয়েছে</news:title>
+      <news:title>বিদেশে পাচার হওয়া অর্থ ও সম্পদ ফেরাতে দ্রুত আইনি পদক্ষেপের নির্দেশ</news:title>
     </news:news>
   </url>
   <url>
@@ -3628,28 +3628,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T20:52:02.681Z</news:publication_date>
       <news:title>Can diabetics drink green coconut water?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx0vv1fo8ad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:49:03.556Z</news:publication_date>
-      <news:title>যুক্তরাষ্ট্রের বাজারে নতুন শুল্কের চাপে বাংলাদেশ, সামনে পাঁচ সপ্তাহের পরীক্ষা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx0vv1fo8ad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:49:03.556Z</news:publication_date>
-      <news:title>Bangladesh faces fresh US tariff pressure, with a five-week test ahead</news:title>
     </news:news>
   </url>
 </urlset>
