@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:32:08 GMT</lastBuildDate>
+    <item>
+      <title>Business news you may have missed today</title>
+      <link>https://www.voiceofstartup.bd/en/read/business-news-you-may-have-missed-today</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/business-news-you-may-have-missed-today</guid>
+      <pubDate>Mon, 30 Nov 2026 11:32:08 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Here are the business news stories you may have missed today</description>
+    </item>
     <item>
       <title>MoU signed between Maggi and Singer Bangladesh</title>
       <link>https://www.voiceofstartup.bd/en/read/mou-signed-between-maggi-and-singer-bangladesh</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 17:05:08 GMT</pubDate>
       <category>Market Insights</category>
       <description>The US dollar has crossed Tk 130 in the kerb market amid rising demand ahead of December, as more people prepare for overseas holidays, medical treatment and education expenses.</description>
-    </item>
-    <item>
-      <title>Overdue export bills surge at six state banks</title>
-      <link>https://www.voiceofstartup.bd/en/read/overdue-export-bills-surge-at-six-state-banks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/overdue-export-bills-surge-at-six-state-banks</guid>
-      <pubDate>Sun, 29 Nov 2026 17:04:02 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Overdue export bill ratios rose at six state-owned banks between December 2025 and June 2026, with five of them in the critically distressed zone, finance ministry data show.</description>
     </item>
   </channel>
 </rss>
