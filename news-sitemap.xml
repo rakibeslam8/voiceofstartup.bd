@@ -4004,26 +4004,4 @@
       <news:title>ICAB honours 35 organisations; BSRM Steels named best overall</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/job-opportunities-in-bangladesh-army-as-soldier-general-and-technical</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:11:00.000Z</news:publication_date>
-      <news:title>বাংলাদেশ সেনাবাহিনীতে সৈনিক পদে চাকরি, সাধারণ ও টেকনিক্যাল ট্রেডে সুযোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/job-opportunities-in-bangladesh-army-as-soldier-general-and-technical</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:11:00.000Z</news:publication_date>
-      <news:title>Bangladesh Army recruiting soldiers in general and technical trades</news:title>
-    </news:news>
-  </url>
 </urlset>
