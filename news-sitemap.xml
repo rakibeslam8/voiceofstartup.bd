@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/leathertech-expo-begins-in-dhaka-on-dec-3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:03:04.086Z</news:publication_date>
+      <news:title>ঢাকায় লেদারটেক এক্সপো শুরু হচ্ছে ৩ ডিসেম্বর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/leathertech-expo-begins-in-dhaka-on-dec-3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:03:04.086Z</news:publication_date>
+      <news:title>Leathertech expo begins in Dhaka on Dec 3</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-keys-to-our-nation-s-front-door-bangladesh-signs-15-year-deal-with</loc>
     <news:news>
       <news:publication>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:33:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:03:04 GMT</lastBuildDate>
+    <item>
+      <title>ঢাকায় লেদারটেক এক্সপো শুরু হচ্ছে ৩ ডিসেম্বর</title>
+      <link>https://www.voiceofstartup.bd/read/leathertech-expo-begins-in-dhaka-on-dec-3</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/leathertech-expo-begins-in-dhaka-on-dec-3</guid>
+      <pubDate>Mon, 30 Nov 2026 17:03:04 GMT</pubDate>
+      <category>ইভেন্ট ও ওয়ার্কশপ</category>
+      <description>লেদারটেক বাংলাদেশ 2026-এর 12তম সংস্করণ, চামড়া ও পাদুকা প্রযুক্তির একটি আন্তর্জাতিক প্রদর্শনী, 3 ডিসেম্বর ঢাকায় শুরু হবে, 10টি দেশের 150 টিরও বেশি প্রদর্শককে একত্রিত করবে।</description>
+    </item>
     <item>
       <title>&#39;আমাদের দেশের সদর দরজার চাবিকাঠি&#39;: ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল পরিচালনার জন্য জাপানি কনসোর্টিয়ামের সাথে বাংলাদেশ 15 বছরের চুক্তি স্বাক্ষর করেছে</title>
       <link>https://www.voiceofstartup.bd/read/the-keys-to-our-nation-s-front-door-bangladesh-signs-15-year-deal-with</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:05:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সামগ্রিকভাবে উদীয়মান অর্থনীতিগুলি তাদের শেয়ার 39 শতাংশ থেকে 53 শতাংশে বৃদ্ধি পাবে বলে আশা করা হচ্ছে</description>
-    </item>
-    <item>
-      <title>স্বাস্থ্যসেবায় ডিজিটাল প্রযুক্তি যুক্ত করল পূবালী ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/post-mx31k4c30vq</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mx31k4c30vq</guid>
-      <pubDate>Mon, 30 Nov 2026 09:04:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয়ের স্বাস্থ্যসেবাকে আরও আধুনিক ও গতিশীল করতে তাদের রেডিওলজি অ্যান্ড ইমেজিং বিভাগের সেবায় অটোমেশন কার্যক্রম চালু করেছে পূবালী ব্যাংক।</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:33:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:03:04 GMT</lastBuildDate>
+    <item>
+      <title>Leathertech expo begins in Dhaka on Dec 3</title>
+      <link>https://www.voiceofstartup.bd/en/read/leathertech-expo-begins-in-dhaka-on-dec-3</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/leathertech-expo-begins-in-dhaka-on-dec-3</guid>
+      <pubDate>Mon, 30 Nov 2026 17:03:04 GMT</pubDate>
+      <category>Events &amp; Workshops</category>
+      <description>The 12th edition of LEATHERTECH Bangladesh 2026, an international exhibition on leather and footwear technology, will begin on December 3 in Dhaka, bringing together more than 150 exhibitors from 10 countries.</description>
+    </item>
     <item>
       <title>‘The keys to our nation’s front door’: Bangladesh signs 15-year deal with Japanese consortium to operate Dhaka airport’s third terminal</title>
       <link>https://www.voiceofstartup.bd/en/read/the-keys-to-our-nation-s-front-door-bangladesh-signs-15-year-deal-with</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 09:05:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Emerging economies overall are expected to see their share rise to 53 percent from 39 percent</description>
-    </item>
-    <item>
-      <title>Pubali Bank added digital technology to healthcare</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-mx31k4c30vq</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mx31k4c30vq</guid>
-      <pubDate>Mon, 30 Nov 2026 09:04:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Pubali Bank has launched automation program in the service of radiology and imaging department of Bangladesh Medical University to make healthcare more modern and dynamic.</description>
     </item>
   </channel>
 </rss>
