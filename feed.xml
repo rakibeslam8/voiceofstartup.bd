@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:02:06 GMT</lastBuildDate>
+    <item>
+      <title>ম্যাগী ও সিঙ্গার বাংলাদেশের মধ্যে সমঝোতা চুক্তি সই</title>
+      <link>https://www.voiceofstartup.bd/read/mou-signed-between-maggi-and-singer-bangladesh</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/mou-signed-between-maggi-and-singer-bangladesh</guid>
+      <pubDate>Mon, 30 Nov 2026 11:02:06 GMT</pubDate>
+      <category>সুযোগ ও কাজের তথ্য</category>
+      <description>ম্যাগী ও সিঙ্গার বাংলাদেশের মধ্যে সমঝোতা চুক্তি হয়েছে। সম্প্রতি এই দুই ব্র্যান্ডের মধ্যে এই চুক্তি স্বাক্ষর হয়েছে।</description>
+    </item>
     <item>
       <title>ড্যাফোডিল কম্পিউটার আইসিটি প্রকল্প পরিচালনার জন্য সহায়ক সংস্থা গঠন করবে</title>
       <link>https://www.voiceofstartup.bd/read/daffodil-computers-to-form-subsidiary-to-run-ict-projects</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 17:04:02 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>অর্থ মন্ত্রণালয়ের তথ্য অনুযায়ী, ২০২৫ সালের ডিসেম্বর থেকে ২০২৬ সালের জুনের মধ্যে ছয়টি রাষ্ট্রায়ত্ত ব্যাংকে মেয়াদোত্তীর্ণ রপ্তানি বিলের অনুপাত বেড়েছে। এর মধ্যে পাঁচটিই চরম সংকটাপন্ন অবস্থায় রয়েছে।</description>
-    </item>
-    <item>
-      <title>ডিসেম্বরেই উৎপাদনে যাচ্ছে দেশের প্রথম ইভি কারখানা</title>
-      <link>https://www.voiceofstartup.bd/read/country-s-first-ev-plant-eyes-december-production</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/country-s-first-ev-plant-eyes-december-production</guid>
-      <pubDate>Sun, 29 Nov 2026 17:02:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ডিসেম্বরের মাঝামাঝি চট্টগ্রামের মিরসরাইয়ে দেশের প্রথম বৈদ্যুতিক যানবাহন (ইভি) তৈরির কারখানাটি উৎপাদন শুরু করতে যাচ্ছে।</description>
     </item>
   </channel>
 </rss>

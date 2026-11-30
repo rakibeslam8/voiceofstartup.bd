@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:02:06 GMT</lastBuildDate>
+    <item>
+      <title>MoU signed between Maggi and Singer Bangladesh</title>
+      <link>https://www.voiceofstartup.bd/en/read/mou-signed-between-maggi-and-singer-bangladesh</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/mou-signed-between-maggi-and-singer-bangladesh</guid>
+      <pubDate>Mon, 30 Nov 2026 11:02:06 GMT</pubDate>
+      <category>Opportunities &amp; Resources</category>
+      <description>A compromise agreement has been reached between Maggi and Singer Bangladesh. Recently the agreement was signed between these two brands.</description>
+    </item>
     <item>
       <title>Daffodil Computers to form subsidiary to run ICT projects</title>
       <link>https://www.voiceofstartup.bd/en/read/daffodil-computers-to-form-subsidiary-to-run-ict-projects</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 17:04:02 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Overdue export bill ratios rose at six state-owned banks between December 2025 and June 2026, with five of them in the critically distressed zone, finance ministry data show.</description>
-    </item>
-    <item>
-      <title>Country’s first EV plant eyes December production</title>
-      <link>https://www.voiceofstartup.bd/en/read/country-s-first-ev-plant-eyes-december-production</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/country-s-first-ev-plant-eyes-december-production</guid>
-      <pubDate>Sun, 29 Nov 2026 17:02:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The country’s first electric vehicle manufacturing plant in Mirsarai is set to begin production by the middle of December.</description>
     </item>
   </channel>
 </rss>
