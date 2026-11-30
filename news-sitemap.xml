@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/emerging-markets-will-overtake-developed-economies-by-2034-report-says</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:05:04.041Z</news:publication_date>
+      <news:title>2034 সালের মধ্যে উদীয়মান বাজারগুলি উন্নত অর্থনীতিকে ছাড়িয়ে যাবে, রিপোর্ট বলছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/emerging-markets-will-overtake-developed-economies-by-2034-report-says</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:05:04.041Z</news:publication_date>
+      <news:title>Emerging markets will overtake developed economies by 2034, report says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mx31k4c30vq</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:04:04.151Z</news:publication_date>
+      <news:title>স্বাস্থ্যসেবায় ডিজিটাল প্রযুক্তি যুক্ত করল পূবালী ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/madhumati-bank-annual-risk-conference-held</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:03:04.493Z</news:publication_date>
+      <news:title>মধুমতি ব্যাংকের বার্ষিক ঝুঁকি বিষয়ক সম্মেলন অনুষ্ঠিত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/madhumati-bank-annual-risk-conference-held</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:03:04.493Z</news:publication_date>
+      <news:title>Madhumati Bank annual risk conference held</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/a-joint-workshop-of-brac-bank-and-tufts-university-usa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:02:05.312Z</news:publication_date>
+      <news:title>ব্র্যাক ব্যাংক ও যুক্তরাষ্ট্রের টাফটস বিশ্ববিদ্যালয়ের যৌথ কর্মশালা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/a-joint-workshop-of-brac-bank-and-tufts-university-usa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:02:05.312Z</news:publication_date>
+      <news:title>A joint workshop of BRAC Bank and Tufts University, USA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/european-asian-banks-to-boost-spending-on-data-repatriation-to-loosen</loc>
     <news:news>
       <news:publication>
