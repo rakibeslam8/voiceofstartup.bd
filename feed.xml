@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:32:05 GMT</lastBuildDate>
+    <item>
+      <title>এক দিন বিরতি দিয়ে সোনার দাম আবার বাড়ল ভরিতে ২,০৯৯ টাকা</title>
+      <link>https://www.voiceofstartup.bd/read/after-a-one-day-break-the-price-of-gold-rose-again-by-tk-2-099</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/after-a-one-day-break-the-price-of-gold-rose-again-by-tk-2-099</guid>
+      <pubDate>Mon, 30 Nov 2026 05:32:05 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>দেশের বাজারে আবারও বেড়েছে সোনার দাম। আজ ভরিতে সর্বোচ্চ ২ হাজার ৯৯ টাকা বেড়ে ২২ ক্যারেট সোনার দাম হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা।</description>
+    </item>
     <item>
       <title>আরএমজি মালিকরা মজুরি বৃদ্ধির চাপ শোষণ করতে কম খরচে ঋণ চাইছেন</title>
       <link>https://www.voiceofstartup.bd/read/rmg-owners-mull-seeking-low-cost-loan-to-absorb-wage-hike-pressure</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 13:34:03 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>যন্ত্রের সংকেতে অসঙ্গতি দেখা দেওয়ায় উড্ডয়ন স্থগিত করেন পাইলট; আগুন লাগেনি, সব যাত্রী নিরাপদ আছেন বলে জানিয়েছে বিমান সংস্থা</description>
-    </item>
-    <item>
-      <title>সাইবার হামলার পরও লাখো মানুষের ভাতা ও পেনশন পরিশোধ চলবে: যুক্তরাজ্যের কর্মসংস্থান ও পেনশন বিভাগ</title>
-      <link>https://www.voiceofstartup.bd/read/uk-ministry-to-make-millions-of-payments-despite-cyberattack</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/uk-ministry-to-make-millions-of-payments-despite-cyberattack</guid>
-      <pubDate>Sun, 29 Nov 2026 13:33:02 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>সাইবার হামলায় অনলাইন সেবার বেশ কয়েকটি বন্ধ হয়ে গেলেও লাখ লাখ ভাতা ও পেনশন পরিশোধ অব্যাহত রাখবে যুক্তরাজ্যের ডিপার্টমেন্ট ফর ওয়ার্ক অ্যান্ড পেনশনস (ডিডব্লিউপি)।</description>
     </item>
   </channel>
 </rss>
