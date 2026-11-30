@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:08:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:33:05 GMT</lastBuildDate>
+    <item>
+      <title>Bangladesh faces South Asia’s worst food insecurity</title>
+      <link>https://www.voiceofstartup.bd/en/read/bangladesh-faces-south-asia-s-worst-food-insecurity</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-faces-south-asia-s-worst-food-insecurity</guid>
+      <pubDate>Mon, 30 Nov 2026 17:33:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh is facing the sharpest food security pressures in South Asia, with an estimated 18.1 million people expected to experience acute food insecurity during the September-December 2026 lean season, according to the World Bank.</description>
+    </item>
+    <item>
+      <title>Clean energy advocates seek 40% budget for renewables</title>
+      <link>https://www.voiceofstartup.bd/en/read/clean-energy-advocates-seek-40-budget-for-renewables</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/clean-energy-advocates-seek-40-budget-for-renewables</guid>
+      <pubDate>Mon, 30 Nov 2026 17:32:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Renewable energy advocates have demanded that the government allocate at least 40 percent of the energy sector budget to renewable energy, scrap proposed fossil fuel projects and restore previously set clean energy targets.</description>
+    </item>
     <item>
       <title>Shimanto Bank opens Barishal branch, ATM booth</title>
       <link>https://www.voiceofstartup.bd/en/read/shimanto-bank-opens-barishal-branch-atm-booth</link>
@@ -230,22 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 10:03:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Urban students held 56.44 percent of the total accounts, while rural students accounted for the remaining</description>
-    </item>
-    <item>
-      <title>How to go to Europe including London, Rome from Dhaka and Chattogram in Air Arabia</title>
-      <link>https://www.voiceofstartup.bd/en/read/how-to-go-to-europe-including-london-rome-from-dhaka-and-chattogram-in</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/how-to-go-to-europe-including-london-rome-from-dhaka-and-chattogram-in</guid>
-      <pubDate>Mon, 30 Nov 2026 10:02:06 GMT</pubDate>
-      <category>Entrepreneur Guides</category>
-      <description>From Dhaka and Chattogram to Sharjah, the opportunity to go to various cities in Europe is increasing. Four new destinations are being added in December.</description>
-    </item>
-    <item>
-      <title>Amazon launches new AI-native tools for AWS Quick</title>
-      <link>https://www.voiceofstartup.bd/en/read/amazon-launches-new-ai-native-tools-for-aws-quick</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/amazon-launches-new-ai-native-tools-for-aws-quick</guid>
-      <pubDate>Mon, 30 Nov 2026 09:34:03 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Amazon has announced a set of updates to AWS Quick, its workplace AI platform, aimed at letting people and AI agents work together on everyday tasks, according to the company&#39;s announcement.</description>
     </item>
   </channel>
 </rss>
