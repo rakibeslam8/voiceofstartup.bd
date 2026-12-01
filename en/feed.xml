@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:33:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:03:05 GMT</lastBuildDate>
+    <item>
+      <title>Debt servicing nearly doubles foreign loan disbursements in first 4 months</title>
+      <link>https://www.voiceofstartup.bd/en/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</guid>
+      <pubDate>Tue, 01 Dec 2026 07:03:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>According to provisional data from the Foreign Aid Budget and Accounts (FABA) wing of the ERD, Bangladesh secured $2.67 billion in foreign loan commitments from development partners during the first four months of FY2026-27.</description>
+    </item>
     <item>
       <title>Anthropic found a small crack in future internet security</title>
       <link>https://www.voiceofstartup.bd/en/read/anthropic-found-a-small-crack-in-future-internet-security</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 15:32:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>NBR officials say a draft order on the tax reductions has already been sent to the Legislative and Parliamentary Affairs Division for approval.</description>
-    </item>
-    <item>
-      <title>Amazon unveils AI-native apps to rival Microsoft and Google</title>
-      <link>https://www.voiceofstartup.bd/en/read/amazon-unveils-ai-native-apps-to-rival-microsoft-and-google</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/amazon-unveils-ai-native-apps-to-rival-microsoft-and-google</guid>
-      <pubDate>Mon, 30 Nov 2026 15:04:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Amazon Web Services (AWS) has recently introduced artificial intelligence-powered productivity applications as it seeks to compete with Microsoft and Google in the workplace software market.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:03:05.498Z</news:publication_date>
+      <news:title>প্রথম 4 মাসে ডেট সার্ভিসিং বিদেশী ঋণ বিতরণ প্রায় দ্বিগুণ করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:03:05.498Z</news:publication_date>
+      <news:title>Debt servicing nearly doubles foreign loan disbursements in first 4 months</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/anthropic-found-a-small-crack-in-future-internet-security</loc>
     <news:news>
       <news:publication>

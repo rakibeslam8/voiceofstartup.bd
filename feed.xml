@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:33:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:03:05 GMT</lastBuildDate>
+    <item>
+      <title>প্রথম 4 মাসে ডেট সার্ভিসিং বিদেশী ঋণ বিতরণ প্রায় দ্বিগুণ করে</title>
+      <link>https://www.voiceofstartup.bd/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</guid>
+      <pubDate>Tue, 01 Dec 2026 07:03:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ইআরডির ফরেন এইড বাজেট অ্যান্ড অ্যাকাউন্টস (এফএবিএ) শাখার অস্থায়ী তথ্য অনুসারে, বাংলাদেশ অর্থবছর 2026-27-এর প্রথম চার মাসে উন্নয়ন সহযোগীদের কাছ থেকে $2.67 বিলিয়ন বৈদেশিক ঋণের প্রতিশ্রুতি রক্ষা করেছে।</description>
+    </item>
     <item>
       <title>কোয়ান্টাম-পরবর্তী এনক্রিপশনে নতুন দুর্বলতার সন্ধান পেল অ্যানথ্রপিকের এআই</title>
       <link>https://www.voiceofstartup.bd/read/anthropic-found-a-small-crack-in-future-internet-security</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 15:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>এনবিআরের কর্মকর্তারা বলছেন, কর হ্রাসের খসড়া আদেশ অনুমোদনের জন্য ইতোমধ্যে লেজিসলেটিভ ও সংসদ বিষয়ক বিভাগে পাঠানো হয়েছে।</description>
-    </item>
-    <item>
-      <title>মাইক্রোসফট ও গুগলকে টেক্কা দিতে এআই-নির্ভর অ্যাপ আনল অ্যামাজন</title>
-      <link>https://www.voiceofstartup.bd/read/amazon-unveils-ai-native-apps-to-rival-microsoft-and-google</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/amazon-unveils-ai-native-apps-to-rival-microsoft-and-google</guid>
-      <pubDate>Mon, 30 Nov 2026 15:04:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>কর্মক্ষেত্রের সফটওয়্যার বাজারে মাইক্রোসফট ও গুগলের সঙ্গে প্রতিযোগিতায় নামতে সম্প্রতি কৃত্রিম বুদ্ধিমত্তাচালিত (এআই) উৎপাদনশীলতা অ্যাপ এনেছে অ্যামাজন ওয়েব সার্ভিসেস (এডব্লিউএস)।</description>
     </item>
   </channel>
 </rss>
