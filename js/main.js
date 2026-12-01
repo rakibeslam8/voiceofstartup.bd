@@ -644,10 +644,10 @@
           <div class="month-backdrop" data-mp-close${ST.panel ? "" : " hidden"}></div>
           <div class="month-panel" id="month-panel" role="dialog" aria-label="${T("সময় বেছে নিন", "Choose a period")}"${ST.panel ? "" : " hidden"}>
             <div class="mp-head"><b>${T("সময় বেছে নিন", "Choose a period")}</b><button type="button" class="mp-x" data-mp-close aria-label="${T("বন্ধ করুন", "Close")}">✕</button></div>
-            <div class="mp-quick">
-              <button type="button" class="mp-q${ST.month === "" ? " on" : ""}" data-period="" aria-pressed="${ST.month === ""}"><span>${T("সব সময়", "All time")}</span></button>
-              <button type="button" class="mp-q${ST.month === "today" ? " on" : ""}" data-period="today" aria-pressed="${ST.month === "today"}"><span>${T("আজ", "Today")}</span><small>${num(dayCount.today)}</small></button>
-              <button type="button" class="mp-q${ST.month === "yesterday" ? " on" : ""}" data-period="yesterday" aria-pressed="${ST.month === "yesterday"}"><span>${T("গতকাল", "Yesterday")}</span><small>${num(dayCount.yesterday)}</small></button>
+            <div class="mp-list" role="group" aria-label="${T("দ্রুত বাছাই", "Quick choice")}">
+              <button type="button" class="mp-o${ST.month === "" ? " on" : ""}" data-period="" aria-pressed="${ST.month === ""}"><span class="mp-n">${T("সব সময়", "All time")}</span><i class="mp-ck" aria-hidden="true">✓</i></button>
+              <button type="button" class="mp-o${ST.month === "today" ? " on" : ""}" data-period="today" aria-pressed="${ST.month === "today"}"><span class="mp-n">${T("আজ", "Today")}</span><small>${num(dayCount.today)}</small><i class="mp-ck" aria-hidden="true">✓</i></button>
+              <button type="button" class="mp-o${ST.month === "yesterday" ? " on" : ""}" data-period="yesterday" aria-pressed="${ST.month === "yesterday"}"><span class="mp-n">${T("গতকাল", "Yesterday")}</span><small>${num(dayCount.yesterday)}</small><i class="mp-ck" aria-hidden="true">✓</i></button>
             </div>
             ${(() => { const keys = Object.keys(months).sort().reverse(), yrs = []; keys.forEach((k) => { const y = k.slice(0, 4); (yrs.find((g) => g.y === y) || (yrs.push({ y, ks: [] }), yrs[yrs.length - 1])).ks.push(k); });
               return `<div class="mp-sub">${T("মাস অনুযায়ী", "By month")}</div>` + yrs.map((g) => `<div class="mp-year">${bnDigits(g.y)}</div><div class="mp-grid">${g.ks.map((k) => `<button type="button" class="mp-m${k === ST.month ? " on" : ""}" data-mp="${k}" aria-pressed="${k === ST.month}">${esc(mName(k))}</button>`).join("")}</div>`).join(""); })()}
@@ -737,7 +737,7 @@
     if (pn) pn.hidden = !ST.panel;
     if (bd) bd.hidden = !ST.panel;
     if (bt) { bt.setAttribute("aria-expanded", ST.panel ? "true" : "false"); if (!ST.panel && refocus) bt.focus({ preventScroll: true }); }
-    if (ST.panel && pn) { const cur = pn.querySelector(".mp-q.on, .mp-m.on") || pn.querySelector(".mp-q"); if (cur) { try { cur.scrollIntoView({ block: "nearest" }); cur.focus({ preventScroll: true }); } catch (e) {} } }
+    if (ST.panel && pn) { const cur = pn.querySelector(".mp-o.on, .mp-m.on") || pn.querySelector(".mp-o"); if (cur) { try { cur.scrollIntoView({ block: "nearest" }); cur.focus({ preventScroll: true }); } catch (e) {} } }
   }
   function mountListTools(list, num) {
     // hero: search box, popular searches, live stats (added once, texts refreshed on every render)
