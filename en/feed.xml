@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:32:06 GMT</lastBuildDate>
+    <item>
+      <title>Sammilito Islami Bank opens first branch in Gulshan</title>
+      <link>https://www.voiceofstartup.bd/en/read/sammilito-islami-bank-opens-first-branch-in-gulshan</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/sammilito-islami-bank-opens-first-branch-in-gulshan</guid>
+      <pubDate>Tue, 01 Dec 2026 16:32:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Sammilito Islami Bank PLC today opened its first branch at Symphony Tower in Gulshan, Dhaka.</description>
+    </item>
     <item>
       <title>Unimas housing fair starts, various gifts including discounts on flat bookings</title>
       <link>https://www.voiceofstartup.bd/en/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 08:32:08 GMT</pubDate>
       <category>Market Insights</category>
       <description>The price of 22-carat gold has dropped to Tk 202,079 per bhori. The rate already includes Tk 2,500 per bhori in VAT on gold and silver.</description>
-    </item>
-    <item>
-      <title>US issues advisory saying China is riskier for business</title>
-      <link>https://www.voiceofstartup.bd/en/read/us-issues-advisory-saying-china-is-riskier-for-business</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/us-issues-advisory-saying-china-is-riskier-for-business</guid>
-      <pubDate>Tue, 01 Dec 2026 08:03:05 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>The advisory cited six decrees issued by China since April that seek to govern how companies with operations in China do business, both inside and outside the country</description>
     </item>
   </channel>
 </rss>

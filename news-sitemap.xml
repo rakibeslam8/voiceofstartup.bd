@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/sammilito-islami-bank-opens-first-branch-in-gulshan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T16:32:06.542Z</news:publication_date>
+      <news:title>গুলশানে সম্মিলিত ইসলামী ব্যাংকের প্রথম শাখা চালু হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sammilito-islami-bank-opens-first-branch-in-gulshan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T16:32:06.542Z</news:publication_date>
+      <news:title>Sammilito Islami Bank opens first branch in Gulshan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</loc>
     <news:news>
       <news:publication>
@@ -2506,28 +2528,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T16:33:02.721Z</news:publication_date>
       <news:title>US online Black Friday spending jumps to new high</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-s-ageing-villages-play-host-to-ai-talent-hubs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:32:06.010Z</news:publication_date>
-      <news:title>চীনের প্রবীণপ্রধান গ্রামগুলোয় গড়ে উঠছে এআই প্রতিভার কেন্দ্র</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-s-ageing-villages-play-host-to-ai-talent-hubs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:32:06.010Z</news:publication_date>
-      <news:title>China’s ageing villages play host to AI talent hubs</news:title>
     </news:news>
   </url>
 </urlset>
