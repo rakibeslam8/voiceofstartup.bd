@@ -1,6 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/citizens-bank-opens-sub-branch-in-kaliakair</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:12:04.990Z</news:publication_date>
+      <news:title>কালিয়াকৈরে সিটিজেন ব্যাংকের উপ-শাখা চালু হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/citizens-bank-opens-sub-branch-in-kaliakair</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:12:04.990Z</news:publication_date>
+      <news:title>Citizens Bank opens sub-branch in Kaliakair</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/decathlon-may-expand-sourcing-investment-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:11:05.238Z</news:publication_date>
+      <news:title>ডেকাথলন বাংলাদেশে সোর্সিং, বিনিয়োগ প্রসারিত করতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/decathlon-may-expand-sourcing-investment-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:11:05.238Z</news:publication_date>
+      <news:title>Decathlon may expand sourcing, investment in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/microinsurance-framework-nears-finalisation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:10:06.752Z</news:publication_date>
+      <news:title>মাইক্রোইন্সুরেন্স ফ্রেমওয়ার্ক চূড়ান্তকরণের কাছাকাছি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/microinsurance-framework-nears-finalisation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:10:06.752Z</news:publication_date>
+      <news:title>Microinsurance framework nears finalisation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/mutual-trust-bank-to-provide-cash-management-services-to-ambala-founda</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:09:03.958Z</news:publication_date>
+      <news:title>মিউচুয়াল ট্রাস্ট ব্যাঙ্ক আম্বালা ফাউন্ডেশনকে নগদ ব্যবস্থাপনা পরিষেবা প্রদান করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/mutual-trust-bank-to-provide-cash-management-services-to-ambala-founda</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:09:03.958Z</news:publication_date>
+      <news:title>Mutual Trust Bank to provide cash management services to Ambala Foundation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/premier-bank-hosts-networking-event-for-chinese-businesses</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:08:04.646Z</news:publication_date>
+      <news:title>প্রিমিয়ার ব্যাংক চীনা ব্যবসার জন্য নেটওয়ার্কিং ইভেন্টের আয়োজন করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/premier-bank-hosts-networking-event-for-chinese-businesses</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:08:04.646Z</news:publication_date>
+      <news:title>Premier Bank hosts networking event for Chinese businesses</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/prime-bank-ventura-properties-sign-mou-to-expand-cooperation</loc>
     <news:news>
       <news:publication>
@@ -2374,28 +2484,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T17:32:03.648Z</news:publication_date>
       <news:title>Worker unrest eases, factories resume production</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/sme-fair-purchase-orders-hit-record-tk-20cr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:08:03.343Z</news:publication_date>
-      <news:title>এসএমই পণ্য মেলায় রেকর্ড ২০ কোটি টাকার ক্রয়াদেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/sme-fair-purchase-orders-hit-record-tk-20cr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:08:03.343Z</news:publication_date>
-      <news:title>SME fair purchase orders hit record Tk 20cr</news:title>
     </news:news>
   </url>
 </urlset>
