@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:32:06 GMT</lastBuildDate>
+    <item>
+      <title>ব্যাংকের নতুন সময়সূচি, লেনদেন সকাল ১০টা থেকে বিকেল ৪টা পর্যন্ত</title>
+      <link>https://www.voiceofstartup.bd/read/bank-s-new-schedule-transaction-from-10-am-to-4-pm</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bank-s-new-schedule-transaction-from-10-am-to-4-pm</guid>
+      <pubDate>Tue, 01 Dec 2026 09:32:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সরকারি অফিসের পরিবর্তিত সময়সূচির সঙ্গে সামঞ্জস্য রেখে ব্যাংকের নতুন সময়সূচি নির্ধারণ করেছে বাংলাদেশ ব্যাংক। ১ ডিসেম্বর থেকে ব্যাংকে লেনদেন চলবে সকাল ১০টা থেকে বিকেল ৪টা পর্যন্ত।</description>
+    </item>
     <item>
       <title>ডিসেম্বরের প্রথম দিনেই সোনার দাম কমল ভরিতে ১,৫৭৪ টাকা</title>
       <link>https://www.voiceofstartup.bd/read/on-the-first-day-of-december-the-price-of-gold-rose-to-tk-1-574</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 16:05:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আজ (৩০ নভেম্বর) ঢাকা স্টক এক্সচেঞ্জে (ডিএসই) তথ্য প্রকাশের পর কোম্পানিটির শেয়ারের দর ১.৪৪% কমে ১৭১.২০ টাকায় বন্ধ হয়েছে।</description>
-    </item>
-    <item>
-      <title>ব্যাংকিং চ্যানেলে এক সপ্তাহে ডলারের দর ৫০ পয়সা বেড়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/dollar-rate-rises-by-50-paisa-in-a-week-in-banking-channel</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dollar-rate-rises-by-50-paisa-in-a-week-in-banking-channel</guid>
-      <pubDate>Mon, 30 Nov 2026 16:04:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>গতকাল বাণিজ্যিক ব্যাংকগুলো অ্যাগ্রিগেটরদের কাছ থেকে ১২৫.৬০–১২৫.৮০ টাকায় ডলার কিনেছে। বাংলাদেশ ব্যাংকের কারেন্সি সোয়াপ সুবিধার ওপর দীর্ঘ সময় নির্ভর করলে বাজারে নতুন চাপ তৈরি হতে পারে বলে সতর্ক করেছেন ব্যাংকাররা।</description>
     </item>
   </channel>
 </rss>

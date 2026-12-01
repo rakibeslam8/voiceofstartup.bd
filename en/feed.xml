@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:32:06 GMT</lastBuildDate>
+    <item>
+      <title>Bank&#39;s new schedule, transaction from 10 am to 4 pm</title>
+      <link>https://www.voiceofstartup.bd/en/read/bank-s-new-schedule-transaction-from-10-am-to-4-pm</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bank-s-new-schedule-transaction-from-10-am-to-4-pm</guid>
+      <pubDate>Tue, 01 Dec 2026 09:32:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh Bank has fixed the new schedule of the bank in accordance with the changed schedule of the government office. Bank transactions will continue from 10 am to 4 pm from December 1.</description>
+    </item>
     <item>
       <title>Gold price falls Tk 1,574 per bhori on first day of December</title>
       <link>https://www.voiceofstartup.bd/en/read/on-the-first-day-of-december-the-price-of-gold-rose-to-tk-1-574</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 16:05:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Following the disclosure filed with the Dhaka Stock Exchange (DSE) today (30 November), the company’s share price fell 1.44% to close at Tk171.20.</description>
-    </item>
-    <item>
-      <title>Dollar rate rises by 50 paisa in a week in banking channel</title>
-      <link>https://www.voiceofstartup.bd/en/read/dollar-rate-rises-by-50-paisa-in-a-week-in-banking-channel</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/dollar-rate-rises-by-50-paisa-in-a-week-in-banking-channel</guid>
-      <pubDate>Mon, 30 Nov 2026 16:04:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Commercial banks bought dollars from aggregators at Tk125.60-125.80 yesterday, while bankers warn that prolonged reliance on Bangladesh Bank&#39;s currency swap facility could create fresh pressure on the market.</description>
     </item>
   </channel>
 </rss>
