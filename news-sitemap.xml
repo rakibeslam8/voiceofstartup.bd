@@ -19,7 +19,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T04:32:07.157Z</news:publication_date>
-      <news:title>Some of the big buyers are willing to slightly increase the price of the garments</news:title>
+      <news:title>Some big buyers agree to pay slightly more for garments</news:title>
     </news:news>
   </url>
   <url>
@@ -1350,7 +1350,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T01:32:09.816Z</news:publication_date>
-      <news:title>সুকুক বিনিয়োগকারীদের শোধ করতে ICB বেক্সিমকোর অচল কোরোতোয়া সোলারকে পুনরুজ্জীবিত করার জন্য Tk200cr পুশ করার পরিকল্পনা করেছে</news:title>
+      <news:title>সুকুক বিনিয়োগকারীদের টাকা ফেরত দিতে বেক্সিমকোর অচল করতোয়া সোলার চালু করতে ২০০ কোটি টাকা বিনিয়োগের পরিকল্পনা আইসিবির</news:title>
     </news:news>
   </url>
   <url>
@@ -2880,116 +2880,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T04:50:03.035Z</news:publication_date>
       <news:title>China’s industrial profit growth fastest in five months</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/midland-bank-cardholders-to-get-discounts-at-chuti-resorts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:49:02.984Z</news:publication_date>
-      <news:title>চুটি রিসোর্টে ছাড় পাবেন মিডল্যান্ড ব্যাংকের কার্ডধারীরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/midland-bank-cardholders-to-get-discounts-at-chuti-resorts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:49:02.984Z</news:publication_date>
-      <news:title>Midland Bank cardholders to get discounts at Chuti resorts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/western-zone-gas-revenue-rises-31-in-fy26</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:48:03.481Z</news:publication_date>
-      <news:title>২০২৫-২৬ অর্থবছরে পশ্চিমাঞ্চল গ্যাসের আয় ৩১ শতাংশ বেড়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/western-zone-gas-revenue-rises-31-in-fy26</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:48:03.481Z</news:publication_date>
-      <news:title>Western Zone Gas revenue rises 31% in FY26</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/pubali-bank-wins-international-award-for-islamic-banking</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:47:03.149Z</news:publication_date>
-      <news:title>ইসলামী ব্যাংকিংয়ে আন্তর্জাতিক পুরস্কার পেল পূবালী ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/pubali-bank-wins-international-award-for-islamic-banking</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:47:03.149Z</news:publication_date>
-      <news:title>Pubali Bank wins international award for Islamic banking</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/mercantile-bank-organises-training-on-aml-cft-in-barishal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:46:03.642Z</news:publication_date>
-      <news:title>বরিশালে অর্থ পাচার প্রতিরোধ ও সন্ত্রাসে অর্থায়ন রোধে মার্কেন্টাইল ব্যাংকের প্রশিক্ষণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/mercantile-bank-organises-training-on-aml-cft-in-barishal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:46:03.642Z</news:publication_date>
-      <news:title>Mercantile Bank organises training on AML &amp; CFT in Barishal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/mutual-trust-bank-celebrates-tk-7-000cr-net-deposit-growth-milestone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:45:04.654Z</news:publication_date>
-      <news:title>মিউচুয়াল ট্রাস্ট ব্যাংকের নিট আমানত ৭ হাজার কোটি টাকা ছাড়াল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/mutual-trust-bank-celebrates-tk-7-000cr-net-deposit-growth-milestone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:45:04.654Z</news:publication_date>
-      <news:title>Mutual Trust Bank celebrates Tk 7,000cr net deposit growth milestone</news:title>
     </news:news>
   </url>
 </urlset>
