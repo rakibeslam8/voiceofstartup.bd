@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/tanjim-alamgir-is-the-md-of-ucb-investments-for-the-third-consecutive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:02:05.945Z</news:publication_date>
+      <news:title>টানা তৃতীয় মেয়াদে ইউসিবি ইনভেস্টমেন্টের এমডি হলেন তানজীম আলমগীর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tanjim-alamgir-is-the-md-of-ucb-investments-for-the-third-consecutive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:02:05.945Z</news:publication_date>
+      <news:title>Tanjim Alamgir is the MD of UCB Investments for the third consecutive term</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/foreign-debt-concessions-halved-india-and-russia-have-not-pledged-loan</loc>
     <news:news>
       <news:publication>
@@ -2550,28 +2572,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T08:03:03.718Z</news:publication_date>
       <news:title>TCB signs five-year MoU with Pakistan&#39;s TCP to stabilise essential commodity market</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx1jwiqcngj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T08:02:03.399Z</news:publication_date>
-      <news:title>জাহাজে আসত সিমেন্ট, এখন আসে কাঁচামাল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx1jwiqcngj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T08:02:03.399Z</news:publication_date>
-      <news:title>Once shipped in as cement, now shipped in as raw material</news:title>
     </news:news>
   </url>
 </urlset>
