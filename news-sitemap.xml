@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/break-on-foreign-project-loans-as-debt-burden-balloons</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T20:02:07.886Z</news:publication_date>
+      <news:title>ঋণের বোঝা বেলুন হিসাবে বিদেশী প্রকল্প ঋণ উপর বিরতি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/break-on-foreign-project-loans-as-debt-burden-balloons</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T20:02:07.886Z</news:publication_date>
+      <news:title>Break on foreign project loans as debt burden balloons</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/adopt-self-regulation-finance-minister-tells-accountants</loc>
     <news:news>
       <news:publication>

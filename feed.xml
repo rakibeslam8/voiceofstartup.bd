@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:33:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:02:07 GMT</lastBuildDate>
+    <item>
+      <title>ঋণের বোঝা বেলুন হিসাবে বিদেশী প্রকল্প ঋণ উপর বিরতি</title>
+      <link>https://www.voiceofstartup.bd/read/break-on-foreign-project-loans-as-debt-burden-balloons</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/break-on-foreign-project-loans-as-debt-burden-balloons</guid>
+      <pubDate>Tue, 01 Dec 2026 20:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ঋণ সেবার প্রবাহ দ্বিগুণ হওয়ায় সরকার বৈদেশিক প্রকল্প ঋণ ৩৫,০০০ কোটি টাকা কমিয়েছে।</description>
+    </item>
     <item>
       <title>স্ব-নিয়ন্ত্রণ গ্রহণ করুন, অর্থমন্ত্রী হিসাবরক্ষকদের বলেছেন</title>
       <link>https://www.voiceofstartup.bd/read/adopt-self-regulation-finance-minister-tells-accountants</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 14:32:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সংশোধিত সময়সূচী, 1 ডিসেম্বর থেকে পরবর্তী নির্দেশ না দেওয়া পর্যন্ত কার্যকর, শুক্র এবং শনিবার সাপ্তাহিক ছুটি হিসাবে রাখে।</description>
-    </item>
-    <item>
-      <title>3,000 কোটি টাকার সুকুকের জন্য বিনিয়োগকারীরা ভিড় করেছেন, দর লক্ষ্যমাত্রা ছাড়িয়ে 10 গুণেরও বেশি</title>
-      <link>https://www.voiceofstartup.bd/read/investors-rush-for-tk3-000cr-sukuk-bids-exceed-target-by-more-than-10</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/investors-rush-for-tk3-000cr-sukuk-bids-exceed-target-by-more-than-10</guid>
-      <pubDate>Tue, 01 Dec 2026 14:05:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সরকার 182 দিনের শরিয়াহ-সম্মতিমূলক বিনিয়োগ উপকরণের জন্য 30,268 কোটি টাকার বিড পেয়েছে, যা বাংলাদেশ ব্যাংককে অনুপাত ভিত্তিতে ইউনিট বরাদ্দ করতে প্ররোচিত করেছে।</description>
     </item>
   </channel>
 </rss>
