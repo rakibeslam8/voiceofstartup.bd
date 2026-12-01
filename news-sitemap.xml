@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/idra-undp-move-to-finalise-microinsurance-framework-for-low-income-hou</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:32:10.648Z</news:publication_date>
+      <news:title>আইডিআরএ, ইউএনডিপি স্বল্প আয়ের পরিবারের জন্য ক্ষুদ্রবীমা কাঠামো চূড়ান্ত করতে পদক্ষেপ নেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/idra-undp-move-to-finalise-microinsurance-framework-for-low-income-hou</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:32:10.648Z</news:publication_date>
+      <news:title>IDRA, UNDP move to finalise microinsurance framework for low-income households</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-co</loc>
     <news:news>
       <news:publication>
@@ -2572,28 +2594,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T06:33:03.433Z</news:publication_date>
       <news:title>Dhaka airport&#39;s third terminal set for partial launch on December 16: CAAB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx1gos8ddpf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:32:03.618Z</news:publication_date>
-      <news:title>নির্মাণসামগ্রীর চড়া দামে ব্যাহত নির্মাণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx1gos8ddpf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:32:03.618Z</news:publication_date>
-      <news:title>Soaring Building Material Prices Stall Construction</news:title>
     </news:news>
   </url>
 </urlset>
