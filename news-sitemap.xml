@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/some-of-the-big-buyers-are-willing-to-slightly-increase-the-price-of-t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T04:32:07.157Z</news:publication_date>
+      <news:title>বড় ক্রেতাদের কেউ কেউ পোশাকের দাম কিছুটা বাড়াতে রাজি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/some-of-the-big-buyers-are-willing-to-slightly-increase-the-price-of-t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T04:32:07.157Z</news:publication_date>
+      <news:title>Some of the big buyers are willing to slightly increase the price of the garments</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/failure-to-file-income-tax-return-by-december-will-attract-penalty</loc>
     <news:news>
       <news:publication>
@@ -3166,72 +3188,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T04:35:04.294Z</news:publication_date>
       <news:title>Boeings, more cotton imports, nothing could stop US tariff</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/new-fdi-scheme-offers-12-500-for-every-1m-investment-brought-into-bang</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:34:03.235Z</news:publication_date>
-      <news:title>বাংলাদেশে প্রতি ১০ লাখ ডলার বিনিয়োগ আনলে ১২ হাজার ৫০০ ডলার প্রণোদনা দেবে নতুন এফডিআই স্কিম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/new-fdi-scheme-offers-12-500-for-every-1m-investment-brought-into-bang</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:34:03.235Z</news:publication_date>
-      <news:title>New FDI scheme offers $12,500 for every $1m investment brought into Bangladesh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-widening-governance-gap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:33:01.712Z</news:publication_date>
-      <news:title>সুশাসনের বাড়তে থাকা ব্যবধান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-widening-governance-gap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:33:01.712Z</news:publication_date>
-      <news:title>The widening governance gap</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/global-brands-shift-hundreds-of-millions-in-orders-from-bangladesh-to</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:32:04.185Z</news:publication_date>
-      <news:title>অস্থিরতার মধ্যে বাংলাদেশ থেকে কয়েক শ কোটি টাকার অর্ডার ভারতে সরাচ্ছে বৈশ্বিক ব্র্যান্ড</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/global-brands-shift-hundreds-of-millions-in-orders-from-bangladesh-to</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:32:04.185Z</news:publication_date>
-      <news:title>Global brands shift hundreds of millions in orders from Bangladesh to India amid unrest</news:title>
     </news:news>
   </url>
 </urlset>
