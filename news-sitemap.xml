@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-issues-advisory-saying-china-is-riskier-for-business</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:03:05.171Z</news:publication_date>
+      <news:title>মার্কিন যুক্তরাষ্ট্র পরামর্শ জারি করেছে যে চীন ব্যবসার জন্য ঝুঁকিপূর্ণ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-issues-advisory-saying-china-is-riskier-for-business</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:03:05.171Z</news:publication_date>
+      <news:title>US issues advisory saying China is riskier for business</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/tanjim-alamgir-is-the-md-of-ucb-investments-for-the-third-consecutive</loc>
     <news:news>
       <news:publication>
@@ -2550,28 +2572,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T08:32:19.254Z</news:publication_date>
       <news:title>Imported inflation beyond govt control: finance minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tcb-signs-five-year-mou-with-pakistan-s-tcp-to-stabilise-essential-com</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T08:03:03.718Z</news:publication_date>
-      <news:title>নিত্যপণ্যের বাজার স্থিতিশীল রাখতে পাকিস্তানের টিসিপির সঙ্গে পাঁচ বছরের সমঝোতা স্মারক সই টিসিবির</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tcb-signs-five-year-mou-with-pakistan-s-tcp-to-stabilise-essential-com</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T08:03:03.718Z</news:publication_date>
-      <news:title>TCB signs five-year MoU with Pakistan&#39;s TCP to stabilise essential commodity market</news:title>
     </news:news>
   </url>
 </urlset>

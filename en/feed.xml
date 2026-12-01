@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:03:05 GMT</lastBuildDate>
+    <item>
+      <title>US issues advisory saying China is riskier for business</title>
+      <link>https://www.voiceofstartup.bd/en/read/us-issues-advisory-saying-china-is-riskier-for-business</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/us-issues-advisory-saying-china-is-riskier-for-business</guid>
+      <pubDate>Tue, 01 Dec 2026 08:03:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>The advisory cited six decrees issued by China since April that seek to govern how companies with operations in China do business, both inside and outside the country</description>
+    </item>
     <item>
       <title>Tanjim Alamgir is the MD of UCB Investments for the third consecutive term</title>
       <link>https://www.voiceofstartup.bd/en/read/tanjim-alamgir-is-the-md-of-ucb-investments-for-the-third-consecutive</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 16:03:09 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The 15-year concession agreement clears a key hurdle to launching the long-delayed facility, with four flights scheduled to operate from the terminal on 16 December.</description>
-    </item>
-    <item>
-      <title>Stocks eke out gains despite selling pressure on DSE</title>
-      <link>https://www.voiceofstartup.bd/en/read/stocks-eke-out-gains-despite-selling-pressure-on-dse</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/stocks-eke-out-gains-despite-selling-pressure-on-dse</guid>
-      <pubDate>Mon, 30 Nov 2026 16:02:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Turnover rises 3%, while market capitalisation falls.</description>
     </item>
   </channel>
 </rss>
