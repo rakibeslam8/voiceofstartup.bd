@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/withdrawal-of-ban-on-import-of-10-30-count-yarn-on-bond-facility</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:01:05.967Z</news:publication_date>
+      <news:title>বন্ড–সুবিধায় ১০-৩০ কাউন্টের সুতা আমদানির নিষেধাজ্ঞা প্রত্যাহার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/withdrawal-of-ban-on-import-of-10-30-count-yarn-on-bond-facility</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:01:05.967Z</news:publication_date>
+      <news:title>Withdrawal of ban on import of 10-30 count yarn on bond-facility</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/pm-discusses-dhl-proposal-for-airside-cargo-station-at-dhaka-airport</loc>
     <news:news>
       <news:publication>
@@ -2462,72 +2484,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T11:32:08.354Z</news:publication_date>
       <news:title>From four panjabis to livelihood for 350 women: The inspiring entrepreneurial journey of Jamalpur’s Hena</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx1qeld4r8l</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:04:04.318Z</news:publication_date>
-      <news:title>অতীতে শেয়ারবাজার জুয়ার আসরে পরিণত হয়েছিল: অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx1qeld4r8l</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:04:04.318Z</news:publication_date>
-      <news:title>Stock market became a gambling den in the past: Finance Minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/perplexity-lets-ai-agents-search-the-web-as-it-was-in-the-past</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:03:03.329Z</news:publication_date>
-      <news:title>এআই এজেন্টকে অতীতের ওয়েব দেখানোর সুবিধা দিল পারপ্লেক্সিটি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/perplexity-lets-ai-agents-search-the-web-as-it-was-in-the-past</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:03:03.329Z</news:publication_date>
-      <news:title>Perplexity lets AI agents search the web as it was in the past</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx1qc264gz4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:02:06.221Z</news:publication_date>
-      <news:title>টেকসই অবকাঠামো নির্মাণের অংশীদার হতে চাই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx1qc264gz4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:02:06.221Z</news:publication_date>
-      <news:title>&#39;We want to be a partner in building sustainable infrastructure&#39;</news:title>
     </news:news>
   </url>
 </urlset>
