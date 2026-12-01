@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cenbank-sets-banking-hours-from-10am-to-6pm-transactions-until-4pm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:32:04.923Z</news:publication_date>
+      <news:title>Cenbank সকাল 10 টা থেকে 6 টা পর্যন্ত ব্যাঙ্কিং সময় সেট করে, লেনদেন 4 টা পর্যন্ত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cenbank-sets-banking-hours-from-10am-to-6pm-transactions-until-4pm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:32:04.923Z</news:publication_date>
+      <news:title>Cenbank sets banking hours from 10am to 6pm, transactions until 4pm</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/investors-rush-for-tk3-000cr-sukuk-bids-exceed-target-by-more-than-10</loc>
     <news:news>
       <news:publication>
@@ -2462,28 +2484,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T15:32:06.542Z</news:publication_date>
       <news:title>Around 1.70 lakh mobile banking accounts frozen in Gopalganj: Bangladesh Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/odommo-youth-summit-brings-together-600-young-changemakers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:32:04.348Z</news:publication_date>
-      <news:title>ওডোমো ইয়ুথ সামিটে ৬০০ তরুণ পরিবর্তনকামীর সমাগম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/odommo-youth-summit-brings-together-600-young-changemakers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:32:04.348Z</news:publication_date>
-      <news:title>Odommo Youth Summit brings together 600 young changemakers</news:title>
     </news:news>
   </url>
 </urlset>

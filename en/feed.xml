@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:05:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:32:04 GMT</lastBuildDate>
+    <item>
+      <title>Cenbank sets banking hours from 10am to 6pm, transactions until 4pm</title>
+      <link>https://www.voiceofstartup.bd/en/read/cenbank-sets-banking-hours-from-10am-to-6pm-transactions-until-4pm</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cenbank-sets-banking-hours-from-10am-to-6pm-transactions-until-4pm</guid>
+      <pubDate>Tue, 01 Dec 2026 14:32:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The revised schedule, effective from 1 December until further notice, keeps Friday and Saturday as weekly holidays.</description>
+    </item>
     <item>
       <title>Investors rush for Tk3,000cr Sukuk, bids exceed target by more than 10 times</title>
       <link>https://www.voiceofstartup.bd/en/read/investors-rush-for-tk3-000cr-sukuk-bids-exceed-target-by-more-than-10</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 05:32:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>EU trade ministers discussed the US proposal with US Trade Representative Jamieson Greer when he joined their meeting in Brussels via video link</description>
-    </item>
-    <item>
-      <title>Women Outsave Men in Monthly Deposit Schemes</title>
-      <link>https://www.voiceofstartup.bd/en/read/women-are-ahead-of-men-in-monthly-savings</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/women-are-ahead-of-men-in-monthly-savings</guid>
-      <pubDate>Tue, 01 Dec 2026 05:31:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>One in five female bank account holders has a DPS account, against one in 13 men, according to Bangladesh Bank&#39;s National Financial Inclusion Survey 2025.</description>
     </item>
   </channel>
 </rss>
