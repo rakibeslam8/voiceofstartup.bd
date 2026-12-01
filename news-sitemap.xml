@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/investors-rush-for-tk3-000cr-sukuk-bids-exceed-target-by-more-than-10</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:05:03.961Z</news:publication_date>
+      <news:title>3,000 কোটি টাকার সুকুকের জন্য বিনিয়োগকারীরা ভিড় করেছেন, দর লক্ষ্যমাত্রা ছাড়িয়ে 10 গুণেরও বেশি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/investors-rush-for-tk3-000cr-sukuk-bids-exceed-target-by-more-than-10</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:05:03.961Z</news:publication_date>
+      <news:title>Investors rush for Tk3,000cr Sukuk, bids exceed target by more than 10 times</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/medipac-abbott-join-hands-to-advance-hepatitis-diagnosis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:04:07.340Z</news:publication_date>
+      <news:title>মেডিপ্যাক, অ্যাবট হেপাটাইটিস নির্ণয়ের অগ্রগতির জন্য হাত মিলিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/medipac-abbott-join-hands-to-advance-hepatitis-diagnosis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:04:07.340Z</news:publication_date>
+      <news:title>Medipac, Abbott join hands to advance hepatitis diagnosis</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bb-injects-400m-into-banks-in-a-week-through-currency-swaps</loc>
     <news:news>
       <news:publication>
