@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:02:07 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia puts new compliance chief under CEO Huang, raising governance concerns</title>
+      <link>https://www.voiceofstartup.bd/en/read/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-co</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-co</guid>
+      <pubDate>Tue, 01 Dec 2026 06:02:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Nvidia said all three new roles — a chief compliance officer, a chief security officer and a vice president of global intelligence/national security — will report to CEO Huang</description>
+    </item>
     <item>
       <title>EU urges US against move to restrict chip sales</title>
       <link>https://www.voiceofstartup.bd/en/read/eu-urges-us-against-move-to-restrict-chip-sales</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 15:02:08 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The agreement was signed recently at Foodpanda&#39;s head office in Dhaka. Selected beverages will carry a 15 percent discount.</description>
-    </item>
-    <item>
-      <title>Cyber security agency warns of rising cyberattack risk to government bodies, banks and citizens</title>
-      <link>https://www.voiceofstartup.bd/en/read/cyber-security-agency-warns-of-rising-cyberattack-risk-to-government-b</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cyber-security-agency-warns-of-rising-cyberattack-risk-to-government-b</guid>
-      <pubDate>Mon, 30 Nov 2026 14:34:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The National Cyber Security Agency (NCSA) has issued a situational alert warning that the risk of cyberattacks is rising against government and private institutions, banks and financial institutions, critical information infrastructure (CII) and ordinary citizens</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-co</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:02:07.970Z</news:publication_date>
+      <news:title>এনভিডিয়া নতুন কমপ্লায়েন্স প্রধানকে সিইও হুয়াং-এর অধীনে রেখেছে, শাসন সংক্রান্ত উদ্বেগ বাড়িয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-co</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:02:07.970Z</news:publication_date>
+      <news:title>Nvidia puts new compliance chief under CEO Huang, raising governance concerns</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/eu-urges-us-against-move-to-restrict-chip-sales</loc>
     <news:news>
       <news:publication>
@@ -2572,28 +2594,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T06:32:03.618Z</news:publication_date>
       <news:title>Soaring Building Material Prices Stall Construction</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx1fm8tndh5</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:02:05.544Z</news:publication_date>
-      <news:title>বাংলাদেশ ডাক বিভাগে বিভিন্ন গ্রেডে বড় নিয়োগ, পদ ২৯৫</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx1fm8tndh5</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:02:05.544Z</news:publication_date>
-      <news:title>Bangladesh Post Office Announces 295 Vacancies Across Several Grades</news:title>
     </news:news>
   </url>
 </urlset>
