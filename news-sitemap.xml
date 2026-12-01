@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/pm-discusses-dhl-proposal-for-airside-cargo-station-at-dhaka-airport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:32:06.201Z</news:publication_date>
+      <news:title>প্রধানমন্ত্রী ঢাকা বিমানবন্দরে এয়ারসাইড কার্গো স্টেশনের জন্য ডিএইচএল প্রস্তাব নিয়ে আলোচনা করেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pm-discusses-dhl-proposal-for-airside-cargo-station-at-dhaka-airport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:32:06.201Z</news:publication_date>
+      <news:title>PM discusses DHL proposal for airside cargo station at Dhaka airport</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banking-hour-10am-to-6pm-from-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:31:04.620Z</news:publication_date>
+      <news:title>আজ থেকে ব্যাংকিং আওয়ার সকাল ১০টা থেকে সন্ধ্যা ৬টা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banking-hour-10am-to-6pm-from-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:31:04.620Z</news:publication_date>
+      <news:title>Banking hour 10am to 6pm from today</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bank-s-new-schedule-transaction-from-10-am-to-4-pm</loc>
     <news:news>
       <news:publication>
