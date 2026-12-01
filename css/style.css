@@ -2283,37 +2283,38 @@ html[data-theme="dark"] .au-push { background: rgba(255, 117, 34, .14); }
 @media (max-width: 480px) { .pusht { border-radius: 22px; padding: 14px 14px 12px; } .pusht-in { grid-template-columns: 48px minmax(0, 1fr) 32px; gap: 10px; } .pusht-bell { width: 48px; height: 48px; border-radius: 15px; } .pusht-chips { margin-left: 0; } .pusht-tx b { font-size: 1.08rem; } .pusht-n { padding: 0 16px; } }
 @media (prefers-reduced-motion: reduce) { .pusht { transition: opacity .2s; transform: translate(-50%, 0); } .pusht-bell svg, .pusht-bell i { animation: none; } }
 
-/* ---- News page period picker: chips + month panel (replaces the browser's own select list) ---- */
-.period { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; position: relative; }
-.period-l { font-size: .88rem; color: var(--muted); font-weight: 600; margin-inline-end: 2px; }
-.pchip { display: inline-flex; align-items: center; gap: 6px; border: 2px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 7px 14px; font: 700 .88rem var(--font-body); cursor: pointer; transition: border-color .15s, background .15s, color .15s; }
-.pchip small { color: var(--muted); font: 700 .78rem var(--font-body); }
+/* ---- News page period picker: one control + a styled popup (replaces the browser's own select list) ---- */
+.period { display: flex; align-items: center; gap: 8px; position: relative; }
+.period-l { font-size: .88rem; color: var(--muted); font-weight: 600; }
+.pchip { display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; border: 2px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 8px 14px 8px 16px; font: 700 .9rem var(--font-body); cursor: pointer; min-width: 150px; transition: border-color .15s, background .15s, color .15s; }
 .pchip:hover { border-color: var(--orange); }
-.pchip:focus-visible, .mp-m:focus-visible, .mp-x:focus-visible { outline: 3px solid rgba(255, 117, 34, .45); outline-offset: 2px; }
+.pchip:focus-visible, .mp-m:focus-visible, .mp-q:focus-visible, .mp-x:focus-visible { outline: 3px solid rgba(255, 117, 34, .45); outline-offset: 2px; }
 .pchip.on { background: var(--orange); border-color: var(--orange); color: #fff; }
-.pchip.on small { color: #ffe6d6; }
-.pmonth svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
+.pmonth svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
 .pmonth[aria-expanded="true"] svg { transform: rotate(180deg); }
-.month-panel { position: absolute; top: calc(100% + 10px); inset-inline-start: 0; z-index: 60; width: min(440px, calc(100vw - 32px)); max-height: min(62vh, 440px); overflow: auto; overscroll-behavior: contain; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 22px 54px rgba(0, 0, 0, .2); padding: 14px 16px 18px; }
+.month-panel { position: absolute; top: calc(100% + 10px); inset-inline-start: 0; z-index: 60; width: min(420px, calc(100vw - 32px)); max-height: min(64vh, 460px); overflow: auto; overscroll-behavior: contain; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 22px 54px rgba(0, 0, 0, .2); padding: 14px 16px 18px; }
 .month-panel[hidden], .month-backdrop[hidden] { display: none; }
-.mp-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 6px; }
+.mp-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 10px; }
 .mp-head b { font: 800 1rem var(--font-head); }
 .mp-x { border: 0; background: var(--orange-soft); color: var(--orange-dark); width: 32px; height: 32px; border-radius: 50%; font-size: .95rem; cursor: pointer; }
-.mp-year { margin: 14px 0 8px; font: 800 .82rem var(--font-body); letter-spacing: .08em; color: var(--muted); display: flex; align-items: center; gap: 10px; }
+.mp-quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.mp-q { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 52px; border: 2px solid var(--line); background: var(--card); color: var(--text); border-radius: 14px; padding: 8px 6px; font: 800 .95rem var(--font-body); cursor: pointer; transition: border-color .15s, background .15s; }
+.mp-q small { color: var(--muted); font: 700 .78rem var(--font-body); }
+.mp-q:hover { border-color: var(--orange); }
+.mp-q.on { background: var(--orange); border-color: var(--orange); color: #fff; }
+.mp-q.on small { color: #ffe6d6; }
+.mp-sub { margin: 18px 0 2px; font: 800 .82rem var(--font-body); letter-spacing: .06em; color: var(--muted); }
+.mp-year { margin: 12px 0 8px; font: 800 .8rem var(--font-body); letter-spacing: .08em; color: var(--muted); display: flex; align-items: center; gap: 10px; }
 .mp-year::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .mp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.mp-m { display: flex; flex-direction: column; align-items: center; gap: 1px; border: 2px solid var(--line); background: var(--card); color: var(--text); border-radius: 14px; padding: 9px 6px; font: 700 .92rem var(--font-body); cursor: pointer; transition: border-color .15s, background .15s; }
-.mp-m small { color: var(--muted); font: 700 .74rem var(--font-body); }
+.mp-m { border: 2px solid var(--line); background: var(--card); color: var(--text); border-radius: 14px; padding: 10px 6px; font: 700 .92rem var(--font-body); cursor: pointer; transition: border-color .15s, background .15s; }
 .mp-m:hover { border-color: var(--orange); }
 .mp-m.on { background: var(--orange); border-color: var(--orange); color: #fff; }
-.mp-m.on small { color: #ffe6d6; }
 .month-backdrop { display: none; }
 @media (max-width: 760px) {
-  .list-tools { flex-wrap: wrap; }
-  .period { flex: 1 1 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 2px 0 4px; margin-inline: -2px; }
-  .period::-webkit-scrollbar { display: none; }
+  .period { flex: 1; min-width: 0; position: static; }
   .period-l { display: none; }
-  .pchip { flex: none; padding: 7px 13px; font-size: .84rem; }
+  .pchip { flex: 1; min-width: 0; padding: 7px 12px 7px 14px; font-size: .84rem; }
   .month-panel { position: fixed; inset-inline: 0; bottom: 0; top: auto; width: auto; max-height: 72vh; border-radius: 24px 24px 0 0; border-width: 1px 0 0; padding: 16px 16px calc(22px + env(safe-area-inset-bottom, 0px)); z-index: 160; animation: mpUp .22s ease-out; }
   .month-backdrop { display: block; position: fixed; inset: 0; background: rgba(0, 0, 0, .5); z-index: 150; }
   .month-backdrop[hidden] { display: none; }

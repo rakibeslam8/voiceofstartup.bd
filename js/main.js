@@ -638,17 +638,19 @@
       tools.innerHTML = `<div class="seg" role="group" aria-label="${T("সাজান", "Sort")}">
           <button type="button" data-sort="new" class="${ST.sort === "new" ? "on" : ""}" aria-pressed="${ST.sort === "new"}">${T("সর্বশেষ", "Latest")}</button>
           <button type="button" data-sort="top" class="${ST.sort === "top" ? "on" : ""}" aria-pressed="${ST.sort === "top"}">${T("সর্বাধিক পঠিত", "Most read")}</button></div>
-        <div class="period" role="group" aria-label="${T("আজ, গতকাল বা মাস অনুযায়ী দেখুন", "Browse by today, yesterday or month")}">
+        <div class="period">
           <span class="period-l">${T("সময়", "Period")}</span>
-          <button type="button" class="pchip${ST.month === "" ? " on" : ""}" data-period="" aria-pressed="${ST.month === ""}">${T("সব সময়", "All time")}</button>
-          <button type="button" class="pchip${ST.month === "today" ? " on" : ""}" data-period="today" aria-pressed="${ST.month === "today"}">${T("আজ", "Today")} <small>${num(dayCount.today)}</small></button>
-          <button type="button" class="pchip${ST.month === "yesterday" ? " on" : ""}" data-period="yesterday" aria-pressed="${ST.month === "yesterday"}">${T("গতকাল", "Yesterday")} <small>${num(dayCount.yesterday)}</small></button>
-          <button type="button" class="pchip pmonth${ST.month && !isDay(ST.month) ? " on" : ""}" id="month-btn" data-mp-toggle aria-haspopup="dialog" aria-expanded="${ST.panel ? "true" : "false"}" aria-controls="month-panel"><span>${ST.month && !isDay(ST.month) ? esc(mLabel(ST.month)) : T("মাস বেছে নিন", "Pick a month")}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <button type="button" class="pchip pmonth${ST.month ? " on" : ""}" id="month-btn" data-mp-toggle aria-haspopup="dialog" aria-expanded="${ST.panel ? "true" : "false"}" aria-controls="month-panel" aria-label="${T("আজ, গতকাল বা মাস অনুযায়ী দেখুন", "Browse by today, yesterday or month")}"><span>${ST.month ? esc(mLabel(ST.month)) : T("সব সময়", "All time")}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
           <div class="month-backdrop" data-mp-close${ST.panel ? "" : " hidden"}></div>
-          <div class="month-panel" id="month-panel" role="dialog" aria-label="${T("মাস বেছে নিন", "Pick a month")}"${ST.panel ? "" : " hidden"}>
-            <div class="mp-head"><b>${T("মাস অনুযায়ী খবর", "Stories by month")}</b><button type="button" class="mp-x" data-mp-close aria-label="${T("বন্ধ করুন", "Close")}">✕</button></div>
+          <div class="month-panel" id="month-panel" role="dialog" aria-label="${T("সময় বেছে নিন", "Choose a period")}"${ST.panel ? "" : " hidden"}>
+            <div class="mp-head"><b>${T("সময় বেছে নিন", "Choose a period")}</b><button type="button" class="mp-x" data-mp-close aria-label="${T("বন্ধ করুন", "Close")}">✕</button></div>
+            <div class="mp-quick">
+              <button type="button" class="mp-q${ST.month === "" ? " on" : ""}" data-period="" aria-pressed="${ST.month === ""}"><span>${T("সব সময়", "All time")}</span></button>
+              <button type="button" class="mp-q${ST.month === "today" ? " on" : ""}" data-period="today" aria-pressed="${ST.month === "today"}"><span>${T("আজ", "Today")}</span><small>${num(dayCount.today)}</small></button>
+              <button type="button" class="mp-q${ST.month === "yesterday" ? " on" : ""}" data-period="yesterday" aria-pressed="${ST.month === "yesterday"}"><span>${T("গতকাল", "Yesterday")}</span><small>${num(dayCount.yesterday)}</small></button>
+            </div>
             ${(() => { const keys = Object.keys(months).sort().reverse(), yrs = []; keys.forEach((k) => { const y = k.slice(0, 4); (yrs.find((g) => g.y === y) || (yrs.push({ y, ks: [] }), yrs[yrs.length - 1])).ks.push(k); });
-              return yrs.map((g) => `<div class="mp-year">${bnDigits(g.y)}</div><div class="mp-grid">${g.ks.map((k) => `<button type="button" class="mp-m${k === ST.month ? " on" : ""}" data-mp="${k}" aria-pressed="${k === ST.month}"><span>${esc(mName(k))}</span><small>${num(months[k])}</small></button>`).join("")}</div>`).join(""); })()}
+              return `<div class="mp-sub">${T("মাস অনুযায়ী", "By month")}</div>` + yrs.map((g) => `<div class="mp-year">${bnDigits(g.y)}</div><div class="mp-grid">${g.ks.map((k) => `<button type="button" class="mp-m${k === ST.month ? " on" : ""}" data-mp="${k}" aria-pressed="${k === ST.month}">${esc(mName(k))}</button>`).join("")}</div>`).join(""); })()}
           </div></div>
         ${filtered ? `<p class="search-note" role="status"><span class="sn-t">${ST.q ? (lang === "bn" ? `“<b>${esc(ST.q)}</b>” এর ফলাফল` : `Results for “<b>${esc(ST.q)}</b>”`) : isDay(ST.month) ? T("খবর", "Showing") : T("মাস অনুযায়ী খবর", "Stories from")}${ST.month ? ` · ${esc(mLabel(ST.month))}` : ""}</span> <button type="button" class="clear-f" data-clear>${T("মুছুন", "Clear")} ✕</button></p>` : ""}`;
     }
@@ -735,7 +737,7 @@
     if (pn) pn.hidden = !ST.panel;
     if (bd) bd.hidden = !ST.panel;
     if (bt) { bt.setAttribute("aria-expanded", ST.panel ? "true" : "false"); if (!ST.panel && refocus) bt.focus({ preventScroll: true }); }
-    if (ST.panel && pn) { const cur = pn.querySelector(".mp-m.on") || pn.querySelector(".mp-m"); if (cur) { try { cur.scrollIntoView({ block: "nearest" }); cur.focus({ preventScroll: true }); } catch (e) {} } }
+    if (ST.panel && pn) { const cur = pn.querySelector(".mp-q.on, .mp-m.on") || pn.querySelector(".mp-q"); if (cur) { try { cur.scrollIntoView({ block: "nearest" }); cur.focus({ preventScroll: true }); } catch (e) {} } }
   }
   function mountListTools(list, num) {
     // hero: search box, popular searches, live stats (added once, texts refreshed on every render)

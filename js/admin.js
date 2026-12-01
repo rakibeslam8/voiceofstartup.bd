@@ -995,6 +995,7 @@
 
     function fillStatic() {
       if (ed.source && !SOURCES.includes(ed.source)) $f("f-src").insertAdjacentHTML("beforeend", `<option>${esc(ed.source)}</option>`);
+      if (window.VOSB_ENH_SELECT) window.VOSB_ENH_SELECT($f("f-cat"));
       $f("f-cat").value = ed.category; $f("f-date").value = ed.publish_at; $f("f-src").value = ed.source || "VOSB";
       $f("f-srcu").value = ed.source_url; $f("f-au").value = ed.author; $f("f-feat").checked = ed.featured; $f("f-slug").value = ed.slug;
     }
