@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-exports-grow-2-95-in-november</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:33:03.271Z</news:publication_date>
+      <news:title>নভেম্বরে বাংলাদেশের রপ্তানি বেড়েছে ২.৯৫%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-exports-grow-2-95-in-november</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:33:03.271Z</news:publication_date>
+      <news:title>Bangladesh’s exports grow 2.95% in November</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/remittances-hit-three-month-high-in-november</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:32:06.431Z</news:publication_date>
+      <news:title>নভেম্বরে রেমিট্যান্স তিন মাসের সর্বোচ্চ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/remittances-hit-three-month-high-in-november</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:32:06.431Z</news:publication_date>
+      <news:title>Remittances hit three-month high in November</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nvidia-unveils-supercomputer-for-space-as-huang-faces-congress</loc>
     <news:news>
       <news:publication>
