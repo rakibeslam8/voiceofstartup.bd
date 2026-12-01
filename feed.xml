@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:02:04 GMT</lastBuildDate>
+    <item>
+      <title>ডিসেম্বরের মধ্যে আয়কর রিটার্ন না দিলে জরিমানা হবে</title>
+      <link>https://www.voiceofstartup.bd/read/failure-to-file-income-tax-return-by-december-will-attract-penalty</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/failure-to-file-income-tax-return-by-december-will-attract-penalty</guid>
+      <pubDate>Tue, 01 Dec 2026 03:02:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>জরিমানা থেকে বাঁচতে চাইলে চলতি ডিসেম্বর মাসের মধ্যে আয়কর রিটার্ন দিতে হবে। কারণ, জানুয়ারি মাস থেকে আয়কর রিটার্ন দিলে জরিমানা দিতে হবে।</description>
+    </item>
     <item>
       <title>ঋণে স্থবিরতা: সোনালী ব্যাংকে অলস পড়ে আছে ৮৫ হাজার কোটি টাকার ঋণ সক্ষমতা</title>
       <link>https://www.voiceofstartup.bd/read/sonali-bank-sits-on-tk85-000cr-in-unused-funds-as-loan-growth-stalls</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 14:02:05 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>সরকারকে নিশানা করার জন্য পরিচিত একটি হ্যাকার গোষ্ঠী পররাষ্ট্র মন্ত্রণালয় এবং মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তরের নকল ওয়েব ঠিকানা তৈরি করেছে বলে সতর্ক করেছে সরকারের সাইবার জরুরি সহায়তা দল।</description>
-    </item>
-    <item>
-      <title>নেসলে ও সিঙ্গার মিলে আনছে সমন্বিত রান্নার সমাধান</title>
-      <link>https://www.voiceofstartup.bd/read/nestl-singer-partner-to-offer-integrated-cooking-solutions</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nestl-singer-partner-to-offer-integrated-cooking-solutions</guid>
-      <pubDate>Mon, 30 Nov 2026 14:01:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>প্রতিদিনের রান্না সহজ ও আনন্দদায়ক করতে সিঙ্গার বাংলাদেশ লিমিটেডের সঙ্গে সমঝোতা স্মারক (এমওইউ) সই করেছে নেসলে বাংলাদেশ পিএলসি।</description>
     </item>
   </channel>
 </rss>
