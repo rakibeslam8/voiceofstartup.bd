@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-unveils-supercomputer-for-space-as-huang-faces-congress</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:03:04.833Z</news:publication_date>
+      <news:title>হুয়াং কংগ্রেসের মুখোমুখি হওয়ায় এনভিডিয়া মহাকাশের জন্য সুপার কম্পিউটার উন্মোচন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-unveils-supercomputer-for-space-as-huang-faces-congress</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:03:04.833Z</news:publication_date>
+      <news:title>Nvidia unveils supercomputer for space, as Huang faces Congress</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/remittances-edge-up-1-8-to-2-94b-in-november</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:02:03.511Z</news:publication_date>
+      <news:title>নভেম্বর মাসে রেমিট্যান্স 1.8% বেড়ে $2.94b হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/remittances-edge-up-1-8-to-2-94b-in-november</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:02:03.511Z</news:publication_date>
+      <news:title>Remittances edge up 1.8% to $2.94b in November</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-assisted-hackers-target-canada-s-federal-government-networks</loc>
     <news:news>
       <news:publication>
@@ -2374,72 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T12:05:03.995Z</news:publication_date>
       <news:title>RangsX unveils electric two-wheeler brand RX</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/changan-launches-locally-made-cs75-pro-unveils-electric-nevo-q05</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:04:03.206Z</news:publication_date>
-      <news:title>দেশে তৈরি সিএস৭৫ প্রো বাজারে আনল চ্যাংগান, উন্মোচন করল বৈদ্যুতিক নেভো কিউ০৫</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/changan-launches-locally-made-cs75-pro-unveils-electric-nevo-q05</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:04:03.206Z</news:publication_date>
-      <news:title>Changan launches locally made CS75 Pro, unveils electric Nevo Q05</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/aci-motors-launches-two-models-to-tap-premium-bike-market</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:03:02.403Z</news:publication_date>
-      <news:title>প্রিমিয়াম বাইকের বাজারে এসিআই মোটরসের দুই নতুন মডেল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/aci-motors-launches-two-models-to-tap-premium-bike-market</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:03:02.403Z</news:publication_date>
-      <news:title>ACI Motors launches two models to tap premium bike market</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx1sh8k43db</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:02:06.942Z</news:publication_date>
-      <news:title>‘ব্যাংকিং ডায়নামিকস’ বইয়ের মোড়ক উন্মোচন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx1sh8k43db</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:02:06.942Z</news:publication_date>
-      <news:title>Shah Md Ahsan Habib&#39;s &#39;Banking Dynamics&#39; unveiled in Dhaka</news:title>
     </news:news>
   </url>
 </urlset>

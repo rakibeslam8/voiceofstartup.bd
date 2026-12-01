@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:33:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:03:04 GMT</lastBuildDate>
+    <item>
+      <title>হুয়াং কংগ্রেসের মুখোমুখি হওয়ায় এনভিডিয়া মহাকাশের জন্য সুপার কম্পিউটার উন্মোচন করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/nvidia-unveils-supercomputer-for-space-as-huang-faces-congress</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nvidia-unveils-supercomputer-for-space-as-huang-faces-congress</guid>
+      <pubDate>Tue, 01 Dec 2026 12:03:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>এনভিডিয়া একটি স্পেস কম্পিউটিং প্ল্যাটফর্ম চালু করেছে, স্পেসএক্স দিয়ে তৈরি, শক্তিশালী এআই কম্পিউটারগুলিকে কক্ষপথে রাখার জন্য ডিজাইন করা হয়েছে।</description>
+    </item>
+    <item>
+      <title>নভেম্বর মাসে রেমিট্যান্স 1.8% বেড়ে $2.94b হয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/remittances-edge-up-1-8-to-2-94b-in-november</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/remittances-edge-up-1-8-to-2-94b-in-november</guid>
+      <pubDate>Tue, 01 Dec 2026 12:02:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>গত বছরের একই মাসে প্রাপ্ত 2.89 বিলিয়ন ডলারের চেয়ে নভেম্বরের প্রবাহ কিছুটা বেশি।</description>
+    </item>
     <item>
       <title>এআই ব্যবহার করে কানাডা সরকারের নেটওয়ার্কে হ্যাকারদের হামলা</title>
       <link>https://www.voiceofstartup.bd/read/ai-assisted-hackers-target-canada-s-federal-government-networks</link>
@@ -230,22 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 17:33:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বিশ্বব্যাংকের তথ্য অনুযায়ী, ২০২৬ সালের সেপ্টেম্বর-ডিসেম্বর লিন মৌসুমে বাংলাদেশে প্রায় ১ কোটি ৮১ লাখ মানুষ তীব্র খাদ্য নিরাপত্তাহীনতায় পড়বে বলে আশঙ্কা করা হচ্ছে; দক্ষিণ এশিয়ায় এটিই সবচেয়ে বড় চাপ।</description>
-    </item>
-    <item>
-      <title>জ্বালানি বাজেটের ৪০ শতাংশ নবায়নযোগ্য শক্তিতে চান পরিচ্ছন্ন জ্বালানির প্রবক্তারা</title>
-      <link>https://www.voiceofstartup.bd/read/clean-energy-advocates-seek-40-budget-for-renewables</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/clean-energy-advocates-seek-40-budget-for-renewables</guid>
-      <pubDate>Mon, 30 Nov 2026 17:32:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>জ্বালানি খাতের বাজেটের অন্তত ৪০ শতাংশ নবায়নযোগ্য জ্বালানিতে বরাদ্দ, প্রস্তাবিত জীবাশ্ম জ্বালানি প্রকল্প বাতিল এবং আগে নির্ধারিত পরিচ্ছন্ন জ্বালানির লক্ষ্যমাত্রা পুনর্বহালের দাবি জানিয়েছেন নবায়নযোগ্য জ্বালানির প্রবক্তারা।</description>
-    </item>
-    <item>
-      <title>বরিশালে শাখা ও এটিএম বুথ চালু করল শিমান্তো ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/shimanto-bank-opens-barishal-branch-atm-booth</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/shimanto-bank-opens-barishal-branch-atm-booth</guid>
-      <pubDate>Mon, 30 Nov 2026 17:08:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>অঞ্চলটিতে ব্যাংকিং সেবা সম্প্রসারণে বরিশালের গোরাচাঁদ দাস রোডে শাখা এবং ফজলুল হক অ্যাভিনিউতে একটি এটিএম বুথ চালু করেছে শিমান্তো ব্যাংক পিএলসি।</description>
     </item>
   </channel>
 </rss>
