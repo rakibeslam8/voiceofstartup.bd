@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/apex-partners-with-fastcom-ai-to-automate-customer-service</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:03:03.720Z</news:publication_date>
+      <news:title>গ্রাহক পরিষেবা স্বয়ংক্রিয় করতে ফাস্টকম এআই-এর সাথে অ্যাপেক্স অংশীদার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/apex-partners-with-fastcom-ai-to-automate-customer-service</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:03:03.720Z</news:publication_date>
+      <news:title>Apex partners with Fastcom AI to automate customer service</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-highest-transaction-in-the-stock-market-in-four-months-the-share-o</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:02:07.610Z</news:publication_date>
+      <news:title>শেয়ারবাজারে চার মাসের মধ্যে সর্বোচ্চ লেনদেন, ব্যাংকের শেয়ারের দাপট</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-highest-transaction-in-the-stock-market-in-four-months-the-share-o</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:02:07.610Z</news:publication_date>
+      <news:title>The highest transaction in the stock market in four months, the share of the bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-s-exports-grow-2-95-in-november</loc>
     <news:news>
       <news:publication>
@@ -2396,50 +2440,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T13:04:03.414Z</news:publication_date>
       <news:title>Bangladesh Bank appoints five mediators to speed up recovery of defaulted loans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bapex-holds-37th-agm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:03:02.573Z</news:publication_date>
-      <news:title>বাপেক্সের ৩৭তম বার্ষিক সাধারণ সভা অনুষ্ঠিত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bapex-holds-37th-agm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:03:02.573Z</news:publication_date>
-      <news:title>Bapex holds 37th AGM</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx1umbknite</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:02:03.341Z</news:publication_date>
-      <news:title>আগামী বছর ব্যাংকে ছুটি ৩০ দিন, বেশি ছুটি কোন মাসে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx1umbknite</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:02:03.341Z</news:publication_date>
-      <news:title>Banks to have 30 days of holidays next year; March and May have the most</news:title>
     </news:news>
   </url>
 </urlset>
