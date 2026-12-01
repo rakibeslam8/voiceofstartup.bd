@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-assisted-hackers-target-canada-s-federal-government-networks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:33:02.522Z</news:publication_date>
+      <news:title>এআই-সহায়তা হ্যাকাররা কানাডার ফেডারেল সরকারের নেটওয়ার্ককে টার্গেট করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-assisted-hackers-target-canada-s-federal-government-networks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:33:02.522Z</news:publication_date>
+      <news:title>AI-assisted hackers target Canada&#39;s federal government networks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/apple-alleges-former-executive-took-trade-secrets-to-openai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:32:07.754Z</news:publication_date>
+      <news:title>অ্যাপলের অভিযোগ, প্রাক্তন নির্বাহী ওপেনএআই-এর কাছে ট্রেড সিক্রেট নিয়েছিলেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/apple-alleges-former-executive-took-trade-secrets-to-openai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:32:07.754Z</news:publication_date>
+      <news:title>Apple alleges former executive took trade secrets to OpenAI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/withdrawal-of-ban-on-import-of-10-30-count-yarn-on-bond-facility</loc>
     <news:news>
       <news:publication>
@@ -2396,94 +2440,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T12:02:06.942Z</news:publication_date>
       <news:title>Shah Md Ahsan Habib&#39;s &#39;Banking Dynamics&#39; unveiled in Dhaka</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-enlists-5-mediator-firms-to-speed-up-default-loan-reco</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:35:02.518Z</news:publication_date>
-      <news:title>খেলাপি ঋণ আদায় দ্রুত করতে মধ্যস্থতাকারী হিসেবে ৫ প্রতিষ্ঠানকে তালিকাভুক্ত করল বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-enlists-5-mediator-firms-to-speed-up-default-loan-reco</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:35:02.518Z</news:publication_date>
-      <news:title>Bangladesh Bank enlists 5 mediator firms to speed up default loan recovery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-denies-claude-sabotages-work</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:34:02.616Z</news:publication_date>
-      <news:title>ব্যবহারকারীর কাজে নাশকতা করে ক্লদ, অভিযোগ অস্বীকার অ্যানথ্রপিকের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-denies-claude-sabotages-work</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:34:02.616Z</news:publication_date>
-      <news:title>Anthropic denies Claude sabotages work</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-pakistan-agree-to-trade-essential-goods</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:33:02.605Z</news:publication_date>
-      <news:title>অত্যাবশ্যকীয় পণ্যের বাণিজ্যে বাংলাদেশ-পাকিস্তান সমঝোতা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-pakistan-agree-to-trade-essential-goods</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:33:02.605Z</news:publication_date>
-      <news:title>Bangladesh, Pakistan agree to trade essential goods</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/from-four-panjabis-to-livelihood-for-350-women-the-inspiring-entrepren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:32:08.354Z</news:publication_date>
-      <news:title>চারটি পাঞ্জাবি থেকে ৩৫০ নারীর কর্মসংস্থান: জামালপুরের হেনার অনুপ্রেরণার উদ্যোক্তা-যাত্রা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/from-four-panjabis-to-livelihood-for-350-women-the-inspiring-entrepren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:32:08.354Z</news:publication_date>
-      <news:title>From four panjabis to livelihood for 350 women: The inspiring entrepreneurial journey of Jamalpur’s Hena</news:title>
     </news:news>
   </url>
 </urlset>

@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:01:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:33:02 GMT</lastBuildDate>
+    <item>
+      <title>এআই-সহায়তা হ্যাকাররা কানাডার ফেডারেল সরকারের নেটওয়ার্ককে টার্গেট করে</title>
+      <link>https://www.voiceofstartup.bd/read/ai-assisted-hackers-target-canada-s-federal-government-networks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-assisted-hackers-target-canada-s-federal-government-networks</guid>
+      <pubDate>Tue, 01 Dec 2026 11:33:02 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>কানাডার ফেডারেল সরকার কৃত্রিম বুদ্ধিমত্তা (AI) ব্যবহার করে সন্দেহভাজন হ্যাকারদের দ্বারা তার ডিজিটাল নেটওয়ার্কগুলিতে অননুমোদিত কার্যকলাপ সনাক্ত করেছে।</description>
+    </item>
+    <item>
+      <title>অ্যাপলের অভিযোগ, প্রাক্তন নির্বাহী ওপেনএআই-এর কাছে ট্রেড সিক্রেট নিয়েছিলেন</title>
+      <link>https://www.voiceofstartup.bd/read/apple-alleges-former-executive-took-trade-secrets-to-openai</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/apple-alleges-former-executive-took-trade-secrets-to-openai</guid>
+      <pubDate>Tue, 01 Dec 2026 11:32:07 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>অ্যাপল 2024 সালে কোম্পানি ছাড়ার আগে অ্যাপল থেকে কয়েক হাজার গোপনীয় ফাইল নেওয়ার জন্য কৃত্রিম বুদ্ধিমত্তা কোম্পানির হার্ডওয়্যার প্রধান, ট্যাং ট্যানকে অভিযুক্ত করে, OpenAI-এর সাথে তার আইনি বিরোধে উত্তাপ তৈরি করেছে।</description>
+    </item>
     <item>
       <title>বন্ড–সুবিধায় ১০-৩০ কাউন্টের সুতা আমদানির নিষেধাজ্ঞা প্রত্যাহার</title>
       <link>https://www.voiceofstartup.bd/read/withdrawal-of-ban-on-import-of-10-30-count-yarn-on-bond-facility</link>
@@ -230,22 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 17:08:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>অঞ্চলটিতে ব্যাংকিং সেবা সম্প্রসারণে বরিশালের গোরাচাঁদ দাস রোডে শাখা এবং ফজলুল হক অ্যাভিনিউতে একটি এটিএম বুথ চালু করেছে শিমান্তো ব্যাংক পিএলসি।</description>
-    </item>
-    <item>
-      <title>বিইজি অটোসের গাড়ি কিনলে ঋণের ফি মওকুফ ও পুরস্কার দিচ্ছে ব্র্যাক ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/brac-bank-offers-fee-waiver-rewards-on-beg-autos-car-purchases</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/brac-bank-offers-fee-waiver-rewards-on-beg-autos-car-purchases</guid>
-      <pubDate>Mon, 30 Nov 2026 17:06:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বিইজি অটোস লিমিটেডের যেকোনো অনুমোদিত শোরুম থেকে গাড়ি কিনলে গ্রাহকদের অর্থায়ন সুবিধা ও বিশেষ পুরস্কার দিতে প্রতিষ্ঠানটির সঙ্গে অংশীদারত্ব চুক্তি সই করেছে ব্র্যাক ব্যাংক পিএলসি।</description>
-    </item>
-    <item>
-      <title>ঢাকায় ৩ ডিসেম্বর শুরু হচ্ছে লেদারটেক বাংলাদেশ এক্সপো</title>
-      <link>https://www.voiceofstartup.bd/read/leathertech-expo-begins-in-dhaka-on-dec-3</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/leathertech-expo-begins-in-dhaka-on-dec-3</guid>
-      <pubDate>Mon, 30 Nov 2026 17:03:04 GMT</pubDate>
-      <category>ইভেন্ট ও ওয়ার্কশপ</category>
-      <description>চামড়া ও পাদুকা প্রযুক্তির আন্তর্জাতিক প্রদর্শনী লেদারটেক বাংলাদেশ ২০২৬-এর ১২তম আসর ৩ ডিসেম্বর ঢাকায় শুরু হচ্ছে। ১০টি দেশের দেড় শতাধিক প্রদর্শক এতে অংশ নেবেন।</description>
     </item>
   </channel>
 </rss>

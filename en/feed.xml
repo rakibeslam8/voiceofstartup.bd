@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:01:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:33:02 GMT</lastBuildDate>
+    <item>
+      <title>AI-assisted hackers target Canada&#39;s federal government networks</title>
+      <link>https://www.voiceofstartup.bd/en/read/ai-assisted-hackers-target-canada-s-federal-government-networks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ai-assisted-hackers-target-canada-s-federal-government-networks</guid>
+      <pubDate>Tue, 01 Dec 2026 11:33:02 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Canada&#39;s federal government has detected unauthorised activity on its digital networks by hackers suspected of using artificial intelligence (AI).</description>
+    </item>
+    <item>
+      <title>Apple alleges former executive took trade secrets to OpenAI</title>
+      <link>https://www.voiceofstartup.bd/en/read/apple-alleges-former-executive-took-trade-secrets-to-openai</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/apple-alleges-former-executive-took-trade-secrets-to-openai</guid>
+      <pubDate>Tue, 01 Dec 2026 11:32:07 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Apple has turned up the heat in its legal dispute with OpenAI, accusing the artificial intelligence company’s hardware chief, Tang Tan, of taking tens of thousands of confidential files from Apple before leaving the company in 2024.</description>
+    </item>
     <item>
       <title>Withdrawal of ban on import of 10-30 count yarn on bond-facility</title>
       <link>https://www.voiceofstartup.bd/en/read/withdrawal-of-ban-on-import-of-10-30-count-yarn-on-bond-facility</link>
@@ -230,22 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 17:08:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Shimanto Bank PLC has opened a branch on Gorachad Das Road and an ATM booth on Fazlul Hoque Avenue in Barishal to expand its banking services in the region.</description>
-    </item>
-    <item>
-      <title>BRAC Bank offers fee waiver, rewards on BEG Autos car purchases</title>
-      <link>https://www.voiceofstartup.bd/en/read/brac-bank-offers-fee-waiver-rewards-on-beg-autos-car-purchases</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/brac-bank-offers-fee-waiver-rewards-on-beg-autos-car-purchases</guid>
-      <pubDate>Mon, 30 Nov 2026 17:06:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>BRAC Bank PLC has signed a partnership agreement with BEG Autos Ltd to offer customers financing facilities and special rewards when purchasing cars from any authorised BEG Autos showroom.</description>
-    </item>
-    <item>
-      <title>Leathertech expo begins in Dhaka on Dec 3</title>
-      <link>https://www.voiceofstartup.bd/en/read/leathertech-expo-begins-in-dhaka-on-dec-3</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/leathertech-expo-begins-in-dhaka-on-dec-3</guid>
-      <pubDate>Mon, 30 Nov 2026 17:03:04 GMT</pubDate>
-      <category>Events &amp; Workshops</category>
-      <description>The 12th edition of LEATHERTECH Bangladesh 2026, an international exhibition on leather and footwear technology, will begin on December 3 in Dhaka, bringing together more than 150 exhibitors from 10 countries.</description>
     </item>
   </channel>
 </rss>
