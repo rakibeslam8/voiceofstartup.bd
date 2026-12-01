@@ -613,6 +613,7 @@
     const DAY = { today: dKey(new Date()), yesterday: dKey(new Date(Date.now() - 864e5)) };
     const isDay = (k) => k === "today" || k === "yesterday";
     const mLabel = (k) => isDay(k) ? (k === "today" ? T("আজ", "Today") : T("গতকাল", "Yesterday")) : bnDigits(new Date(k + "-15T06:00:00Z").toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", { timeZone: "Asia/Dhaka", month: "long", year: "numeric" }));
+    const mName = (k) => bnDigits(new Date(k + "-15T06:00:00Z").toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", { timeZone: "Asia/Dhaka", month: "long" }));
     const months = {};
     inCat.forEach((p) => { const k = mKey(p.date); months[k] = (months[k] || 0) + 1; });
     const dayCount = { today: 0, yesterday: 0 };
@@ -637,12 +638,21 @@
       tools.innerHTML = `<div class="seg" role="group" aria-label="${T("সাজান", "Sort")}">
           <button type="button" data-sort="new" class="${ST.sort === "new" ? "on" : ""}" aria-pressed="${ST.sort === "new"}">${T("সর্বশেষ", "Latest")}</button>
           <button type="button" data-sort="top" class="${ST.sort === "top" ? "on" : ""}" aria-pressed="${ST.sort === "top"}">${T("সর্বাধিক পঠিত", "Most read")}</button></div>
-        <label class="month-sel"><span>${T("সময়", "Period")}</span><select id="month-sel" aria-label="${T("আজ, গতকাল বা মাস অনুযায়ী দেখুন", "Browse by today, yesterday or month")}">
-          <option value="">${T("সব সময়", "All time")}</option>
-          <option value="today"${ST.month === "today" ? " selected" : ""}>${T("আজ", "Today")} (${num(dayCount.today)})</option><option value="yesterday"${ST.month === "yesterday" ? " selected" : ""}>${T("গতকাল", "Yesterday")} (${num(dayCount.yesterday)})</option>
-          <optgroup label="${T("মাস অনুযায়ী", "By month")}">${Object.keys(months).sort().reverse().map((k) => `<option value="${k}"${k === ST.month ? " selected" : ""}>${esc(mLabel(k))}</option>`).join("")}</optgroup></select></label>
+        <div class="period" role="group" aria-label="${T("আজ, গতকাল বা মাস অনুযায়ী দেখুন", "Browse by today, yesterday or month")}">
+          <span class="period-l">${T("সময়", "Period")}</span>
+          <button type="button" class="pchip${ST.month === "" ? " on" : ""}" data-period="" aria-pressed="${ST.month === ""}">${T("সব সময়", "All time")}</button>
+          <button type="button" class="pchip${ST.month === "today" ? " on" : ""}" data-period="today" aria-pressed="${ST.month === "today"}">${T("আজ", "Today")} <small>${num(dayCount.today)}</small></button>
+          <button type="button" class="pchip${ST.month === "yesterday" ? " on" : ""}" data-period="yesterday" aria-pressed="${ST.month === "yesterday"}">${T("গতকাল", "Yesterday")} <small>${num(dayCount.yesterday)}</small></button>
+          <button type="button" class="pchip pmonth${ST.month && !isDay(ST.month) ? " on" : ""}" id="month-btn" data-mp-toggle aria-haspopup="dialog" aria-expanded="${ST.panel ? "true" : "false"}" aria-controls="month-panel"><span>${ST.month && !isDay(ST.month) ? esc(mLabel(ST.month)) : T("মাস বেছে নিন", "Pick a month")}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="month-backdrop" data-mp-close${ST.panel ? "" : " hidden"}></div>
+          <div class="month-panel" id="month-panel" role="dialog" aria-label="${T("মাস বেছে নিন", "Pick a month")}"${ST.panel ? "" : " hidden"}>
+            <div class="mp-head"><b>${T("মাস অনুযায়ী খবর", "Stories by month")}</b><button type="button" class="mp-x" data-mp-close aria-label="${T("বন্ধ করুন", "Close")}">✕</button></div>
+            ${(() => { const keys = Object.keys(months).sort().reverse(), yrs = []; keys.forEach((k) => { const y = k.slice(0, 4); (yrs.find((g) => g.y === y) || (yrs.push({ y, ks: [] }), yrs[yrs.length - 1])).ks.push(k); });
+              return yrs.map((g) => `<div class="mp-year">${bnDigits(g.y)}</div><div class="mp-grid">${g.ks.map((k) => `<button type="button" class="mp-m${k === ST.month ? " on" : ""}" data-mp="${k}" aria-pressed="${k === ST.month}"><span>${esc(mName(k))}</span><small>${num(months[k])}</small></button>`).join("")}</div>`).join(""); })()}
+          </div></div>
         ${filtered ? `<p class="search-note" role="status"><span class="sn-t">${ST.q ? (lang === "bn" ? `“<b>${esc(ST.q)}</b>” এর ফলাফল` : `Results for “<b>${esc(ST.q)}</b>”`) : isDay(ST.month) ? T("খবর", "Showing") : T("মাস অনুযায়ী খবর", "Stories from")}${ST.month ? ` · ${esc(mLabel(ST.month))}` : ""}</span> <button type="button" class="clear-f" data-clear>${T("মুছুন", "Clear")} ✕</button></p>` : ""}`;
     }
+    document.body.classList.toggle("mp-open", !!ST.panel);
     // most-read strip (only when it adds something)
     const mr = $("#most-read");
     let mrInGrid = false, mrGridHtml = "";
@@ -697,7 +707,7 @@
   const OLD = { done: false, busy: false };      // older stories beyond the first 200 are fetched on demand
   const PER_PAGE = 12;
   let currentItemsCount = () => 0;
-  const ST = { init: false, q: "", sort: "new", month: "", page: 1, server: [], serverQ: "" };
+  const ST = { init: false, q: "", sort: "new", month: "", page: 1, server: [], serverQ: "", panel: false };
   const searchEmpty = () => `<div class="empty-state"><div class="es-ic" aria-hidden="true">🔍</div>
       <h3>${T("কোনো ফলাফল পাওয়া যায়নি", "No matching stories")}</h3>
       <p>${T("অন্য শব্দ দিয়ে খুঁজুন, অথবা ফিল্টার মুছে সব খবর দেখুন।", "Try different words, or clear the filters to see every story.")}</p>
@@ -717,6 +727,15 @@
   function setQuery(v) {
     ST.q = v.slice(0, 80); ST.page = 1; if (!ST.q) { ST.server = []; ST.serverQ = ""; }
     syncUrl(); renderNews(); runServerSearch();
+  }
+  function setPanel(open, refocus) {
+    ST.panel = !!open;
+    document.body.classList.toggle("mp-open", ST.panel);
+    const pn = document.getElementById("month-panel"), bt = document.getElementById("month-btn"), bd = document.querySelector(".month-backdrop");
+    if (pn) pn.hidden = !ST.panel;
+    if (bd) bd.hidden = !ST.panel;
+    if (bt) { bt.setAttribute("aria-expanded", ST.panel ? "true" : "false"); if (!ST.panel && refocus) bt.focus({ preventScroll: true }); }
+    if (ST.panel && pn) { const cur = pn.querySelector(".mp-m.on") || pn.querySelector(".mp-m"); if (cur) { try { cur.scrollIntoView({ block: "nearest" }); cur.focus({ preventScroll: true }); } catch (e) {} } }
   }
   function mountListTools(list, num) {
     // hero: search box, popular searches, live stats (added once, texts refreshed on every render)
@@ -747,9 +766,14 @@
       const host = list.parentNode;
       host.addEventListener("click", (e) => {
         const sb = e.target.closest("[data-sort]"); if (sb) { ST.sort = sb.dataset.sort; ST.page = 1; syncUrl(); renderNews(); return; }
+        const pc = e.target.closest("[data-period]"); if (pc) { ST.month = pc.dataset.period; ST.page = 1; ST.panel = false; syncUrl(); renderNews(); return; }
+        const mp = e.target.closest("[data-mp]"); if (mp) { ST.month = mp.dataset.mp; ST.page = 1; ST.panel = false; syncUrl(); renderNews(); const mb = document.getElementById("month-btn"); if (mb) mb.focus({ preventScroll: true }); return; }
+        if (e.target.closest("[data-mp-toggle]")) { setPanel(!ST.panel); return; }
+        if (e.target.closest("[data-mp-close]")) { setPanel(false, true); return; }
         if (e.target.closest("[data-clear]")) { ST.q = ""; ST.month = ""; ST.page = 1; ST.server = []; ST.serverQ = ""; const i = document.querySelector("#q"); if (i) i.value = ""; syncUrl(); renderNews(); }
       });
-      host.addEventListener("change", (e) => { if (e.target.id === "month-sel") { ST.month = e.target.value; ST.page = 1; syncUrl(); renderNews(); } });
+      document.addEventListener("click", (e) => { if (ST.panel && !e.target.closest(".period")) setPanel(false); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && ST.panel) setPanel(false, true); });
     }
     if (!$("#pager")) {
       const wrap = document.querySelector(".load-more-wrap");
