@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/foreign-debt-concessions-halved-india-and-russia-have-not-pledged-loan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:32:07.167Z</news:publication_date>
+      <news:title>বিদেশি ঋণ ছাড় অর্ধেকে নেমেছে, ভারত ও রাশিয়া ঋণের প্রতিশ্রুতি দেয়নি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/foreign-debt-concessions-halved-india-and-russia-have-not-pledged-loan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:32:07.167Z</news:publication_date>
+      <news:title>Foreign debt concessions halved, India and Russia have not pledged loans</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</loc>
     <news:news>
       <news:publication>
@@ -2572,28 +2594,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T07:33:03.530Z</news:publication_date>
       <news:title>Navana&#39;s housing drive spans all of Dhaka, not just select areas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mx1itzbc4p5</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T07:32:05.310Z</news:publication_date>
-      <news:title>খুলনা কর আপিল অঞ্চলে চাকরি, ১০ জেলার আবেদনকারীদের সুযোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mx1itzbc4p5</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T07:32:05.310Z</news:publication_date>
-      <news:title>Khulna Tax Appeal Zone recruiting for 10 posts, open to applicants from 18 districts</news:title>
     </news:news>
   </url>
 </urlset>
