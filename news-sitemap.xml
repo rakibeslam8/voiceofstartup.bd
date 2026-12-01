@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/anthropic-found-a-small-crack-in-future-internet-security</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:33:11.359Z</news:publication_date>
+      <news:title>নৃতাত্ত্বিক ভবিষ্যতের ইন্টারনেট নিরাপত্তায় একটি ছোট ফাটল খুঁজে পেয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/anthropic-found-a-small-crack-in-future-internet-security</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:33:11.359Z</news:publication_date>
+      <news:title>Anthropic found a small crack in future internet security</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/idra-undp-move-to-finalise-microinsurance-framework-for-low-income-hou</loc>
     <news:news>
       <news:publication>
@@ -2550,50 +2572,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T07:32:05.310Z</news:publication_date>
       <news:title>Khulna Tax Appeal Zone recruiting for 10 posts, open to applicants from 18 districts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/economic-growth-to-remain-subdued-for-some-time-as-recovery-takes-prio</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:34:03.002Z</news:publication_date>
-      <news:title>অর্থনীতি সামলাতে অগ্রাধিকার: কিছুদিন প্রবৃদ্ধি ধীর থাকবে, বললেন অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/economic-growth-to-remain-subdued-for-some-time-as-recovery-takes-prio</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:34:03.002Z</news:publication_date>
-      <news:title>Economic growth to remain subdued for some time as recovery takes priority: FinMin</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dhaka-airport-s-third-terminal-set-for-partial-launch-on-december-16-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:33:03.433Z</news:publication_date>
-      <news:title>১৬ ডিসেম্বর আংশিক চালু হচ্ছে ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল: বেবিচক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dhaka-airport-s-third-terminal-set-for-partial-launch-on-december-16-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T06:33:03.433Z</news:publication_date>
-      <news:title>Dhaka airport&#39;s third terminal set for partial launch on December 16: CAAB</news:title>
     </news:news>
   </url>
 </urlset>

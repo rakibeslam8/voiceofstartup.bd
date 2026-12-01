@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:32:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:33:11 GMT</lastBuildDate>
+    <item>
+      <title>Anthropic found a small crack in future internet security</title>
+      <link>https://www.voiceofstartup.bd/en/read/anthropic-found-a-small-crack-in-future-internet-security</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/anthropic-found-a-small-crack-in-future-internet-security</guid>
+      <pubDate>Tue, 01 Dec 2026 06:33:11 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Anthropic says an AI system it built, using versions of its Claude models that haven&#39;t been released yet, found a new way to attack two encryption methods designed to keep data safe from future quantum computers.</description>
+    </item>
     <item>
       <title>IDRA, UNDP move to finalise microinsurance framework for low-income households</title>
       <link>https://www.voiceofstartup.bd/en/read/idra-undp-move-to-finalise-microinsurance-framework-for-low-income-hou</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 15:04:04 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Amazon Web Services (AWS) has recently introduced artificial intelligence-powered productivity applications as it seeks to compete with Microsoft and Google in the workplace software market.</description>
-    </item>
-    <item>
-      <title>What H&amp;M says about order shifts, price adjustments in Bangladesh&#39;s garment sector</title>
-      <link>https://www.voiceofstartup.bd/en/read/what-h-m-says-about-order-shifts-price-adjustments-in-bangladesh-s-gar</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/what-h-m-says-about-order-shifts-price-adjustments-in-bangladesh-s-gar</guid>
-      <pubDate>Mon, 30 Nov 2026 15:03:05 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>Responding to an email from TBS, the global fashion brand, however, did not confirm whether it had shifted any orders to India or elsewhere amid recent labour unrest and rising production costs.</description>
     </item>
   </channel>
 </rss>
