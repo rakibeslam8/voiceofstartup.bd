@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/sonali-bank-sits-on-tk85-000cr-in-unused-funds-as-loan-growth-stalls</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T01:32:06.399Z</news:publication_date>
+      <news:title>সোনালী ব্যাংক ঋণ বৃদ্ধির স্টল হিসাবে অব্যবহৃত তহবিলে 85,000 কোটি টাকা বসেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sonali-bank-sits-on-tk85-000cr-in-unused-funds-as-loan-growth-stalls</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T01:32:06.399Z</news:publication_date>
+      <news:title>Sonali Bank sits on Tk85,000cr in unused funds as loan growth stalls</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-introduces-barta-platform-for-foreign-currency-inland</loc>
     <news:news>
       <news:publication>
