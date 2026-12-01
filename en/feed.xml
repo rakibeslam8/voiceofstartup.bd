@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:03:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:04:04 GMT</lastBuildDate>
+    <item>
+      <title>Garment exports decline slightly in November amid labour unrest</title>
+      <link>https://www.voiceofstartup.bd/en/read/garment-exports-decline-slightly-in-november-amid-labour-unrest</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/garment-exports-decline-slightly-in-november-amid-labour-unrest</guid>
+      <pubDate>Tue, 01 Dec 2026 13:04:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh&#39;s apparel exports fell 0.40% year-on-year and 1.24% from October, despite growth in overall exports during the month.</description>
+    </item>
     <item>
       <title>Apex partners with Fastcom AI to automate customer service</title>
       <link>https://www.voiceofstartup.bd/en/read/apex-partners-with-fastcom-ai-to-automate-customer-service</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 17:38:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The proposal of the United States to impose an additional tariff of 18 percent on Bangladeshi products poses a significant challenge to national export prospects and wider economic ties with a key trading partner.</description>
-    </item>
-    <item>
-      <title>India growth beats forecasts, but inflation risks loom</title>
-      <link>https://www.voiceofstartup.bd/en/read/india-growth-beats-forecasts-but-inflation-risks-loom</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/india-growth-beats-forecasts-but-inflation-risks-loom</guid>
-      <pubDate>Mon, 30 Nov 2026 17:37:05 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>India’s economy grew at a faster pace than expected in the quarter that ended in September, official data showed Monday, extending a streak of healthy expansion that has so far defied headwinds posed by the Iran war.</description>
     </item>
   </channel>
 </rss>
