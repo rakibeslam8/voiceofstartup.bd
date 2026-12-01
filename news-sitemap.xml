@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/garment-exports-have-declined-marginally-due-to-the-labor-movement</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:02:07.732Z</news:publication_date>
+      <news:title>শ্রমিকদের আন্দোলনের প্রভাবে পোশাক রপ্তানি কমেছে সামান্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/garment-exports-have-declined-marginally-due-to-the-labor-movement</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:02:07.732Z</news:publication_date>
+      <news:title>Garment exports have declined marginally due to the labor movement</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/sammilito-islami-bank-opens-first-branch-in-gulshan</loc>
     <news:news>
       <news:publication>
@@ -2352,28 +2374,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T17:04:02.604Z</news:publication_date>
       <news:title>Overdue export bills surge at six state banks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/country-s-first-ev-plant-eyes-december-production</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:02:06.517Z</news:publication_date>
-      <news:title>ডিসেম্বরেই উৎপাদনে যাচ্ছে দেশের প্রথম ইভি কারখানা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/country-s-first-ev-plant-eyes-december-production</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:02:06.517Z</news:publication_date>
-      <news:title>Country’s first EV plant eyes December production</news:title>
     </news:news>
   </url>
 </urlset>
