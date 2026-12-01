@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/khosru-for-self-regulation-to-ensure-good-governance-in-financial-corp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:02:04.820Z</news:publication_date>
+      <news:title>আর্থিক, কর্পোরেট সেক্টরে সুশাসন নিশ্চিত করতে স্ব-নিয়ন্ত্রণের জন্য খসরু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/khosru-for-self-regulation-to-ensure-good-governance-in-financial-corp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:02:04.820Z</news:publication_date>
+      <news:title>Khosru for self-regulation to ensure good governance in financial, corporate sectors</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/rain-from-cyclone-akvan-leaves-1-lakh-farmers-counting-losses</loc>
     <news:news>
       <news:publication>
