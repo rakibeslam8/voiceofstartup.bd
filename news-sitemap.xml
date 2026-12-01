@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mx4qly4plf6</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:33:06.082Z</news:publication_date>
+      <news:title>পাঁচ মাসে প্রবাসী আয়ে প্রবৃদ্ধি ১০ শতাংশের বেশি, এ আয় বাড়লে কী সুবিধা হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/seba-prokashoni-s-nine-day-sale-sells-out-in-3-5-days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:32:06.955Z</news:publication_date>
+      <news:title>Seba Prokashoni এর নয় দিনের সেল 3.5 দিনে বিক্রি হয়ে যায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/seba-prokashoni-s-nine-day-sale-sells-out-in-3-5-days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:32:06.955Z</news:publication_date>
+      <news:title>Seba Prokashoni’s nine-day sale sells out in 3.5 days</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/garment-exports-decline-slightly-in-november-amid-labour-unrest</loc>
     <news:news>
       <news:publication>
@@ -2374,50 +2407,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T13:34:03.325Z</news:publication_date>
       <news:title>US-Bangla flight aborts take-off over technical warning</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/uk-ministry-to-make-millions-of-payments-despite-cyberattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:33:02.925Z</news:publication_date>
-      <news:title>সাইবার হামলার পরও লাখো মানুষের ভাতা ও পেনশন পরিশোধ চলবে: যুক্তরাজ্যের কর্মসংস্থান ও পেনশন বিভাগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/uk-ministry-to-make-millions-of-payments-despite-cyberattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:33:02.925Z</news:publication_date>
-      <news:title>UK ministry to make millions of payments despite cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-first-orange-bond-raises-tk-127-crore-to-empower-women</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:32:04.689Z</news:publication_date>
-      <news:title>নারীর ক্ষমতায়নে দেশের প্রথম কমলা বন্ডে ১২৭ কোটি টাকা সংগ্রহ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-first-orange-bond-raises-tk-127-crore-to-empower-women</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:32:04.689Z</news:publication_date>
-      <news:title>Bangladesh&#39;s first orange bond raises Tk 127 crore to empower women</news:title>
     </news:news>
   </url>
 </urlset>
