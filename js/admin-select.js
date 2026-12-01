@@ -64,8 +64,19 @@
       var chev = el("span", "dd-chev", "▾"); chev.setAttribute("aria-hidden", "true"); btn.appendChild(chev);
       rows.forEach(function (r) { var on = r.dataset.v === sel.value; r.classList.toggle("on", on); r.setAttribute("aria-selected", on ? "true" : "false"); });
     }
+    // open downwards when there is room, upwards when the space below is too small (not on phones: there it is a bottom sheet)
+    function place() {
+      pop.classList.remove("up"); pop.style.maxHeight = "";
+      if (window.matchMedia("(max-width: 760px)").matches) return;
+      var r = btn.getBoundingClientRect(), bar = document.querySelector(".topbar"), top = bar ? Math.max(0, bar.getBoundingClientRect().bottom) : 0;
+      var below = window.innerHeight - r.bottom - 8 - 12, above = r.top - top - 8 - 12;
+      var need = Math.min(pop.scrollHeight + 2, 420), up = need > below && above > below;
+      pop.classList.toggle("up", up);
+      pop.style.maxHeight = Math.max(160, Math.min(420, up ? above : below)) + "px";
+    }
     function open(v) {
       pop.hidden = !v; bd.hidden = !v;
+      if (v) place();
       btn.setAttribute("aria-expanded", v ? "true" : "false");
       document.body.classList.toggle("dd-open", v);
       if (v) { var cur = pop.querySelector(".dd-o.on") || rows[0]; if (cur) { try { cur.scrollIntoView({ block: "nearest" }); cur.focus({ preventScroll: true }); } catch (e) {} } }
@@ -91,6 +102,7 @@
       rows[i].focus({ preventScroll: false });
     });
     document.addEventListener("click", function (e) { if (!pop.hidden && !wrap.contains(e.target)) open(false); });
+    window.addEventListener("resize", function () { if (!pop.hidden) place(); });
     build(); refresh();
   }
   window.VOSB_ENH_SELECT = enhance;

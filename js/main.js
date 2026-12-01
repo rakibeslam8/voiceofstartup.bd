@@ -730,6 +730,16 @@
     ST.q = v.slice(0, 80); ST.page = 1; if (!ST.q) { ST.server = []; ST.serverQ = ""; }
     syncUrl(); renderNews(); runServerSearch();
   }
+  // the popup opens downwards when there is room and upwards when the space below is too small (phones use a bottom sheet instead)
+  function placePanel(pn, bt) {
+    pn.classList.remove("up"); pn.style.maxHeight = "";
+    if (!bt || window.matchMedia("(max-width: 760px)").matches) return;
+    const r = bt.getBoundingClientRect(), hd = document.querySelector(".site-header"), top = hd ? Math.max(0, hd.getBoundingClientRect().bottom) : 0;
+    const below = window.innerHeight - r.bottom - 8 - 12, above = r.top - top - 8 - 12;
+    const need = Math.min(pn.scrollHeight + 2, 400), up = need > below && above > below;
+    pn.classList.toggle("up", up);
+    pn.style.maxHeight = Math.max(160, Math.min(400, up ? above : below)) + "px";
+  }
   function setPanel(open, refocus) {
     ST.panel = !!open;
     document.body.classList.toggle("mp-open", ST.panel);
@@ -737,6 +747,7 @@
     if (pn) pn.hidden = !ST.panel;
     if (bd) bd.hidden = !ST.panel;
     if (bt) { bt.setAttribute("aria-expanded", ST.panel ? "true" : "false"); if (!ST.panel && refocus) bt.focus({ preventScroll: true }); }
+    if (ST.panel && pn) { placePanel(pn, bt); }
     if (ST.panel && pn) { const cur = pn.querySelector(".mp-o.on, .mp-m.on") || pn.querySelector(".mp-o"); if (cur) { try { cur.scrollIntoView({ block: "nearest" }); cur.focus({ preventScroll: true }); } catch (e) {} } }
   }
   function mountListTools(list, num) {

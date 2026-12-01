@@ -1143,6 +1143,7 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 .dd-btn[aria-expanded="true"] .dd-chev { transform: rotate(180deg); }
 .dd-pop { position: absolute; z-index: 70; top: calc(100% + 8px); inset-inline: 0; max-height: min(60vh, 420px); overflow: auto; overscroll-behavior: contain; padding: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 22px 54px rgba(0, 0, 0, .22); }
 .dd-pop[hidden], .dd-backdrop[hidden] { display: none; }
+.dd-pop.up { top: auto; bottom: calc(100% + 8px); }
 .dd-o { width: 100%; display: flex; align-items: center; gap: 10px; text-align: start; padding: 8px 10px; border: 0; border-radius: 12px; background: transparent; color: var(--text); font: inherit; cursor: pointer; }
 .dd-o:hover, .dd-o:focus-visible { background: var(--orange-soft); }
 .dd-o.on { background: var(--orange-soft); }
