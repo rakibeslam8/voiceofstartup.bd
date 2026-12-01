@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T16:02:07.822Z</news:publication_date>
+      <news:title>ইউনিমাসের আবাসন মেলা শুরু, ফ্ল্যাট বুকিংয়ে মূল্যছাড়সহ নানা উপহার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T16:02:07.822Z</news:publication_date>
+      <news:title>Unimas housing fair starts, various gifts including discounts on flat bookings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/government-lifts-yarn-import-restrictions-in-broader-export-interest</loc>
     <news:news>
       <news:publication>
@@ -2528,50 +2550,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T16:03:03.136Z</news:publication_date>
       <news:title>Govt aims to build diversified energy structure to reduce import dependence: Titumir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/sea-pearl-beach-resort-incurs-tk7-96cr-loss-in-jul-sep</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:02:02.035Z</news:publication_date>
-      <news:title>জুলাই–সেপ্টেম্বরে ৭.৯৬ কোটি টাকা লোকসান সী পার্ল বিচ রিসোর্টের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/sea-pearl-beach-resort-incurs-tk7-96cr-loss-in-jul-sep</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:02:02.035Z</news:publication_date>
-      <news:title>Sea Pearl Beach Resort incurs Tk7.96cr loss in Jul-Sep</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/energypac-power-incurs-tk60cr-loss-in-q1-despite-37-revenue-jump</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:01:04.760Z</news:publication_date>
-      <news:title>রাজস্ব ৩৭% বাড়লেও প্রথম প্রান্তিকে ৬০ কোটি টাকা লোকসান এনার্জিপ্যাক পাওয়ারের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/energypac-power-incurs-tk60cr-loss-in-q1-despite-37-revenue-jump</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:01:04.760Z</news:publication_date>
-      <news:title>Energypac Power incurs Tk60cr loss in Q1 despite 37% revenue jump</news:title>
     </news:news>
   </url>
 </urlset>
