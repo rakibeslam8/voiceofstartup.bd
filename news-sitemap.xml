@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-ventura-properties-sign-mou-to-expand-cooperation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:07:04.223Z</news:publication_date>
+      <news:title>প্রাইম ব্যাংক, ভেনচুরা প্রপার্টিজ সহযোগিতা সম্প্রসারণের জন্য সমঝোতা স্মারক স্বাক্ষর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-ventura-properties-sign-mou-to-expand-cooperation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:07:04.223Z</news:publication_date>
+      <news:title>Prime Bank, Ventura Properties sign MoU to expand cooperation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/asia-s-factory-activity-expands</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:05:03.828Z</news:publication_date>
+      <news:title>এশিয়ার কারখানার কার্যক্রম প্রসারিত হচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/asia-s-factory-activity-expands</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:05:03.828Z</news:publication_date>
+      <news:title>Asia’s factory activity expands</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/who-will-pay-for-digital-product-passport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:04:04.975Z</news:publication_date>
+      <news:title>ডিজিটাল পণ্য পাসপোর্টের জন্য কে অর্থ প্রদান করবে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/who-will-pay-for-digital-product-passport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:04:04.975Z</news:publication_date>
+      <news:title>Who will pay for digital product passport?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/lng-glut-offers-a-bargain-war-scarred-buyers-can-t-ignore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:03:07.300Z</news:publication_date>
+      <news:title>এলএনজি গ্লাট একটি দর কষাকষির প্রস্তাব দেয় যুদ্ধ-বিক্ষত ক্রেতারা উপেক্ষা করতে পারবেন না</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/lng-glut-offers-a-bargain-war-scarred-buyers-can-t-ignore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:03:07.300Z</news:publication_date>
+      <news:title>LNG glut offers a bargain war-scarred buyers can’t ignore</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/garment-exports-have-declined-marginally-due-to-the-labor-movement</loc>
     <news:news>
       <news:publication>
@@ -2308,72 +2396,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T17:08:03.343Z</news:publication_date>
       <news:title>SME fair purchase orders hit record Tk 20cr</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-enlists-five-firms-to-settle-npl-disputes-outside-court</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:06:02.743Z</news:publication_date>
-      <news:title>খেলাপি ঋণের বিরোধ আদালতের বাইরে নিষ্পত্তিতে পাঁচ প্রতিষ্ঠানকে তালিকাভুক্ত করল বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-enlists-five-firms-to-settle-npl-disputes-outside-court</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:06:02.743Z</news:publication_date>
-      <news:title>BB enlists five firms to settle NPL disputes outside court</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/kerb-dollar-tops-tk-130-ahead-of-december-demand</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:05:08.767Z</news:publication_date>
-      <news:title>ডিসেম্বরের আগে চাহিদা বাড়ায় খোলাবাজারে ডলার ১৩০ টাকার ওপরে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/kerb-dollar-tops-tk-130-ahead-of-december-demand</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:05:08.767Z</news:publication_date>
-      <news:title>Kerb dollar tops Tk 130 ahead of December demand</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/overdue-export-bills-surge-at-six-state-banks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:04:02.604Z</news:publication_date>
-      <news:title>ছয় রাষ্ট্রায়ত্ত ব্যাংকে বেড়েছে মেয়াদোত্তীর্ণ রপ্তানি বিলের হার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/overdue-export-bills-surge-at-six-state-banks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:04:02.604Z</news:publication_date>
-      <news:title>Overdue export bills surge at six state banks</news:title>
     </news:news>
   </url>
 </urlset>
