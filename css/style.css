@@ -2286,11 +2286,11 @@ html[data-theme="dark"] .au-push { background: rgba(255, 117, 34, .14); }
 /* ---- News page period picker: one control + a compact popup (replaces the browser's own select list) ---- */
 .period { display: flex; align-items: center; gap: 8px; position: relative; }
 .period-l { font-size: .88rem; color: var(--muted); font-weight: 600; }
-.pchip { display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; border: 2px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px 6px 14px; font: 700 .88rem var(--font-body); cursor: pointer; min-width: 128px; transition: border-color .15s, background .15s, color .15s; }
+.pchip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 7px 11px 7px 14px; font: 700 .84rem var(--font-body); line-height: 1.2; cursor: pointer; white-space: nowrap; transition: border-color .15s, background .15s, color .15s; }
 .pchip:hover, .pchip[aria-expanded="true"] { border-color: var(--orange); }
 .pchip:focus-visible, .mp-m:focus-visible, .mp-o:focus-visible, .mp-x:focus-visible { outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(255, 117, 34, .25); }
 .pchip.on { background: var(--orange-soft); border-color: var(--orange); color: var(--orange-dark); }
-.pmonth svg { flex: none; width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
+.pmonth svg { flex: none; width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
 .pmonth[aria-expanded="true"] svg { transform: rotate(180deg); }
 .month-panel { position: absolute; top: calc(100% + 8px); inset-inline-start: 0; z-index: 60; width: min(300px, calc(100vw - 32px)); max-height: min(60vh, 400px); overflow: auto; overscroll-behavior: contain; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 18px 44px rgba(0, 0, 0, .18); padding: 8px; }
 .month-panel[hidden], .month-backdrop[hidden] { display: none; }
@@ -2312,9 +2312,9 @@ html[data-theme="dark"] .au-push { background: rgba(255, 117, 34, .14); }
 .mp-m.on { background: var(--orange-soft); border-color: var(--orange); color: var(--orange-dark); }
 .month-backdrop { display: none; }
 @media (max-width: 760px) {
-  .period { flex: 1; min-width: 0; position: static; }
+  .period { flex: none; min-width: 0; position: static; }
   .period-l { display: none; }
-  .pchip { flex: 1; min-width: 0; padding: 6px 12px 6px 14px; font-size: .84rem; }
+  .pchip { padding: 6px 9px 6px 12px; font-size: .78rem; gap: 5px; }
   .mp-head { display: flex; }
   .month-panel { position: fixed; inset-inline: 0; bottom: 0; top: auto; width: auto; max-height: 70vh; border-radius: 22px 22px 0 0; border-width: 1px 0 0; padding: 12px 12px calc(20px + env(safe-area-inset-bottom, 0px)); z-index: 160; animation: mpUp .22s ease-out; }
   .month-backdrop { display: block; position: fixed; inset: 0; background: rgba(0, 0, 0, .5); z-index: 150; }
