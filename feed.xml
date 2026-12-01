@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:32:08 GMT</lastBuildDate>
+    <item>
+      <title>ডিসেম্বরের প্রথম দিনেই সোনার দাম কমল ভরিতে ১,৫৭৪ টাকা</title>
+      <link>https://www.voiceofstartup.bd/read/on-the-first-day-of-december-the-price-of-gold-rose-to-tk-1-574</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/on-the-first-day-of-december-the-price-of-gold-rose-to-tk-1-574</guid>
+      <pubDate>Tue, 01 Dec 2026 08:32:08 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>আজ ২২ ক্যারেটের সোনার দাম হয়েছে ২ লাখ ২ হাজার ৭৯ টাকা। সোনা ও রুপার দামের সঙ্গে ভরিতে আড়াই হাজার টাকা ভ্যাট যুক্ত করা আছে।</description>
+    </item>
     <item>
       <title>মার্কিন যুক্তরাষ্ট্র পরামর্শ জারি করেছে যে চীন ব্যবসার জন্য ঝুঁকিপূর্ণ</title>
       <link>https://www.voiceofstartup.bd/read/us-issues-advisory-saying-china-is-riskier-for-business</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 16:04:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>গতকাল বাণিজ্যিক ব্যাংকগুলো অ্যাগ্রিগেটরদের কাছ থেকে ১২৫.৬০–১২৫.৮০ টাকায় ডলার কিনেছে। বাংলাদেশ ব্যাংকের কারেন্সি সোয়াপ সুবিধার ওপর দীর্ঘ সময় নির্ভর করলে বাজারে নতুন চাপ তৈরি হতে পারে বলে সতর্ক করেছেন ব্যাংকাররা।</description>
-    </item>
-    <item>
-      <title>জাপানি কনসোর্টিয়ামের সঙ্গে চুক্তি সই, আংশিক কার্যক্রমের জন্য প্রস্তুত ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল</title>
-      <link>https://www.voiceofstartup.bd/read/dhaka-airport-s-3rd-terminal-set-for-partial-operations-as-japanese-co</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dhaka-airport-s-3rd-terminal-set-for-partial-operations-as-japanese-co</guid>
-      <pubDate>Mon, 30 Nov 2026 16:03:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>১৫ বছরের কনসেশন চুক্তির মাধ্যমে দীর্ঘদিন ধরে আটকে থাকা টার্মিনাল চালুর প্রধান বাধা কাটল; ১৬ ডিসেম্বর এখান থেকে চারটি ফ্লাইট চলার কথা রয়েছে।</description>
     </item>
   </channel>
 </rss>

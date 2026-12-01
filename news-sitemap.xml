@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/on-the-first-day-of-december-the-price-of-gold-rose-to-tk-1-574</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:32:08.100Z</news:publication_date>
+      <news:title>ডিসেম্বরের প্রথম দিনেই সোনার দাম কমল ভরিতে ১,৫৭৪ টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/on-the-first-day-of-december-the-price-of-gold-rose-to-tk-1-574</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:32:08.100Z</news:publication_date>
+      <news:title>On the first day of December, the price of gold rose to Tk 1,574</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-issues-advisory-saying-china-is-riskier-for-business</loc>
     <news:news>
       <news:publication>
@@ -2550,28 +2572,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T09:22:00.000Z</news:publication_date>
       <news:title>Bangladesh signs new deal with Pakistan to import rice, pulses, potatoes, onions and edible oil</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/imported-inflation-beyond-govt-control-finance-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T08:32:19.254Z</news:publication_date>
-      <news:title>আমদানিজনিত মূল্যস্ফীতি সরকারের নিয়ন্ত্রণের বাইরে: অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/imported-inflation-beyond-govt-control-finance-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T08:32:19.254Z</news:publication_date>
-      <news:title>Imported inflation beyond govt control: finance minister</news:title>
     </news:news>
   </url>
 </urlset>
