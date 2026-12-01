@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/meghna-executive-holdings-earns-global-recognition-from-forbes-india</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:34:07.298Z</news:publication_date>
+      <news:title>মেঘনা এক্সিকিউটিভ হোল্ডিংস ফোর্বস ইন্ডিয়া থেকে বিশ্বব্যাপী স্বীকৃতি অর্জন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/meghna-executive-holdings-earns-global-recognition-from-forbes-india</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:34:07.298Z</news:publication_date>
+      <news:title>Meghna Executive Holdings earns global recognition from Forbes India</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mx4qly4plf6</loc>
     <news:news>
       <news:publication>
@@ -9,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-12-01T13:33:06.082Z</news:publication_date>
       <news:title>পাঁচ মাসে প্রবাসী আয়ে প্রবৃদ্ধি ১০ শতাংশের বেশি, এ আয় বাড়লে কী সুবিধা হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mx4qly4plf6</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:33:06.082Z</news:publication_date>
+      <news:title>The growth in expatriate income is more than 10 percent in five months, what are the benefits of increasing this income?</news:title>
     </news:news>
   </url>
   <url>
@@ -2385,28 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T14:02:04.550Z</news:publication_date>
       <news:title>Shops to stay open until 10pm three days a week</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-bangla-flight-aborts-take-off-over-technical-warning</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:34:03.325Z</news:publication_date>
-      <news:title>যান্ত্রিক সতর্কসংকেতে টেক-অফ বাতিল করল ইউএস-বাংলার ফ্লাইট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-bangla-flight-aborts-take-off-over-technical-warning</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:34:03.325Z</news:publication_date>
-      <news:title>US-Bangla flight aborts take-off over technical warning</news:title>
     </news:news>
   </url>
 </urlset>
