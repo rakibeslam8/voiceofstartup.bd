@@ -593,7 +593,7 @@
       const qs = new URLSearchParams(location.search);
       ST.q = (qs.get("q") || "").slice(0, 80);
       ST.sort = qs.get("sort") === "top" ? "top" : "new";
-      ST.month = /^\d{4}-\d{2}$/.test(qs.get("month") || "") ? qs.get("month") : "";
+      ST.month = /^(\d{4}-\d{2}|today|yesterday)$/.test(qs.get("month") || "") ? qs.get("month") : "";   // "today" / "yesterday" or a month (YYYY-MM)
       ST.page = Math.max(1, parseInt(qs.get("page") || "1", 10) || 1);
       ST.init = true;
     }
@@ -609,11 +609,17 @@
       ST.server.filter((p) => (active === "all" || p.cat === active) && !seen.has(p.slug)).forEach((p) => items.push(p));
     }
     const mKey = (iso) => toDate(iso).toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" }).slice(0, 7);
-    const mLabel = (k) => bnDigits(new Date(k + "-15T06:00:00Z").toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", { timeZone: "Asia/Dhaka", month: "long", year: "numeric" }));
+    const dKey = (iso) => toDate(iso).toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });   // Bangladesh calendar day, YYYY-MM-DD
+    const DAY = { today: dKey(new Date()), yesterday: dKey(new Date(Date.now() - 864e5)) };
+    const isDay = (k) => k === "today" || k === "yesterday";
+    const mLabel = (k) => isDay(k) ? (k === "today" ? T("আজ", "Today") : T("গতকাল", "Yesterday")) : bnDigits(new Date(k + "-15T06:00:00Z").toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", { timeZone: "Asia/Dhaka", month: "long", year: "numeric" }));
     const months = {};
     inCat.forEach((p) => { const k = mKey(p.date); months[k] = (months[k] || 0) + 1; });
-    if (ST.month && !months[ST.month]) ST.month = "";
-    if (ST.month) items = items.filter((p) => mKey(p.date) === ST.month);
+    const dayCount = { today: 0, yesterday: 0 };
+    inCat.forEach((p) => { const d = dKey(p.date); if (d === DAY.today) dayCount.today++; else if (d === DAY.yesterday) dayCount.yesterday++; });
+    if (ST.month && !isDay(ST.month) && !months[ST.month]) ST.month = "";
+    if (isDay(ST.month)) items = items.filter((p) => dKey(p.date) === DAY[ST.month]);
+    else if (ST.month) items = items.filter((p) => mKey(p.date) === ST.month);
     if (ST.sort === "top") items = items.slice().sort((a, b) => (b.views || 0) - (a.views || 0) || toDate(b.date) - toDate(a.date));
     const num = (n) => (lang === "bn" ? Number(n).toLocaleString("bn-BD") : String(n));
     const PER = 12;
@@ -631,9 +637,11 @@
       tools.innerHTML = `<div class="seg" role="group" aria-label="${T("সাজান", "Sort")}">
           <button type="button" data-sort="new" class="${ST.sort === "new" ? "on" : ""}" aria-pressed="${ST.sort === "new"}">${T("সর্বশেষ", "Latest")}</button>
           <button type="button" data-sort="top" class="${ST.sort === "top" ? "on" : ""}" aria-pressed="${ST.sort === "top"}">${T("সর্বাধিক পঠিত", "Most read")}</button></div>
-        <label class="month-sel"><span>${T("সংরক্ষাগার", "Archive")}</span><select id="month-sel" aria-label="${T("মাস অনুযায়ী দেখুন", "Browse by month")}">
-          <option value="">${T("সব সময়", "All time")}</option>${Object.keys(months).sort().reverse().map((k) => `<option value="${k}"${k === ST.month ? " selected" : ""}>${esc(mLabel(k))}</option>`).join("")}</select></label>
-        ${filtered ? `<p class="search-note" role="status"><span class="sn-t">${ST.q ? (lang === "bn" ? `“<b>${esc(ST.q)}</b>” এর ফলাফল` : `Results for “<b>${esc(ST.q)}</b>”`) : T("মাস অনুযায়ী খবর", "Stories from")}${ST.month ? ` · ${esc(mLabel(ST.month))}` : ""}</span> <button type="button" class="clear-f" data-clear>${T("মুছুন", "Clear")} ✕</button></p>` : ""}`;
+        <label class="month-sel"><span>${T("সময়", "Period")}</span><select id="month-sel" aria-label="${T("আজ, গতকাল বা মাস অনুযায়ী দেখুন", "Browse by today, yesterday or month")}">
+          <option value="">${T("সব সময়", "All time")}</option>
+          <option value="today"${ST.month === "today" ? " selected" : ""}>${T("আজ", "Today")} (${num(dayCount.today)})</option><option value="yesterday"${ST.month === "yesterday" ? " selected" : ""}>${T("গতকাল", "Yesterday")} (${num(dayCount.yesterday)})</option>
+          <optgroup label="${T("মাস অনুযায়ী", "By month")}">${Object.keys(months).sort().reverse().map((k) => `<option value="${k}"${k === ST.month ? " selected" : ""}>${esc(mLabel(k))}</option>`).join("")}</optgroup></select></label>
+        ${filtered ? `<p class="search-note" role="status"><span class="sn-t">${ST.q ? (lang === "bn" ? `“<b>${esc(ST.q)}</b>” এর ফলাফল` : `Results for “<b>${esc(ST.q)}</b>”`) : isDay(ST.month) ? T("খবর", "Showing") : T("মাস অনুযায়ী খবর", "Stories from")}${ST.month ? ` · ${esc(mLabel(ST.month))}` : ""}</span> <button type="button" class="clear-f" data-clear>${T("মুছুন", "Clear")} ✕</button></p>` : ""}`;
     }
     // most-read strip (only when it adds something)
     const mr = $("#most-read");

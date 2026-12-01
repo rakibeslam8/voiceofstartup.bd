@@ -48,6 +48,10 @@ Deno.serve(async (req) => {
       if (cursor) q += `&id=gt.${cursor}`;
       if (row.audience === "members") q += "&user_id=not.is.null";
       if (row.audience === "user") { if (!row.user_id) { finished = true; break; } q += `&user_id=eq.${row.user_id}`; }
+      // topic audiences: devices remember the topics of the signed-in reader (null = no choice = all news)
+      if (row.audience === "untopic") q += "&topics=is.null";
+      else if (/^topics:[a-z]+(,[a-z]+)*$/.test(row.audience)) q += `&topics=eq.{${row.audience.slice(7)}}`;
+      else if (/^cat:[a-z]+$/.test(row.audience)) q += `&or=(topics.is.null,topics.cs.{${row.audience.slice(4)}})`;
       const subs: Sub[] = await get(q);
       const gone: string[] = [];
       await pool(subs, CONC, async (s) => {
