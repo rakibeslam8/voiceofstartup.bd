@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/eu-urges-us-against-move-to-restrict-chip-sales</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T05:32:05.884Z</news:publication_date>
+      <news:title>ইইউ চিপ বিক্রি সীমিত করার পদক্ষেপের বিরুদ্ধে মার্কিন যুক্তরাষ্ট্রকে অনুরোধ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/eu-urges-us-against-move-to-restrict-chip-sales</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T05:32:05.884Z</news:publication_date>
+      <news:title>EU urges US against move to restrict chip sales</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/women-are-ahead-of-men-in-monthly-savings</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T05:31:04.957Z</news:publication_date>
+      <news:title>মাসে মাসে সঞ্চয়ে পুরুষের চেয়ে এগিয়ে নারীরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/women-are-ahead-of-men-in-monthly-savings</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T05:31:04.957Z</news:publication_date>
+      <news:title>Women are ahead of men in monthly savings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/some-of-the-big-buyers-are-willing-to-slightly-increase-the-price-of-t</loc>
     <news:news>
       <news:publication>
