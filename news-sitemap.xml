@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-stands-at-the-edge-of-a-major-trade-transition-dhl-express</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:33:05.976Z</news:publication_date>
+      <news:title>বাংলাদেশ একটি বড় বাণিজ্য পরিবর্তনের প্রান্তে দাঁড়িয়েছে: ডিএইচএল এক্সপ্রেসের প্রধান নির্বাহী কর্মকর্তা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-stands-at-the-edge-of-a-major-trade-transition-dhl-express</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:33:05.976Z</news:publication_date>
+      <news:title>Bangladesh stands at the edge of a major trade transition: DHL Express CEO</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/instructions-to-strengthen-security-in-banks-and-atm-booths</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:32:07.053Z</news:publication_date>
+      <news:title>ব্যাংক ও এটিএম বুথে নিরাপত্তা জোরদারের নির্দেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/instructions-to-strengthen-security-in-banks-and-atm-booths</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:32:07.053Z</news:publication_date>
+      <news:title>Instructions to strengthen security in banks and ATM booths</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/banks-asked-to-report-clients-keeping-foreign-earnings-abroad</loc>
     <news:news>
       <news:publication>
@@ -2088,50 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T16:02:07.651Z</news:publication_date>
       <news:title>Stocks eke out gains despite selling pressure on DSE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-to-issue-tk3-000cr-short-term-sukuk-for-rural-infrastructure-offeri</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:33:03.984Z</news:publication_date>
-      <news:title>গ্রামীণ অবকাঠামোয় ৩ হাজার কোটি টাকার স্বল্পমেয়াদি সুকুক ছাড়বে বাংলাদেশ ব্যাংক, মুনাফা ৭.৫০%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-to-issue-tk3-000cr-short-term-sukuk-for-rural-infrastructure-offeri</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:33:03.984Z</news:publication_date>
-      <news:title>BB to issue Tk3,000cr short-term Sukuk for rural infrastructure, offering 7.50%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-to-cut-tax-rates-for-textile-agriculture-livestock-fisheries-sect</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:32:06.295Z</news:publication_date>
-      <news:title>বস্ত্র, কৃষি, প্রাণিসম্পদ ও মৎস্য খাতে করহার কমাচ্ছে সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-to-cut-tax-rates-for-textile-agriculture-livestock-fisheries-sect</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:32:06.295Z</news:publication_date>
-      <news:title>Govt to cut tax rates for textile, agriculture, livestock, fisheries sectors</news:title>
     </news:news>
   </url>
 </urlset>
