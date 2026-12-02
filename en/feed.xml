@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:34:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <item>
+      <title>DHL Express opens €26m Dhaka facility, adds 20 electric vehicles</title>
+      <link>https://www.voiceofstartup.bd/en/read/dhl-express-opens-26m-dhaka-facility-adds-20-electric-vehicles</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/dhl-express-opens-26m-dhaka-facility-adds-20-electric-vehicles</guid>
+      <pubDate>Wed, 02 Dec 2026 08:02:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>DHL identifies Bangladesh as one of 22 priority markets worldwide that are positioned to benefit from long-term shifts in global trade</description>
+    </item>
     <item>
       <title>Zara owner Inditex reports strong start to peak trading season</title>
       <link>https://www.voiceofstartup.bd/en/read/zara-owner-inditex-reports-strong-start-to-peak-trading-season</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 16:02:07 GMT</pubDate>
       <category>Market Insights</category>
       <description>Organized on the occasion of the 17th anniversary of the institution, this fair will last for 15 days. They are currently implementing housing projects in Dhaka and surrounding areas.</description>
-    </item>
-    <item>
-      <title>Government lifts yarn import restrictions in &#39;broader export interest&#39;</title>
-      <link>https://www.voiceofstartup.bd/en/read/government-lifts-yarn-import-restrictions-in-broader-export-interest</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/government-lifts-yarn-import-restrictions-in-broader-export-interest</guid>
-      <pubDate>Tue, 01 Dec 2026 15:36:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Garment exporters welcome move, while local spinning mills warn of unfair competition.</description>
     </item>
   </channel>
 </rss>
