@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/archroma-appoints-imtiaz-ahmed-chowdhury-as-country-director</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:03:03.400Z</news:publication_date>
+      <news:title>ইমতিয়াজ আহমেদ চৌধুরীকে কান্ট্রি ডিরেক্টর হিসেবে নিয়োগ দিয়েছে আর্ক্রোমা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/archroma-appoints-imtiaz-ahmed-chowdhury-as-country-director</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:03:03.400Z</news:publication_date>
+      <news:title>Archroma appoints Imtiaz Ahmed Chowdhury as country director</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-much-wealth-did-warren-buffett-leave-behind</loc>
     <news:news>
       <news:publication>
@@ -2308,28 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T06:32:06.276Z</news:publication_date>
       <news:title>Experts call for risk-sharing to turn city waste into energy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T06:03:05.975Z</news:publication_date>
-      <news:title>চিপ, চীন, গুপ্তচরবৃত্তি: মার্কিন কংগ্রেসের জবাবদিহির মুখে এনভিডিয়া প্রধান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T06:03:05.975Z</news:publication_date>
-      <news:title>Chips, China, espionage: Nvidia boss to face scrutiny from US Congress</news:title>
     </news:news>
   </url>
 </urlset>
