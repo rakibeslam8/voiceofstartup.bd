@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/gabtali-narayanganj-new-metro-rail-cost-61-thousand-crores-government</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:32:06.929Z</news:publication_date>
+      <news:title>গাবতলী–নারায়ণগঞ্জ নতুন মেট্রোরেলে খরচ ৬১ হাজার কোটি টাকা, ঋণদাতা খুঁজছে সরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/gabtali-narayanganj-new-metro-rail-cost-61-thousand-crores-government</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:32:06.929Z</news:publication_date>
+      <news:title>Gabtali-Narayanganj new metro rail cost 61 thousand crores, government is looking for lenders</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/break-on-foreign-project-loans-as-debt-burden-balloons</loc>
     <news:news>
       <news:publication>
@@ -2660,28 +2682,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T03:32:10.984Z</news:publication_date>
       <news:title>Bangladesh to Start Making Electric Cars in December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/state-owned-6-banks-defaulted-loans-amount-to-one-and-a-half-lakh-cror</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T02:31:11.807Z</news:publication_date>
-      <news:title>রাষ্ট্রমালিকানাধীন ৬ ব্যাংকের খেলাপি ঋণ দেড় লাখ কোটি টাকা, আদায় না হওয়ার ৬ কারণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/state-owned-6-banks-defaulted-loans-amount-to-one-and-a-half-lakh-cror</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T02:31:11.807Z</news:publication_date>
-      <news:title>Six state-owned banks&#39; bad loans reach Tk 1.5 lakh crore: six reasons recovery is failing</news:title>
     </news:news>
   </url>
 </urlset>
