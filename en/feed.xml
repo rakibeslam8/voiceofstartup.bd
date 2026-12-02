@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:32:04 GMT</lastBuildDate>
+    <item>
+      <title>Replacing entry-level jobs with AI is a mistake, says Amazon cloud chief</title>
+      <link>https://www.voiceofstartup.bd/en/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</guid>
+      <pubDate>Wed, 02 Dec 2026 08:32:04 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Companies that use AI to replace entry-level workers are making a mistake, Matt Garman, CEO of Amazon Web Services (AWS), told AFP in a recent interview.</description>
+    </item>
     <item>
       <title>Parents sue Google over Gemini use in schools</title>
       <link>https://www.voiceofstartup.bd/en/read/parents-sue-google-over-gemini-use-in-schools</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 17:02:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Exports of ready-made garments declined, but the top four sectors increased. Out of this the highest growth of about 38 percent has been in jute and jute products.</description>
-    </item>
-    <item>
-      <title>Sammilito Islami Bank opens first branch in Gulshan</title>
-      <link>https://www.voiceofstartup.bd/en/read/sammilito-islami-bank-opens-first-branch-in-gulshan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/sammilito-islami-bank-opens-first-branch-in-gulshan</guid>
-      <pubDate>Tue, 01 Dec 2026 16:32:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Sammilito Islami Bank PLC today opened its first branch at Symphony Tower in Gulshan, Dhaka.</description>
     </item>
   </channel>
 </rss>

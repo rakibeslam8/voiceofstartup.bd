@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:32:04 GMT</lastBuildDate>
+    <item>
+      <title>অ্যামাজন ক্লাউড চিফ বলেছেন, AI দিয়ে এন্ট্রি-লেভেল চাকরি প্রতিস্থাপন করা একটি ভুল</title>
+      <link>https://www.voiceofstartup.bd/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</guid>
+      <pubDate>Wed, 02 Dec 2026 08:32:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>অ্যামাজন ওয়েব সার্ভিসেস (AWS) এর সিইও ম্যাট গারম্যান একটি সাম্প্রতিক সাক্ষাত্কারে এএফপিকে বলেছেন যে সংস্থাগুলি এন্ট্রি-লেভেল কর্মীদের প্রতিস্থাপনের জন্য AI ব্যবহার করে তারা ভুল করছে।</description>
+    </item>
     <item>
       <title>স্কুলে মিথুনের ব্যবহার নিয়ে অভিভাবকরা গুগলের বিরুদ্ধে মামলা করেছেন</title>
       <link>https://www.voiceofstartup.bd/read/parents-sue-google-over-gemini-use-in-schools</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 17:02:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>তৈরি পোশাকের রপ্তানি কমলেও শীর্ষ অপর চার খাতে বেড়েছে। এর মধ্যে সবচেয়ে বেশি প্রায় ৩৮ শতাংশ প্রবৃদ্ধি হয়েছে পাট ও পাটজাত পণ্যে।</description>
-    </item>
-    <item>
-      <title>গুলশানে সম্মিলিত ইসলামী ব্যাংকের প্রথম শাখা চালু হয়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/sammilito-islami-bank-opens-first-branch-in-gulshan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/sammilito-islami-bank-opens-first-branch-in-gulshan</guid>
-      <pubDate>Tue, 01 Dec 2026 16:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সম্মিলিত ইসলামী ব্যাংক PLC আজ ঢাকার গুলশানের সিম্ফনি টাওয়ারে তাদের প্রথম শাখা চালু করেছে।</description>
     </item>
   </channel>
 </rss>
