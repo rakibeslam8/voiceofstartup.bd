@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:32:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:32:05 GMT</lastBuildDate>
+    <item>
+      <title>Govt approves Tk15,332cr crude oil imports for 2027</title>
+      <link>https://www.voiceofstartup.bd/en/read/govt-approves-tk15-332cr-crude-oil-imports-for-2027</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/govt-approves-tk15-332cr-crude-oil-imports-for-2027</guid>
+      <pubDate>Wed, 02 Dec 2026 12:32:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Saudi Arabia, UAE to supply 7 lakh tonnes each under G2G arrangements.</description>
+    </item>
     <item>
       <title>Bangladesh cannot afford to sell products in the world market by dumping: Commerce Minister</title>
       <link>https://www.voiceofstartup.bd/en/read/bangladesh-cannot-afford-to-sell-products-in-the-world-market-by-dumpi</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 17:11:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>French sportswear brand, Decathlon, is keen to expand sourcing and investment and build long-term strategic cooperation in Bangladesh’s readymade garment (RMG) sector.</description>
-    </item>
-    <item>
-      <title>Mutual Trust Bank to provide cash management services to Ambala Foundation</title>
-      <link>https://www.voiceofstartup.bd/en/read/mutual-trust-bank-to-provide-cash-management-services-to-ambala-founda</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/mutual-trust-bank-to-provide-cash-management-services-to-ambala-founda</guid>
-      <pubDate>Tue, 01 Dec 2026 17:09:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Mutual Trust Bank PLC has signed an agreement with Ambala Foundation, a non-profit organisation in Dhaka, to provide automated cash management services through Host-to-Host (H2H) API integration.</description>
     </item>
   </channel>
 </rss>
