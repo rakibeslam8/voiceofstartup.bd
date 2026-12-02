@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:03:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:33:07 GMT</lastBuildDate>
+    <item>
+      <title>Warren Buffett: billionaire investor with simple tastes</title>
+      <link>https://www.voiceofstartup.bd/en/read/warren-buffett-billionaire-investor-with-simple-tastes</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/warren-buffett-billionaire-investor-with-simple-tastes</guid>
+      <pubDate>Wed, 02 Dec 2026 06:33:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Buffett, who died Tuesday at age 96, studiously rejected exotic financial vehicles, as well as the brass-knuckle tactics of corporate raiders, adopting instead a buy-and-hold strategy of long-term investment</description>
+    </item>
     <item>
       <title>Archroma appoints Imtiaz Ahmed Chowdhury as country director</title>
       <link>https://www.voiceofstartup.bd/en/read/archroma-appoints-imtiaz-ahmed-chowdhury-as-country-director</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 15:32:10 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>To get investors in the international sukuk market, Bangladesh should improve credit standards, legal reforms and ease the flow of foreign investment money.</description>
-    </item>
-    <item>
-      <title>Mongla Port sets record in cargo handling, profits Tk100.75cr</title>
-      <link>https://www.voiceofstartup.bd/en/read/mongla-port-sets-record-in-cargo-handling-profits-tk100-75cr</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/mongla-port-sets-record-in-cargo-handling-profits-tk100-75cr</guid>
-      <pubDate>Tue, 01 Dec 2026 15:02:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The port handled a record 12.251 million tonnes of cargo during the fiscal year, around 33% above its target. Its revenue stood at Taka 407.06 crore, while net profit reached Taka 100.75 crore.</description>
     </item>
   </channel>
 </rss>
