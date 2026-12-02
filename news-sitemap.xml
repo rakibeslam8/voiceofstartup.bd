@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bank-asia-s-net-profit-rises-34-in-january-september-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:34:04.459Z</news:publication_date>
+      <news:title>জানুয়ারি-সেপ্টেম্বর ২০২৬-এ ব্যাংক এশিয়ার নিট মুনাফা ৩৪% বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-s-net-profit-rises-34-in-january-september-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:34:04.459Z</news:publication_date>
+      <news:title>Bank Asia’s net profit rises 34% in January-September 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-stands-at-the-edge-of-a-major-trade-transition-dhl-express</loc>
     <news:news>
       <news:publication>
