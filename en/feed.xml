@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:44:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:02:07 GMT</lastBuildDate>
+    <item>
+      <title>Garment brands refuse to pay more for orders already agreed</title>
+      <link>https://www.voiceofstartup.bd/en/read/garment-brands-refuse-to-pay-more-for-orders-already-agreed</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/garment-brands-refuse-to-pay-more-for-orders-already-agreed</guid>
+      <pubDate>Wed, 02 Dec 2026 18:02:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Local garment exporters are trying to renegotiate prices for work orders already booked to cover the cost of recent wage hikes, but international retailers and brands are refusing to pay more.</description>
+    </item>
     <item>
       <title>Midland Bank launches ‘Visa Direct for Account’ service</title>
       <link>https://www.voiceofstartup.bd/en/read/midland-bank-launches-visa-direct-for-account-service</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 09:02:03 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Google DeepMind has introduced CellGemma, a new open AI model designed to predict how human cells respond to possible drug treatments, according to the company&#39;s official announcement.</description>
-    </item>
-    <item>
-      <title>Replacing entry-level jobs with AI is a mistake, says Amazon cloud chief</title>
-      <link>https://www.voiceofstartup.bd/en/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</guid>
-      <pubDate>Wed, 02 Dec 2026 08:32:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Companies that use AI to replace entry-level workers are making a mistake, Matt Garman, CEO of Amazon Web Services (AWS), told AFP in a recent interview.</description>
     </item>
   </channel>
 </rss>

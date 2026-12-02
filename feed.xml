@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:44:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:02:07 GMT</lastBuildDate>
+    <item>
+      <title>গার্মেন্টস ব্র্যান্ডগুলি ইতিমধ্যে সম্মত অর্ডারের জন্য আরও অর্থ প্রদান করতে অস্বীকার করে</title>
+      <link>https://www.voiceofstartup.bd/read/garment-brands-refuse-to-pay-more-for-orders-already-agreed</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/garment-brands-refuse-to-pay-more-for-orders-already-agreed</guid>
+      <pubDate>Wed, 02 Dec 2026 18:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>স্থানীয় পোশাক রপ্তানিকারকরা সাম্প্রতিক মজুরি বৃদ্ধির খরচ কভার করার জন্য ইতিমধ্যে বুক করা কাজের আদেশের জন্য মূল্য পুনর্বিবেচনা করার চেষ্টা করছে, কিন্তু আন্তর্জাতিক খুচরা বিক্রেতা এবং ব্র্যান্ডগুলি আরও বেশি দিতে অস্বীকার করছে।</description>
+    </item>
     <item>
       <title>মিডল্যান্ড ব্যাংক &#39;ভিসা ডাইরেক্ট ফর অ্যাকাউন্ট&#39; পরিষেবা চালু করেছে</title>
       <link>https://www.voiceofstartup.bd/read/midland-bank-launches-visa-direct-for-account-service</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 09:02:03 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>Google DeepMind CellGemma চালু করেছে, একটি নতুন ওপেন এআই মডেল যা ভবিষ্যদ্বাণী করার জন্য ডিজাইন করা হয়েছে যে কীভাবে মানব কোষগুলি সম্ভাব্য ওষুধের চিকিত্সার প্রতিক্রিয়া জানায়, কোম্পানির আনুষ্ঠানিক ঘোষণা অনুসারে।</description>
-    </item>
-    <item>
-      <title>অ্যামাজন ক্লাউড চিফ বলেছেন, AI দিয়ে এন্ট্রি-লেভেল চাকরি প্রতিস্থাপন করা একটি ভুল</title>
-      <link>https://www.voiceofstartup.bd/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</guid>
-      <pubDate>Wed, 02 Dec 2026 08:32:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>অ্যামাজন ওয়েব সার্ভিসেস (AWS) এর সিইও ম্যাট গারম্যান একটি সাম্প্রতিক সাক্ষাত্কারে এএফপিকে বলেছেন যে সংস্থাগুলি এন্ট্রি-লেভেল কর্মীদের প্রতিস্থাপনের জন্য AI ব্যবহার করে তারা ভুল করছে।</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/garment-brands-refuse-to-pay-more-for-orders-already-agreed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:02:07.287Z</news:publication_date>
+      <news:title>গার্মেন্টস ব্র্যান্ডগুলি ইতিমধ্যে সম্মত অর্ডারের জন্য আরও অর্থ প্রদান করতে অস্বীকার করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/garment-brands-refuse-to-pay-more-for-orders-already-agreed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:02:07.287Z</news:publication_date>
+      <news:title>Garment brands refuse to pay more for orders already agreed</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/midland-bank-launches-visa-direct-for-account-service</loc>
     <news:news>
       <news:publication>
@@ -2088,28 +2110,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T01:32:06.399Z</news:publication_date>
       <news:title>Sonali Bank sits on Tk85,000cr in unused funds as loan growth stalls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-introduces-barta-platform-for-foreign-currency-inland</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:05.345Z</news:publication_date>
-      <news:title>বৈদেশিক মুদ্রার অভ্যন্তরীণ এলসি লেনদেনে &#39;বার্তা&#39; প্ল্যাটফর্ম চালু করল বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-introduces-barta-platform-for-foreign-currency-inland</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:05.345Z</news:publication_date>
-      <news:title>Bangladesh Bank introduces BARTA platform for foreign currency inland LC transactions</news:title>
     </news:news>
   </url>
 </urlset>
