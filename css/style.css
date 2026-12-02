@@ -2167,12 +2167,12 @@ html.has-user .header-actions > .theme-toggle, html.has-user .header-actions > .
 @font-face { font-family: "VOSB Light"; font-weight: 300; font-style: normal; font-display: swap; src: url("/assets/fonts/hind-bn-300.woff2") format("woff2"); unicode-range: U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC; }
 @font-face { font-family: "VOSB Light"; font-weight: 300; font-style: normal; font-display: swap; src: url("/assets/fonts/hind-latin-300.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212; }
 html[lang="bn"] .prose, html[lang="bn"] .prose p, html[lang="bn"] .prose li, html[lang="bn"] .prose blockquote, html[lang="bn"] .prose td, html[lang="bn"] .prose th {
-  font-family: "VOSB Light", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: "VOSB Digits", "VOSB Light", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-weight: 300; letter-spacing: 0; word-spacing: 0; font-feature-settings: normal; font-kerning: normal; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased;
 }
 html[lang="bn"] .prose p, html[lang="bn"] .prose li, html[lang="bn"] .prose blockquote { font-size: 1.2rem; line-height: 1.95; color: #1d1a16; }
 html[lang="bn"] .prose p { margin-top: .85em; }
-html[lang="bn"] .prose strong, html[lang="bn"] .prose b { font-family: "Hind Siliguri", "VOSB Light", sans-serif; font-weight: 600; }
+html[lang="bn"] .prose strong, html[lang="bn"] .prose b { font-family: "VOSB Digits", "Hind Siliguri", "VOSB Light", sans-serif; font-weight: 600; }
 html[data-theme="dark"][lang="bn"] .prose p, html[data-theme="dark"][lang="bn"] .prose li, html[data-theme="dark"][lang="bn"] .prose blockquote { color: #e4e4e4; }
 /* phone = same size, weight and spacing as desktop (the owner likes the desktop look); iOS must not re-scale the text */
 html[lang="bn"] .prose { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
