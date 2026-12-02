@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:03:04 GMT</lastBuildDate>
+    <item>
+      <title>স্কুলে মিথুনের ব্যবহার নিয়ে অভিভাবকরা গুগলের বিরুদ্ধে মামলা করেছেন</title>
+      <link>https://www.voiceofstartup.bd/read/parents-sue-google-over-gemini-use-in-schools</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/parents-sue-google-over-gemini-use-in-schools</guid>
+      <pubDate>Wed, 02 Dec 2026 08:03:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>রয়টার্সের প্রতিবেদনে বলা হয়েছে, মার্কিন যুক্তরাষ্ট্রে অভিভাবকদের একটি দল গুগলের বিরুদ্ধে মামলা করেছে, কোম্পানীটি তার শ্রেণীকক্ষের পণ্য নীতিগুলিকে শিক্ষার্থীদের এআই চ্যাটবট, জেমিনি ব্যবহার করতে বাধ্য করার জন্য ডিজাইন করার অভিযোগ করেছে।</description>
+    </item>
     <item>
       <title>DHL এক্সপ্রেস €26m ঢাকা সুবিধা চালু করেছে, ২০টি বৈদ্যুতিক যান যোগ করেছে</title>
       <link>https://www.voiceofstartup.bd/read/dhl-express-opens-26m-dhaka-facility-adds-20-electric-vehicles</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 16:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সম্মিলিত ইসলামী ব্যাংক PLC আজ ঢাকার গুলশানের সিম্ফনি টাওয়ারে তাদের প্রথম শাখা চালু করেছে।</description>
-    </item>
-    <item>
-      <title>ইউনিমাসের আবাসন মেলা শুরু, ফ্ল্যাট বুকিংয়ে মূল্যছাড়সহ নানা উপহার</title>
-      <link>https://www.voiceofstartup.bd/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</guid>
-      <pubDate>Tue, 01 Dec 2026 16:02:07 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>প্রতিষ্ঠানটির ১৭তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে আয়োজিত এ মেলা চলবে ১৫ দিন। বর্তমানে ঢাকা ও আশপাশের বিভিন্ন এলাকায় আবাসন প্রকল্প বাস্তবায়ন করছে তারা।</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/parents-sue-google-over-gemini-use-in-schools</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:03:04.953Z</news:publication_date>
+      <news:title>স্কুলে মিথুনের ব্যবহার নিয়ে অভিভাবকরা গুগলের বিরুদ্ধে মামলা করেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/parents-sue-google-over-gemini-use-in-schools</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:03:04.953Z</news:publication_date>
+      <news:title>Parents sue Google over Gemini use in schools</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dhl-express-opens-26m-dhaka-facility-adds-20-electric-vehicles</loc>
     <news:news>
       <news:publication>
@@ -2330,28 +2352,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T09:02:05.312Z</news:publication_date>
       <news:title>BRAC Bank, Tufts University hold joint workshop on MSME financing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/european-asian-banks-to-boost-spending-on-data-repatriation-to-loosen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T08:03:06.953Z</news:publication_date>
-      <news:title>মার্কিন ক্লাউডনির্ভরতা কমাতে ‘ডেটা প্রত্যাবাসনে’ ব্যয় বাড়াবে ইউরোপ ও এশিয়ার ব্যাংকগুলো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/european-asian-banks-to-boost-spending-on-data-repatriation-to-loosen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T08:03:06.953Z</news:publication_date>
-      <news:title>European, Asian banks to boost spending on &#39;data repatriation&#39; to loosen dependence on US providers</news:title>
     </news:news>
   </url>
 </urlset>

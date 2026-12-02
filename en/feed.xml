@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:03:04 GMT</lastBuildDate>
+    <item>
+      <title>Parents sue Google over Gemini use in schools</title>
+      <link>https://www.voiceofstartup.bd/en/read/parents-sue-google-over-gemini-use-in-schools</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/parents-sue-google-over-gemini-use-in-schools</guid>
+      <pubDate>Wed, 02 Dec 2026 08:03:04 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>A group of parents in US has sued Google, accusing the company of designing its classroom product policies to force students into using its AI chatbot, Gemini, according to a Reuters report.</description>
+    </item>
     <item>
       <title>DHL Express opens €26m Dhaka facility, adds 20 electric vehicles</title>
       <link>https://www.voiceofstartup.bd/en/read/dhl-express-opens-26m-dhaka-facility-adds-20-electric-vehicles</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 16:32:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Sammilito Islami Bank PLC today opened its first branch at Symphony Tower in Gulshan, Dhaka.</description>
-    </item>
-    <item>
-      <title>Unimas housing fair starts, various gifts including discounts on flat bookings</title>
-      <link>https://www.voiceofstartup.bd/en/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</guid>
-      <pubDate>Tue, 01 Dec 2026 16:02:07 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>Organized on the occasion of the 17th anniversary of the institution, this fair will last for 15 days. They are currently implementing housing projects in Dhaka and surrounding areas.</description>
     </item>
   </channel>
 </rss>
