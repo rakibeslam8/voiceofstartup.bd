@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/exporting-pickles-to-19-countries-starting-from-just-tk-300</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:52:00.000Z</news:publication_date>
+      <news:title>মাত্র ৩০০ টাকা থেকে শুরু এখন ১৯ দেশে আচার রপ্তানি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/exporting-pickles-to-19-countries-starting-from-just-tk-300</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:52:00.000Z</news:publication_date>
+      <news:title>Exporting pickles to 19 countries starting from just Tk 300</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/gabtali-narayanganj-new-metro-rail-cost-61-thousand-crores-government</loc>
     <news:news>
       <news:publication>
@@ -878,28 +900,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T11:32:07.754Z</news:publication_date>
       <news:title>Apple alleges former executive took trade secrets to OpenAI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/exporting-pickles-to-19-countries-starting-from-just-tk-300</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:52:00.000Z</news:publication_date>
-      <news:title>মাত্র ৩০০ টাকা থেকে শুরু এখন ১৯ দেশে আচার রপ্তানি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/exporting-pickles-to-19-countries-starting-from-just-tk-300</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T10:52:00.000Z</news:publication_date>
-      <news:title>Exporting pickles to 19 countries starting from just Tk 300</news:title>
     </news:news>
   </url>
   <url>
