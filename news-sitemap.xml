@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/amazon-launches-new-open-weights-ai-model-for-coding</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:02:04.035Z</news:publication_date>
+      <news:title>অ্যামাজন কোডিংয়ের জন্য নতুন ওপেন-ওয়েট এআই মডেল চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/amazon-launches-new-open-weights-ai-model-for-coding</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:02:04.035Z</news:publication_date>
+      <news:title>Amazon launches new open-weights AI model for coding</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/warren-buffett-billionaire-investor-with-simple-tastes</loc>
     <news:news>
       <news:publication>

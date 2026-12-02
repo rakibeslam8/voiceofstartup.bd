@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:33:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:02:04 GMT</lastBuildDate>
+    <item>
+      <title>অ্যামাজন কোডিংয়ের জন্য নতুন ওপেন-ওয়েট এআই মডেল চালু করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/amazon-launches-new-open-weights-ai-model-for-coding</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/amazon-launches-new-open-weights-ai-model-for-coding</guid>
+      <pubDate>Wed, 02 Dec 2026 07:02:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>Amazon Ergo চালু করেছে, এন্টারপ্রাইজ কোডিং এবং এজেন্ট কাজের জন্য নির্মিত একটি নতুন এআই মডেল।</description>
+    </item>
     <item>
       <title>ওয়ারেন বাফেট: সহজ রুচি সহ বিলিয়নিয়ার বিনিয়োগকারী</title>
       <link>https://www.voiceofstartup.bd/read/warren-buffett-billionaire-investor-with-simple-tastes</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 15:34:05 GMT</pubDate>
       <category>আন্তর্জাতিক স্টার্টআপ</category>
       <description>Adfinix Limited, একটি বাংলাদেশ-ভিত্তিক বিজ্ঞাপন প্রযুক্তি (AdTech) এবং উদ্ভাবনী সংস্থা, &quot;Forbes India DGEMS ২০২৬ Select ২০০&quot; এর মধ্যে নামকরণ করা হয়েছে, একটি বিশ্বব্যাপী তালিকা যা আন্তর্জাতিক সম্প্রসারণের সম্ভাবনা সহ উচ্চ-সম্ভাব্য ব্যবসার স্বীকৃতি দেয়৷</description>
-    </item>
-    <item>
-      <title>বাংলাদেশের ঋণমান না বাড়লে আন্তর্জাতিক সুকুক বাজার থেকে বিনিয়োগকারী পাওয়া কঠিন হবে</title>
-      <link>https://www.voiceofstartup.bd/read/if-bangladesh-s-credit-rating-does-not-improve-it-will-be-difficult-to</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/if-bangladesh-s-credit-rating-does-not-improve-it-will-be-difficult-to</guid>
-      <pubDate>Tue, 01 Dec 2026 15:32:10 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আন্তর্জাতিক সুকুক বাজারে বিনিয়োগকারী পেতে বাংলাদেশের উচিত, ঋণমান বাড়ানো, আইনি সংস্কার ও বিদেশি বিনিয়োগের অর্থ আনা–নেওয়া সহজ করা।</description>
     </item>
   </channel>
 </rss>
