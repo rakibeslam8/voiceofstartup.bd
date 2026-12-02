@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:04:07 GMT</lastBuildDate>
+    <item>
+      <title>Four business leaders, enterprises honoured at the 24th Bangladesh Business Awards</title>
+      <link>https://www.voiceofstartup.bd/en/read/four-business-leaders-enterprises-honoured-at-the-24th-bangladesh-busi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/four-business-leaders-enterprises-honoured-at-the-24th-bangladesh-busi</guid>
+      <pubDate>Wed, 02 Dec 2026 16:04:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The recognitions were given in four categories: Business Person of the Year, Best Enterprise of the Year, Best Financial Institution of the Year and Outstanding Woman in Business.</description>
+    </item>
     <item>
       <title>Lenders can now transfer pledged shares without BSEC approval</title>
       <link>https://www.voiceofstartup.bd/en/read/lenders-can-now-transfer-pledged-shares-without-bsec-approval</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 02:32:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The 30-kilometre line will run from Gabtali to Narayanganj via Old Dhaka and Demra. Loans may come from the World Bank, the ADB or South Korea.</description>
-    </item>
-    <item>
-      <title>Break on foreign project loans as debt burden balloons</title>
-      <link>https://www.voiceofstartup.bd/en/read/break-on-foreign-project-loans-as-debt-burden-balloons</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/break-on-foreign-project-loans-as-debt-burden-balloons</guid>
-      <pubDate>Tue, 01 Dec 2026 20:02:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Govt cuts foreign project loan by Tk35,000cr as debt servicing doubles inflows.</description>
     </item>
   </channel>
 </rss>
