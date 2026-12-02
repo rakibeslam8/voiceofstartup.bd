@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:04:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:32:06 GMT</lastBuildDate>
+    <item>
+      <title>সোনার দাম সকালে কমে সন্ধ্যায় বেড়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/gold-prices-fell-in-the-morning-and-rose-in-the-evening</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/gold-prices-fell-in-the-morning-and-rose-in-the-evening</guid>
+      <pubDate>Wed, 02 Dec 2026 16:32:06 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>গত ফেব্রুয়ারিতে পরপর দুই দিন সকাল ও বিকেলে সোনার দাম পরিবর্তন করা হয়।</description>
+    </item>
     <item>
       <title>২৪তম বাংলাদেশ বিজনেস অ্যাওয়ার্ডে সম্মানিত চার ব্যবসায়ী নেতা, উদ্যোগ</title>
       <link>https://www.voiceofstartup.bd/read/four-business-leaders-enterprises-honoured-at-the-24th-bangladesh-busi</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 02:52:00 GMT</pubDate>
       <category>ফাউন্ডার স্টোরি</category>
       <description>করোনাকালে স্বামীর চাকরি হারানোর পর সংসারের হাল ধরতে রান্নাঘর থেকেই যাত্রা শুরু। শাশুড়ির রেসিপিতে তৈরি ‘আরএম ফুড কর্নার’-এর গরুর মাংসের আচার থেকে এখন মাসিক মুনাফা প্রায় সাড়ে তিন লাখ টাকা। ২০২০ সাল।</description>
-    </item>
-    <item>
-      <title>গাবতলী–নারায়ণগঞ্জ নতুন মেট্রোরেলে খরচ ৬১ হাজার কোটি টাকা, ঋণদাতা খুঁজছে সরকার</title>
-      <link>https://www.voiceofstartup.bd/read/gabtali-narayanganj-new-metro-rail-cost-61-thousand-crores-government</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/gabtali-narayanganj-new-metro-rail-cost-61-thousand-crores-government</guid>
-      <pubDate>Wed, 02 Dec 2026 02:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>৩০ কিলোমিটার দীর্ঘ লাইনটি গাবতলী থেকে পুরান ঢাকা–ডেমরা হয়ে নারায়ণগঞ্জ পর্যন্ত যাবে। এ জন্য বিশ্বব্যাংক, এডিবি বা দক্ষিণ কোরিয়া থেকে ঋণ নেওয়া হতে পারে।</description>
     </item>
   </channel>
 </rss>
