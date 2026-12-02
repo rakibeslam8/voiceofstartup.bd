@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/economy-needs-democracy-to-make-politics-sustainable-said-finance-mini</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:02:05.470Z</news:publication_date>
+      <news:title>রাজনীতি টেকসই করতে অর্থনীতিতে গণতন্ত্র লাগবে, বললেন অর্থমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/economy-needs-democracy-to-make-politics-sustainable-said-finance-mini</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:02:05.470Z</news:publication_date>
+      <news:title>Economy needs democracy to make politics sustainable, said Finance Minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-is-making-cyberattacks-on-banks-worse-warns-swiss-regulator</loc>
     <news:news>
       <news:publication>
@@ -2264,50 +2286,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T10:32:05.762Z</news:publication_date>
       <news:title>Daffodil Computers to form subsidiary to run ICT projects</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/student-banking-accounts-up-50-in-a-year-amid-policy-initiatives</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T10:03:04.770Z</news:publication_date>
-      <news:title>নীতিগত উদ্যোগে এক বছরে শিক্ষার্থীদের ব্যাংক হিসাব ৫০ শতাংশ বেড়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/student-banking-accounts-up-50-in-a-year-amid-policy-initiatives</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T10:03:04.770Z</news:publication_date>
-      <news:title>Student banking accounts up 50% in a year amid policy initiatives</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-to-go-to-europe-including-london-rome-from-dhaka-and-chattogram-in</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T10:02:06.461Z</news:publication_date>
-      <news:title>এয়ার অ্যারাবিয়ায় ঢাকা ও চট্টগ্রাম থেকে লন্ডন, রোমসহ ইউরোপে যাবেন যেভাবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-to-go-to-europe-including-london-rome-from-dhaka-and-chattogram-in</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T10:02:06.461Z</news:publication_date>
-      <news:title>Air Arabia expands Europe network: how to fly from Dhaka and Chattogram to London, Rome and beyond</news:title>
     </news:news>
   </url>
 </urlset>
