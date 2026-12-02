@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:02:03 GMT</lastBuildDate>
+    <item>
+      <title>Google unveils AI model for cancer research</title>
+      <link>https://www.voiceofstartup.bd/en/read/google-unveils-ai-model-for-cancer-research</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/google-unveils-ai-model-for-cancer-research</guid>
+      <pubDate>Wed, 02 Dec 2026 09:02:03 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Google DeepMind has introduced CellGemma, a new open AI model designed to predict how human cells respond to possible drug treatments, according to the company&#39;s official announcement.</description>
+    </item>
     <item>
       <title>Replacing entry-level jobs with AI is a mistake, says Amazon cloud chief</title>
       <link>https://www.voiceofstartup.bd/en/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 17:03:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>A looming wave of liquefied natural gas (LNG) set to hit the market by 2030 presents energy-importing nations burnt by the Iran war with an economic temptation that may simply be too big to resist.</description>
-    </item>
-    <item>
-      <title>Garment exports have declined marginally due to the labor movement</title>
-      <link>https://www.voiceofstartup.bd/en/read/garment-exports-have-declined-marginally-due-to-the-labor-movement</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/garment-exports-have-declined-marginally-due-to-the-labor-movement</guid>
-      <pubDate>Tue, 01 Dec 2026 17:02:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Exports of ready-made garments declined, but the top four sectors increased. Out of this the highest growth of about 38 percent has been in jute and jute products.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/google-unveils-ai-model-for-cancer-research</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:02:03.912Z</news:publication_date>
+      <news:title>ক্যান্সার গবেষণার জন্য AI মডেল উন্মোচন করেছে গুগল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/google-unveils-ai-model-for-cancer-research</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:02:03.912Z</news:publication_date>
+      <news:title>Google unveils AI model for cancer research</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</loc>
     <news:news>
       <news:publication>
@@ -2352,28 +2374,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T09:03:04.493Z</news:publication_date>
       <news:title>Madhumati Bank holds annual risk conference</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/a-joint-workshop-of-brac-bank-and-tufts-university-usa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T09:02:05.312Z</news:publication_date>
-      <news:title>ব্র্যাক ব্যাংক ও যুক্তরাষ্ট্রের টাফটস বিশ্ববিদ্যালয়ের যৌথ কর্মশালা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/a-joint-workshop-of-brac-bank-and-tufts-university-usa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T09:02:05.312Z</news:publication_date>
-      <news:title>BRAC Bank, Tufts University hold joint workshop on MSME financing</news:title>
     </news:news>
   </url>
 </urlset>
