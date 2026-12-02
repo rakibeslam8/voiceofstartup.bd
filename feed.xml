@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:04:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:32:04 GMT</lastBuildDate>
+    <item>
+      <title>‘ফোর্বস ইন্ডিয়া ডিজিইএমএসের সিলেক্ট ২০০’ তালিকায় অ্যাডফিনিক্স</title>
+      <link>https://www.voiceofstartup.bd/read/adfinix-in-the-forbes-india-dgems-select-200-list</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/adfinix-in-the-forbes-india-dgems-select-200-list</guid>
+      <pubDate>Wed, 02 Dec 2026 18:32:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অ্যাডফিনিক্স ‘ফোর্বস ইন্ডিয়া ডিজিইএমএস ২০২৬ সিলেক্ট ২০০’ তালিকায় স্থান পেয়েছে।</description>
+    </item>
     <item>
       <title>পর্যটন ও আতিথেয়তা শিল্পের পেশাজীবীদের সম্মাননা দিল ওয়ার্ল্ড ইউনিভার্সিটি</title>
       <link>https://www.voiceofstartup.bd/read/world-university-honors-professionals-in-the-tourism-and-hospitality-i</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 10:02:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আজ বুধবার রাজধানীর আগারগাঁওয়ের বাংলাদেশ এনজিও ফাউন্ডেশন ভবনে আয়োজিত ২২তম ‘বাংলাদেশ এনজিও ফাউন্ডেশন দিবস’ পালন অনুষ্ঠানে প্রধান অতিথির বক্তব্যে অর্থমন্ত্রী এ কথা বলেন।</description>
-    </item>
-    <item>
-      <title>সুইস নিয়ন্ত্রক সতর্ক করেছে, এআই ব্যাংকগুলিতে সাইবার আক্রমণ আরও খারাপ করে তুলছে</title>
-      <link>https://www.voiceofstartup.bd/read/ai-is-making-cyberattacks-on-banks-worse-warns-swiss-regulator</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-is-making-cyberattacks-on-banks-worse-warns-swiss-regulator</guid>
-      <pubDate>Wed, 02 Dec 2026 09:33:05 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>সুইজারল্যান্ডের আর্থিক নিয়ন্ত্রক বলেছে যে এআই ব্যাঙ্কগুলির উপর সাইবার আক্রমণ আরও খারাপ করে তুলছে, তার প্রতিরক্ষা জোরদার করার জন্য খাতের উপর চাপ বাড়াচ্ছে।</description>
     </item>
   </channel>
 </rss>
