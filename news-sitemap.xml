@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/board-of-fbcci-is-not-growing-business-is-not-leader</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:33:04.005Z</news:publication_date>
+      <news:title>এফবিসিসিআইয়ের পর্ষদ বড় হচ্ছে না, ব্যবসা না থাকলে নেতা নয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/board-of-fbcci-is-not-growing-business-is-not-leader</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:33:04.005Z</news:publication_date>
+      <news:title>Board of FBCCI is not growing, business is not leader</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/gold-is-so-valued-around-the-world-why-warren-buffett-was-not-in-favor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:32:07.988Z</news:publication_date>
+      <news:title>বিশ্বজুড়ে সোনার এত কদর, ওয়ারেন বাফেট কেন সোনায় বিনিয়োগের পক্ষে ছিলেন না</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/gold-is-so-valued-around-the-world-why-warren-buffett-was-not-in-favor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:32:07.988Z</news:publication_date>
+      <news:title>Gold is so valued around the world, why Warren Buffett was not in favor of investing in gold</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/gold-prices-fell-in-the-morning-and-rose-in-the-evening</loc>
     <news:news>
       <news:publication>
@@ -2044,28 +2088,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T17:34:07.374Z</news:publication_date>
       <news:title>Ctg port urges stakeholders to ensure 24-hour operations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/clean-energy-advocates-seek-40-budget-for-renewables</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:32:07.031Z</news:publication_date>
-      <news:title>জ্বালানি বাজেটের ৪০ শতাংশ নবায়নযোগ্য শক্তিতে চান পরিচ্ছন্ন জ্বালানির প্রবক্তারা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/clean-energy-advocates-seek-40-budget-for-renewables</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:32:07.031Z</news:publication_date>
-      <news:title>Clean energy advocates seek 40% budget for renewables</news:title>
     </news:news>
   </url>
 </urlset>
