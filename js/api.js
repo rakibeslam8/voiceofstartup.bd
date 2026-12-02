@@ -60,6 +60,14 @@
     return (await res.json()).map(normalize);
   }
 
+  /* the newest stories of ONE topic (home page sections: a topic whose stories are older than the newest 200 still gets its full set of cards) */
+  async function listByCat(cat, limit) {
+    if (!configured || !/^[a-z0-9_-]+$/.test(cat || "")) return [];
+    const res = await rest(`posts?select=${LIST_COLS}&category=eq.${encodeURIComponent(cat)}&order=publish_at.desc&limit=${Math.min(limit || 8, 24)}`);
+    if (!res.ok) throw new Error("posts " + res.status);
+    return (await res.json()).map(normalize);
+  }
+
   /* server-side search - only used once the site has more stories than the list loads up front */
   async function searchPosts(q) {
     if (!configured) return [];
@@ -209,5 +217,5 @@
     return res.json();
   }
 
-  window.VOSB_API = { configured, normalize, listPosts, listOlder, searchPosts, getPost, trackView, trackShare, trackVisit, trackApp, listAds, cachedAds, adImpression, adClick, subscribe, unsubscribe };
+  window.VOSB_API = { configured, normalize, listPosts, listOlder, listByCat, searchPosts, getPost, trackView, trackShare, trackVisit, trackApp, listAds, cachedAds, adImpression, adClick, subscribe, unsubscribe };
 })();

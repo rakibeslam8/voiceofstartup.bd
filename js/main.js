@@ -502,11 +502,24 @@
     return mr + src + fol;
   });
 
+  /* home sections: POSTS holds only the newest 200 stories and auto-publish adds 100+ a day, so a topic with older stories (Founder Stories, Funding ...)
+     would show 4 cards or no section at all. Every topic short of 8 stories in POSTS therefore loads its own newest 8 (CATX); the sections wait for that one round trip. */
+  const CATX = {}; let catxState = "idle";
+  function loadCatX() {
+    if (catxState !== "idle" || postsState !== "ready" || !API || !API.listByCat || !document.getElementById("home-cats")) return;
+    const need = C.categories.filter((c) => POSTS.filter((p) => p.cat === c.id).length < 8);
+    if (!need.length) { catxState = "done"; return; }
+    catxState = "busy";
+    Promise.all(need.map((c) => API.listByCat(c.id, 8).then((rows) => { CATX[c.id] = rows; }).catch(() => {}))).then(() => { catxState = "done"; refresh(); });
+  }
   mount("home-cats", () => {
     if (postsState !== "ready") return "";
+    loadCatX();
+    if (catxState === "busy") return "";
     const { seen } = homeSets();
     const secs = C.categories.map((c) => {
-      const all = POSTS.filter((p) => p.cat === c.id);
+      const mine = POSTS.filter((p) => p.cat === c.id), have = new Set(mine.map((p) => p.slug));
+      const all = mine.concat((CATX[c.id] || []).filter((p) => !have.has(p.slug))).sort((a, b) => toDate(b.date) - toDate(a.date));
       if (all.length < 4) return null;
       const fresh = all.filter((p) => !seen.has(p.slug));
       if (fresh.length < 2) return null;                       // skip a topic whose stories are all shown above
