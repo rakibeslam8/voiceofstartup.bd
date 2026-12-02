@@ -9,7 +9,7 @@
   --bg: #f4f4f2; --card: #fff; --text: #141414; --muted: #5d5d5d; --line: #e4e4e0;
   --radius: 16px; --shadow: 0 4px 18px rgba(0,0,0,.06);
   --font-body: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-head: "Baloo Da 2", "Hind Siliguri", system-ui, sans-serif;
+  --font-head: "VOSB Digits", "Baloo Da 2", "Hind Siliguri", system-ui, sans-serif;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body.adm { font-family: var(--font-body); background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; min-height: 100vh; }
@@ -358,7 +358,7 @@ table.t td.n, table.t th.n { text-align: right; }
 :root {
   --bg: #faefe0; --card: #fbf1e3; --line: #e8dac6; --orange-soft: #fbe6d3; --muted: #5f564b; --text: #17120d;
   --font-body: "VOSB Digits", "Source Sans 3", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-head: "Noto Serif", "Noto Serif Bengali", "Hind Siliguri", Georgia, "Times New Roman", serif;
+  --font-head: "VOSB Digits", "Noto Serif", "Noto Serif Bengali", "Hind Siliguri", Georgia, "Times New Roman", serif;
 }
 body.adm { background: var(--bg); color: var(--text); font-weight: 500; }
 h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 800; letter-spacing: -.01em; }

@@ -19,7 +19,7 @@
   --radius: 18px;
   --shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
   --font-body: "Noto Sans", "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-head: "Noto Sans", "Noto Sans Bengali", "Baloo Da 2", "Hind Siliguri", system-ui, sans-serif;
+  --font-head: "VOSB Digits", "Noto Sans", "Noto Sans Bengali", "Baloo Da 2", "Hind Siliguri", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1634,7 +1634,7 @@ h1, h2, h3, h4, .pt h3, .nc h3, .fx h3, .sc h3, .mr-t, .mr2-t, .list-h, .sec-hea
   --muted: #5f564b;
   --orange-soft: #fbe6d3;
   --font-body: "Source Sans 3", "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-head: "Noto Serif", "Noto Serif Bengali", "Hind Siliguri", Georgia, "Times New Roman", serif;
+  --font-head: "VOSB Digits", "Noto Serif", "Noto Serif Bengali", "Hind Siliguri", Georgia, "Times New Roman", serif;
 }
 body { font-size: 1.04rem; }
 h1, h2, h3, h4, .pt h3, .nc h3, .fx h3, .sc h3, .mr-t, .mr2-t, .list-h, .sec-head h2, .tile h3 { font-family: var(--font-head); font-weight: 800; letter-spacing: -.01em; }
@@ -1734,7 +1734,7 @@ html[data-theme="dark"] :is(.pt-meta, .pt-body p, .nc p, .post-excerpt) { color:
 .nav a, .nav-dd summary { font-family: var(--font-head); font-weight: 700; letter-spacing: -.005em; }
 
 /* ===== article reading text: previous sans (Inter / Hind Siliguri), titles stay serif ===== */
-.prose, .prose p, .prose li, .prose blockquote, .prose td, .prose th { font-family: "Inter", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif; }
+.prose, .prose p, .prose li, .prose blockquote, .prose td, .prose th { font-family: "VOSB Digits", "Inter", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif; }
 .prose p, .prose li, .prose blockquote { font-weight: 400; color: #231c14; }
 html[data-theme="dark"] .prose p, html[data-theme="dark"] .prose li, html[data-theme="dark"] .prose blockquote { color: #e4e4e4; }
 .prose h2, .prose h3, .prose h4 { font-family: var(--font-head); }
@@ -1763,7 +1763,7 @@ html[data-theme="dark"] .page-hero { background: var(--card); }
 :root {
   --font-body: "VOSB Digits", "Source Sans 3", "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-.prose, .prose p, .prose li, .prose blockquote, .prose td, .prose th { font-family: "Inter", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif; }
+.prose, .prose p, .prose li, .prose blockquote, .prose td, .prose th { font-family: "VOSB Digits", "Inter", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif; }
 
 /* logo never gets squeezed or cropped */
 .brand { flex: none; }
