@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:03:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:32:07 GMT</lastBuildDate>
+    <item>
+      <title>বিকাশ গ্রাহকেরা শাহজালাল ইসলামী ব্যাংকে ডিপিএস করতে পারবেন</title>
+      <link>https://www.voiceofstartup.bd/read/bikash-customers-can-do-dps-at-shahjalal-islami-bank</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bikash-customers-can-do-dps-at-shahjalal-islami-bank</guid>
+      <pubDate>Wed, 02 Dec 2026 14:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিকাশ অ্যাপের মাধ্যমে গ্রাহকেরা শাহজালাল ইসলামী ব্যাংকে ১২ থেকে ৪৮ মাস মেয়াদে মাসিক ৫০০ থেকে ২০ হাজার টাকা পর্যন্ত সঞ্চয় করতে পারবেন।</description>
+    </item>
     <item>
       <title>বৈদেশিক সাহায্য কমানোর মধ্যেও বাংলাদেশকে অভ্যন্তরীণ সক্ষমতা গড়ে তুলতে হবে</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-must-build-domestic-capacity-amid-foreign-aid-cuts</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 17:34:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বাংলাদেশের পণ্যদ্রব্য রপ্তানি নভেম্বরে বছরে প্রায় ৩ শতাংশ বেড়ে $৪ বিলিয়ন হয়েছে, কারণ ফার্মাসিউটিক্যালস এবং পাট ও পাটজাত পণ্য উদ্ধারে এসেছে, পোশাকের চালানে পতনকে অফসেট করে।</description>
-    </item>
-    <item>
-      <title>সেমিকন্ডাক্টর ডিজাইন সেবা রপ্তানিতে নগদ সহায়তা পাওয়া যাবে</title>
-      <link>https://www.voiceofstartup.bd/read/cash-assistance-available-for-export-of-semiconductor-design-services</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cash-assistance-available-for-export-of-semiconductor-design-services</guid>
-      <pubDate>Tue, 01 Dec 2026 17:33:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>কেন্দ্রীয় ব্যাংকের প্রজ্ঞাপন</description>
     </item>
   </channel>
 </rss>
