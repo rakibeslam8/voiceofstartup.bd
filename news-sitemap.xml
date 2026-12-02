@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/operations-at-chattogram-port-s-nct-halted-as-workers-protest</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:31:04.907Z</news:publication_date>
+      <news:title>শ্রমিকদের বিক্ষোভে চট্টগ্রাম বন্দরের এনসিটিতে কার্যক্রম বন্ধ রয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/operations-at-chattogram-port-s-nct-halted-as-workers-protest</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:31:04.907Z</news:publication_date>
+      <news:title>Operations at Chattogram port&#39;s NCT halted as workers protest</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/adfinix-in-the-forbes-india-dgems-select-200-list</loc>
     <news:news>
       <news:publication>
