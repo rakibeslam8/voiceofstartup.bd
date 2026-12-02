@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:44:06 GMT</lastBuildDate>
+    <item>
+      <title>মিডল্যান্ড ব্যাংক &#39;ভিসা ডাইরেক্ট ফর অ্যাকাউন্ট&#39; পরিষেবা চালু করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/midland-bank-launches-visa-direct-for-account-service</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/midland-bank-launches-visa-direct-for-account-service</guid>
+      <pubDate>Wed, 02 Dec 2026 17:44:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>মিডল্যান্ড ব্যাংক পিএলসি, ভিসার সাথে অংশীদারিত্বে, দ্রুত এবং আরও সুবিধাজনক আন্তঃসীমান্ত অর্থ প্রদানের সুবিধার্থে &quot;অ্যাকাউন্টের জন্য ভিসা ডাইরেক্ট&quot; নামে একটি পরিষেবা চালু করেছে।</description>
+    </item>
     <item>
       <title>বাংলাদেশকে এখন খরচ নয় সামর্থ্য নিয়ে প্রতিযোগিতা করতে হবে</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-must-now-compete-on-capability-not-cost</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 08:32:04 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>অ্যামাজন ওয়েব সার্ভিসেস (AWS) এর সিইও ম্যাট গারম্যান একটি সাম্প্রতিক সাক্ষাত্কারে এএফপিকে বলেছেন যে সংস্থাগুলি এন্ট্রি-লেভেল কর্মীদের প্রতিস্থাপনের জন্য AI ব্যবহার করে তারা ভুল করছে।</description>
-    </item>
-    <item>
-      <title>স্কুলে মিথুনের ব্যবহার নিয়ে অভিভাবকরা গুগলের বিরুদ্ধে মামলা করেছেন</title>
-      <link>https://www.voiceofstartup.bd/read/parents-sue-google-over-gemini-use-in-schools</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/parents-sue-google-over-gemini-use-in-schools</guid>
-      <pubDate>Wed, 02 Dec 2026 08:03:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>রয়টার্সের প্রতিবেদনে বলা হয়েছে, মার্কিন যুক্তরাষ্ট্রে অভিভাবকদের একটি দল গুগলের বিরুদ্ধে মামলা করেছে, কোম্পানীটি তার শ্রেণীকক্ষের পণ্য নীতিগুলিকে শিক্ষার্থীদের এআই চ্যাটবট, জেমিনি ব্যবহার করতে বাধ্য করার জন্য ডিজাইন করার অভিযোগ করেছে।</description>
     </item>
   </channel>
 </rss>

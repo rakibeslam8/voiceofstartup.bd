@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:44:06 GMT</lastBuildDate>
+    <item>
+      <title>Midland Bank launches ‘Visa Direct for Account’ service</title>
+      <link>https://www.voiceofstartup.bd/en/read/midland-bank-launches-visa-direct-for-account-service</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/midland-bank-launches-visa-direct-for-account-service</guid>
+      <pubDate>Wed, 02 Dec 2026 17:44:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Midland Bank PLC, in partnership with Visa, launched a service called “Visa Direct for Account” to facilitate faster and more convenient cross-border payments.</description>
+    </item>
     <item>
       <title>Bangladesh must now compete on capability, not cost</title>
       <link>https://www.voiceofstartup.bd/en/read/bangladesh-must-now-compete-on-capability-not-cost</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 08:32:04 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Companies that use AI to replace entry-level workers are making a mistake, Matt Garman, CEO of Amazon Web Services (AWS), told AFP in a recent interview.</description>
-    </item>
-    <item>
-      <title>Parents sue Google over Gemini use in schools</title>
-      <link>https://www.voiceofstartup.bd/en/read/parents-sue-google-over-gemini-use-in-schools</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/parents-sue-google-over-gemini-use-in-schools</guid>
-      <pubDate>Wed, 02 Dec 2026 08:03:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>A group of parents in US has sued Google, accusing the company of designing its classroom product policies to force students into using its AI chatbot, Gemini, according to a Reuters report.</description>
     </item>
   </channel>
 </rss>
