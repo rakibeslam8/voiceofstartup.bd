@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:02:07 GMT</lastBuildDate>
+    <item>
+      <title>ব্যাংকগুলিকে ক্লায়েন্টদের বিদেশী আয় বিদেশে রেখে রিপোর্ট করতে বলা হয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/banks-asked-to-report-clients-keeping-foreign-earnings-abroad</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/banks-asked-to-report-clients-keeping-foreign-earnings-abroad</guid>
+      <pubDate>Wed, 02 Dec 2026 15:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>একটি নতুন নির্দেশনার অধীনে, বিবি ব্যাংকগুলিকে গ্রাহকদের ব্যবসায়িক কার্যক্রম, বিদেশী আয়ের উত্স এবং ব্যাংকিং চ্যানেলের মাধ্যমে প্রাপ্ত রেমিট্যান্সগুলি বৈদেশিক মুদ্রার বিধিবিধানের সম্ভাব্য লঙ্ঘন সনাক্ত করতে বলেছে।</description>
+    </item>
     <item>
       <title>বিকাশ গ্রাহকেরা শাহজালাল ইসলামী ব্যাংকে ডিপিএস করতে পারবেন</title>
       <link>https://www.voiceofstartup.bd/read/bikash-customers-can-do-dps-at-shahjalal-islami-bank</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 17:35:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সারাদেশে ব্যবসায়িক নেতৃত্ব এবং উদ্যোক্তা অর্জনে শ্রেষ্ঠত্বের স্বীকৃতিস্বরূপ বাংলাদেশ বিজনেস অ্যাওয়ার্ডের ২৪তম আসর আজ অনুষ্ঠিত হবে।</description>
-    </item>
-    <item>
-      <title>রপ্তানি বেড়েছে প্রায় ৩%</title>
-      <link>https://www.voiceofstartup.bd/read/exports-rise-nearly-3</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/exports-rise-nearly-3</guid>
-      <pubDate>Tue, 01 Dec 2026 17:34:10 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশের পণ্যদ্রব্য রপ্তানি নভেম্বরে বছরে প্রায় ৩ শতাংশ বেড়ে $৪ বিলিয়ন হয়েছে, কারণ ফার্মাসিউটিক্যালস এবং পাট ও পাটজাত পণ্য উদ্ধারে এসেছে, পোশাকের চালানে পতনকে অফসেট করে।</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-asked-to-report-clients-keeping-foreign-earnings-abroad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:02:07.699Z</news:publication_date>
+      <news:title>ব্যাংকগুলিকে ক্লায়েন্টদের বিদেশী আয় বিদেশে রেখে রিপোর্ট করতে বলা হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-asked-to-report-clients-keeping-foreign-earnings-abroad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:02:07.699Z</news:publication_date>
+      <news:title>Banks asked to report clients keeping foreign earnings abroad</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bikash-customers-can-do-dps-at-shahjalal-islami-bank</loc>
     <news:news>
       <news:publication>
@@ -2110,72 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T15:32:06.295Z</news:publication_date>
       <news:title>Govt to cut tax rates for textile, agriculture, livestock, fisheries sectors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/amazon-unveils-ai-native-apps-to-rival-microsoft-and-google</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:04:04.072Z</news:publication_date>
-      <news:title>মাইক্রোসফট ও গুগলকে টেক্কা দিতে এআই-নির্ভর অ্যাপ আনল অ্যামাজন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/amazon-unveils-ai-native-apps-to-rival-microsoft-and-google</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:04:04.072Z</news:publication_date>
-      <news:title>Amazon unveils AI-native apps to rival Microsoft and Google</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-h-m-says-about-order-shifts-price-adjustments-in-bangladesh-s-gar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:03:05.502Z</news:publication_date>
-      <news:title>অর্ডার স্থানান্তর ও দর সমন্বয় নিয়ে যা বলছে এইচঅ্যান্ডএম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-h-m-says-about-order-shifts-price-adjustments-in-bangladesh-s-gar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:03:05.502Z</news:publication_date>
-      <news:title>What H&amp;M says about order shifts, price adjustments in Bangladesh&#39;s garment sector</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/malaysia-s-tlive-is-now-on-foodpanda-customers-from-dhaka-and-chattogr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:02:08.283Z</news:publication_date>
-      <news:title>মালয়েশিয়ার টিলাইভ এখন ফুডপ্যান্ডায়, অর্ডার করতে পারবেন ঢাকা ও চট্টগ্রামের ক্রেতারা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/malaysia-s-tlive-is-now-on-foodpanda-customers-from-dhaka-and-chattogr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:02:08.283Z</news:publication_date>
-      <news:title>Malaysian bubble tea brand TLive now on Foodpanda in Dhaka and Chattogram</news:title>
     </news:news>
   </url>
 </urlset>
