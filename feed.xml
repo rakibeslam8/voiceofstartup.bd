@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:02:25 GMT</lastBuildDate>
+    <item>
+      <title>ওয়ারেন বাফেটের বেড়ে ওঠা, জীবন, বিয়ে ও বিনিয়োগের যত কাহিনি</title>
+      <link>https://www.voiceofstartup.bd/read/the-story-of-warren-buffett-s-growth-life-marriage-and-investments</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-story-of-warren-buffett-s-growth-life-marriage-and-investments</guid>
+      <pubDate>Wed, 02 Dec 2026 05:02:25 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বলছি ওয়ারেন বাফেটের কথা, বিশ্বের সেরা বিনিয়োগকারী। তিনি এমন এক মানুষ, যাঁর কোনো শত্রু নেই বললেই চলে। নামটা যেন কেবলই ভালো লাগা আর শ্রদ্ধার।</description>
+    </item>
     <item>
       <title>মাত্র ৩০০ টাকা থেকে শুরু এখন ১৯ দেশে আচার রপ্তানি</title>
       <link>https://www.voiceofstartup.bd/read/exporting-pickles-to-19-countries-starting-from-just-tk-300</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 14:04:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>মেডিপ্যাক টেকনোলজিস লিমিটেড সম্প্রতি বাংলাদেশে হেপাটাইটিস বি এবং সি সংক্রমণের প্রাথমিক এবং সঠিক নির্ণয়ের প্রচারের জন্য ঢাকার ইউনাইটেড কনভেনশন সেন্টারে মার্কিন ভিত্তিক বহুজাতিক স্বাস্থ্যসেবা সংস্থা অ্যাবট ল্যাবরেটরিজের সহায়তায় একটি অবিচ্ছিন্ন চিকিৎসা শিক্ষা (সিএমই) প্রোগ্রামের আয়োজন করেছে।</description>
-    </item>
-    <item>
-      <title>BB মুদ্রা বিনিময়ের মাধ্যমে এক সপ্তাহে ব্যাঙ্কে $৪০০ মিলিয়ন ইনজেক্ট করে</title>
-      <link>https://www.voiceofstartup.bd/read/bb-injects-400m-into-banks-in-a-week-through-currency-swaps</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bb-injects-400m-into-banks-in-a-week-through-currency-swaps</guid>
-      <pubDate>Tue, 01 Dec 2026 14:03:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ ব্যাংক (বিবি) বৈদেশিক মুদ্রার বাজারকে স্থিতিশীল করতে নভেম্বরের শেষ সপ্তাহে কারেন্সি অদলবদলের মাধ্যমে ব্যাংকগুলিতে ৪০০ মিলিয়ন ডলার ইনজেক্ট করেছে, যা ক্রমবর্ধমান আমদানি প্রদানের বাধ্যবাধকতার চাপের মধ্যে রয়েছে।</description>
     </item>
   </channel>
 </rss>
