@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/imf-hands-sri-lanka-340-mn-loan-instalment-in-bailout-plan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:36:05.226Z</news:publication_date>
+      <news:title>IMF বেলআউট পরিকল্পনায় শ্রীলঙ্কাকে $৩৪০ মিলিয়ন ঋণের কিস্তি দিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/imf-hands-sri-lanka-340-mn-loan-instalment-in-bailout-plan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:36:05.226Z</news:publication_date>
+      <news:title>IMF hands Sri Lanka $340 mn loan instalment in bailout plan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-does-spotify-s-audio-twin-feature-work</loc>
     <news:news>
       <news:publication>
