@@ -2200,26 +2200,4 @@
       <news:title>Foreign loan disbursements halve as repayment burden grows; India, Russia make no new pledges</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:03:05.498Z</news:publication_date>
-      <news:title>ঋণ পরিশোধ প্রায় দ্বিগুণ, প্রথম চার মাসে বিদেশি ঋণ ছাড়ের তুলনায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/debt-servicing-nearly-doubles-foreign-loan-disbursements-in-first-4-mo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:03:05.498Z</news:publication_date>
-      <news:title>Debt servicing nearly doubles foreign loan disbursements in first 4 months</news:title>
-    </news:news>
-  </url>
 </urlset>
