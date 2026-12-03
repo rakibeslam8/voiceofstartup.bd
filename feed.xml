@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:32:06 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশে উচ্চমূল্যের ফসল ও কৃষিব্যবসা বাড়াতে ADB $100m অনুমোদন করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/adb-approves-100m-to-boost-high-value-crops-and-agribusiness-in-bangla</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/adb-approves-100m-to-boost-high-value-crops-and-agribusiness-in-bangla</guid>
+      <pubDate>Thu, 03 Dec 2026 08:32:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>২০৩১ সালের মধ্যে, প্রকল্পটির লক্ষ্য টমেটো, কলা, আনারস, মরিচ, রসুন এবং মুগ ডাল সহ উচ্চ-মূল্যের ফসলের ফলন ১০% বৃদ্ধি করা।</description>
+    </item>
     <item>
       <title>এনভিডিয়া আইনজীবীর মন্তব্য দেখায় যে কেউ রপ্তানি নিয়ন্ত্রণ তদারকি করে না, মার্কিন আইন প্রণেতারা বলেছেন</title>
       <link>https://www.voiceofstartup.bd/read/nvidia-lawyer-s-comments-show-no-one-oversaw-export-controls-us-lawmak</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 16:02:08 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সিকিউরিটিজ নিয়ন্ত্রক ২০ মে ২০২৪-এ জারি করা তার নির্দেশে একটি সংশোধনীর মাধ্যমে পরিবর্তনগুলি প্রবর্তন করেছে৷ সংশোধনী অবিলম্বে কার্যকর হবে৷</description>
-    </item>
-    <item>
-      <title>পপুলার লাইফ উচ্চ-স্তরের AAA দীর্ঘমেয়াদী ক্রেডিট রেটিং সুরক্ষিত করে</title>
-      <link>https://www.voiceofstartup.bd/read/popular-life-secures-top-tier-aaa-long-term-credit-rating</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/popular-life-secures-top-tier-aaa-long-term-credit-rating</guid>
-      <pubDate>Wed, 02 Dec 2026 16:01:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>NCR এছাড়াও ST-1 স্বল্পমেয়াদী রেটিং প্রদান করে, উভয় রেটিং একটি স্থিতিশীল দৃষ্টিভঙ্গি বহন করে।</description>
     </item>
   </channel>
 </rss>
