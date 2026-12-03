@@ -2090,26 +2090,4 @@
       <news:title>Break on foreign project loans as debt burden balloons</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dollar-rate-climbs-tk1-in-a-week-to-tk126-20-amid-supply-pressures</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T19:32:08.027Z</news:publication_date>
-      <news:title>সরবরাহের চাপে এক সপ্তাহে ডলারের দর ১ টাকা বেড়ে ১২৬.২০ টাকায় পৌঁছেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dollar-rate-climbs-tk1-in-a-week-to-tk126-20-amid-supply-pressures</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T19:32:08.027Z</news:publication_date>
-      <news:title>Dollar rate climbs Tk1 in a week to Tk126.20 amid supply pressures</news:title>
-    </news:news>
-  </url>
 </urlset>
