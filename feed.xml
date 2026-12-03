@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:02:08 GMT</lastBuildDate>
+    <item>
+      <title>মজুরি আন্দোলনের জেরে ২ হাজার শ্রমিক ছাঁটাই</title>
+      <link>https://www.voiceofstartup.bd/read/2-thousand-workers-laid-off-due-to-wage-agitation</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/2-thousand-workers-laid-off-due-to-wage-agitation</guid>
+      <pubDate>Thu, 03 Dec 2026 04:02:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিশৃঙ্খলা সৃষ্টি, অবৈধ ধর্মঘট, উৎপাদনে বাধা, কারখানার প্রধান ফটক ঘেরাও, ভাঙচুর ইত্যাদি অভিযোগ দেখিয়ে শ্রমিক ছাঁটাই করেছে কারখানা কর্তৃপক্ষ।</description>
+    </item>
     <item>
       <title>অনলাইনে দিনে ৮০ হাজার টাকার সবজি বিক্রি, কার্ডে কেনেন কারা</title>
       <link>https://www.voiceofstartup.bd/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 12:32:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সৌদি আরব, সংযুক্ত আরব আমিরাত G2G ব্যবস্থার অধীনে প্রতিটি ৭ লাখ টন সরবরাহ করবে।</description>
-    </item>
-    <item>
-      <title>ডাম্পিং করে বিশ্ববাজারে পণ্য বিক্রির সামর্থ্য বাংলাদেশের নেই: বাণিজ্যমন্ত্রী</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-cannot-afford-to-sell-products-in-the-world-market-by-dumpi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-cannot-afford-to-sell-products-in-the-world-market-by-dumpi</guid>
-      <pubDate>Wed, 02 Dec 2026 11:32:10 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>যুক্তরাষ্ট্রের বাণিজ্য আইনের ৩০১ ধারায় বিভিন্ন দেশের বিরুদ্ধে তদন্ত শুরু হলেও এতে বাংলাদেশের তৈরি পোশাক খাতের সম্পৃক্ততা নেই বলে মনে করেন বাণিজ্যমন্ত্রী খন্দকার আবদুল মুক্তাদির।</description>
     </item>
   </channel>
 </rss>

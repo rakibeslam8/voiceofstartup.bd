@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/2-thousand-workers-laid-off-due-to-wage-agitation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:02:08.210Z</news:publication_date>
+      <news:title>মজুরি আন্দোলনের জেরে ২ হাজার শ্রমিক ছাঁটাই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/2-thousand-workers-laid-off-due-to-wage-agitation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:02:08.210Z</news:publication_date>
+      <news:title>2 thousand workers laid off due to wage agitation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</loc>
     <news:news>
       <news:publication>
