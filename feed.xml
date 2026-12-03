@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:32:07 GMT</lastBuildDate>
+    <item>
+      <title>সংকট কাটাতে এসসিবিকে ডলার আমদানির অনুমতি</title>
+      <link>https://www.voiceofstartup.bd/read/scb-is-allowed-to-import-dollars-to-overcome-the-crisis</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/scb-is-allowed-to-import-dollars-to-overcome-the-crisis</guid>
+      <pubDate>Thu, 03 Dec 2026 05:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>হঠাৎ ডলারের চাহিদা বেড়ে যাওয়ায় ব্যাংক ও খোলাবাজারে ডলারের দাম বাড়তে শুরু করেছে। গতকাল ব্যাংকে ১২৬ ও খোলাবাজারে ১৩০ টাকায় বিক্রি হয় প্রতি ডলার।</description>
+    </item>
     <item>
       <title>মজুরি আন্দোলনের জেরে ২ হাজার শ্রমিক ছাঁটাই</title>
       <link>https://www.voiceofstartup.bd/read/2-thousand-workers-laid-off-due-to-wage-agitation</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 13:01:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>মৃত্যুর মাত্র ১৫ দিন আগে দেওয়া এক বার্তায় বার্কশায়ার হ্যাথাওয়ের প্রতি নিজের অটুট আস্থার কথা জানিয়েছিলেন ওয়ারেন বাফেট। একই সঙ্গে তুলে ধরেছিলেন সম্পদ দানের পরিকল্পনা ও মানবিকতার গুরুত্ব।</description>
-    </item>
-    <item>
-      <title>সরকার ২০২৭ সালের জন্য ১৫,৩৩২ কোটি টাকার অপরিশোধিত তেল আমদানির অনুমোদন দিয়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/govt-approves-tk15-332cr-crude-oil-imports-for-2027</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-approves-tk15-332cr-crude-oil-imports-for-2027</guid>
-      <pubDate>Wed, 02 Dec 2026 12:32:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সৌদি আরব, সংযুক্ত আরব আমিরাত G2G ব্যবস্থার অধীনে প্রতিটি ৭ লাখ টন সরবরাহ করবে।</description>
     </item>
   </channel>
 </rss>
