@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:05:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:32:05 GMT</lastBuildDate>
+    <item>
+      <title>ONE Bank pioneers domestic LC transmission via BARTA</title>
+      <link>https://www.voiceofstartup.bd/en/read/one-bank-pioneers-domestic-lc-transmission-via-barta</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/one-bank-pioneers-domestic-lc-transmission-via-barta</guid>
+      <pubDate>Thu, 03 Dec 2026 15:32:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>ONE Bank PLC today transmitted its first local letter of credit (LC) through Bangladesh Bank’s newly launched Bangladesh Real-time Trade Arrangement (BARTA) platform, marking a milestone in its digital trade finance operations.</description>
+    </item>
     <item>
       <title>OpenAI, Anthropic and other tech giants urge urgent encryption upgrades</title>
       <link>https://www.voiceofstartup.bd/en/read/openai-anthropic-and-other-tech-giants-urge-urgent-encryption-upgrades</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 04:02:08 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The factory authorities laid off the workers on the grounds of creating chaos, illegal strikes, obstructing production, besieging the main gate of the factory, vandalism etc.</description>
-    </item>
-    <item>
-      <title>Online sale of vegetables worth Tk 80 thousand a day, who buys on the card</title>
-      <link>https://www.voiceofstartup.bd/en/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</guid>
-      <pubDate>Thu, 03 Dec 2026 03:02:08 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>Noor Hossain Vegetables</description>
     </item>
   </channel>
 </rss>

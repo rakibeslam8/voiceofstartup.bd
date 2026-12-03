@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/one-bank-pioneers-domestic-lc-transmission-via-barta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:32:05.036Z</news:publication_date>
+      <news:title>ONE ব্যাংক BARTA-এর মাধ্যমে দেশীয় এলসি ট্রান্সমিশনের অগ্রগামী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/one-bank-pioneers-domestic-lc-transmission-via-barta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:32:05.036Z</news:publication_date>
+      <news:title>ONE Bank pioneers domestic LC transmission via BARTA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/openai-anthropic-and-other-tech-giants-urge-urgent-encryption-upgrades</loc>
     <news:news>
       <news:publication>
@@ -2110,94 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T16:02:07.822Z</news:publication_date>
       <news:title>Unimas housing fair starts, various gifts including discounts on flat bookings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/government-lifts-yarn-import-restrictions-in-broader-export-interest</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:36:04.340Z</news:publication_date>
-      <news:title>&#39;বৃহত্তর রপ্তানি স্বার্থে&#39; সুতা আমদানি নিষেধাজ্ঞা তুলে নিয়েছে সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/government-lifts-yarn-import-restrictions-in-broader-export-interest</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:36:04.340Z</news:publication_date>
-      <news:title>Government lifts yarn import restrictions in &#39;broader export interest&#39;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gdp-growth-overstated-by-up-to-1-13-percentage-points-annually-under-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:35:06.290Z</news:publication_date>
-      <news:title>আ.লীগের শাসনামলে জিডিপি প্রবৃদ্ধি বার্ষিক ১.১৩ শতাংশ পয়েন্ট পর্যন্ত বৃদ্ধি পেয়েছে: তিতুমীর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gdp-growth-overstated-by-up-to-1-13-percentage-points-annually-under-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:35:06.290Z</news:publication_date>
-      <news:title>GDP growth overstated by up to 1.13 percentage points annually under AL rule: Titumir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/adfinix-makes-forbes-india-s-global-top-200-list</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:34:05.105Z</news:publication_date>
-      <news:title>অ্যাডফিনিক্স ফোর্বস ইন্ডিয়ার বিশ্বব্যাপী শীর্ষ ২০০ তালিকা তৈরি করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/adfinix-makes-forbes-india-s-global-top-200-list</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:34:05.105Z</news:publication_date>
-      <news:title>Adfinix makes Forbes India’s global top 200 list</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/if-bangladesh-s-credit-rating-does-not-improve-it-will-be-difficult-to</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:32:10.189Z</news:publication_date>
-      <news:title>বাংলাদেশের ঋণমান না বাড়লে আন্তর্জাতিক সুকুক বাজার থেকে বিনিয়োগকারী পাওয়া কঠিন হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/if-bangladesh-s-credit-rating-does-not-improve-it-will-be-difficult-to</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T15:32:10.189Z</news:publication_date>
-      <news:title>If Bangladesh&#39;s credit rating does not improve, it will be difficult to get investors from the international sukuk market</news:title>
     </news:news>
   </url>
 </urlset>
