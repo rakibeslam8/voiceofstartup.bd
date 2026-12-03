@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/taking-tax-gdp-ratio-above-20-percent-is-a-dream-commerce-secretary</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T09:02:07.869Z</news:publication_date>
+      <news:title>কর-জিডিপি অনুপাত ২০ শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/taking-tax-gdp-ratio-above-20-percent-is-a-dream-commerce-secretary</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T09:02:07.869Z</news:publication_date>
+      <news:title>Taking tax-GDP ratio above 20 percent is a dream: Commerce Secretary</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/adb-approves-100m-to-boost-high-value-crops-and-agribusiness-in-bangla</loc>
     <news:news>
       <news:publication>
