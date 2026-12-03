@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:02:09 GMT</lastBuildDate>
+    <item>
+      <title>শেয়ারবাজারে আইপিওতে ফিরছে লটারি পদ্ধতি</title>
+      <link>https://www.voiceofstartup.bd/read/lottery-method-is-returning-to-ipo-in-the-stock-market</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/lottery-method-is-returning-to-ipo-in-the-stock-market</guid>
+      <pubDate>Thu, 03 Dec 2026 17:02:09 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিএসইসি চেয়ারম্যান</description>
+    </item>
     <item>
       <title>বিসিকের নতুন লেদার পার্কের পরিকল্পনা, ট্যানারি এস্টেট আধুনিকায়নের চেয়ারম্যান লেদার এক্সপোতে বলেছেন</title>
       <link>https://www.voiceofstartup.bd/read/bscic-plans-new-leather-park-tannery-estate-modernisation-chairman-say</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 06:02:03 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>ডিসকভারি লুপ, গুগলের প্রাক্তন প্রধান বিজ্ঞানী জেফ ডিনের সহ-প্রতিষ্ঠা, র‌্যাডিক্যাল ভেঞ্চারস এবং খোসলার নেতৃত্বে $১.২ বিলিয়ন বীজ রাউন্ড বন্ধ করেছে, রয়টার্স রিপোর্ট করেছে।</description>
-    </item>
-    <item>
-      <title>সংকট কাটাতে এসসিবিকে ডলার আমদানির অনুমতি</title>
-      <link>https://www.voiceofstartup.bd/read/scb-is-allowed-to-import-dollars-to-overcome-the-crisis</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/scb-is-allowed-to-import-dollars-to-overcome-the-crisis</guid>
-      <pubDate>Thu, 03 Dec 2026 05:32:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>হঠাৎ ডলারের চাহিদা বেড়ে যাওয়ায় ব্যাংক ও খোলাবাজারে ডলারের দাম বাড়তে শুরু করেছে। গতকাল ব্যাংকে ১২৬ ও খোলাবাজারে ১৩০ টাকায় বিক্রি হয় প্রতি ডলার।</description>
     </item>
   </channel>
 </rss>
