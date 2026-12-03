@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/for-king-dollar-big-tech-is-friend-and-foe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:39:06.003Z</news:publication_date>
+      <news:title>রাজা ডলারের জন্য, বড় প্রযুক্তি হল বন্ধু এবং শত্রু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/for-king-dollar-big-tech-is-friend-and-foe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:39:06.003Z</news:publication_date>
+      <news:title>For King Dollar, big tech is friend, and foe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/speed-kills-and-so-does-delay</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:38:06.025Z</news:publication_date>
+      <news:title>গতি হত্যা করে, এবং তাই বিলম্ব করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/speed-kills-and-so-does-delay</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:38:06.025Z</news:publication_date>
+      <news:title>Speed kills, and so does delay</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/shahjalal-islami-bank-opens-144th-branch-in-jashore</loc>
     <news:news>
       <news:publication>
@@ -1868,28 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T19:02:04.820Z</news:publication_date>
       <news:title>Khosru for self-regulation to ensure good governance in financial, corporate sectors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/rain-from-cyclone-akvan-leaves-1-lakh-farmers-counting-losses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:41:05.239Z</news:publication_date>
-      <news:title>ঘূর্ণিঝড় আকভানের বৃষ্টিতে ক্ষতির হিসাব কষছেন ১ লাখ কৃষক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/rain-from-cyclone-akvan-leaves-1-lakh-farmers-counting-losses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:41:05.239Z</news:publication_date>
-      <news:title>Rain from Cyclone Akvan leaves 1 lakh farmers counting losses</news:title>
     </news:news>
   </url>
 </urlset>
