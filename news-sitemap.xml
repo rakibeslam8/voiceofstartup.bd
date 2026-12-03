@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shahjalal-islami-bank-opens-144th-branch-in-jashore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:34:05.978Z</news:publication_date>
+      <news:title>শাহজালাল ইসলামী ব্যাংক যশোরে ১৪৪ তম শাখা চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shahjalal-islami-bank-opens-144th-branch-in-jashore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:34:05.978Z</news:publication_date>
+      <news:title>Shahjalal Islami Bank opens 144th branch in Jashore</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-ties-up-with-bwcci-to-expand-opportunities-for-women</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:33:04.342Z</news:publication_date>
+      <news:title>প্রাইম ব্যাংক মহিলাদের জন্য সুযোগ বাড়ানোর জন্য BWCCI-এর সাথে সম্পর্ক স্থাপন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-ties-up-with-bwcci-to-expand-opportunities-for-women</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:33:04.342Z</news:publication_date>
+      <news:title>Prime Bank ties up with BWCCI to expand opportunities for women</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ucb-receives-1b-in-remittances-in-11-months</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:32:03.916Z</news:publication_date>
+      <news:title>ইউসিবি ১১ মাসে $১ বিলিয়ন রেমিটেন্স পায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ucb-receives-1b-in-remittances-in-11-months</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:32:03.916Z</news:publication_date>
+      <news:title>UCB receives $1b in remittances in 11 months</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/lottery-method-is-returning-to-ipo-in-the-stock-market</loc>
     <news:news>
       <news:publication>
@@ -1824,116 +1890,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T17:41:05.239Z</news:publication_date>
       <news:title>Rain from Cyclone Akvan leaves 1 lakh farmers counting losses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-restores-duty-free-imports-of-10-30-count-yarn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:36:08.497Z</news:publication_date>
-      <news:title>সরকার ১০-৩০ কাউন্টের সুতার শুল্কমুক্ত আমদানি পুনরুদ্ধার করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-restores-duty-free-imports-of-10-30-count-yarn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:36:08.497Z</news:publication_date>
-      <news:title>Govt restores duty-free imports of 10-30 count yarn</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-business-awards-today</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:35:04.224Z</news:publication_date>
-      <news:title>বাংলাদেশ বিজনেস অ্যাওয়ার্ডস আজ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-business-awards-today</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:35:04.224Z</news:publication_date>
-      <news:title>Bangladesh Business Awards today</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/exports-rise-nearly-3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:34:10.096Z</news:publication_date>
-      <news:title>রপ্তানি বেড়েছে প্রায় ৩%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/exports-rise-nearly-3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:34:10.096Z</news:publication_date>
-      <news:title>Exports rise nearly 3%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/cash-assistance-available-for-export-of-semiconductor-design-services</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:33:05.790Z</news:publication_date>
-      <news:title>সেমিকন্ডাক্টর ডিজাইন সেবা রপ্তানিতে নগদ সহায়তা পাওয়া যাবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/cash-assistance-available-for-export-of-semiconductor-design-services</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:33:05.790Z</news:publication_date>
-      <news:title>Cash assistance available for export of semiconductor design services</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-dollar-price-is-suddenly-increasing-126-in-the-bank-130-in-the-ope</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:32:07.872Z</news:publication_date>
-      <news:title>হঠাৎ বাড়ছে ডলারের দাম, ব্যাংকে ১২৬, খোলাবাজারে ১৩০ টাকা, কারণ কী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-dollar-price-is-suddenly-increasing-126-in-the-bank-130-in-the-ope</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:32:07.872Z</news:publication_date>
-      <news:title>The dollar price is suddenly increasing, 126 in the bank, 130 in the open market, what is the reason</news:title>
     </news:news>
   </url>
 </urlset>
