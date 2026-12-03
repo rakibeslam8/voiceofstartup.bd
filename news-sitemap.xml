@@ -2178,48 +2178,4 @@
       <news:title>Nvidia unveils supercomputer for space, as Huang faces Congress</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-assisted-hackers-target-canada-s-federal-government-networks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:33:02.522Z</news:publication_date>
-      <news:title>এআই ব্যবহার করে কানাডা সরকারের নেটওয়ার্কে হ্যাকারদের হামলা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-assisted-hackers-target-canada-s-federal-government-networks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:33:02.522Z</news:publication_date>
-      <news:title>AI-assisted hackers target Canada&#39;s federal government networks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/apple-alleges-former-executive-took-trade-secrets-to-openai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:32:07.754Z</news:publication_date>
-      <news:title>ওপেনএআইয়ে যোগ দিতে অ্যাপলের ব্যবসায়িক গোপন তথ্য নিয়েছেন সাবেক নির্বাহী: অ্যাপলের অভিযোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/apple-alleges-former-executive-took-trade-secrets-to-openai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:32:07.754Z</news:publication_date>
-      <news:title>Apple alleges former executive took trade secrets to OpenAI</news:title>
-    </news:news>
-  </url>
 </urlset>
