@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:32:07 GMT</lastBuildDate>
+    <item>
+      <title>জাপানের পাঁচ প্রতিষ্ঠানে বিনিয়োগ থেকে মুনাফা ২০ বিলিয়ন ডলার</title>
+      <link>https://www.voiceofstartup.bd/read/profit-from-investment-in-five-japanese-companies-is-20-billion-dollar</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/profit-from-investment-in-five-japanese-companies-is-20-billion-dollar</guid>
+      <pubDate>Thu, 03 Dec 2026 10:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>২০১৯ সালে জাপানের শেয়ারবাজারে বিনিয়োগকারীদের আস্থা যখন তলানিতে, তখন দেশটির পাঁচটি বড় বাণিজ্যিক প্রতিষ্ঠানের শেয়ার কিনতে শুরু করেন তিনি।</description>
+    </item>
     <item>
       <title>কর-জিডিপি অনুপাত ২০ শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব</title>
       <link>https://www.voiceofstartup.bd/read/taking-tax-gdp-ratio-above-20-percent-is-a-dream-commerce-secretary</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 16:32:06 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>গত ফেব্রুয়ারিতে পরপর দুই দিন সকাল ও বিকেলে সোনার দাম পরিবর্তন করা হয়।</description>
-    </item>
-    <item>
-      <title>২৪তম বাংলাদেশ বিজনেস অ্যাওয়ার্ডে সম্মানিত চার ব্যবসায়ী নেতা, উদ্যোগ</title>
-      <link>https://www.voiceofstartup.bd/read/four-business-leaders-enterprises-honoured-at-the-24th-bangladesh-busi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/four-business-leaders-enterprises-honoured-at-the-24th-bangladesh-busi</guid>
-      <pubDate>Wed, 02 Dec 2026 16:04:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>চারটি ক্যাটাগরিতে এই স্বীকৃতি দেওয়া হয়েছে: বছরের সেরা ব্যবসায়িক ব্যক্তি, বছরের সেরা এন্টারপ্রাইজ, বছরের সেরা আর্থিক প্রতিষ্ঠান এবং ব্যবসায় সেরা মহিলা।</description>
     </item>
   </channel>
 </rss>
