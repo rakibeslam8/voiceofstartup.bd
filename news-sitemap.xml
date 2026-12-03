@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ramadan-imports-up-but-so-are-prices</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:09:07.802Z</news:publication_date>
+      <news:title>রমজানে আমদানি বাড়লেও দামও বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ramadan-imports-up-but-so-are-prices</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:09:07.802Z</news:publication_date>
+      <news:title>Ramadan imports up, but so are prices</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/revenue-shortfall-widens-to-over-tk55-000cr-in-5-months-despite-novemb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:07:05.129Z</news:publication_date>
+      <news:title>নভেম্বর রিবাউন্ড সত্ত্বেও রাজস্ব ঘাটতি ৫ মাসে ৫৫,০০০ কোটি টাকার উপরে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/revenue-shortfall-widens-to-over-tk55-000cr-in-5-months-despite-novemb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:07:05.129Z</news:publication_date>
+      <news:title>Revenue shortfall widens to over Tk55,000cr in 5 months despite November rebound</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/667m-worth-of-garments-discounted-or-air-shipped-due-to-unrest-bgmea</loc>
     <news:news>
       <news:publication>
