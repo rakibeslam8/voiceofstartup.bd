@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/how-does-spotify-s-audio-twin-feature-work</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:35:04.976Z</news:publication_date>
+      <news:title>Spotify এর অডিও টুইন বৈশিষ্ট্য কিভাবে কাজ করে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-does-spotify-s-audio-twin-feature-work</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:35:04.976Z</news:publication_date>
+      <news:title>How does Spotify&#39;s Audio Twin feature work?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/how-warren-buffett-made-philanthropy-the-billionaire-endgame</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:34:06.759Z</news:publication_date>
+      <news:title>ওয়ারেন বাফেট কীভাবে দানশীলতাকে বিলিয়নেয়ার এন্ডগেম বানিয়েছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-warren-buffett-made-philanthropy-the-billionaire-endgame</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:34:06.759Z</news:publication_date>
+      <news:title>How Warren Buffett made philanthropy the billionaire endgame</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dse-brokers-urge-bb-to-scrap-tk2-000cr-capital-threshold-for-bank-cash</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:33:06.488Z</news:publication_date>
+      <news:title>ডিএসই ব্রোকাররা বিবিকে ব্যাংক নগদ লভ্যাংশের জন্য ২,০০০ কোটি টাকার মূলধন থ্রেশহোল্ড বাতিল করার আহ্বান জানিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dse-brokers-urge-bb-to-scrap-tk2-000cr-capital-threshold-for-bank-cash</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:33:06.488Z</news:publication_date>
+      <news:title>DSE brokers urge BB to scrap Tk2,000cr capital threshold for bank cash dividends</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/square-s-anjan-chowdhury-wins-dhl-daily-star-business-person-of-the-ye</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:32:12.228Z</news:publication_date>
+      <news:title>স্কয়ারের অঞ্জন চৌধুরী পেলেন ডিএইচএল- ডেইলি স্টার বিজনেস পারসন অব দ্য ইয়ারের সম্মাননা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/square-s-anjan-chowdhury-wins-dhl-daily-star-business-person-of-the-ye</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:32:12.228Z</news:publication_date>
+      <news:title>Square&#39;s Anjan Chowdhury wins DHL-Daily Star Business Person of the Year Award</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ex-google-scientist-raises-1-2-billion-for-new-ai-startup</loc>
     <news:news>
       <news:publication>
@@ -2110,50 +2198,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T07:03:05.498Z</news:publication_date>
       <news:title>Debt servicing nearly doubles foreign loan disbursements in first 4 months</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-found-a-small-crack-in-future-internet-security</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:33:11.359Z</news:publication_date>
-      <news:title>কোয়ান্টাম-পরবর্তী এনক্রিপশনে নতুন দুর্বলতার সন্ধান পেল অ্যানথ্রপিকের এআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-found-a-small-crack-in-future-internet-security</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:33:11.359Z</news:publication_date>
-      <news:title>Anthropic found a small crack in future internet security</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/idra-undp-move-to-finalise-microinsurance-framework-for-low-income-hou</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:32:10.648Z</news:publication_date>
-      <news:title>স্বল্প আয়ের পরিবারের জন্য ক্ষুদ্রবীমা কাঠামো চূড়ান্ত করছে আইডিআরএ ও ইউএনডিপি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/idra-undp-move-to-finalise-microinsurance-framework-for-low-income-hou</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:32:10.648Z</news:publication_date>
-      <news:title>IDRA, UNDP move to finalise microinsurance framework for low-income households</news:title>
     </news:news>
   </url>
 </urlset>
