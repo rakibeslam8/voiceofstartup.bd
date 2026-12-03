@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-government-gave-the-work-of-51-concerts-to-fullcircle-and-digitali</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:32:06.721Z</news:publication_date>
+      <news:title>ফুলসার্কেল ও ডিজিটালিয়াকে ৫১ কনসার্টের কাজ দিল সরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-government-gave-the-work-of-51-concerts-to-fullcircle-and-digitali</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:32:06.721Z</news:publication_date>
+      <news:title>The government gave the work of 51 concerts to Fullcircle and Digitalia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/imf-hands-sri-lanka-340-mn-loan-instalment-in-bailout-plan</loc>
     <news:news>
       <news:publication>
@@ -2176,28 +2198,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:02:05.945Z</news:publication_date>
       <news:title>Tanjim Alamgir reappointed UCB Investment MD for third consecutive term</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/foreign-debt-concessions-halved-india-and-russia-have-not-pledged-loan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:32:07.167Z</news:publication_date>
-      <news:title>বিদেশি ঋণ ছাড় অর্ধেকে নেমেছে, ভারত ও রাশিয়া ঋণের প্রতিশ্রুতি দেয়নি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/foreign-debt-concessions-halved-india-and-russia-have-not-pledged-loan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:32:07.167Z</news:publication_date>
-      <news:title>Foreign loan disbursements halve as repayment burden grows; India, Russia make no new pledges</news:title>
     </news:news>
   </url>
 </urlset>
