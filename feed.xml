@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:34:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:02:11 GMT</lastBuildDate>
+    <item>
+      <title>BB ব্যাঙ্কের কাছে আরও $১২৯.৫ মিলিয়ন বিক্রি করে৷</title>
+      <link>https://www.voiceofstartup.bd/read/bb-sells-129-5-million-more-to-banks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bb-sells-129-5-million-more-to-banks</guid>
+      <pubDate>Thu, 03 Dec 2026 15:02:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশ ব্যাংক (বিবি) তার বৈদেশিক মুদ্রার রিজার্ভ থেকে ব্যাংকগুলোর কাছে মার্কিন ডলার বিক্রি অব্যাহত রেখেছে কারণ ঋণদাতারা বছরের শেষের অর্থপ্রদানের চাপ এবং রমজানের আগে পণ্য আমদানি বৃদ্ধির সম্মুখীন হচ্ছে।</description>
+    </item>
     <item>
       <title>বড় সংস্থাগুলিকে স্টার্টআপগুলিতে বিনিয়োগ করার, প্রস্থান বিকল্পগুলি উন্নত করার আহ্বান জানানো হয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/large-firms-urged-to-invest-in-startups-improve-exit-options</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 18:04:04 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>পর্যটন ও আতিথেয়তা শিল্পে অবদান রাখা পেশাজীবীদের সম্মাননা জানিয়েছে ওয়ার্ল্ড ইউনিভার্সিটি।</description>
-    </item>
-    <item>
-      <title>বিজিএমইএ কারখানাগুলোকে ব্যাপক ছাঁটাই না করার আহ্বান জানিয়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/bgmea-urges-factories-not-to-carry-out-mass-layoffs</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bgmea-urges-factories-not-to-carry-out-mass-layoffs</guid>
-      <pubDate>Wed, 02 Dec 2026 18:03:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>নাম প্রকাশ না করার শর্তে বিজিএমইএর একজন সিনিয়র নেতা বলেন, কারখানাগুলো শ্রম আইন অনুযায়ী যেকোনো সিদ্ধান্ত নিতে পারে।</description>
     </item>
   </channel>
 </rss>
