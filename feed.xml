@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:31:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:02:08 GMT</lastBuildDate>
+    <item>
+      <title>অনলাইনে দিনে ৮০ হাজার টাকার সবজি বিক্রি, কার্ডে কেনেন কারা</title>
+      <link>https://www.voiceofstartup.bd/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</guid>
+      <pubDate>Thu, 03 Dec 2026 03:02:08 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>নূর হোসেন ভেজিটেবল</description>
+    </item>
     <item>
       <title>শ্রমিকদের বিক্ষোভে চট্টগ্রাম বন্দরের এনসিটিতে কার্যক্রম বন্ধ রয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/operations-at-chattogram-port-s-nct-halted-as-workers-protest</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 11:32:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>যুক্তরাষ্ট্রের বাণিজ্য আইনের ৩০১ ধারায় বিভিন্ন দেশের বিরুদ্ধে তদন্ত শুরু হলেও এতে বাংলাদেশের তৈরি পোশাক খাতের সম্পৃক্ততা নেই বলে মনে করেন বাণিজ্যমন্ত্রী খন্দকার আবদুল মুক্তাদির।</description>
-    </item>
-    <item>
-      <title>যুক্তরাষ্ট্রের শুল্ক তদন্তে বাংলাদেশের কোনো ভূমিকা নেই: বাণিজ্যমন্ত্রী</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-has-no-role-in-us-tariff-investigation-commerce-minister</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-has-no-role-in-us-tariff-investigation-commerce-minister</guid>
-      <pubDate>Wed, 02 Dec 2026 10:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>মন্ত্রী বলেন, বাংলাদেশের বৈশ্বিক বাজারে বিশেষ করে উচ্চমূল্যের টেক্সটাইল পণ্যের শেয়ার সম্প্রসারণের যথেষ্ট সুযোগ রয়েছে।</description>
     </item>
   </channel>
 </rss>

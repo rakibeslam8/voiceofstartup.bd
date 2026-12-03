@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:02:08.854Z</news:publication_date>
+      <news:title>অনলাইনে দিনে ৮০ হাজার টাকার সবজি বিক্রি, কার্ডে কেনেন কারা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:02:08.854Z</news:publication_date>
+      <news:title>Online sale of vegetables worth Tk 80 thousand a day, who buys on the card</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/operations-at-chattogram-port-s-nct-halted-as-workers-protest</loc>
     <news:news>
       <news:publication>
@@ -2154,28 +2176,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T04:32:07.157Z</news:publication_date>
       <news:title>Some big buyers agree to pay slightly more for garments</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/failure-to-file-income-tax-return-by-december-will-attract-penalty</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:02:04.370Z</news:publication_date>
-      <news:title>ডিসেম্বরের মধ্যে আয়কর রিটার্ন না দিলে জরিমানা হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/failure-to-file-income-tax-return-by-december-will-attract-penalty</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:02:04.370Z</news:publication_date>
-      <news:title>File income tax returns by December to avoid penalty</news:title>
     </news:news>
   </url>
 </urlset>
