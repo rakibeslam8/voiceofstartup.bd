@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:03:06 GMT</lastBuildDate>
+    <item>
+      <title>কৃষকের আয় বাড়াতে ১০ কোটি ডলার দেবে এডিবি</title>
+      <link>https://www.voiceofstartup.bd/read/adb-will-give-100-million-dollars-to-increase-farmers-income</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/adb-will-give-100-million-dollars-to-increase-farmers-income</guid>
+      <pubDate>Thu, 03 Dec 2026 14:03:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এডিবি বলছে, এই প্রকল্পের মাধ্যমে ১ লাখ ৯০ হাজারের বেশি কৃষক উপকৃত হবেন।</description>
+    </item>
     <item>
       <title>যুক্তরাজ্যের আদালত সাইফুজ্জামানকে এসবিএসি ব্যাংক দেউলিয়া মামলায় £৩০,০০০ খরচ পরিশোধের নির্দেশ দিয়েছে: বিবি</title>
       <link>https://www.voiceofstartup.bd/read/uk-court-orders-saifuzzaman-to-pay-30-000-in-costs-in-sbac-bank-bankru</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 17:44:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>মিডল্যান্ড ব্যাংক পিএলসি, ভিসার সাথে অংশীদারিত্বে, দ্রুত এবং আরও সুবিধাজনক আন্তঃসীমান্ত অর্থ প্রদানের সুবিধার্থে &quot;অ্যাকাউন্টের জন্য ভিসা ডাইরেক্ট&quot; নামে একটি পরিষেবা চালু করেছে।</description>
-    </item>
-    <item>
-      <title>বাংলাদেশকে এখন খরচ নয় সামর্থ্য নিয়ে প্রতিযোগিতা করতে হবে</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-must-now-compete-on-capability-not-cost</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-must-now-compete-on-capability-not-cost</guid>
-      <pubDate>Wed, 02 Dec 2026 17:42:15 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>চার দশক ধরে বাংলাদেশ বিশ্বকে বিক্রি করেছে সর্বোপরি একটি জিনিস: কম দামে। ২৫ নভেম্বর, সেই প্রান্ত শেষ হয়।</description>
     </item>
   </channel>
 </rss>
