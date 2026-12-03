@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bsec-targets-three-month-ipo-approval-deadline</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:15:10.586Z</news:publication_date>
+      <news:title>বিএসইসি তিন মাসের আইপিও অনুমোদনের সময়সীমা লক্ষ্য করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsec-targets-three-month-ipo-approval-deadline</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:15:10.586Z</news:publication_date>
+      <news:title>BSEC targets three-month IPO approval deadline</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/businesses-inactive-for-3-years-risk-losing-trade-body-membership</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:13:07.541Z</news:publication_date>
+      <news:title>৩ বছর ধরে নিষ্ক্রিয় ব্যবসাগুলি বাণিজ্য সংস্থার সদস্যপদ হারানোর ঝুঁকি রাখে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/businesses-inactive-for-3-years-risk-losing-trade-body-membership</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:13:07.541Z</news:publication_date>
+      <news:title>Businesses inactive for 3 years risk losing trade body membership</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-must-make-the-ldc-extension-count</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:12:06.802Z</news:publication_date>
+      <news:title>বাংলাদেশকে অবশ্যই এলডিসি সম্প্রসারণ গণনা করতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-must-make-the-ldc-extension-count</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:12:06.802Z</news:publication_date>
+      <news:title>Bangladesh must make the LDC extension count</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ramadan-imports-up-but-so-are-prices</loc>
     <news:news>
       <news:publication>
