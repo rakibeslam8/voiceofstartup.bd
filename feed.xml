@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:02:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:04:05 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশ থেকে আওয়ামী লীগের ফেসবুক পেজ প্রবেশ করা যায় না</title>
+      <link>https://www.voiceofstartup.bd/read/awami-league-s-facebook-page-inaccessible-from-bangladesh</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/awami-league-s-facebook-page-inaccessible-from-bangladesh</guid>
+      <pubDate>Thu, 03 Dec 2026 11:04:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আইসিটি বিভাগের কর্মকর্তা বলেছেন যে বাংলাদেশ সরকার মেটাকে সহিংসতা উস্কানিমূলক ওয়েবসাইট, পেজ নিষ্ক্রিয় করতে অনুরোধ করেছে</description>
+    </item>
     <item>
       <title>দেশে নিজের বাড়ির স্বপ্ন, প্রবাসীদের জন্য সমাধান কী</title>
       <link>https://www.voiceofstartup.bd/read/dream-of-own-home-in-the-country-what-is-the-solution-for-expats</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 17:33:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বাণিজ্য সংগঠন বিধিমালার প্রজ্ঞাপন</description>
-    </item>
-    <item>
-      <title>বিশ্বজুড়ে সোনার এত কদর, ওয়ারেন বাফেট কেন সোনায় বিনিয়োগের পক্ষে ছিলেন না</title>
-      <link>https://www.voiceofstartup.bd/read/gold-is-so-valued-around-the-world-why-warren-buffett-was-not-in-favor</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/gold-is-so-valued-around-the-world-why-warren-buffett-was-not-in-favor</guid>
-      <pubDate>Wed, 02 Dec 2026 17:32:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>স্বর্ণ নিয়ে ওয়ারেন বাফেটের দৃষ্টিভঙ্গি ছিল অন্য অনেক বিনিয়োগকারীর চেয়ে আলাদা। তাঁর আপত্তির অন্যতম কারণ ছিল, স্বর্ণ নিজে থেকে কোনো পণ্য উৎপাদন বা আয় সৃষ্টি করে না।</description>
     </item>
   </channel>
 </rss>
