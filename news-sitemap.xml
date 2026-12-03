@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-seeks-stakeholder-feedback-for-next-quarterly-monetary-policy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:02:03.998Z</news:publication_date>
+      <news:title>BB পরবর্তী ত্রৈমাসিক মুদ্রানীতির জন্য স্টেকহোল্ডারদের মতামত চায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-seeks-stakeholder-feedback-for-next-quarterly-monetary-policy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:02:03.998Z</news:publication_date>
+      <news:title>BB seeks stakeholder feedback for next quarterly monetary policy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/awami-league-s-facebook-page-inaccessible-from-bangladesh</loc>
     <news:news>
       <news:publication>
@@ -2154,28 +2176,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T12:32:06.431Z</news:publication_date>
       <news:title>Remittances hit three-month high in November</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nvidia-unveils-supercomputer-for-space-as-huang-faces-congress</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:03:04.833Z</news:publication_date>
-      <news:title>মহাকাশের জন্য সুপারকম্পিউটার আনল এনভিডিয়া, কংগ্রেসের মুখোমুখি হচ্ছেন হুয়াং</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nvidia-unveils-supercomputer-for-space-as-huang-faces-congress</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:03:04.833Z</news:publication_date>
-      <news:title>Nvidia unveils supercomputer for space, as Huang faces Congress</news:title>
     </news:news>
   </url>
 </urlset>
