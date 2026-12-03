@@ -2090,26 +2090,4 @@
       <news:title>LNG glut offers a bargain war-scarred buyers can’t ignore</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/garment-exports-have-declined-marginally-due-to-the-labor-movement</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:02:07.732Z</news:publication_date>
-      <news:title>শ্রমিকদের আন্দোলনের প্রভাবে পোশাক রপ্তানি কমেছে সামান্য</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/garment-exports-have-declined-marginally-due-to-the-labor-movement</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T17:02:07.732Z</news:publication_date>
-      <news:title>Garment exports have declined marginally due to the labor movement</news:title>
-    </news:news>
-  </url>
 </urlset>
