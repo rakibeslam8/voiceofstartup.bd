@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bscic-plans-new-leather-park-tannery-estate-modernisation-chairman-say</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:02:05.939Z</news:publication_date>
+      <news:title>বিসিকের নতুন লেদার পার্কের পরিকল্পনা, ট্যানারি এস্টেট আধুনিকায়নের চেয়ারম্যান লেদার এক্সপোতে বলেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bscic-plans-new-leather-park-tannery-estate-modernisation-chairman-say</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:02:05.939Z</news:publication_date>
+      <news:title>BSCIC plans new leather park, tannery estate modernisation Chairman says at leather expo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/one-bank-pioneers-domestic-lc-transmission-via-barta</loc>
     <news:news>
       <news:publication>
@@ -2110,28 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T16:32:06.542Z</news:publication_date>
       <news:title>Sammilito Islami Bank opens first branch in Gulshan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:02:07.822Z</news:publication_date>
-      <news:title>ইউনিমাসের আবাসন মেলা শুরু, ফ্ল্যাট বুকিংয়ে মূল্যছাড়সহ নানা উপহার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/unimas-housing-fair-starts-various-gifts-including-discounts-on-flat-b</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:02:07.822Z</news:publication_date>
-      <news:title>Unimas housing fair starts, various gifts including discounts on flat bookings</news:title>
     </news:news>
   </url>
 </urlset>
