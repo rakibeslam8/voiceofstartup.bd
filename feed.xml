@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:02:04 GMT</lastBuildDate>
+    <item>
+      <title>দেশে নিজের বাড়ির স্বপ্ন, প্রবাসীদের জন্য সমাধান কী</title>
+      <link>https://www.voiceofstartup.bd/read/dream-of-own-home-in-the-country-what-is-the-solution-for-expats</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dream-of-own-home-in-the-country-what-is-the-solution-for-expats</guid>
+      <pubDate>Thu, 03 Dec 2026 11:02:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>নিজের সঞ্চয়ের পাশাপাশি প্রয়োজন অনুযায়ী হোম লোনের সুবিধা নেওয়ার মাধ্যমে বাড়ি কেনা বা নির্মাণের জন্য প্রয়োজনীয় অর্থের ব্যবস্থা করা সম্ভব।</description>
+    </item>
     <item>
       <title>জাপানের পাঁচ প্রতিষ্ঠানে বিনিয়োগ থেকে মুনাফা ২০ বিলিয়ন ডলার</title>
       <link>https://www.voiceofstartup.bd/read/profit-from-investment-in-five-japanese-companies-is-20-billion-dollar</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 17:32:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>স্বর্ণ নিয়ে ওয়ারেন বাফেটের দৃষ্টিভঙ্গি ছিল অন্য অনেক বিনিয়োগকারীর চেয়ে আলাদা। তাঁর আপত্তির অন্যতম কারণ ছিল, স্বর্ণ নিজে থেকে কোনো পণ্য উৎপাদন বা আয় সৃষ্টি করে না।</description>
-    </item>
-    <item>
-      <title>সোনার দাম সকালে কমে সন্ধ্যায় বেড়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/gold-prices-fell-in-the-morning-and-rose-in-the-evening</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/gold-prices-fell-in-the-morning-and-rose-in-the-evening</guid>
-      <pubDate>Wed, 02 Dec 2026 16:32:06 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>গত ফেব্রুয়ারিতে পরপর দুই দিন সকাল ও বিকেলে সোনার দাম পরিবর্তন করা হয়।</description>
     </item>
   </channel>
 </rss>
