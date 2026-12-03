@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/opportunities</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -132,6 +132,26 @@
     <loc>https://www.voiceofstartup.bd/editorial-policy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/cut-lending-rates-to-boost-investment-jobs-titumir</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/cut-lending-rates-to-boost-investment-jobs-titumir"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/cut-lending-rates-to-boost-investment-jobs-titumir"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/cut-lending-rates-to-boost-investment-jobs-titumir"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2026/12/mx7lgayu9rjr.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cut-lending-rates-to-boost-investment-jobs-titumir</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/cut-lending-rates-to-boost-investment-jobs-titumir"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/cut-lending-rates-to-boost-investment-jobs-titumir"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/cut-lending-rates-to-boost-investment-jobs-titumir"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2026/12/mx7lgayu9rjr.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-orders-tighter-security-at-atm-crm-booths-amid-rise-in</loc>
