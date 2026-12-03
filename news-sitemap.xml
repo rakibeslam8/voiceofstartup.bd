@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ex-google-scientist-raises-1-2-billion-for-new-ai-startup</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:02:03.676Z</news:publication_date>
+      <news:title>প্রাক্তন Google বিজ্ঞানী নতুন AI স্টার্টআপের জন্য $১.২ বিলিয়ন সংগ্রহ করেছেন৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ex-google-scientist-raises-1-2-billion-for-new-ai-startup</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:02:03.676Z</news:publication_date>
+      <news:title>Ex-Google scientist raises $1.2 billion for new AI startup</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/scb-is-allowed-to-import-dollars-to-overcome-the-crisis</loc>
     <news:news>
       <news:publication>
@@ -2132,28 +2154,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T06:32:10.648Z</news:publication_date>
       <news:title>IDRA, UNDP move to finalise microinsurance framework for low-income households</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-co</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:02:07.970Z</news:publication_date>
-      <news:title>সিইও হুয়াংয়ের অধীনেই থাকছেন এনভিডিয়ার নতুন কমপ্লায়েন্স প্রধান, সুশাসন নিয়ে উদ্বেগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-co</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:02:07.970Z</news:publication_date>
-      <news:title>Nvidia puts new compliance chief under CEO Huang, raising governance concerns</news:title>
     </news:news>
   </url>
 </urlset>
