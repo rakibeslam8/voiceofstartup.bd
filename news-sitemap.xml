@@ -2178,26 +2178,4 @@
       <news:title>PM discusses DHL proposal for airside cargo station at Dhaka airport</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-s-new-schedule-transaction-from-10-am-to-4-pm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T09:32:06.785Z</news:publication_date>
-      <news:title>ব্যাংকের নতুন সময়সূচি, লেনদেন সকাল ১০টা থেকে বিকেল ৪টা পর্যন্ত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-s-new-schedule-transaction-from-10-am-to-4-pm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T09:32:06.785Z</news:publication_date>
-      <news:title>Bank hours revised: transactions from 10am to 4pm from December 1</news:title>
-    </news:news>
-  </url>
 </urlset>
