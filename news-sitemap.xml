@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-lawyer-s-comments-show-no-one-oversaw-export-controls-us-lawmak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T08:02:07.313Z</news:publication_date>
+      <news:title>এনভিডিয়া আইনজীবীর মন্তব্য দেখায় যে কেউ রপ্তানি নিয়ন্ত্রণ তদারকি করে না, মার্কিন আইন প্রণেতারা বলেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-lawyer-s-comments-show-no-one-oversaw-export-controls-us-lawmak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T08:02:07.313Z</news:publication_date>
+      <news:title>Nvidia lawyer&#39;s comments show no one oversaw export controls, US lawmakers say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-government-gave-the-work-of-51-concerts-to-fullcircle-and-digitali</loc>
     <news:news>
       <news:publication>
@@ -2154,50 +2176,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:32:08.100Z</news:publication_date>
       <news:title>Gold price falls Tk 1,574 per bhori on first day of December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-issues-advisory-saying-china-is-riskier-for-business</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:03:05.171Z</news:publication_date>
-      <news:title>চীনে ব্যবসা এখন বেশি ঝুঁকিপূর্ণ, মার্কিন কোম্পানিগুলোকে সতর্কবার্তা ওয়াশিংটনের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-issues-advisory-saying-china-is-riskier-for-business</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:03:05.171Z</news:publication_date>
-      <news:title>US issues advisory saying China is riskier for business</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tanjim-alamgir-is-the-md-of-ucb-investments-for-the-third-consecutive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:02:05.945Z</news:publication_date>
-      <news:title>টানা তৃতীয় মেয়াদে ইউসিবি ইনভেস্টমেন্টের এমডি হলেন তানজীম আলমগীর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tanjim-alamgir-is-the-md-of-ucb-investments-for-the-third-consecutive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:02:05.945Z</news:publication_date>
-      <news:title>Tanjim Alamgir reappointed UCB Investment MD for third consecutive term</news:title>
     </news:news>
   </url>
 </urlset>
