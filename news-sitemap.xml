@@ -1804,26 +1804,4 @@
       <news:title>Instructions to strengthen security in banks and ATM booths</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/banks-asked-to-report-clients-keeping-foreign-earnings-abroad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:02:07.699Z</news:publication_date>
-      <news:title>ব্যাংকগুলিকে ক্লায়েন্টদের বিদেশী আয় বিদেশে রেখে রিপোর্ট করতে বলা হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/banks-asked-to-report-clients-keeping-foreign-earnings-abroad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:02:07.699Z</news:publication_date>
-      <news:title>Banks asked to report clients keeping foreign earnings abroad</news:title>
-    </news:news>
-  </url>
 </urlset>
