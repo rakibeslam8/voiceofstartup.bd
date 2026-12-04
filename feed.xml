@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:15:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:32:17 GMT</lastBuildDate>
+    <item>
+      <title>শীত এলেও কমেনি সবজির দাম</title>
+      <link>https://www.voiceofstartup.bd/read/vegetable-prices-have-not-decreased-even-in-winter</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/vegetable-prices-have-not-decreased-even-in-winter</guid>
+      <pubDate>Fri, 04 Dec 2026 01:32:17 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>সাম্প্রতিক আইনশৃঙ্খলা পরিস্থিতির কারণে ট্রাক আসার সংখ্যা কমেছে। গত এক সপ্তাহে সবজির দাম কেজিতে ২০ থেকে ৫০ টাকা বেড়েছে।</description>
+    </item>
     <item>
       <title>বিএসইসি তিন মাসের আইপিও অনুমোদনের সময়সীমা লক্ষ্য করে</title>
       <link>https://www.voiceofstartup.bd/read/bsec-targets-three-month-ipo-approval-deadline</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 13:05:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>অবসানের আগে, শ্রমিকদেরকে কারণ দর্শানোর নোটিশ জারি করা, বরখাস্ত করা বা ছাঁটাই করার আগে, কারখানার মালিকদের পর্যাপ্ত সময় নিতে, শ্রম আইন অনুসরণ করার এবং আইন প্রয়োগকারী সংস্থাগুলিকে অবহিত করার পরামর্শ দেওয়া হয়েছে।</description>
-    </item>
-    <item>
-      <title>ভিসা ছাড়াই ঘুরে আসতে পারেন যেসব দেশে</title>
-      <link>https://www.voiceofstartup.bd/read/countries-where-you-can-visit-without-a-visa</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/countries-where-you-can-visit-without-a-visa</guid>
-      <pubDate>Thu, 03 Dec 2026 13:03:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ থেকে তুলনামূলক সহজে যাওয়া যায় এমন গন্তব্যের মধ্যে রয়েছে নেপাল, ভুটান ও মালদ্বীপ।</description>
     </item>
   </channel>
 </rss>
