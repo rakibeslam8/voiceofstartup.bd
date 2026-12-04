@@ -1518,48 +1518,4 @@
       <news:title>Bangladesh must now compete on capability, not cost</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/mirsarai-economic-zone-still-short-of-adequate-utilities</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:40:07.683Z</news:publication_date>
-      <news:title>মিরসরাই অর্থনৈতিক অঞ্চলে এখনো পর্যাপ্ত সুবিধার অভাব রয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/mirsarai-economic-zone-still-short-of-adequate-utilities</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:40:07.683Z</news:publication_date>
-      <news:title>Mirsarai economic zone still short of adequate utilities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/banks-told-to-track-unremitted-foreign-earnings</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:39:04.369Z</news:publication_date>
-      <news:title>ব্যাঙ্কগুলিকে অবিরাম বিদেশী আয় ট্র্যাক করতে বলা হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/banks-told-to-track-unremitted-foreign-earnings</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:39:04.369Z</news:publication_date>
-      <news:title>Banks told to track unremitted foreign earnings</news:title>
-    </news:news>
-  </url>
 </urlset>
