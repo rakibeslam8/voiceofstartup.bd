@@ -1672,26 +1672,4 @@
       <news:title>Board of FBCCI is not growing, business is not leader</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gold-is-so-valued-around-the-world-why-warren-buffett-was-not-in-favor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:32:07.988Z</news:publication_date>
-      <news:title>বিশ্বজুড়ে সোনার এত কদর, ওয়ারেন বাফেট কেন সোনায় বিনিয়োগের পক্ষে ছিলেন না</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gold-is-so-valued-around-the-world-why-warren-buffett-was-not-in-favor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:32:07.988Z</news:publication_date>
-      <news:title>Gold is so valued around the world, why Warren Buffett was not in favor of investing in gold</news:title>
-    </news:news>
-  </url>
 </urlset>
