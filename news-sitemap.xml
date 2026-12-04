@@ -2068,26 +2068,4 @@
       <news:title>Exporting pickles to 19 countries starting from just Tk 300</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gabtali-narayanganj-new-metro-rail-cost-61-thousand-crores-government</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:32:06.929Z</news:publication_date>
-      <news:title>গাবতলী–নারায়ণগঞ্জ নতুন মেট্রোরেলে খরচ ৬১ হাজার কোটি টাকা, ঋণদাতা খুঁজছে সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gabtali-narayanganj-new-metro-rail-cost-61-thousand-crores-government</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:32:06.929Z</news:publication_date>
-      <news:title>Gabtali–Narayanganj metro rail to cost Tk 61,000 crore as government seeks lenders</news:title>
-    </news:news>
-  </url>
 </urlset>
