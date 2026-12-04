@@ -1738,48 +1738,4 @@
       <news:title>Popular Life secures top-tier AAA long-term credit rating</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-asia-s-net-profit-rises-34-in-january-september-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:34:04.459Z</news:publication_date>
-      <news:title>জানুয়ারি-সেপ্টেম্বর ২০২৬-এ ব্যাংক এশিয়ার নিট মুনাফা ৩৪% বেড়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-s-net-profit-rises-34-in-january-september-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:34:04.459Z</news:publication_date>
-      <news:title>Bank Asia’s net profit rises 34% in January-September 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-stands-at-the-edge-of-a-major-trade-transition-dhl-express</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:33:05.976Z</news:publication_date>
-      <news:title>বাংলাদেশ একটি বড় বাণিজ্য পরিবর্তনের প্রান্তে দাঁড়িয়েছে: ডিএইচএল এক্সপ্রেসের প্রধান নির্বাহী কর্মকর্তা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-stands-at-the-edge-of-a-major-trade-transition-dhl-express</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:33:05.976Z</news:publication_date>
-      <news:title>Bangladesh stands at the edge of a major trade transition: DHL Express CEO</news:title>
-    </news:news>
-  </url>
 </urlset>
