@@ -1474,48 +1474,4 @@
       <news:title>Garment brands refuse to pay more for orders already agreed</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/midland-bank-launches-visa-direct-for-account-service</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:44:06.519Z</news:publication_date>
-      <news:title>মিডল্যান্ড ব্যাংক &#39;ভিসা ডাইরেক্ট ফর অ্যাকাউন্ট&#39; পরিষেবা চালু করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/midland-bank-launches-visa-direct-for-account-service</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:44:06.519Z</news:publication_date>
-      <news:title>Midland Bank launches ‘Visa Direct for Account’ service</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-must-now-compete-on-capability-not-cost</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:42:15.062Z</news:publication_date>
-      <news:title>বাংলাদেশকে এখন খরচ নয় সামর্থ্য নিয়ে প্রতিযোগিতা করতে হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-must-now-compete-on-capability-not-cost</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:42:15.062Z</news:publication_date>
-      <news:title>Bangladesh must now compete on capability, not cost</news:title>
-    </news:news>
-  </url>
 </urlset>
