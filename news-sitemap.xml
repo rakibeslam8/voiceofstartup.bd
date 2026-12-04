@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/tata-and-singapore-airlines-invest-heavily-in-loss-making-air-india</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T09:02:08.609Z</news:publication_date>
+      <news:title>লোকসানি এয়ার ইন্ডিয়ায় বড় বিনিয়োগে টাটা ও সিঙ্গাপুর এয়ারলাইনস</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tata-and-singapore-airlines-invest-heavily-in-loss-making-air-india</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T09:02:08.609Z</news:publication_date>
+      <news:title>Tata and Singapore Airlines invest heavily in loss-making Air India</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/fbcci-may-vote-in-march-will-the-leadership-return-to-the-hands-of-bus</loc>
     <news:news>
       <news:publication>
@@ -1956,28 +1978,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T09:32:04.119Z</news:publication_date>
       <news:title>DHL supports Mojar School with computer lab and solar power system</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/google-unveils-ai-model-for-cancer-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:02:03.912Z</news:publication_date>
-      <news:title>ক্যান্সার গবেষণার জন্য AI মডেল উন্মোচন করেছে গুগল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/google-unveils-ai-model-for-cancer-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:02:03.912Z</news:publication_date>
-      <news:title>Google unveils AI model for cancer research</news:title>
     </news:news>
   </url>
 </urlset>
