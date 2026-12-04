@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-world-now-has-a-record-3-300-millionaires-the-most-in-any-country</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:02:07.185Z</news:publication_date>
+      <news:title>বিশ্বে এখন রেকর্ড ৩,৩০০ জন শতকোটিপতি, সবচেয়ে বেশি কোন দেশে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-world-now-has-a-record-3-300-millionaires-the-most-in-any-country</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:02:07.185Z</news:publication_date>
+      <news:title>The world now has a record 3,300 millionaires, the most in any country</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/donations-to-relatives-are-taxed-the-tax-free-range-needs-to-be-increa</loc>
     <news:news>
       <news:publication>
@@ -1692,50 +1714,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T16:04:07.628Z</news:publication_date>
       <news:title>Four business leaders, enterprises honoured at the 24th Bangladesh Business Awards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/lenders-can-now-transfer-pledged-shares-without-bsec-approval</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:02:08.246Z</news:publication_date>
-      <news:title>ঋণদাতারা এখন বিএসইসির অনুমোদন ছাড়াই বন্ধক রাখা শেয়ার হস্তান্তর করতে পারবেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/lenders-can-now-transfer-pledged-shares-without-bsec-approval</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:02:08.246Z</news:publication_date>
-      <news:title>Lenders can now transfer pledged shares without BSEC approval</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/popular-life-secures-top-tier-aaa-long-term-credit-rating</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:01:05.919Z</news:publication_date>
-      <news:title>পপুলার লাইফ উচ্চ-স্তরের AAA দীর্ঘমেয়াদী ক্রেডিট রেটিং সুরক্ষিত করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/popular-life-secures-top-tier-aaa-long-term-credit-rating</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:01:05.919Z</news:publication_date>
-      <news:title>Popular Life secures top-tier AAA long-term credit rating</news:title>
     </news:news>
   </url>
 </urlset>

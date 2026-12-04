@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:32:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:02:07 GMT</lastBuildDate>
+    <item>
+      <title>বিশ্বে এখন রেকর্ড ৩,৩০০ জন শতকোটিপতি, সবচেয়ে বেশি কোন দেশে</title>
+      <link>https://www.voiceofstartup.bd/read/the-world-now-has-a-record-3-300-millionaires-the-most-in-any-country</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-world-now-has-a-record-3-300-millionaires-the-most-in-any-country</guid>
+      <pubDate>Fri, 04 Dec 2026 16:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিশ্বের সব বিলিয়নিয়ার বা শতকোটিপতির সম্মিলিত সম্পদের পরিমাণ এখন প্রায় ২০ ট্রিলিয়ন তথা ২০ লাখ কোটি মার্কিন ডলার।</description>
+    </item>
     <item>
       <title>আত্মীয়স্বজনদের দান করলে কর বসে, করমুক্ত পরিসর বাড়ানো দরকার</title>
       <link>https://www.voiceofstartup.bd/read/donations-to-relatives-are-taxed-the-tax-free-range-needs-to-be-increa</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 16:02:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বাংলাদেশ ক্ষুদ্র ও কুটির শিল্প করপোরেশন (বিসিক) দেশের ট্যানারি শিল্প এস্টেটকে আধুনিকীকরণ এবং চামড়া ও নন-চামড়া পণ্যের জন্য একটি নিবেদিত শিল্প পার্ক স্থাপনের পরিকল্পনা করছে, এর চেয়ারম্যান বেনজির আহমেদ বলেছেন।</description>
-    </item>
-    <item>
-      <title>ONE ব্যাংক BARTA-এর মাধ্যমে দেশীয় এলসি ট্রান্সমিশনের অগ্রগামী</title>
-      <link>https://www.voiceofstartup.bd/read/one-bank-pioneers-domestic-lc-transmission-via-barta</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/one-bank-pioneers-domestic-lc-transmission-via-barta</guid>
-      <pubDate>Thu, 03 Dec 2026 15:32:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ONE Bank PLC আজ বাংলাদেশ ব্যাংকের সদ্য চালু হওয়া বাংলাদেশ রিয়েল-টাইম ট্রেড অ্যারেঞ্জমেন্ট (BARTA) প্ল্যাটফর্মের মাধ্যমে তার প্রথম স্থানীয় ক্রেডিট লেটার (LC) প্রেরণ করেছে, যা তার ডিজিটাল ট্রেড ফাইন্যান্স কার্যক্রমে একটি মাইলফলক চিহ্নিত করেছে।</description>
     </item>
   </channel>
 </rss>
