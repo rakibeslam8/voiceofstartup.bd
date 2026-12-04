@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:02:08 GMT</lastBuildDate>
+    <item>
+      <title>৩য় টার্মিনাল ২০ মিলিয়ন যাত্রীকে লক্ষ্য করে, ১৫-মিনিটের ব্যাগেজ ডেলিভারি</title>
+      <link>https://www.voiceofstartup.bd/read/3rd-terminal-targets-20m-passengers-15-minute-baggage-delivery</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/3rd-terminal-targets-20m-passengers-15-minute-baggage-delivery</guid>
+      <pubDate>Fri, 04 Dec 2026 10:02:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>কনসেশন চুক্তির অধীনে, চেক করা লাগেজের প্রথম টুকরা একটি বিমান পার্কিং এর ১৫ মিনিটের মধ্যে ক্যারোসেলে পৌঁছাতে হবে।</description>
+    </item>
     <item>
       <title>লোকসানি এয়ার ইন্ডিয়ায় বড় বিনিয়োগে টাটা ও সিঙ্গাপুর এয়ারলাইনস</title>
       <link>https://www.voiceofstartup.bd/read/tata-and-singapore-airlines-invest-heavily-in-loss-making-air-india</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 15:04:04 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>সুবিধার জন্য যোগ্যতা অর্জনের জন্য, কোম্পানিগুলিকে অবশ্যই প্রাসঙ্গিক সমাপ্ত আর্থিক বছরের জন্য কমপক্ষে ৫ শতাংশ নগদ লভ্যাংশ বা ১০ শতাংশ স্টক লভ্যাংশ বা দুটির সংমিশ্রণ ঘোষণা করতে হবে।</description>
-    </item>
-    <item>
-      <title>কোন ঋতুতে কোথায় ঘুরবেন, কীভাবে পরিকল্পনা করবেন</title>
-      <link>https://www.voiceofstartup.bd/read/where-to-travel-in-which-season-how-to-plan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/where-to-travel-in-which-season-how-to-plan</guid>
-      <pubDate>Thu, 03 Dec 2026 15:03:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>কক্সবাজার, সাজেক কিংবা সেন্ট মার্টিনের মতো পরিচিত গন্তব্যের বাইরে দেশের নানা প্রান্তে ছড়িয়ে আছে এমন অনেক জায়গা, যেগুলো ঋতুভেদে আরও আকর্ষণীয় হয়ে ওঠে।</description>
     </item>
   </channel>
 </rss>

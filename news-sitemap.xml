@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/3rd-terminal-targets-20m-passengers-15-minute-baggage-delivery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T10:02:08.105Z</news:publication_date>
+      <news:title>৩য় টার্মিনাল ২০ মিলিয়ন যাত্রীকে লক্ষ্য করে, ১৫-মিনিটের ব্যাগেজ ডেলিভারি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/3rd-terminal-targets-20m-passengers-15-minute-baggage-delivery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T10:02:08.105Z</news:publication_date>
+      <news:title>3rd terminal targets 20m passengers, 15-minute baggage delivery</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/tata-and-singapore-airlines-invest-heavily-in-loss-making-air-india</loc>
     <news:news>
       <news:publication>
@@ -1912,28 +1934,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T10:32:06.967Z</news:publication_date>
       <news:title>Bangladesh has no role in US tariff investigation: Commerce minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/economy-needs-democracy-to-make-politics-sustainable-said-finance-mini</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T10:02:05.470Z</news:publication_date>
-      <news:title>রাজনীতি টেকসই করতে অর্থনীতিতে গণতন্ত্র লাগবে, বললেন অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/economy-needs-democracy-to-make-politics-sustainable-said-finance-mini</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T10:02:05.470Z</news:publication_date>
-      <news:title>Economy needs democracy to make politics sustainable, said Finance Minister</news:title>
     </news:news>
   </url>
 </urlset>
