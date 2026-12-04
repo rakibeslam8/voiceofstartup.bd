@@ -1936,48 +1936,4 @@
       <news:title>Economy needs democracy to make politics sustainable, said Finance Minister</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-is-making-cyberattacks-on-banks-worse-warns-swiss-regulator</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:33:05.020Z</news:publication_date>
-      <news:title>সুইস নিয়ন্ত্রক সতর্ক করেছে, এআই ব্যাংকগুলিতে সাইবার আক্রমণ আরও খারাপ করে তুলছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-is-making-cyberattacks-on-banks-worse-warns-swiss-regulator</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:33:05.020Z</news:publication_date>
-      <news:title>AI is making cyberattacks on banks worse, warns Swiss regulator</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dhl-supports-mojar-school-with-computer-lab-and-solar-power-system</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:32:04.119Z</news:publication_date>
-      <news:title>ডিএইচএল কম্পিউটার ল্যাব এবং সোলার পাওয়ার সিস্টেম সহ মোজার স্কুলকে সমর্থন করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dhl-supports-mojar-school-with-computer-lab-and-solar-power-system</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:32:04.119Z</news:publication_date>
-      <news:title>DHL supports Mojar School with computer lab and solar power system</news:title>
-    </news:news>
-  </url>
 </urlset>
