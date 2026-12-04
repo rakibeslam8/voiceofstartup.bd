@@ -1892,26 +1892,4 @@
       <news:title>Bangladesh Bank has ordered to increase security in bank branches and ATM booths to prevent vandalism</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-warren-buffett-wrote-to-investors-in-his-last-letter-before-his-d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T13:01:06.972Z</news:publication_date>
-      <news:title>মৃত্যুর আগে শেষ চিঠিতে বিনিয়োগকারীদের উদ্দেশে কী লিখেছিলেন ওয়ারেন বাফেট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-warren-buffett-wrote-to-investors-in-his-last-letter-before-his-d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T13:01:06.972Z</news:publication_date>
-      <news:title>What Warren Buffett wrote to investors in his last letter before his death</news:title>
-    </news:news>
-  </url>
 </urlset>
