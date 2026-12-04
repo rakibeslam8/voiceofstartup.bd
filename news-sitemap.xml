@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/india-surprises-with-outsized-hike-stays-hawkish-as-inflation-risks-gr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:32:07.718Z</news:publication_date>
+      <news:title>মূল্যবৃদ্ধির সাথে ভারত বিস্মিত, মুদ্রাস্ফীতির ঝুঁকি বাড়ার সাথে সাথে স্থবির থাকে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/india-surprises-with-outsized-hike-stays-hawkish-as-inflation-risks-gr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:32:07.718Z</news:publication_date>
+      <news:title>India surprises with outsized hike, stays hawkish as inflation risks grow</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-world-now-has-a-record-3-300-millionaires-the-most-in-any-country</loc>
     <news:news>
       <news:publication>
@@ -1670,28 +1692,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T17:32:07.988Z</news:publication_date>
       <news:title>Gold is so valued around the world, why Warren Buffett was not in favor of investing in gold</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gold-prices-fell-in-the-morning-and-rose-in-the-evening</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:32:06.992Z</news:publication_date>
-      <news:title>সোনার দাম সকালে কমে সন্ধ্যায় বেড়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gold-prices-fell-in-the-morning-and-rose-in-the-evening</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:32:06.992Z</news:publication_date>
-      <news:title>Gold prices fell in the morning and rose in the evening</news:title>
     </news:news>
   </url>
 </urlset>
