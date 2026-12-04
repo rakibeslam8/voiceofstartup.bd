@@ -1826,26 +1826,4 @@
       <news:title>Banks asked to report clients keeping foreign earnings abroad</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bikash-customers-can-do-dps-at-shahjalal-islami-bank</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T14:32:07.952Z</news:publication_date>
-      <news:title>বিকাশ গ্রাহকেরা শাহজালাল ইসলামী ব্যাংকে ডিপিএস করতে পারবেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bikash-customers-can-do-dps-at-shahjalal-islami-bank</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T14:32:07.952Z</news:publication_date>
-      <news:title>Bikash customers can do DPS at Shahjalal Islami Bank</news:title>
-    </news:news>
-  </url>
 </urlset>
