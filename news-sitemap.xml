@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/fbcci-may-vote-in-march-will-the-leadership-return-to-the-hands-of-bus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:32:08.085Z</news:publication_date>
+      <news:title>মার্চে হতে পারে এফবিসিসিআইয়ের ভোট, ব্যবসায়ীদের হাতে ফিরবে কি নেতৃত্ব</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/fbcci-may-vote-in-march-will-the-leadership-return-to-the-hands-of-bus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:32:08.085Z</news:publication_date>
+      <news:title>FBCCI may vote in March, will the leadership return to the hands of businessmen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/billions-of-rupees-business-now-from-workers</loc>
     <news:news>
       <news:publication>
@@ -1956,28 +1978,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T09:02:03.912Z</news:publication_date>
       <news:title>Google unveils AI model for cancer research</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:32:04.930Z</news:publication_date>
-      <news:title>অ্যামাজন ক্লাউড চিফ বলেছেন, AI দিয়ে এন্ট্রি-লেভেল চাকরি প্রতিস্থাপন করা একটি ভুল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/replacing-entry-level-jobs-with-ai-is-a-mistake-says-amazon-cloud-chie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:32:04.930Z</news:publication_date>
-      <news:title>Replacing entry-level jobs with AI is a mistake, says Amazon cloud chief</news:title>
     </news:news>
   </url>
 </urlset>
