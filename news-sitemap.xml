@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/billions-of-rupees-business-now-from-workers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:02:06.125Z</news:publication_date>
+      <news:title>শ্রমিক থেকে এখন কোটি কোটি টাকার ব্যবসা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/billions-of-rupees-business-now-from-workers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:02:06.125Z</news:publication_date>
+      <news:title>Billions of rupees business now from workers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/what-are-the-different-colours-of-the-economy-and-what-do-they-represe</loc>
     <news:news>
       <news:publication>
@@ -1956,50 +1978,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T08:32:04.930Z</news:publication_date>
       <news:title>Replacing entry-level jobs with AI is a mistake, says Amazon cloud chief</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/parents-sue-google-over-gemini-use-in-schools</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:03:04.953Z</news:publication_date>
-      <news:title>স্কুলে মিথুনের ব্যবহার নিয়ে অভিভাবকরা গুগলের বিরুদ্ধে মামলা করেছেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/parents-sue-google-over-gemini-use-in-schools</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:03:04.953Z</news:publication_date>
-      <news:title>Parents sue Google over Gemini use in schools</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dhl-express-opens-26m-dhaka-facility-adds-20-electric-vehicles</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:02:05.771Z</news:publication_date>
-      <news:title>DHL এক্সপ্রেস €26m ঢাকা সুবিধা চালু করেছে, ২০টি বৈদ্যুতিক যান যোগ করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dhl-express-opens-26m-dhaka-facility-adds-20-electric-vehicles</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:02:05.771Z</news:publication_date>
-      <news:title>DHL Express opens €26m Dhaka facility, adds 20 electric vehicles</news:title>
     </news:news>
   </url>
 </urlset>
