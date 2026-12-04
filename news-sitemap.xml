@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/morning-after-afternoon-rate-adjustment-gold-bullion-returned-to-the-p</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:02:06.559Z</news:publication_date>
+      <news:title>সকালের পর দুপুরে দর সমন্বয়, সোনার ভরি আগের দামে ফিরল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/morning-after-afternoon-rate-adjustment-gold-bullion-returned-to-the-p</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:02:06.559Z</news:publication_date>
+      <news:title>Morning after afternoon rate adjustment, gold bullion returned to the previous price</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/3rd-terminal-targets-20m-passengers-15-minute-baggage-delivery</loc>
     <news:news>
       <news:publication>

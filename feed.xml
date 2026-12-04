@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:02:06 GMT</lastBuildDate>
+    <item>
+      <title>সকালের পর দুপুরে দর সমন্বয়, সোনার ভরি আগের দামে ফিরল</title>
+      <link>https://www.voiceofstartup.bd/read/morning-after-afternoon-rate-adjustment-gold-bullion-returned-to-the-p</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/morning-after-afternoon-rate-adjustment-gold-bullion-returned-to-the-p</guid>
+      <pubDate>Fri, 04 Dec 2026 11:02:06 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>দেশে আজ সকাল নয়টায় সমপরিমাণ দাম বৃদ্ধি করা হয়। তখন ২২ ক্যারেটের দাম দাঁড়ায় ২ লাখ ৪ হাজার ৭০৩ টাকা। যদিও পরে দাম কমে ভরিতে ২ হাজার ১০০ টাকা।</description>
+    </item>
     <item>
       <title>৩য় টার্মিনাল ২০ মিলিয়ন যাত্রীকে লক্ষ্য করে, ১৫-মিনিটের ব্যাগেজ ডেলিভারি</title>
       <link>https://www.voiceofstartup.bd/read/3rd-terminal-targets-20m-passengers-15-minute-baggage-delivery</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 15:05:05 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>এটিকে উপেক্ষা করবেন না। এটিকে অবমূল্যায়ন করবেন না,&quot; ক্লাউডফ্লেয়ার বস বলেছেন।</description>
-    </item>
-    <item>
-      <title>বিএসইসি এসএমই-তালিকাভুক্ত সংস্থাগুলির জন্য ডিজিটাল মিটিং সুবিধা চালু করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/bsec-opens-digital-meeting-facility-to-sme-listed-firms</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bsec-opens-digital-meeting-facility-to-sme-listed-firms</guid>
-      <pubDate>Thu, 03 Dec 2026 15:04:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>সুবিধার জন্য যোগ্যতা অর্জনের জন্য, কোম্পানিগুলিকে অবশ্যই প্রাসঙ্গিক সমাপ্ত আর্থিক বছরের জন্য কমপক্ষে ৫ শতাংশ নগদ লভ্যাংশ বা ১০ শতাংশ স্টক লভ্যাংশ বা দুটির সংমিশ্রণ ঘোষণা করতে হবে।</description>
     </item>
   </channel>
 </rss>
