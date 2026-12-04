@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-gas-water-crisis-has-not-ended-even-in-a-decade-only-41-factories</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:02:11.198Z</news:publication_date>
+      <news:title>এক দশকেও কাটেনি গ্যাস-পানির সংকট, উৎপাদনে মাত্র ৪১ কারখানা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-gas-water-crisis-has-not-ended-even-in-a-decade-only-41-factories</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:02:11.198Z</news:publication_date>
+      <news:title>The gas-water crisis has not ended even in a decade, only 41 factories are in production</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/india-surprises-with-outsized-hike-stays-hawkish-as-inflation-risks-gr</loc>
     <news:news>
       <news:publication>
@@ -1406,72 +1428,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T18:32:04.956Z</news:publication_date>
       <news:title>Adfinix in the &#39;Forbes India DGEMS Select 200&#39; list</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/world-university-honors-professionals-in-the-tourism-and-hospitality-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:04:04.638Z</news:publication_date>
-      <news:title>পর্যটন ও আতিথেয়তা শিল্পের পেশাজীবীদের সম্মাননা দিল ওয়ার্ল্ড ইউনিভার্সিটি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/world-university-honors-professionals-in-the-tourism-and-hospitality-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:04:04.638Z</news:publication_date>
-      <news:title>World University honors professionals in the tourism and hospitality industry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bgmea-urges-factories-not-to-carry-out-mass-layoffs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:03:07.463Z</news:publication_date>
-      <news:title>বিজিএমইএ কারখানাগুলোকে ব্যাপক ছাঁটাই না করার আহ্বান জানিয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bgmea-urges-factories-not-to-carry-out-mass-layoffs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:03:07.463Z</news:publication_date>
-      <news:title>BGMEA urges factories not to carry out mass layoffs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/garment-brands-refuse-to-pay-more-for-orders-already-agreed</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:02:07.287Z</news:publication_date>
-      <news:title>গার্মেন্টস ব্র্যান্ডগুলি ইতিমধ্যে সম্মত অর্ডারের জন্য আরও অর্থ প্রদান করতে অস্বীকার করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/garment-brands-refuse-to-pay-more-for-orders-already-agreed</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:02:07.287Z</news:publication_date>
-      <news:title>Garment brands refuse to pay more for orders already agreed</news:title>
     </news:news>
   </url>
 </urlset>
