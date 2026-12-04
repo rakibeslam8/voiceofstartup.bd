@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/donations-to-relatives-are-taxed-the-tax-free-range-needs-to-be-increa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T12:32:12.606Z</news:publication_date>
+      <news:title>আত্মীয়স্বজনদের দান করলে কর বসে, করমুক্ত পরিসর বাড়ানো দরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/donations-to-relatives-are-taxed-the-tax-free-range-needs-to-be-increa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T12:32:12.606Z</news:publication_date>
+      <news:title>Donations to relatives are taxed, the tax-free range needs to be increased</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/morning-after-afternoon-rate-adjustment-gold-bullion-returned-to-the-p</loc>
     <news:news>
       <news:publication>
@@ -1890,28 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T13:01:06.972Z</news:publication_date>
       <news:title>What Warren Buffett wrote to investors in his last letter before his death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-approves-tk15-332cr-crude-oil-imports-for-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T12:32:05.474Z</news:publication_date>
-      <news:title>সরকার ২০২৭ সালের জন্য ১৫,৩৩২ কোটি টাকার অপরিশোধিত তেল আমদানির অনুমোদন দিয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-approves-tk15-332cr-crude-oil-imports-for-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T12:32:05.474Z</news:publication_date>
-      <news:title>Govt approves Tk15,332cr crude oil imports for 2027</news:title>
     </news:news>
   </url>
 </urlset>

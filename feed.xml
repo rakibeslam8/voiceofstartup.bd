@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:32:12 GMT</lastBuildDate>
+    <item>
+      <title>আত্মীয়স্বজনদের দান করলে কর বসে, করমুক্ত পরিসর বাড়ানো দরকার</title>
+      <link>https://www.voiceofstartup.bd/read/donations-to-relatives-are-taxed-the-tax-free-range-needs-to-be-increa</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/donations-to-relatives-are-taxed-the-tax-free-range-needs-to-be-increa</guid>
+      <pubDate>Fri, 04 Dec 2026 12:32:12 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সন্তানের উচ্চশিক্ষা, বিবাহ, চিকিৎসা, আবাসন, ব্যবসাপ্রতিষ্ঠা কিংবা আর্থিক সংকট মোকাবিলায় পরিবারের সদস্য ও নিকটাত্মীয়দের সহযোগিতা আমাদের সমাজের স্বাভাবিক চর্চা। এ ধরনের পারিবারিক সহযোগিতা করের আওতায় চলে আসে।</description>
+    </item>
     <item>
       <title>সকালের পর দুপুরে দর সমন্বয়, সোনার ভরি আগের দামে ফিরল</title>
       <link>https://www.voiceofstartup.bd/read/morning-after-afternoon-rate-adjustment-gold-bullion-returned-to-the-p</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 15:32:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ONE Bank PLC আজ বাংলাদেশ ব্যাংকের সদ্য চালু হওয়া বাংলাদেশ রিয়েল-টাইম ট্রেড অ্যারেঞ্জমেন্ট (BARTA) প্ল্যাটফর্মের মাধ্যমে তার প্রথম স্থানীয় ক্রেডিট লেটার (LC) প্রেরণ করেছে, যা তার ডিজিটাল ট্রেড ফাইন্যান্স কার্যক্রমে একটি মাইলফলক চিহ্নিত করেছে।</description>
-    </item>
-    <item>
-      <title>OpenAI, Anthropic এবং অন্যান্য টেক জায়ান্টরা জরুরী এনক্রিপশন আপগ্রেড করার আহ্বান জানায়</title>
-      <link>https://www.voiceofstartup.bd/read/openai-anthropic-and-other-tech-giants-urge-urgent-encryption-upgrades</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/openai-anthropic-and-other-tech-giants-urge-urgent-encryption-upgrades</guid>
-      <pubDate>Thu, 03 Dec 2026 15:05:05 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>এটিকে উপেক্ষা করবেন না। এটিকে অবমূল্যায়ন করবেন না,&quot; ক্লাউডফ্লেয়ার বস বলেছেন।</description>
     </item>
   </channel>
 </rss>
