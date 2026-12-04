@@ -1782,26 +1782,4 @@
       <news:title>Bangladesh stands at the edge of a major trade transition: DHL Express CEO</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/instructions-to-strengthen-security-in-banks-and-atm-booths</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:32:07.053Z</news:publication_date>
-      <news:title>ব্যাংক ও এটিএম বুথে নিরাপত্তা জোরদারের নির্দেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/instructions-to-strengthen-security-in-banks-and-atm-booths</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:32:07.053Z</news:publication_date>
-      <news:title>Instructions to strengthen security in banks and ATM booths</news:title>
-    </news:news>
-  </url>
 </urlset>
