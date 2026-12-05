@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-suffers-surprise-job-losses-in-nov-but-labour-market-not-unraveling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:08:07.034Z</news:publication_date>
+      <news:title>US suffers surprise job losses in Nov, but labour market not unraveling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-suffers-surprise-job-losses-in-nov-but-labour-market-not-unraveling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:08:07.034Z</news:publication_date>
+      <news:title>US suffers surprise job losses in Nov, but labour market not unraveling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/what-is-the-price-of-a-dollar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:07:18.682Z</news:publication_date>
+      <news:title>এক ডলারের দাম কত?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/what-is-the-price-of-a-dollar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:07:18.682Z</news:publication_date>
+      <news:title>What is the price of a dollar?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/tsmc-chief-announces-100b-us-investment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:06:09.423Z</news:publication_date>
+      <news:title>TSMC-এর প্রধান ১০০ বিলিয়ন মার্কিন ডলার বিনিয়োগের ঘোষণা দিয়েছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tsmc-chief-announces-100b-us-investment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:06:09.423Z</news:publication_date>
+      <news:title>TSMC chief announces $100b US investment</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/women-bear-heavier-health-burden-in-tea-gardens</loc>
     <news:news>
       <news:publication>
