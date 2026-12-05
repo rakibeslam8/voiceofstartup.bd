@@ -1320,26 +1320,4 @@
       <news:title>UK court orders Saifuzzaman to pay £30,000 in costs in SBAC Bank bankruptcy case: BB</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/cut-lending-rates-to-boost-investment-jobs-titumir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T13:32:06.759Z</news:publication_date>
-      <news:title>বিনিয়োগ, চাকরি বাড়ানোর জন্য ঋণের হার কমানো: তিতুমীর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/cut-lending-rates-to-boost-investment-jobs-titumir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T13:32:06.759Z</news:publication_date>
-      <news:title>Cut lending rates to boost investment, jobs: Titumir</news:title>
-    </news:news>
-  </url>
 </urlset>
