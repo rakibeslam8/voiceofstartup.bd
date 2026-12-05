@@ -1386,26 +1386,4 @@
       <news:title>Square&#39;s Anjan Chowdhury wins DHL-Daily Star Business Person of the Year Award</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ex-google-scientist-raises-1-2-billion-for-new-ai-startup</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T06:02:03.676Z</news:publication_date>
-      <news:title>প্রাক্তন Google বিজ্ঞানী নতুন AI স্টার্টআপের জন্য $১.২ বিলিয়ন সংগ্রহ করেছেন৷</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ex-google-scientist-raises-1-2-billion-for-new-ai-startup</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T06:02:03.676Z</news:publication_date>
-      <news:title>Ex-Google scientist raises $1.2 billion for new AI startup</news:title>
-    </news:news>
-  </url>
 </urlset>
