@@ -1386,26 +1386,4 @@
       <news:title>BB seeks stakeholder feedback for next quarterly monetary policy</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/awami-league-s-facebook-page-inaccessible-from-bangladesh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T11:04:05.435Z</news:publication_date>
-      <news:title>বাংলাদেশ থেকে আওয়ামী লীগের ফেসবুক পেজ প্রবেশ করা যায় না</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/awami-league-s-facebook-page-inaccessible-from-bangladesh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T11:04:05.435Z</news:publication_date>
-      <news:title>Awami League&#39;s Facebook page inaccessible from Bangladesh</news:title>
-    </news:news>
-  </url>
 </urlset>
