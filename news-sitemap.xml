@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/there-will-be-no-disruption-in-the-supply-of-clothes-the-commerce-mini</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T10:02:07.193Z</news:publication_date>
+      <news:title>পোশাক সরবরাহে বিঘ্ন হবে না, ক্রেতাদের আশ্বস্ত করলেন বাণিজ্যমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/there-will-be-no-disruption-in-the-supply-of-clothes-the-commerce-mini</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T10:02:07.193Z</news:publication_date>
+      <news:title>There will be no disruption in the supply of clothes, the commerce minister assured the buyers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</loc>
     <news:news>
       <news:publication>
