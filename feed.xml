@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:31:07 GMT</lastBuildDate>
+    <item>
+      <title>ভ্রমণের আনন্দে প্রকৃতির ক্ষতি করছেন না তো</title>
+      <link>https://www.voiceofstartup.bd/read/you-are-not-harming-the-nature-in-the-joy-of-travel</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/you-are-not-harming-the-nature-in-the-joy-of-travel</guid>
+      <pubDate>Sat, 05 Dec 2026 13:31:07 GMT</pubDate>
+      <category>লাইফস্টাইল</category>
+      <description>ভ্রমণের আনন্দের সঙ্গে কখনো কখনো প্রকৃতির ক্ষতিও করে ফেলেন অনেকেই।</description>
+    </item>
     <item>
       <title>১৬ দিনে অ্যানথ্রপিকের ৯ সহপ্রতিষ্ঠাতা বিলিয়নিয়ার হয়ে গেছেন</title>
       <link>https://www.voiceofstartup.bd/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 07:32:06 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>২১ ও ১৮ ক্যারেটর সোনার ভরি দুই লাখ টাকার নিচে কেনা যাচ্ছে। আর সনাতন পদ্ধতির সোনার দাম দেড় লাখ টাকার কম।</description>
-    </item>
-    <item>
-      <title>হোয়াটসঅ্যাপ ছদ্মবেশী স্ক্যাম: কীভাবে একটি জাল অ্যাকাউন্ট খুঁজে বের করবেন</title>
-      <link>https://www.voiceofstartup.bd/read/whatsapp-impersonation-scams-how-to-spot-a-fake-account</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/whatsapp-impersonation-scams-how-to-spot-a-fake-account</guid>
-      <pubDate>Fri, 04 Dec 2026 06:32:07 GMT</pubDate>
-      <category>উদ্যোক্তাদের গাইড</category>
-      <description>কীভাবে একটি জাল অ্যাকাউন্টের প্রতিবেদন করা যায় এবং ছদ্মবেশীরা যখন অর্থ চায় এবং মিথ্যা চাকরির অফার দিয়ে মহিলাদের টার্গেট করে তখন আইনের সাহায্য নেওয়া যায়</description>
     </item>
   </channel>
 </rss>

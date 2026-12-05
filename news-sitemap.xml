@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/you-are-not-harming-the-nature-in-the-joy-of-travel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:31:07.350Z</news:publication_date>
+      <news:title>ভ্রমণের আনন্দে প্রকৃতির ক্ষতি করছেন না তো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/you-are-not-harming-the-nature-in-the-joy-of-travel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:31:07.350Z</news:publication_date>
+      <news:title>You are not harming the nature in the joy of travel</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</loc>
     <news:news>
       <news:publication>
