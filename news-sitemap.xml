@@ -1232,26 +1232,4 @@
       <news:title>UCB receives $1b in remittances in 11 months</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/lottery-method-is-returning-to-ipo-in-the-stock-market</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:02:09.412Z</news:publication_date>
-      <news:title>শেয়ারবাজারে আইপিওতে ফিরছে লটারি পদ্ধতি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/lottery-method-is-returning-to-ipo-in-the-stock-market</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:02:09.412Z</news:publication_date>
-      <news:title>Lottery method is returning to IPO in the stock market</news:title>
-    </news:news>
-  </url>
 </urlset>
