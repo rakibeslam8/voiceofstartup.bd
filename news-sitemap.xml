@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bgmea-says-factories-back-to-normal-air-shipments-and-discounts-still</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:33:04.483Z</news:publication_date>
+      <news:title>বিজিএমইএ বলছে, কারখানাগুলো স্বাভাবিক অবস্থায় ফিরে এসেছে, বিমান চালান ও ছাড় নিয়ে এখনো আলোচনা চলছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bgmea-says-factories-back-to-normal-air-shipments-and-discounts-still</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:33:04.483Z</news:publication_date>
+      <news:title>BGMEA says factories back to normal, air shipments and discounts still under discussion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-or-tour-operator-who-will-plan-the-trip</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:32:14.154Z</news:publication_date>
+      <news:title>এআই নাকি ট্যুর অপারেটর, ভ্রমণের ছক কষবে কে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-or-tour-operator-who-will-plan-the-trip</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:32:14.154Z</news:publication_date>
+      <news:title>AI or tour operator, who will plan the trip</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/shopup-generated-4-6-million-in-export-earnings-from-bangladesh-in-10</loc>
     <news:news>
       <news:publication>
@@ -1274,50 +1318,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T15:02:11.166Z</news:publication_date>
       <news:title>BB sells $129.5 million more to banks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/large-firms-urged-to-invest-in-startups-improve-exit-options</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:34:04.601Z</news:publication_date>
-      <news:title>বড় সংস্থাগুলিকে স্টার্টআপগুলিতে বিনিয়োগ করার, প্রস্থান বিকল্পগুলি উন্নত করার আহ্বান জানানো হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/large-firms-urged-to-invest-in-startups-improve-exit-options</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:34:04.601Z</news:publication_date>
-      <news:title>Large firms urged to invest in startups, improve exit options</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/new-md-in-bdbl-and-employment-bank</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:33:04.817Z</news:publication_date>
-      <news:title>বিডিবিএল ও কর্মসংস্থান ব্যাংকে নতুন এমডি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/new-md-in-bdbl-and-employment-bank</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:33:04.817Z</news:publication_date>
-      <news:title>New MD in BDBL and Employment Bank</news:title>
     </news:news>
   </url>
 </urlset>
