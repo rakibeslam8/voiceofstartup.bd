@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/women-bear-heavier-health-burden-in-tea-gardens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:05:31.376Z</news:publication_date>
+      <news:title>চা বাগানে মহিলাদের স্বাস্থ্য সংক্রান্ত সমস্যা বেশি হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/women-bear-heavier-health-burden-in-tea-gardens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:05:31.376Z</news:publication_date>
+      <news:title>Women bear heavier health burden in tea gardens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/sbac-bank-holds-annual-business-summit-in-cox-s-bazar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:04:16.379Z</news:publication_date>
+      <news:title>এসবিএসি ব্যাংক কক্সবাজারে বার্ষিক ব্যবসায়িক সম্মেলন আয়োজন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sbac-bank-holds-annual-business-summit-in-cox-s-bazar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:04:16.379Z</news:publication_date>
+      <news:title>SBAC Bank holds annual business summit in Cox’s Bazar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-drafts-rules-to-lease-idle-state-assets-to-investors</loc>
     <news:news>
       <news:publication>
