@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shopup-generated-4-6-million-in-export-earnings-from-bangladesh-in-10</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:03:02.951Z</news:publication_date>
+      <news:title>শপআপ ১০ মাসে বাংলাদেশ থেকে $৪.৬ মিলিয়ন রপ্তানি আয় করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shopup-generated-4-6-million-in-export-earnings-from-bangladesh-in-10</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:03:02.951Z</news:publication_date>
+      <news:title>ShopUp generated $4.6 million in export earnings from Bangladesh in 10 months</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/stop-production-increase-in-wages-additional-pressure-of-6-5-thousand</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:02:11.725Z</news:publication_date>
+      <news:title>উৎপাদন বন্ধ, মজুরি বৃদ্ধি—পোশাকশিল্পে বাড়তি সাড়ে ৬ হাজার কোটি টাকার চাপ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/stop-production-increase-in-wages-additional-pressure-of-6-5-thousand</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:02:11.725Z</news:publication_date>
+      <news:title>Stop production, increase in wages - additional pressure of 6.5 thousand crore rupees in the garment industry</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/you-are-not-harming-the-nature-in-the-joy-of-travel</loc>
     <news:news>
       <news:publication>
@@ -1274,50 +1318,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T14:33:04.817Z</news:publication_date>
       <news:title>New MD in BDBL and Employment Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/adb-will-give-100-million-dollars-to-increase-farmers-income</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:03:06.234Z</news:publication_date>
-      <news:title>কৃষকের আয় বাড়াতে ১০ কোটি ডলার দেবে এডিবি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/adb-will-give-100-million-dollars-to-increase-farmers-income</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:03:06.234Z</news:publication_date>
-      <news:title>ADB will give 100 million dollars to increase farmers&#39; income</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/uk-court-orders-saifuzzaman-to-pay-30-000-in-costs-in-sbac-bank-bankru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:02:06.449Z</news:publication_date>
-      <news:title>যুক্তরাজ্যের আদালত সাইফুজ্জামানকে এসবিএসি ব্যাংক দেউলিয়া মামলায় £৩০,০০০ খরচ পরিশোধের নির্দেশ দিয়েছে: বিবি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/uk-court-orders-saifuzzaman-to-pay-30-000-in-costs-in-sbac-bank-bankru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:02:06.449Z</news:publication_date>
-      <news:title>UK court orders Saifuzzaman to pay £30,000 in costs in SBAC Bank bankruptcy case: BB</news:title>
     </news:news>
   </url>
 </urlset>

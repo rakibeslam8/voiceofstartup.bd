@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:31:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:03:02 GMT</lastBuildDate>
+    <item>
+      <title>শপআপ ১০ মাসে বাংলাদেশ থেকে $৪.৬ মিলিয়ন রপ্তানি আয় করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/shopup-generated-4-6-million-in-export-earnings-from-bangladesh-in-10</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/shopup-generated-4-6-million-in-export-earnings-from-bangladesh-in-10</guid>
+      <pubDate>Sat, 05 Dec 2026 14:03:02 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>উপসাগরীয় ও মধ্যপ্রাচ্যের বাজারের ক্রেতাদের সাথে স্থানীয় সরবরাহকারীদের সংযোগ করে শপআপ বাংলাদেশ থেকে ২০২৬ সালের জানুয়ারি থেকে অক্টোবরের মধ্যে প্রায় $৪.৬ মিলিয়ন রপ্তানি আয় করেছে</description>
+    </item>
+    <item>
+      <title>উৎপাদন বন্ধ, মজুরি বৃদ্ধি—পোশাকশিল্পে বাড়তি সাড়ে ৬ হাজার কোটি টাকার চাপ</title>
+      <link>https://www.voiceofstartup.bd/read/stop-production-increase-in-wages-additional-pressure-of-6-5-thousand</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/stop-production-increase-in-wages-additional-pressure-of-6-5-thousand</guid>
+      <pubDate>Sat, 05 Dec 2026 14:02:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিজিএমইএর বিবৃতি</description>
+    </item>
     <item>
       <title>ভ্রমণের আনন্দে প্রকৃতির ক্ষতি করছেন না তো</title>
       <link>https://www.voiceofstartup.bd/read/you-are-not-harming-the-nature-in-the-joy-of-travel</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 08:02:06 GMT</pubDate>
       <category>ফাউন্ডার স্টোরি</category>
       <description>শ্রমিক থেকে এখন কোটি কোটি টাকার ব্যবসা</description>
-    </item>
-    <item>
-      <title>অর্থনীতির বিভিন্ন রং কি এবং তারা কি প্রতিনিধিত্ব করে?</title>
-      <link>https://www.voiceofstartup.bd/read/what-are-the-different-colours-of-the-economy-and-what-do-they-represe</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/what-are-the-different-colours-of-the-economy-and-what-do-they-represe</guid>
-      <pubDate>Fri, 04 Dec 2026 07:33:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সবুজ শক্তি এবং নীল মহাসাগর থেকে কমলা সৃজনশীলতা এবং রৌপ্য-যুগের শিল্প, রঙ-কোডেড অর্থনৈতিক মডেলগুলি বিভিন্ন সেক্টর এবং উন্নয়ন অগ্রাধিকারগুলি বর্ণনা করে, যদিও কোনও সর্বজনীন শ্রেণীবিভাগ বিদ্যমান নেই।</description>
-    </item>
-    <item>
-      <title>সোনার দাম আজ আবার বাড়ল ভরিতে সর্বোচ্চ ২,১০০ টাকা</title>
-      <link>https://www.voiceofstartup.bd/read/the-price-of-gold-rose-again-today-to-a-maximum-of-tk-2-100</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-price-of-gold-rose-again-today-to-a-maximum-of-tk-2-100</guid>
-      <pubDate>Fri, 04 Dec 2026 07:32:06 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>২১ ও ১৮ ক্যারেটর সোনার ভরি দুই লাখ টাকার নিচে কেনা যাচ্ছে। আর সনাতন পদ্ধতির সোনার দাম দেড় লাখ টাকার কম।</description>
     </item>
   </channel>
 </rss>
