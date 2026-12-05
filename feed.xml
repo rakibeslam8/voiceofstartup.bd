@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:33:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <item>
+      <title>জলবায়ু কর্ম তৃণমূল বাস্তবতা প্রতিফলিত করা আবশ্যক</title>
+      <link>https://www.voiceofstartup.bd/read/climate-action-must-reflect-grassroots-realities</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/climate-action-must-reflect-grassroots-realities</guid>
+      <pubDate>Sat, 05 Dec 2026 08:02:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আন্তর্জাতিকভাবে প্রশংসিত ঔপন্যাসিক অমিতাভ ঘোষ জলবায়ু সমাধানে তৃণমূলের দৃষ্টিভঙ্গি অন্তর্ভুক্ত করার আহ্বান জানিয়েছেন, সতর্ক করে দিয়েছেন যে টপ-ডাউন পদ্ধতি পরিবেশগত পরিবর্তন দ্বারা সরাসরি প্রভাবিত সম্প্রদায়ের বাস্তবতাকে উপেক্ষা করতে পারে।</description>
+    </item>
     <item>
       <title>ডিজিটাল রূপান্তর নাকি ডিজিটাল সালিশ?</title>
       <link>https://www.voiceofstartup.bd/read/digital-transformation-or-digital-arbitrage</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 18:09:07 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>রমজান মাস আসতে প্রায় দুই মাস বাকি, রোজার মাসে উচ্চ চাহিদার বেশিরভাগ নিত্যপ্রয়োজনীয় পণ্যের আমদানি বেড়েছে এবং বড় ব্যবসায়ীরা বলছেন মজুদ যথেষ্ট।</description>
-    </item>
-    <item>
-      <title>নভেম্বর রিবাউন্ড সত্ত্বেও রাজস্ব ঘাটতি ৫ মাসে ৫৫,০০০ কোটি টাকার উপরে</title>
-      <link>https://www.voiceofstartup.bd/read/revenue-shortfall-widens-to-over-tk55-000cr-in-5-months-despite-novemb</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/revenue-shortfall-widens-to-over-tk55-000cr-in-5-months-despite-novemb</guid>
-      <pubDate>Thu, 03 Dec 2026 18:07:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>নভেম্বরের ৩০% বার্ষিক রাজস্ব বৃদ্ধি, আংশিকভাবে পেট্রোবাংলা থেকে সংগৃহীত ভ্যাট বকেয়া দ্বারা চালিত, কিছুটা স্বস্তি দিয়েছে, কিন্তু জুলাই-নভেম্বরে লক্ষ্যমাত্রা থেকে সংগ্রহ ৫৫,৬৪৪ কোটি টাকা কম ছিল।</description>
     </item>
   </channel>
 </rss>

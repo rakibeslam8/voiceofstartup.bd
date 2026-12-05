@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/climate-action-must-reflect-grassroots-realities</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T08:02:05.813Z</news:publication_date>
+      <news:title>জলবায়ু কর্ম তৃণমূল বাস্তবতা প্রতিফলিত করা আবশ্যক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/climate-action-must-reflect-grassroots-realities</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T08:02:05.813Z</news:publication_date>
+      <news:title>Climate action must reflect grassroots realities</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/digital-transformation-or-digital-arbitrage</loc>
     <news:news>
       <news:publication>
@@ -1362,28 +1384,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T08:32:06.239Z</news:publication_date>
       <news:title>ADB approves $100m to boost high-value crops and agribusiness in Bangladesh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nvidia-lawyer-s-comments-show-no-one-oversaw-export-controls-us-lawmak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:02:07.313Z</news:publication_date>
-      <news:title>এনভিডিয়া আইনজীবীর মন্তব্য দেখায় যে কেউ রপ্তানি নিয়ন্ত্রণ তদারকি করে না, মার্কিন আইন প্রণেতারা বলেছেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nvidia-lawyer-s-comments-show-no-one-oversaw-export-controls-us-lawmak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:02:07.313Z</news:publication_date>
-      <news:title>Nvidia lawyer&#39;s comments show no one oversaw export controls, US lawmakers say</news:title>
     </news:news>
   </url>
 </urlset>

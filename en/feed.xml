@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:33:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <item>
+      <title>Climate action must reflect grassroots realities</title>
+      <link>https://www.voiceofstartup.bd/en/read/climate-action-must-reflect-grassroots-realities</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/climate-action-must-reflect-grassroots-realities</guid>
+      <pubDate>Sat, 05 Dec 2026 08:02:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Internationally acclaimed novelist Amitav Ghosh has called for incorporating grassroots perspectives into climate solutions, warning that a top-down approach could overlook the realities of communities directly affected by environmental changes.</description>
+    </item>
     <item>
       <title>Digital transformation or digital arbitrage?</title>
       <link>https://www.voiceofstartup.bd/en/read/digital-transformation-or-digital-arbitrage</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 18:09:07 GMT</pubDate>
       <category>Market Insights</category>
       <description>With Ramadan about two months away, imports of most essential commodities in high demand during the fasting month have risen, and big traders say stocks are sufficient.</description>
-    </item>
-    <item>
-      <title>Revenue shortfall widens to over Tk55,000cr in 5 months despite November rebound</title>
-      <link>https://www.voiceofstartup.bd/en/read/revenue-shortfall-widens-to-over-tk55-000cr-in-5-months-despite-novemb</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/revenue-shortfall-widens-to-over-tk55-000cr-in-5-months-despite-novemb</guid>
-      <pubDate>Thu, 03 Dec 2026 18:07:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>November’s 30% year-on-year revenue growth, driven partly by VAT arrears collected from Petrobangla, offered some relief, but collections remained Tk55,644 crore below target in July-November.</description>
     </item>
   </channel>
 </rss>
