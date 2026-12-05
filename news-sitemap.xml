@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-basic-salary-rate-has-decreased-even-though-the-worker-s-wages-hav</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T03:02:06.117Z</news:publication_date>
+      <news:title>শ্রমিকের মজুরি বাড়লেও কমেছে মূল বেতনের হার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-basic-salary-rate-has-decreased-even-though-the-worker-s-wages-hav</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T03:02:06.117Z</news:publication_date>
+      <news:title>The basic salary rate has decreased even though the worker&#39;s wages have increased</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/green-transition-weak-steel-demand-push-bangladesh-behind-india-in-shi</loc>
     <news:news>
       <news:publication>
@@ -1406,28 +1428,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T04:02:08.210Z</news:publication_date>
       <news:title>2 thousand workers laid off due to wage agitation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:02:08.854Z</news:publication_date>
-      <news:title>অনলাইনে দিনে ৮০ হাজার টাকার সবজি বিক্রি, কার্ডে কেনেন কারা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/online-sale-of-vegetables-worth-tk-80-thousand-a-day-who-buys-on-the-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:02:08.854Z</news:publication_date>
-      <news:title>Online sale of vegetables worth Tk 80 thousand a day, who buys on the card</news:title>
     </news:news>
   </url>
 </urlset>

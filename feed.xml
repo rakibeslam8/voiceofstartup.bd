@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:02:06 GMT</lastBuildDate>
+    <item>
+      <title>শ্রমিকের মজুরি বাড়লেও কমেছে মূল বেতনের হার</title>
+      <link>https://www.voiceofstartup.bd/read/the-basic-salary-rate-has-decreased-even-though-the-worker-s-wages-hav</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-basic-salary-rate-has-decreased-even-though-the-worker-s-wages-hav</guid>
+      <pubDate>Sat, 05 Dec 2026 03:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>মজুরি বোর্ডের গত সভায় মালিকপক্ষ ৫৩ শতাংশ মূল বেতন দেওয়ার প্রস্তাব করেছে। অন্যদিকে শ্রমিকপক্ষের দাবি ছিল ৫৫ শতাংশ।</description>
+    </item>
     <item>
       <title>সবুজ পরিবর্তন, দুর্বল ইস্পাতের চাহিদা জাহাজ পুনর্ব্যবহারে বাংলাদেশকে ভারতের পিছনে ঠেলে দিয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/green-transition-weak-steel-demand-push-bangladesh-behind-india-in-shi</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 17:38:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আমাদের দেশ দুই গতিতে চলে। একজন এয়ারপোর্ট রোডের বাস ড্রাইভারের অন্তর্গত, যিনি বিশ্বাস করেন ব্রেক একটি বিদেশী ষড়যন্ত্র, অন্ধ দাগ একটি মিথ এবং সাইড মিরর ঐচ্ছিক।</description>
-    </item>
-    <item>
-      <title>শাহজালাল ইসলামী ব্যাংক যশোরে ১৪৪ তম শাখা চালু করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/shahjalal-islami-bank-opens-144th-branch-in-jashore</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/shahjalal-islami-bank-opens-144th-branch-in-jashore</guid>
-      <pubDate>Thu, 03 Dec 2026 17:34:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>শাহজালাল ইসলামী ব্যাংক পিএলসি তার আধুনিক, প্রযুক্তি-চালিত এবং ইসলামী শরীয়াহ ভিত্তিক ব্যাংকিং সেবা জনগণের কাছে পৌঁছে দিতে যশোর জেলার চৌগাছায় তার ১৪৪তম শাখা খুলেছে।</description>
     </item>
   </channel>
 </rss>
