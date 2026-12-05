@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/home-decoration-will-come-up-in-clothing-design-new-initiatives-with-y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T15:02:07.519Z</news:publication_date>
+      <news:title>ঘরের সাজসজ্জা উঠে আসবে পোশাকের নকশায়, তরুণদের নিয়ে নতুন উদ্যোগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/home-decoration-will-come-up-in-clothing-design-new-initiatives-with-y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T15:02:07.519Z</news:publication_date>
+      <news:title>Home decoration will come up in clothing design, new initiatives with youth</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bgmea-says-factories-back-to-normal-air-shipments-and-discounts-still</loc>
     <news:news>
       <news:publication>
@@ -1252,72 +1274,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T15:05:05.776Z</news:publication_date>
       <news:title>OpenAI, Anthropic and other tech giants urge urgent encryption upgrades</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bsec-opens-digital-meeting-facility-to-sme-listed-firms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:04:04.822Z</news:publication_date>
-      <news:title>বিএসইসি এসএমই-তালিকাভুক্ত সংস্থাগুলির জন্য ডিজিটাল মিটিং সুবিধা চালু করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bsec-opens-digital-meeting-facility-to-sme-listed-firms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:04:04.822Z</news:publication_date>
-      <news:title>BSEC opens digital meeting facility to SME-listed firms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/where-to-travel-in-which-season-how-to-plan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:03:07.534Z</news:publication_date>
-      <news:title>কোন ঋতুতে কোথায় ঘুরবেন, কীভাবে পরিকল্পনা করবেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/where-to-travel-in-which-season-how-to-plan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:03:07.534Z</news:publication_date>
-      <news:title>Where to travel in which season, how to plan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-sells-129-5-million-more-to-banks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:02:11.166Z</news:publication_date>
-      <news:title>BB ব্যাঙ্কের কাছে আরও $১২৯.৫ মিলিয়ন বিক্রি করে৷</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-sells-129-5-million-more-to-banks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:02:11.166Z</news:publication_date>
-      <news:title>BB sells $129.5 million more to banks</news:title>
     </news:news>
   </url>
 </urlset>
