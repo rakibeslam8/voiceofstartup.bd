@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:32:07 GMT</lastBuildDate>
+    <item>
+      <title>নভেম্বরের অস্থিরতায় কারখানায় অনুৎপাদনশীল মজুরিতে ২,১৫০ কোটি টাকা খরচ: বিজিএমইএ</title>
+      <link>https://www.voiceofstartup.bd/read/nov-unrest-to-cost-factories-tk-2-150cr-in-unproductive-wages-bgmea</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nov-unrest-to-cost-factories-tk-2-150cr-in-unproductive-wages-bgmea</guid>
+      <pubDate>Sat, 05 Dec 2026 15:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশ গার্মেন্টস ম্যানুফ্যাকচারার্স অ্যান্ড এক্সপোর্টার্স অ্যাসোসিয়েশন (বিজিএমইএ) অনুসারে, নভেম্বরের শ্রমিক অসন্তোষের সময় উত্পাদন বন্ধ বা ব্যাহত হওয়ার দিনগুলিতে পোশাক কারখানার মালিকদের আনুমানিক ২,১৫০ কোটি টাকা মজুরি দিতে হবে।</description>
+    </item>
     <item>
       <title>ঘরের সাজসজ্জা উঠে আসবে পোশাকের নকশায়, তরুণদের নিয়ে নতুন উদ্যোগ</title>
       <link>https://www.voiceofstartup.bd/read/home-decoration-will-come-up-in-clothing-design-new-initiatives-with-y</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 11:02:06 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>দেশে আজ সকাল নয়টায় সমপরিমাণ দাম বৃদ্ধি করা হয়। তখন ২২ ক্যারেটের দাম দাঁড়ায় ২ লাখ ৪ হাজার ৭০৩ টাকা। যদিও পরে দাম কমে ভরিতে ২ হাজার ১০০ টাকা।</description>
-    </item>
-    <item>
-      <title>৩য় টার্মিনাল ২০ মিলিয়ন যাত্রীকে লক্ষ্য করে, ১৫-মিনিটের ব্যাগেজ ডেলিভারি</title>
-      <link>https://www.voiceofstartup.bd/read/3rd-terminal-targets-20m-passengers-15-minute-baggage-delivery</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/3rd-terminal-targets-20m-passengers-15-minute-baggage-delivery</guid>
-      <pubDate>Fri, 04 Dec 2026 10:02:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>কনসেশন চুক্তির অধীনে, চেক করা লাগেজের প্রথম টুকরা একটি বিমান পার্কিং এর ১৫ মিনিটের মধ্যে ক্যারোসেলে পৌঁছাতে হবে।</description>
     </item>
   </channel>
 </rss>
