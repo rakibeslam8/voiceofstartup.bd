@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-satellite-company-earns-tk243cr-posts-second-straight-profi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T18:02:05.590Z</news:publication_date>
+      <news:title>বাংলাদেশ স্যাটেলাইট কোম্পানি ২৪৩ কোটি টাকা আয় করেছে, অর্ধেক ব্যবহার ক্ষমতা সত্ত্বেও টানা দ্বিতীয় লাভ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-satellite-company-earns-tk243cr-posts-second-straight-profi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T18:02:05.590Z</news:publication_date>
+      <news:title>Bangladesh Satellite Company earns Tk243cr, posts second straight profit despite half-used capacity</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/lottery-vs-proportional-allotment-in-ipos-what-gains-what-losses</loc>
     <news:news>
       <news:publication>
@@ -1120,28 +1142,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:03:07.999Z</news:publication_date>
       <news:title>This time the negotiation is about the basic salary</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/12-individuals-and-organizations-received-the-standard-chartered-chann</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:02:09.269Z</news:publication_date>
-      <news:title>স্ট্যান্ডার্ড চার্টার্ড–চ্যানেল আই অ্যাগ্রো অ্যাওয়ার্ড পেলেন ১২ ব্যক্তি ও প্রতিষ্ঠান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/12-individuals-and-organizations-received-the-standard-chartered-chann</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:02:09.269Z</news:publication_date>
-      <news:title>12 individuals and organizations received the Standard Chartered-Channel i Agro Award</news:title>
     </news:news>
   </url>
 </urlset>
