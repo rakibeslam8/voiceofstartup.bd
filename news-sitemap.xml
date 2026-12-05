@@ -1188,48 +1188,4 @@
       <news:title>Speed kills, and so does delay</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/shahjalal-islami-bank-opens-144th-branch-in-jashore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:34:05.978Z</news:publication_date>
-      <news:title>শাহজালাল ইসলামী ব্যাংক যশোরে ১৪৪ তম শাখা চালু করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/shahjalal-islami-bank-opens-144th-branch-in-jashore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:34:05.978Z</news:publication_date>
-      <news:title>Shahjalal Islami Bank opens 144th branch in Jashore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/prime-bank-ties-up-with-bwcci-to-expand-opportunities-for-women</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:33:04.342Z</news:publication_date>
-      <news:title>প্রাইম ব্যাংক মহিলাদের জন্য সুযোগ বাড়ানোর জন্য BWCCI-এর সাথে সম্পর্ক স্থাপন করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-ties-up-with-bwcci-to-expand-opportunities-for-women</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:33:04.342Z</news:publication_date>
-      <news:title>Prime Bank ties up with BWCCI to expand opportunities for women</news:title>
-    </news:news>
-  </url>
 </urlset>
