@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:03:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:33:02 GMT</lastBuildDate>
+    <item>
+      <title>EBL promotes digital payments in Ctg</title>
+      <link>https://www.voiceofstartup.bd/read/ebl-promotes-digital-payments-in-ctg</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ebl-promotes-digital-payments-in-ctg</guid>
+      <pubDate>Sat, 05 Dec 2026 21:33:02 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>Eastern Bank PLC (EBL) has organised a programme, titled ‘Cashless Chattogram’, at the port city to accelerate the adoption of digital payments and promote a more efficient, transparent and inclusive economy.</description>
+    </item>
+    <item>
+      <title>প্রাইম ব্যাংক বিএসকে বাংলাদেশের সাথে পে-রোল ব্যাংকিং চুক্তি স্বাক্ষর করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/prime-bank-signs-payroll-banking-deal-with-bsk-bangladesh</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/prime-bank-signs-payroll-banking-deal-with-bsk-bangladesh</guid>
+      <pubDate>Sat, 05 Dec 2026 21:32:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>প্রাইম ব্যাংক পিএলসি সম্প্রতি বিএসকে বাংলাদেশ লিমিটেড, নেদারল্যান্ডস-বাংলাদেশের যৌথ উদ্যোগ এবং কুমিল্লা রপ্তানি প্রক্রিয়াকরণ অঞ্চলে একটি উচ্চমানের ব্যাগ এবং লাগেজ প্রস্তুতকারকের সাথে একটি পে-রোল ব্যাংকিং চুক্তি স্বাক্ষর করেছে, যাতে ব্যাপক পে-রোল ব্যাংকিং পরিষেবা দেওয়া হয়।</description>
+    </item>
     <item>
       <title>ঢাকা ব্যাংক IUBAT-এ CRM বুথ খুলেছে</title>
       <link>https://www.voiceofstartup.bd/read/dhaka-bank-opens-crm-booth-at-iubat</link>
@@ -230,22 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 10:02:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>শ্রম অসন্তোষ ও রাজনৈতিক অস্থিরতায় বিদেশি ক্রেতাদের উদ্বেগ দূর করে তৈরি পোশাকের রপ্তানি ও প্রতিযোগিতা সক্ষমতা ধরে রাখতে উদ্যোগ নিয়েছে সরকার।</description>
-    </item>
-    <item>
-      <title>অর্থনীতির অনুমতি পেলে জ্বালানি, বিদ্যুতের দাম কমানোর প্রতিশ্রুতি দেন প্রধানমন্ত্রী</title>
-      <link>https://www.voiceofstartup.bd/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</guid>
-      <pubDate>Sat, 05 Dec 2026 09:02:04 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>তারেক বলেন, দুটি যুদ্ধ বর্তমানে বৈশ্বিক পরিস্থিতিকে প্রভাবিত করছে, তার সরকার ক্ষমতা গ্রহণের মাত্র ১০ দিন পর দ্বিতীয় সংঘাত শুরু হয়েছে।</description>
-    </item>
-    <item>
-      <title>DeepSeek পাবলিক মডেল রিলিজের জন্য নিরাপত্তা বার সেট করে</title>
-      <link>https://www.voiceofstartup.bd/read/deepseek-sets-safety-bar-for-public-model-releases</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/deepseek-sets-safety-bar-for-public-model-releases</guid>
-      <pubDate>Sat, 05 Dec 2026 08:32:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>ডিপসিক সেফটি থ্রেশহোল্ড নির্ধারণ করেছে তার মডেলগুলিকে সর্বজনীনভাবে ডাউনলোড করার আগে পরিষ্কার করতে হবে, স্বীকার করে যে উন্নত এআই দ্বারা সৃষ্ট ঝুঁকিগুলি মডেলগুলি প্রকাশ্যে প্রকাশ করার প্রতিশ্রুতিকে ছাড়িয়ে যেতে পারে।</description>
     </item>
   </channel>
 </rss>

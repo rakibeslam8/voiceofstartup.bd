@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ebl-promotes-digital-payments-in-ctg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:33:02.646Z</news:publication_date>
+      <news:title>EBL promotes digital payments in Ctg</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ebl-promotes-digital-payments-in-ctg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:33:02.646Z</news:publication_date>
+      <news:title>EBL promotes digital payments in Ctg</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-signs-payroll-banking-deal-with-bsk-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:32:03.691Z</news:publication_date>
+      <news:title>প্রাইম ব্যাংক বিএসকে বাংলাদেশের সাথে পে-রোল ব্যাংকিং চুক্তি স্বাক্ষর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-signs-payroll-banking-deal-with-bsk-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:32:03.691Z</news:publication_date>
+      <news:title>Prime Bank signs payroll banking deal with BSK Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dhaka-bank-opens-crm-booth-at-iubat</loc>
     <news:news>
       <news:publication>
