@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:02:04 GMT</lastBuildDate>
+    <item>
+      <title>PM promises to cut fuel, electricity prices when economy permits</title>
+      <link>https://www.voiceofstartup.bd/en/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</guid>
+      <pubDate>Sat, 05 Dec 2026 09:02:04 GMT</pubDate>
+      <category>Market Insights</category>
+      <description>Tarique said two wars were currently affecting the global situation, with the second conflict beginning just 10 days after his government took office.</description>
+    </item>
     <item>
       <title>DeepSeek sets safety bar for public model releases</title>
       <link>https://www.voiceofstartup.bd/en/read/deepseek-sets-safety-bar-for-public-model-releases</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 18:13:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Members of trade organisations could lose their membership if they remain inactive in their businesses or fail to generate turnover for three consecutive years under new government rules aimed at ensuring that trade bodies represent active businesses.</description>
-    </item>
-    <item>
-      <title>Bangladesh must make the LDC extension count</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-must-make-the-ldc-extension-count</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-must-make-the-ldc-extension-count</guid>
-      <pubDate>Thu, 03 Dec 2026 18:12:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The extension of Bangladesh’s least developed country (LDC) graduation period gives it a valuable opportunity to strengthen its economy and improve trade competitiveness, said Alberto Antonio Guani Amarilla, Uruguay’s ambassador to Bangladesh, India, Nepal and Sri Lanka.</description>
     </item>
   </channel>
 </rss>

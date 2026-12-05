@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:02:04.879Z</news:publication_date>
+      <news:title>অর্থনীতির অনুমতি পেলে জ্বালানি, বিদ্যুতের দাম কমানোর প্রতিশ্রুতি দেন প্রধানমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:02:04.879Z</news:publication_date>
+      <news:title>PM promises to cut fuel, electricity prices when economy permits</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/deepseek-sets-safety-bar-for-public-model-releases</loc>
     <news:news>
       <news:publication>
@@ -1362,28 +1384,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T10:32:07.908Z</news:publication_date>
       <news:title>Profit from investment in five Japanese companies is 20 billion dollars</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/taking-tax-gdp-ratio-above-20-percent-is-a-dream-commerce-secretary</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T09:02:07.869Z</news:publication_date>
-      <news:title>কর-জিডিপি অনুপাত ২০ শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/taking-tax-gdp-ratio-above-20-percent-is-a-dream-commerce-secretary</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T09:02:07.869Z</news:publication_date>
-      <news:title>Taking tax-GDP ratio above 20 percent is a dream: Commerce Secretary</news:title>
     </news:news>
   </url>
 </urlset>
