@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-bank-opens-crm-booth-at-iubat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:03:01.926Z</news:publication_date>
+      <news:title>ঢাকা ব্যাংক IUBAT-এ CRM বুথ খুলেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-bank-opens-crm-booth-at-iubat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:03:01.926Z</news:publication_date>
+      <news:title>Dhaka Bank opens CRM booth at IUBAT</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/brac-bank-launches-international-debit-card-for-obu-clients</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:02:04.211Z</news:publication_date>
+      <news:title>ব্র্যাক ব্যাংক ওবিইউ গ্রাহকদের জন্য আন্তর্জাতিক ডেবিট কার্ড চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brac-bank-launches-international-debit-card-for-obu-clients</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T21:02:04.211Z</news:publication_date>
+      <news:title>BRAC Bank launches international debit card for OBU clients</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-suffers-surprise-job-losses-in-nov-but-labour-market-not-unraveling</loc>
     <news:news>
       <news:publication>
