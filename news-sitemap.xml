@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/seven-member-council-to-deal-with-the-crisis-in-the-banking-sector</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T05:32:06.444Z</news:publication_date>
+      <news:title>ব্যাংক খাতের সংকট মোকাবিলায় সাত সদস্যের কাউন্সিল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/seven-member-council-to-deal-with-the-crisis-in-the-banking-sector</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T05:32:06.444Z</news:publication_date>
+      <news:title>Seven-member council to deal with the crisis in the banking sector</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-basic-salary-rate-has-decreased-even-though-the-worker-s-wages-hav</loc>
     <news:news>
       <news:publication>
@@ -1384,28 +1406,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T06:02:03.676Z</news:publication_date>
       <news:title>Ex-Google scientist raises $1.2 billion for new AI startup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/scb-is-allowed-to-import-dollars-to-overcome-the-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T05:32:07.095Z</news:publication_date>
-      <news:title>সংকট কাটাতে এসসিবিকে ডলার আমদানির অনুমতি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/scb-is-allowed-to-import-dollars-to-overcome-the-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T05:32:07.095Z</news:publication_date>
-      <news:title>SCB is allowed to import dollars to overcome the crisis</news:title>
     </news:news>
   </url>
 </urlset>

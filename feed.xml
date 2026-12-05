@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:32:06 GMT</lastBuildDate>
+    <item>
+      <title>ব্যাংক খাতের সংকট মোকাবিলায় সাত সদস্যের কাউন্সিল</title>
+      <link>https://www.voiceofstartup.bd/read/seven-member-council-to-deal-with-the-crisis-in-the-banking-sector</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/seven-member-council-to-deal-with-the-crisis-in-the-banking-sector</guid>
+      <pubDate>Sat, 05 Dec 2026 05:32:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সংকটে থাকা ব্যাংকগুলোর ভবিষ্যৎ কার্যক্রম, খেলাপি ঋণ আদায় ও মামলা নিষ্পত্তি দ্রুত করার কৌশল নির্ধারণ করা হবে এই কাউন্সিলের মূল কাজ।</description>
+    </item>
     <item>
       <title>শ্রমিকের মজুরি বাড়লেও কমেছে মূল বেতনের হার</title>
       <link>https://www.voiceofstartup.bd/read/the-basic-salary-rate-has-decreased-even-though-the-worker-s-wages-hav</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 17:39:06 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের নীতিগুলি তার আবেদনকে ক্ষুণ্ন করার পরে ডলার ২০২৫ সালের শুরুর দিকে তার সর্বোচ্চ স্তরের কাছাকাছি বছরের শেষের দিকে যাত্রা করছে, আবার একটি নিরাপদ আশ্রয়স্থল। তবুও, এআই-চালিত স্টকের উত্থানে হোঁচট সেই স্থিতিস্থাপকতা পরীক্ষা করতে পারে।</description>
-    </item>
-    <item>
-      <title>গতি হত্যা করে, এবং তাই বিলম্ব করে</title>
-      <link>https://www.voiceofstartup.bd/read/speed-kills-and-so-does-delay</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/speed-kills-and-so-does-delay</guid>
-      <pubDate>Thu, 03 Dec 2026 17:38:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আমাদের দেশ দুই গতিতে চলে। একজন এয়ারপোর্ট রোডের বাস ড্রাইভারের অন্তর্গত, যিনি বিশ্বাস করেন ব্রেক একটি বিদেশী ষড়যন্ত্র, অন্ধ দাগ একটি মিথ এবং সাইড মিরর ঐচ্ছিক।</description>
     </item>
   </channel>
 </rss>
