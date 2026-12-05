@@ -946,48 +946,4 @@
       <news:title>Vegetable prices have not decreased even in winter</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bsec-targets-three-month-ipo-approval-deadline</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:15:10.586Z</news:publication_date>
-      <news:title>বিএসইসি তিন মাসের আইপিও অনুমোদনের সময়সীমা লক্ষ্য করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bsec-targets-three-month-ipo-approval-deadline</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:15:10.586Z</news:publication_date>
-      <news:title>BSEC targets three-month IPO approval deadline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/businesses-inactive-for-3-years-risk-losing-trade-body-membership</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:13:07.541Z</news:publication_date>
-      <news:title>৩ বছর ধরে নিষ্ক্রিয় ব্যবসাগুলি বাণিজ্য সংস্থার সদস্যপদ হারানোর ঝুঁকি রাখে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/businesses-inactive-for-3-years-risk-losing-trade-body-membership</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:13:07.541Z</news:publication_date>
-      <news:title>Businesses inactive for 3 years risk losing trade body membership</news:title>
-    </news:news>
-  </url>
 </urlset>
