@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:02:07 GMT</lastBuildDate>
+    <item>
+      <title>১৬ দিনে অ্যানথ্রপিকের ৯ সহপ্রতিষ্ঠাতা বিলিয়নিয়ার হয়ে গেছেন</title>
+      <link>https://www.voiceofstartup.bd/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</guid>
+      <pubDate>Sat, 05 Dec 2026 12:02:07 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>শেয়ারবাজার</description>
+    </item>
     <item>
       <title>বন্ড অপব্যবহারের অভিযোগে ৩ কোটি টাকার স্টকলট পোশাক জব্দ করেছে কাস্টমস</title>
       <link>https://www.voiceofstartup.bd/read/customs-seize-tk-3-crore-worth-stocklot-garments-over-alleged-bond-mis</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 06:32:07 GMT</pubDate>
       <category>উদ্যোক্তাদের গাইড</category>
       <description>কীভাবে একটি জাল অ্যাকাউন্টের প্রতিবেদন করা যায় এবং ছদ্মবেশীরা যখন অর্থ চায় এবং মিথ্যা চাকরির অফার দিয়ে মহিলাদের টার্গেট করে তখন আইনের সাহায্য নেওয়া যায়</description>
-    </item>
-    <item>
-      <title>বাংলাদেশে যাত্রীবাহী রেল পরিষেবা আধুনিকীকরণের জন্য ADB $245m ঋণ অনুমোদন করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/adb-approves-245m-loan-to-modernise-passenger-rail-services-in-banglad</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/adb-approves-245m-loan-to-modernise-passenger-rail-services-in-banglad</guid>
-      <pubDate>Fri, 04 Dec 2026 04:32:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ রেলওয়ের অনেক মিটার-গেজ যাত্রীবাহী গাড়ি তাদের অর্থনৈতিক পরিষেবা জীবনকে অতিক্রম করেছে, বহরের প্রাপ্যতা এবং পরিষেবার নির্ভরযোগ্যতা সীমিত করেছে।</description>
     </item>
   </channel>
 </rss>

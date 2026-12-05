@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T12:02:07.031Z</news:publication_date>
+      <news:title>১৬ দিনে অ্যানথ্রপিকের ৯ সহপ্রতিষ্ঠাতা বিলিয়নিয়ার হয়ে গেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T12:02:07.031Z</news:publication_date>
+      <news:title>9 co-founders of Anthropic became billionaires in 16 days</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/customs-seize-tk-3-crore-worth-stocklot-garments-over-alleged-bond-mis</loc>
     <news:news>
       <news:publication>
@@ -1384,28 +1406,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T13:02:05.199Z</news:publication_date>
       <news:title>Finance department will appoint private lawyers for important cases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-seeks-stakeholder-feedback-for-next-quarterly-monetary-policy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T12:02:03.998Z</news:publication_date>
-      <news:title>BB পরবর্তী ত্রৈমাসিক মুদ্রানীতির জন্য স্টেকহোল্ডারদের মতামত চায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-seeks-stakeholder-feedback-for-next-quarterly-monetary-policy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T12:02:03.998Z</news:publication_date>
-      <news:title>BB seeks stakeholder feedback for next quarterly monetary policy</news:title>
     </news:news>
   </url>
 </urlset>

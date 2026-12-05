@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:02:07 GMT</lastBuildDate>
+    <item>
+      <title>9 co-founders of Anthropic became billionaires in 16 days</title>
+      <link>https://www.voiceofstartup.bd/en/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</guid>
+      <pubDate>Sat, 05 Dec 2026 12:02:07 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>stock market</description>
+    </item>
     <item>
       <title>Customs seize Tk 3 crore worth stocklot garments over alleged bond misuse</title>
       <link>https://www.voiceofstartup.bd/en/read/customs-seize-tk-3-crore-worth-stocklot-garments-over-alleged-bond-mis</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 06:32:07 GMT</pubDate>
       <category>Entrepreneur Guides</category>
       <description>How to report a fake account and seek help from law when impersonators seek money and target women with false job offers</description>
-    </item>
-    <item>
-      <title>ADB approves $245m loan to modernise passenger rail services in Bangladesh</title>
-      <link>https://www.voiceofstartup.bd/en/read/adb-approves-245m-loan-to-modernise-passenger-rail-services-in-banglad</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/adb-approves-245m-loan-to-modernise-passenger-rail-services-in-banglad</guid>
-      <pubDate>Fri, 04 Dec 2026 04:32:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Many of Bangladesh Railway&#39;s metre-gauge passenger carriages have exceeded their economic service life, limiting fleet availability and service reliability.</description>
     </item>
   </channel>
 </rss>
