@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/google-says-gemini-4-neon-usage-hits-record-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T07:03:02.678Z</news:publication_date>
+      <news:title>গুগল বলেছে জেমিনি ৪ নিয়ন ব্যবহার রেকর্ড সর্বোচ্চ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/google-says-gemini-4-neon-usage-hits-record-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T07:03:02.678Z</news:publication_date>
+      <news:title>Google says Gemini 4 Neon usage hits record high</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/thai-food-festival-begins-at-the-westin-dhaka</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T07:02:05.152Z</news:publication_date>
+      <news:title>ওয়েস্টিন ঢাকায় শুরু হয়েছে থাই ফুড ফেস্টিভ্যাল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/thai-food-festival-begins-at-the-westin-dhaka</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T07:02:05.152Z</news:publication_date>
+      <news:title>Thai food festival begins at The Westin Dhaka</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/google-and-mozilla-to-move-away-from-a-key-encryption-standard</loc>
     <news:news>
       <news:publication>
