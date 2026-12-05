@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/deepseek-sets-safety-bar-for-public-model-releases</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T08:32:04.902Z</news:publication_date>
+      <news:title>DeepSeek পাবলিক মডেল রিলিজের জন্য নিরাপত্তা বার সেট করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/deepseek-sets-safety-bar-for-public-model-releases</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T08:32:04.902Z</news:publication_date>
+      <news:title>DeepSeek sets safety bar for public model releases</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/climate-action-must-reflect-grassroots-realities</loc>
     <news:news>
       <news:publication>
@@ -1362,28 +1384,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T09:02:07.869Z</news:publication_date>
       <news:title>Taking tax-GDP ratio above 20 percent is a dream: Commerce Secretary</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/adb-approves-100m-to-boost-high-value-crops-and-agribusiness-in-bangla</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:32:06.239Z</news:publication_date>
-      <news:title>বাংলাদেশে উচ্চমূল্যের ফসল ও কৃষিব্যবসা বাড়াতে ADB $100m অনুমোদন করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/adb-approves-100m-to-boost-high-value-crops-and-agribusiness-in-bangla</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:32:06.239Z</news:publication_date>
-      <news:title>ADB approves $100m to boost high-value crops and agribusiness in Bangladesh</news:title>
     </news:news>
   </url>
 </urlset>

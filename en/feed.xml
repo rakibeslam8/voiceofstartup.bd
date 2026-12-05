@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:32:04 GMT</lastBuildDate>
+    <item>
+      <title>DeepSeek sets safety bar for public model releases</title>
+      <link>https://www.voiceofstartup.bd/en/read/deepseek-sets-safety-bar-for-public-model-releases</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/deepseek-sets-safety-bar-for-public-model-releases</guid>
+      <pubDate>Sat, 05 Dec 2026 08:32:04 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>DeepSeek has set out the safety threshold its models must clear before they can be downloaded publicly, acknowledging that the risks posed by advanced AI could outweigh its commitment to releasing models openly.</description>
+    </item>
     <item>
       <title>Climate action must reflect grassroots realities</title>
       <link>https://www.voiceofstartup.bd/en/read/climate-action-must-reflect-grassroots-realities</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 18:12:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The extension of Bangladesh’s least developed country (LDC) graduation period gives it a valuable opportunity to strengthen its economy and improve trade competitiveness, said Alberto Antonio Guani Amarilla, Uruguay’s ambassador to Bangladesh, India, Nepal and Sri Lanka.</description>
-    </item>
-    <item>
-      <title>Ramadan imports up, but so are prices</title>
-      <link>https://www.voiceofstartup.bd/en/read/ramadan-imports-up-but-so-are-prices</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ramadan-imports-up-but-so-are-prices</guid>
-      <pubDate>Thu, 03 Dec 2026 18:09:07 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>With Ramadan about two months away, imports of most essential commodities in high demand during the fasting month have risen, and big traders say stocks are sufficient.</description>
     </item>
   </channel>
 </rss>
