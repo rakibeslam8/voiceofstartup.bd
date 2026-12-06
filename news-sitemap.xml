@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/graduate-jobless-rate-doubles-in-a-decade-bids-study</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:39:06.771Z</news:publication_date>
+      <news:title>স্নাতক বেকারত্বের হার এক দশকে দ্বিগুণ: বিআইডিএস সমীক্ষা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/graduate-jobless-rate-doubles-in-a-decade-bids-study</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:39:06.771Z</news:publication_date>
+      <news:title>Graduate jobless rate doubles in a decade: BIDS study</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-barred-from-asking-clients-to-arrange-dollar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:36:05.001Z</news:publication_date>
+      <news:title>ক্লায়েন্টদের ডলারের ব্যবস্থা করতে বলা থেকে ব্যাঙ্কগুলি বাধা দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-barred-from-asking-clients-to-arrange-dollar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:36:05.001Z</news:publication_date>
+      <news:title>Banks barred from asking clients to arrange dollar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/domestic-weaknesses-slow-recovery-despite-external-gains-experts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:35:07.545Z</news:publication_date>
+      <news:title>বাহ্যিক লাভ সত্ত্বেও গার্হস্থ্য দুর্বলতা পুনরুদ্ধার ধীর করে: বিশেষজ্ঞরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/domestic-weaknesses-slow-recovery-despite-external-gains-experts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:35:07.545Z</news:publication_date>
+      <news:title>Domestic weaknesses slow recovery despite external gains: experts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-borrows-tk76-000cr-from-banks-in-first-5-months-of-fy27-68-of-ann</loc>
     <news:news>
       <news:publication>
