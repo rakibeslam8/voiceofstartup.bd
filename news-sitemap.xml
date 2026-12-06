@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/unpopular-decisions-may-be-needed-to-revive-economy-finance-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:04:02.526Z</news:publication_date>
+      <news:title>Unpopular decisions may be needed to revive economy: finance minister</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/unpopular-decisions-may-be-needed-to-revive-economy-finance-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:04:02.526Z</news:publication_date>
+      <news:title>Unpopular decisions may be needed to revive economy: finance minister</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/invest-bangladesh-opens-portal-for-fdi-incentive-scheme</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:03:03.302Z</news:publication_date>
+      <news:title>Invest Bangladesh opens portal for FDI incentive scheme</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/invest-bangladesh-opens-portal-for-fdi-incentive-scheme</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:03:03.302Z</news:publication_date>
+      <news:title>Invest Bangladesh opens portal for FDI incentive scheme</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxbiwww21yq</loc>
     <news:news>
       <news:publication>
@@ -1274,28 +1318,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:32:08.085Z</news:publication_date>
       <news:title>FBCCI may vote in March, will the leadership return to the hands of businessmen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/billions-of-rupees-business-now-from-workers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:02:06.125Z</news:publication_date>
-      <news:title>শ্রমিক থেকে এখন কোটি কোটি টাকার ব্যবসা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/billions-of-rupees-business-now-from-workers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:02:06.125Z</news:publication_date>
-      <news:title>Billions of rupees business now from workers</news:title>
     </news:news>
   </url>
 </urlset>
