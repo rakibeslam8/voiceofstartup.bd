@@ -1276,26 +1276,4 @@
       <news:title>The price of gold rose again today to a maximum of Tk 2,100</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/whatsapp-impersonation-scams-how-to-spot-a-fake-account</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:32:07.197Z</news:publication_date>
-      <news:title>হোয়াটসঅ্যাপ ছদ্মবেশী স্ক্যাম: কীভাবে একটি জাল অ্যাকাউন্ট খুঁজে বের করবেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/whatsapp-impersonation-scams-how-to-spot-a-fake-account</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:32:07.197Z</news:publication_date>
-      <news:title>WhatsApp impersonation scams: How to spot a fake account</news:title>
-    </news:news>
-  </url>
 </urlset>
