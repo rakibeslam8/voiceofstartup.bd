@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxbl3c3tipx</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:33:02.800Z</news:publication_date>
+      <news:title>আয়কর নেই, বিলাসী জীবন—দুবাইসহ আরব আমিরাতের বড় শহরে বিলিয়নিয়ার বাড়ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxbl3c3tipx</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:33:02.800Z</news:publication_date>
+      <news:title>No income tax, life of luxury—Billionaires are on the rise in UAE&#39;s major cities, including Dubai</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-gdp-growth-projected-at-4-4-in-fy27-bids</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:32:03.843Z</news:publication_date>
+      <news:title>FY27-এ বাংলাদেশের জিডিপি প্রবৃদ্ধি ৪.৪% অনুমান করা হয়েছে: বিআইডিএস</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-gdp-growth-projected-at-4-4-in-fy27-bids</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:32:03.843Z</news:publication_date>
+      <news:title>Bangladesh’s GDP growth projected at 4.4% in FY27: BIDS</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/unpopular-decisions-may-be-needed-to-revive-economy-finance-minister</loc>
     <news:news>
       <news:publication>
@@ -1296,28 +1340,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T09:02:08.609Z</news:publication_date>
       <news:title>Tata and Singapore Airlines invest heavily in loss-making Air India</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/fbcci-may-vote-in-march-will-the-leadership-return-to-the-hands-of-bus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:32:08.085Z</news:publication_date>
-      <news:title>মার্চে হতে পারে এফবিসিসিআইয়ের ভোট, ব্যবসায়ীদের হাতে ফিরবে কি নেতৃত্ব</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/fbcci-may-vote-in-march-will-the-leadership-return-to-the-hands-of-bus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:32:08.085Z</news:publication_date>
-      <news:title>FBCCI may vote in March, will the leadership return to the hands of businessmen</news:title>
     </news:news>
   </url>
 </urlset>
