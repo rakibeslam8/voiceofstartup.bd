@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/vegetable-prices-more-than-double-in-10-days-in-rangpur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:02:03.574Z</news:publication_date>
+      <news:title>Vegetable prices more than double in 10 days in Rangpur</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/vegetable-prices-more-than-double-in-10-days-in-rangpur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:02:03.574Z</news:publication_date>
+      <news:title>Vegetable prices more than double in 10 days in Rangpur</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexo</loc>
     <news:news>
       <news:publication>

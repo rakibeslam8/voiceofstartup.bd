@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:02:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:02:03 GMT</lastBuildDate>
+    <item>
+      <title>Vegetable prices more than double in 10 days in Rangpur</title>
+      <link>https://www.voiceofstartup.bd/read/vegetable-prices-more-than-double-in-10-days-in-rangpur</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/vegetable-prices-more-than-double-in-10-days-in-rangpur</guid>
+      <pubDate>Sun, 06 Dec 2026 07:02:03 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>Farmers see better returns as dwindling early winter supplies push up market prices, squeezing consumers Vegetable prices have more than doubled in the Rangpur region over the…</description>
+    </item>
     <item>
       <title>যুক্তরাজ্যের এমআই ৬ গুপ্তচর প্রধান এআই বিপদ সম্পর্কে সতর্ক করেছেন, বলেছেন রাশিয়ার সাথে বিরোধ &#39;অমার্জনীয়&#39; নয়</title>
       <link>https://www.voiceofstartup.bd/read/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexo</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 13:31:07 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>ভ্রমণের আনন্দের সঙ্গে কখনো কখনো প্রকৃতির ক্ষতিও করে ফেলেন অনেকেই।</description>
-    </item>
-    <item>
-      <title>১৬ দিনে অ্যানথ্রপিকের ৯ সহপ্রতিষ্ঠাতা বিলিয়নিয়ার হয়ে গেছেন</title>
-      <link>https://www.voiceofstartup.bd/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/9-co-founders-of-anthropic-became-billionaires-in-16-days</guid>
-      <pubDate>Sat, 05 Dec 2026 12:02:07 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>শেয়ারবাজার</description>
     </item>
   </channel>
 </rss>
