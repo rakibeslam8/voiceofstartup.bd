@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/5-2-million-people-on-family-cards-are-likely-to-go-out-of-poverty-rap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:32:06.902Z</news:publication_date>
+      <news:title>ফ্যামিলি কার্ডে ৫২ লাখ মানুষের দারিদ্র্য ঘোচার সম্ভাবনা: র‍্যাপিড</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/5-2-million-people-on-family-cards-are-likely-to-go-out-of-poverty-rap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:32:06.902Z</news:publication_date>
+      <news:title>5.2 million people on family cards are likely to go out of poverty: Rapid</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/no-reason-for-soybean-oil-price-hike-during-ramadan-commerce-minister</loc>
     <news:news>
       <news:publication>
@@ -1450,28 +1472,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T16:02:07.185Z</news:publication_date>
       <news:title>The world now has a record 3,300 millionaires, the most in any country</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/donations-to-relatives-are-taxed-the-tax-free-range-needs-to-be-increa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:32:12.606Z</news:publication_date>
-      <news:title>আত্মীয়স্বজনদের দান করলে কর বসে, করমুক্ত পরিসর বাড়ানো দরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/donations-to-relatives-are-taxed-the-tax-free-range-needs-to-be-increa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:32:12.606Z</news:publication_date>
-      <news:title>Donations to relatives are taxed, the tax-free range needs to be increased</news:title>
     </news:news>
   </url>
 </urlset>
