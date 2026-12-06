@@ -78,6 +78,7 @@
     { href: "/news", bn: "সংবাদ", en: "News" },
     { href: "/funding", bn: "ফান্ডিং", en: "Funding" },
     { href: "/founder-stories", bn: "ফাউন্ডার স্টোরি", en: "Founder Stories" },
+    { href: "/competition", bn: "প্রতিযোগিতা", en: "Competition" },
     { href: "/companies", bn: "কোম্পানি", en: "Companies" },
     { href: "/contact", bn: "যোগাযোগ", en: "Contact" },
   ];
@@ -136,6 +137,7 @@
     company: "M4 20V6.500A1.500 1.500 0 0 1 5.500 5H13a1.500 1.500 0 0 1 1.500 1.500V20M14.500 10H18a2 2 0 0 1 2 2v8M3 20h18M8 9h3M8 12.500h3M8 16h3",
     user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6",
     plus: "M12 5v14M5 12h14",
+    trophy: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.500 20h7M9.500 17h5v3h-5z",
   };
   /* login state is read from the saved session so the header never flashes the wrong button; js/auth.js takes over after it loads */
   function authStored() { try { const j = JSON.parse(localStorage.getItem("vosb-user-auth") || "null"); return j && j.user ? j.user : null; } catch (e) { return null; } }
@@ -161,6 +163,7 @@
         <a class="ab${on(page === "/")}" href="/">${abIc("home")}<span>${T("হোম", "Home")}</span></a>
         <a class="ab${on(page === "/news")}" href="/news">${abIc("news")}<span>${T("সংবাদ", "News")}</span></a>
         <button class="ab${on(isTopic)}" type="button" data-act="sheet" data-sheet="topics" aria-haspopup="dialog">${abIc("topics")}<span>${T("বিষয়", "Topics")}</span></button>
+        <a class="ab${on(/^\/competition(\/|$)/.test(page))}" href="/competition">${abIc("trophy")}<span>${T("কনটেস্ট", "Contest")}</span></a>
         <a class="ab${on(isCompaniesPage(page))}" href="/companies">${abIc("company")}<span>${T("কোম্পানি", "Companies")}</span></a>
         <a class="ab${on(page === "/settings")}" href="/settings">${abIc("settings")}<span>${T("সেটিংস", "Settings")}</span></a>
       </nav>

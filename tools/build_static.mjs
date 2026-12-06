@@ -256,7 +256,7 @@ function companyPage(c, shell) {
 }
 
 /* ---- sitemap + feeds ---- */
-const STATIC = ["/", "/news", "/companies", "/list-your-company", ...cats.map((c) => "/" + c.slug), "/about", "/contact", "/careers", "/privacy-policy", "/terms-of-service", "/cookie-policy", "/refund-policy", "/usage-policy", "/editorial-policy"];
+const STATIC = ["/", "/news", "/competition", "/companies", "/list-your-company", ...cats.map((c) => "/" + c.slug), "/about", "/contact", "/careers", "/privacy-policy", "/terms-of-service", "/cookie-policy", "/refund-policy", "/usage-policy", "/editorial-policy"];
 const day = (iso) => String(iso).slice(0, 10);
 function sitemap(posts, companies) {
   const newest = (list) => (list.length ? day(list.reduce((m, p) => ((p.updated_at || p.publish_at) > m ? (p.updated_at || p.publish_at) : m), list[0].updated_at || list[0].publish_at)) : null);

@@ -1999,10 +1999,10 @@ html[data-theme="dark"] main::after, html[data-theme="dark"] .site-footer::after
 html[data-theme="dark"] .au-google { background: #f4efe7; }
 html[data-theme="dark"] .au-note { background: #16283d; color: #a8cdf5; } html[data-theme="dark"] .au-note.err { background: #3a1816; color: #ffb4ad; } html[data-theme="dark"] .au-note.ok { background: #123423; color: #9be0bc; }
 
-/* phone: 5 tabs + account card in Settings */
+/* phone: 6 tabs + account card in Settings */
 @media (max-width: 760px) {
-  .app-bar { grid-template-columns: repeat(5, 1fr); padding-inline: 4px; }
-  .ab { font-size: .68rem; }
+  .app-bar { grid-template-columns: repeat(6, 1fr); padding-inline: 2px; }
+  .ab { font-size: .66rem; padding-inline: 0; }
   .au-slot { display: none; }
   .au-toast { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
 }

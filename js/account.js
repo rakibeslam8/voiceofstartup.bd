@@ -101,7 +101,7 @@
       img.src = url;
     });
   }
-  window.VOSB_AC = { U, A, T, esc, nd, moneyShort, resizeImg, CFG, $, $$, pickL, friendly, sb, rpc, toast, one, byNew, whenReady, dialog, initialOf, logoBox, label };
+  window.VOSB_AC = { U, A, T, esc, nd, moneyShort, resizeImg, CFG, $, $$, pickL, friendly, sb, rpc, toast, one, byNew, whenReady, dialog, initialOf, logoBox, label, PL };
 
   /* ---------- status wording ---------- */
   const STATUS = {

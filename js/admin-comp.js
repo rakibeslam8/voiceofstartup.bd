@@ -1,0 +1,813 @@
+/* Voice of Startup Bangladesh — admin: National Startup Competition control centre.
+   Loaded before admin.js. admin.js calls window.VOSB_ADMIN_COMP(context) once and delegates these routes:
+     comp (all batches) · comp/settings (certificate signatory, default form + judging criteria) ·
+     comp/<batch id>[/overview|form|apps|voting|judging|results|certs]
+   Security: this file is only a UI. Every read/write is checked by the database: batches, form fields and criteria are written directly
+   (row-level security allows only the admin); applications, payments, votes, marks, results and certificates change ONLY through the
+   admin_comp_* functions, which check is_admin() themselves. Nothing is hard-deleted: fields/criteria are hidden, votes are voided,
+   certificates are revoked — all can be restored. */
+window.VOSB_ADMIN_COMP = function (X) {
+  "use strict";
+  const { sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, $, $$, fetchAll: fetchAllRaw } = X;
+
+  const errMsg = (e) => String((e && (e.message || e.details)) || e || "Something went wrong");
+  const must = (res) => { if (res && res.error) throw new Error(errMsg(res.error)); return res ? res.data : null; };
+  const fetchAll = async (make) => must(await fetchAllRaw(make)) || [];   // the admin helper returns {data, error}: unwrap it, throw on error
+  const rpc = async (name, args) => must(await sb.rpc(name, args || {}));
+  const bdt = (n) => (n === null || n === undefined || n === "" ? "—" : "৳" + Number(n).toLocaleString("en-IN", { maximumFractionDigits: 2 }));
+  const num = (v) => { v = String(v == null ? "" : v).replace(/[,\s]/g, ""); if (v === "") return null; const n = Number(v); return Number.isFinite(n) ? n : NaN; };
+  const toLocal = (iso) => (iso ? new Date(new Date(iso).getTime() + 6 * 3600e3).toISOString().slice(0, 16) : "");      // Bangladesh time (UTC+6) for <input type=datetime-local>
+  const fromLocal = (s) => (s ? new Date(s + ":00+06:00").toISOString() : null);
+  const dOnly = (iso) => (iso ? String(iso).slice(0, 10) : "");
+  const loadingCard = () => `<div class="card"><p class="muted">Loading…</p></div>`;
+  const errorCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
+  const safeHref = (u) => { u = String(u == null ? "" : u).trim(); return /^(https?:\/\/|\/(?!\/))/i.test(u) ? u : "#"; };
+  const slug = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, 36);
+  const csvCell = (v) => { v = v == null ? "" : typeof v === "object" ? JSON.stringify(v) : String(v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  function downloadCsv(name, rows) {
+    const blob = new Blob(["﻿" + rows.map((r) => r.map(csvCell).join(",")).join("\r\n")], { type: "text/csv;charset=utf-8" });
+    const u = URL.createObjectURL(blob), a = document.createElement("a"); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000);
+  }
+
+  const STAGES = [["draft", "Draft", "Hidden — only you see it."], ["announced", "Announced", "Public sees the batch and dates, but cannot apply yet."], ["applying", "Applications open", "Founders can apply (within the apply dates)."],
+    ["reviewing", "Review", "Applications closed. You review and approve. Applicants are told about every decision."], ["voting", "Voting", "Approved startups go public; people can vote (within the vote dates)."],
+    ["pitching", "Pitch round", "Voting closed for new votes; you hold the pitches and enter marks. Marks become visible if “marks public” is on."],
+    ["results", "Results", "Winners shown. Certificates are created automatically for every approved founder and team member."], ["closed", "Closed", "Finished. Everything stays visible; nothing new."]];
+  const STG_L = Object.fromEntries(STAGES.map((s) => [s[0], s[1]]));
+  const SEASONS = { spring: ["Spring", "স্প্রিং", "SP", "🌱"], summer: ["Summer", "সামার", "SU", "☀️"], fall: ["Fall", "ফল", "FA", "🍂"] };
+  const TIERS = { alpha: ["Alpha", "আলফা", "A"], bravo: ["Bravo", "ব্রাভো", "B"] };
+  const APP_ST = { draft: "Draft", submitted: "Submitted", under_review: "Under review", changes_requested: "Changes asked", approved: "Approved", waitlist: "Waiting list", rejected: "Rejected", withdrawn: "Withdrawn" };
+  const APP_CLS = { draft: "cm-off", submitted: "cm-wait", under_review: "cm-wait", changes_requested: "cm-warn", approved: "cm-ok", waitlist: "cm-warn", rejected: "cm-bad", withdrawn: "cm-off" };
+  const PAY_ST = { none: "Unpaid", pending: "Check payment", verified: "Paid", rejected: "Payment rejected", waived: "Fee waived" };
+  const PAY_CLS = { none: "cm-off", pending: "cm-wait", verified: "cm-ok", rejected: "cm-bad", waived: "cm-ok" };
+  const RES_L = { pending: "Not decided", participant: "Participant", finalist: "Finalist", winner: "Winner" };
+  const PRIZES = [["media", "Media coverage"], ["seed_funding", "Seed funding"], ["direct_funding", "Direct funding"], ["mixed", "Funding + media"], ["other", "Other support"]];
+  const FTYPES = [["text", "Short text"], ["textarea", "Long text"], ["select", "Dropdown (one choice)"], ["radio", "Buttons (one choice)"], ["multiselect", "Tick boxes (many choices)"], ["checkbox", "Yes / agree box"], ["number", "Number"], ["url", "Web link"], ["email", "Email"], ["phone", "Phone number"], ["date", "Date"], ["image", "Image upload"], ["team", "Team members list"], ["division", "Division (Bangladesh)"], ["district", "District (Bangladesh)"]];
+  const FSECT = [["startup", "Your startup"], ["founder", "Founder & contact"], ["traction", "Business & progress"], ["extra", "More"]];
+  const pill = (cls, t) => `<span class="pill ${esc(cls)}">${esc(t)}</span>`;
+  const head = (title, extra) => `<div class="page-h"><h1>${esc(title)}</h1>${extra || ""}</div>`;
+  const dhakaToday = () => new Date(Date.now() + 6 * 3600e3).toISOString().slice(0, 10);
+
+  async function busy(b, fn) {
+    if (b) b.disabled = true;
+    try { await fn(); } catch (e) { toast(errMsg(e), "err"); }
+    finally { if (b && b.isConnected) b.disabled = false; }
+  }
+  function bind(view) {
+    view._h = {};
+    if (view._bound) return;
+    view._bound = true;
+    view.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-a]");
+      if (!b || !view._h[b.dataset.a]) return;
+      e.preventDefault();
+      view._h[b.dataset.a](b, e);
+    });
+  }
+  /* a generic dialog: body html + a function that reads the fields and saves; resolves true when saved */
+  function dialog({ title, html, ok = "Save", wide = false, onSave, onOpen, noSave = false }) {
+    return new Promise((resolve) => {
+      const bg = document.createElement("div");
+      bg.className = "modal-bg";
+      bg.innerHTML = `<form class="modal pr-modal${wide ? " wide" : ""}" role="dialog" aria-modal="true" aria-label="${esc(title)}" novalidate><div class="pr-mh"><h2>${esc(title)}</h2><button type="button" class="pr-mx" data-x="0" aria-label="Close">✕</button></div><div class="pr-mbody">${html}</div>
+        <div class="msg err" hidden></div>
+        <div class="acts"><button type="button" class="b b-line" data-x="0">${noSave ? "Close" : "Cancel"}</button>${noSave ? "" : `<button type="submit" class="b b-orange">${esc(ok)}</button>`}</div></form>`;
+      const done = (v) => { bg.remove(); document.removeEventListener("keydown", key); resolve(v); };
+      const key = (e) => { if (e.key === "Escape") done(false); };
+      bg.addEventListener("mousedown", (e) => { if (e.target === bg) bg._down = true; });
+      bg.addEventListener("click", (e) => { if ((e.target === bg && bg._down) || e.target.closest("[data-x='0']")) done(false); bg._down = false; const c = e.target.closest("[data-copyv]"); if (c) copyText(c.dataset.copyv).then(() => toast("Copied", "ok")); });
+      bg.querySelector("form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        if (noSave) return;
+        const m = bg.querySelector(".msg"), sbtn = bg.querySelector("[type=submit]");
+        m.hidden = true; sbtn.disabled = true;
+        try { await onSave(bg); done(true); } catch (er) { m.hidden = false; m.textContent = errMsg(er); sbtn.disabled = false; }
+      });
+      document.addEventListener("keydown", key);
+      document.body.appendChild(bg);
+      if (onOpen) onOpen(bg, done);
+      const first = bg.querySelector("input:not([type=hidden]):not([disabled]):not([type=checkbox]),select,textarea"); if (first && !noSave) first.focus();
+    });
+  }
+  const val = (bg, id) => { const el = bg.querySelector("#" + id); return el ? (el.type === "checkbox" ? el.checked : el.value.trim()) : ""; };
+  const fld = (id, label, inner, hint) => `<div class="fld"><label for="${id}">${esc(label)}${hint ? ` <span class="hint">${hint}</span>` : ""}</label>${inner}</div>`;
+  const inp = (id, v, extra) => `<input class="inp" id="${id}" value="${esc(v == null ? "" : v)}" ${extra || ""}>`;
+  const txt = (id, v, rows, max) => `<textarea class="txt" id="${id}" rows="${rows || 3}" maxlength="${max || 1000}">${esc(v == null ? "" : v)}</textarea>`;
+  const sel = (id, opts, cur) => `<select class="sel" id="${id}">${opts.map(([v, t]) => `<option value="${esc(v)}"${String(cur) === String(v) ? " selected" : ""}>${esc(t)}</option>`).join("")}</select>`;
+  const chk = (id, label, on) => `<label class="chk" style="margin:4px 0 12px"><input type="checkbox" id="${id}"${on ? " checked" : ""}> ${esc(label)}</label>`;
+  const two = (a, b) => `<div class="cm-two">${a}${b}</div>`;
+
+  /* ---------------- shared data ---------------- */
+  let batchCache = null;
+  async function loadBatches(force) {
+    if (!force && batchCache) return batchCache;
+    batchCache = must(await sb.from("comp_batches").select("*").order("starts_on", { ascending: true })) || [];
+    return batchCache;
+  }
+  const batchRow = async (id) => { const l = await loadBatches(true); return l.find((b) => b.id === id) || null; };
+
+  /* ---------------- sub-tabs ---------------- */
+  const BTABS = [["overview", "Overview"], ["form", "Application form"], ["apps", "Applications"], ["voting", "Voting"], ["judging", "Judging"], ["results", "Results"], ["certs", "Certificates"]];
+  const tabsBar = (id, active, counts) => `<div class="co-tabs" role="tablist" aria-label="Competition">
+    <a href="#/comp" role="tab">← All batches</a>${BTABS.map(([k, t]) => `<a href="#/comp/${esc(id)}/${k}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${counts && counts[k] ? `<i>${esc(counts[k])}</i>` : ""}</a>`).join("")}</div>`;
+  const topTabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Competition"><a href="#/comp" role="tab" class="${active === "batches" ? "on" : ""}">Batches</a><a href="#/comp/settings" role="tab" class="${active === "settings" ? "on" : ""}">Settings &amp; defaults</a></div>`;
+
+  /* ---------------- attention badge (applications waiting + payments to check) ---------------- */
+  let attn = null, attnAt = 0;
+  async function attention(force) {
+    if (!force && attn !== null && Date.now() - attnAt < 8000) return attn;
+    try {
+      const [a, p] = await Promise.all([sb.from("comp_applications").select("id", { count: "exact", head: true }).in("status", ["submitted", "under_review"]), sb.from("comp_applications").select("id", { count: "exact", head: true }).eq("pay_status", "pending").in("status", ["submitted", "under_review", "changes_requested", "approved", "waitlist"])]);
+      attn = { review: a.count || 0, pay: p.count || 0 }; attn.total = attn.review + attn.pay; attnAt = Date.now();
+    } catch (e) { /* keep last numbers */ }
+    return attn;
+  }
+  async function refreshBadges(force) {
+    const a = await attention(force), n = a ? a.total : 0;
+    $$("[data-badge='comp']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); });
+  }
+
+  /* ================================================================= BATCHES LIST ================================================================= */
+  const stagePill = (b) => pill(b.stage === "applying" || b.stage === "voting" ? "live" : b.stage === "draft" ? "draft" : b.stage === "results" ? "live" : "sched", STG_L[b.stage] || b.stage);
+  async function viewBatches(view) {
+    bind(view);
+    view.innerHTML = head("Competition", `<button type="button" class="b b-orange" data-a="new">➕ New batch</button>`) + topTabs("batches") + loadingCard();
+    let list, stats = {};
+    try {
+      list = await loadBatches(true);
+      await Promise.all(list.map(async (b) => { try { stats[b.id] = await rpc("admin_comp_stats", { p_batch: b.id }); } catch (e) { stats[b.id] = {}; } }));
+    } catch (e) { view.innerHTML = head("Competition") + topTabs("batches") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    refreshBadges(true);
+    const yr = {}; list.forEach((b) => (yr[b.year] = yr[b.year] || []).push(b));
+    const tot = (s, k) => (s && s.by_status ? Object.entries(s.by_status).filter(([st]) => !["draft", "withdrawn"].includes(st)).reduce((a, [, c]) => a + c, 0) : 0);
+    view.innerHTML = head("Competition", `<button type="button" class="b b-orange" data-a="new">➕ New batch</button>`) + topTabs("batches") + `
+      <div class="msg info"><b>How it works:</b> six batches a year (Spring, Summer, Fall × Alpha &amp; Bravo). Each batch moves through <b>Draft → Announced → Applications → Review → Voting → Pitch → Results</b>. Open a batch to run it. New batches are <b>hidden</b> until you tick “Published”.</div>
+      ${list.length ? Object.keys(yr).sort().map((y) => `<h2 class="cm-yr">${esc(y)}</h2><div class="rows">${yr[y].map((b) => { const s = stats[b.id] || {}, by = s.by_status || {};
+        return `<div class="row pr-row"><div class="th co-logo">${SEASONS[b.season] ? SEASONS[b.season][3] : "🏆"}</div><div class="ti"><h3>${esc(b.name_en)} <small class="muted">· ${esc(b.code)}</small></h3>
+          <div class="meta">${stagePill(b)}${b.published ? pill("live", "Published") : pill("draft", "Not published")}<span>${esc(fmtD(b.starts_on + "T12:00:00+06:00"))} – ${esc(fmtD(b.ends_on + "T12:00:00+06:00"))}</span><span>${Number(b.entry_fee) > 0 ? esc(bdt(b.entry_fee)) + " entry" : "Free entry"}</span><span>🏆 ${esc(b.winners_count)} winners</span></div>
+          <div class="meta"><span>🚀 ${fmtN(tot(s))} applied</span><span>✅ ${fmtN(by.approved || 0)} approved</span>${by.submitted || by.under_review ? `<span class="cm-hot">🔎 ${fmtN((by.submitted || 0) + (by.under_review || 0))} to review</span>` : ""}${s.pay_pending ? `<span class="cm-hot">💳 ${fmtN(s.pay_pending)} payments to check</span>` : ""}<span>🗳 ${fmtN(s.votes || 0)} votes</span></div></div>
+          <div class="acts"><a class="b b-orange b-sm" href="#/comp/${esc(b.id)}/overview">Open</a><button type="button" class="b b-line b-sm" data-a="edit" data-id="${esc(b.id)}">Edit</button><a class="b b-line b-sm" href="/competition#/b/${esc(b.slug)}" target="_blank" rel="noopener">View page</a></div></div>`; }).join("")}</div>`).join("")
+        : `<div class="card empty"><b>No batches yet</b>Create the first batch with “New batch”.</div>`}`;
+    view._h.new = () => batchForm(null, list).then((ok) => ok && viewBatches(view));
+    view._h.edit = (b) => batchForm(list.find((x) => x.id === b.dataset.id), list).then((ok) => ok && viewBatches(view));
+  }
+
+  /* default dates for a new batch — the same pattern the seeded batches use */
+  function defaultsFor(year, season, tier) {
+    const m = { spring: tier === "alpha" ? [1, 2] : [3, 4], summer: tier === "alpha" ? [5, 6] : [7, 8], fall: tier === "alpha" ? [9, 10] : [11, 12] }[season];
+    const pad = (n) => String(n).padStart(2, "0"), start = `${year}-${pad(m[0])}-01`, last = new Date(Date.UTC(year, m[1], 0)).getUTCDate(), end = `${year}-${pad(m[1])}-${pad(last)}`;
+    const add = (d, n) => { const x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+    return { starts_on: start, ends_on: end, apply_start: start + "T00:00", apply_end: add(start, 14) + "T23:59", vote_start: add(start, 20) + "T00:00", vote_end: add(start, 35) + "T23:59", pitch_start: add(start, 38), pitch_end: add(start, 50), result_on: add(end, -3) };
+  }
+  const DEFAULT_PERK = [{ key: "media", icon: "📣", en: "Media Coverage", bn: "মিডিয়া কভারেজ", d_en: "30K+ new people get to know your startup through articles, graphic posts and video.", d_bn: "আর্টিকেল, গ্রাফিক পোস্ট ও ভিডিওর মাধ্যমে ৩০ হাজার+ নতুন মানুষ আপনার স্টার্টআপকে চিনবে।" }];
+  function perkRows(perks) {
+    return `<div id="bf-perks" class="cm-perks">${(perks || []).map((p, i) => perkRow(p, i)).join("")}</div><button type="button" class="b b-line b-sm" id="bf-addperk">＋ Add a winner perk</button>`;
+  }
+  const perkRow = (p) => `<div class="cm-perk" data-perk><div class="cm-two3"><input class="inp" data-pk="icon" value="${esc(p.icon || "🎁")}" maxlength="4" aria-label="Icon"><input class="inp" data-pk="en" value="${esc(p.en || "")}" maxlength="80" placeholder="Title (English)"><input class="inp" data-pk="bn" value="${esc(p.bn || "")}" maxlength="80" placeholder="শিরোনাম (বাংলা)"></div>
+    <input class="inp" data-pk="d_en" value="${esc(p.d_en || "")}" maxlength="200" placeholder="Short description (English)"><input class="inp" data-pk="d_bn" value="${esc(p.d_bn || "")}" maxlength="200" placeholder="সংক্ষিপ্ত বিবরণ (বাংলা)"><input type="hidden" data-pk="key" value="${esc(p.key || "")}"><button type="button" class="b b-ghost b-sm cm-rm" data-rmperk>Remove</button></div>`;
+  function readPerks(bg) {
+    const out = [], seen = new Set();
+    $$("[data-perk]", bg).forEach((r) => {
+      const g = (k) => (r.querySelector(`[data-pk="${k}"]`) || {}).value || "";
+      const en = g("en").trim(), bn = g("bn").trim(); if (!en && !bn) return;
+      let key = g("key").trim() || slug(en || bn).slice(0, 28) || "perk"; if (!/^[a-z]/.test(key)) key = "p_" + key; let k2 = key, i = 2; while (seen.has(k2)) k2 = key.slice(0, 26) + "_" + i++; seen.add(k2);
+      out.push({ key: k2, icon: g("icon").trim() || "🎁", en: en || bn, bn: bn || en, d_en: g("d_en").trim(), d_bn: g("d_bn").trim() });
+    });
+    return out;
+  }
+
+  function batchForm(b, all) {
+    const isNew = !b, now = new Date(), d = isNew ? Object.assign({ year: now.getFullYear() + (now.getMonth() > 8 ? 1 : 0), season: "spring", tier: "alpha", stage: "draft", published: false, entry_fee: 0, prize_kind: "media", winners_count: 10, votes_per_user: 5, judge_weight: 80, vote_weight: 20, scores_public: true, votes_public: true, perks: [] }, defaultsFor(now.getFullYear() + (now.getMonth() > 8 ? 1 : 0), "spring", "alpha")) : Object.assign({}, b, { apply_start: toLocal(b.apply_start), apply_end: toLocal(b.apply_end), vote_start: toLocal(b.vote_start), vote_end: toLocal(b.vote_end) });
+    const yrs = []; for (let y = new Date().getFullYear(); y <= new Date().getFullYear() + 3; y++) yrs.push([y, String(y)]);
+    return dialog({
+      title: isNew ? "New batch" : "Edit batch — " + b.name_en, ok: isNew ? "Create batch" : "Save changes", wide: true,
+      html: `${isNew ? `<div class="msg info">Pick the year, season and Alpha/Bravo — the names, code, page address and dates are filled in for you. You can change anything before saving. The default application form and judging marks are copied into the new batch.</div>
+        <div class="cm-three">${fld("bf-year", "Year", sel("bf-year", yrs, d.year))}${fld("bf-season", "Season", sel("bf-season", Object.entries(SEASONS).map(([k, v]) => [k, v[0] + " (" + (k === "spring" ? "Jan–Apr" : k === "summer" ? "May–Aug" : "Sep–Dec") + ")"]), d.season))}${fld("bf-tier", "Batch", sel("bf-tier", Object.entries(TIERS).map(([k, v]) => [k, v[0]]), d.tier))}</div>` : `<div class="meta cm-id"><span>Code <b>${esc(b.code)}</b></span><span>Address <b>/competition#/b/${esc(b.slug)}</b></span></div>`}
+        <h3 class="cm-h3">Names &amp; text</h3>
+        ${two(fld("bf-name_en", "Batch name (English)", inp("bf-name_en", d.name_en, 'maxlength="120"')), fld("bf-name_bn", "ব্যাচের নাম (বাংলা)", inp("bf-name_bn", d.name_bn, 'maxlength="120"')))}
+        ${two(fld("bf-summary_en", "Short summary (English)", txt("bf-summary_en", d.summary_en, 2, 600), "shown under the title"), fld("bf-summary_bn", "সংক্ষিপ্ত বিবরণ (বাংলা)", txt("bf-summary_bn", d.summary_bn, 2, 600)))}
+        ${two(fld("bf-about_en", "About this batch (English)", txt("bf-about_en", d.about_en, 5, 6000), "blank line = new paragraph"), fld("bf-about_bn", "এই ব্যাচ সম্পর্কে (বাংলা)", txt("bf-about_bn", d.about_bn, 5, 6000)))}
+        ${two(fld("bf-rules_en", "Rules (English)", txt("bf-rules_en", d.rules_en, 5, 6000), "one rule per line"), fld("bf-rules_bn", "নিয়ম (বাংলা)", txt("bf-rules_bn", d.rules_bn, 5, 6000)))}
+        <h3 class="cm-h3">Dates (Bangladesh time)</h3>
+        ${two(fld("bf-starts_on", "Batch starts", inp("bf-starts_on", d.starts_on, 'type="date"')), fld("bf-ends_on", "Batch ends", inp("bf-ends_on", d.ends_on, 'type="date"')))}
+        ${two(fld("bf-apply_start", "Applications open", inp("bf-apply_start", d.apply_start, 'type="datetime-local"')), fld("bf-apply_end", "Applications close", inp("bf-apply_end", d.apply_end, 'type="datetime-local"')))}
+        ${two(fld("bf-vote_start", "Voting opens", inp("bf-vote_start", d.vote_start, 'type="datetime-local"')), fld("bf-vote_end", "Voting closes", inp("bf-vote_end", d.vote_end, 'type="datetime-local"')))}
+        <div class="cm-three">${fld("bf-pitch_start", "Pitches start", inp("bf-pitch_start", d.pitch_start, 'type="date"'))}${fld("bf-pitch_end", "Pitches end", inp("bf-pitch_end", d.pitch_end, 'type="date"'))}${fld("bf-result_on", "Results on", inp("bf-result_on", d.result_on, 'type="date"'))}</div>
+        <div class="msg info" style="margin-top:0">Dates only <b>limit</b> a stage — the stage itself is changed on the batch Overview page. Applications work only when the stage is “Applications open” <i>and</i> now is inside the dates.</div>
+        <h3 class="cm-h3">Entry fee &amp; prize</h3>
+        ${two(fld("bf-entry_fee", "Entry fee (৳)", inp("bf-entry_fee", d.entry_fee, 'inputmode="decimal"'), "0 = free"), fld("bf-prize_kind", "Prize type", sel("bf-prize_kind", PRIZES, d.prize_kind)))}
+        ${two(fld("bf-prize_en", "Prize text (English)", inp("bf-prize_en", d.prize_en, 'maxlength="600"')), fld("bf-prize_bn", "পুরস্কার (বাংলা)", inp("bf-prize_bn", d.prize_bn, 'maxlength="600"')))}
+        ${fld("bf-prize_amount", "Prize money (৳)", inp("bf-prize_amount", d.prize_amount, 'inputmode="decimal"'), "optional")}
+        <h3 class="cm-h3">Winners, votes &amp; marks</h3>
+        <div class="cm-three">${fld("bf-winners_count", "Number of winners", inp("bf-winners_count", d.winners_count, 'inputmode="numeric"'), "e.g. 10, 20, 30")}${fld("bf-votes_per_user", "Votes per person", inp("bf-votes_per_user", d.votes_per_user, 'inputmode="numeric"'))}${fld("bf-max_applications", "Max applications", inp("bf-max_applications", d.max_applications, 'inputmode="numeric"'), "blank = no limit")}</div>
+        ${fld("bf-judge_weight", "Judges' marks count for (%)", inp("bf-judge_weight", d.judge_weight, 'inputmode="numeric"'), "the rest counts for public votes — now: <b id='bf-vw'>" + (100 - Number(d.judge_weight)) + "</b>% votes")}
+        ${chk("bf-scores_public", "Show judges' marks to everyone", d.scores_public)}${chk("bf-votes_public", "Show vote counts to everyone", d.votes_public)}
+        <h3 class="cm-h3">Winner perks <small class="muted">(shown on the page; you tick them off per winner later)</small></h3>${perkRows(isNew ? [] : d.perks)}
+        ${isNew ? `<p class="muted" style="font-size:.85rem">A new batch starts with the 5 standard perks (media coverage, soft launch, certificate, company listing, prizes) — edit them later here.</p>` : ""}
+        <h3 class="cm-h3">Visibility</h3>${chk("bf-published", "Published (public can see this batch)", d.published)}
+        <p class="muted" style="font-size:.85rem">The stage (Draft → … → Closed) is moved on the batch Overview page.</p>`,
+      onOpen: (bg) => {
+        const g = (id) => bg.querySelector("#" + id);
+        const jw = g("bf-judge_weight"); jw.addEventListener("input", () => { const n = num(jw.value); g("bf-vw").textContent = Number.isFinite(n) ? String(100 - n) : "?"; });
+        bg.addEventListener("click", (e) => { if (e.target.closest("#bf-addperk")) { $("#bf-perks", bg).insertAdjacentHTML("beforeend", perkRow({})); } const rm = e.target.closest("[data-rmperk]"); if (rm) rm.closest("[data-perk]").remove(); });
+        if (isNew) {
+          const auto = () => {
+            const y = Number(g("bf-year").value), s = g("bf-season").value, t = g("bf-tier").value, df = defaultsFor(y, s, t);
+            g("bf-name_en").value = `${SEASONS[s][0]} ${TIERS[t][0]} Batch`; g("bf-name_bn").value = `${SEASONS[s][1]} ${TIERS[t][1]} ব্যাচ`;
+            ["starts_on", "ends_on", "apply_start", "apply_end", "vote_start", "vote_end", "pitch_start", "pitch_end", "result_on"].forEach((k) => { g("bf-" + k).value = df[k]; });
+          };
+          ["bf-year", "bf-season", "bf-tier"].forEach((id) => g(id).addEventListener("change", auto)); auto();
+        }
+      },
+      onSave: async (bg) => {
+        const g = (id) => val(bg, id), nn = (id, label, lo, hi) => { const v = num(g(id)); if (Number.isNaN(v) || v == null || v < lo || v > hi) throw new Error(`${label}: enter a number from ${lo} to ${hi}.`); return v; };
+        const jw = nn("bf-judge_weight", "Judges' marks %", 0, 100), mx = g("bf-max_applications") === "" ? null : nn("bf-max_applications", "Max applications", 1, 100000);
+        const row = { name_en: g("bf-name_en"), name_bn: g("bf-name_bn"), summary_en: g("bf-summary_en") || null, summary_bn: g("bf-summary_bn") || null, about_en: g("bf-about_en") || null, about_bn: g("bf-about_bn") || null, rules_en: g("bf-rules_en") || null, rules_bn: g("bf-rules_bn") || null,
+          starts_on: g("bf-starts_on"), ends_on: g("bf-ends_on"), apply_start: fromLocal(g("bf-apply_start")), apply_end: fromLocal(g("bf-apply_end")), vote_start: fromLocal(g("bf-vote_start")), vote_end: fromLocal(g("bf-vote_end")),
+          pitch_start: g("bf-pitch_start") || null, pitch_end: g("bf-pitch_end") || null, result_on: g("bf-result_on") || null,
+          entry_fee: nn("bf-entry_fee", "Entry fee", 0, 100000), prize_kind: g("bf-prize_kind"), prize_en: g("bf-prize_en") || null, prize_bn: g("bf-prize_bn") || null, prize_amount: g("bf-prize_amount") === "" ? null : nn("bf-prize_amount", "Prize money", 0, 1e9),
+          winners_count: nn("bf-winners_count", "Winners", 1, 500), votes_per_user: nn("bf-votes_per_user", "Votes per person", 1, 100), max_applications: mx, judge_weight: jw, vote_weight: 100 - jw,
+          scores_public: g("bf-scores_public"), votes_public: g("bf-votes_public"), published: g("bf-published") };
+        if (!row.name_en || !row.name_bn) throw new Error("Write the batch name in English and Bangla.");
+        if (!row.starts_on || !row.ends_on || row.ends_on < row.starts_on) throw new Error("Check the batch dates — it must end on or after the start.");
+        if (row.apply_start && row.apply_end && row.apply_end < row.apply_start) throw new Error("Applications must close after they open.");
+        if (row.vote_start && row.vote_end && row.vote_end < row.vote_start) throw new Error("Voting must close after it opens.");
+        if (row.pitch_start && row.pitch_end && row.pitch_end < row.pitch_start) throw new Error("Pitches must end after they start.");
+        if (isNew) {
+          const y = Number(g("bf-year")), s = g("bf-season"), t = g("bf-tier");
+          Object.assign(row, { year: y, season: s, tier: t, slug: `${s}-${t}-${y}`, code: `${SEASONS[s][2]}${TIERS[t][2]}${String(y).slice(2)}`, stage: "draft" });
+          if (all.some((x) => x.year === y && x.season === s && x.tier === t)) throw new Error("This batch already exists.");
+          must(await sb.from("comp_batches").insert(row)); toast("Batch created ✓ — open it to set up the form and go live.", "ok");
+        } else {
+          row.perks = readPerks(bg);
+          must(await sb.from("comp_batches").update(row).eq("id", b.id)); toast("Saved ✓", "ok");
+        }
+        batchCache = null;
+      },
+    });
+  }
+
+  /* ================================================================= OVERVIEW ================================================================= */
+  async function viewOverview(view, id) {
+    bind(view);
+    const b = await batchRow(id);
+    if (!b) { view.innerHTML = head("Competition") + topTabs("batches") + `<div class="card empty"><b>Batch not found</b><a class="b b-orange" href="#/comp">All batches</a></div>`; return; }
+    view.innerHTML = head(b.name_en) + tabsBar(id, "overview") + loadingCard();
+    let s, ups;
+    try { [s, ups] = await Promise.all([rpc("admin_comp_stats", { p_batch: id }), sb.from("comp_events").select("*").eq("batch_id", id).is("application_id", null).order("created_at", { ascending: false }).limit(12).then(must)]); } catch (e) { view.innerHTML = head(b.name_en) + tabsBar(id, "overview") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    const by = s.by_status || {}, si = STAGES.findIndex((x) => x[0] === b.stage);
+    const applied = Object.entries(by).filter(([k]) => !["draft", "withdrawn"].includes(k)).reduce((a, [, c]) => a + c, 0);
+    const warns = [];
+    if (!b.published) warns.push("This batch is <b>not published</b> — the public cannot see it. Edit the batch and tick “Published” when ready.");
+    if (b.stage === "applying" && b.apply_end && new Date(b.apply_end) < new Date()) warns.push("The stage is “Applications open” but the apply dates have passed, so nobody can apply. Move to Review.");
+    if (b.stage === "voting" && b.vote_end && new Date(b.vote_end) < new Date()) warns.push("The stage is “Voting” but the vote end date has passed — votes are closed. Move to the Pitch round.");
+    view.innerHTML = head(b.name_en, `<div class="acts"><button type="button" class="b b-line" data-a="edit">✏️ Edit batch</button><a class="b b-line" href="/competition#/b/${esc(b.slug)}" target="_blank" rel="noopener">View public page ↗</a></div>`) + tabsBar(id, "overview") + `
+      ${warns.map((w) => `<div class="msg err">${w}</div>`).join("")}
+      <div class="card"><h2>Stage <small class="muted">— where this batch is now</small></h2>
+        <ol class="cm-stages">${STAGES.map((x, i) => `<li class="${i < si ? "done" : i === si ? "now" : ""}"><span>${i < si ? "✓" : i + 1}</span><b>${esc(x[1])}</b></li>`).join("")}</ol>
+        <p class="muted cm-stg-d"><b>${esc(STAGES[si][1])}:</b> ${esc(STAGES[si][2])}</p>
+        <div class="cm-move">${fld("ov-stage", "Move this batch to", sel("ov-stage", STAGES.map((x) => [x[0], x[1]]), b.stage))}<button type="button" class="b b-orange" data-a="stage">Change stage</button></div></div>
+      <div class="tiles six"><div class="tile"><small>Applied</small><b>${fmtN(applied)}</b></div><div class="tile g"><small>Approved</small><b>${fmtN(by.approved || 0)}</b></div><div class="tile r"><small>To review</small><b>${fmtN((by.submitted || 0) + (by.under_review || 0))}</b></div><div class="tile"><small>Waiting list</small><b>${fmtN(by.waitlist || 0)}</b></div><div class="tile r"><small>Payments to check</small><b>${fmtN(s.pay_pending || 0)}</b></div><div class="tile k"><small>Fees verified</small><b>${esc(bdt(s.pay_verified))}</b></div></div>
+      <div class="tiles six"><div class="tile"><small>Votes</small><b>${fmtN(s.votes || 0)}</b></div><div class="tile"><small>Voters</small><b>${fmtN(s.voters || 0)}</b></div><div class="tile"><small>Votes removed</small><b>${fmtN(s.voided || 0)}</b></div><div class="tile"><small>Scored by judges</small><b>${fmtN(s.scored || 0)}</b></div><div class="tile g"><small>Winners</small><b>${fmtN(s.winners || 0)}</b></div><div class="tile"><small>Certificates</small><b>${fmtN(s.certs || 0)}</b></div></div>
+      <div class="card"><h2>Post an update <small class="muted">— shown on the public “Updates” tab</small></h2><p class="muted">Use it for announcements: extended dates, new rules, pitch schedule, winners…</p><button type="button" class="b b-orange b-sm" data-a="post">📣 Write an update</button>
+        ${ups.length ? `<ol class="cm-tl">${ups.map((e) => `<li><time>${esc(fmtDT(e.created_at))}</time><b>${esc(e.title_en)}</b>${e.body_en ? `<span class="muted"> — ${esc(e.body_en)}</span>` : ""}</li>`).join("")}</ol>` : ""}</div>`;
+    view._h.edit = () => batchForm(b, batchCache || []).then((ok) => ok && viewOverview(view, id));
+    view._h.stage = (btn) => busy(btn, async () => {
+      const to = $("#ov-stage", view).value; if (to === b.stage) return toast("The batch is already in this stage.", "ok");
+      const eff = { announced: "The batch becomes visible (if published) as “coming soon”.", applying: "Founders can start applying.", reviewing: "Applications close. Every applicant is told their application is being reviewed.", voting: "Approved startups become public and voting opens. Applicants are told.", pitching: "The pitch round begins; applicants are told.", results: "Results are shown and a certificate is created for every approved founder and team member. Applicants are told.", closed: "The batch is finished.", draft: "The batch goes back to hidden." }[to] || "";
+      if (!(await modal({ title: `Move to “${STG_L[to]}”?`, body: eff + (STAGES.findIndex((x) => x[0] === to) < si ? " You are moving BACK — public pages change immediately." : ""), ok: "Change stage", danger: STAGES.findIndex((x) => x[0] === to) < si }))) return;
+      must(await sb.from("comp_batches").update({ stage: to }).eq("id", id)); batchCache = null; toast("Stage changed ✓", "ok"); await viewOverview(view, id);
+    });
+    view._h.post = () => dialog({ title: "Post an update", ok: "Publish update", html: `${two(fld("up-te", "Title (English)", inp("up-te", "", 'maxlength="200"')), fld("up-tb", "শিরোনাম (বাংলা)", inp("up-tb", "", 'maxlength="200"')))}${two(fld("up-be", "Details (English)", txt("up-be", "", 3, 1000)), fld("up-bb", "বিস্তারিত (বাংলা)", txt("up-bb", "", 3, 1000)))}${chk("up-n", "Also send a notification to every applicant of this batch", false)}`,
+      onSave: async (bg) => { const r = await rpc("admin_comp_announce", { p_batch: id, p_title_en: val(bg, "up-te") || null, p_title_bn: val(bg, "up-tb") || null, p_body_en: val(bg, "up-be") || null, p_body_bn: val(bg, "up-bb") || null, p_notify: val(bg, "up-n") }); toast("Update published ✓", "ok"); } }).then((ok) => ok && viewOverview(view, id));
+  }
+
+  /* ================================================================= FORM BUILDER (batch fields, or the default template when bid = null) ================================================================= */
+  const CORE = ["startup_name", "tagline", "idea", "stage", "industry", "division", "district", "applicant_type", "founder_name", "phone", "logo_url", "website_url", "video_url", "team_members"];
+  const fq = (bid) => { let q = sb.from("comp_form_fields").select("*"); q = bid ? q.eq("batch_id", bid) : q.is("batch_id", null); return q.order("sort", { ascending: true }).order("created_at", { ascending: true }); };
+  const optLines = (o) => (o || []).map((x) => `${x.id} | ${x.en || ""} | ${x.bn || ""}`).join("\n");
+  function parseOpts(s) {
+    const out = [], seen = new Set();
+    String(s || "").split("\n").map((l) => l.trim()).filter(Boolean).forEach((l) => {
+      const p = l.split("|").map((x) => x.trim()); let idv, en, bn;
+      if (p.length >= 3) [idv, en, bn] = p; else if (p.length === 2) { en = p[0]; bn = p[1]; } else { en = p[0]; bn = p[0]; }
+      idv = slug(idv || en) || "opt"; if (!/^[a-z]/.test(idv)) idv = "o_" + idv; let i2 = idv, n = 2; while (seen.has(i2)) i2 = idv + "_" + n++; seen.add(i2);
+      out.push({ id: i2, en: en || bn, bn: bn || en });
+    });
+    return out;
+  }
+  async function fieldsPanel(host, bid, onChange) {
+    host.innerHTML = loadingCard();
+    let rows; try { rows = must(await fq(bid)) || []; } catch (e) { host.innerHTML = errorCard(e); return; }
+    if (!host.isConnected) return;
+    const secName = Object.fromEntries(FSECT);
+    host.innerHTML = `<div class="card"><div class="cm-bar"><div><h2>${bid ? "Application form" : "Default application form"}</h2><p class="muted" style="margin:0">${bid ? "What founders fill in. Changes show to everyone who has not submitted yet; answers already submitted are kept." : "Copied into every NEW batch. Batches that already exist are not changed."}</p></div><button type="button" class="b b-orange" data-fa="add">➕ Add a question</button></div>
+      <div class="msg info" style="margin-top:12px">🔒 <b>Core questions</b> (startup name, founder name, phone, etc.) are needed by the site — you can reword them but cannot remove them. Everything else is yours to add, change, hide or reorder.</div>
+      ${["startup", "founder", "traction", "extra"].map((sec) => { const l = rows.filter((r) => r.section === sec); return l.length ? `<h3 class="cm-h3">${esc(secName[sec])}</h3><div class="cm-fl">${l.map((r) => { const i = rows.indexOf(r);
+        return `<div class="cm-f ${r.active ? "" : "off"}"><div class="cm-fm"><b>${esc(r.label_en)}</b><span class="muted">${esc(r.label_bn)}</span><div class="meta"><span>${esc((FTYPES.find((t) => t[0] === r.type) || [0, r.type])[1])}</span>${r.required ? pill("live", "Required") : ""}${r.core ? pill("sched", "Core") : ""}${!r.active ? pill("draft", "Hidden") : ""}${r.public_answer ? pill("live", "Shown publicly") : ""}</div></div>
+        <div class="acts"><button type="button" class="b b-ghost b-sm" data-fa="up" data-id="${esc(r.id)}" ${i === 0 ? "disabled" : ""} aria-label="Move up">▲</button><button type="button" class="b b-ghost b-sm" data-fa="down" data-id="${esc(r.id)}" ${i === rows.length - 1 ? "disabled" : ""} aria-label="Move down">▼</button><button type="button" class="b b-line b-sm" data-fa="edit" data-id="${esc(r.id)}">Edit</button>${r.core ? "" : `<button type="button" class="b b-line b-sm" data-fa="toggle" data-id="${esc(r.id)}">${r.active ? "Hide" : "Show"}</button>`}</div></div>`; }).join("")}</div>` : ""; }).join("")}</div>`;
+    const byId = (id) => rows.find((r) => r.id === id);
+    const again = async () => { await fieldsPanel(host, bid, onChange); if (onChange) onChange(); };
+    host.onclick = async (e) => {
+      const b = e.target.closest("[data-fa]"); if (!b) return; e.preventDefault();
+      const a = b.dataset.fa;
+      if (a === "add") return fieldForm(null, bid, rows).then((ok) => ok && again());
+      const r = byId(b.dataset.id); if (!r) return;
+      if (a === "edit") return fieldForm(r, bid, rows).then((ok) => ok && again());
+      busy(b, async () => {
+        if (a === "toggle") { must(await sb.from("comp_form_fields").update({ active: !r.active }).eq("id", r.id)); return again(); }
+        const i = rows.indexOf(r), j = a === "up" ? i - 1 : i + 1, o = rows[j]; if (!o) return;
+        const order = rows.slice(); order.splice(i, 1); order.splice(j, 0, r);
+        for (let k = 0; k < order.length; k++) if (order[k].sort !== (k + 1) * 10) must(await sb.from("comp_form_fields").update({ sort: (k + 1) * 10 }).eq("id", order[k].id));
+        again();
+      });
+    };
+  }
+  function fieldForm(f, bid, rows) {
+    const isNew = !f, d = f || { section: "extra", type: "text", label_en: "", label_bn: "", help_en: "", help_bn: "", options: [], required: false, active: true, public_answer: false, max_len: null };
+    const isOpt = (t) => ["select", "radio", "multiselect"].includes(t);
+    return dialog({
+      title: isNew ? "Add a question" : "Edit question", ok: isNew ? "Add question" : "Save", wide: true,
+      html: `${two(fld("ff-en", "Question (English)", inp("ff-en", d.label_en, 'maxlength="160"')), fld("ff-bn", "প্রশ্ন (বাংলা)", inp("ff-bn", d.label_bn, 'maxlength="160"')))}
+        ${two(fld("ff-hen", "Help text (English)", inp("ff-hen", d.help_en, 'maxlength="300"'), "optional, small text under the question"), fld("ff-hbn", "সাহায্য লেখা (বাংলা)", inp("ff-hbn", d.help_bn, 'maxlength="300"')))}
+        ${two(fld("ff-type", "Answer type", f && f.core ? `<select class="sel" id="ff-type" disabled><option>${esc((FTYPES.find((t) => t[0] === d.type) || [0, d.type])[1])}</option></select>` : sel("ff-type", FTYPES, d.type), f ? "can't be changed after the question exists" : ""), fld("ff-sec", "Section", sel("ff-sec", FSECT, d.section)))}
+        <div id="ff-optw" ${isOpt(d.type) ? "" : "hidden"}>${fld("ff-opts", "Choices", `<textarea class="txt" id="ff-opts" rows="6" maxlength="4000" placeholder="One per line:  English | বাংলা">${esc(optLines(d.options))}</textarea>`, "one per line: <b>English | বাংলা</b> — to keep old answers matching, keep the first word (the id) as shown")}</div>
+        <div id="ff-lenw" ${["text", "textarea", "url"].includes(d.type) ? "" : "hidden"}>${fld("ff-len", "Max length", inp("ff-len", d.max_len, 'inputmode="numeric"'), "characters, optional")}</div>
+        ${chk("ff-req", "Required", d.required)}${chk("ff-act", "Visible in the form", d.active)}${chk("ff-pub", "Show the answer on the public startup page", d.public_answer)}
+        ${isNew ? `<p class="muted" style="font-size:.85rem">An internal key is made from the English question; it is never shown.</p>` : `<p class="muted" style="font-size:.85rem">Key: <code>${esc(f.key)}</code>${f.core ? " · core question (cannot be removed or changed to another type)" : ""}</p>`}`,
+      onOpen: (bg) => { const t = bg.querySelector("#ff-type"); t.addEventListener("change", () => { bg.querySelector("#ff-optw").hidden = !isOpt(t.value); bg.querySelector("#ff-lenw").hidden = !["text", "textarea", "url"].includes(t.value); }); },
+      onSave: async (bg) => {
+        const g = (id) => val(bg, id), type = f ? f.type : g("ff-type"), en = g("ff-en"), bn = g("ff-bn");
+        if (!en || !bn) throw new Error("Write the question in English and Bangla.");
+        const row = { label_en: en, label_bn: bn, help_en: g("ff-hen") || null, help_bn: g("ff-hbn") || null, section: g("ff-sec"), required: g("ff-req"), active: f && f.core ? true : g("ff-act"), public_answer: g("ff-pub") };
+        if (["text", "textarea", "url"].includes(type)) { const m = num(g("ff-len")); if (Number.isNaN(m) || (m != null && (m < 1 || m > 5000))) throw new Error("Max length must be 1 to 5000."); row.max_len = m; }
+        if (["select", "radio", "multiselect"].includes(type)) { row.options = parseOpts(g("ff-opts")); if (row.options.length < 2) throw new Error("Add at least two choices."); if (row.options.length > 60) throw new Error("Up to 60 choices."); }
+        if (f) { must(await sb.from("comp_form_fields").update(row).eq("id", f.id)); toast("Saved ✓", "ok"); return; }
+        let key = slug(en) || "question"; if (!/^[a-z]/.test(key)) key = "q_" + key; key = key.slice(0, 36); const used = new Set(rows.map((r) => r.key)); let k2 = key, n = 2; while (used.has(k2) || CORE.includes(k2)) k2 = key.slice(0, 33) + "_" + n++;
+        must(await sb.from("comp_form_fields").insert(Object.assign(row, { key: k2, type, batch_id: bid || null, core: false, sort: (rows.reduce((m, r) => Math.max(m, r.sort || 0), 0) || 0) + 10, options: row.options || [] })));
+        toast("Question added ✓", "ok");
+      },
+    });
+  }
+  async function viewForm(view, id) {
+    bind(view);
+    const b = await batchRow(id);
+    if (!b) { location.hash = "#/comp"; return; }
+    view.innerHTML = head(b.name_en) + tabsBar(id, "form") + `<div id="fp"></div>
+      <div class="card"><h2>Preview</h2><p class="muted">Open the public application page to see the form exactly as founders see it (you must be signed in on the site).</p><a class="b b-line b-sm" href="/competition#/b/${esc(b.slug)}/apply" target="_blank" rel="noopener">Open application form ↗</a></div>`;
+    await fieldsPanel($("#fp", view), id);
+  }
+
+  /* ================================================================= APPLICATIONS ================================================================= */
+  const APP_COLS = "id,user_id,status,startup_name,tagline,founder_name,phone,division,district,stage,industry,applicant_type,logo_url,pay_status,pay_amount,pay_method,pay_trx,hidden,votes_count,judge_total,result,rank,submitted_at,approved_at,created_at,updated_at";
+  async function viewApps(view, id) {
+    bind(view);
+    const b = await batchRow(id);
+    if (!b) { location.hash = "#/comp"; return; }
+    view.innerHTML = head(b.name_en) + tabsBar(id, "apps") + loadingCard();
+    let rows, fields;
+    try { [rows, fields] = await Promise.all([fetchAll(() => sb.from("comp_applications").select(APP_COLS).eq("batch_id", id).order("created_at", { ascending: false }).order("id")), sb.from("comp_form_fields").select("*").eq("batch_id", id).order("sort").then(must)]); } catch (e) { view.innerHTML = head(b.name_en) + tabsBar(id, "apps") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    rows = rows || []; refreshBadges(true);
+    const st = { f: "todo", pay: "all", q: "", shown: 40, sel: new Set() };
+    const cnt = (fn) => rows.filter(fn).length;
+    const todo = (r) => ["submitted", "under_review"].includes(r.status), payq = (r) => r.pay_status === "pending" && r.status !== "withdrawn" && r.status !== "draft";
+    const FILTERS = [["todo", "To review", cnt(todo)], ["pay", "Payment to check", cnt(payq)], ["changes_requested", "Changes asked", cnt((r) => r.status === "changes_requested")], ["approved", "Approved", cnt((r) => r.status === "approved")], ["waitlist", "Waiting list", cnt((r) => r.status === "waitlist")], ["rejected", "Rejected", cnt((r) => r.status === "rejected")], ["draft", "Drafts", cnt((r) => r.status === "draft")], ["withdrawn", "Withdrawn", cnt((r) => r.status === "withdrawn")], ["all", "All", rows.length]];
+    const match = (r) => {
+      if (st.f === "todo" ? !todo(r) : st.f === "pay" ? !payq(r) : st.f !== "all" && r.status !== st.f) return false;
+      const q = st.q.toLowerCase(); if (!q) return true;
+      return [r.startup_name, r.founder_name, r.phone, r.pay_trx, r.district, r.tagline].some((x) => String(x || "").toLowerCase().includes(q));
+    };
+    view.innerHTML = head(b.name_en, `<div class="acts"><button type="button" class="b b-line b-sm" data-a="csv">⬇ Export CSV</button></div>`) + tabsBar(id, "apps", { apps: cnt(todo) + cnt(payq) || "" }) + `
+      <div class="card"><div class="cm-chips" id="chips">${FILTERS.map(([k, t, n]) => `<button type="button" class="chip${k === st.f ? " on" : ""}" data-a="f" data-k="${k}">${esc(t)} <i class="soft">${fmtN(n)}</i></button>`).join("")}</div>
+        <div class="cm-tools"><input class="inp" id="q" type="search" placeholder="Search name, founder, phone, TrxID…" maxlength="60" aria-label="Search"><div id="bulk" class="acts" hidden></div></div><div id="list" class="rows"></div><div id="more" class="acts" style="justify-content:center;margin-top:12px"></div></div>`;
+    const paint = () => {
+      $$("#chips .chip", view).forEach((c) => c.classList.toggle("on", c.dataset.k === st.f));
+      const l = rows.filter(match), vis = l.slice(0, st.shown);
+      $("#list", view).innerHTML = vis.length ? vis.map((r) => `<div class="row cm-app ${r.hidden ? "dim" : ""}"><label class="cm-ck"><input type="checkbox" data-a="ck" data-id="${esc(r.id)}" ${st.sel.has(r.id) ? "checked" : ""} aria-label="Select"></label>
+        <div class="ti" data-a="open" data-id="${esc(r.id)}" role="button" tabindex="0"><h3>${esc(r.startup_name)} <small class="muted">· ${esc(r.founder_name || "—")}</small></h3>
+        <div class="meta">${pill(APP_CLS[r.status], APP_ST[r.status] || r.status)}${r.status !== "draft" && (Number(b.entry_fee) > 0 || r.pay_status !== "none") ? pill(PAY_CLS[r.pay_status], PAY_ST[r.pay_status]) : ""}${r.hidden ? pill("paused", "Hidden") : ""}<span>📍 ${esc([r.district, r.division].filter(Boolean).join(", ") || "—")}</span><span>📞 ${esc(r.phone || "—")}</span>${r.submitted_at ? `<span>📅 ${esc(fmtD(r.submitted_at))}</span>` : ""}${r.pay_trx ? `<span>TrxID <code class="co-trx">${esc(r.pay_trx)}</code></span>` : ""}${r.status === "approved" ? `<span>🗳 ${fmtN(r.votes_count)}</span>${r.judge_total != null ? `<span>🎯 ${esc(String(r.judge_total))}</span>` : ""}` : ""}</div></div>
+        <div class="acts"><button type="button" class="b b-orange b-sm" data-a="open" data-id="${esc(r.id)}">Review</button></div></div>`).join("") : `<div class="empty"><b>Nothing here</b>${st.f === "todo" ? "No applications are waiting for review 🎉" : "No applications match."}</div>`;
+      $("#more", view).innerHTML = l.length > vis.length ? `<button type="button" class="b b-line" data-a="more">Show more (${vis.length} of ${l.length})</button>` : "";
+      const n = st.sel.size, bk = $("#bulk", view); bk.hidden = !n; bk.innerHTML = n ? `<b>${n} selected</b><button type="button" class="b b-green b-sm" data-a="bulk-ok">✓ Approve selected</button><button type="button" class="b b-line b-sm" data-a="bulk-rev">Mark under review</button><button type="button" class="b b-ghost b-sm" data-a="bulk-clear">Clear</button>` : "";
+    };
+    paint();
+    let tq; $("#q", view).addEventListener("input", (e) => { clearTimeout(tq); tq = setTimeout(() => { st.q = e.target.value.trim(); st.shown = 40; paint(); }, 200); });
+    view.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-a='open']")) { e.preventDefault(); e.target.click(); } });
+    view._h.f = (c) => { st.f = c.dataset.k; st.shown = 40; paint(); };
+    view._h.more = () => { st.shown += 40; paint(); };
+    view._h.ck = (c) => { c.checked ? st.sel.add(c.dataset.id) : st.sel.delete(c.dataset.id); paint(); };
+    view._h["bulk-clear"] = () => { st.sel.clear(); paint(); };
+    const bulk = (to, label) => (btn) => busy(btn, async () => {
+      const ids = [...st.sel]; if (!(await modal({ title: `${label} ${ids.length} application${ids.length > 1 ? "s" : ""}?`, body: "Each applicant gets a notification. Paid batches: only those with verified or waived payment can be approved — others are skipped and listed.", ok: label }))) return;
+      let ok = 0; const bad = [];
+      for (const i of ids) { const r = rows.find((x) => x.id === i); try { await rpc("admin_comp_review", { p_app: i, p_status: to, p_note: null, p_admin_note: null }); ok++; } catch (e) { bad.push(`${r ? r.startup_name : i}: ${errMsg(e)}`); } }
+      toast(`${ok} done${bad.length ? `, ${bad.length} skipped` : ""} ✓`, bad.length ? "err" : "ok"); if (bad.length) await modal({ title: "Some were skipped", body: bad.slice(0, 12).join("\n"), ok: "OK", cancel: "" });
+      await viewApps(view, id);
+    });
+    view._h["bulk-ok"] = bulk("approved", "Approve"); view._h["bulk-rev"] = bulk("under_review", "Mark under review");
+    view._h.open = (c) => appDialog(c.dataset.id, b, fields).then((ch) => ch && viewApps(view, id));
+    view._h.csv = (btn) => busy(btn, async () => {
+      const full = await fetchAll(() => sb.from("comp_applications").select("*").eq("batch_id", id).order("created_at").order("id"));
+      const fl = (fields || []).filter((f) => !CORE.includes(f.key)), head1 = ["Startup", "Status", "Payment", "Fee", "Method", "Sender", "TrxID", "Founder", "Phone", "Division", "District", "Stage", "Industry", "Tagline", "Idea", "Website", "Video", "Team", "Votes", "Judge total", "Result", "Rank", "Submitted", "Approved"].concat(fl.map((f) => f.label_en));
+      downloadCsv(`competition-${b.code}-applications.csv`, [head1].concat((full || []).map((r) => [r.startup_name, r.status, r.pay_status, r.pay_amount, r.pay_method, r.pay_sender, r.pay_trx, r.founder_name, r.phone, r.division, r.district, r.stage, r.industry, r.tagline, r.idea, r.website_url, r.video_url, (r.team_members || []).map((t) => `${t.name} (${t.role || ""})`).join("; "), r.votes_count, r.judge_total, r.result, r.rank, r.submitted_at, r.approved_at].concat(fl.map((f) => { const v = (r.answers || {})[f.key]; return Array.isArray(v) ? v.join("; ") : v; })))));
+      toast("CSV downloaded ✓", "ok");
+    });
+  }
+  const optText = (f, v) => { const o = (f.options || []).find((x) => x.id === v); return o ? (o.en || o.id) + (o.bn && o.bn !== o.en ? " / " + o.bn : "") : v; };
+  async function appDialog(appId, b, fields) {
+    let a, note, evs;
+    try { [a, note, evs] = await Promise.all([sb.from("comp_applications").select("*").eq("id", appId).maybeSingle().then(must), sb.from("comp_app_notes").select("note").eq("application_id", appId).maybeSingle().then(must), sb.from("comp_events").select("*").eq("application_id", appId).order("created_at", { ascending: false }).limit(20).then(must)]); } catch (e) { toast(errMsg(e), "err"); return false; }
+    if (!a) { toast("Application not found", "err"); return false; }
+    let changed = false;
+    const core = (fields || []).filter((f) => CORE.includes(f.key)), extra = (fields || []).filter((f) => !CORE.includes(f.key));
+    const showV = (f, v) => v == null || v === "" || (Array.isArray(v) && !v.length) ? `<span class="muted">—</span>` : f.type === "multiselect" ? esc(v.map((x) => optText(f, x)).join(", ")) : ["select", "radio"].includes(f.type) ? esc(optText(f, v)) : f.type === "checkbox" ? (v ? "✓ Yes" : "No") : f.type === "url" ? `<a href="${esc(safeHref(v))}" target="_blank" rel="noopener nofollow">${esc(v)}</a>` : `<span class="cm-pre">${esc(v)}</span>`;
+    const kv = (label, inner) => `<div class="cm-kv"><span>${esc(label)}</span><div>${inner}</div></div>`;
+    const html = () => `
+      <div class="cm-ah">${a.logo_url ? `<img class="cm-logo" src="${esc(safeHref(a.logo_url))}" alt="" referrerpolicy="no-referrer">` : `<span class="cm-logo ph">${esc((a.startup_name || "?")[0].toUpperCase())}</span>`}<div><h3>${esc(a.startup_name)}</h3><p class="muted">${esc(a.tagline || "")}</p><div class="meta">${pill(APP_CLS[a.status], APP_ST[a.status])}${Number(b.entry_fee) > 0 || a.pay_status !== "none" ? pill(PAY_CLS[a.pay_status], PAY_ST[a.pay_status]) : ""}${a.hidden ? pill("paused", "Hidden") : ""}</div></div></div>
+      ${a.status === "draft" || a.status === "withdrawn" ? `<div class="msg info">This application is a <b>${esc(APP_ST[a.status].toLowerCase())}</b> — it cannot be reviewed until the applicant submits it.</div>` : ""}
+      <h3 class="cm-h3">Details</h3><div class="cm-kvs">${core.map((f) => f.key === "team_members" ? kv(f.label_en, (a.team_members || []).length ? (a.team_members || []).map((t) => `<div>${esc(t.name)} <span class="muted">${esc(t.role || "")}</span></div>`).join("") : "—") : f.key === "logo_url" ? "" : kv(f.label_en, showV(f, f.key === "division" || f.key === "district" || f.key === "stage" || f.key === "industry" || f.key === "applicant_type" ? (["stage", "industry", "applicant_type"].includes(f.key) ? a[f.key] : a[f.key]) : a[f.key]))).join("")}
+        ${extra.map((f) => kv(f.label_en, showV(f, (a.answers || {})[f.key]))).join("")}</div>
+      <p><button type="button" class="b b-line b-sm" data-ad="edit">✏️ Fix details</button> <button type="button" class="b b-line b-sm" data-ad="hide">${a.hidden ? "👁 Show on public page" : "🙈 Hide from public page"}</button></p>
+      ${Number(b.entry_fee) > 0 || a.pay_status !== "none" ? `<h3 class="cm-h3">Payment</h3><div class="cm-kvs">${kv("Fee", esc(bdt(a.pay_amount || b.entry_fee)))}${kv("Method", esc(a.pay_method || "—"))}${kv("Sent from", esc(a.pay_sender || "—"))}${kv("TrxID", a.pay_trx ? `<code class="co-trx">${esc(a.pay_trx)}</code> <button type="button" class="b b-ghost b-sm" data-copyv="${esc(a.pay_trx)}">⧉</button>` : "—")}${kv("Paid at", esc(a.pay_at ? fmtDT(a.pay_at) : "—"))}${a.pay_note ? kv("Note", esc(a.pay_note)) : ""}</div>
+        <p class="muted" style="font-size:.85rem">Check the amount and TrxID in your bKash/Nagad app, then choose:</p><div class="acts"><button type="button" class="b b-green b-sm" data-ad="pay-verified">✓ Payment received</button><button type="button" class="b b-line b-sm" data-ad="pay-waived">Waive the fee</button><button type="button" class="b b-line b-sm" data-ad="pay-rejected">✗ Reject payment</button>${a.pay_status === "pending" ? "" : `<button type="button" class="b b-ghost b-sm" data-ad="pay-pending">Mark as “checking”</button>`}</div>` : ""}
+      <h3 class="cm-h3">Decision</h3>
+      <div class="fld"><label for="ad-note">Message to the applicant <span class="hint">(they see it in “My competition”; required for reject / changes)</span></label><textarea class="txt" id="ad-note" rows="3" maxlength="1000">${esc(a.review_note || "")}</textarea></div>
+      <div class="acts cm-dec"><button type="button" class="b b-green" data-ad="st-approved">✓ Approve</button><button type="button" class="b b-line" data-ad="st-under_review">Under review</button><button type="button" class="b b-line" data-ad="st-changes_requested">Ask for changes</button><button type="button" class="b b-line" data-ad="st-waitlist">Waiting list</button><button type="button" class="b b-red" data-ad="st-rejected">✗ Reject</button></div>
+      <div class="fld" style="margin-top:14px"><label for="ad-priv">Private note <span class="hint">(only admins see it)</span></label><textarea class="txt" id="ad-priv" rows="2" maxlength="4000">${esc((note && note.note) || "")}</textarea></div><button type="button" class="b b-line b-sm" data-ad="priv">Save private note</button>
+      ${evs.length ? `<h3 class="cm-h3">History</h3><ol class="cm-tl">${evs.map((e) => `<li><time>${esc(fmtDT(e.created_at))}</time><b>${esc(e.title_en)}</b>${e.body_en ? `<span class="muted"> — ${esc(e.body_en)}</span>` : ""}</li>`).join("")}</ol>` : ""}`;
+    return new Promise((resolve) => {
+      const bg = document.createElement("div"); bg.className = "modal-bg";
+      bg.innerHTML = `<div class="modal pr-modal wide" role="dialog" aria-modal="true" aria-label="Application"><div class="pr-mh"><h2>Application</h2><button type="button" class="pr-mx" data-x="0" aria-label="Close">✕</button></div><div class="pr-mbody" id="ad-body">${html()}</div><div class="msg err" hidden></div><div class="acts"><button type="button" class="b b-line" data-x="0">Close</button></div></div>`;
+      const done = () => { bg.remove(); document.removeEventListener("keydown", key); resolve(changed); };
+      const key = (e) => { if (e.key === "Escape" && !document.querySelector(".modal-bg:last-of-type .pr-modal ~ *") && document.body.lastElementChild === bg) done(); };
+      let down = false; bg.addEventListener("mousedown", (e) => { down = e.target === bg; });
+      document.addEventListener("keydown", key); document.body.appendChild(bg);
+      const repaint = async () => { try { [a, note, evs] = await Promise.all([sb.from("comp_applications").select("*").eq("id", appId).maybeSingle().then(must), sb.from("comp_app_notes").select("note").eq("application_id", appId).maybeSingle().then(must), sb.from("comp_events").select("*").eq("application_id", appId).order("created_at", { ascending: false }).limit(20).then(must)]); } catch (e) {} const y = $("#ad-body", bg).scrollTop; $("#ad-body", bg).innerHTML = html(); $("#ad-body", bg).scrollTop = y; };
+      const msg = (t) => { const m = bg.querySelector(".msg"); m.hidden = !t; m.textContent = t || ""; };
+      bg.addEventListener("click", async (e) => {
+        if (e.target === bg && down || e.target.closest("[data-x='0']")) return done();
+        const c = e.target.closest("[data-copyv]"); if (c) { copyText(c.dataset.copyv).then(() => toast("Copied", "ok")); return; }
+        const t = e.target.closest("[data-ad]"); if (!t) return; e.preventDefault();
+        const k = t.dataset.ad, nt = ($("#ad-note", bg) || {}).value || "";
+        await busy(t, async () => {
+          msg("");
+          if (k.startsWith("st-")) { const to = k.slice(3), r = (nt || "").trim();
+            if (["rejected", "changes_requested"].includes(to) && !r) return msg("Write the message for the applicant first (what is wrong / what to change).");
+            if (to === "rejected" && !(await modal({ title: "Reject this application?", body: "The applicant is told and sees your message. You can still change the decision later.", ok: "Reject", danger: true }))) return;
+            await rpc("admin_comp_review", { p_app: appId, p_status: to, p_note: r || null, p_admin_note: null }); changed = true; toast("Decision saved — the applicant is notified ✓", "ok"); await repaint(); }
+          else if (k.startsWith("pay-")) { const to = k.slice(4), r = (nt || "").trim();
+            if (to === "rejected" && !r) return msg("Write the reason in the message box first (the applicant will see it).");
+            if (to === "waived" && !(await modal({ title: "Waive the entry fee?", body: "The applicant will be treated as paid. Use this for sponsored or invited founders.", ok: "Waive fee" }))) return;
+            await rpc("admin_comp_pay", { p_app: appId, p_status: to, p_note: to === "rejected" ? r : null }); changed = true; toast("Payment updated ✓", "ok"); await repaint(); }
+          else if (k === "priv") { await rpc("admin_comp_note", { p_app: appId, p_note: ($("#ad-priv", bg) || {}).value || "" }); toast("Note saved ✓", "ok"); }
+          else if (k === "hide") { await rpc("admin_comp_hide", { p_app: appId, p_hidden: !a.hidden }); changed = true; toast(a.hidden ? "Visible again ✓" : "Hidden from the public page ✓", "ok"); await repaint(); }
+          else if (k === "edit") { if (await editAppForm(a, fields)) { changed = true; await repaint(); } }
+        });
+      });
+    });
+  }
+  /* fix typos / details on someone's application (the database re-checks every value with the form rules) */
+  function editAppForm(a, fields) {
+    const act = (fields || []).filter((f) => f.active || CORE.includes(f.key));
+    const cur = (f) => (CORE.includes(f.key) ? a[f.key] : (a.answers || {})[f.key]);
+    const one = (f) => {
+      const v = cur(f), id = "ea-" + f.key, lbl = f.label_en;
+      if (f.type === "textarea") return fld(id, lbl, txt(id, v, 4, f.max_len || 2000));
+      if (["select", "radio"].includes(f.type)) return fld(id, lbl, sel(id, [["", "—"]].concat((f.options || []).map((o) => [o.id, o.en])), v));
+      if (f.type === "checkbox") return chk(id, lbl, v === true);
+      if (["multiselect", "team", "image", "division", "district"].includes(f.type)) {
+        if (f.type === "team") return fld(id, lbl + " (one per line: Name | Role)", `<textarea class="txt" id="${id}" rows="4" maxlength="1500">${esc((v || []).map((t) => `${t.name} | ${t.role || ""}`).join("\n"))}</textarea>`);
+        if (f.type === "multiselect") return fld(id, lbl + " (ids, comma separated)", inp(id, (v || []).join(", ")), "choices: " + (f.options || []).map((o) => o.id).join(", "));
+        return fld(id, lbl, inp(id, v, f.type === "image" ? 'placeholder="https://…"' : ""));
+      }
+      return fld(id, lbl, inp(id, v, `maxlength="${f.max_len || 300}"`));
+    };
+    return dialog({
+      title: "Fix details — " + a.startup_name, ok: "Save details", wide: true,
+      html: `<div class="msg info">Only fix mistakes (spelling, wrong district…). The values are checked with the same rules as the public form. The applicant is <b>not</b> notified.</div>${act.map(one).join("")}`,
+      onSave: async (bg) => {
+        const data = {};
+        act.forEach((f) => {
+          const el = bg.querySelector("#ea-" + f.key); if (!el) return; let v;
+          if (f.type === "checkbox") v = el.checked;
+          else if (f.type === "team") v = el.value.split("\n").map((l) => l.trim()).filter(Boolean).map((l) => { const p = l.split("|"); return { name: (p[0] || "").trim(), role: (p[1] || "").trim() }; });
+          else if (f.type === "multiselect") v = el.value.split(",").map((x) => x.trim()).filter(Boolean);
+          else { v = el.value.trim(); if (v === "") v = null; }
+          data[f.key] = v;
+        });
+        await rpc("admin_comp_edit_application", { p_app: a.id, p_data: data }); toast("Details saved ✓", "ok");
+      },
+    });
+  }
+
+  /* ================================================================= VOTING ================================================================= */
+  async function viewVoting(view, id) {
+    bind(view);
+    const b = await batchRow(id);
+    if (!b) { location.hash = "#/comp"; return; }
+    view.innerHTML = head(b.name_en) + tabsBar(id, "voting") + loadingCard();
+    let s, audit;
+    try { [s, audit] = await Promise.all([rpc("admin_comp_stats", { p_batch: id }), rpc("admin_comp_vote_audit", { p_batch: id })]); } catch (e) { view.innerHTML = head(b.name_en) + tabsBar(id, "voting") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    audit = audit || [];
+    const flag = (r) => { const t = Number(r.total) || 0, f = [];
+      if (r.max_per_minute >= 8) f.push(`${r.max_per_minute} votes in one minute`);
+      if (t >= 10 && r.fresh_accounts / t >= 0.5) f.push(`${Math.round((r.fresh_accounts / t) * 100)}% from brand-new accounts`);
+      if (t >= 15 && r.email_domains <= 2) f.push("votes from very few email domains");
+      return f; };
+    const open = votingOpenNow(b);
+    view.innerHTML = head(b.name_en) + tabsBar(id, "voting") + `
+      <div class="tiles"><div class="tile"><small>Valid votes</small><b>${fmtN(s.votes || 0)}</b></div><div class="tile"><small>People who voted</small><b>${fmtN(s.voters || 0)}</b></div><div class="tile r"><small>Votes removed</small><b>${fmtN(s.voided || 0)}</b></div><div class="tile ${open ? "g" : "k"}"><small>Voting now</small><b>${open ? "Open" : "Closed"}</b></div></div>
+      <div class="msg info"><b>Vote check.</b> One person = one vote per startup, up to ${esc(b.votes_per_user)} startups, signed-in email-confirmed accounts only. Below, ⚠ marks unusual patterns (many votes in one minute, lots of brand-new accounts, few email domains). Open a startup to see its voters and remove fake votes — removed votes stop counting at once and can be restored.</div>
+      <div class="card"><h2>Votes by startup</h2>${audit.length ? `<div class="tw"><table class="t"><thead><tr><th>Startup</th><th class="n">Valid</th><th class="n">Removed</th><th class="n">New accounts</th><th class="n">Max / min</th><th class="n">Email domains</th><th></th></tr></thead><tbody>${audit.map((r) => { const fl = flag(r);
+        return `<tr><td><b>${esc(r.startup_name)}</b>${fl.length ? `<div class="cm-flag">⚠ ${esc(fl.join(" · "))}</div>` : ""}</td><td class="n">${fmtN(r.total)}</td><td class="n">${fmtN(r.voided)}</td><td class="n">${fmtN(r.fresh_accounts)}</td><td class="n">${fmtN(r.max_per_minute)}</td><td class="n">${fmtN(r.email_domains)}</td><td class="n"><button type="button" class="b b-line b-sm" data-a="voters" data-id="${esc(r.id)}" data-n="${esc(r.startup_name)}">Voters</button></td></tr>`; }).join("")}</tbody></table></div>` : `<div class="empty"><b>No approved startups yet</b>Votes appear here once startups are approved and voting opens.</div>`}</div>`;
+    view._h.voters = (btn) => voters(btn.dataset.id, btn.dataset.n, id).then(() => viewVoting(view, id));
+  }
+  const votingOpenNow = (b) => b.published && b.stage === "voting" && (!b.vote_start || Date.now() >= +new Date(b.vote_start)) && (!b.vote_end || Date.now() <= +new Date(b.vote_end));
+  async function voters(appId, name, batchId) {
+    let vs, prof = {};
+    try {
+      vs = must(await sb.from("comp_votes").select("id,user_id,voided,void_reason,created_at").eq("application_id", appId).order("created_at", { ascending: false }).limit(500)) || [];
+      const ids = [...new Set(vs.map((v) => v.user_id))];
+      for (let i = 0; i < ids.length; i += 100) { const r = must(await sb.from("profiles").select("id,full_name").in("id", ids.slice(i, i + 100))) || []; r.forEach((p) => (prof[p.id] = p.full_name)); }
+    } catch (e) { toast(errMsg(e), "err"); return; }
+    let changed = false;
+    await new Promise((resolve) => {
+      const bg = document.createElement("div"); bg.className = "modal-bg";
+      const body = () => `<p class="muted">${vs.filter((v) => !v.voided).length} valid · ${vs.filter((v) => v.voided).length} removed (showing the latest ${vs.length}).</p>${vs.length ? `<div class="tw"><table class="t"><thead><tr><th>Voter</th><th>When</th><th>Status</th><th></th></tr></thead><tbody>${vs.map((v) => `<tr><td>${esc(prof[v.user_id] || "Account " + String(v.user_id).slice(0, 8))}</td><td>${esc(fmtDT(v.created_at))}</td><td>${v.voided ? pill("paused", "Removed") + (v.void_reason ? ` <small class="muted">${esc(v.void_reason)}</small>` : "") : pill("live", "Counts")}</td><td class="n"><button type="button" class="b b-line b-sm" data-v="${v.voided ? "restore" : "void"}" data-u="${esc(v.user_id)}">${v.voided ? "Restore" : "Remove"}</button> <button type="button" class="b b-ghost b-sm" data-v="${v.voided ? "restoreall" : "voidall"}" data-u="${esc(v.user_id)}" title="All of this person's votes in this batch">All their votes</button></td></tr>`).join("")}</tbody></table></div>` : `<div class="empty"><b>No votes yet</b></div>`}`;
+      bg.innerHTML = `<div class="modal pr-modal wide" role="dialog" aria-modal="true" aria-label="Voters"><div class="pr-mh"><h2>Voters — ${esc(name)}</h2><button type="button" class="pr-mx" data-x="0" aria-label="Close">✕</button></div><div class="pr-mbody" id="vb">${body()}</div><div class="msg err" hidden></div><div class="acts"><button type="button" class="b b-line" data-x="0">Close</button></div></div>`;
+      const done = () => { bg.remove(); document.removeEventListener("keydown", key); resolve(); };
+      const key = (e) => { if (e.key === "Escape") done(); };
+      let down = false; bg.addEventListener("mousedown", (e) => { down = e.target === bg; });
+      bg.addEventListener("click", async (e) => {
+        if (e.target === bg && down || e.target.closest("[data-x='0']")) return done();
+        const t = e.target.closest("[data-v]"); if (!t) return;
+        const k = t.dataset.v, all = k.endsWith("all"), doVoid = k.startsWith("void");
+        let reason = null;
+        if (doVoid) { reason = window.prompt(all ? "Why remove ALL this person's votes in this batch? (short reason)" : "Why remove this vote? (short reason)", "suspicious"); if (reason === null) return; }
+        await busy(t, async () => {
+          await rpc("admin_comp_void_votes", { p_batch: batchId, p_app: all ? null : appId, p_user: t.dataset.u, p_void: doVoid, p_reason: reason || null });
+          changed = true; toast(doVoid ? "Vote removed ✓" : "Vote restored ✓", "ok");
+          vs = must(await sb.from("comp_votes").select("id,user_id,voided,void_reason,created_at").eq("application_id", appId).order("created_at", { ascending: false }).limit(500)) || []; $("#vb", bg).innerHTML = body();
+        });
+      });
+      document.addEventListener("keydown", key); document.body.appendChild(bg);
+    });
+    return changed;
+  }
+
+  /* a small "type a reason" box (used instead of the browser's prompt box) */
+  function ask(title, label, def, opts) {
+    opts = opts || {}; let out = null;
+    return dialog({ title, ok: opts.ok || "OK", html: fld("as-v", label, opts.long ? txt("as-v", def || "", 3, 300) : inp("as-v", def || "", 'maxlength="300"')) + (opts.hint ? `<p class="muted">${esc(opts.hint)}</p>` : ""),
+      onSave: async (bg) => { const v = val(bg, "as-v"); if (opts.required && !v) throw new Error("Please write something."); out = v; } }).then((ok) => (ok ? out : null));
+  }
+
+  /* ================================================================= JUDGING ================================================================= */
+  const cq = (bid) => { let q = sb.from("comp_criteria").select("*"); q = bid ? q.eq("batch_id", bid) : q.is("batch_id", null); return q.order("sort", { ascending: true }).order("created_at", { ascending: true }); };
+  async function critPanel(host, bid, onChange) {
+    host.innerHTML = loadingCard();
+    let rows; try { rows = must(await cq(bid)) || []; } catch (e) { host.innerHTML = errorCard(e); return; }
+    if (!host.isConnected) return;
+    const total = rows.filter((r) => r.active).reduce((a, r) => a + r.max_points, 0);
+    host.innerHTML = `<div class="card"><div class="cm-bar"><div><h2>${bid ? "Judging marks" : "Default judging marks"}</h2><p class="muted" style="margin:0">${bid ? "What the judges mark each startup on. Total should be 100." : "Copied into every NEW batch. Existing batches are not changed."}</p></div><button type="button" class="b b-orange b-sm" data-ca="add">➕ Add</button></div>
+      <div class="msg ${total === 100 ? "ok" : "err"}" style="margin-top:12px">Total of visible marks: <b>${total}</b> / 100 ${total === 100 ? "✓" : "— it should add up to 100 so the final score is a clean “out of 100”."}</div>
+      ${rows.length ? `<div class="cm-fl">${rows.map((r, i) => `<div class="cm-f ${r.active ? "" : "off"}"><div class="cm-fm"><b>${esc(r.name_en)}</b> <span class="muted">${esc(r.name_bn)}</span><div class="meta"><span>${esc(r.desc_en || "")}</span></div></div><div class="cm-pts">${esc(r.max_points)}</div>
+        <div class="acts"><button type="button" class="b b-ghost b-sm" data-ca="up" data-id="${esc(r.id)}" ${i === 0 ? "disabled" : ""} aria-label="Move up">▲</button><button type="button" class="b b-ghost b-sm" data-ca="down" data-id="${esc(r.id)}" ${i === rows.length - 1 ? "disabled" : ""} aria-label="Move down">▼</button><button type="button" class="b b-line b-sm" data-ca="edit" data-id="${esc(r.id)}">Edit</button><button type="button" class="b b-line b-sm" data-ca="toggle" data-id="${esc(r.id)}">${r.active ? "Hide" : "Show"}</button></div></div>`).join("")}</div>` : `<div class="empty"><b>No marks yet</b>Add what judges will mark (e.g. Problem &amp; solution — 15).</div>`}</div>`;
+    const again = async () => { await critPanel(host, bid, onChange); if (onChange) onChange(); };
+    host.onclick = (e) => {
+      const b = e.target.closest("[data-ca]"); if (!b) return; e.preventDefault();
+      const a = b.dataset.ca, r = rows.find((x) => x.id === b.dataset.id);
+      if (a === "add") return critForm(null, bid, rows).then((ok) => ok && again());
+      if (!r) return;
+      if (a === "edit") return critForm(r, bid, rows).then((ok) => ok && again());
+      busy(b, async () => {
+        if (a === "toggle") { must(await sb.from("comp_criteria").update({ active: !r.active }).eq("id", r.id)); return again(); }
+        const i = rows.indexOf(r), j = a === "up" ? i - 1 : i + 1; if (!rows[j]) return;
+        const order = rows.slice(); order.splice(i, 1); order.splice(j, 0, r);
+        for (let k = 0; k < order.length; k++) if (order[k].sort !== (k + 1) * 10) must(await sb.from("comp_criteria").update({ sort: (k + 1) * 10 }).eq("id", order[k].id));
+        again();
+      });
+    };
+  }
+  function critForm(c, bid, rows) {
+    const d = c || { name_en: "", name_bn: "", desc_en: "", desc_bn: "", max_points: 10, active: true };
+    return dialog({
+      title: c ? "Edit marks item" : "Add marks item", ok: c ? "Save" : "Add",
+      html: `${c && bid ? `<div class="msg info">Changing the maximum re-calculates every startup's total. Marks above the new maximum are rejected when you next save them.</div>` : ""}${two(fld("cf-en", "Name (English)", inp("cf-en", d.name_en, 'maxlength="100"')), fld("cf-bn", "নাম (বাংলা)", inp("cf-bn", d.name_bn, 'maxlength="100"')))}
+        ${two(fld("cf-de", "What judges look for (English)", inp("cf-de", d.desc_en, 'maxlength="300"')), fld("cf-db", "কী দেখা হবে (বাংলা)", inp("cf-db", d.desc_bn, 'maxlength="300"')))}
+        ${fld("cf-pts", "Maximum marks", inp("cf-pts", d.max_points, 'inputmode="numeric"'), "1 to 100")}${chk("cf-act", "Visible / counted", d.active)}`,
+      onSave: async (bg) => {
+        const g = (i) => val(bg, i), n = num(g("cf-pts")); if (!g("cf-en") || !g("cf-bn")) throw new Error("Write the name in English and Bangla."); if (!Number.isInteger(n) || n < 1 || n > 100) throw new Error("Maximum marks must be a whole number from 1 to 100.");
+        const row = { name_en: g("cf-en"), name_bn: g("cf-bn"), desc_en: g("cf-de") || null, desc_bn: g("cf-db") || null, max_points: n, active: g("cf-act") };
+        if (c) must(await sb.from("comp_criteria").update(row).eq("id", c.id));
+        else { let key = slug(g("cf-en")) || "item"; if (!/^[a-z]/.test(key)) key = "c_" + key; key = key.slice(0, 36); const used = new Set(rows.map((r) => r.key)); let k2 = key, i = 2; while (used.has(k2)) k2 = key.slice(0, 33) + "_" + i++;
+          must(await sb.from("comp_criteria").insert(Object.assign(row, { key: k2, batch_id: bid || null, sort: (rows.reduce((m, r) => Math.max(m, r.sort || 0), 0) || 0) + 10 }))); }
+        toast("Saved ✓", "ok");
+      },
+    });
+  }
+  async function viewJudging(view, id) {
+    bind(view);
+    const b = await batchRow(id);
+    if (!b) { location.hash = "#/comp"; return; }
+    view.innerHTML = head(b.name_en) + tabsBar(id, "judging") + `<div id="cp"></div><div id="sc">${loadingCard()}</div>`;
+    const load = async () => {
+      let apps, crit, scores;
+      try {
+        [apps, crit] = await Promise.all([fetchAll(() => sb.from("comp_applications").select("id,startup_name,founder_name,logo_url,judge_total,scores_updated_at,pitch_at,pitch_link,pitch_note,feedback,votes_count").eq("batch_id", id).eq("status", "approved").order("startup_name").order("id")), cq(id).eq("active", true).then(must)]);
+        const ids = (apps || []).map((a) => a.id); scores = [];
+        for (let i = 0; i < ids.length; i += 100) scores = scores.concat(must(await sb.from("comp_scores").select("application_id,criterion_id,points,note").in("application_id", ids.slice(i, i + 100))) || []);
+      } catch (e) { $("#sc", view).innerHTML = errorCard(e); return; }
+      if (!view.isConnected) return;
+      apps = apps || []; crit = crit || [];
+      const st = { q: "", f: "all" };
+      $("#sc", view).innerHTML = `<div class="card"><h2>Marks &amp; pitches <small class="muted">— approved startups only</small></h2>
+        <div class="msg info">Hold the pitch, then press <b>Enter marks</b>. Each save is shown to the public with the update time (if “marks public” is on) and the startup gets a notification. Leave a mark blank to clear it.</div>
+        <div class="cm-tools"><input class="inp" id="q" type="search" placeholder="Search startup…" maxlength="60" aria-label="Search"><select class="sel" id="jf" style="max-width:220px"><option value="all">All startups</option><option value="todo">Not marked yet</option><option value="done">Marked</option><option value="nopitch">No pitch time</option></select></div><div id="jl" class="rows"></div></div>`;
+      const paint = () => {
+        const l = apps.filter((a) => (!st.q || (a.startup_name + " " + (a.founder_name || "")).toLowerCase().includes(st.q)) && (st.f === "all" || (st.f === "todo" && a.judge_total == null) || (st.f === "done" && a.judge_total != null) || (st.f === "nopitch" && !a.pitch_at)));
+        $("#jl", view).innerHTML = l.length ? l.map((a) => `<div class="row cm-app"><div class="th co-logo">${a.logo_url ? `<img src="${esc(safeHref(a.logo_url))}" alt="" referrerpolicy="no-referrer">` : "🚀"}</div><div class="ti"><h3>${esc(a.startup_name)} <small class="muted">· ${esc(a.founder_name || "")}</small></h3><div class="meta">${a.judge_total != null ? pill("live", "Marks: " + a.judge_total + " / 100") : pill("draft", "Not marked")}${a.scores_updated_at ? `<span>updated ${esc(fmtDT(a.scores_updated_at))}</span>` : ""}<span>${a.pitch_at ? "🎤 " + esc(fmtDT(a.pitch_at)) : "🎤 no pitch time"}</span><span>🗳 ${fmtN(a.votes_count)}</span></div></div>
+          <div class="acts"><button type="button" class="b b-orange b-sm" data-a="score" data-id="${esc(a.id)}">Enter marks</button><button type="button" class="b b-line b-sm" data-a="pitch" data-id="${esc(a.id)}">Pitch</button></div></div>`).join("") : `<div class="empty"><b>Nothing here</b>${apps.length ? "No startups match." : "Approve startups first (Applications tab)."}</div>`;
+      };
+      paint();
+      let tq; $("#q", view).addEventListener("input", (e) => { clearTimeout(tq); tq = setTimeout(() => { st.q = e.target.value.trim().toLowerCase(); paint(); }, 200); });
+      $("#jf", view).addEventListener("change", (e) => { st.f = e.target.value; paint(); });
+      view._h.score = (btn) => { const a = apps.find((x) => x.id === btn.dataset.id); scoreForm(a, crit, scores.filter((s) => s.application_id === a.id)).then((ok) => ok && load()); };
+      view._h.pitch = (btn) => { const a = apps.find((x) => x.id === btn.dataset.id); pitchForm(a).then((ok) => ok && load()); };
+    };
+    await critPanel($("#cp", view), id, load);
+    await load();
+  }
+  function scoreForm(a, crit, have) {
+    const cur = {}; have.forEach((s) => (cur[s.criterion_id] = s));
+    return dialog({
+      title: "Marks — " + a.startup_name, ok: "Save marks", wide: true,
+      html: `<div class="cm-sc">${crit.map((c) => `<div class="cm-sr"><div><b>${esc(c.name_en)}</b><small class="muted">${esc(c.desc_en || "")}</small></div><div class="cm-si"><input class="inp" data-pt="${esc(c.id)}" inputmode="decimal" value="${cur[c.id] ? esc(String(cur[c.id].points)) : ""}" aria-label="${esc(c.name_en)} marks"><span>/ ${esc(c.max_points)}</span></div><input class="inp" data-nt="${esc(c.id)}" maxlength="500" placeholder="Short comment (public, optional)" value="${cur[c.id] && cur[c.id].note ? esc(cur[c.id].note) : ""}" aria-label="Comment"></div>`).join("")}</div>
+        <div class="cm-total">Total: <b id="sc-t">0</b> / ${crit.reduce((s, c) => s + c.max_points, 0)}</div>
+        ${fld("sc-fb", "Overall feedback to the founder", txt("sc-fb", a.feedback || "", 3, 2000), "shown only to the founder")}${chk("sc-n", "Notify the founder and show an update on their timeline", true)}`,
+      onOpen: (bg) => { const calc = () => { let t = 0; $$("[data-pt]", bg).forEach((i) => { const n = num(i.value); if (Number.isFinite(n)) t += n; }); $("#sc-t", bg).textContent = String(Math.round(t * 10) / 10); }; bg.addEventListener("input", calc); calc(); },
+      onSave: async (bg) => {
+        const sc = crit.map((c) => { const i = bg.querySelector(`[data-pt="${c.id}"]`), v = num(i.value); if (Number.isNaN(v)) throw new Error(`“${c.name_en}”: enter a number.`); if (v != null && (v < 0 || v > c.max_points)) throw new Error(`“${c.name_en}”: marks must be between 0 and ${c.max_points}.`); return { criterion_id: c.id, points: v, note: bg.querySelector(`[data-nt="${c.id}"]`).value.trim() || null }; });
+        await rpc("admin_comp_set_scores", { p_app: a.id, p_scores: sc, p_feedback: val(bg, "sc-fb") || null, p_notify: val(bg, "sc-n") }); toast("Marks saved ✓", "ok");
+      },
+    });
+  }
+  function pitchForm(a) {
+    return dialog({
+      title: "Pitch — " + a.startup_name, ok: "Save pitch",
+      html: `${fld("pt-at", "Pitch date & time (Bangladesh time)", inp("pt-at", toLocal(a.pitch_at), 'type="datetime-local"'), "leave empty to clear")}${fld("pt-link", "Meeting / video link", inp("pt-link", a.pitch_link, 'maxlength="300" placeholder="https://…"'), "optional — Zoom, Meet, YouTube live…")}${fld("pt-note", "Note for the founder", inp("pt-note", a.pitch_note, 'maxlength="300"'), "optional — e.g. 5 minutes pitch + 3 minutes questions")}`,
+      onSave: async (bg) => { const l = val(bg, "pt-link"); if (l && !/^https:\/\//i.test(l)) throw new Error("The link must start with https://"); await rpc("admin_comp_set_pitch", { p_app: a.id, p_at: fromLocal(val(bg, "pt-at")), p_link: l || null, p_note: val(bg, "pt-note") || null }); toast("Pitch saved ✓ — the founder is notified", "ok"); },
+    });
+  }
+
+  /* ================================================================= RESULTS ================================================================= */
+  async function viewResults(view, id) {
+    bind(view);
+    const b = await batchRow(id);
+    if (!b) { location.hash = "#/comp"; return; }
+    view.innerHTML = head(b.name_en) + tabsBar(id, "results") + loadingCard();
+    let apps, perks, sc;
+    try {
+      apps = (await fetchAll(() => sb.from("comp_applications").select("id,startup_name,founder_name,votes_count,judge_total,result,rank,award_en,award_bn,hidden").eq("batch_id", id).eq("status", "approved").order("startup_name").order("id"))) || [];
+      const ids = apps.map((a) => a.id); perks = [];
+      for (let i = 0; i < ids.length; i += 100) perks = perks.concat(must(await sb.from("comp_app_perks").select("*").in("application_id", ids.slice(i, i + 100))) || []);
+      sc = await rpc("admin_comp_stats", { p_batch: id });
+    } catch (e) { view.innerHTML = head(b.name_en) + tabsBar(id, "results") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    const top = apps.reduce((m, a) => Math.max(m, a.votes_count || 0), 0), jw = b.judge_weight / 100, vw = b.vote_weight / 100;
+    apps.forEach((a) => { a.final = (Number(a.judge_total) || 0) * jw + (top > 0 ? ((a.votes_count || 0) / top) * 100 : 0) * vw; });
+    apps.sort((x, y) => y.final - x.final || (y.votes_count || 0) - (x.votes_count || 0));
+    const winners = apps.filter((a) => a.result === "winner");
+    const pk = b.perks && b.perks.length ? b.perks : DEFAULT_PERK;
+    const done = {}; perks.forEach((p) => (done[p.application_id + ":" + p.perk_key] = p));
+    const unmarked = apps.filter((a) => a.judge_total == null).length;
+    view.innerHTML = head(b.name_en, `<div class="acts"><button type="button" class="b b-orange" data-a="auto">🏆 Pick top ${esc(b.winners_count)} as winners</button><button type="button" class="b b-line" data-a="issue">🎓 Create certificates</button></div>`) + tabsBar(id, "results") + `
+      ${unmarked ? `<div class="msg err">${unmarked} approved startup${unmarked > 1 ? "s have" : " has"} no judge marks yet — they count as 0 marks in the ranking below.</div>` : ""}
+      <div class="msg info"><b>Ranking</b> = judges' marks × ${esc(b.judge_weight)}% + vote score × ${esc(b.vote_weight)}% (the startup with the most votes gets 100). “Pick top ${esc(b.winners_count)}” sets the winners and awards (Champion, 1st &amp; 2nd Runner-up, Winner) for the whole batch — you can change any one afterwards. Winners appear publicly when the stage is <b>Results</b>.</div>
+      <div class="tiles"><div class="tile"><small>Approved</small><b>${fmtN(apps.length)}</b></div><div class="tile g"><small>Winners set</small><b>${fmtN(winners.length)}</b></div><div class="tile"><small>Certificates</small><b>${fmtN(sc.certs || 0)}</b></div><div class="tile k"><small>Stage</small><b style="font-size:1.2rem">${esc(STG_L[b.stage])}</b></div></div>
+      <div class="card"><h2>Ranking</h2>${apps.length ? `<div class="tw"><table class="t"><thead><tr><th class="n">#</th><th>Startup</th><th class="n">Votes</th><th class="n">Marks</th><th class="n">Final</th><th>Result</th><th></th></tr></thead><tbody>${apps.map((a, i) => `<tr class="${a.result === "winner" ? "on" : ""}"><td class="n">${i + 1}</td><td><b>${esc(a.startup_name)}</b> <small class="muted">${esc(a.founder_name || "")}</small></td><td class="n">${fmtN(a.votes_count)}</td><td class="n">${a.judge_total == null ? "—" : esc(String(a.judge_total))}</td><td class="n"><b>${(Math.round(a.final * 10) / 10).toFixed(1)}</b></td><td>${a.result === "winner" ? pill("live", "🏆 " + (a.award_en || "Winner") + (a.rank ? " #" + a.rank : "")) : a.result === "finalist" ? pill("sched", "Finalist" + (a.rank ? " #" + a.rank : "")) : a.result === "participant" ? pill("draft", "Participant") : pill("draft", "Not decided")}</td><td class="n"><button type="button" class="b b-line b-sm" data-a="res" data-id="${esc(a.id)}">Set result</button></td></tr>`).join("")}</tbody></table></div>` : `<div class="empty"><b>No approved startups</b></div>`}</div>
+      <div class="card"><h2>Winner perks tracker</h2><p class="muted">Tick each perk when you have delivered it. The winner sees the tick in “My competition”.</p>${winners.length ? `<div class="tw"><table class="t"><thead><tr><th>Winner</th>${pk.map((p) => `<th>${esc(p.icon || "")} ${esc(p.en || p.key)}</th>`).join("")}</tr></thead><tbody>${winners.map((a) => `<tr><td><b>${esc(a.startup_name)}</b></td>${pk.map((p) => { const d = done[a.id + ":" + p.key]; return `<td><button type="button" class="b ${d && d.done ? "b-green" : "b-line"} b-sm" data-a="perk" data-id="${esc(a.id)}" data-k="${esc(p.key)}" data-d="${d && d.done ? 1 : 0}" title="${d && d.note ? esc(d.note) : ""}">${d && d.done ? "✓ Done" : "Mark done"}</button></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : `<div class="empty"><b>No winners yet</b>Pick winners above first.</div>`}</div>`;
+    const reload = async () => { const y = window.scrollY; await viewResults(view, id); window.scrollTo(0, y); };
+    view._h.auto = (btn) => busy(btn, async () => {
+      if (!(await modal({ title: `Pick the top ${b.winners_count} as winners?`, body: "This sets result, rank and award for EVERY approved startup in this batch, replacing anything set by hand. Winners are shown publicly once the stage is “Results”.", ok: "Pick winners" }))) return;
+      const r = await rpc("admin_comp_auto_rank", { p_batch: id }); toast(`${r.winners} winners set ✓`, "ok"); await reload();
+    });
+    view._h.issue = (btn) => busy(btn, async () => {
+      if (!(await modal({ title: "Create certificates now?", body: "Certificates are made automatically when the stage becomes “Results”. Use this to create missing ones (for example after adding a team member). Existing certificates are never duplicated.", ok: "Create" }))) return;
+      const r = await rpc("admin_comp_issue_certs", { p_batch: id }); toast(`Done ✓ ${r && r.issued != null ? r.issued + " new certificate(s)" : ""}`, "ok"); await reload();
+    });
+    view._h.res = (btn) => { const a = apps.find((x) => x.id === btn.dataset.id); resultForm(a).then((ok) => ok && reload()); };
+    view._h.perk = (btn) => busy(btn, async () => {
+      const on = btn.dataset.d !== "1"; let note = null;
+      if (on) { note = await ask("Perk delivered", "Note (optional)", "", { ok: "Mark done", hint: "For example: article link, launch date." }); if (note === null) return; }
+      await rpc("admin_comp_set_perk", { p_app: btn.dataset.id, p_key: btn.dataset.k, p_done: on, p_note: note || null }); await reload();
+    });
+  }
+  function resultForm(a) {
+    return dialog({
+      title: "Result — " + a.startup_name, ok: "Save result",
+      html: `${fld("rs-r", "Result", sel("rs-r", [["pending", "Not decided"], ["participant", "Participant (certificate only)"], ["finalist", "Finalist"], ["winner", "Winner"]], a.result))}
+        <div id="rs-w">${two(fld("rs-rank", "Rank", inp("rs-rank", a.rank, 'inputmode="numeric"'), "1 = first"), fld("rs-aw", "Award title (English)", inp("rs-aw", a.award_en, 'maxlength="80" placeholder="Champion"')))}${fld("rs-ab", "পুরস্কারের নাম (বাংলা)", inp("rs-ab", a.award_bn, 'maxlength="80" placeholder="চ্যাম্পিয়ন"'))}</div>
+        <p class="muted" style="font-size:.85rem">The award title is printed on the certificate. Certificates already created are replaced (a new number) when the result changes and you run “Create certificates”.</p>`,
+      onOpen: (bg) => { const r = bg.querySelector("#rs-r"), w = bg.querySelector("#rs-w"), t = () => (w.hidden = !["winner", "finalist"].includes(r.value)); r.addEventListener("change", t); t(); },
+      onSave: async (bg) => { const r = val(bg, "rs-r"), n = num(val(bg, "rs-rank")); if (["winner", "finalist"].includes(r) && n != null && (!Number.isInteger(n) || n < 1 || n > 1000)) throw new Error("Rank must be a whole number."); await rpc("admin_comp_set_result", { p_app: a.id, p_result: r, p_rank: ["winner", "finalist"].includes(r) ? n : null, p_award_en: val(bg, "rs-aw") || null, p_award_bn: val(bg, "rs-ab") || null }); toast("Result saved ✓", "ok"); },
+    });
+  }
+
+  /* ================================================================= CERTIFICATES ================================================================= */
+  let certLib = null;
+  function loadCertLib() {
+    if (certLib) return certLib;
+    const add = (src) => new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = () => rej(new Error("Could not load " + src)); document.head.appendChild(s); });
+    certLib = (window.qrcode ? Promise.resolve() : add("/js/vendor/qrcode.js?v=1.4.4")).then(() => (window.VOSB_CERT ? null : add("/js/certificate.js?v=20261207a"))).then(() => window.VOSB_CERT);
+    certLib.catch(() => { certLib = null; });
+    return certLib;
+  }
+  let certInfo = null;
+  async function certSettings() { if (certInfo) return certInfo; try { const r = must(await sb.from("site_settings").select("value").eq("key", "comp_cert").maybeSingle()); certInfo = (r && r.value) || {}; } catch (e) { certInfo = {}; } return certInfo; }
+  async function previewCert(c, b) {
+    const [lib, info] = await Promise.all([loadCertLib(), certSettings()]);
+    const cv = await lib.draw(Object.assign({}, c, { batch_en: b.name_en, batch_bn: b.name_bn }), info);
+    cv.style.cssText = "width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.18)";
+    await dialog({ title: "Certificate " + c.code, noSave: true, wide: true, html: `<div id="cv-host"></div><p><button type="button" class="b b-orange b-sm" id="cv-dl">⬇ Download PNG</button></p>`,
+      onOpen: (bg) => { bg.querySelector("#cv-host").appendChild(cv); bg.querySelector("#cv-dl").addEventListener("click", () => cv.toBlob((bl) => { const u = URL.createObjectURL(bl), a = document.createElement("a"); a.href = u; a.download = "VOSB-certificate-" + c.code + ".png"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); }, "image/png")); } });
+  }
+  async function viewCerts(view, id) {
+    bind(view);
+    const b = await batchRow(id);
+    if (!b) { location.hash = "#/comp"; return; }
+    view.innerHTML = head(b.name_en) + tabsBar(id, "certs") + loadingCard();
+    let rows;
+    try { rows = (await fetchAll(() => sb.from("comp_certificates").select("*").eq("batch_id", id).order("seq").order("id"))) || []; } catch (e) { view.innerHTML = head(b.name_en) + tabsBar(id, "certs") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    const st = { q: "", f: "all", shown: 50 };
+    const CL = { valid: ["live", "Valid"], revoked: ["paused", "Cancelled"], superseded: ["draft", "Replaced"] };
+    view.innerHTML = head(b.name_en, `<div class="acts"><button type="button" class="b b-line b-sm" data-a="csv">⬇ Export CSV</button><button type="button" class="b b-line b-sm" data-a="issue">🎓 Create missing</button></div>`) + tabsBar(id, "certs") + `
+      <div class="msg info">Every certificate has a unique number and a QR code. Anyone can check it on <b>/competition → Verify a certificate</b>. If a certificate was given by mistake, <b>cancel</b> it — the check page then shows “cancelled”. Certificates are made automatically when the stage becomes “Results”.</div>
+      <div class="tiles"><div class="tile"><small>Total</small><b>${fmtN(rows.length)}</b></div><div class="tile g"><small>Valid</small><b>${fmtN(rows.filter((r) => r.status === "valid").length)}</b></div><div class="tile"><small>Winner</small><b>${fmtN(rows.filter((r) => r.kind === "winner" && r.status === "valid").length)}</b></div><div class="tile r"><small>Cancelled</small><b>${fmtN(rows.filter((r) => r.status === "revoked").length)}</b></div></div>
+      <div class="card"><div class="cm-tools"><input class="inp" id="q" type="search" placeholder="Search number, name, startup…" maxlength="60" aria-label="Search"><select class="sel" id="cf" style="max-width:200px"><option value="all">All</option><option value="valid">Valid</option><option value="revoked">Cancelled</option><option value="superseded">Replaced</option></select></div><div id="cl"></div><div id="more" class="acts" style="justify-content:center;margin-top:12px"></div></div>`;
+    const paint = () => {
+      const l = rows.filter((r) => (st.f === "all" || r.status === st.f) && (!st.q || [r.code, r.holder_name, r.startup_name].some((x) => String(x || "").toLowerCase().includes(st.q)))), vis = l.slice(0, st.shown);
+      $("#cl", view).innerHTML = vis.length ? `<div class="tw"><table class="t"><thead><tr><th>Number</th><th>Name</th><th>Startup</th><th>Type</th><th>Status</th><th></th></tr></thead><tbody>${vis.map((r) => `<tr><td><code class="co-trx">${esc(r.code)}</code></td><td><b>${esc(r.holder_name)}</b><br><small class="muted">${esc(r.holder_role)}</small></td><td>${esc(r.startup_name)}</td><td>${esc(r.kind === "winner" ? "🏆 " + (r.award_en || "Winner") : r.kind === "finalist" ? "Finalist" : "Participant")}</td><td>${pill(CL[r.status][0], CL[r.status][1])}${r.revoke_reason ? `<br><small class="muted">${esc(r.revoke_reason)}</small>` : ""}</td>
+        <td class="n"><button type="button" class="b b-line b-sm" data-a="view" data-id="${esc(r.id)}">View</button> <button type="button" class="b b-ghost b-sm" data-a="copy" data-id="${esc(r.id)}" title="Copy verify link">🔗</button> ${r.status === "valid" ? `<button type="button" class="b b-ghost b-sm" data-a="revoke" data-id="${esc(r.id)}">Cancel</button>` : r.status === "revoked" ? `<button type="button" class="b b-ghost b-sm" data-a="restore" data-id="${esc(r.id)}">Restore</button>` : ""}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty"><b>${rows.length ? "No certificates match" : "No certificates yet"}</b>${rows.length ? "" : "They are created when the stage becomes “Results”."}</div>`;
+      $("#more", view).innerHTML = l.length > vis.length ? `<button type="button" class="b b-line" data-a="more">Show more (${vis.length} of ${l.length})</button>` : "";
+    };
+    paint();
+    let tq; $("#q", view).addEventListener("input", (e) => { clearTimeout(tq); tq = setTimeout(() => { st.q = e.target.value.trim().toLowerCase(); st.shown = 50; paint(); }, 200); });
+    $("#cf", view).addEventListener("change", (e) => { st.f = e.target.value; st.shown = 50; paint(); });
+    const by = (btn) => rows.find((r) => r.id === btn.dataset.id);
+    view._h.more = () => { st.shown += 50; paint(); };
+    view._h.view = (btn) => busy(btn, () => previewCert(by(btn), b));
+    view._h.copy = (btn) => copyText(`${location.origin}/competition#/verify/${by(btn).code}`).then(() => toast("Verify link copied ✓", "ok"));
+    view._h.revoke = (btn) => busy(btn, async () => { const r = await ask("Cancel this certificate", "Reason", "", { required: true, ok: "Cancel certificate", hint: "The check page will show it as cancelled." }); if (r === null) return; await rpc("admin_comp_revoke_cert", { p_id: btn.dataset.id, p_revoke: true, p_reason: r }); toast("Certificate cancelled ✓", "ok"); await viewCerts(view, id); });
+    view._h.restore = (btn) => busy(btn, async () => { await rpc("admin_comp_revoke_cert", { p_id: btn.dataset.id, p_revoke: false, p_reason: null }); toast("Certificate restored ✓", "ok"); await viewCerts(view, id); });
+    view._h.issue = (btn) => busy(btn, async () => { const r = await rpc("admin_comp_issue_certs", { p_batch: id }); toast("Done ✓", "ok"); await viewCerts(view, id); });
+    view._h.csv = () => { downloadCsv(`competition-${b.code}-certificates.csv`, [["Number", "Name", "Role", "Startup", "Type", "Award", "Rank", "Status", "Issued", "Reason"]].concat(rows.map((r) => [r.code, r.holder_name, r.holder_role, r.startup_name, r.kind, r.award_en, r.rank, r.status, r.issued_at, r.revoke_reason]))); toast("CSV downloaded ✓", "ok"); };
+  }
+
+  /* ================================================================= SETTINGS & DEFAULTS ================================================================= */
+  async function viewSettings(view) {
+    bind(view);
+    view.innerHTML = head("Competition") + topTabs("settings") + loadingCard();
+    let v = {};
+    try { const r = must(await sb.from("site_settings").select("value").eq("key", "comp_cert").maybeSingle()); v = (r && r.value) || {}; } catch (e) { view.innerHTML = head("Competition") + topTabs("settings") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    const i = (k, l, extra) => fld("cs-" + k, l, inp("cs-" + k, v[k], 'maxlength="120" ' + (extra || "")));
+    view.innerHTML = head("Competition") + topTabs("settings") + `
+      <div class="card"><h2>Certificate</h2><p class="muted">Printed on every certificate. Leave the name empty to print only the organisation line above the signature.</p>
+        ${two(i("title_en", "Competition name (English)"), i("title_bn", "প্রতিযোগিতার নাম (বাংলা)"))}${i("signatory_name", "Signatory name", 'placeholder="e.g. Rakib Islam"')}${two(i("signatory_title_en", "Signatory title (English)", 'placeholder="Founder &amp; Editor"'), i("signatory_title_bn", "পদবি (বাংলা)", 'placeholder="প্রতিষ্ঠাতা ও সম্পাদক"'))}
+        <div id="cs-msg" class="msg" hidden></div><div class="acts"><button type="button" class="b b-orange" data-a="save">Save certificate settings</button></div></div>
+      <div id="fp"></div><div id="cp"></div>`;
+    view._h.save = (btn) => busy(btn, async () => {
+      const g = (k) => $("#cs-" + k, view).value.trim(), val2 = Object.assign({}, v, { title_en: g("title_en") || "National Startup Competition", title_bn: g("title_bn") || "জাতীয় স্টার্টআপ প্রতিযোগিতা", signatory_name: g("signatory_name"), signatory_title_en: g("signatory_title_en"), signatory_title_bn: g("signatory_title_bn") });
+      must(await sb.from("site_settings").upsert({ key: "comp_cert", value: val2, updated_at: new Date().toISOString() }, { onConflict: "key" })); certInfo = null; v = val2; toast("Saved ✓ — new certificate downloads use these", "ok");
+    });
+    await fieldsPanel($("#fp", view), null);
+    await critPanel($("#cp", view), null);
+  }
+
+  /* ================================================================= ROUTER ================================================================= */
+  const handles = (h) => h === "comp" || h.indexOf("comp/") === 0;
+  async function render(h, view) {
+    const p = h.split("/").filter(Boolean);
+    if (p.length === 1) return viewBatches(view);
+    if (p[1] === "settings") return viewSettings(view);
+    const id = p[1], tab = p[2] || "overview";
+    if (!/^[0-9a-f-]{36}$/i.test(id)) { location.hash = "#/comp"; return; }
+    view.innerHTML = loadingCard();
+    if (tab === "overview") return viewOverview(view, id);
+    if (tab === "form") return viewForm(view, id);
+    if (tab === "apps") return viewApps(view, id);
+    if (tab === "voting") return viewVoting(view, id);
+    if (tab === "judging") return viewJudging(view, id);
+    if (tab === "results") return viewResults(view, id);
+    if (tab === "certs") return viewCerts(view, id);
+    location.hash = "#/comp/" + id + "/overview";
+  }
+
+  return { handles, render, refreshBadges, attention };
+};
