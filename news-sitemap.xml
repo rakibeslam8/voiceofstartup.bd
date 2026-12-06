@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-is-the-vice-chair-of-the-committee-on-statistics-of-unscap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:02:08.773Z</news:publication_date>
+      <news:title>ইউএনএসক্যাপের পরিসংখ্যান বিষয়ক কমিটির ভাইস চেয়ার হলো বাংলাদেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-is-the-vice-chair-of-the-committee-on-statistics-of-unscap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:02:08.773Z</news:publication_date>
+      <news:title>Bangladesh is the Vice Chair of the Committee on Statistics of UNSCAP</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ctg-port-s-new-mooring-terminal-sets-new-record-with-5-963-teus-handle</loc>
     <news:news>
       <news:publication>
