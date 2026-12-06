@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-borrows-tk76-000cr-from-banks-in-first-5-months-of-fy27-68-of-ann</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:33:05.569Z</news:publication_date>
+      <news:title>সরকার FY27 এর প্রথম ৫ মাসে ব্যাংক থেকে ৭৬,০০০ কোটি টাকা ঋণ নিয়েছে, বার্ষিক লক্ষ্যমাত্রার ৬৮%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-borrows-tk76-000cr-from-banks-in-first-5-months-of-fy27-68-of-ann</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:33:05.569Z</news:publication_date>
+      <news:title>Govt borrows Tk76,000cr from banks in first 5 months of FY27, 68% of annual target</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/export-diversification-better-worker-owner-relations-key-to-future-gro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:32:05.427Z</news:publication_date>
+      <news:title>রপ্তানি বহুমুখীকরণ, উন্নত কর্মী-মালিক সম্পর্ক ভবিষ্যতের প্রবৃদ্ধির চাবিকাঠি: মুক্তাদির</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/export-diversification-better-worker-owner-relations-key-to-future-gro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:32:05.427Z</news:publication_date>
+      <news:title>Export diversification, better worker-owner relations key to future growth: Muktadir</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/unilever-ties-up-with-metlife-for-employee-health-coverage</loc>
     <news:news>
       <news:publication>
