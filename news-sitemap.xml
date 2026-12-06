@@ -1716,26 +1716,4 @@
       <news:title>India surprises with outsized hike, stays hawkish as inflation risks grow</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-world-now-has-a-record-3-300-millionaires-the-most-in-any-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:02:07.185Z</news:publication_date>
-      <news:title>বিশ্বে এখন রেকর্ড ৩,৩০০ জন শতকোটিপতি, সবচেয়ে বেশি কোন দেশে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-world-now-has-a-record-3-300-millionaires-the-most-in-any-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:02:07.185Z</news:publication_date>
-      <news:title>The world now has a record 3,300 millionaires, the most in any country</news:title>
-    </news:news>
-  </url>
 </urlset>
