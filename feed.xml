@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:02:04 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশি অ্যাস্ট্রোফটোগ্রাফারের ছবি নাসার পিকচার অফ দ্য ডে তৈরি করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/bangladeshi-astrophotographer-s-image-made-nasa-s-picture-of-the-day</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladeshi-astrophotographer-s-image-made-nasa-s-picture-of-the-day</guid>
+      <pubDate>Sun, 06 Dec 2026 04:02:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>বাংলাদেশী জ্যোতির্বিজ্ঞানী জুবুয়ের কাওলিনের একটি ছবি, প্লিয়েডেস স্টার ক্লাস্টারের পাশাপাশি পূর্ণিমা ক্যাপচার করছে, যা ৩০ নভেম্বর নাসার অ্যাস্ট্রোনমি পিকচার অফ দ্য ডে (APOD) হিসাবে প্রদর্শিত হয়েছে।</description>
+    </item>
     <item>
       <title>এক কেজি লবণের দাম ৪৪ হাজার টাকা, বিশ্বের দামি লবণের ব্র্যান্ডগুলো কী, এত দাম কেন</title>
       <link>https://www.voiceofstartup.bd/read/post-mxb8751n4ff</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 11:02:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>দেশের স্বাধীনতা ও সার্বভৌমত্ব, জনগণের ভোটাধিকার এবং জীবনমান উন্নয়নে বিশ্বাসী গণতান্ত্রিক মনোভাবের মানুষকে ঐক্যবদ্ধ থাকার আহ্বান জানান তারেক।</description>
-    </item>
-    <item>
-      <title>সম্মতি বিনিয়োগ ও প্রবৃদ্ধির চাবিকাঠি, বোঝা নয়: আমীর খসরু</title>
-      <link>https://www.voiceofstartup.bd/read/compliance-key-to-investment-and-growth-not-a-burden-amir-khosru</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/compliance-key-to-investment-and-growth-not-a-burden-amir-khosru</guid>
-      <pubDate>Sat, 05 Dec 2026 10:32:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>তিনি বলেন, ২০২৯ সালে এলডিসি গ্র্যাজুয়েশনের আগে বাংলাদেশকে অবশ্যই প্রাতিষ্ঠানিক আস্থা তৈরি করতে হবে, দক্ষ পেশাদার তৈরি করতে হবে এবং প্রযুক্তিকে গ্রহণ করতে হবে।</description>
     </item>
   </channel>
 </rss>

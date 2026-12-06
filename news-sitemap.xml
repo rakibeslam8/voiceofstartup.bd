@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladeshi-astrophotographer-s-image-made-nasa-s-picture-of-the-day</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:02:04.966Z</news:publication_date>
+      <news:title>বাংলাদেশি অ্যাস্ট্রোফটোগ্রাফারের ছবি নাসার পিকচার অফ দ্য ডে তৈরি করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladeshi-astrophotographer-s-image-made-nasa-s-picture-of-the-day</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:02:04.966Z</news:publication_date>
+      <news:title>Bangladeshi astrophotographer&#39;s image made NASA&#39;s Picture of the Day</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxb8751n4ff</loc>
     <news:news>
       <news:publication>
