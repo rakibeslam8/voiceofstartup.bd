@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxbchgre4ea</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T04:32:05.490Z</news:publication_date>
+      <news:title>বিলিয়ন ডলারে ফিরল ইয়াংওয়ান, অর্ধবিলিয়ন ছাড়াল প্রাণ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladeshi-astrophotographer-s-image-made-nasa-s-picture-of-the-day</loc>
     <news:news>
       <news:publication>
@@ -1252,28 +1263,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T06:32:07.197Z</news:publication_date>
       <news:title>WhatsApp impersonation scams: How to spot a fake account</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/adb-approves-245m-loan-to-modernise-passenger-rail-services-in-banglad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T04:32:05.350Z</news:publication_date>
-      <news:title>বাংলাদেশে যাত্রীবাহী রেল পরিষেবা আধুনিকীকরণের জন্য ADB $245m ঋণ অনুমোদন করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/adb-approves-245m-loan-to-modernise-passenger-rail-services-in-banglad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T04:32:05.350Z</news:publication_date>
-      <news:title>ADB approves $245m loan to modernise passenger rail services in Bangladesh</news:title>
     </news:news>
   </url>
 </urlset>
