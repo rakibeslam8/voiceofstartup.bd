@@ -13,6 +13,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/competition</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/companies</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
@@ -132,6 +137,26 @@
     <loc>https://www.voiceofstartup.bd/editorial-policy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2026/12/mxbvrx2ubw2l.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2026/12/mxbvrx2ubw2l.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/read/lily-is-leading-in-the-variety-of-beauty-products</loc>
