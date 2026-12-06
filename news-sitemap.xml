@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dhl-donates-funds-for-computer-lab-solar-panels-at-mojar-school</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:03:04.508Z</news:publication_date>
+      <news:title>ডিএইচএল মোজার স্কুলে কম্পিউটার ল্যাব, সোলার প্যানেলের জন্য তহবিল দান করে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhl-donates-funds-for-computer-lab-solar-panels-at-mojar-school</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:03:04.508Z</news:publication_date>
+      <news:title>DHL donates funds for computer lab, solar panels at Mojar School</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ipdc-finance-celebrates-45-years-of-trust-innovation-and-excellence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:02:05.064Z</news:publication_date>
+      <news:title>IPDC ফাইন্যান্স ৪৫ বছর আস্থা, উদ্ভাবন এবং শ্রেষ্ঠত্ব উদযাপন করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ipdc-finance-celebrates-45-years-of-trust-innovation-and-excellence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:02:05.064Z</news:publication_date>
+      <news:title>IPDC Finance celebrates 45 years of trust, innovation and excellence</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/you-will-get-12-and-a-half-thousand-dollars-if-you-bring-investment-of</loc>
     <news:news>
       <news:publication>
@@ -1758,28 +1802,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T19:02:05.200Z</news:publication_date>
       <news:title>Board tenure, voting provisions in new trade body rules may spark disputes: Biz leaders</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-gas-water-crisis-has-not-ended-even-in-a-decade-only-41-factories</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T18:02:11.198Z</news:publication_date>
-      <news:title>এক দশকেও কাটেনি গ্যাস-পানির সংকট, উৎপাদনে মাত্র ৪১ কারখানা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-gas-water-crisis-has-not-ended-even-in-a-decade-only-41-factories</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T18:02:11.198Z</news:publication_date>
-      <news:title>The gas-water crisis has not ended even in a decade, only 41 factories are in production</news:title>
     </news:news>
   </url>
 </urlset>
