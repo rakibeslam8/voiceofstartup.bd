@@ -520,13 +520,12 @@
     const secs = C.categories.map((c) => {
       const mine = POSTS.filter((p) => p.cat === c.id), have = new Set(mine.map((p) => p.slug));
       const all = mine.concat((CATX[c.id] || []).filter((p) => !have.has(p.slug))).sort((a, b) => toDate(b.date) - toDate(a.date));
-      if (all.length < 4) return null;
+      if (!all.length) return null;                            // every topic that has at least one story gets its section
       const fresh = all.filter((p) => !seen.has(p.slug));
-      if (fresh.length < 2) return null;                       // skip a topic whose stories are all shown above
-      const n = all.length >= 8 ? 8 : 4;                         // two rows of four cards (one row when a topic has fewer stories)
+      const n = all.length >= 8 ? 8 : all.length >= 4 ? 4 : all.length;   // two rows of four, one row of four, or all the few stories a young topic has
       const arr = fresh.concat(all.filter((p) => seen.has(p.slug))).slice(0, n).sort((a, b) => toDate(b.date) - toDate(a.date));
       return { c, arr };
-    }).filter(Boolean).slice(0, 6);
+    }).filter(Boolean);
     return secs.map((x, i) => `<section class="cs cs-${i % 3}" aria-label="${esc(pick(x.c))}"><div class="sec-head"><h2>${esc(pick(x.c))}</h2><a href="/${x.c.slug}">${T("সব দেখুন", "See all")} →</a></div>
       <div class="cs-grid cs-${x.arr.length}">${x.arr.map((p) => tile(p, false).replace('class="pt"', 'class="pt pt-card"')).join("")}</div></section>`).join("");
   });
