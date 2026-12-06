@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/unilever-ties-up-with-metlife-for-employee-health-coverage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:12:05.348Z</news:publication_date>
+      <news:title>ইউনিলিভার কর্মীদের স্বাস্থ্য কভারেজের জন্য MetLife-এর সাথে চুক্তি করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/unilever-ties-up-with-metlife-for-employee-health-coverage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:12:05.348Z</news:publication_date>
+      <news:title>Unilever ties up with MetLife for employee health coverage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bank-asia-to-offer-home-loans-to-finlay-apartment-buyers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:11:04.298Z</news:publication_date>
+      <news:title>ফিনলে অ্যাপার্টমেন্ট ক্রেতাদের হোম লোন দেবে ব্যাংক এশিয়া</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-to-offer-home-loans-to-finlay-apartment-buyers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:11:04.298Z</news:publication_date>
+      <news:title>Bank Asia to offer home loans to Finlay apartment buyers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-farm-income-drops-nearly-15</loc>
     <news:news>
       <news:publication>
