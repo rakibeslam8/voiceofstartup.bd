@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/four-exporters-win-hsbc-excellence-awards</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:31:07.992Z</news:publication_date>
+      <news:title>চার রপ্তানিকারক এইচএসবিসি শ্রেষ্ঠত্ব পুরস্কার জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/four-exporters-win-hsbc-excellence-awards</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:31:07.992Z</news:publication_date>
+      <news:title>Four exporters win HSBC excellence awards</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-risks-falling-into-middle-income-trap-bids-study</loc>
     <news:news>
       <news:publication>
