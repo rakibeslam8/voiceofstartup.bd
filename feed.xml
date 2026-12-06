@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:33:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:02:07 GMT</lastBuildDate>
+    <item>
+      <title>রূপচর্চার সামগ্রীর বৈচিত্র্যে এগিয়ে আছে লিলি</title>
+      <link>https://www.voiceofstartup.bd/read/lily-is-leading-in-the-variety-of-beauty-products</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/lily-is-leading-in-the-variety-of-beauty-products</guid>
+      <pubDate>Sun, 06 Dec 2026 13:02:07 GMT</pubDate>
+      <category>লাইফস্টাইল</category>
+      <description>রিমার্ক এইচবি লিমিটেডের তথ্য অনুযায়ী, লিলি ব্র্যান্ডটির ৩৮ ধরনের পণ্য আছে।</description>
+    </item>
     <item>
       <title>২০৪০ সালের আগেই শূন্য দারিদ্র্য অর্জন সম্ভব, চীনকেও ছাড়িয়ে যেতে পারে বাংলাদেশ: তিতুমীর</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-could-achieve-zero-poverty-before-china-titumir</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 20:06:09 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>তাইওয়ানের চিপ জায়ান্ট TSMC শুক্রবার জানিয়েছে যে তারা মার্কিন যুক্তরাষ্ট্রে অতিরিক্ত $১০০ বিলিয়ন বিনিয়োগ করবে, আরিজোনায় রাষ্ট্রপতি ডোনাল্ড ট্রাম্পের উপস্থিতিতে একটি ভিত্তিপ্রস্তর স্থাপন অনুষ্ঠানে এই প্রতিশ্রুতি ঘোষণা করে।</description>
-    </item>
-    <item>
-      <title>চা বাগানে মহিলাদের স্বাস্থ্য সংক্রান্ত সমস্যা বেশি হয়</title>
-      <link>https://www.voiceofstartup.bd/read/women-bear-heavier-health-burden-in-tea-gardens</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/women-bear-heavier-health-burden-in-tea-gardens</guid>
-      <pubDate>Sat, 05 Dec 2026 20:05:31 GMT</pubDate>
-      <category>লাইফস্টাইল</category>
-      <description>লাভলি দাস প্রতিদিন আট ঘণ্টা করে সিলেটের একটি বাগানে চা পাতা তোলেন। তার লক্ষ্যমাত্রা ২৩ কিলোগ্রাম, যা পাতা প্রচুর থাকলে ৫০ কিলোগ্রাম পর্যন্ত বেড়ে যায়। ৩০ বছর বয়সী এই নারী বলেন, তিনি যত কিলোগ্রাম কম তোলেন, তার মজুরি থেকে ততবার ৮ টাকা করে কেটে নেওয়া হয়।</description>
     </item>
   </channel>
 </rss>
