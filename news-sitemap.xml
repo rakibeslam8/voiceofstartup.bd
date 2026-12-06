@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-stocks-extend-losing-streak-to-third-session-amid-profit-taking</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:32:05.289Z</news:publication_date>
+      <news:title>ঢাকা স্টক মুনাফা গ্রহণের মধ্যে তৃতীয় সেশনে হারের ধারা বাড়ায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-stocks-extend-losing-streak-to-third-session-amid-profit-taking</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:32:05.289Z</news:publication_date>
+      <news:title>Dhaka stocks extend losing streak to third session amid profit-taking</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/four-exporters-win-hsbc-excellence-awards</loc>
     <news:news>
       <news:publication>

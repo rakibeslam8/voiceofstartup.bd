@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:31:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:32:05 GMT</lastBuildDate>
+    <item>
+      <title>ঢাকা স্টক মুনাফা গ্রহণের মধ্যে তৃতীয় সেশনে হারের ধারা বাড়ায়</title>
+      <link>https://www.voiceofstartup.bd/read/dhaka-stocks-extend-losing-streak-to-third-session-amid-profit-taking</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dhaka-stocks-extend-losing-streak-to-third-session-amid-profit-taking</guid>
+      <pubDate>Sun, 06 Dec 2026 15:32:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>টার্নওভার ৮% কমে যাওয়ায় বিদেশী বহিঃপ্রবাহ অব্যাহত রয়েছে।</description>
+    </item>
     <item>
       <title>চার রপ্তানিকারক এইচএসবিসি শ্রেষ্ঠত্ব পুরস্কার জিতেছে</title>
       <link>https://www.voiceofstartup.bd/read/four-exporters-win-hsbc-excellence-awards</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 06:02:03 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>যুক্তরাজ্যের গুপ্তচর প্রধান ইউরোপে যুদ্ধ ছড়িয়ে পড়া এবং রাশিয়ার ক্রমবর্ধমান কার্যকলাপের একটি অন্ধকার চিত্রও এঁকেছেন, যদিও তিনি জোর দিয়েছিলেন যে বিস্তৃত সংঘাত অনিবার্য ছিল না।</description>
-    </item>
-    <item>
-      <title>বিলিয়ন ডলারে ফিরল ইয়াংওয়ান, অর্ধবিলিয়ন ছাড়াল প্রাণ</title>
-      <link>https://www.voiceofstartup.bd/read/post-mxbchgre4ea</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxbchgre4ea</guid>
-      <pubDate>Sun, 06 Dec 2026 04:32:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>শীর্ষ ১০ রপ্তানিকারক শিল্পগোষ্ঠী</description>
     </item>
   </channel>
 </rss>
