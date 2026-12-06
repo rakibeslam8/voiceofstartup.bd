@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ctg-port-s-new-mooring-terminal-sets-new-record-with-5-963-teus-handle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:33:06.167Z</news:publication_date>
+      <news:title>সিটিজি পোর্টের নিউ মুরিং টার্মিনাল ২৪ ঘন্টায় ৫,৯৬৩ টিইইউ হ্যান্ডেলের সাথে নতুন রেকর্ড স্থাপন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ctg-port-s-new-mooring-terminal-sets-new-record-with-5-963-teus-handle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:33:06.167Z</news:publication_date>
+      <news:title>Ctg port&#39;s New Mooring terminal sets new record with 5,963 TEUs handled in 24hrs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into</loc>
     <news:news>
       <news:publication>
