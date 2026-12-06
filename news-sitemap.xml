@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxbm4q72gue</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T09:02:07.355Z</news:publication_date>
+      <news:title>শেয়ারবাজারে লেনদেনের সময় ২০ মিনিট বাড়ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxbm4q72gue</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T09:02:07.355Z</news:publication_date>
+      <news:title>Trading time in stock market is increasing by 20 minutes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxbl3c3tipx</loc>
     <news:news>
       <news:publication>
@@ -1318,28 +1340,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T10:02:08.105Z</news:publication_date>
       <news:title>3rd terminal targets 20m passengers, 15-minute baggage delivery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tata-and-singapore-airlines-invest-heavily-in-loss-making-air-india</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:02:08.609Z</news:publication_date>
-      <news:title>লোকসানি এয়ার ইন্ডিয়ায় বড় বিনিয়োগে টাটা ও সিঙ্গাপুর এয়ারলাইনস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tata-and-singapore-airlines-invest-heavily-in-loss-making-air-india</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:02:08.609Z</news:publication_date>
-      <news:title>Tata and Singapore Airlines invest heavily in loss-making Air India</news:title>
     </news:news>
   </url>
 </urlset>
