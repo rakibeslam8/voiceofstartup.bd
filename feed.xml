@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:02:10 GMT</lastBuildDate>
+    <item>
+      <title>রপ্তানিতে চার প্রতিষ্ঠান পেল এইচএসবিসি সম্মাননা</title>
+      <link>https://www.voiceofstartup.bd/read/four-companies-received-hsbc-honors-in-exports</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/four-companies-received-hsbc-honors-in-exports</guid>
+      <pubDate>Sun, 06 Dec 2026 17:02:10 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>তৈরি পোশাক, পোশাক খাতের সংযোগ শিল্প, উদীয়মান ও অপ্রচলিত পণ্য উৎপাদন এবং সেবা খাতের চারটি শ্রেণিতে এই চার প্রতিষ্ঠানকে এক্সপোর্ট এক্সিলেন্স অ্যাওয়ার্ড সম্মাননা দেওয়া হয়।</description>
+    </item>
     <item>
       <title>ঢাকা স্টক মুনাফা গ্রহণের মধ্যে তৃতীয় সেশনে হারের ধারা বাড়ায়</title>
       <link>https://www.voiceofstartup.bd/read/dhaka-stocks-extend-losing-streak-to-third-session-amid-profit-taking</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 07:02:03 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>শীতের শুরুতে সরবরাহ কমে যাওয়ায় বাজারের দাম বেড়ে যাওয়া, ভোক্তাদের চাপে ফেলার ফলে কৃষকরা ভালো লাভ দেখতে পান</description>
-    </item>
-    <item>
-      <title>যুক্তরাজ্যের এমআই ৬ গুপ্তচর প্রধান এআই বিপদ সম্পর্কে সতর্ক করেছেন, বলেছেন রাশিয়ার সাথে বিরোধ &#39;অমার্জনীয়&#39; নয়</title>
-      <link>https://www.voiceofstartup.bd/read/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexo</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexo</guid>
-      <pubDate>Sun, 06 Dec 2026 06:02:03 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>যুক্তরাজ্যের গুপ্তচর প্রধান ইউরোপে যুদ্ধ ছড়িয়ে পড়া এবং রাশিয়ার ক্রমবর্ধমান কার্যকলাপের একটি অন্ধকার চিত্রও এঁকেছেন, যদিও তিনি জোর দিয়েছিলেন যে বিস্তৃত সংঘাত অনিবার্য ছিল না।</description>
     </item>
   </channel>
 </rss>
