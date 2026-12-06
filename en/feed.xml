@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:02:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:03:03 GMT</lastBuildDate>
+    <item>
+      <title>Meta removes 1.5 million teen accounts under Australia&#39;s social media ban</title>
+      <link>https://www.voiceofstartup.bd/en/read/meta-removes-1-5-million-teen-accounts-under-australia-s-social-media</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/meta-removes-1-5-million-teen-accounts-under-australia-s-social-media</guid>
+      <pubDate>Sun, 06 Dec 2026 07:03:03 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Meta recently said it has removed more than 1.5 million accounts belonging to Australian teenagers from Facebook and Instagram since the country&#39;s social media ban took effect, according to a Reuters report.</description>
+    </item>
     <item>
       <title>Vegetable prices more than double in 10 days in Rangpur</title>
       <link>https://www.voiceofstartup.bd/en/read/vegetable-prices-more-than-double-in-10-days-in-rangpur</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 14:02:11 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>BGMEA statement</description>
-    </item>
-    <item>
-      <title>You are not harming the nature in the joy of travel</title>
-      <link>https://www.voiceofstartup.bd/en/read/you-are-not-harming-the-nature-in-the-joy-of-travel</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/you-are-not-harming-the-nature-in-the-joy-of-travel</guid>
-      <pubDate>Sat, 05 Dec 2026 13:31:07 GMT</pubDate>
-      <category>Lifestyle</category>
-      <description>Along with the joy of travel, many people sometimes damage the nature.</description>
     </item>
   </channel>
 </rss>
