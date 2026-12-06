@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:03:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:33:02 GMT</lastBuildDate>
+    <item>
+      <title>Nearly 30% of rural farm households in Bangladesh have no savings, study finds</title>
+      <link>https://www.voiceofstartup.bd/read/nearly-30-of-rural-farm-households-in-bangladesh-have-no-savings-study</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nearly-30-of-rural-farm-households-in-bangladesh-have-no-savings-study</guid>
+      <pubDate>Sun, 06 Dec 2026 11:33:02 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>Almost 30 percent of farming households in rural Bangladesh have no savings in any form, a policy paper has found.</description>
+    </item>
+    <item>
+      <title>রাষ্ট্রমালিকানাধীন ছয় ব্যাংকের কার কত জমিজমা ও ভবন আছে, দাম কেমন</title>
+      <link>https://www.voiceofstartup.bd/read/post-mxbrhjxjuap</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxbrhjxjuap</guid>
+      <pubDate>Sun, 06 Dec 2026 11:32:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্যাংকগুলোতে পরিশোধিত মূলধনের ৩০ শতাংশের বেশি স্থাবর সম্পত্তি থাকার নিয়ম নেই। এ নিয়ম শিথিল করে ব্যাংকের নিজস্ব কাজে ব্যবহৃত পুরোনো জমি ও ভবন ৩০ শতাংশের হিসাবের বাইরে রাখার সিদ্ধান্ত হয়েছে।</description>
+    </item>
     <item>
       <title>চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস</title>
       <link>https://www.voiceofstartup.bd/read/post-mxbqg8ibhpx</link>
@@ -230,22 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 19:09:05 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>বাংলাদেশ টেলিকমিউনিকেশন রেগুলেটরি কমিশন (বিটিআরসি) ২১ ডিসেম্বর ৮.৪ মেগাহার্টজ (মেগাহার্টজ) কম ফ্রিকোয়েন্সি মোবাইল স্পেকট্রাম নিলাম করবে, বিশেষ করে বিল্ডিং এবং গ্রামীণ এলাকায় নেটওয়ার্ক কভারেজ উন্নত করার লক্ষ্যে।</description>
-    </item>
-    <item>
-      <title>মুদ্রাস্ফীতির ঝুঁকি বেড়ে যাওয়ায় ভারত দ্রুত হার বাড়িয়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/india-hikes-rates-sharply-as-inflation-risks-mount</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/india-hikes-rates-sharply-as-inflation-risks-mount</guid>
-      <pubDate>Sat, 05 Dec 2026 19:08:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ভারতের কেন্দ্রীয় ব্যাঙ্ক শুক্রবার অর্ধ-পয়েন্ট সুদের হার বৃদ্ধির সাথে বিস্মিত এবং চটচটে মুদ্রাস্ফীতির চাপের ঝুঁকির মধ্যে আরও শক্ত করার দরজা খোলা রেখেছিল।</description>
-    </item>
-    <item>
-      <title>ইন্টারকন্টিনেন্টাল মালিক ১১ বছর পর্যন্ত নো-লভ্যাংশের মেয়াদ বাড়িয়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/intercontinental-owner-extends-no-dividend-run-to-11-years</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/intercontinental-owner-extends-no-dividend-run-to-11-years</guid>
-      <pubDate>Sat, 05 Dec 2026 19:07:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ইন্টারকন্টিনেন্টাল ঢাকার মালিক বাংলাদেশ সার্ভিসেস লিমিটেড (বিএসএল) ২০২৫-২৬ (FY26) অর্থবছরের জন্য আরেকটি বার্ষিক ক্ষতির রিপোর্ট করার পর তার নো-লভ্যাংশের রেকর্ড ১১ বছর বাড়িয়েছে।</description>
     </item>
   </channel>
 </rss>
