@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxbiwww21yq</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:32:03.890Z</news:publication_date>
+      <news:title>মূল্যস্ফীতি ৬ শতাংশে নামিয়ে আনতে চাই: অর্থমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/meta-removes-1-5-million-teen-accounts-under-australia-s-social-media</loc>
     <news:news>
       <news:publication>
@@ -1274,50 +1285,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T08:02:06.125Z</news:publication_date>
       <news:title>Billions of rupees business now from workers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-are-the-different-colours-of-the-economy-and-what-do-they-represe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:33:08.103Z</news:publication_date>
-      <news:title>অর্থনীতির বিভিন্ন রং কি এবং তারা কি প্রতিনিধিত্ব করে?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-are-the-different-colours-of-the-economy-and-what-do-they-represe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:33:08.103Z</news:publication_date>
-      <news:title>What are the different colours of the economy, and what do they represent?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-price-of-gold-rose-again-today-to-a-maximum-of-tk-2-100</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:32:06.221Z</news:publication_date>
-      <news:title>সোনার দাম আজ আবার বাড়ল ভরিতে সর্বোচ্চ ২,১০০ টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-price-of-gold-rose-again-today-to-a-maximum-of-tk-2-100</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:32:06.221Z</news:publication_date>
-      <news:title>The price of gold rose again today to a maximum of Tk 2,100</news:title>
     </news:news>
   </url>
 </urlset>
