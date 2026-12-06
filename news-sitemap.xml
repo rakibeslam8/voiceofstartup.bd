@@ -8,7 +8,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-06T11:33:02.283Z</news:publication_date>
-      <news:title>Nearly 30% of rural farm households in Bangladesh have no savings, study finds</news:title>
+      <news:title>বাংলাদেশের প্রায় ৩০% গ্রামীণ খামার পরিবারের কোনো সঞ্চয় নেই, গবেষণায় দেখা গেছে</news:title>
     </news:news>
   </url>
   <url>
@@ -31,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-12-06T11:32:03.798Z</news:publication_date>
       <news:title>রাষ্ট্রমালিকানাধীন ছয় ব্যাংকের কার কত জমিজমা ও ভবন আছে, দাম কেমন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxbrhjxjuap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:32:03.798Z</news:publication_date>
+      <news:title>How much land and buildings do the six state-owned banks have, and what is the price?</news:title>
     </news:news>
   </url>
   <url>
