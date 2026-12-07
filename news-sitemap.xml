@@ -2332,48 +2332,4 @@
       <news:title>AI or tour operator, who will plan the trip</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/shopup-generated-4-6-million-in-export-earnings-from-bangladesh-in-10</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:03:02.951Z</news:publication_date>
-      <news:title>শপআপ ১০ মাসে বাংলাদেশ থেকে $৪.৬ মিলিয়ন রপ্তানি আয় করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/shopup-generated-4-6-million-in-export-earnings-from-bangladesh-in-10</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:03:02.951Z</news:publication_date>
-      <news:title>ShopUp generated $4.6 million in export earnings from Bangladesh in 10 months</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/stop-production-increase-in-wages-additional-pressure-of-6-5-thousand</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:02:11.725Z</news:publication_date>
-      <news:title>উৎপাদন বন্ধ, মজুরি বৃদ্ধি—পোশাকশিল্পে বাড়তি সাড়ে ৬ হাজার কোটি টাকার চাপ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/stop-production-increase-in-wages-additional-pressure-of-6-5-thousand</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:02:11.725Z</news:publication_date>
-      <news:title>Stop production, increase in wages - additional pressure of 6.5 thousand crore rupees in the garment industry</news:title>
-    </news:news>
-  </url>
 </urlset>
