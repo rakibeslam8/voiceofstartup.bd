@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:34:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:02:10 GMT</lastBuildDate>
+    <item>
+      <title>এমি: গন্তব্যে পৌঁছানোর আগেও একটা যাত্রা থাকে</title>
+      <link>https://www.voiceofstartup.bd/read/amy-there-is-a-journey-before-reaching-the-destination</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/amy-there-is-a-journey-before-reaching-the-destination</guid>
+      <pubDate>Mon, 07 Dec 2026 11:02:10 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অনলাইন ট্যুরিজম মেলা: ভ্রমণের অভিজ্ঞতা আসলে শুরু হয় প্রথম ক্লিকেই। এই প্রথম অধ্যায়কে নির্ভার করার কাজটি করে আসছে দেশীয় ট্রাভেল এজেন্সি এমি।</description>
+    </item>
     <item>
       <title>এআইয়ের দাপটে চাকরির বাজারে বড় ওলট–পালট, ১৩ কোটি চাকরি হারানোর শঙ্কা, সম্ভাবনা কোথায়</title>
       <link>https://www.voiceofstartup.bd/read/big-upheaval-in-job-market-due-to-ai-fear-of-13-crore-job-loss-where-a</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 18:08:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>শক্তি স্থানান্তরের পরবর্তী ধাপটি কেবল বিদ্যুৎ গ্রিডে আরও নবায়নযোগ্য শক্তি যোগ করার বিষয়ে হবে না। এটি গ্রিডকে আরও ভাল কাজ করার বিষয়ে হবে।</description>
-    </item>
-    <item>
-      <title>নিয়ন্ত্রক রাস্তার বাধা থেকে পুনর্বীমা মুক্ত করা</title>
-      <link>https://www.voiceofstartup.bd/read/freeing-reinsurance-from-regulatory-roadblocks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/freeing-reinsurance-from-regulatory-roadblocks</guid>
-      <pubDate>Sun, 06 Dec 2026 18:07:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশের বীমা শিল্প একটি সংকটময় পর্যায়ে পৌঁছেছে। ফেব্রুয়ারীতে স্বাক্ষরিত পারস্পরিক বাণিজ্য সম্পর্কিত ইউএস-বাংলাদেশ চুক্তি, বাংলাদেশকে বাধ্যতামূলক পুনর্বীমা বন্ধের প্রয়োজনীয়তাগুলি অপসারণ করতে প্রতিশ্রুতিবদ্ধ করে, যার মধ্যে পুনঃবীমাযোগ্য সাধারণ বীমার কমপক্ষে ৫০ শতাংশ স্থাপনের বাধ্যবাধকতা রয়েছে</description>
     </item>
   </channel>
 </rss>

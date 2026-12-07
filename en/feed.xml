@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:34:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:02:10 GMT</lastBuildDate>
+    <item>
+      <title>Amy: There is a journey before reaching the destination</title>
+      <link>https://www.voiceofstartup.bd/en/read/amy-there-is-a-journey-before-reaching-the-destination</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/amy-there-is-a-journey-before-reaching-the-destination</guid>
+      <pubDate>Mon, 07 Dec 2026 11:02:10 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Online Tourism Fair: The travel experience really starts with the first click. This first chapter is managed by domestic travel agency Amy.</description>
+    </item>
     <item>
       <title>Big upheaval in job market due to AI, fear of 13 crore job loss, where are the possibilities</title>
       <link>https://www.voiceofstartup.bd/en/read/big-upheaval-in-job-market-due-to-ai-fear-of-13-crore-job-loss-where-a</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 18:08:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The next phase of the energy transition won’t simply be about adding more renewable power to the electricity grid. It’ll be about making the grid itself work better.</description>
-    </item>
-    <item>
-      <title>Freeing reinsurance from regulatory roadblocks</title>
-      <link>https://www.voiceofstartup.bd/en/read/freeing-reinsurance-from-regulatory-roadblocks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/freeing-reinsurance-from-regulatory-roadblocks</guid>
-      <pubDate>Sun, 06 Dec 2026 18:07:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The insurance industry in Bangladesh has reached a critical point. The US-Bangladesh Agreement on Reciprocal Trade, signed in February, commits Bangladesh to removing mandatory reinsurance cession requirements, including the obligation to place at least 50 percent of re-insurable general insurance b</description>
     </item>
   </channel>
 </rss>

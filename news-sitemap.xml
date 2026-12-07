@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/amy-there-is-a-journey-before-reaching-the-destination</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T11:02:10.917Z</news:publication_date>
+      <news:title>এমি: গন্তব্যে পৌঁছানোর আগেও একটা যাত্রা থাকে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/amy-there-is-a-journey-before-reaching-the-destination</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T11:02:10.917Z</news:publication_date>
+      <news:title>Amy: There is a journey before reaching the destination</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/big-upheaval-in-job-market-due-to-ai-fear-of-13-crore-job-loss-where-a</loc>
     <news:news>
       <news:publication>
@@ -2154,28 +2176,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T11:32:05.848Z</news:publication_date>
       <news:title>Customs seize Tk 3 crore worth stocklot garments over alleged bond misuse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/vested-groups-at-home-abroad-conspiring-to-create-anarchy-pm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T11:02:06.296Z</news:publication_date>
-      <news:title>দেশে-বিদেশে স্বার্থান্বেষী মহল নৈরাজ্য সৃষ্টির ষড়যন্ত্র করছে: প্রধানমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/vested-groups-at-home-abroad-conspiring-to-create-anarchy-pm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T11:02:06.296Z</news:publication_date>
-      <news:title>Vested groups at home, abroad conspiring to create anarchy: PM</news:title>
     </news:news>
   </url>
 </urlset>
