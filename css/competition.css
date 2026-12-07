@@ -287,3 +287,60 @@ html[data-theme="dark"] .cp-paynum, html[data-theme="dark"] .cp-rb { background:
 }
 
 .cp-anchor { display: block; height: 0; scroll-margin-top: 84px; }
+
+/* ===== Design polish (7 Dec): stronger hero, clearer text, calmer inner pages. Light + dark safe. ===== */
+body[data-page="competition"] { --cp-soft: color-mix(in srgb, var(--text) 80%, var(--card)); }
+.cp-hero { padding: 54px 0 48px; }
+.cp-hero h1 { font-size: clamp(2.1rem, 4.8vw, 3.3rem); line-height: 1.16; letter-spacing: -.01em; max-width: 18ch; }
+.cp-hero .eyebrow { font-weight: 800; letter-spacing: .02em; }
+.cp-hero .cp-lead { color: var(--cp-soft); font-size: clamp(1.02rem, 1.5vw, 1.15rem); line-height: 1.65; }
+.cp-hero-cta { gap: 12px; margin-top: 22px; }
+.cp-hero-cta .btn { min-height: 48px; padding-inline: 22px; font-size: 1rem; }
+.cp-nat { padding: 26px; gap: 14px; }
+.cp-nat > p, .cp-why p, .cp-how p, .cp-perk p, .cp-round p, .cp-faq details p, .cp-dates, .cp-bsum, .cp-sub, .cp-fine, .cp-crit small, .cp-nat-facts small, .cp-nat-track small, .cp-steps small, .cp-rb small, .cp-rs h3 small { color: var(--cp-soft); }
+.cp-nat > p { font-size: 1rem; }
+.cp-nat-facts div { padding: 14px 8px; }
+.cp-nat-facts b { font-size: 1.6rem; } .cp-nat-facts small { font-size: .8rem; }
+.cp-nat-track li { font-size: .9rem; } .cp-nat-track small { font-size: .8rem; }
+.cp-why p, .cp-how p { font-size: .95rem; } .cp-perk p { font-size: .95rem; } .cp-why h3 { font-size: 1.08rem; }
+.cp-why > div, .cp-how li, .cp-round, .cp-batch, .cp-rs { box-shadow: 0 1px 0 rgba(0, 0, 0, .02), 0 8px 22px rgba(0, 0, 0, .05); }
+.cp-steps b { font-size: .92rem; } .cp-steps small { font-size: .8rem; }
+.cp-fine { font-size: .9rem; } .cp-facts li { font-size: .88rem; padding: 4px 12px; }
+.cp-h { margin-top: 46px; }
+.cp-batch h3 { font-size: 1.28rem; line-height: 1.3; }
+.cp-b-act .btn { min-height: 48px; }
+
+/* inner pages: a slim title strip instead of the big home hero */
+body.cp-inner .cp-hero { padding: 14px 0 12px; }
+body.cp-inner .cp-hero .eyebrow { display: none; }
+body.cp-inner .cp-hero-grid { gap: 8px; }
+body.cp-inner .cp-hero-main { display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap; }
+body.cp-inner .cp-hero h1 { font-size: clamp(1.05rem, 2vw, 1.3rem); max-width: none; margin: 0; letter-spacing: 0; }
+body.cp-inner .cp-hero-cta { margin: 0; gap: 8px; }
+body.cp-inner .cp-hero-cta .btn { min-height: 38px; padding: 6px 16px; font-size: .9rem; }
+
+/* batch page header */
+.cp-bhead { padding: 24px; }
+.cp-bhead h1 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); }
+.cp-tabs { box-shadow: 0 6px 18px rgba(0, 0, 0, .06); }
+.cp-tabs button { min-height: 46px; }
+
+/* startup cards: a little more air and a clearer vote row */
+.cp-sgrid, .cp-grid { gap: 18px; }
+
+@media (max-width: 999px) {
+  .cp-hero { padding: 40px 0 34px; }
+  .cp-hero h1 { max-width: 20ch; }
+}
+@media (max-width: 699px) {
+  .cp-hero { padding: 28px 0 24px; }
+  .cp-hero h1 { font-size: clamp(1.8rem, 8vw, 2.3rem); max-width: none; }
+  .cp-hero .cp-lead { font-size: 1rem; line-height: 1.6; }
+  .cp-nat { padding: 20px 16px; }
+  .cp-nat-facts b { font-size: 1.4rem; }
+  .cp-h { margin-top: 38px; }
+  .cp-bhead { padding: 18px 16px; }
+  body.cp-inner .cp-hero { padding: 10px 0 8px; }
+  body.cp-inner .cp-hero-cta { display: none; }
+}
+.cp-lb { list-style: none; margin: 0; padding: 0; }

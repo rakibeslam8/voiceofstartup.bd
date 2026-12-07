@@ -1268,3 +1268,31 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 
 .cm-trashed { opacity: .72; background: repeating-linear-gradient(135deg, transparent 0 10px, rgba(0,0,0,.025) 10px 20px); }
 .cm-yr small { font-size: .8rem; font-weight: 400; }
+
+/* ===== Competition admin polish (7 Dec) ===== */
+#view:has(.co-tabs) .card + .tiles, #view:has(.co-tabs) .tiles + .tiles, #view:has(.co-tabs) .tiles + .card, #view:has(.co-tabs) .msg + .card { margin-top: 16px; }
+#view:has(.co-tabs) .tile small { font-size: .84rem; }
+.cm-chips { flex-wrap: wrap; overflow: visible; padding-bottom: 0; }
+.cm-t th, .cm-t td { white-space: nowrap; }
+.cm-t td:nth-child(2) { white-space: normal; min-width: 150px; }
+.co-tabs a.on { box-shadow: 0 2px 8px rgba(0, 0, 0, .18); }
+.cm-trashed .acts .b-orange { box-shadow: none; }
+.fld > label + .inp, .fld > label + .txt, .fld > label + .sel { margin-top: 0; }
+#view:has(.co-tabs) .card > p.muted + .fld, #view:has(.co-tabs) .card > p + .fld { margin-top: 14px; }
+#view:has(.co-tabs) .card h2 { margin-bottom: 6px; }
+@media (max-width: 700px) {
+  #view:has(.co-tabs) .tiles { gap: 10px; }
+  #view:has(.co-tabs) .tile { padding: 10px 14px; }
+  #view:has(.co-tabs) .tile b { font-size: 1.45rem; line-height: 1.15; }
+  #view:has(.co-tabs) .tile small { font-size: .78rem; }
+  #view:has(.co-tabs) .msg { font-size: .88rem; padding: 9px 12px; }
+  #view:has(.co-tabs) .row.pr-row { grid-template-columns: 1fr; gap: 8px; }
+  #view:has(.co-tabs) .row.pr-row > .th { display: none; }
+  .cm-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+}
+
+/* Competition admin — touch targets & form spacing (7 Dec, pass 2) */
+.cm-f .acts button[aria-label^="Move"] { min-width: 44px; min-height: 40px; border: 1px solid var(--line); border-radius: 10px; font-size: .9rem; }
+.cm-f .acts button[aria-label^="Move"]:disabled { opacity: .35; }
+#view:has(.co-tabs) .card > p.muted + label, #view:has(.co-tabs) .card > p + label { margin-top: 14px; display: block; }
+.cm-t { width: 100%; }
