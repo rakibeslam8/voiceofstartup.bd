@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:32:07.928Z</news:publication_date>
+      <news:title>টানা তিন দিন কমল বিশ্ববাজারে তেলের দাম, আজ ব্যারেলপ্রতি ৯২ ডলার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:32:07.928Z</news:publication_date>
+      <news:title>The price of oil in the world market has fallen for three consecutive days, today it is 92 dollars per barrel</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/pan-pacific-sonargaon-launches-winter-barbecue-nights</loc>
     <news:news>
       <news:publication>
@@ -2110,50 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T08:02:05.813Z</news:publication_date>
       <news:title>Climate action must reflect grassroots realities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/digital-transformation-or-digital-arbitrage</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:33:06.692Z</news:publication_date>
-      <news:title>ডিজিটাল রূপান্তর নাকি ডিজিটাল সালিশ?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/digital-transformation-or-digital-arbitrage</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:33:06.692Z</news:publication_date>
-      <news:title>Digital transformation or digital arbitrage?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/72-year-old-roshan-ara-can-t-withdraw-six-savings-accounts-tamadi-orig</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:32:08.114Z</news:publication_date>
-      <news:title>ছয় সঞ্চয়পত্র তামাদি, আসল ও মুনাফা—কোনোটিই তুলতে পারছেন না ৭২ বছর বয়সী রওশন আরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/72-year-old-roshan-ara-can-t-withdraw-six-savings-accounts-tamadi-orig</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:32:08.114Z</news:publication_date>
-      <news:title>72-year-old Roshan Ara can&#39;t withdraw six savings accounts, tamadi, original and profit</news:title>
     </news:news>
   </url>
 </urlset>

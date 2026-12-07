@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:04:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:32:07 GMT</lastBuildDate>
+    <item>
+      <title>টানা তিন দিন কমল বিশ্ববাজারে তেলের দাম, আজ ব্যারেলপ্রতি ৯২ ডলার</title>
+      <link>https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</guid>
+      <pubDate>Mon, 07 Dec 2026 07:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>মধ্যপ্রাচ্যে সংঘাত অব্যাহত থাকলেও সরবরাহ পরিস্থিতির উন্নতি ও যুক্তরাষ্ট্রের অর্থনৈতিক প্রবৃদ্ধি নিয়ে উদ্বেগে কমছে জ্বালানি তেলের দাম।</description>
+    </item>
     <item>
       <title>প্যান প্যাসিফিক সোনারগাঁও শীতকালীন বারবিকিউ রাত চালু করেছে</title>
       <link>https://www.voiceofstartup.bd/read/pan-pacific-sonargaon-launches-winter-barbecue-nights</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 17:32:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বাংলাদেশ ব্যাংকের নির্দেশ</description>
-    </item>
-    <item>
-      <title>রপ্তানিতে চার প্রতিষ্ঠান পেল এইচএসবিসি সম্মাননা</title>
-      <link>https://www.voiceofstartup.bd/read/four-companies-received-hsbc-honors-in-exports</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/four-companies-received-hsbc-honors-in-exports</guid>
-      <pubDate>Sun, 06 Dec 2026 17:02:10 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>তৈরি পোশাক, পোশাক খাতের সংযোগ শিল্প, উদীয়মান ও অপ্রচলিত পণ্য উৎপাদন এবং সেবা খাতের চারটি শ্রেণিতে এই চার প্রতিষ্ঠানকে এক্সপোর্ট এক্সিলেন্স অ্যাওয়ার্ড সম্মাননা দেওয়া হয়।</description>
     </item>
   </channel>
 </rss>

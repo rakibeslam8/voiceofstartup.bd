@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:04:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:32:07 GMT</lastBuildDate>
+    <item>
+      <title>The price of oil in the world market has fallen for three consecutive days, today it is 92 dollars per barrel</title>
+      <link>https://www.voiceofstartup.bd/en/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</guid>
+      <pubDate>Mon, 07 Dec 2026 07:32:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Oil prices fell on concerns about improving supply conditions and US economic growth despite continued conflict in the Middle East.</description>
+    </item>
     <item>
       <title>Pan Pacific Sonargaon launches winter barbecue nights</title>
       <link>https://www.voiceofstartup.bd/en/read/pan-pacific-sonargaon-launches-winter-barbecue-nights</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 17:32:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Instruction of Bangladesh Bank</description>
-    </item>
-    <item>
-      <title>Four companies received HSBC honors in exports</title>
-      <link>https://www.voiceofstartup.bd/en/read/four-companies-received-hsbc-honors-in-exports</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/four-companies-received-hsbc-honors-in-exports</guid>
-      <pubDate>Sun, 06 Dec 2026 17:02:10 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The four companies were honored with the Export Excellence Award in four categories of ready-made garments, apparel sector connected industries, emerging and non-traditional product manufacturing and services sector.</description>
     </item>
   </channel>
 </rss>
