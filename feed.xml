@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:03:06 GMT</lastBuildDate>
+    <item>
+      <title>সিডি প্রজেক্ট রেড ডেভেলপমেন্ট টিম ২০% এর বেশি বৃদ্ধি পাবে</title>
+      <link>https://www.voiceofstartup.bd/read/cd-projekt-red-to-grow-development-team-by-over-20</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cd-projekt-red-to-grow-development-team-by-over-20</guid>
+      <pubDate>Mon, 07 Dec 2026 09:03:06 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>সিডি প্রজেক্ট রেড, দ্য উইচার সিরিজ এবং সাইবারপাঙ্ক ২০৭৭-এর পিছনে পোল্যান্ড-ভিত্তিক গেম ডেভেলপার, ২০২৭ সালের শেষ নাগাদ তার উন্নয়ন কর্মীর সংখ্যা ২০%-এরও বেশি বৃদ্ধি করার পরিকল্পনা করেছে, প্রধান আর্থিক কর্মকর্তা পিওত্র নিলুবুভিজ রয়টার্সকে জানিয়েছেন।</description>
+    </item>
+    <item>
+      <title>নৃতাত্ত্বিক এবং ওপেনএআই এআই দ্বারা পাওয়া ক্রিপ্টোগ্রাফি ত্রুটিগুলি প্রকাশ করে</title>
+      <link>https://www.voiceofstartup.bd/read/anthropic-and-openai-reveal-cryptography-flaws-found-by-ai</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/anthropic-and-openai-reveal-cryptography-flaws-found-by-ai</guid>
+      <pubDate>Mon, 07 Dec 2026 09:02:05 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>নৃতাত্ত্বিক এবং ওপেনএআই বলেছে যে তাদের গবেষকরা অপ্রকাশিত এআই মডেলগুলি পরীক্ষা করার সময় কিছু ইন্টারনেট ক্রিপ্টোগ্রাফিতে আলাদাভাবে দুর্বলতা খুঁজে পেয়েছেন।</description>
+    </item>
     <item>
       <title>টানা তিন দিন কমল বিশ্ববাজারে তেলের দাম, আজ ব্যারেলপ্রতি ৯২ ডলার</title>
       <link>https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 17:34:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আজ অনলাইন আবেদন পোর্টাল চালু করেছে ইনভেস্ট বাংলাদেশ।</description>
-    </item>
-    <item>
-      <title>পরিচালনা পর্ষদের নির্বাচনের জন্য বোর্ড গঠন করল এফবিসিসিআই</title>
-      <link>https://www.voiceofstartup.bd/read/fbcci-formed-the-board-for-the-election-of-the-board-of-directors</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/fbcci-formed-the-board-for-the-election-of-the-board-of-directors</guid>
-      <pubDate>Sun, 06 Dec 2026 17:33:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আগামী মার্চের শেষ দিকে বাংলাদেশ শিল্প ও বণিক সমিতি ফেডারেশনের (এফবিসিসিআই) পরিচালনা পর্ষদের ভোট হওয়ার কথা রয়েছে।</description>
-    </item>
-    <item>
-      <title>আমদানির জন্য ডলার চাইলে কোনো গ্রাহককে ফেরানো যাবে না</title>
-      <link>https://www.voiceofstartup.bd/read/no-refunds-will-be-issued-to-any-customer-requesting-dollars-for-impor</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/no-refunds-will-be-issued-to-any-customer-requesting-dollars-for-impor</guid>
-      <pubDate>Sun, 06 Dec 2026 17:32:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ ব্যাংকের নির্দেশ</description>
     </item>
   </channel>
 </rss>

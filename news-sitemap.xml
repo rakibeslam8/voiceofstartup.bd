@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cd-projekt-red-to-grow-development-team-by-over-20</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:03:06.924Z</news:publication_date>
+      <news:title>সিডি প্রজেক্ট রেড ডেভেলপমেন্ট টিম ২০% এর বেশি বৃদ্ধি পাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cd-projekt-red-to-grow-development-team-by-over-20</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:03:06.924Z</news:publication_date>
+      <news:title>CD Projekt RED to grow development team by over 20%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/anthropic-and-openai-reveal-cryptography-flaws-found-by-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:02:05.893Z</news:publication_date>
+      <news:title>নৃতাত্ত্বিক এবং ওপেনএআই এআই দ্বারা পাওয়া ক্রিপ্টোগ্রাফি ত্রুটিগুলি প্রকাশ করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/anthropic-and-openai-reveal-cryptography-flaws-found-by-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:02:05.893Z</news:publication_date>
+      <news:title>Anthropic and OpenAI reveal cryptography flaws found by AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</loc>
     <news:news>
       <news:publication>
@@ -2066,28 +2110,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T10:02:07.193Z</news:publication_date>
       <news:title>There will be no disruption in the supply of clothes, the commerce minister assured the buyers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T09:02:04.879Z</news:publication_date>
-      <news:title>অর্থনীতির অনুমতি পেলে জ্বালানি, বিদ্যুতের দাম কমানোর প্রতিশ্রুতি দেন প্রধানমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T09:02:04.879Z</news:publication_date>
-      <news:title>PM promises to cut fuel, electricity prices when economy permits</news:title>
     </news:news>
   </url>
 </urlset>
