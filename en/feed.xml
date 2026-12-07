@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:36:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:02:00 GMT</lastBuildDate>
+    <item>
+      <title>Bangladesh Bank is giving collateral-free loans to 640 young entrepreneurs of 64 upazilas</title>
+      <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-is-giving-collateral-free-loans-to-640-young-entrepren</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-bank-is-giving-collateral-free-loans-to-640-young-entrepren</guid>
+      <pubDate>Mon, 07 Dec 2026 14:02:00 GMT</pubDate>
+      <category>Founder Stories</category>
+      <description>Every entrepreneur selected under the &#39;Udyog&#39; program will get a conditionally unsecured loan of up to Tk 10 lakh as well as a CSR grant or incentive up to Tk 10 lakh.</description>
+    </item>
     <item>
       <title>Trade deficit widens 36% as imports outpace exports</title>
       <link>https://www.voiceofstartup.bd/en/read/trade-deficit-widens-36-as-imports-outpace-exports</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 04:33:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The move is meant to help investors react more quickly to news that breaks outside US market hours, though many on Wall Street remain sceptical it will gain traction.</description>
-    </item>
-    <item>
-      <title>Cyberattacks hamper Asia Inc, from factory floors to IPO plans</title>
-      <link>https://www.voiceofstartup.bd/en/read/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans</guid>
-      <pubDate>Mon, 07 Dec 2026 04:32:06 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>In South Korea, LG Energy Solution 373220.KSsaid on Monday it has shut down battery production at home and abroad following a cyberattack a day earlier, sending its shares down 3%.</description>
     </item>
   </channel>
 </rss>
