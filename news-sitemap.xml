@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-upgrades-digital-banking-app-with-personalised-features</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:02:13.608Z</news:publication_date>
+      <news:title>প্রাইম ব্যাংক ব্যক্তিগতকৃত বৈশিষ্ট্য সহ ডিজিটাল ব্যাংকিং অ্যাপকে আপগ্রেড করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-upgrades-digital-banking-app-with-personalised-features</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:02:13.608Z</news:publication_date>
+      <news:title>Prime Bank upgrades digital banking app with personalised features</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/satya-nadella-capability-alone-won-t-win-the-ai-race</loc>
     <news:news>
       <news:publication>

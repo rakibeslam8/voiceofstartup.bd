@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:36:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:02:13 GMT</lastBuildDate>
+    <item>
+      <title>Prime Bank upgrades digital banking app with personalised features</title>
+      <link>https://www.voiceofstartup.bd/en/read/prime-bank-upgrades-digital-banking-app-with-personalised-features</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/prime-bank-upgrades-digital-banking-app-with-personalised-features</guid>
+      <pubDate>Mon, 07 Dec 2026 13:02:13 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Prime Bank PLC has upgraded its digital banking platform, Prime NOW, introducing a redesigned interface, personalised features and tools to simplify everyday banking.</description>
+    </item>
     <item>
       <title>Satya Nadella: capability alone won&#39;t win the AI race</title>
       <link>https://www.voiceofstartup.bd/en/read/satya-nadella-capability-alone-won-t-win-the-ai-race</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 18:36:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bangladesh Bank (BB) has directed banks to arrange foreign currency themselves for import payments and other permitted overseas transactions, banning them from asking customers to get dollars directly from other banks under “corporate deals.”</description>
-    </item>
-    <item>
-      <title>Domestic weaknesses slow recovery despite external gains: experts</title>
-      <link>https://www.voiceofstartup.bd/en/read/domestic-weaknesses-slow-recovery-despite-external-gains-experts</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/domestic-weaknesses-slow-recovery-despite-external-gains-experts</guid>
-      <pubDate>Sun, 06 Dec 2026 18:35:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh’s external position has improved, but weak private investment and industrial activity, banking sector distress and poor project implementation are holding back recovery, economists and policymakers said at the Annual BIDS Development Conference 2026 yesterday.</description>
     </item>
   </channel>
 </rss>
