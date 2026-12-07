@@ -32,7 +32,7 @@ vm.runInNewContext(fs.readFileSync(path.join(ROOT, "js/legal.js"), "utf8"), sbl)
 const LEG = sbl.window.VOSB_LEGAL;
 
 const NAV = [
-  ["/", "হোম", "Home"], ["/news", "সংবাদ", "News"],
+  ["/", "হোম", "Home"], ["/news", "সংবাদ", "News"], ["/founder-stories", "ফাউন্ডার স্টোরি", "Founder Stories"],
   ["/competition", "প্রতিযোগিতা", "Competition"], ["/companies", "কোম্পানি", "Companies"],
   ["/contact", "যোগাযোগ", "Contact"],
 ];
