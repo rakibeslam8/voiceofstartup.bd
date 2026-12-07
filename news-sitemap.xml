@@ -2596,48 +2596,4 @@
       <news:title>InterContinental owner extends no-dividend run to 11 years</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/apparel-buyers-want-wages-to-rise-annually-with-inflation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T19:04:06.456Z</news:publication_date>
-      <news:title>পোশাক ক্রেতারা মূল্যস্ফীতির সঙ্গে প্রতি বছর মজুরি বাড়াতে চান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/apparel-buyers-want-wages-to-rise-annually-with-inflation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T19:04:06.456Z</news:publication_date>
-      <news:title>Apparel buyers want wages to rise annually with inflation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/workers-barely-afford-three-meals-a-day-for-families</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T19:03:06.019Z</news:publication_date>
-      <news:title>শ্রমিকেরা পরিবারের জন্য দিনে তিন বেলা খাবার জোগায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/workers-barely-afford-three-meals-a-day-for-families</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T19:03:06.019Z</news:publication_date>
-      <news:title>Workers barely afford three meals a day for families</news:title>
-    </news:news>
-  </url>
 </urlset>
