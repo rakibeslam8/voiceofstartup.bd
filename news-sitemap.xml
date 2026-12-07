@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/trade-deficit-widens-36-as-imports-outpace-exports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:36:06.845Z</news:publication_date>
+      <news:title>বাণিজ্য ঘাটতি ৩৬% বৃদ্ধি পেয়েছে কারণ আমদানি রপ্তানিকে ছাড়িয়ে গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/trade-deficit-widens-36-as-imports-outpace-exports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:36:06.845Z</news:publication_date>
+      <news:title>Trade deficit widens 36% as imports outpace exports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/cenbank-waives-300-card-payment-cap-for-admission-fees-hotel-bookings</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:35:06.636Z</news:publication_date>
+      <news:title>Cenbank ভর্তি ফি, হোটেল বুকিং এর জন্য $৩০০ কার্ড পেমেন্ট ক্যাপ মওকুফ করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cenbank-waives-300-card-payment-cap-for-admission-fees-hotel-bookings</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:35:06.636Z</news:publication_date>
+      <news:title>Cenbank waives $300 card payment cap for admission fees, hotel bookings</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-must-set-up-dedicated-hotlines-for-remittance-complaints</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:34:07.358Z</news:publication_date>
+      <news:title>রেমিট্যান্সের অভিযোগের জন্য ব্যাঙ্কগুলিকে অবশ্যই ডেডিকেটেড হটলাইন সেট আপ করতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-must-set-up-dedicated-hotlines-for-remittance-complaints</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:34:07.358Z</news:publication_date>
+      <news:title>Banks must set up dedicated hotlines for remittance complaints</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/travel-with-technology-and-confidence</loc>
     <news:news>
       <news:publication>
