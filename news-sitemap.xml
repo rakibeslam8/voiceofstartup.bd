@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/satya-nadella-capability-alone-won-t-win-the-ai-race</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:36:05.556Z</news:publication_date>
+      <news:title>সত্য নাদেলা: একা সক্ষমতা AI রেসে জিতবে না</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/satya-nadella-capability-alone-won-t-win-the-ai-race</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:36:05.556Z</news:publication_date>
+      <news:title>Satya Nadella: capability alone won&#39;t win the AI race</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/pran-rfl-to-invest-tk-500-crore-to-revive-magura-textile-mills</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:35:08.200Z</news:publication_date>
+      <news:title>মাগুরা টেক্সটাইল মিলকে পুনরুজ্জীবিত করতে প্রাণ-আরএফএল ৫০০ কোটি টাকা বিনিয়োগ করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pran-rfl-to-invest-tk-500-crore-to-revive-magura-textile-mills</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:35:08.200Z</news:publication_date>
+      <news:title>PRAN-RFL to invest Tk 500 crore to revive Magura Textile Mills</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/15-years-of-confidence-growth-holiday-commitments-and-future-dreams</loc>
     <news:news>
       <news:publication>
