@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/mobile-financial-services-can-boost-rural-income-by-tk1-33-lakh-a-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:02:05.271Z</news:publication_date>
+      <news:title>মোবাইল ফিনান্সিয়াল সার্ভিস গ্রামীণ আয় বছরে ১.৩৩ লাখ টাকা বাড়িয়ে দিতে পারে: বিআইডিএস সমীক্ষা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/mobile-financial-services-can-boost-rural-income-by-tk1-33-lakh-a-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:02:05.271Z</news:publication_date>
+      <news:title>Mobile financial services can boost rural income by Tk1.33 lakh a year: BIDS study</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</loc>
     <news:news>
       <news:publication>
