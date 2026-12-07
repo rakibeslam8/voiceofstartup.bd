@@ -597,7 +597,7 @@
       case "submit": saveForm(true); break;
     }
   });
-  root.addEventListener("submit", (e) => { if (e.target.id === "cp-vf") { e.preventDefault(); const v = $("#cp-vin").value.trim(); if (v) { st.verify.res = null; history.replaceState(null, "", "#/verify/" + encodeURIComponent(v.toUpperCase())); st.verify.auto = v.toUpperCase(); doVerify(v); } } else if (e.target.id === "cp-form") e.preventDefault(); });
+  root.addEventListener("submit", (e) => { if (e.target.id === "cp-vf") { e.preventDefault(); const v = $("#cp-vin").value.trim(); if (!v) { toast(T("সনদ নম্বর লিখুন, যেমন VOSB-…", "Type the certificate number first."), "err"); $("#cp-vin").focus(); } else { st.verify.res = null; history.replaceState(null, "", "#/verify/" + encodeURIComponent(v.toUpperCase())); st.verify.auto = v.toUpperCase(); doVerify(v); } } else if (e.target.id === "cp-form") e.preventDefault(); });
   let qT;
   root.addEventListener("input", (e) => {
     const t = e.target;
@@ -628,6 +628,11 @@
     st.scrolling = Date.now();
     el.scrollIntoView({ behavior: reduce || instant ? "auto" : "smooth", block: "start" });
   }
+  /* a link to the page you are already on (e.g. "My competition" while on it) would do nothing: bring the content into view instead */
+  document.addEventListener("click", (e) => {
+    const l = e.target.closest && e.target.closest("a[href^='#/']"); if (!l || l.hasAttribute("data-go") || e.defaultPrevented) return;
+    if (l.getAttribute("href") === location.hash) { e.preventDefault(); const h = $(".cp-hero") || root; h.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  });
   document.addEventListener("click", (e) => {
     const a = e.target.closest && e.target.closest("[data-go='batches']"); if (!a) return;
     e.preventDefault();
