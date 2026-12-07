@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/travel-with-technology-and-confidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:33:05.596Z</news:publication_date>
+      <news:title>ভ্রমণে প্রযুক্তি ও আস্থায় গোযায়ান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/travel-with-technology-and-confidence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:33:05.596Z</news:publication_date>
+      <news:title>Travel with technology and confidence</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/there-is-no-limit-of-300-dollars-in-foreign-transactions-in-various-se</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:32:09.773Z</news:publication_date>
+      <news:title>চিকিৎসা, ভ্রমণ, হোটেল বুকিং, শিক্ষাসহ নানা খাতে বিদেশে লেনদেনে ৩০০ ডলারের সীমা থাকছে না</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/there-is-no-limit-of-300-dollars-in-foreign-transactions-in-various-se</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:32:09.773Z</news:publication_date>
+      <news:title>There is no limit of 300 dollars in foreign transactions in various sectors including medical, travel, hotel booking, education</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/prime-bank-upgrades-digital-banking-app-with-personalised-features</loc>
     <news:news>
       <news:publication>
@@ -2264,28 +2308,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T14:02:11.725Z</news:publication_date>
       <news:title>Stop production, increase in wages - additional pressure of 6.5 thousand crore rupees in the garment industry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/you-are-not-harming-the-nature-in-the-joy-of-travel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T13:31:07.350Z</news:publication_date>
-      <news:title>ভ্রমণের আনন্দে প্রকৃতির ক্ষতি করছেন না তো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/you-are-not-harming-the-nature-in-the-joy-of-travel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T13:31:07.350Z</news:publication_date>
-      <news:title>You are not harming the nature in the joy of travel</news:title>
     </news:news>
   </url>
 </urlset>
