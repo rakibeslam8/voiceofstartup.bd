@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/how-the-global-financial-system-will-change-in-china-s-embridge-altern</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:32:15.699Z</news:publication_date>
+      <news:title>ডলারের বিকল্প চীনের এমব্রিজে বিশ্ব আর্থিক ব্যবস্থা কতটা বদলাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-the-global-financial-system-will-change-in-china-s-embridge-altern</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:32:15.699Z</news:publication_date>
+      <news:title>How the global financial system will change in China&#39;s embridge alternative to the dollar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-to-use-reward-points-for-spending-on-credit-card</loc>
     <news:news>
       <news:publication>
