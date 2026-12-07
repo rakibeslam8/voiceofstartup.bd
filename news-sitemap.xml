@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/falling-inflation-rate-fails-to-ease-consumers-cost-of-living-burden-r</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:33:05.847Z</news:publication_date>
+      <news:title>মূল্যস্ফীতির পতনের হার ভোক্তাদের জীবনযাত্রার খরচ কমাতে ব্যর্থ: রেহমান সোবহান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/falling-inflation-rate-fails-to-ease-consumers-cost-of-living-burden-r</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:33:05.847Z</news:publication_date>
+      <news:title>Falling inflation rate fails to ease consumers&#39; cost-of-living burden: Rehman Sobhan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-to-use-three-year-ldc-graduation-extension-for-preparations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:32:06.661Z</news:publication_date>
+      <news:title>বাংলাদেশ প্রস্তুতির জন্য তিন বছরের এলডিসি গ্র্যাজুয়েশন এক্সটেনশন ব্যবহার করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-to-use-three-year-ldc-graduation-extension-for-preparations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:32:06.661Z</news:publication_date>
+      <news:title>Bangladesh to use three-year LDC graduation extension for preparations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/budgetary-expenditure-jumps-30-in-q1</loc>
     <news:news>
       <news:publication>
