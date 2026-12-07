@@ -154,14 +154,15 @@ window.VOSB_ADMIN_CO = function (X) {
     const tile = (cls, label, val, href, sub) => { const inner = `<small>${label}</small><b>${val}</b>${sub ? `<em class="t-sub">${sub}</em>` : ""}`; return href ? `<a class="tile ${cls}" href="${href}" style="text-decoration:none;color:inherit">${inner}</a>` : `<div class="tile ${cls}">${inner}</div>`; };
     // revenue: the total counts every source; each source (company listing fees, PR & ads, …) has its own tile with its own count
     const sec = (k) => (Array.isArray(r.sections) ? r.sections : []).find((x) => x.key === k) || {};
-    const lst = sec("listing"), prs = sec("pr"), paid = (n) => `${fmtN(n || 0)} paid`;
+    const lst = sec("listing"), prs = sec("pr"), cmp = sec("competition"), paid = (n) => `${fmtN(n || 0)} paid`;
     return [
       tile("g", "Total users", fmtN(u.total), "#/users"),
       tile("k", ro.other ? "Investors · Founders · Readers · Other" : "Investors · Founders · Readers", `${fmtN(ro.investor || 0)} · ${fmtN(ro.founder || 0)} · ${fmtN(ro.reader || 0)}${ro.other ? " · " + fmtN(ro.other) : ""}`, "#/users"),
-      tile("g", "Total revenue · all sources", esc(bdt(r.total_verified != null ? r.total_verified : r.listing_verified)), "", "listing fees + PR &amp; ads"),
+      tile("g", "Total revenue · all sources", esc(bdt(r.total_verified != null ? r.total_verified : r.listing_verified)), "", "listing fees + PR &amp; ads + competition fees"),
       tile("", "Revenue · last 30 days", esc(bdt(r.total_30d != null ? r.total_30d : r.listing_30d)), "", "all sources"),
       tile("", "Company listing fees", esc(bdt(lst.amount != null ? lst.amount : r.listing_verified)), "#/payments", paid(lst.n != null ? lst.n : r.listing_verified_n)),
       tile("", "PR &amp; ads services", esc(bdt(prs.amount != null ? prs.amount : r.pr_verified)), "#/pr/revenue", paid(prs.n != null ? prs.n : r.pr_verified_n)),
+      tile("", "Competition entry fees", esc(bdt(cmp.amount || 0)), "#/comp", paid(cmp.n)),
       tile("", "Waiting for verification", esc(bdt(r.total_pending || 0)), "#/payments", "not counted yet"),
       tile("g", "Listed companies", fmtN(c.published), "#/companies/all"),
     ].join("");

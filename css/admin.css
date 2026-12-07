@@ -1296,3 +1296,9 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 .cm-f .acts button[aria-label^="Move"]:disabled { opacity: .35; }
 #view:has(.co-tabs) .card > p.muted + label, #view:has(.co-tabs) .card > p + label { margin-top: 14px; display: block; }
 .cm-t { width: 100%; }
+
+/* ===== Competition Updates center (8 Dec) ===== */
+#view .card code { background: rgba(127, 127, 127, .14); padding: 1px 6px; border-radius: 6px; font-size: .86em; overflow-wrap: anywhere; }
+#view .card p { overflow-wrap: anywhere; }
+#view .card h2 small { display: block; font-weight: 400; margin-top: 2px; }
+@media (min-width: 700px) { #view .card h2 small { display: inline; margin-left: 6px; } }

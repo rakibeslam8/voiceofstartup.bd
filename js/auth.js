@@ -43,7 +43,7 @@
   const CTXK = "vosb-ctx";
   let ctx = (() => { try { const j = JSON.parse(localStorage.getItem(CTXK) || "null"); return j && user && j.id === user.id ? j : null; } catch (e) { return null; } })();
   function setCtx(d) {
-    ctx = d && user ? { id: user.id, type: d.user_type || "", co: +d.companies > 0, inv: +d.investing > 0, pr: +d.pr_orders > 0 } : null;
+    ctx = d && user ? { id: user.id, type: d.user_type || "", co: +d.companies > 0, inv: +d.investing > 0, pr: +d.pr_orders > 0, cmp: +d.comp_apps > 0 } : null;
     try { if (ctx) localStorage.setItem(CTXK, JSON.stringify(ctx)); else localStorage.removeItem(CTXK); } catch (e) {}
     paint();
   }

@@ -140,6 +140,13 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       ["Company delete requests", t.delete_requests, "#/companies", "Approve or reject."],
       ["New investor interest", t.investor_new, "#/interests", "Investors who wrote to a company."],
       ["Investment deals to verify", t.deals, "#/deals", "Proposed or confirmed, not verified yet."],
+      ["Competition applications to review", t.comp_review, "#/comp", "Startups waiting for your decision."],
+      ["Competition entry fees to check", t.comp_payments, "#/comp", "Match the TrxID in bKash/Nagad, then press Payment received."],
+      ["Competition: founders fixed their application", t.comp_changes, "#/comp", "They sent changes back — look again and approve."],
+      ["Competition: preliminary decisions to decide", t.comp_undecided, "#/comp", "Approved startups with no preliminary choice yet."],
+      ["Competition: decisions saved but not published", t.comp_held, "#/comp", "Open the batch → Updates and press Publish preliminary results."],
+      ["Competition e-mails that failed", t.comp_mail_failed, "#/comp", "Open a batch → Updates → Try the failed ones again."],
+      ["Competition e-mails waiting to go out", t.comp_mail_queued, "#/comp", "If this stays high, e-mail may not be set up (Updates → E-mail copies)."],
       ["News stories to review", inboxNew, "#/inbox", "New stories collected from your chosen sections — pick the ones to write about."]];
     const hot = cards.filter((c) => Number(c[1]) > 0), calm = cards.filter((c) => !(Number(c[1]) > 0));
     const card = (c) => `<a class="td-card${Number(c[1]) > 0 ? " hot" : ""}" href="${c[2]}"${c[4] ? ` data-open="${c[4]}"` : ""}><b>${fmtN(c[1] || 0)}</b><span>${esc(c[0])}</span>${c[3] && Number(c[1]) > 0 ? `<small>${esc(c[3])}</small>` : ""}</a>`;
@@ -597,6 +604,6 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     if (h === "backup") return viewBackup(view);
     if (h === "inbox") return viewInbox(view);
   }
-  async function todayCount() { try { const t = must(await sb.rpc("admin_today")) || {}; return ["pr_payments", "listing_payments", "quotes", "new_orders", "applications", "valuations", "delete_requests", "investor_new", "deals", "followups_due"].reduce((n, k) => n + Number(t[k] || 0), 0); } catch (e) { return 0; } }
+  async function todayCount() { try { const t = must(await sb.rpc("admin_today")) || {}; return ["pr_payments", "listing_payments", "quotes", "new_orders", "applications", "valuations", "delete_requests", "investor_new", "deals", "followups_due", "comp_review", "comp_payments", "comp_changes", "comp_held", "comp_mail_failed"].reduce((n, k) => n + Number(t[k] || 0), 0); } catch (e) { return 0; } }
   return { handles, render, crmLoad, crmPanel: panel, crmBadge: badge, bindCrm, todayCount, inboxCount };
 };

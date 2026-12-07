@@ -23,9 +23,9 @@ function page(d: Record<string, number>) {
   <h3 style="margin:16px 0 4px;font-size:15px">Audience</h3><table style="width:100%;border-collapse:collapse">
   ${row("Page views", num(d.page_views))}${row("Visitors", num(d.visitors))}${row("New members", num(d.new_members))}${row("New subscribers", num(d.new_subscribers))}${row("Articles published", num(d.articles_published))}</table>
   <h3 style="margin:16px 0 4px;font-size:15px">Business</h3><table style="width:100%;border-collapse:collapse">
-  ${row("PR revenue (verified)", bdt(d.pr_revenue))}${row("Company listing revenue (verified)", bdt(d.listing_revenue))}${row("New PR orders", num(d.pr_orders))}${row("Company applications", num(d.company_applications))}${row("Investor interests", num(d.investor_interests))}</table>
+  ${row("PR revenue (verified)", bdt(d.pr_revenue))}${row("Company listing revenue (verified)", bdt(d.listing_revenue))}${row("Competition entry fees (verified)", bdt(d.comp_revenue))}${row("Competition applications", num(d.comp_applications))}${row("New PR orders", num(d.pr_orders))}${row("Company applications", num(d.company_applications))}${row("Investor interests", num(d.investor_interests))}</table>
   <h3 style="margin:16px 0 4px;font-size:15px">Waiting for you${todo ? "" : " — nothing 🎉"}</h3><table style="width:100%;border-collapse:collapse">
-  ${row("Payments to verify", num(d.waiting_payments), Number(d.waiting_payments) > 0)}${row("Unpaid orders", bdt(d.unpaid_amount), Number(d.unpaid_amount) > 0)}${row("Unsubmitted order forms", num(d.drafts), Number(d.drafts) > 0)}${row("Follow-ups due", num(d.followups_due), Number(d.followups_due) > 0)}</table>
+  ${row("Payments to verify", num(d.waiting_payments), Number(d.waiting_payments) > 0)}${row("Competition applications to review", num(d.comp_waiting), Number(d.comp_waiting) > 0)}${row("Unpaid orders", bdt(d.unpaid_amount), Number(d.unpaid_amount) > 0)}${row("Unsubmitted order forms", num(d.drafts), Number(d.drafts) > 0)}${row("Follow-ups due", num(d.followups_due), Number(d.followups_due) > 0)}</table>
   <p style="margin:20px 0 0"><a href="${ORIGIN}/admin#/today" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700">Open Admin → Today</a></p></div>`;
 }
 
@@ -49,7 +49,7 @@ Deno.serve(async (req) => {
 
   const { data: d, error } = await db.rpc("_digest_data", { p_days: 7 });
   if (error || !d) return json({ ok: false, error: "Could not read the numbers: " + (error?.message || "empty") }, 500);
-  const subject = `Weekly summary — ${num(d.page_views)} views, ${bdt(Number(d.pr_revenue) + Number(d.listing_revenue))} revenue`;
+  const subject = `Weekly summary — ${num(d.page_views)} views, ${bdt(Number(d.pr_revenue) + Number(d.listing_revenue) + Number(d.comp_revenue || 0))} revenue`;
   const html = page(d);
   let r: Response;
   if (provider === "resend") {

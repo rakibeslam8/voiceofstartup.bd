@@ -129,8 +129,8 @@
   function accountPage() {
     const root = $("#app");
     if (!root) return;
-    const st = { tab: "profile", prof: null, profErr: false, cos: null, cosErr: "", ints: {}, ov: {}, val: {}, inv: null, invErr: "", rendered: "", prs: null, prsErr: "" };
-    const TABS = [["profile", "👤", "প্রোফাইল", "Profile"], ["companies", "🏢", "আমার কোম্পানি", "My companies"], ["invest", "💼", "আমার বিনিয়োগ", "My investments"], ["prorders", "📣", "আমার PR অর্ডার", "My PR orders"], ["security", "🔒", "নিরাপত্তা", "Security"]];
+    const st = { tab: "profile", prof: null, profErr: false, cos: null, cosErr: "", ints: {}, ov: {}, val: {}, inv: null, invErr: "", rendered: "", prs: null, prsErr: "", cmp: null, cmpErr: "" };
+    const TABS = [["profile", "👤", "প্রোফাইল", "Profile"], ["companies", "🏢", "আমার কোম্পানি", "My companies"], ["invest", "💼", "আমার বিনিয়োগ", "My investments"], ["prorders", "📣", "আমার PR অর্ডার", "My PR orders"], ["competition", "🏆", "আমার প্রতিযোগিতা", "My competition"], ["security", "🔒", "নিরাপত্তা", "Security"]];
     /* each person sees the tabs they need: founders → companies, investors → investments, readers → neither (unless they already have some) */
     const tabsFor = () => {
       const c = (A().ctx && A().ctx()) || null, type = (st.prof && st.prof.user_type) || (c && c.type) || "";
@@ -138,7 +138,8 @@
       const founder = !known || type === "founder" || (c && c.co) || (st.cos && st.cos.length > 0);
       const investor = !known || type === "investor" || (c && c.inv) || !!(st.inv && ((st.inv.interests || []).length || (st.inv.investments || []).length));
       const hasPr = !!(c && c.pr) || !!(st.prs && st.prs.length);   // only people who already have a PR order see this tab
-      return TABS.filter((t) => (t[0] === "companies" ? founder : t[0] === "invest" ? investor : t[0] === "prorders" ? hasPr : true));
+      const hasCmp = !!(c && c.cmp) || !!(st.cmp && st.cmp.length);   // only people who joined the competition see this tab
+      return TABS.filter((t) => (t[0] === "companies" ? founder : t[0] === "invest" ? investor : t[0] === "prorders" ? hasPr : t[0] === "competition" ? hasCmp : true));
     };
     const tabsHtml = () => tabsFor().map((t) => `<button type="button" role="tab" data-tab="${t[0]}" aria-selected="${st.tab === t[0]}"><span aria-hidden="true">${t[1]}</span> ${T(t[2], t[3])}</button>`).join("");
     const refreshTabs = () => { const n = $(".ac-tabs", root); if (n) n.innerHTML = tabsHtml(); };
@@ -171,6 +172,7 @@
       else if (st.tab === "companies") companiesView(el);
       else if (st.tab === "invest") investView(el);
       else if (st.tab === "prorders") prView(el);
+      else if (st.tab === "competition") cmpView(el);
       else securityView(el);
     }
 
@@ -280,6 +282,25 @@
         ${st.prs.length ? `<div class="ac-cos">${st.prs.map((o) => { const amt = o.kind === "quote" && o.amount == null ? T("কোটেশন অপেক্ষমাণ", "Quote pending") : o.kind === "free" || !(o.amount > 0) ? T("বিনামূল্যে", "Free") : money(o.amount);
           return `<a class="ac-card ac-co" href="/pr#orders" style="display:block;text-decoration:none;color:inherit"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start"><div><b>${esc(o.order_no)}</b><h4 style="margin:2px 0">${esc(T(o.service_name_bn, o.service_name_en))}${o.qty > 1 ? " × " + U().bnDigits(o.qty) : ""}</h4><p class="muted" style="margin:0">${esc(U().formatDate(o.created_at))} · ${amt}</p></div><div class="ac-pills">${pill(PR_ST[o.status] || PR_ST.new)}${o.amount > 0 ? pill(PR_PAY[o.pay_status] || PR_PAY.none) : ""}</div></div></a>`; }).join("")}</div>`
         : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">📣</div><h3>${T("এখনো কোনো অর্ডার নেই", "No orders yet")}</h3><p><a class="btn btn-orange" href="/pr">${T("সেবা দেখুন", "See services")}</a></p></div>`}`;
+    }
+
+    /* ---- my competition (short summary; full details, payment, votes and certificates are on /competition#/my) ---- */
+    const CMP_ST = { draft: ["draft", "খসড়া", "Draft"], submitted: ["wait", "জমা হয়েছে", "Submitted"], under_review: ["wait", "রিভিউ চলছে", "Under review"], changes_requested: ["bad", "পরিবর্তন চাওয়া হয়েছে", "Changes asked"], approved: ["ok", "অনুমোদিত", "Approved"], waitlist: ["wait", "অপেক্ষমাণ তালিকা", "Waiting list"], rejected: ["bad", "গৃহীত হয়নি", "Not accepted"], withdrawn: ["draft", "প্রত্যাহার", "Withdrawn"] };
+    const CMP_PRE = { selected: ["ok", "ফাইনালের জন্য নির্বাচিত ⭐", "Selected for the final ⭐"], not_selected: ["draft", "ফাইনালে নির্বাচিত হয়নি", "Not selected for the final"] };
+    const CMP_RES = { winner: ["ok", "🏆 বিজয়ী", "🏆 Winner"], finalist: ["ok", "ফাইনালিস্ট", "Finalist"], participant: ["draft", "অংশগ্রহণকারী", "Participant"] };
+    async function loadCmp() {
+      st.cmpErr = "";
+      try { st.cmp = (await rpc("comp_my_applications")) || []; } catch (e) { st.cmp = null; st.cmpErr = friendly(e); }
+    }
+    function cmpView(el) {
+      if (st.cmpErr) { el.innerHTML = `<div class="ac-card ac-center"><p>${esc(st.cmpErr)}</p><button class="btn btn-outline ac-sm" data-act="retry-cmp">${T("আবার চেষ্টা করুন", "Try again")}</button></div>`; return; }
+      if (!st.cmp) { el.innerHTML = `<div class="ac-skel" aria-hidden="true"></div><div class="ac-skel" aria-hidden="true"></div>`; loadCmp().then(() => { if (st.tab === "competition") { panel(); refreshTabs(); } }); return; }
+      const pill = (a) => `<span class="ac-pill ${a[0]}">${esc(T(a[1], a[2]))}</span>`;
+      el.innerHTML = `<div class="ac-head"><h3>${T("আমার প্রতিযোগিতা", "My competition")} <span class="ac-count">${U().bnDigits(st.cmp.length)}</span></h3><a class="btn btn-orange ac-sm" href="/competition#/my">${T("বিস্তারিত দেখুন", "Open details")}</a></div>
+        ${st.cmp.length ? `<div class="ac-cos">${st.cmp.map((a) => { const b = a.batch || {}, ev = (a.events || []).slice(0, 2), ce = (a.certs || []).length;
+          return `<a class="ac-card ac-co" href="/competition#/my" style="display:block;text-decoration:none;color:inherit"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start"><div><b>${esc(T(b.name_bn, b.name_en))}</b><h4 style="margin:2px 0">${esc(a.startup_name)}</h4></div><div style="display:flex;gap:6px;flex-wrap:wrap">${pill(CMP_ST[a.status] || ["draft", a.status, a.status])}${a.status === "approved" && CMP_PRE[a.prelim] ? pill(CMP_PRE[a.prelim]) : ""}${CMP_RES[a.result] && ["results", "closed"].includes(b.stage) ? pill(CMP_RES[a.result]) : ""}</div></div>
+            ${ev.length ? `<ul class="muted" style="margin:8px 0 0;padding-left:18px">${ev.map((e) => `<li>${esc(T(e.title_bn, e.title_en))}</li>`).join("")}</ul>` : ""}${ce ? `<p style="margin:8px 0 0"><span class="ac-pill ok">🎓 ${U().bnDigits(ce)} ${T("সনদ প্রস্তুত", ce > 1 ? "certificates ready" : "certificate ready")}</span></p>` : ""}</a>`; }).join("")}</div>`
+        : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🏆</div><h3>${T("এখনো কোনো আবেদন নেই", "No entries yet")}</h3><p><a class="btn btn-orange" href="/competition">${T("প্রতিযোগিতা দেখুন", "See the competition")}</a></p></div>`}`;
     }
 
     /* ---- my companies ---- */
@@ -538,6 +559,7 @@
       if (act === "login") { A().requireLogin("প্রোফাইল ও কোম্পানি দেখতে লগইন করুন।", "Log in to see your profile and companies."); }
       else if (act === "retry-profile") { st.profErr = false; st.prof = null; panel(); await loadProfile(true); panel(); }
       else if (act === "retry-pr") { st.prsErr = ""; st.prs = null; panel(); }
+      else if (act === "retry-cmp") { st.cmpErr = ""; st.cmp = null; panel(); }
       else if (act === "retry-cos") { st.cosErr = ""; st.cos = null; panel(); await loadCompanies(); panel(); }
       else if (act === "ints") toggleInts(t.dataset.id);
       else if (act === "val") toggleVal(t.dataset.id);

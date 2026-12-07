@@ -30,7 +30,7 @@ window.VOSB_ADMIN_COMP = function (X) {
   }
 
   const STAGES = [["draft", "Draft", "Hidden — only you see it."], ["announced", "Announced", "Public sees the batch and dates, but cannot apply yet."], ["applying", "Applications open", "Founders can apply (within the apply dates)."],
-    ["reviewing", "Preliminary selection", "Round 1. Applications closed. You review and approve, then choose who goes to the final (Applications tab → Preliminary selection). Applicants are told about every decision."], ["voting", "Final · Voting", "Round 2. Only startups selected for the final go public; people can vote (within the vote dates)."],
+    ["reviewing", "Preliminary selection", "Round 1. Applications closed. You review and approve, then choose who goes to the final (Applications tab → Preliminary selection). Decisions are saved quietly; the applicants are told when you press “Publish preliminary results” in the Updates tab (automatic from Final · Voting)."], ["voting", "Final · Voting", "Round 2. Only startups selected for the final go public; people can vote (within the vote dates)."],
     ["pitching", "Final · Pitch round", "Voting closed for new votes; you hold the pitches and enter marks for the finalists. Marks become visible if “marks public” is on."],
     ["results", "Results", "Winners shown. Certificates are created automatically for every approved founder and team member — also those not selected for the final (participation certificate)."], ["closed", "Closed", "Finished. Everything stays visible; nothing new."]];
   const STG_L = Object.fromEntries(STAGES.map((s) => [s[0], s[1]]));
@@ -114,7 +114,7 @@ window.VOSB_ADMIN_COMP = function (X) {
   const batchRow = async (id) => { const l = await loadBatches(true); return l.find((b) => b.id === id) || null; };
 
   /* ---------------- sub-tabs ---------------- */
-  const BTABS = [["overview", "Overview"], ["form", "Application form"], ["apps", "Applications"], ["voting", "Voting"], ["judging", "Judging"], ["results", "Results"], ["certs", "Certificates"]];
+  const BTABS = [["overview", "Overview"], ["updates", "Updates"], ["form", "Application form"], ["apps", "Applications"], ["voting", "Voting"], ["judging", "Judging"], ["results", "Results"], ["certs", "Certificates"]];
   const tabsBar = (id, active, counts) => `<div class="co-tabs" role="tablist" aria-label="Competition">
     <a href="#/comp" role="tab">← All batches</a>${BTABS.map(([k, t]) => `<a href="#/comp/${esc(id)}/${k}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${counts && counts[k] ? `<i>${esc(counts[k])}</i>` : ""}</a>`).join("")}</div>`;
   const topTabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Competition"><a href="#/comp" role="tab" class="${active === "batches" ? "on" : ""}">Batches</a><a href="#/comp/settings" role="tab" class="${active === "settings" ? "on" : ""}">Settings &amp; defaults</a></div>`;
@@ -301,17 +301,96 @@ window.VOSB_ADMIN_COMP = function (X) {
       <div class="tiles six"><div class="tile"><small>Applied</small><b>${fmtN(applied)}</b></div><div class="tile g"><small>Approved</small><b>${fmtN(by.approved || 0)}</b></div><div class="tile r"><small>To review</small><b>${fmtN((by.submitted || 0) + (by.under_review || 0))}</b></div><div class="tile"><small>Waiting list</small><b>${fmtN(by.waitlist || 0)}</b></div><div class="tile r"><small>Payments to check</small><b>${fmtN(s.pay_pending || 0)}</b></div><div class="tile k"><small>Fees verified</small><b>${esc(bdt(s.pay_verified))}</b></div></div>
       <div class="tiles six"><div class="tile"><small>Votes</small><b>${fmtN(s.votes || 0)}</b></div><div class="tile"><small>Voters</small><b>${fmtN(s.voters || 0)}</b></div><div class="tile"><small>Votes removed</small><b>${fmtN(s.voided || 0)}</b></div><div class="tile"><small>Scored by judges</small><b>${fmtN(s.scored || 0)}</b></div><div class="tile g"><small>Winners</small><b>${fmtN(s.winners || 0)}</b></div><div class="tile"><small>Certificates</small><b>${fmtN(s.certs || 0)}</b></div></div>
       <div class="tiles six"><div class="tile r"><small>Preliminary: to decide</small><b>${fmtN(pre.pending || 0)}</b></div><div class="tile g"><small>Selected for final</small><b>${fmtN(pre.selected || 0)}</b></div><div class="tile"><small>Not selected</small><b>${fmtN(pre.not_selected || 0)}</b></div></div>
-      <div class="card"><h2>Post an update <small class="muted">— shown on the public “Updates” tab</small></h2><p class="muted">Use it for announcements: extended dates, new rules, pitch schedule, winners…</p><button type="button" class="b b-orange b-sm" data-a="post">📣 Write an update</button>
+      <div class="card"><h2>Post an update <small class="muted">— shown on the public “Updates” tab</small></h2><p class="muted">Use it for public announcements: extended dates, new rules, pitch schedule… To message only some startups, or to publish results, use the <a href="#/comp/${esc(id)}/updates">Updates tab</a>.</p><button type="button" class="b b-orange b-sm" data-a="post">📣 Write a public update</button>
         ${ups.length ? `<ol class="cm-tl">${ups.map((e) => `<li><time>${esc(fmtDT(e.created_at))}</time><b>${esc(e.title_en)}</b>${e.body_en ? `<span class="muted"> — ${esc(e.body_en)}</span>` : ""}</li>`).join("")}</ol>` : ""}</div>`;
     view._h.edit = () => batchForm(b, batchCache || []).then((ok) => ok && viewOverview(view, id));
     view._h.stage = (btn) => busy(btn, async () => {
       const to = $("#ov-stage", view).value; if (to === b.stage) return toast("The batch is already in this stage.", "ok");
-      const eff = { announced: "The batch becomes visible (if published) as “coming soon”.", applying: "Founders can start applying.", reviewing: "Applications close and the preliminary selection starts. Every applicant is told their application is being reviewed.", voting: "The final starts: startups selected for the final become public and voting opens. Applicants are told.", pitching: "The final pitch round begins; applicants are told.", results: "Results are shown and a certificate is created for every approved founder and team member (also those not selected for the final). Applicants are told.", closed: "The batch is finished.", draft: "The batch goes back to hidden." }[to] || "";
+      const eff = { announced: "The batch becomes visible (if published) as “coming soon”.", applying: "Founders can start applying.", reviewing: "Applications close and the preliminary selection starts. Every applicant is told their application is being reviewed.", voting: "The final starts: startups selected for the final become public and voting opens. Any held preliminary decisions are published now and applicants are told.", pitching: "The final pitch round begins; applicants are told.", results: "Results are shown and a certificate is created for every approved founder and team member (also those not selected for the final). Applicants are told.", closed: "The batch is finished.", draft: "The batch goes back to hidden." }[to] || "";
       if (!(await modal({ title: `Move to “${STG_L[to]}”?`, body: eff + (["voting", "pitching", "results"].includes(to) && !(pre.selected > 0) ? "\n\n⚠ No startup is selected for the final yet, so the public list will be empty. Go to Applications → Preliminary selection first." : "") + (STAGES.findIndex((x) => x[0] === to) < si ? " You are moving BACK — public pages change immediately." : ""), ok: "Change stage", danger: STAGES.findIndex((x) => x[0] === to) < si }))) return;
       must(await sb.from("comp_batches").update({ stage: to }).eq("id", id)); batchCache = null; toast("Stage changed ✓", "ok"); await viewOverview(view, id);
     });
     view._h.post = () => dialog({ title: "Post an update", ok: "Publish update", html: `${two(fld("up-te", "Title (English)", inp("up-te", "", 'maxlength="200"')), fld("up-tb", "শিরোনাম (বাংলা)", inp("up-tb", "", 'maxlength="200"')))}${two(fld("up-be", "Details (English)", txt("up-be", "", 3, 1000)), fld("up-bb", "বিস্তারিত (বাংলা)", txt("up-bb", "", 3, 1000)))}${chk("up-n", "Also send a notification to every applicant of this batch", false)}`,
       onSave: async (bg) => { const r = await rpc("admin_comp_announce", { p_batch: id, p_title_en: val(bg, "up-te") || null, p_title_bn: val(bg, "up-tb") || null, p_body_en: val(bg, "up-be") || null, p_body_bn: val(bg, "up-bb") || null, p_notify: val(bg, "up-n") }); toast("Update published ✓", "ok"); } }).then((ok) => ok && viewOverview(view, id));
+  }
+
+
+  /* ================================================================= UPDATES CENTER (one-click publishing, messages, e-mail) ================================================================= */
+  const AUD = [["all", "Everyone who applied (not drafts, not withdrawn)"], ["approved", "All approved startups"], ["finalists", "Finalists (selected for the final)"], ["not_selected", "Not selected for the final"], ["undecided", "Approved, preliminary not decided"], ["winners", "Winners"], ["review", "Waiting for my review"], ["waitlist", "On the waiting list"], ["rejected", "Rejected"], ["unpaid", "Entry fee not paid yet"], ["drafts", "Started but not submitted (drafts)"]];
+  const MAIL_ST = { queued: "Waiting", sending: "Sending", sent: "Sent", failed: "Failed", skipped: "Skipped" }, MAIL_CLS = { queued: "cm-wait", sending: "cm-wait", sent: "cm-ok", failed: "cm-bad", skipped: "cm-off" };
+  async function viewUpdates(view, id) {
+    bind(view);
+    const b = await batchRow(id);
+    if (!b) { view.innerHTML = head("Competition") + topTabs("batches") + `<div class="card empty"><b>Batch not found</b><a class="b b-orange" href="#/comp">All batches</a></div>`; return; }
+    view.innerHTML = head(b.name_en) + tabsBar(id, "updates") + loadingCard();
+    let s, aud, mail;
+    try { [s, aud, mail] = await Promise.all([rpc("admin_comp_stats", { p_batch: id }), rpc("admin_comp_audiences", { p_batch: id }), rpc("admin_comp_mail_status")]); } catch (e) { view.innerHTML = head(b.name_en) + tabsBar(id, "updates") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    const si = STAGES.findIndex((x) => x[0] === b.stage), pre = s.prelim || {};
+    const held = s.prelim_held || 0, heldSel = s.prelim_held_selected || 0, heldNot = Math.max(0, held - heldSel), undecided = pre.pending || 0, winners = s.winners || 0;
+    const mailLine = mail.on ? "" : `<div class="msg err">E-mail copies are <b>switched off</b>. People still get the notification and see everything in their profile.</div>`;
+    const failLine = mail.last_error && /not set up/i.test(mail.last_error) ? `<div class="msg err"><b>E-mail is not set up yet.</b> Messages wait in the queue and nothing is lost. Add <code>RESEND_API_KEY</code> (or <code>BREVO_API_KEY</code>) and <code>MAIL_FROM</code> in Supabase → Edge Functions → Secrets — the same ones the newsletter uses. They are sent automatically within a minute after that.</div>` : "";
+    const step1 = held > 0
+      ? `<p><b>${fmtN(held)}</b> decision${held > 1 ? "s are" : " is"} saved but <b>not yet visible</b> to the startups: <b>${fmtN(heldSel)}</b> selected for the final and <b>${fmtN(heldNot)}</b> not selected.${undecided ? ` <span class="muted">(${fmtN(undecided)} approved startup${undecided > 1 ? "s still have" : " still has"} no decision and ${undecided > 1 ? "are" : "is"} not included.)</span>` : ""}</p>
+         <label class="chk" style="margin:4px 0 12px"><input type="checkbox" id="up-e1" ${mail.on ? "checked" : ""}> Also send an e-mail copy</label>
+         <div class="acts"><button type="button" class="b b-orange" data-a="pub-pre">📣 Publish preliminary results (${fmtN(held)})</button></div>`
+      : si >= 4 ? `<p class="muted">✓ From the final voting stage on, every preliminary decision is published automatically, so nothing is waiting.</p>`
+      : `<p class="muted">Nothing is waiting. Decide who goes to the final in <a href="#/comp/${esc(id)}/apps">Applications</a>; each decision is saved quietly and shows here until you publish it.</p>`;
+    const canFinal = si >= 3 && si <= 5;
+    const step2 = si >= 6 ? `<p class="muted">✓ Final results are published${b.stage === "closed" ? " and the batch is closed" : ""}. Every founder got a personal message and a certificate is ready in their profile.</p>`
+      : !canFinal ? `<p class="muted">Available from the “Preliminary selection” stage. Move the batch there first (Overview → Stage).</p>`
+      : winners > 0 ? `<p><b>${fmtN(winners)}</b> winner${winners > 1 ? "s are" : " is"} chosen. One click moves the batch to <b>Results</b>: winners go public, every startup gets a personal message (winner / finalist / participant), and certificates are created.</p>
+         <label class="chk" style="margin:4px 0 12px"><input type="checkbox" id="up-e2" ${mail.on ? "checked" : ""}> Also send an e-mail copy</label>
+         <div class="acts"><button type="button" class="b b-orange" data-a="pub-final">🏆 Publish final results &amp; winners</button><a class="b b-line" href="#/comp/${esc(id)}/results">Check the winners first</a></div>`
+      : `<p class="muted">No winner is chosen yet. Open the <a href="#/comp/${esc(id)}/results">Results tab</a> and pick the winners, then come back here.</p>`;
+    view.innerHTML = head(b.name_en) + tabsBar(id, "updates") + `
+      ${b.is_sample ? `<div class="msg info">🧪 Sample batch — practise freely. Nothing reaches real people.</div>` : ""}
+      <div class="card"><h2>1 · Preliminary results <small class="muted">— who goes to the final</small></h2>${step1}</div>
+      <div class="card"><h2>2 · Final results <small class="muted">— who wins</small></h2>${step2}</div>
+      <div class="card"><h2>3 · Message to a group <small class="muted">— any update, any time</small></h2>
+        <p class="muted">Each person gets a notification, sees it in <b>My competition</b> in their profile, and gets an e-mail copy. Use <code>{startup}</code> in the text to print the startup's name.</p>
+        ${fld("up-aud", "Who gets it", `<select class="sel" id="up-aud">${AUD.map(([k, t]) => `<option value="${k}">${esc(t)} — ${fmtN(aud[k] || 0)}</option>`).join("")}</select>`)}
+        ${two(fld("up-te", "Title (English)", inp("up-te", "", 'maxlength="160"')), fld("up-tb", "শিরোনাম (বাংলা)", inp("up-tb", "", 'maxlength="160"')))}
+        ${two(fld("up-be", "Message (English)", txt("up-be", "", 4, 1000)), fld("up-bb", "বার্তা (বাংলা)", txt("up-bb", "", 4, 1000)))}
+        ${chk("up-pub", "Also show it on the public “Updates” tab of this batch", false)}
+        <label class="chk" style="margin:4px 0 12px"><input type="checkbox" id="up-em" ${mail.on ? "checked" : ""}> Send an e-mail copy</label>
+        <div class="acts"><button type="button" class="b b-orange" data-a="send">✉️ Send message</button></div></div>
+      <div class="card"><h2>E-mail copies <small class="muted">— the same text goes to the person's inbox</small></h2>
+        ${mailLine}${failLine}
+        <div class="tiles six"><div class="tile"><small>Waiting</small><b>${fmtN(mail.queued || 0)}</b></div><div class="tile g"><small>Sent today</small><b>${fmtN(mail.sent_today || 0)}</b></div><div class="tile"><small>Sent in total</small><b>${fmtN(mail.sent_total || 0)}</b></div><div class="tile r"><small>Failed</small><b>${fmtN(mail.failed || 0)}</b></div></div>
+        <div class="acts"><button type="button" class="b b-line b-sm" data-a="mail-test">Send a test e-mail to me</button>${mail.failed ? `<button type="button" class="b b-line b-sm" data-a="mail-retry">Try the failed ones again</button>` : ""}<button type="button" class="b b-line b-sm" data-a="mail-on">${mail.on ? "Switch e-mail copies off" : "Switch e-mail copies on"}</button></div>
+        ${mail.last_error && !/not set up/i.test(mail.last_error) ? `<p class="muted" style="margin-top:8px">Last problem: ${esc(String(mail.last_error).slice(0, 200))}</p>` : ""}
+        ${(mail.recent || []).length ? `<div class="tw"><table class="t cm-t"><thead><tr><th>When</th><th>To</th><th>Subject</th><th>Status</th></tr></thead><tbody>${mail.recent.map((m) => `<tr><td>${esc(fmtDT(m.sent_at || m.created_at))}</td><td>${esc(m.to_email)}</td><td>${esc(m.subject_en || "")}</td><td>${pill(MAIL_CLS[m.status] || "cm-off", MAIL_ST[m.status] || m.status)}</td></tr>`).join("")}</tbody></table></div>` : `<p class="muted">No e-mail has been queued yet.</p>`}</div>`;
+
+    view._h["pub-pre"] = (btn) => busy(btn, async () => {
+      const em = $("#up-e1", view).checked;
+      if (!(await modal({ title: `Publish ${held} preliminary result${held > 1 ? "s" : ""}?`, body: `${heldSel} startup${heldSel === 1 ? "" : "s"} will be told they are in the final and ${heldNot} will be told they were not selected (they still get a participation certificate).\n\nThey get a notification${em ? " and an e-mail" : ""}, and see it in their profile. This cannot be taken back.`, ok: "Publish now" }))) return;
+      const r = await rpc("admin_comp_publish_prelim", { p_batch: id, p_email: em });
+      toast(`Published ✓ — ${r.selected || 0} selected, ${r.not_selected || 0} not selected`, "ok"); await viewUpdates(view, id);
+    });
+    view._h["pub-final"] = (btn) => busy(btn, async () => {
+      const em = $("#up-e2", view).checked;
+      if (!(await modal({ title: "Publish final results & winners?", body: `The batch moves to “Results”. ${winners} winner${winners === 1 ? "" : "s"} become public, every startup gets a personal message${em ? " and an e-mail" : ""}, and certificates are created.${undecided ? `\n\n⚠ ${undecided} approved startup${undecided > 1 ? "s have" : " has"} no preliminary decision.` : ""}\n\nThis cannot be taken back easily.`, ok: "Publish now" }))) return;
+      await rpc("admin_comp_publish_results", { p_batch: id, p_email: em }); batchCache = null;
+      toast("Final results published ✓", "ok"); await viewUpdates(view, id);
+    });
+    view._h.send = (btn) => busy(btn, async () => {
+      const g = (k) => $("#up-" + k, view), te = g("te").value.trim(), tb = g("tb").value.trim(), be = g("be").value.trim(), bb = g("bb").value.trim(), a = g("aud").value, n = aud[a] || 0;
+      if (!te && !tb) return toast("Write a title first.", "err");
+      if (!n) return toast("Nobody is in this group yet.", "err");
+      const em = g("em").checked, pub = g("pub").checked;
+      if (!(await modal({ title: `Send to ${n} ${n === 1 ? "person" : "people"}?`, body: `“${te || tb}”\n\nGroup: ${AUD.find((x) => x[0] === a)[1]}.\nThey get a notification${em ? " and an e-mail" : ""}${pub ? "; it is also shown on the public Updates tab" : ""}. It cannot be taken back.`, ok: "Send now" }))) return;
+      const r = await rpc("admin_comp_send_update", { p_batch: id, p_aud: a, p_title_en: te || null, p_title_bn: tb || null, p_body_en: be || null, p_body_bn: bb || null, p_show_public: pub, p_email: em, p_link: null });
+      toast(`Sent to ${r.notified} ✓`, "ok"); await viewUpdates(view, id);
+    });
+    view._h["mail-on"] = (btn) => busy(btn, async () => { await rpc("admin_comp_mail_set", { p_on: !mail.on }); toast(mail.on ? "E-mail copies are off" : "E-mail copies are on ✓", "ok"); await viewUpdates(view, id); });
+    view._h["mail-retry"] = (btn) => busy(btn, async () => { const r = await rpc("admin_comp_mail_retry"); toast(`${r.requeued || 0} put back in the queue ✓`, "ok"); await viewUpdates(view, id); });
+    view._h["mail-test"] = (btn) => busy(btn, async () => {
+      const { data, error } = await sb.functions.invoke("comp-mail", { body: { action: "test" } });
+      let o = data; if (error && !o) { try { o = await error.context.json(); } catch (x) { o = null; } }
+      if (o && o.ok) return toast("Test e-mail sent ✓ — check your inbox (and spam)", "ok");
+      toast((o && (o.message || o.error)) || errMsg(error) || "The test e-mail did not go out", "err");
+    });
   }
 
   /* ================================================================= FORM BUILDER (batch fields, or the default template when bid = null) ================================================================= */
@@ -441,10 +520,10 @@ window.VOSB_ADMIN_COMP = function (X) {
     const preBulk = (to, label, body) => (btn) => busy(btn, async () => {
       const ids = [...st.sel]; if (!(await modal({ title: `${label} — ${ids.length} startup${ids.length > 1 ? "s" : ""}?`, body, ok: label, danger: to === "not_selected" }))) return;
       const r = await rpc("admin_comp_prelim", { p_ids: ids, p_result: to, p_note: null });
-      toast(`${r.changed} updated${r.skipped ? `, ${r.skipped} skipped (not approved, already has votes/marks, or results are out)` : ""} ✓`, r.skipped ? "err" : "ok"); st.sel.clear(); await viewApps(view, id);
+      toast(`${r.changed} updated${r.held && to !== "pending" ? " — saved quietly; publish them in the Updates tab" : ""}${r.skipped ? `, ${r.skipped} skipped (not approved, already has votes/marks, or results are out)` : ""} ✓`, r.skipped ? "err" : "ok"); st.sel.clear(); await viewApps(view, id);
     });
-    view._h["pre-sel"] = preBulk("selected", "Select for final", "These startups go to the final round: they appear on the public Finalists page when voting starts, can get votes, judge marks and win. Each founder gets a notification. Only approved startups can be selected.");
-    view._h["pre-not"] = preBulk("not_selected", "Mark not selected", "These startups will not go to the final. Each founder gets a kind “better luck next time” notification, and still receives a participation certificate when results are announced.");
+    view._h["pre-sel"] = preBulk("selected", "Select for final", "These startups go to the final round: they appear on the public Finalists page when voting starts, can get votes, judge marks and win. The decision is saved quietly — the founders are told when you press “Publish preliminary results” in the Updates tab. Only approved startups can be selected.");
+    view._h["pre-not"] = preBulk("not_selected", "Mark not selected", "These startups will not go to the final. The decision is saved quietly — the founders get a kind “better luck next time” message when you publish the preliminary results (Updates tab), and still receive a participation certificate when results are announced.");
     view._h["pre-pend"] = preBulk("pending", "Back to “to decide”", "The preliminary decision is cleared (no notification). Startups that already have votes or marks cannot be changed.");
     view._h["bulk-ok"] = bulk("approved", "Approve"); view._h["bulk-rev"] = bulk("under_review", "Mark under review");
     view._h.open = (c) => appDialog(c.dataset.id, b, fields).then((ch) => ch && viewApps(view, id));
@@ -504,10 +583,10 @@ window.VOSB_ADMIN_COMP = function (X) {
             if (to === "waived" && !(await modal({ title: "Waive the entry fee?", body: "The applicant will be treated as paid. Use this for sponsored or invited founders.", ok: "Waive fee" }))) return;
             await rpc("admin_comp_pay", { p_app: appId, p_status: to, p_note: to === "rejected" ? r : null }); changed = true; toast("Payment updated ✓", "ok"); await repaint(); }
           else if (k.startsWith("pre-")) { const to = k.slice(4), pn = (($("#ad-pnote", bg) || {}).value || "").trim();
-            if (to === "not_selected" && !(await modal({ title: "Mark as not selected?", body: "The founder gets a kind “better luck next time” notification and still receives a participation certificate.", ok: "Not selected", danger: true }))) return;
+            if (to === "not_selected" && !(await modal({ title: "Mark as not selected?", body: "The decision is saved quietly. The founder gets a kind “better luck next time” message when you publish the preliminary results (Updates tab), and still receives a participation certificate.", ok: "Not selected", danger: true }))) return;
             const r = await rpc("admin_comp_prelim", { p_ids: [appId], p_result: to, p_note: pn || null });
             if (r.skipped) return msg("Not changed — this startup already has votes or marks, or results are already out.");
-            changed = true; toast(to === "selected" ? "Selected for the final ✓ — founder notified" : to === "not_selected" ? "Marked not selected ✓ — founder notified" : "Back to “to decide” ✓", "ok"); await repaint(); }
+            changed = true; toast((to === "selected" ? "Selected for the final ✓" : to === "not_selected" ? "Marked not selected ✓" : "Back to “to decide” ✓") + (to !== "pending" ? (r.held ? " — saved quietly; publish it in the Updates tab" : " — founder notified") : ""), "ok"); await repaint(); }
           else if (k === "priv") { await rpc("admin_comp_note", { p_app: appId, p_note: ($("#ad-priv", bg) || {}).value || "" }); toast("Note saved ✓", "ok"); }
           else if (k === "hide") { await rpc("admin_comp_hide", { p_app: appId, p_hidden: !a.hidden }); changed = true; toast(a.hidden ? "Visible again ✓" : "Hidden from the public page ✓", "ok"); await repaint(); }
           else if (k === "edit") { if (await editAppForm(a, fields)) { changed = true; await repaint(); } }
@@ -846,6 +925,7 @@ window.VOSB_ADMIN_COMP = function (X) {
     if (!/^[0-9a-f-]{36}$/i.test(id)) { location.hash = "#/comp"; return; }
     view.innerHTML = loadingCard();
     if (tab === "overview") return viewOverview(view, id);
+    if (tab === "updates") return viewUpdates(view, id);
     if (tab === "form") return viewForm(view, id);
     if (tab === "apps") return viewApps(view, id);
     if (tab === "voting") return viewVoting(view, id);
