@@ -285,3 +285,5 @@ html[data-theme="dark"] .cp-paynum, html[data-theme="dark"] .cp-rb { background:
   body.cert-printing #cert-print { display: block !important; position: fixed; inset: 0; background: #fff; }
   body.cert-printing #cert-print img { width: 100%; height: 100%; object-fit: contain; display: block; }
 }
+
+.cp-anchor { display: block; height: 0; scroll-margin-top: 84px; }

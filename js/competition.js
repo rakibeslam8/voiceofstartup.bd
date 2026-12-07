@@ -177,7 +177,7 @@
   /* ---------- HOME ---------- */
   function heroTop() {
     const hero = $("#cp-hero-cta"); if (!hero) return;
-    hero.innerHTML = `<a class="btn btn-orange" href="#/">${T("ব্যাচ দেখুন", "See batches")}</a><a class="btn btn-outline cp-ghost" href="#/my">${T("আমার প্রতিযোগিতা", "My competition")}</a><a class="btn btn-outline cp-ghost" href="#/verify">${T("সনদ যাচাই", "Verify a certificate")}</a>`;
+    hero.innerHTML = `<a class="btn btn-orange" href="#/" data-go="batches">${T("ব্যাচ দেখুন", "See batches")}</a><a class="btn btn-outline cp-ghost" href="#/my">${T("আমার প্রতিযোগিতা", "My competition")}</a><a class="btn btn-outline cp-ghost" href="#/verify">${T("সনদ যাচাই", "Verify a certificate")}</a>`;
   }
   function heroSide() {
     const el = $("#cp-hero-side"); if (!el) return;
@@ -207,7 +207,7 @@
     const past = bs.filter((b) => b.stage === "results" || b.stage === "closed");
     const group = (title, list) => (list.length ? `<h2 class="cp-h">${title}</h2><div class="cp-bgrid">${list.map(batchCard).join("")}</div>` : "");
     const none = !bs.length;
-    return `${whyStrip()}${none ? `<div class="ac-card cp-soon"><div class="ac-big" aria-hidden="true">🗓️</div><h2>${T("প্রথম ব্যাচ শীঘ্রই ঘোষণা হচ্ছে", "The first batch will be announced soon")}</h2><p class="muted">${T("নিচে বছরের ৬টি ব্যাচের সময়সূচি দেখুন। ঘোষণার সঙ্গে সঙ্গে এখানে আবেদন শুরু হবে।", "See the 6 batches of the year below. Applications open here as soon as a batch is announced.")}</p></div>` : ""}
+    return `${whyStrip()}<span id="cp-batches" class="cp-anchor" tabindex="-1"></span>${none ? `<div class="ac-card cp-soon"><div class="ac-big" aria-hidden="true">🗓️</div><h2>${T("প্রথম ব্যাচ শীঘ্রই ঘোষণা হচ্ছে", "The first batch will be announced soon")}</h2><p class="muted">${T("নিচে বছরের ৬টি ব্যাচের সময়সূচি দেখুন। ঘোষণার সঙ্গে সঙ্গে এখানে আবেদন শুরু হবে।", "See the 6 batches of the year below. Applications open here as soon as a batch is announced.")}</p></div>` : ""}
       ${group(T("🔥 এখন চলছে", "🔥 Happening now"), live)}${group(T("🗓️ আসছে", "🗓️ Coming up"), upcoming.filter((b) => !live.includes(b)))}${group(T("🏆 সম্পন্ন ব্যাচ", "🏆 Past batches"), past)}
       <h2 class="cp-h">${T("📆 বছরের ৬টি ব্যাচ", "📆 Six batches a year")}</h2><p class="cp-sub">${T("স্প্রিং, সামার ও ফল — প্রতি ঋতুতে দুটি ব্যাচ (আলফা ও ব্রাভো)।", "Spring, Summer and Fall — two batches (Alpha and Bravo) in each season.")}</p>${roadmap()}
       <h2 class="cp-h">${T("দুই রাউন্ডে প্রতিযোগিতা", "Two rounds to the win")}</h2>${roundsCard()}
@@ -536,7 +536,7 @@
     if (!A().isIn()) return gate("আপনার আবেদন, নম্বর ও সনদ দেখতে লগইন করুন।", "Sign in to see your applications, marks and certificates.");
     if (st.my == null) { loading(); loadMy().then(() => { if (route().v === "my") render(true); }); return; }
     root.innerHTML = `<div class="cp-myh"><h1>${T("আমার প্রতিযোগিতা", "My competition")}</h1><p class="muted">${T("আপনার আবেদন, স্ট্যাটাস, নম্বর, আপডেট ও সনদ — সব এক জায়গায়।", "Your applications, status, marks, updates and certificates — all in one place.")}</p></div>${st.myErr ? `<div class="ac-msg err">${esc(st.myErr)}</div>` : ""}
-      ${st.my.length ? st.my.map(myCard).join("") : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🚀</div><h2>${T("এখনও কোনো আবেদন নেই", "No applications yet")}</h2><p class="muted">${T("কোনো ব্যাচে আবেদন করলে এখানে সব আপডেট দেখতে পাবেন।", "Apply to a batch and every update will show up here.")}</p><p><a class="btn btn-orange" href="#/">${T("ব্যাচ দেখুন", "See batches")}</a></p></div>`}`;
+      ${st.my.length ? st.my.map(myCard).join("") : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🚀</div><h2>${T("এখনও কোনো আবেদন নেই", "No applications yet")}</h2><p class="muted">${T("কোনো ব্যাচে আবেদন করলে এখানে সব আপডেট দেখতে পাবেন।", "Apply to a batch and every update will show up here.")}</p><p><a class="btn btn-orange" href="#/" data-go="batches">${T("ব্যাচ দেখুন", "See batches")}</a></p></div>`}`;
   }
 
   /* ---------- shell ---------- */
@@ -556,7 +556,8 @@
     else if (r.v === "verify") { root.innerHTML = verifyHtml(); if (r.code && !st.verify.res && !st.verify.busy && st.verify.auto !== r.code) { st.verify.auto = r.code; doVerify(r.code); } }
     else if (r.v === "my") myView();
     else if (r.v === "apply" || r.v === "edit") { if (!A().isIn()) gate("আবেদন করতে লগইন করুন।", "Sign in to apply."); else if (st.form && st.form.key === (r.v === "edit" ? "e" + r.id : "n" + r.slug)) root.innerHTML = formHtml(); else openForm(r); }
-    if (keep) window.scrollTo(0, y); else if (st.lastHash !== location.hash) window.scrollTo(0, 0);
+    if (keep) { if (!(st.scrolling && Date.now() - st.scrolling < 1500)) window.scrollTo(0, y); } else if (st.lastHash !== location.hash) window.scrollTo(0, 0);
+    if (st.goBatches && r.v === "home" && !keep) { st.goBatches = false; scrollToBatches(true); }
     st.lastHash = location.hash;
   }
 
@@ -619,6 +620,19 @@
     if (t.dataset.mf) { F.vals[t.dataset.mf] = $$(`[data-mf="${t.dataset.mf}"]:checked`).map((x) => x.value); persistDraft(); return; }
     if (t.dataset.f && (t.type === "checkbox")) { F.vals[t.dataset.f] = t.checked; F.bad.delete(t.dataset.f); persistDraft(); return; }
     if (t.dataset.f && (t.type === "radio" || t.tagName === "SELECT")) { F.vals[t.dataset.f] = t.value; F.bad.delete(t.dataset.f); persistDraft(); }
+  });
+  /* "See batches": on the home view just scroll down to the batch list; from another view go home first */
+  function scrollToBatches(instant) {
+    const el = $("#cp-batches"); if (!el) return;
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    st.scrolling = Date.now();
+    el.scrollIntoView({ behavior: reduce || instant ? "auto" : "smooth", block: "start" });
+  }
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("[data-go='batches']"); if (!a) return;
+    e.preventDefault();
+    if (route().v === "home") { scrollToBatches(); return; }
+    st.goBatches = true; location.hash = "#/";
   });
   window.addEventListener("hashchange", () => { const r = route(); if (r.v !== "startup") st.detail = null; if (r.v !== "apply" && r.v !== "edit" && st.form && !st.form.done) st.form = null; if (st.form && st.form.done && r.v !== "apply" && r.v !== "edit") st.form = null; if (r.v !== "batch") st.list = null; if (r.v === "my") st.my = null; if (r.v === "verify") { st.verify.res = null; st.verify.auto = null; } render(); });
 
