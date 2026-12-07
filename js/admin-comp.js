@@ -140,18 +140,33 @@ window.VOSB_ADMIN_COMP = function (X) {
     } catch (e) { view.innerHTML = head("Competition") + topTabs("batches") + errorCard(e); return; }
     if (!view.isConnected) return;
     refreshBadges(true);
+    const trash = list.filter((b) => b.deleted_at); list = list.filter((b) => !b.deleted_at);
+    const sample = list.filter((b) => b.is_sample); list = list.filter((b) => !b.is_sample);
     const yr = {}; list.forEach((b) => (yr[b.year] = yr[b.year] || []).push(b));
+    const rowHtml = (b) => { const s = stats[b.id] || {}, by = s.by_status || {}, tr = !!b.deleted_at;
+        return `<div class="row pr-row${tr ? " cm-trashed" : ""}"><div class="th co-logo">${b.is_sample ? "🧪" : SEASONS[b.season] ? SEASONS[b.season][3] : "🏆"}</div><div class="ti"><h3>${esc(b.name_en)} <small class="muted">· ${esc(b.code)}</small></h3>
+          <div class="meta">${b.is_sample ? pill("sched", "SAMPLE — practice only") : ""}${tr ? pill("draft", "In Trash · " + fmtD(b.deleted_at)) : stagePill(b)}${tr || b.is_sample ? "" : b.published ? pill("live", "Published") : pill("draft", "Not published")}<span>${esc(fmtD(b.starts_on + "T12:00:00+06:00"))} – ${esc(fmtD(b.ends_on + "T12:00:00+06:00"))}</span>${b.is_sample ? "" : `<span>${Number(b.entry_fee) > 0 ? esc(bdt(b.entry_fee)) + " entry" : "Free entry"}</span><span>🏆 ${esc(b.winners_count)} winners</span>`}</div>
+          <div class="meta"><span>🚀 ${fmtN(tot(s))} applied</span><span>✅ ${fmtN(by.approved || 0)} approved</span>${!tr && (by.submitted || by.under_review) ? `<span class="cm-hot">🔎 ${fmtN((by.submitted || 0) + (by.under_review || 0))} to review</span>` : ""}${!tr && s.pay_pending ? `<span class="cm-hot">💳 ${fmtN(s.pay_pending)} payments to check</span>` : ""}<span>🗳 ${fmtN(s.votes || 0)} votes</span></div></div>
+          <div class="acts">${tr ? `<button type="button" class="b b-orange b-sm" data-a="restore" data-id="${esc(b.id)}">♻️ Restore</button>` : `<a class="b b-orange b-sm" href="#/comp/${esc(b.id)}/overview">Open</a><button type="button" class="b b-line b-sm" data-a="edit" data-id="${esc(b.id)}">Edit</button>${b.is_sample ? "" : `<a class="b b-line b-sm" href="/competition#/b/${esc(b.slug)}" target="_blank" rel="noopener">View page</a>`}<button type="button" class="b b-ghost b-sm" data-a="trash" data-id="${esc(b.id)}">🗑 Delete</button>`}</div></div>`; };
     const tot = (s, k) => (s && s.by_status ? Object.entries(s.by_status).filter(([st]) => !["draft", "withdrawn"].includes(st)).reduce((a, [, c]) => a + c, 0) : 0);
     view.innerHTML = head("Competition", `<button type="button" class="b b-orange" data-a="new">➕ New batch</button>`) + topTabs("batches") + `
       <div class="msg info"><b>How it works:</b> six batches a year (Spring, Summer, Fall × Alpha &amp; Bravo). Each batch moves through <b>Draft → Announced → Applications → Review → Voting → Pitch → Results</b>. Open a batch to run it. New batches are <b>hidden</b> until you tick “Published”.</div>
-      ${list.length ? Object.keys(yr).sort().map((y) => `<h2 class="cm-yr">${esc(y)}</h2><div class="rows">${yr[y].map((b) => { const s = stats[b.id] || {}, by = s.by_status || {};
-        return `<div class="row pr-row"><div class="th co-logo">${SEASONS[b.season] ? SEASONS[b.season][3] : "🏆"}</div><div class="ti"><h3>${esc(b.name_en)} <small class="muted">· ${esc(b.code)}</small></h3>
-          <div class="meta">${stagePill(b)}${b.published ? pill("live", "Published") : pill("draft", "Not published")}<span>${esc(fmtD(b.starts_on + "T12:00:00+06:00"))} – ${esc(fmtD(b.ends_on + "T12:00:00+06:00"))}</span><span>${Number(b.entry_fee) > 0 ? esc(bdt(b.entry_fee)) + " entry" : "Free entry"}</span><span>🏆 ${esc(b.winners_count)} winners</span></div>
-          <div class="meta"><span>🚀 ${fmtN(tot(s))} applied</span><span>✅ ${fmtN(by.approved || 0)} approved</span>${by.submitted || by.under_review ? `<span class="cm-hot">🔎 ${fmtN((by.submitted || 0) + (by.under_review || 0))} to review</span>` : ""}${s.pay_pending ? `<span class="cm-hot">💳 ${fmtN(s.pay_pending)} payments to check</span>` : ""}<span>🗳 ${fmtN(s.votes || 0)} votes</span></div></div>
-          <div class="acts"><a class="b b-orange b-sm" href="#/comp/${esc(b.id)}/overview">Open</a><button type="button" class="b b-line b-sm" data-a="edit" data-id="${esc(b.id)}">Edit</button><a class="b b-line b-sm" href="/competition#/b/${esc(b.slug)}" target="_blank" rel="noopener">View page</a></div></div>`; }).join("")}</div>`).join("")
-        : `<div class="card empty"><b>No batches yet</b>Create the first batch with “New batch”.</div>`}`;
-    view._h.new = () => batchForm(null, list).then((ok) => ok && viewBatches(view));
-    view._h.edit = (b) => batchForm(list.find((x) => x.id === b.dataset.id), list).then((ok) => ok && viewBatches(view));
+      ${sample.length ? `<h2 class="cm-yr">🧪 Sample batch <small class="muted">— for learning, never public</small></h2><div class="rows">${sample.map(rowHtml).join("")}</div>` : ""}
+      ${list.length ? Object.keys(yr).sort().map((y) => `<h2 class="cm-yr">${esc(y)}</h2><div class="rows">${yr[y].map(rowHtml).join("")}</div>`).join("")
+        : `<div class="card empty"><b>No batches yet</b>Create the first batch with “New batch”.</div>`}
+      ${trash.length ? `<h2 class="cm-yr">🗑 Trash <small class="muted">— hidden from the public. Nothing is erased: press Restore to bring a batch back (it stays unpublished until you tick Published).</small></h2><div class="rows">${trash.map(rowHtml).join("")}</div>` : ""}`;
+    const all = list.concat(sample, trash);
+    view._h.trash = (btn) => busy(btn, async () => {
+      const b = all.find((x) => x.id === btn.dataset.id); if (!b) return;
+      if (!(await modal({ title: `Delete “${b.name_en}”?`, body: "The batch moves to Trash and is hidden from the public right away. Nothing is erased for good — you can restore it any time from the Trash list below." + (b.published ? "\n\nIt is published now, so it will disappear from the public site." : ""), ok: "Move to Trash", danger: true }))) return;
+      await rpc("admin_comp_batch_trash", { p_batch: b.id, p_trash: true }); batchCache = null; toast("Moved to Trash ✓ — you can restore it below.", "ok"); await viewBatches(view);
+    });
+    view._h.restore = (btn) => busy(btn, async () => {
+      const b = all.find((x) => x.id === btn.dataset.id); if (!b) return;
+      await rpc("admin_comp_batch_trash", { p_batch: b.id, p_trash: false }); batchCache = null; toast("Restored ✓ — it is not published; tick Published in Edit when ready.", "ok"); await viewBatches(view);
+    });
+    view._h.new = () => batchForm(null, all).then((ok) => ok && viewBatches(view));
+    view._h.edit = (b) => batchForm(all.find((x) => x.id === b.dataset.id), all).then((ok) => ok && viewBatches(view));
   }
 
   /* default dates for a new batch — the same pattern the seeded batches use */
@@ -179,11 +194,11 @@ window.VOSB_ADMIN_COMP = function (X) {
   }
 
   function batchForm(b, all) {
-    const isNew = !b, now = new Date(), d = isNew ? Object.assign({ year: now.getFullYear() + (now.getMonth() > 8 ? 1 : 0), season: "spring", tier: "alpha", stage: "draft", published: false, entry_fee: 0, prize_kind: "media", winners_count: 10, votes_per_user: 5, judge_weight: 80, vote_weight: 20, scores_public: true, votes_public: true, perks: [] }, defaultsFor(now.getFullYear() + (now.getMonth() > 8 ? 1 : 0), "spring", "alpha")) : Object.assign({}, b, { apply_start: toLocal(b.apply_start), apply_end: toLocal(b.apply_end), vote_start: toLocal(b.vote_start), vote_end: toLocal(b.vote_end) });
+    const isNew = !b, now = new Date(), tpl = (all || []).filter((x) => !x.is_sample && !x.deleted_at && x.rules_en).slice(-1)[0] || {}, d = isNew ? Object.assign({ year: now.getFullYear() + (now.getMonth() > 8 ? 1 : 0), season: "spring", tier: "alpha", stage: "draft", published: false, entry_fee: 0, prize_kind: "media", winners_count: 10, votes_per_user: 5, judge_weight: 80, vote_weight: 20, scores_public: true, votes_public: true, perks: [], summary_en: tpl.summary_en, summary_bn: tpl.summary_bn, about_en: tpl.about_en, about_bn: tpl.about_bn, rules_en: tpl.rules_en, rules_bn: tpl.rules_bn, prize_en: tpl.prize_en, prize_bn: tpl.prize_bn }, defaultsFor(now.getFullYear() + (now.getMonth() > 8 ? 1 : 0), "spring", "alpha")) : Object.assign({}, b, { apply_start: toLocal(b.apply_start), apply_end: toLocal(b.apply_end), vote_start: toLocal(b.vote_start), vote_end: toLocal(b.vote_end) });
     const yrs = []; for (let y = new Date().getFullYear(); y <= new Date().getFullYear() + 3; y++) yrs.push([y, String(y)]);
     return dialog({
       title: isNew ? "New batch" : "Edit batch — " + b.name_en, ok: isNew ? "Create batch" : "Save changes", wide: true,
-      html: `${isNew ? `<div class="msg info">Pick the year, season and Alpha/Bravo — the names, code, page address and dates are filled in for you. You can change anything before saving. The default application form and judging marks are copied into the new batch.</div>
+      html: `${isNew ? `<div class="msg info">The summary, about text, rules and prize line are copied from your latest batch (two-round process) — change them if you want. Pick the year, season and Alpha/Bravo — the names, code, page address and dates are filled in for you. You can change anything before saving. The default application form and judging marks are copied into the new batch.</div>
         <div class="cm-three">${fld("bf-year", "Year", sel("bf-year", yrs, d.year))}${fld("bf-season", "Season", sel("bf-season", Object.entries(SEASONS).map(([k, v]) => [k, v[0] + " (" + (k === "spring" ? "Jan–Apr" : k === "summer" ? "May–Aug" : "Sep–Dec") + ")"]), d.season))}${fld("bf-tier", "Batch", sel("bf-tier", Object.entries(TIERS).map(([k, v]) => [k, v[0]]), d.tier))}</div>` : `<div class="meta cm-id"><span>Code <b>${esc(b.code)}</b></span><span>Address <b>/competition#/b/${esc(b.slug)}</b></span></div>`}
         <h3 class="cm-h3">Names &amp; text</h3>
         ${two(fld("bf-name_en", "Batch name (English)", inp("bf-name_en", d.name_en, 'maxlength="120"')), fld("bf-name_bn", "ব্যাচের নাম (বাংলা)", inp("bf-name_bn", d.name_bn, 'maxlength="120"')))}
@@ -206,7 +221,7 @@ window.VOSB_ADMIN_COMP = function (X) {
         ${chk("bf-scores_public", "Show judges' marks to everyone", d.scores_public)}${chk("bf-votes_public", "Show vote counts to everyone", d.votes_public)}
         <h3 class="cm-h3">Winner perks <small class="muted">(shown on the page; you tick them off per winner later)</small></h3>${perkRows(isNew ? [] : d.perks)}
         ${isNew ? `<p class="muted" style="font-size:.85rem">A new batch starts with the 5 standard perks (media coverage, soft launch, certificate, company listing, prizes) — edit them later here.</p>` : ""}
-        <h3 class="cm-h3">Visibility</h3>${chk("bf-published", "Published (public can see this batch)", d.published)}
+        <h3 class="cm-h3">Visibility</h3>${!isNew && b.is_sample ? `<div class="msg info">This is the <b>Sample batch</b> — it can never be published. It is only for you to practise.</div>` : chk("bf-published", "Published (public can see this batch)", d.published)}
         <p class="muted" style="font-size:.85rem">The public sees a batch only when it is <b>Published</b> <i>and</i> its stage is not <b>Draft</b>. If you tick Published on a Draft batch, it is moved to <b>Announced</b> (“coming soon”) automatically. Later stages (Applications open → … → Closed) are moved on the batch Overview page.</p>`,
       onOpen: (bg) => {
         const g = (id) => bg.querySelector("#" + id);
@@ -229,7 +244,8 @@ window.VOSB_ADMIN_COMP = function (X) {
           pitch_start: g("bf-pitch_start") || null, pitch_end: g("bf-pitch_end") || null, result_on: g("bf-result_on") || null,
           entry_fee: nn("bf-entry_fee", "Entry fee", 0, 100000), prize_kind: g("bf-prize_kind"), prize_en: g("bf-prize_en") || null, prize_bn: g("bf-prize_bn") || null, prize_amount: g("bf-prize_amount") === "" ? null : nn("bf-prize_amount", "Prize money", 0, 1e9),
           winners_count: nn("bf-winners_count", "Winners", 1, 500), votes_per_user: nn("bf-votes_per_user", "Votes per person", 1, 100), max_applications: mx, judge_weight: jw, vote_weight: 100 - jw,
-          scores_public: g("bf-scores_public"), votes_public: g("bf-votes_public"), published: g("bf-published") };
+          scores_public: g("bf-scores_public"), votes_public: g("bf-votes_public") };
+        if (isNew || !b.is_sample) row.published = g("bf-published");
         if (!row.name_en || !row.name_bn) throw new Error("Write the batch name in English and Bangla.");
         if (!row.starts_on || !row.ends_on || row.ends_on < row.starts_on) throw new Error("Check the batch dates — it must end on or after the start.");
         if (row.apply_start && row.apply_end && row.apply_end < row.apply_start) throw new Error("Applications must close after they open.");
@@ -240,7 +256,8 @@ window.VOSB_ADMIN_COMP = function (X) {
           const y = Number(g("bf-year")), s = g("bf-season"), t = g("bf-tier");
           advanced = !!row.published;
           Object.assign(row, { year: y, season: s, tier: t, slug: `${s}-${t}-${y}`, code: `${SEASONS[s][2]}${TIERS[t][2]}${String(y).slice(2)}`, stage: row.published ? "announced" : "draft" });
-          if (all.some((x) => x.year === y && x.season === s && x.tier === t)) throw new Error("This batch already exists.");
+          const dup = all.find((x) => x.year === y && x.season === s && x.tier === t);
+          if (dup) throw new Error(dup.deleted_at ? "This batch is in Trash — go back to the batch list and press Restore on it." : "This batch already exists.");
           must(await sb.from("comp_batches").insert(row)); toast(advanced ? "Batch created ✓ — it is live as “Announced” (coming soon). Open it to set up the form." : "Batch created ✓ — open it to set up the form and go live.", "ok");
         } else {
           row.perks = readPerks(bg);
@@ -265,10 +282,11 @@ window.VOSB_ADMIN_COMP = function (X) {
     const applied = Object.entries(by).filter(([k]) => !["draft", "withdrawn"].includes(k)).reduce((a, [, c]) => a + c, 0);
     const warns = [], pre = s.prelim || {};
     if (b.published && b.stage === "draft") warns.push("This batch is <b>Published</b> but still in the <b>Draft</b> stage, so the public cannot see it yet. Move it to <b>Announced</b> below.");
-    if (!b.published) warns.push("This batch is <b>not published</b> — the public cannot see it. Edit the batch and tick “Published” when ready.");
+    if (!b.published && !b.is_sample) warns.push("This batch is <b>not published</b> — the public cannot see it. Edit the batch and tick “Published” when ready.");
     if (b.stage === "applying" && b.apply_end && new Date(b.apply_end) < new Date()) warns.push("The stage is “Applications open” but the apply dates have passed, so nobody can apply. Move to Review.");
     if (b.stage === "voting" && b.vote_end && new Date(b.vote_end) < new Date()) warns.push("The stage is “Voting” but the vote end date has passed — votes are closed. Move to the Pitch round.");
-    view.innerHTML = head(b.name_en, `<div class="acts"><button type="button" class="b b-line" data-a="edit">✏️ Edit batch</button><a class="b b-line" href="/competition#/b/${esc(b.slug)}" target="_blank" rel="noopener">View public page ↗</a></div>`) + tabsBar(id, "overview") + `
+    view.innerHTML = head(b.name_en, `<div class="acts"><button type="button" class="b b-line" data-a="edit">✏️ Edit batch</button>${b.is_sample ? "" : `<a class="b b-line" href="/competition#/b/${esc(b.slug)}" target="_blank" rel="noopener">View public page ↗</a>`}</div>`) + tabsBar(id, "overview") + `
+      ${b.is_sample ? `<div class="msg info">🧪 <b>This is the Sample batch.</b> Practise here: approve, select for the final, judge and pick winners. It is never public, so nothing you do here reaches real people. You can delete it from the batch list when you no longer need it (it goes to Trash and can be restored).</div>` : ""}
       ${warns.map((w) => `<div class="msg err">${w}</div>`).join("")}
       <div class="card"><h2>Stage <small class="muted">— where this batch is now</small></h2>
         <ol class="cm-stages">${STAGES.map((x, i) => `<li class="${i < si ? "done" : i === si ? "now" : ""}"><span>${i < si ? "✓" : i + 1}</span><b>${esc(x[1])}</b></li>`).join("")}</ol>

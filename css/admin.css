@@ -1265,3 +1265,6 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 
 .cm-sep { width: 1px; align-self: stretch; background: var(--line, #e7e7e7); margin: 0 4px; }
 @media (max-width: 700px) { .cm-sep { display: none; } }
+
+.cm-trashed { opacity: .72; background: repeating-linear-gradient(135deg, transparent 0 10px, rgba(0,0,0,.025) 10px 20px); }
+.cm-yr small { font-size: .8rem; font-weight: 400; }

@@ -106,7 +106,7 @@
   async function loadBatches() {
     try {
       const c = await sb();
-      const { data, error } = await c.from("comp_batches").select("*").order("starts_on", { ascending: true });
+      const { data, error } = await c.from("comp_batches").select("*").is("deleted_at", null).order("starts_on", { ascending: true });
       if (error) throw error;
       st.batches = data || []; st.err = "";
     } catch (e) { st.err = friendly(e); if (!st.batches) st.batches = null; }
