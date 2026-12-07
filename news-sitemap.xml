@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/new-york-times-to-buy-film-community-platform-letterboxd-for-330-milli</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:02:08.034Z</news:publication_date>
+      <news:title>নিউ ইয়র্ক টাইমস ফিল্ম কমিউনিটি প্ল্যাটফর্ম লেটারবক্সডকে $৩৩০ মিলিয়নে কিনবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/new-york-times-to-buy-film-community-platform-letterboxd-for-330-milli</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:02:08.034Z</news:publication_date>
+      <news:title>New York Times to buy film community platform Letterboxd for $330 million</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/china-s-battle-for-technological-independence</loc>
     <news:news>
       <news:publication>
@@ -2374,28 +2396,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T17:32:09.845Z</news:publication_date>
       <news:title>Lottery vs Proportional Allotment in IPOs: What Gains, What Losses?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/chinese-college-seeks-skills-training-partnerships-with-bangladeshi-in</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T16:03:06.512Z</news:publication_date>
-      <news:title>চাইনিজ কলেজ বাংলাদেশী শিল্পের সাথে দক্ষতা প্রশিক্ষণ অংশীদারিত্ব চায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/chinese-college-seeks-skills-training-partnerships-with-bangladeshi-in</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T16:03:06.512Z</news:publication_date>
-      <news:title>Chinese college seeks skills training partnerships with Bangladeshi industries</news:title>
     </news:news>
   </url>
 </urlset>
