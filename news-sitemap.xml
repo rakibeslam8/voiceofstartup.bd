@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/big-upheaval-in-job-market-due-to-ai-fear-of-13-crore-job-loss-where-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:34:08.443Z</news:publication_date>
+      <news:title>এআইয়ের দাপটে চাকরির বাজারে বড় ওলট–পালট, ১৩ কোটি চাকরি হারানোর শঙ্কা, সম্ভাবনা কোথায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/big-upheaval-in-job-market-due-to-ai-fear-of-13-crore-job-loss-where-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:34:08.443Z</news:publication_date>
+      <news:title>Big upheaval in job market due to AI, fear of 13 crore job loss, where are the possibilities</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/travel-content-creation-how-to-make-money-while-traveling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:33:08.775Z</news:publication_date>
+      <news:title>ভ্রমণে কনটেন্ট তৈরি: ঘোরাঘুরির সঙ্গে আয়ও করবেন যেভাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/travel-content-creation-how-to-make-money-while-traveling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:33:08.775Z</news:publication_date>
+      <news:title>Travel Content Creation: How to Make Money While Traveling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/how-trends-are-changing-the-travel-experience</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:32:07.619Z</news:publication_date>
+      <news:title>ট্রেন্ডের প্রভাবে যেভাবে বদলে যাচ্ছে ভ্রমণের অভিজ্ঞতা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-trends-are-changing-the-travel-experience</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:32:07.619Z</news:publication_date>
+      <news:title>How trends are changing the travel experience</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</loc>
     <news:news>
       <news:publication>
@@ -2110,28 +2176,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T11:02:06.296Z</news:publication_date>
       <news:title>Vested groups at home, abroad conspiring to create anarchy: PM</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/compliance-key-to-investment-and-growth-not-a-burden-amir-khosru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T10:32:05.572Z</news:publication_date>
-      <news:title>সম্মতি বিনিয়োগ ও প্রবৃদ্ধির চাবিকাঠি, বোঝা নয়: আমীর খসরু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/compliance-key-to-investment-and-growth-not-a-burden-amir-khosru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T10:32:05.572Z</news:publication_date>
-      <news:title>Compliance key to investment and growth, not a burden: Amir Khosru</news:title>
     </news:news>
   </url>
 </urlset>
