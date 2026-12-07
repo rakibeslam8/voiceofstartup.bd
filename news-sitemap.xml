@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/debt-liability-is-becoming-the-fourth-fragility-of-the-economy-debapri</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:32:09.533Z</news:publication_date>
+      <news:title>অর্থনীতির চতুর্থ ভঙ্গুরতা হয়ে উঠছে ঋণের দায়: দেবপ্রিয় ভট্টাচার্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/debt-liability-is-becoming-the-fourth-fragility-of-the-economy-debapri</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:32:09.533Z</news:publication_date>
+      <news:title>Debt liability is becoming the fourth fragility of the economy: Debapriya Bhattacharya</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-is-giving-collateral-free-loans-to-640-young-entrepren</loc>
     <news:news>
       <news:publication>
@@ -2308,50 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T15:02:07.519Z</news:publication_date>
       <news:title>Home decoration will come up in clothing design, new initiatives with youth</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bgmea-says-factories-back-to-normal-air-shipments-and-discounts-still</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:33:04.483Z</news:publication_date>
-      <news:title>বিজিএমইএ বলছে, কারখানাগুলো স্বাভাবিক অবস্থায় ফিরে এসেছে, বিমান চালান ও ছাড় নিয়ে এখনো আলোচনা চলছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bgmea-says-factories-back-to-normal-air-shipments-and-discounts-still</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:33:04.483Z</news:publication_date>
-      <news:title>BGMEA says factories back to normal, air shipments and discounts still under discussion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-or-tour-operator-who-will-plan-the-trip</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:32:14.154Z</news:publication_date>
-      <news:title>এআই নাকি ট্যুর অপারেটর, ভ্রমণের ছক কষবে কে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-or-tour-operator-who-will-plan-the-trip</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:32:14.154Z</news:publication_date>
-      <news:title>AI or tour operator, who will plan the trip</news:title>
     </news:news>
   </url>
 </urlset>

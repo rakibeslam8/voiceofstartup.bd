@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:32:09 GMT</lastBuildDate>
+    <item>
+      <title>অর্থনীতির চতুর্থ ভঙ্গুরতা হয়ে উঠছে ঋণের দায়: দেবপ্রিয় ভট্টাচার্য</title>
+      <link>https://www.voiceofstartup.bd/read/debt-liability-is-becoming-the-fourth-fragility-of-the-economy-debapri</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/debt-liability-is-becoming-the-fourth-fragility-of-the-economy-debapri</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:09 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অর্থনীতিবিদ দেবপ্রিয় ভট্টাচার্য বলেন, আমরা এখন টাকা ধার করছি টাকা শোধ করার জন্য।</description>
+    </item>
     <item>
       <title>৬৪ উপজেলার ৬৪০ তরুণ উদ্যোক্তাকে জামানতবিহীন ঋণ দিচ্ছে বাংলাদেশ ব্যাংক</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-bank-is-giving-collateral-free-loans-to-640-young-entrepren</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 06:02:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সমীক্ষায় দেখা গেছে যে MFS গ্রহণের সাথে যুক্ত মোট আয়ের ৪১-৪৯% অ-কৃষি আয়, যেখানে রেমিট্যান্স আরও ৩০-৩১% অবদান রাখে।</description>
-    </item>
-    <item>
-      <title>মার্কিন স্টক ওয়াল স্ট্রিটের জন্য নতুন যুগে ২৩-ঘন্টা ব্যবসা শুরু করে</title>
-      <link>https://www.voiceofstartup.bd/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</guid>
-      <pubDate>Mon, 07 Dec 2026 04:33:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>এই পদক্ষেপের উদ্দেশ্য হল বিনিয়োগকারীদের মার্কিন বাজারের সময়ের বাইরের খবরে আরও দ্রুত প্রতিক্রিয়া জানাতে সাহায্য করার জন্য, যদিও ওয়াল স্ট্রিটে অনেকেই সন্দেহ পোষণ করেন যে এটি আকর্ষণ লাভ করবে।</description>
     </item>
   </channel>
 </rss>
