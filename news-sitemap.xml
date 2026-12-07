@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/high-fuel-prices-fail-to-lift-asian-refiners-profits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:39:06.726Z</news:publication_date>
+      <news:title>উচ্চ জ্বালানির দাম এশিয়ান রিফাইনারদের মুনাফা তুলতে ব্যর্থ হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/high-fuel-prices-fail-to-lift-asian-refiners-profits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:39:06.726Z</news:publication_date>
+      <news:title>High fuel prices fail to lift Asian refiners’ profits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/stronger-ip-protection-key-to-ldc-graduation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:37:04.623Z</news:publication_date>
+      <news:title>এলডিসি গ্র্যাজুয়েশনের জন্য শক্তিশালী আইপি সুরক্ষা কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/stronger-ip-protection-key-to-ldc-graduation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:37:04.623Z</news:publication_date>
+      <news:title>Stronger IP protection key to LDC graduation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-leads-training-of-37-inclusive-banking-trainers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:36:05.602Z</news:publication_date>
+      <news:title>প্রাইম ব্যাংক ৩৭ জন ইনক্লুসিভ ব্যাংকিং প্রশিক্ষকের প্রশিক্ষণে নেতৃত্ব দিচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-leads-training-of-37-inclusive-banking-trainers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:36:05.602Z</news:publication_date>
+      <news:title>Prime Bank leads training of 37 inclusive banking trainers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/icu-will-be-in-upazila-health-complex-45-thousand-crore-project-is-com</loc>
     <news:news>
       <news:publication>
