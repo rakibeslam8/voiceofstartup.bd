@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:32:08 GMT</lastBuildDate>
+    <item>
+      <title>বড় কারখানায় উৎপাদন বেড়েছে, ছোট কারখানায় কমেছে</title>
+      <link>https://www.voiceofstartup.bd/read/production-increased-in-large-factories-decreased-in-small-factories</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/production-increased-in-large-factories-decreased-in-small-factories</guid>
+      <pubDate>Mon, 07 Dec 2026 09:32:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বড় কারখানার উৎপাদন বেড়েছে শূন্য দশমিক ২৯ শতাংশ, ছোট কারখানায় কমেছে ৩ দশমিক ৬ শতাংশ। জ্বালানি ব্যয় বাড়িয়েও সক্ষমতা ধরে রাখতে পারেনি ছোট কারখানাগুলো।</description>
+    </item>
     <item>
       <title>সিডি প্রজেক্ট রেড ডেভেলপমেন্ট টিম ২০% এর বেশি বৃদ্ধি পাবে</title>
       <link>https://www.voiceofstartup.bd/read/cd-projekt-red-to-grow-development-team-by-over-20</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 18:02:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আইপিডিসি ফাইন্যান্স সম্প্রতি রেডিসন ব্লু ঢাকা ওয়াটার গার্ডেনে আয়োজিত একটি ইভেন্টে তার ৪৫তম বার্ষিকী উদযাপন করেছে, যা বাংলাদেশের আর্থিক খাতে তার বিশ্বাস, উদ্ভাবন এবং অবদানের উত্তরাধিকারের একটি উল্লেখযোগ্য মাইলফলক চিহ্নিত করেছে।</description>
-    </item>
-    <item>
-      <title>১০ লাখ ডলার বিনিয়োগ আনলেই পাবেন সাড়ে ১২ হাজার ডলার, আবেদন করবেন কীভাবে</title>
-      <link>https://www.voiceofstartup.bd/read/you-will-get-12-and-a-half-thousand-dollars-if-you-bring-investment-of</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/you-will-get-12-and-a-half-thousand-dollars-if-you-bring-investment-of</guid>
-      <pubDate>Sun, 06 Dec 2026 17:34:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আজ অনলাইন আবেদন পোর্টাল চালু করেছে ইনভেস্ট বাংলাদেশ।</description>
     </item>
   </channel>
 </rss>

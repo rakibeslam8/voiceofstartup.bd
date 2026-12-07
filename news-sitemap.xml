@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/production-increased-in-large-factories-decreased-in-small-factories</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:32:08.641Z</news:publication_date>
+      <news:title>বড় কারখানায় উৎপাদন বেড়েছে, ছোট কারখানায় কমেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/production-increased-in-large-factories-decreased-in-small-factories</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:32:08.641Z</news:publication_date>
+      <news:title>Production increased in large factories, decreased in small factories</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cd-projekt-red-to-grow-development-team-by-over-20</loc>
     <news:news>
       <news:publication>
