@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:33:05 GMT</lastBuildDate>
+    <item>
+      <title>মার্কিন স্টক ওয়াল স্ট্রিটের জন্য নতুন যুগে ২৩-ঘন্টা ব্যবসা শুরু করে</title>
+      <link>https://www.voiceofstartup.bd/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</guid>
+      <pubDate>Mon, 07 Dec 2026 04:33:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এই পদক্ষেপের উদ্দেশ্য হল বিনিয়োগকারীদের মার্কিন বাজারের সময়ের বাইরের খবরে আরও দ্রুত প্রতিক্রিয়া জানাতে সাহায্য করার জন্য, যদিও ওয়াল স্ট্রিটে অনেকেই সন্দেহ পোষণ করেন যে এটি আকর্ষণ লাভ করবে।</description>
+    </item>
     <item>
       <title>সাইবার অ্যাটাকগুলি এশিয়া ইনকর্পোরেটেড, ফ্যাক্টরি ফ্লোর থেকে আইপিও প্ল্যান পর্যন্ত ব্যাহত করে৷</title>
       <link>https://www.voiceofstartup.bd/read/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 14:03:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>খিচুড়ি সূচকের তথ্য</description>
-    </item>
-    <item>
-      <title>ইউএনএসক্যাপের পরিসংখ্যান বিষয়ক কমিটির ভাইস চেয়ার হলো বাংলাদেশ</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-is-the-vice-chair-of-the-committee-on-statistics-of-unscap</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-is-the-vice-chair-of-the-committee-on-statistics-of-unscap</guid>
-      <pubDate>Sun, 06 Dec 2026 14:02:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>২ থেকে ৪ ডিসেম্বর থাইল্যান্ডের রাজধানী ব্যাংককে জাতিসংঘ সম্মেলন কেন্দ্রে অনুষ্ঠিত কমিটির দশম অধিবেশনে বাংলাদেশ এ পদে নির্বাচিত হয়।</description>
     </item>
   </channel>
 </rss>

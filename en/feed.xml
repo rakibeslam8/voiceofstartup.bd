@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:33:05 GMT</lastBuildDate>
+    <item>
+      <title>US stocks begin 23-hour trading in new era for Wall Street</title>
+      <link>https://www.voiceofstartup.bd/en/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</guid>
+      <pubDate>Mon, 07 Dec 2026 04:33:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The move is meant to help investors react more quickly to news that breaks outside US market hours, though many on Wall Street remain sceptical it will gain traction.</description>
+    </item>
     <item>
       <title>Cyberattacks hamper Asia Inc, from factory floors to IPO plans</title>
       <link>https://www.voiceofstartup.bd/en/read/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 14:03:10 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Khichuri index data</description>
-    </item>
-    <item>
-      <title>Bangladesh is the Vice Chair of the Committee on Statistics of UNSCAP</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-is-the-vice-chair-of-the-committee-on-statistics-of-unscap</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-is-the-vice-chair-of-the-committee-on-statistics-of-unscap</guid>
-      <pubDate>Sun, 06 Dec 2026 14:02:08 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh was elected to this position in the tenth session of the committee held at the United Nations Conference Center in the capital of Thailand, Bangkok, from December 2 to 4.</description>
     </item>
   </channel>
 </rss>
