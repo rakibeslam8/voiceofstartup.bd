@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-to-seek-duty-free-access-for-us-cotton-based-garments-at-ta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:03:06.640Z</news:publication_date>
+      <news:title>শুল্ক শুনানিতে যুক্তরাষ্ট্রের তুলা-ভিত্তিক পোশাকের জন্য শুল্কমুক্ত প্রবেশাধিকার চাইবে বাংলাদেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-to-seek-duty-free-access-for-us-cotton-based-garments-at-ta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:03:06.640Z</news:publication_date>
+      <news:title>Bangladesh to seek duty-free access for US cotton-based garments at tariff hearing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/mobile-financial-services-can-boost-rural-income-by-tk1-33-lakh-a-year</loc>
     <news:news>
       <news:publication>
