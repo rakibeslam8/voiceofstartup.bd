@@ -769,7 +769,7 @@ window.VOSB_ADMIN_COMP = function (X) {
   function loadCertLib() {
     if (certLib) return certLib;
     const add = (src) => new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = () => rej(new Error("Could not load " + src)); document.head.appendChild(s); });
-    certLib = (window.qrcode ? Promise.resolve() : add("/js/vendor/qrcode.js?v=1.4.4")).then(() => (window.VOSB_CERT ? null : add("/js/certificate.js?v=20261207a"))).then(() => window.VOSB_CERT);
+    certLib = (window.qrcode ? Promise.resolve() : add("/js/vendor/qrcode.js?v=1.4.4")).then(() => (window.VOSB_CERT ? null : add("/js/certificate.js?v=20261208a"))).then(() => window.VOSB_CERT);
     certLib.catch(() => { certLib = null; });
     return certLib;
   }
