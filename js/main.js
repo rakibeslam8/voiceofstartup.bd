@@ -1170,7 +1170,7 @@
       <p class="legal-intro">${esc(pick(doc.intro))}</p>
       <nav class="legal-toc" aria-label="${T("সূচিপত্র", "Contents")}"><b>${T("সূচিপত্র", "Contents")}</b><ol>${toc}</ol></nav>
       ${sections}
-      <div class="legal-contact"><b>${T("প্রশ্ন আছে?", "Questions?")}</b> ${T("যোগাযোগ করুন", "Contact us at")} <a href="mailto:hello@voiceofstartup.bd">hello@voiceofstartup.bd</a></div>
+      <div class="legal-contact"><b>${T("প্রশ্ন আছে?", "Questions?")}</b> ${T("যোগাযোগ করুন", "Contact us at")} <a href="mailto:editor@voiceofstartup.bd">editor@voiceofstartup.bd</a></div>
       <div class="legal-others">${LEGAL.filter((l) => l.href !== location.pathname.replace(/\.html$/, "")).map((l) => `<a href="${l.href}">${esc(pick(l))}</a>`).join("")}</div>`;
   }
   renderers.push(renderLegal);
@@ -1188,7 +1188,7 @@
       const email = (input.value || "").trim().toLowerCase();
       if (hp && hp.value) { say("ok", "ধন্যবাদ! আপনি সাবস্ক্রাইব করেছেন।", "Thank you! You're subscribed."); return; }   // bots fill the hidden field
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) { say("err", "সঠিক ইমেইল ঠিকানা দিন।", "Please enter a valid email address."); input.focus(); return; }
-      if (!API.configured) { location.href = `mailto:hello@voiceofstartup.bd?subject=${encodeURIComponent("Newsletter signup")}&body=${encodeURIComponent("Please add me to the newsletter: " + email)}`; return; }
+      if (!API.configured) { location.href = `mailto:editor@voiceofstartup.bd?subject=${encodeURIComponent("Newsletter signup")}&body=${encodeURIComponent("Please add me to the newsletter: " + email)}`; return; }
       btn.disabled = true; input.disabled = true;
       const label = btn.textContent; btn.textContent = T("অপেক্ষা করুন…", "Please wait…");
       try {
@@ -1200,7 +1200,7 @@
         } else if (r === "invalid") say("err", "সঠিক ইমেইল ঠিকানা দিন।", "Please enter a valid email address.");
         else say("err", "এই মুহূর্তে অনেক অনুরোধ আসছে। একটু পরে আবার চেষ্টা করুন।", "We're getting a lot of requests right now. Please try again in a minute.");
       } catch (err) {
-        say("err", "দুঃখিত, সাবস্ক্রাইব করা যায়নি। একটু পরে আবার চেষ্টা করুন অথবা hello@voiceofstartup.bd-এ লিখুন।", "Sorry, we couldn't subscribe you. Please try again shortly or write to hello@voiceofstartup.bd.");
+        say("err", "দুঃখিত, সাবস্ক্রাইব করা যায়নি। একটু পরে আবার চেষ্টা করুন অথবা editor@voiceofstartup.bd-এ লিখুন।", "Sorry, we couldn't subscribe you. Please try again shortly or write to editor@voiceofstartup.bd.");
       }
       btn.disabled = false; input.disabled = false; btn.textContent = label;
     };
@@ -1213,7 +1213,7 @@
     const token = new URLSearchParams(location.search).get("t") || "";
     const set = (h1, p) => { box.innerHTML = `<p class="eyebrow">${T("নিউজলেটার", "Newsletter")}</p><h1>${h1}</h1><p class="muted">${p}</p><p style="margin-top:24px"><a class="btn btn-green" href="/">${T("হোমে ফিরুন", "Back to home")}</a></p>`; };
     if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(token)) {
-      return set(T("লিংকটি সঠিক নয়", "This link isn't valid"), T("নিউজলেটার থেকে সরে যেতে ইমেইলের ভেতরের “Unsubscribe” লিংকটি ব্যবহার করুন, অথবা hello@voiceofstartup.bd-এ লিখুন।", "Please use the “Unsubscribe” link inside the newsletter email, or write to hello@voiceofstartup.bd."));
+      return set(T("লিংকটি সঠিক নয়", "This link isn't valid"), T("নিউজলেটার থেকে সরে যেতে ইমেইলের ভেতরের “Unsubscribe” লিংকটি ব্যবহার করুন, অথবা editor@voiceofstartup.bd-এ লিখুন।", "Please use the “Unsubscribe” link inside the newsletter email, or write to editor@voiceofstartup.bd."));
     }
     set(T("অপেক্ষা করুন…", "One moment…"), "");
     try {
@@ -1223,7 +1223,7 @@
         set(T("আপনি সরে গেছেন", "You've been unsubscribed"), T("আপনাকে আর নিউজলেটার পাঠানো হবে না। ভুল করে সরে গেলে সাইটে আবার সাবস্ক্রাইব করতে পারেন।", "You won't receive our newsletter any more. If this was a mistake you can subscribe again on the website."));
       } else set(T("লিংকটি সঠিক নয়", "This link isn't valid"), T("এই লিংকে কোনো সাবস্ক্রিপশন পাওয়া যায়নি।", "We couldn't find a subscription for this link."));
     } catch (e) {
-      set(T("কিছু ভুল হয়েছে", "Something went wrong"), T("একটু পরে আবার চেষ্টা করুন অথবা hello@voiceofstartup.bd-এ লিখুন।", "Please try again shortly or write to hello@voiceofstartup.bd."));
+      set(T("কিছু ভুল হয়েছে", "Something went wrong"), T("একটু পরে আবার চেষ্টা করুন অথবা editor@voiceofstartup.bd-এ লিখুন।", "Please try again shortly or write to editor@voiceofstartup.bd."));
     }
   }
   renderers.push(renderUnsub);

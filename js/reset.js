@@ -59,7 +59,7 @@
         <details class="rs-code" ${st.mode === "code" ? "open" : ""}><summary>${T("লিংক কাজ করছে না? ইমেইলের ৬ অঙ্কের কোড দিন", "Link not working? Enter the 6-digit code from the e-mail")}</summary>
           <form id="rs-codeform" novalidate><div class="ac-fld"><label for="rs-code">${T("৬ অঙ্কের কোড", "6-digit code")}</label><input id="rs-code" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="123456"></div>${pwField("rs-cp", T("নতুন পাসওয়ার্ড", "New password"), "new-password")}
           <button class="btn btn-outline" type="submit" ${st.busy ? "disabled" : ""}>${T("কোড দিয়ে পাসওয়ার্ড বদলান", "Change password with code")}</button></form></details>
-        <p class="muted rs-hint">${T("ইনবক্সে না পেলে স্প্যাম/প্রমোশন ফোল্ডার দেখুন। এরপরও না এলে ", "Not in your inbox? Check spam/promotions. Still nothing? Write to ")}<a href="mailto:hello@voiceofstartup.bd">hello@voiceofstartup.bd</a></p></div>`;
+        <p class="muted rs-hint">${T("ইনবক্সে না পেলে স্প্যাম/প্রমোশন ফোল্ডার দেখুন। এরপরও না এলে ", "Not in your inbox? Check spam/promotions. Still nothing? Write to ")}<a href="mailto:editor@voiceofstartup.bd">editor@voiceofstartup.bd</a></p></div>`;
     }
     root.innerHTML = h;
     if (st.mode === "form") { const f = $("#rs-p1"); if (f) f.focus(); rules(); }

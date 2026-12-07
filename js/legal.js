@@ -2,7 +2,7 @@
    Rendered by renderLegal() in main.js. Edit text here; the pages update everywhere. */
 (function () {
   const L = (bn, en) => ({ bn, en });
-  const EMAIL = "hello@voiceofstartup.bd";
+  const EMAIL = "editor@voiceofstartup.bd";
 
   window.VOSB_LEGAL = {
     updated: "2026-10-12",
@@ -252,7 +252,7 @@
         { h: L("ভুল সংশোধন", "Corrections"),
           p: [L("ভুল ধরা পড়লে আমরা দ্রুত সংশোধন করি এবং গুরুত্বপূর্ণ সংশোধনের ক্ষেত্রে লেখাটিতে তা উল্লেখ করি। ভুল তথ্য, ছবি বা নাম চোখে পড়লে লেখার লিংকসহ editor@voiceofstartup.bd ঠিকানায় জানান।", "When we find an error we correct it promptly and, for material corrections, note the change in the article. If you spot a wrong fact, image or name, email editor@voiceofstartup.bd with the link to the article.")] },
         { h: L("মালিকানা ও যোগাযোগ", "Ownership and contact"),
-          p: [L("VOSB একটি স্বাধীন বাংলাদেশি মিডিয়া উদ্যোগ। সম্পাদকীয় বিষয়ে: editor@voiceofstartup.bd; সাধারণ যোগাযোগ: " + EMAIL + "।", "VOSB is an independent Bangladeshi media initiative. Editorial matters: editor@voiceofstartup.bd; general enquiries: " + EMAIL + ".")] },
+          p: [L("VOSB একটি স্বাধীন বাংলাদেশি মিডিয়া উদ্যোগ। সম্পাদকীয় ও সাধারণ যোগাযোগ: " + EMAIL + "।", "VOSB is an independent Bangladeshi media initiative. Editorial and general enquiries: " + EMAIL + ".")] },
       ],
     },
   };

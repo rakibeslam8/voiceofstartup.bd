@@ -78,7 +78,7 @@ function legalBody(key) {
   const date = new Date(LEG.updated + "T00:00:00+06:00").toLocaleDateString("bn-BD", { timeZone: "Asia/Dhaka", year: "numeric", month: "long", day: "numeric" });
   const secs = d.sections.map((s, i) => `<section id="s${i + 1}"><h2>${i + 1}. ${esc(s.h.bn)}</h2>${(s.p || []).map((x) => `<p>${esc(x.bn)}</p>`).join("")}${s.ul ? `<ul>${s.ul.map((x) => `<li>${esc(x.bn)}</li>`).join("")}</ul>` : ""}${(s.p2 || []).map((x) => `<p>${esc(x.bn)}</p>`).join("")}</section>`).join("");
   const toc = d.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.h.bn)}</a></li>`).join("");
-  return `<!--s--><p class="eyebrow">আইনি তথ্য</p><h1>${esc(d.title.bn)}</h1><p class="muted legal-meta">কার্যকর ও সর্বশেষ হালনাগাদ: ${date}</p><p class="legal-intro">${esc(d.intro.bn)}</p><nav class="legal-toc" aria-label="সূচিপত্র"><b>সূচিপত্র</b><ol>${toc}</ol></nav>${secs}<div class="legal-contact"><b>প্রশ্ন আছে?</b> যোগাযোগ করুন <a href="mailto:hello@voiceofstartup.bd">hello@voiceofstartup.bd</a></div><!--e-->`;
+  return `<!--s--><p class="eyebrow">আইনি তথ্য</p><h1>${esc(d.title.bn)}</h1><p class="muted legal-meta">কার্যকর ও সর্বশেষ হালনাগাদ: ${date}</p><p class="legal-intro">${esc(d.intro.bn)}</p><nav class="legal-toc" aria-label="সূচিপত্র"><b>সূচিপত্র</b><ol>${toc}</ol></nav>${secs}<div class="legal-contact"><b>প্রশ্ন আছে?</b> যোগাযোগ করুন <a href="mailto:editor@voiceofstartup.bd">editor@voiceofstartup.bd</a></div><!--e-->`;
 }
 
 const CAT_DESC = {

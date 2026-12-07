@@ -225,7 +225,7 @@
   function homeHtml() {
     const pg = st.pub.page || {};
     const intro = T(pg.intro_bn, pg.intro_en);
-    const mail = pg.contact_email || "partnerships@voiceofstartup.bd";
+    const mail = pg.contact_email || "editor@voiceofstartup.bd";
     const wa = String(pg.whatsapp || "").replace(/[^\d]/g, "");
     return `${intro ? `<p class="pr-intro">${esc(intro)}</p>` : ""}${statsHtml()}${campaignHtml()}
       <section class="pr-sec" id="services" aria-labelledby="pr-h-svc"><div class="pr-sec-h"><h2 id="pr-h-svc">${T("সেবা ও দাম", "Services & prices")}</h2><p>${T("যেভাবে আমাদের সাথে কাজ করতে পারেন", "Every way you can work with us")}</p></div>
