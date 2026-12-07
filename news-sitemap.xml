@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/budgetary-expenditure-jumps-30-in-q1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:03:07.787Z</news:publication_date>
+      <news:title>প্রথম ত্রৈমাসিকে বাজেটের ব্যয় ৩০% বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/budgetary-expenditure-jumps-30-in-q1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:03:07.787Z</news:publication_date>
+      <news:title>Budgetary expenditure jumps 30% in Q1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/moody-s-warns-bangladesh-s-banks-in-very-weak-shape</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:02:07.826Z</news:publication_date>
+      <news:title>বাংলাদেশের ব্যাংকগুলোকে ‘অত্যন্ত দুর্বল’ অবস্থায় সতর্ক করেছে মুডিজ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/moody-s-warns-bangladesh-s-banks-in-very-weak-shape</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:02:07.826Z</news:publication_date>
+      <news:title>Moody’s warns Bangladesh’s banks in ‘very weak’ shape</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/oil-rises-over-1-a-barrel</loc>
     <news:news>
       <news:publication>
@@ -2550,28 +2594,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T19:03:06.019Z</news:publication_date>
       <news:title>Workers barely afford three meals a day for families</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-satellite-company-earns-tk243cr-posts-second-straight-profi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:02:05.590Z</news:publication_date>
-      <news:title>বাংলাদেশ স্যাটেলাইট কোম্পানি ২৪৩ কোটি টাকা আয় করেছে, অর্ধেক ব্যবহার ক্ষমতা সত্ত্বেও টানা দ্বিতীয় লাভ করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-satellite-company-earns-tk243cr-posts-second-straight-profi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:02:05.590Z</news:publication_date>
-      <news:title>Bangladesh Satellite Company earns Tk243cr, posts second straight profit despite half-used capacity</news:title>
     </news:news>
   </url>
 </urlset>
