@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/pan-pacific-sonargaon-launches-winter-barbecue-nights</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:04:09.118Z</news:publication_date>
+      <news:title>প্যান প্যাসিফিক সোনারগাঁও শীতকালীন বারবিকিউ রাত চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pan-pacific-sonargaon-launches-winter-barbecue-nights</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:04:09.118Z</news:publication_date>
+      <news:title>Pan Pacific Sonargaon launches winter barbecue nights</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/standard-chartered-restores-digital-banking-services-in-some-countries</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:03:04.697Z</news:publication_date>
+      <news:title>স্ট্যান্ডার্ড চার্টার্ড কিছু দেশে বিভ্রাটের পরে ডিজিটাল ব্যাংকিং পরিষেবা পুনরুদ্ধার করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/standard-chartered-restores-digital-banking-services-in-some-countries</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:03:04.697Z</news:publication_date>
+      <news:title>Standard Chartered restores digital banking services in some countries after outage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:02:07.381Z</news:publication_date>
+      <news:title>নতুন ইউএস চিপ এশিয়া এআই ডেটা সেন্টারের অর্থায়নের কঠোর ব্যাঙ্ক স্ক্রুটিনিকে প্রম্পট করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:02:07.381Z</news:publication_date>
+      <news:title>New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/btrc-to-cut-sim-limit-to-five-per-nid</loc>
     <news:news>
       <news:publication>
@@ -2088,50 +2154,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T07:32:08.114Z</news:publication_date>
       <news:title>72-year-old Roshan Ara can&#39;t withdraw six savings accounts, tamadi, original and profit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/google-says-gemini-4-neon-usage-hits-record-high</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:03:02.678Z</news:publication_date>
-      <news:title>গুগল বলেছে জেমিনি ৪ নিয়ন ব্যবহার রেকর্ড সর্বোচ্চ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/google-says-gemini-4-neon-usage-hits-record-high</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:03:02.678Z</news:publication_date>
-      <news:title>Google says Gemini 4 Neon usage hits record high</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/thai-food-festival-begins-at-the-westin-dhaka</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:02:05.152Z</news:publication_date>
-      <news:title>ওয়েস্টিন ঢাকায় শুরু হয়েছে থাই ফুড ফেস্টিভ্যাল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/thai-food-festival-begins-at-the-westin-dhaka</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:02:05.152Z</news:publication_date>
-      <news:title>Thai food festival begins at The Westin Dhaka</news:title>
     </news:news>
   </url>
 </urlset>
