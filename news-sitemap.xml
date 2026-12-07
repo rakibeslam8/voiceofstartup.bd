@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:32:06.393Z</news:publication_date>
+      <news:title>সাইবার অ্যাটাকগুলি এশিয়া ইনকর্পোরেটেড, ফ্যাক্টরি ফ্লোর থেকে আইপিও প্ল্যান পর্যন্ত ব্যাহত করে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:32:06.393Z</news:publication_date>
+      <news:title>Cyberattacks hamper Asia Inc, from factory floors to IPO plans</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-the-global-financial-system-will-change-in-china-s-embridge-altern</loc>
     <news:news>
       <news:publication>
