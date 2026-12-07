@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/btrc-to-cut-sim-limit-to-five-per-nid</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:33:10.011Z</news:publication_date>
+      <news:title>প্রতি এনআইডি সিমের সীমা পাঁচে নামিয়ে আনবে বিটিআরসি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/btrc-to-cut-sim-limit-to-five-per-nid</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:33:10.011Z</news:publication_date>
+      <news:title>BTRC to cut SIM limit to five per NID</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nrb-bank-disbursement-of-agricultural-loans-in-durgapur-rajshahi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:32:05.757Z</news:publication_date>
+      <news:title>রাজশাহীর দুর্গাপুরে এনআরবি ব্যাংকের কৃষিঋণ বিতরণ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nrb-bank-disbursement-of-agricultural-loans-in-durgapur-rajshahi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:32:05.757Z</news:publication_date>
+      <news:title>NRB Bank disbursement of agricultural loans in Durgapur, Rajshahi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-to-seek-duty-free-access-for-us-cotton-based-garments-at-ta</loc>
     <news:news>
       <news:publication>
@@ -2088,50 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T07:02:05.152Z</news:publication_date>
       <news:title>Thai food festival begins at The Westin Dhaka</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/google-and-mozilla-to-move-away-from-a-key-encryption-standard</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T06:35:05.461Z</news:publication_date>
-      <news:title>Google এবং Mozilla একটি মূল এনক্রিপশন স্ট্যান্ডার্ড থেকে দূরে সরে যেতে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/google-and-mozilla-to-move-away-from-a-key-encryption-standard</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T06:35:05.461Z</news:publication_date>
-      <news:title>Google and Mozilla to move away from a key encryption standard</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangla-qr-gains-little-ground-as-cash-remains-king</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T06:33:08.679Z</news:publication_date>
-      <news:title>নগদ রাজা হিসাবে বাংলা কিউআর সামান্য জায়গা লাভ করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangla-qr-gains-little-ground-as-cash-remains-king</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T06:33:08.679Z</news:publication_date>
-      <news:title>Bangla QR gains little ground as cash remains king</news:title>
     </news:news>
   </url>
 </urlset>
