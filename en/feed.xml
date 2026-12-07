@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:02:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:32:05 GMT</lastBuildDate>
+    <item>
+      <title>Inflation falls to 7.97% in Nov, lowest in 52 months</title>
+      <link>https://www.voiceofstartup.bd/en/read/inflation-falls-to-7-97-in-nov-lowest-in-52-months</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/inflation-falls-to-7-97-in-nov-lowest-in-52-months</guid>
+      <pubDate>Mon, 07 Dec 2026 11:32:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Non-food inflation fell to 9.26% in November from 9.89% in October, helping bring overall inflation below 8%, despite a slight rise in food inflation.</description>
+    </item>
     <item>
       <title>Amy: There is a journey before reaching the destination</title>
       <link>https://www.voiceofstartup.bd/en/read/amy-there-is-a-journey-before-reaching-the-destination</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 18:09:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>In a sign of mounting financial stress ‌for American farmers, the US Department of Agriculture forecast this week that farm income would drop nearly 15 percent this year after adjusting for inflation, with direct government payments rising to account for more than one-quarter of their income.</description>
-    </item>
-    <item>
-      <title>Grid investment is the next big energy boom</title>
-      <link>https://www.voiceofstartup.bd/en/read/grid-investment-is-the-next-big-energy-boom</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/grid-investment-is-the-next-big-energy-boom</guid>
-      <pubDate>Sun, 06 Dec 2026 18:08:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The next phase of the energy transition won’t simply be about adding more renewable power to the electricity grid. It’ll be about making the grid itself work better.</description>
     </item>
   </channel>
 </rss>
