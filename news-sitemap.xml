@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/oil-rises-over-1-a-barrel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:43:05.265Z</news:publication_date>
+      <news:title>তেলের দাম ব্যারেলপ্রতি ১ ডলারের বেশি বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oil-rises-over-1-a-barrel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:43:05.265Z</news:publication_date>
+      <news:title>Oil rises over $1 a barrel</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/taiwan-reviews-chip-export-controls-after-nvidia-scandal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:42:05.374Z</news:publication_date>
+      <news:title>এনভিডিয়া কেলেঙ্কারির পর চিপ রপ্তানি নিয়ন্ত্রণ খতিয়ে দেখছে তাইওয়ান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/taiwan-reviews-chip-export-controls-after-nvidia-scandal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:42:05.374Z</news:publication_date>
+      <news:title>Taiwan reviews chip export controls after Nvidia scandal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/tesla-spacex-call-off-mega-merger-talks-over-valuation-deadlock</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:40:05.202Z</news:publication_date>
+      <news:title>মূল্যায়ন নিয়ে অচলাবস্থায় একীভূতকরণ আলোচনা বাতিল করল টেসলা ও স্পেসএক্স</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tesla-spacex-call-off-mega-merger-talks-over-valuation-deadlock</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:40:05.202Z</news:publication_date>
+      <news:title>Tesla, SpaceX call off mega-merger talks over valuation deadlock</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/high-fuel-prices-fail-to-lift-asian-refiners-profits</loc>
     <news:news>
       <news:publication>
@@ -8,7 +74,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-07T17:39:06.726Z</news:publication_date>
-      <news:title>উচ্চ জ্বালানির দাম এশিয়ান রিফাইনারদের মুনাফা তুলতে ব্যর্থ হয়েছে</news:title>
+      <news:title>জ্বালানির উচ্চমূল্যেও এশীয় শোধনাগারগুলোর মুনাফা বাড়ছে না</news:title>
     </news:news>
   </url>
   <url>
@@ -30,7 +96,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-07T17:37:04.623Z</news:publication_date>
-      <news:title>এলডিসি গ্র্যাজুয়েশনের জন্য শক্তিশালী আইপি সুরক্ষা কী</news:title>
+      <news:title>এলডিসি উত্তরণে জোরদার মেধাস্বত্ব সুরক্ষা জরুরি</news:title>
     </news:news>
   </url>
   <url>
@@ -52,7 +118,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-07T17:36:05.602Z</news:publication_date>
-      <news:title>প্রাইম ব্যাংক ৩৭ জন ইনক্লুসিভ ব্যাংকিং প্রশিক্ষকের প্রশিক্ষণে নেতৃত্ব দিচ্ছে</news:title>
+      <news:title>প্রাইম ব্যাংকের নেতৃত্বে ৩৭ জন অন্তর্ভুক্তিমূলক ব্যাংকিং প্রশিক্ষক তৈরি</news:title>
     </news:news>
   </url>
   <url>
