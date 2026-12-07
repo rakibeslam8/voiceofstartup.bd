@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:37:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:32:11 GMT</lastBuildDate>
+    <item>
+      <title>China&#39;s battle for technological independence</title>
+      <link>https://www.voiceofstartup.bd/en/read/china-s-battle-for-technological-independence</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/china-s-battle-for-technological-independence</guid>
+      <pubDate>Mon, 07 Dec 2026 15:32:11 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>How US restrictions pushed Huawei to develop domestic technology as China struggles to achieve semiconductor independence.</description>
+    </item>
     <item>
       <title>$300 card limit applies only to general online purchases: Bangladesh Bank</title>
       <link>https://www.voiceofstartup.bd/en/read/300-card-limit-applies-only-to-general-online-purchases-bangladesh-ban</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 07:03:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Standard Chartered did not provide ⁠details on the security measures that prompted the suspension.</description>
-    </item>
-    <item>
-      <title>New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing</title>
-      <link>https://www.voiceofstartup.bd/en/read/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre</guid>
-      <pubDate>Mon, 07 Dec 2026 07:02:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The rules, effective November 19, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/china-s-battle-for-technological-independence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:32:11.340Z</news:publication_date>
+      <news:title>প্রযুক্তিগত স্বাধীনতার জন্য চীনের যুদ্ধ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/china-s-battle-for-technological-independence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:32:11.340Z</news:publication_date>
+      <news:title>China&#39;s battle for technological independence</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/300-card-limit-applies-only-to-general-online-purchases-bangladesh-ban</loc>
     <news:news>
       <news:publication>
@@ -2374,28 +2396,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T16:03:06.512Z</news:publication_date>
       <news:title>Chinese college seeks skills training partnerships with Bangladeshi industries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nov-unrest-to-cost-factories-tk-2-150cr-in-unproductive-wages-bgmea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T15:32:07.781Z</news:publication_date>
-      <news:title>নভেম্বরের অস্থিরতায় কারখানায় অনুৎপাদনশীল মজুরিতে ২,১৫০ কোটি টাকা খরচ: বিজিএমইএ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nov-unrest-to-cost-factories-tk-2-150cr-in-unproductive-wages-bgmea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T15:32:07.781Z</news:publication_date>
-      <news:title>Nov unrest to cost factories Tk 2,150cr in unproductive wages: BGMEA</news:title>
     </news:news>
   </url>
 </urlset>
