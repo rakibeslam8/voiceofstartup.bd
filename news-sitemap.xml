@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:02:07.953Z</news:publication_date>
+      <news:title>স্যাম অল্টম্যান বলেছেন এআই বিতর্ক &quot;অত্যধিক সাই-ফাই এবং যথেষ্ট বিরক্তিকর নয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:02:07.953Z</news:publication_date>
+      <news:title>AI debate is &quot;too sci-fi and not enough boring&quot;, says Sam Altman</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/production-increased-in-large-factories-decreased-in-small-factories</loc>
     <news:news>
       <news:publication>
@@ -2110,28 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T10:32:05.572Z</news:publication_date>
       <news:title>Compliance key to investment and growth, not a burden: Amir Khosru</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/there-will-be-no-disruption-in-the-supply-of-clothes-the-commerce-mini</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T10:02:07.193Z</news:publication_date>
-      <news:title>পোশাক সরবরাহে বিঘ্ন হবে না, ক্রেতাদের আশ্বস্ত করলেন বাণিজ্যমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/there-will-be-no-disruption-in-the-supply-of-clothes-the-commerce-mini</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T10:02:07.193Z</news:publication_date>
-      <news:title>There will be no disruption in the supply of clothes, the commerce minister assured the buyers</news:title>
     </news:news>
   </url>
 </urlset>

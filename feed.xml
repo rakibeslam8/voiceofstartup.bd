@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:02:07 GMT</lastBuildDate>
+    <item>
+      <title>স্যাম অল্টম্যান বলেছেন এআই বিতর্ক &quot;অত্যধিক সাই-ফাই এবং যথেষ্ট বিরক্তিকর নয়</title>
+      <link>https://www.voiceofstartup.bd/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</guid>
+      <pubDate>Mon, 07 Dec 2026 10:02:07 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ওপেনএআই সিইও স্যাম অল্টম্যানের মতে, কৃত্রিম বুদ্ধিমত্তা সম্পর্কে জনসাধারণের কথোপকথন ভুল বিপদের উপর স্থির হয়েছে।</description>
+    </item>
     <item>
       <title>বড় কারখানায় উৎপাদন বেড়েছে, ছোট কারখানায় কমেছে</title>
       <link>https://www.voiceofstartup.bd/read/production-increased-in-large-factories-decreased-in-small-factories</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 18:03:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ডিএইচএল এক্সপ্রেস একটি ১০-ওয়ার্কস্টেশন কম্পিউটার ল্যাব স্থাপন এবং ওডোমো বাংলাদেশ ফাউন্ডেশনের দুটি ক্যাম্পাসে একটি ৫-কিলোওয়াট সৌর বিদ্যুৎ সিস্টেম ইনস্টল করার জন্য তহবিল দান করেছে, যা মোজার স্কুল পরিচালনা করে।</description>
-    </item>
-    <item>
-      <title>IPDC ফাইন্যান্স ৪৫ বছর আস্থা, উদ্ভাবন এবং শ্রেষ্ঠত্ব উদযাপন করে</title>
-      <link>https://www.voiceofstartup.bd/read/ipdc-finance-celebrates-45-years-of-trust-innovation-and-excellence</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ipdc-finance-celebrates-45-years-of-trust-innovation-and-excellence</guid>
-      <pubDate>Sun, 06 Dec 2026 18:02:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আইপিডিসি ফাইন্যান্স সম্প্রতি রেডিসন ব্লু ঢাকা ওয়াটার গার্ডেনে আয়োজিত একটি ইভেন্টে তার ৪৫তম বার্ষিকী উদযাপন করেছে, যা বাংলাদেশের আর্থিক খাতে তার বিশ্বাস, উদ্ভাবন এবং অবদানের উত্তরাধিকারের একটি উল্লেখযোগ্য মাইলফলক চিহ্নিত করেছে।</description>
     </item>
   </channel>
 </rss>

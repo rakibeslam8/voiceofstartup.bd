@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:02:07 GMT</lastBuildDate>
+    <item>
+      <title>AI debate is &quot;too sci-fi and not enough boring&quot;, says Sam Altman</title>
+      <link>https://www.voiceofstartup.bd/en/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</guid>
+      <pubDate>Mon, 07 Dec 2026 10:02:07 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>The public conversation about artificial intelligence has fixated on the wrong dangers, according to OpenAI CEO Sam Altman.</description>
+    </item>
     <item>
       <title>Production increased in large factories, decreased in small factories</title>
       <link>https://www.voiceofstartup.bd/en/read/production-increased-in-large-factories-decreased-in-small-factories</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 18:03:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>DHL Express has donated funds to establish a 10-workstation computer lab and install a 5-kilowatt solar power system at two campuses of Odommo Bangladesh Foundation, which operates Mojar School.</description>
-    </item>
-    <item>
-      <title>IPDC Finance celebrates 45 years of trust, innovation and excellence</title>
-      <link>https://www.voiceofstartup.bd/en/read/ipdc-finance-celebrates-45-years-of-trust-innovation-and-excellence</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ipdc-finance-celebrates-45-years-of-trust-innovation-and-excellence</guid>
-      <pubDate>Sun, 06 Dec 2026 18:02:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>IPDC Finance recently celebrated its 45th anniversary at an event held at Radisson Blu Dhaka Water Garden, marking a significant milestone in its legacy of trust, innovation, and contribution to Bangladesh’s financial sector.</description>
     </item>
   </channel>
 </rss>
