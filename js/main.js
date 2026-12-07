@@ -76,8 +76,6 @@
   const NAV = [
     { href: "/", bn: "হোম", en: "Home" },
     { href: "/news", bn: "সংবাদ", en: "News" },
-    { href: "/funding", bn: "ফান্ডিং", en: "Funding" },
-    { href: "/founder-stories", bn: "ফাউন্ডার স্টোরি", en: "Founder Stories" },
     { href: "/competition", bn: "প্রতিযোগিতা", en: "Competition" },
     { href: "/companies", bn: "কোম্পানি", en: "Companies" },
     { href: "/contact", bn: "যোগাযোগ", en: "Contact" },

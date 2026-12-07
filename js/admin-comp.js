@@ -30,13 +30,14 @@ window.VOSB_ADMIN_COMP = function (X) {
   }
 
   const STAGES = [["draft", "Draft", "Hidden — only you see it."], ["announced", "Announced", "Public sees the batch and dates, but cannot apply yet."], ["applying", "Applications open", "Founders can apply (within the apply dates)."],
-    ["reviewing", "Review", "Applications closed. You review and approve. Applicants are told about every decision."], ["voting", "Voting", "Approved startups go public; people can vote (within the vote dates)."],
-    ["pitching", "Pitch round", "Voting closed for new votes; you hold the pitches and enter marks. Marks become visible if “marks public” is on."],
-    ["results", "Results", "Winners shown. Certificates are created automatically for every approved founder and team member."], ["closed", "Closed", "Finished. Everything stays visible; nothing new."]];
+    ["reviewing", "Preliminary selection", "Round 1. Applications closed. You review and approve, then choose who goes to the final (Applications tab → Preliminary selection). Applicants are told about every decision."], ["voting", "Final · Voting", "Round 2. Only startups selected for the final go public; people can vote (within the vote dates)."],
+    ["pitching", "Final · Pitch round", "Voting closed for new votes; you hold the pitches and enter marks for the finalists. Marks become visible if “marks public” is on."],
+    ["results", "Results", "Winners shown. Certificates are created automatically for every approved founder and team member — also those not selected for the final (participation certificate)."], ["closed", "Closed", "Finished. Everything stays visible; nothing new."]];
   const STG_L = Object.fromEntries(STAGES.map((s) => [s[0], s[1]]));
   const SEASONS = { spring: ["Spring", "স্প্রিং", "SP", "🌱"], summer: ["Summer", "সামার", "SU", "☀️"], fall: ["Fall", "ফল", "FA", "🍂"] };
   const TIERS = { alpha: ["Alpha", "আলফা", "A"], bravo: ["Bravo", "ব্রাভো", "B"] };
   const APP_ST = { draft: "Draft", submitted: "Submitted", under_review: "Under review", changes_requested: "Changes asked", approved: "Approved", waitlist: "Waiting list", rejected: "Rejected", withdrawn: "Withdrawn" };
+  const PRE_ST = { pending: "Preliminary: to decide", selected: "Selected for final ⭐", not_selected: "Not selected" }, PRE_CLS = { pending: "cm-wait", selected: "cm-ok", not_selected: "cm-off" };
   const APP_CLS = { draft: "cm-off", submitted: "cm-wait", under_review: "cm-wait", changes_requested: "cm-warn", approved: "cm-ok", waitlist: "cm-warn", rejected: "cm-bad", withdrawn: "cm-off" };
   const PAY_ST = { none: "Unpaid", pending: "Check payment", verified: "Paid", rejected: "Payment rejected", waived: "Fee waived" };
   const PAY_CLS = { none: "cm-off", pending: "cm-wait", verified: "cm-ok", rejected: "cm-bad", waived: "cm-ok" };
@@ -206,7 +207,7 @@ window.VOSB_ADMIN_COMP = function (X) {
         <h3 class="cm-h3">Winner perks <small class="muted">(shown on the page; you tick them off per winner later)</small></h3>${perkRows(isNew ? [] : d.perks)}
         ${isNew ? `<p class="muted" style="font-size:.85rem">A new batch starts with the 5 standard perks (media coverage, soft launch, certificate, company listing, prizes) — edit them later here.</p>` : ""}
         <h3 class="cm-h3">Visibility</h3>${chk("bf-published", "Published (public can see this batch)", d.published)}
-        <p class="muted" style="font-size:.85rem">The stage (Draft → … → Closed) is moved on the batch Overview page.</p>`,
+        <p class="muted" style="font-size:.85rem">The public sees a batch only when it is <b>Published</b> <i>and</i> its stage is not <b>Draft</b>. If you tick Published on a Draft batch, it is moved to <b>Announced</b> (“coming soon”) automatically. Later stages (Applications open → … → Closed) are moved on the batch Overview page.</p>`,
       onOpen: (bg) => {
         const g = (id) => bg.querySelector("#" + id);
         const jw = g("bf-judge_weight"); jw.addEventListener("input", () => { const n = num(jw.value); g("bf-vw").textContent = Number.isFinite(n) ? String(100 - n) : "?"; });
@@ -234,14 +235,17 @@ window.VOSB_ADMIN_COMP = function (X) {
         if (row.apply_start && row.apply_end && row.apply_end < row.apply_start) throw new Error("Applications must close after they open.");
         if (row.vote_start && row.vote_end && row.vote_end < row.vote_start) throw new Error("Voting must close after it opens.");
         if (row.pitch_start && row.pitch_end && row.pitch_end < row.pitch_start) throw new Error("Pitches must end after they start.");
+        let advanced = false;
         if (isNew) {
           const y = Number(g("bf-year")), s = g("bf-season"), t = g("bf-tier");
-          Object.assign(row, { year: y, season: s, tier: t, slug: `${s}-${t}-${y}`, code: `${SEASONS[s][2]}${TIERS[t][2]}${String(y).slice(2)}`, stage: "draft" });
+          advanced = !!row.published;
+          Object.assign(row, { year: y, season: s, tier: t, slug: `${s}-${t}-${y}`, code: `${SEASONS[s][2]}${TIERS[t][2]}${String(y).slice(2)}`, stage: row.published ? "announced" : "draft" });
           if (all.some((x) => x.year === y && x.season === s && x.tier === t)) throw new Error("This batch already exists.");
-          must(await sb.from("comp_batches").insert(row)); toast("Batch created ✓ — open it to set up the form and go live.", "ok");
+          must(await sb.from("comp_batches").insert(row)); toast(advanced ? "Batch created ✓ — it is live as “Announced” (coming soon). Open it to set up the form." : "Batch created ✓ — open it to set up the form and go live.", "ok");
         } else {
           row.perks = readPerks(bg);
-          must(await sb.from("comp_batches").update(row).eq("id", b.id)); toast("Saved ✓", "ok");
+          if (row.published && b.stage === "draft") { row.stage = "announced"; advanced = true; }
+          must(await sb.from("comp_batches").update(row).eq("id", b.id)); toast(advanced ? "Saved ✓ — the batch was in Draft, so it is now “Announced” and visible to the public." : "Saved ✓", "ok");
         }
         batchCache = null;
       },
@@ -259,7 +263,8 @@ window.VOSB_ADMIN_COMP = function (X) {
     if (!view.isConnected) return;
     const by = s.by_status || {}, si = STAGES.findIndex((x) => x[0] === b.stage);
     const applied = Object.entries(by).filter(([k]) => !["draft", "withdrawn"].includes(k)).reduce((a, [, c]) => a + c, 0);
-    const warns = [];
+    const warns = [], pre = s.prelim || {};
+    if (b.published && b.stage === "draft") warns.push("This batch is <b>Published</b> but still in the <b>Draft</b> stage, so the public cannot see it yet. Move it to <b>Announced</b> below.");
     if (!b.published) warns.push("This batch is <b>not published</b> — the public cannot see it. Edit the batch and tick “Published” when ready.");
     if (b.stage === "applying" && b.apply_end && new Date(b.apply_end) < new Date()) warns.push("The stage is “Applications open” but the apply dates have passed, so nobody can apply. Move to Review.");
     if (b.stage === "voting" && b.vote_end && new Date(b.vote_end) < new Date()) warns.push("The stage is “Voting” but the vote end date has passed — votes are closed. Move to the Pitch round.");
@@ -271,13 +276,14 @@ window.VOSB_ADMIN_COMP = function (X) {
         <div class="cm-move">${fld("ov-stage", "Move this batch to", sel("ov-stage", STAGES.map((x) => [x[0], x[1]]), b.stage))}<button type="button" class="b b-orange" data-a="stage">Change stage</button></div></div>
       <div class="tiles six"><div class="tile"><small>Applied</small><b>${fmtN(applied)}</b></div><div class="tile g"><small>Approved</small><b>${fmtN(by.approved || 0)}</b></div><div class="tile r"><small>To review</small><b>${fmtN((by.submitted || 0) + (by.under_review || 0))}</b></div><div class="tile"><small>Waiting list</small><b>${fmtN(by.waitlist || 0)}</b></div><div class="tile r"><small>Payments to check</small><b>${fmtN(s.pay_pending || 0)}</b></div><div class="tile k"><small>Fees verified</small><b>${esc(bdt(s.pay_verified))}</b></div></div>
       <div class="tiles six"><div class="tile"><small>Votes</small><b>${fmtN(s.votes || 0)}</b></div><div class="tile"><small>Voters</small><b>${fmtN(s.voters || 0)}</b></div><div class="tile"><small>Votes removed</small><b>${fmtN(s.voided || 0)}</b></div><div class="tile"><small>Scored by judges</small><b>${fmtN(s.scored || 0)}</b></div><div class="tile g"><small>Winners</small><b>${fmtN(s.winners || 0)}</b></div><div class="tile"><small>Certificates</small><b>${fmtN(s.certs || 0)}</b></div></div>
+      <div class="tiles six"><div class="tile r"><small>Preliminary: to decide</small><b>${fmtN(pre.pending || 0)}</b></div><div class="tile g"><small>Selected for final</small><b>${fmtN(pre.selected || 0)}</b></div><div class="tile"><small>Not selected</small><b>${fmtN(pre.not_selected || 0)}</b></div></div>
       <div class="card"><h2>Post an update <small class="muted">— shown on the public “Updates” tab</small></h2><p class="muted">Use it for announcements: extended dates, new rules, pitch schedule, winners…</p><button type="button" class="b b-orange b-sm" data-a="post">📣 Write an update</button>
         ${ups.length ? `<ol class="cm-tl">${ups.map((e) => `<li><time>${esc(fmtDT(e.created_at))}</time><b>${esc(e.title_en)}</b>${e.body_en ? `<span class="muted"> — ${esc(e.body_en)}</span>` : ""}</li>`).join("")}</ol>` : ""}</div>`;
     view._h.edit = () => batchForm(b, batchCache || []).then((ok) => ok && viewOverview(view, id));
     view._h.stage = (btn) => busy(btn, async () => {
       const to = $("#ov-stage", view).value; if (to === b.stage) return toast("The batch is already in this stage.", "ok");
-      const eff = { announced: "The batch becomes visible (if published) as “coming soon”.", applying: "Founders can start applying.", reviewing: "Applications close. Every applicant is told their application is being reviewed.", voting: "Approved startups become public and voting opens. Applicants are told.", pitching: "The pitch round begins; applicants are told.", results: "Results are shown and a certificate is created for every approved founder and team member. Applicants are told.", closed: "The batch is finished.", draft: "The batch goes back to hidden." }[to] || "";
-      if (!(await modal({ title: `Move to “${STG_L[to]}”?`, body: eff + (STAGES.findIndex((x) => x[0] === to) < si ? " You are moving BACK — public pages change immediately." : ""), ok: "Change stage", danger: STAGES.findIndex((x) => x[0] === to) < si }))) return;
+      const eff = { announced: "The batch becomes visible (if published) as “coming soon”.", applying: "Founders can start applying.", reviewing: "Applications close and the preliminary selection starts. Every applicant is told their application is being reviewed.", voting: "The final starts: startups selected for the final become public and voting opens. Applicants are told.", pitching: "The final pitch round begins; applicants are told.", results: "Results are shown and a certificate is created for every approved founder and team member (also those not selected for the final). Applicants are told.", closed: "The batch is finished.", draft: "The batch goes back to hidden." }[to] || "";
+      if (!(await modal({ title: `Move to “${STG_L[to]}”?`, body: eff + (["voting", "pitching", "results"].includes(to) && !(pre.selected > 0) ? "\n\n⚠ No startup is selected for the final yet, so the public list will be empty. Go to Applications → Preliminary selection first." : "") + (STAGES.findIndex((x) => x[0] === to) < si ? " You are moving BACK — public pages change immediately." : ""), ok: "Change stage", danger: STAGES.findIndex((x) => x[0] === to) < si }))) return;
       must(await sb.from("comp_batches").update({ stage: to }).eq("id", id)); batchCache = null; toast("Stage changed ✓", "ok"); await viewOverview(view, id);
     });
     view._h.post = () => dialog({ title: "Post an update", ok: "Publish update", html: `${two(fld("up-te", "Title (English)", inp("up-te", "", 'maxlength="200"')), fld("up-tb", "শিরোনাম (বাংলা)", inp("up-tb", "", 'maxlength="200"')))}${two(fld("up-be", "Details (English)", txt("up-be", "", 3, 1000)), fld("up-bb", "বিস্তারিত (বাংলা)", txt("up-bb", "", 3, 1000)))}${chk("up-n", "Also send a notification to every applicant of this batch", false)}`,
@@ -361,7 +367,7 @@ window.VOSB_ADMIN_COMP = function (X) {
   }
 
   /* ================================================================= APPLICATIONS ================================================================= */
-  const APP_COLS = "id,user_id,status,startup_name,tagline,founder_name,phone,division,district,stage,industry,applicant_type,logo_url,pay_status,pay_amount,pay_method,pay_trx,hidden,votes_count,judge_total,result,rank,submitted_at,approved_at,created_at,updated_at";
+  const APP_COLS = "id,user_id,status,prelim,prelim_note,startup_name,tagline,founder_name,phone,division,district,stage,industry,applicant_type,logo_url,pay_status,pay_amount,pay_method,pay_trx,hidden,votes_count,judge_total,result,rank,submitted_at,approved_at,created_at,updated_at";
   async function viewApps(view, id) {
     bind(view);
     const b = await batchRow(id);
@@ -374,9 +380,10 @@ window.VOSB_ADMIN_COMP = function (X) {
     const st = { f: "todo", pay: "all", q: "", shown: 40, sel: new Set() };
     const cnt = (fn) => rows.filter(fn).length;
     const todo = (r) => ["submitted", "under_review"].includes(r.status), payq = (r) => r.pay_status === "pending" && r.status !== "withdrawn" && r.status !== "draft";
-    const FILTERS = [["todo", "To review", cnt(todo)], ["pay", "Payment to check", cnt(payq)], ["changes_requested", "Changes asked", cnt((r) => r.status === "changes_requested")], ["approved", "Approved", cnt((r) => r.status === "approved")], ["waitlist", "Waiting list", cnt((r) => r.status === "waitlist")], ["rejected", "Rejected", cnt((r) => r.status === "rejected")], ["draft", "Drafts", cnt((r) => r.status === "draft")], ["withdrawn", "Withdrawn", cnt((r) => r.status === "withdrawn")], ["all", "All", rows.length]];
+    const FILTERS = [["todo", "To review", cnt(todo)], ["pay", "Payment to check", cnt(payq)], ["changes_requested", "Changes asked", cnt((r) => r.status === "changes_requested")], ["approved", "Approved", cnt((r) => r.status === "approved")], ["pre_pending", "⭐ Preliminary: to decide", cnt((r) => r.status === "approved" && r.prelim === "pending")], ["pre_selected", "Selected for final", cnt((r) => r.status === "approved" && r.prelim === "selected")], ["pre_not", "Not selected", cnt((r) => r.status === "approved" && r.prelim === "not_selected")], ["waitlist", "Waiting list", cnt((r) => r.status === "waitlist")], ["rejected", "Rejected", cnt((r) => r.status === "rejected")], ["draft", "Drafts", cnt((r) => r.status === "draft")], ["withdrawn", "Withdrawn", cnt((r) => r.status === "withdrawn")], ["all", "All", rows.length]];
     const match = (r) => {
-      if (st.f === "todo" ? !todo(r) : st.f === "pay" ? !payq(r) : st.f !== "all" && r.status !== st.f) return false;
+      const apr = r.status === "approved";
+      if (st.f === "todo" ? !todo(r) : st.f === "pay" ? !payq(r) : st.f === "pre_pending" ? !(apr && r.prelim === "pending") : st.f === "pre_selected" ? !(apr && r.prelim === "selected") : st.f === "pre_not" ? !(apr && r.prelim === "not_selected") : st.f !== "all" && r.status !== st.f) return false;
       const q = st.q.toLowerCase(); if (!q) return true;
       return [r.startup_name, r.founder_name, r.phone, r.pay_trx, r.district, r.tagline].some((x) => String(x || "").toLowerCase().includes(q));
     };
@@ -388,10 +395,10 @@ window.VOSB_ADMIN_COMP = function (X) {
       const l = rows.filter(match), vis = l.slice(0, st.shown);
       $("#list", view).innerHTML = vis.length ? vis.map((r) => `<div class="row cm-app ${r.hidden ? "dim" : ""}"><label class="cm-ck"><input type="checkbox" data-a="ck" data-id="${esc(r.id)}" ${st.sel.has(r.id) ? "checked" : ""} aria-label="Select"></label>
         <div class="ti" data-a="open" data-id="${esc(r.id)}" role="button" tabindex="0"><h3>${esc(r.startup_name)} <small class="muted">· ${esc(r.founder_name || "—")}</small></h3>
-        <div class="meta">${pill(APP_CLS[r.status], APP_ST[r.status] || r.status)}${r.status !== "draft" && (Number(b.entry_fee) > 0 || r.pay_status !== "none") ? pill(PAY_CLS[r.pay_status], PAY_ST[r.pay_status]) : ""}${r.hidden ? pill("paused", "Hidden") : ""}<span>📍 ${esc([r.district, r.division].filter(Boolean).join(", ") || "—")}</span><span>📞 ${esc(r.phone || "—")}</span>${r.submitted_at ? `<span>📅 ${esc(fmtD(r.submitted_at))}</span>` : ""}${r.pay_trx ? `<span>TrxID <code class="co-trx">${esc(r.pay_trx)}</code></span>` : ""}${r.status === "approved" ? `<span>🗳 ${fmtN(r.votes_count)}</span>${r.judge_total != null ? `<span>🎯 ${esc(String(r.judge_total))}</span>` : ""}` : ""}</div></div>
+        <div class="meta">${pill(APP_CLS[r.status], APP_ST[r.status] || r.status)}${r.status === "approved" ? pill(PRE_CLS[r.prelim] || "cm-wait", PRE_ST[r.prelim] || PRE_ST.pending) : ""}${r.status !== "draft" && (Number(b.entry_fee) > 0 || r.pay_status !== "none") ? pill(PAY_CLS[r.pay_status], PAY_ST[r.pay_status]) : ""}${r.hidden ? pill("paused", "Hidden") : ""}<span>📍 ${esc([r.district, r.division].filter(Boolean).join(", ") || "—")}</span><span>📞 ${esc(r.phone || "—")}</span>${r.submitted_at ? `<span>📅 ${esc(fmtD(r.submitted_at))}</span>` : ""}${r.pay_trx ? `<span>TrxID <code class="co-trx">${esc(r.pay_trx)}</code></span>` : ""}${r.status === "approved" ? `<span>🗳 ${fmtN(r.votes_count)}</span>${r.judge_total != null ? `<span>🎯 ${esc(String(r.judge_total))}</span>` : ""}` : ""}</div></div>
         <div class="acts"><button type="button" class="b b-orange b-sm" data-a="open" data-id="${esc(r.id)}">Review</button></div></div>`).join("") : `<div class="empty"><b>Nothing here</b>${st.f === "todo" ? "No applications are waiting for review 🎉" : "No applications match."}</div>`;
       $("#more", view).innerHTML = l.length > vis.length ? `<button type="button" class="b b-line" data-a="more">Show more (${vis.length} of ${l.length})</button>` : "";
-      const n = st.sel.size, bk = $("#bulk", view); bk.hidden = !n; bk.innerHTML = n ? `<b>${n} selected</b><button type="button" class="b b-green b-sm" data-a="bulk-ok">✓ Approve selected</button><button type="button" class="b b-line b-sm" data-a="bulk-rev">Mark under review</button><button type="button" class="b b-ghost b-sm" data-a="bulk-clear">Clear</button>` : "";
+      const n = st.sel.size, bk = $("#bulk", view); bk.hidden = !n; bk.innerHTML = n ? `<b>${n} selected</b><button type="button" class="b b-green b-sm" data-a="bulk-ok">✓ Approve selected</button><button type="button" class="b b-line b-sm" data-a="bulk-rev">Mark under review</button><span class="cm-sep" aria-hidden="true"></span><button type="button" class="b b-green b-sm" data-a="pre-sel">⭐ Select for final</button><button type="button" class="b b-line b-sm" data-a="pre-not">Not selected</button><button type="button" class="b b-ghost b-sm" data-a="pre-pend">↩ Back to “to decide”</button><button type="button" class="b b-ghost b-sm" data-a="bulk-clear">Clear</button>` : "";
     };
     paint();
     let tq; $("#q", view).addEventListener("input", (e) => { clearTimeout(tq); tq = setTimeout(() => { st.q = e.target.value.trim(); st.shown = 40; paint(); }, 200); });
@@ -407,6 +414,14 @@ window.VOSB_ADMIN_COMP = function (X) {
       toast(`${ok} done${bad.length ? `, ${bad.length} skipped` : ""} ✓`, bad.length ? "err" : "ok"); if (bad.length) await modal({ title: "Some were skipped", body: bad.slice(0, 12).join("\n"), ok: "OK", cancel: "" });
       await viewApps(view, id);
     });
+    const preBulk = (to, label, body) => (btn) => busy(btn, async () => {
+      const ids = [...st.sel]; if (!(await modal({ title: `${label} — ${ids.length} startup${ids.length > 1 ? "s" : ""}?`, body, ok: label, danger: to === "not_selected" }))) return;
+      const r = await rpc("admin_comp_prelim", { p_ids: ids, p_result: to, p_note: null });
+      toast(`${r.changed} updated${r.skipped ? `, ${r.skipped} skipped (not approved, already has votes/marks, or results are out)` : ""} ✓`, r.skipped ? "err" : "ok"); st.sel.clear(); await viewApps(view, id);
+    });
+    view._h["pre-sel"] = preBulk("selected", "Select for final", "These startups go to the final round: they appear on the public Finalists page when voting starts, can get votes, judge marks and win. Each founder gets a notification. Only approved startups can be selected.");
+    view._h["pre-not"] = preBulk("not_selected", "Mark not selected", "These startups will not go to the final. Each founder gets a kind “better luck next time” notification, and still receives a participation certificate when results are announced.");
+    view._h["pre-pend"] = preBulk("pending", "Back to “to decide”", "The preliminary decision is cleared (no notification). Startups that already have votes or marks cannot be changed.");
     view._h["bulk-ok"] = bulk("approved", "Approve"); view._h["bulk-rev"] = bulk("under_review", "Mark under review");
     view._h.open = (c) => appDialog(c.dataset.id, b, fields).then((ch) => ch && viewApps(view, id));
     view._h.csv = (btn) => busy(btn, async () => {
@@ -426,7 +441,7 @@ window.VOSB_ADMIN_COMP = function (X) {
     const showV = (f, v) => v == null || v === "" || (Array.isArray(v) && !v.length) ? `<span class="muted">—</span>` : f.type === "multiselect" ? esc(v.map((x) => optText(f, x)).join(", ")) : ["select", "radio"].includes(f.type) ? esc(optText(f, v)) : f.type === "checkbox" ? (v ? "✓ Yes" : "No") : f.type === "url" ? `<a href="${esc(safeHref(v))}" target="_blank" rel="noopener nofollow">${esc(v)}</a>` : `<span class="cm-pre">${esc(v)}</span>`;
     const kv = (label, inner) => `<div class="cm-kv"><span>${esc(label)}</span><div>${inner}</div></div>`;
     const html = () => `
-      <div class="cm-ah">${a.logo_url ? `<img class="cm-logo" src="${esc(safeHref(a.logo_url))}" alt="" referrerpolicy="no-referrer">` : `<span class="cm-logo ph">${esc((a.startup_name || "?")[0].toUpperCase())}</span>`}<div><h3>${esc(a.startup_name)}</h3><p class="muted">${esc(a.tagline || "")}</p><div class="meta">${pill(APP_CLS[a.status], APP_ST[a.status])}${Number(b.entry_fee) > 0 || a.pay_status !== "none" ? pill(PAY_CLS[a.pay_status], PAY_ST[a.pay_status]) : ""}${a.hidden ? pill("paused", "Hidden") : ""}</div></div></div>
+      <div class="cm-ah">${a.logo_url ? `<img class="cm-logo" src="${esc(safeHref(a.logo_url))}" alt="" referrerpolicy="no-referrer">` : `<span class="cm-logo ph">${esc((a.startup_name || "?")[0].toUpperCase())}</span>`}<div><h3>${esc(a.startup_name)}</h3><p class="muted">${esc(a.tagline || "")}</p><div class="meta">${pill(APP_CLS[a.status], APP_ST[a.status])}${Number(b.entry_fee) > 0 || a.pay_status !== "none" ? pill(PAY_CLS[a.pay_status], PAY_ST[a.pay_status]) : ""}${a.hidden ? pill("paused", "Hidden") : ""}${a.status === "approved" ? pill(PRE_CLS[a.prelim] || "cm-wait", PRE_ST[a.prelim] || PRE_ST.pending) : ""}</div></div></div>
       ${a.status === "draft" || a.status === "withdrawn" ? `<div class="msg info">This application is a <b>${esc(APP_ST[a.status].toLowerCase())}</b> — it cannot be reviewed until the applicant submits it.</div>` : ""}
       <h3 class="cm-h3">Details</h3><div class="cm-kvs">${core.map((f) => f.key === "team_members" ? kv(f.label_en, (a.team_members || []).length ? (a.team_members || []).map((t) => `<div>${esc(t.name)} <span class="muted">${esc(t.role || "")}</span></div>`).join("") : "—") : f.key === "logo_url" ? "" : kv(f.label_en, showV(f, f.key === "division" || f.key === "district" || f.key === "stage" || f.key === "industry" || f.key === "applicant_type" ? (["stage", "industry", "applicant_type"].includes(f.key) ? a[f.key] : a[f.key]) : a[f.key]))).join("")}
         ${extra.map((f) => kv(f.label_en, showV(f, (a.answers || {})[f.key]))).join("")}</div>
@@ -436,6 +451,8 @@ window.VOSB_ADMIN_COMP = function (X) {
       <h3 class="cm-h3">Decision</h3>
       <div class="fld"><label for="ad-note">Message to the applicant <span class="hint">(they see it in “My competition”; required for reject / changes)</span></label><textarea class="txt" id="ad-note" rows="3" maxlength="1000">${esc(a.review_note || "")}</textarea></div>
       <div class="acts cm-dec"><button type="button" class="b b-green" data-ad="st-approved">✓ Approve</button><button type="button" class="b b-line" data-ad="st-under_review">Under review</button><button type="button" class="b b-line" data-ad="st-changes_requested">Ask for changes</button><button type="button" class="b b-line" data-ad="st-waitlist">Waiting list</button><button type="button" class="b b-red" data-ad="st-rejected">✗ Reject</button></div>
+      ${a.status === "approved" ? `<h3 class="cm-h3">Preliminary selection <small class="muted">(Round 1)</small></h3><div class="fld"><label for="ad-pnote">Note for the founder <span class="hint">(optional — shown with the result)</span></label><textarea class="txt" id="ad-pnote" rows="2" maxlength="500">${esc(a.prelim_note || "")}</textarea></div>
+        <div class="acts cm-dec"><button type="button" class="b b-green" data-ad="pre-selected">⭐ Select for final</button><button type="button" class="b b-line" data-ad="pre-not_selected">Not selected</button>${a.prelim === "pending" ? "" : `<button type="button" class="b b-ghost" data-ad="pre-pending">↩ Back to “to decide”</button>`}</div>` : ""}
       <div class="fld" style="margin-top:14px"><label for="ad-priv">Private note <span class="hint">(only admins see it)</span></label><textarea class="txt" id="ad-priv" rows="2" maxlength="4000">${esc((note && note.note) || "")}</textarea></div><button type="button" class="b b-line b-sm" data-ad="priv">Save private note</button>
       ${evs.length ? `<h3 class="cm-h3">History</h3><ol class="cm-tl">${evs.map((e) => `<li><time>${esc(fmtDT(e.created_at))}</time><b>${esc(e.title_en)}</b>${e.body_en ? `<span class="muted"> — ${esc(e.body_en)}</span>` : ""}</li>`).join("")}</ol>` : ""}`;
     return new Promise((resolve) => {
@@ -462,6 +479,11 @@ window.VOSB_ADMIN_COMP = function (X) {
             if (to === "rejected" && !r) return msg("Write the reason in the message box first (the applicant will see it).");
             if (to === "waived" && !(await modal({ title: "Waive the entry fee?", body: "The applicant will be treated as paid. Use this for sponsored or invited founders.", ok: "Waive fee" }))) return;
             await rpc("admin_comp_pay", { p_app: appId, p_status: to, p_note: to === "rejected" ? r : null }); changed = true; toast("Payment updated ✓", "ok"); await repaint(); }
+          else if (k.startsWith("pre-")) { const to = k.slice(4), pn = (($("#ad-pnote", bg) || {}).value || "").trim();
+            if (to === "not_selected" && !(await modal({ title: "Mark as not selected?", body: "The founder gets a kind “better luck next time” notification and still receives a participation certificate.", ok: "Not selected", danger: true }))) return;
+            const r = await rpc("admin_comp_prelim", { p_ids: [appId], p_result: to, p_note: pn || null });
+            if (r.skipped) return msg("Not changed — this startup already has votes or marks, or results are already out.");
+            changed = true; toast(to === "selected" ? "Selected for the final ✓ — founder notified" : to === "not_selected" ? "Marked not selected ✓ — founder notified" : "Back to “to decide” ✓", "ok"); await repaint(); }
           else if (k === "priv") { await rpc("admin_comp_note", { p_app: appId, p_note: ($("#ad-priv", bg) || {}).value || "" }); toast("Note saved ✓", "ok"); }
           else if (k === "hide") { await rpc("admin_comp_hide", { p_app: appId, p_hidden: !a.hidden }); changed = true; toast(a.hidden ? "Visible again ✓" : "Hidden from the public page ✓", "ok"); await repaint(); }
           else if (k === "edit") { if (await editAppForm(a, fields)) { changed = true; await repaint(); } }
@@ -618,20 +640,20 @@ window.VOSB_ADMIN_COMP = function (X) {
     const load = async () => {
       let apps, crit, scores;
       try {
-        [apps, crit] = await Promise.all([fetchAll(() => sb.from("comp_applications").select("id,startup_name,founder_name,logo_url,judge_total,scores_updated_at,pitch_at,pitch_link,pitch_note,feedback,votes_count").eq("batch_id", id).eq("status", "approved").order("startup_name").order("id")), cq(id).eq("active", true).then(must)]);
+        [apps, crit] = await Promise.all([fetchAll(() => sb.from("comp_applications").select("id,startup_name,founder_name,logo_url,judge_total,scores_updated_at,pitch_at,pitch_link,pitch_note,feedback,votes_count").eq("batch_id", id).eq("status", "approved").eq("prelim", "selected").order("startup_name").order("id")), cq(id).eq("active", true).then(must)]);
         const ids = (apps || []).map((a) => a.id); scores = [];
         for (let i = 0; i < ids.length; i += 100) scores = scores.concat(must(await sb.from("comp_scores").select("application_id,criterion_id,points,note").in("application_id", ids.slice(i, i + 100))) || []);
       } catch (e) { $("#sc", view).innerHTML = errorCard(e); return; }
       if (!view.isConnected) return;
       apps = apps || []; crit = crit || [];
       const st = { q: "", f: "all" };
-      $("#sc", view).innerHTML = `<div class="card"><h2>Marks &amp; pitches <small class="muted">— approved startups only</small></h2>
+      $("#sc", view).innerHTML = `<div class="card"><h2>Marks &amp; pitches <small class="muted">— startups selected for the final only</small></h2>
         <div class="msg info">Hold the pitch, then press <b>Enter marks</b>. Each save is shown to the public with the update time (if “marks public” is on) and the startup gets a notification. Leave a mark blank to clear it.</div>
         <div class="cm-tools"><input class="inp" id="q" type="search" placeholder="Search startup…" maxlength="60" aria-label="Search"><select class="sel" id="jf" style="max-width:220px"><option value="all">All startups</option><option value="todo">Not marked yet</option><option value="done">Marked</option><option value="nopitch">No pitch time</option></select></div><div id="jl" class="rows"></div></div>`;
       const paint = () => {
         const l = apps.filter((a) => (!st.q || (a.startup_name + " " + (a.founder_name || "")).toLowerCase().includes(st.q)) && (st.f === "all" || (st.f === "todo" && a.judge_total == null) || (st.f === "done" && a.judge_total != null) || (st.f === "nopitch" && !a.pitch_at)));
         $("#jl", view).innerHTML = l.length ? l.map((a) => `<div class="row cm-app"><div class="th co-logo">${a.logo_url ? `<img src="${esc(safeHref(a.logo_url))}" alt="" referrerpolicy="no-referrer">` : "🚀"}</div><div class="ti"><h3>${esc(a.startup_name)} <small class="muted">· ${esc(a.founder_name || "")}</small></h3><div class="meta">${a.judge_total != null ? pill("live", "Marks: " + a.judge_total + " / 100") : pill("draft", "Not marked")}${a.scores_updated_at ? `<span>updated ${esc(fmtDT(a.scores_updated_at))}</span>` : ""}<span>${a.pitch_at ? "🎤 " + esc(fmtDT(a.pitch_at)) : "🎤 no pitch time"}</span><span>🗳 ${fmtN(a.votes_count)}</span></div></div>
-          <div class="acts"><button type="button" class="b b-orange b-sm" data-a="score" data-id="${esc(a.id)}">Enter marks</button><button type="button" class="b b-line b-sm" data-a="pitch" data-id="${esc(a.id)}">Pitch</button></div></div>`).join("") : `<div class="empty"><b>Nothing here</b>${apps.length ? "No startups match." : "Approve startups first (Applications tab)."}</div>`;
+          <div class="acts"><button type="button" class="b b-orange b-sm" data-a="score" data-id="${esc(a.id)}">Enter marks</button><button type="button" class="b b-line b-sm" data-a="pitch" data-id="${esc(a.id)}">Pitch</button></div></div>`).join("") : `<div class="empty"><b>Nothing here</b>${apps.length ? "No startups match." : "Select startups for the final first (Applications tab → Preliminary selection)."}</div>`;
       };
       paint();
       let tq; $("#q", view).addEventListener("input", (e) => { clearTimeout(tq); tq = setTimeout(() => { st.q = e.target.value.trim().toLowerCase(); paint(); }, 200); });
@@ -672,7 +694,7 @@ window.VOSB_ADMIN_COMP = function (X) {
     view.innerHTML = head(b.name_en) + tabsBar(id, "results") + loadingCard();
     let apps, perks, sc;
     try {
-      apps = (await fetchAll(() => sb.from("comp_applications").select("id,startup_name,founder_name,votes_count,judge_total,result,rank,award_en,award_bn,hidden").eq("batch_id", id).eq("status", "approved").order("startup_name").order("id"))) || [];
+      apps = (await fetchAll(() => sb.from("comp_applications").select("id,startup_name,founder_name,votes_count,judge_total,result,rank,award_en,award_bn,hidden").eq("batch_id", id).eq("status", "approved").eq("prelim", "selected").order("startup_name").order("id"))) || [];
       const ids = apps.map((a) => a.id); perks = [];
       for (let i = 0; i < ids.length; i += 100) perks = perks.concat(must(await sb.from("comp_app_perks").select("*").in("application_id", ids.slice(i, i + 100))) || []);
       sc = await rpc("admin_comp_stats", { p_batch: id });
@@ -686,7 +708,7 @@ window.VOSB_ADMIN_COMP = function (X) {
     const done = {}; perks.forEach((p) => (done[p.application_id + ":" + p.perk_key] = p));
     const unmarked = apps.filter((a) => a.judge_total == null).length;
     view.innerHTML = head(b.name_en, `<div class="acts"><button type="button" class="b b-orange" data-a="auto">🏆 Pick top ${esc(b.winners_count)} as winners</button><button type="button" class="b b-line" data-a="issue">🎓 Create certificates</button></div>`) + tabsBar(id, "results") + `
-      ${unmarked ? `<div class="msg err">${unmarked} approved startup${unmarked > 1 ? "s have" : " has"} no judge marks yet — they count as 0 marks in the ranking below.</div>` : ""}
+      ${unmarked ? `<div class="msg err">${unmarked} finalist${unmarked > 1 ? "s have" : " has"} no judge marks yet — they count as 0 marks in the ranking below.</div>` : ""}
       <div class="msg info"><b>Ranking</b> = judges' marks × ${esc(b.judge_weight)}% + vote score × ${esc(b.vote_weight)}% (the startup with the most votes gets 100). “Pick top ${esc(b.winners_count)}” sets the winners and awards (Champion, 1st &amp; 2nd Runner-up, Winner) for the whole batch — you can change any one afterwards. Winners appear publicly when the stage is <b>Results</b>.</div>
       <div class="tiles"><div class="tile"><small>Approved</small><b>${fmtN(apps.length)}</b></div><div class="tile g"><small>Winners set</small><b>${fmtN(winners.length)}</b></div><div class="tile"><small>Certificates</small><b>${fmtN(sc.certs || 0)}</b></div><div class="tile k"><small>Stage</small><b style="font-size:1.2rem">${esc(STG_L[b.stage])}</b></div></div>
       <div class="card"><h2>Ranking</h2>${apps.length ? `<div class="tw"><table class="t"><thead><tr><th class="n">#</th><th>Startup</th><th class="n">Votes</th><th class="n">Marks</th><th class="n">Final</th><th>Result</th><th></th></tr></thead><tbody>${apps.map((a, i) => `<tr class="${a.result === "winner" ? "on" : ""}"><td class="n">${i + 1}</td><td><b>${esc(a.startup_name)}</b> <small class="muted">${esc(a.founder_name || "")}</small></td><td class="n">${fmtN(a.votes_count)}</td><td class="n">${a.judge_total == null ? "—" : esc(String(a.judge_total))}</td><td class="n"><b>${(Math.round(a.final * 10) / 10).toFixed(1)}</b></td><td>${a.result === "winner" ? pill("live", "🏆 " + (a.award_en || "Winner") + (a.rank ? " #" + a.rank : "")) : a.result === "finalist" ? pill("sched", "Finalist" + (a.rank ? " #" + a.rank : "")) : a.result === "participant" ? pill("draft", "Participant") : pill("draft", "Not decided")}</td><td class="n"><button type="button" class="b b-line b-sm" data-a="res" data-id="${esc(a.id)}">Set result</button></td></tr>`).join("")}</tbody></table></div>` : `<div class="empty"><b>No approved startups</b></div>`}</div>

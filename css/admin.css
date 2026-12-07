@@ -1262,3 +1262,6 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
   .cm-move .b { width: 100%; }
 }
 .card .tw > table.t { width: 100%; }
+
+.cm-sep { width: 1px; align-self: stretch; background: var(--line, #e7e7e7); margin: 0 4px; }
+@media (max-width: 700px) { .cm-sep { display: none; } }

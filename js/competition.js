@@ -17,11 +17,12 @@
   /* ---------- wording ---------- */
   const STG = {
     draft: ["draft", "ড্রাফট", "Draft"], announced: ["wait", "শীঘ্রই আসছে", "Coming soon"], applying: ["ok", "আবেদন চলছে", "Applications open"],
-    reviewing: ["wait", "রিভিউ চলছে", "Under review"], voting: ["ok", "ভোট চলছে", "Voting open"], pitching: ["warn", "পিচ রাউন্ড", "Pitch round"],
+    reviewing: ["wait", "প্রাথমিক বাছাই চলছে", "Preliminary selection"], voting: ["ok", "ফাইনাল · ভোট চলছে", "Final · Voting open"], pitching: ["warn", "ফাইনাল · পিচ রাউন্ড", "Final · Pitch round"],
     results: ["ok", "ফলাফল প্রকাশিত", "Results out"], closed: ["draft", "শেষ হয়েছে", "Closed"],
   };
   const RANK = { draft: 0, announced: 1, applying: 2, reviewing: 3, voting: 4, pitching: 5, results: 6, closed: 7 };
-  const STEPS = [["applying", "📝", "আবেদন", "Apply"], ["reviewing", "🔎", "রিভিউ", "Review"], ["voting", "🗳️", "ভোট", "Vote"], ["pitching", "🎤", "পিচ", "Pitch"], ["results", "🏆", "ফলাফল", "Results"]];
+  const STEPS = [["applying", "📝", "আবেদন", "Apply"], ["reviewing", "🔎", "প্রাথমিক বাছাই", "Preliminary"], ["voting", "🗳️", "ফাইনাল ভোট", "Final vote"], ["pitching", "🎤", "ফাইনাল পিচ", "Final pitch"], ["results", "🏆", "ফলাফল", "Results"]];
+  const PRE = { pending: ["wait", "প্রাথমিক বাছাই বাকি", "Preliminary pending"], selected: ["ok", "ফাইনালে নির্বাচিত ⭐", "Selected for final ⭐"], not_selected: ["draft", "এবার নির্বাচিত হননি", "Not selected this time"] };
   const SEASON = { spring: ["🌱", "স্প্রিং", "Spring", "জানুয়ারি–এপ্রিল", "Jan–Apr"], summer: ["☀️", "সামার", "Summer", "মে–আগস্ট", "May–Aug"], fall: ["🍂", "ফল", "Fall", "সেপ্টেম্বর–ডিসেম্বর", "Sep–Dec"] };
   const PRIZE = { direct_funding: ["💰", "সরাসরি ফান্ডিং", "Direct funding"], seed_funding: ["🌱", "সিড ফান্ডিং", "Seed funding"], media: ["📣", "মিডিয়া কভারেজ", "Media coverage"], mixed: ["🎁", "ফান্ডিং + মিডিয়া", "Funding + media"], other: ["🤝", "অন্যান্য সহায়তা", "Other support"] };
   const AST = {
@@ -40,16 +41,18 @@
   const HOW = [
     ["📝", "আবেদন করুন", "Apply", "ফর্মে আপনার স্টার্টআপের তথ্য দিন। ব্যাচ অনুযায়ী ফ্রি বা পেইড হতে পারে।", "Fill the form about your startup. A batch can be free or paid."],
     ["✅", "অনুমোদন", "Get approved", "VOSB টিম তথ্য যাচাই করে আবেদন অনুমোদন করে।", "The VOSB team checks the details and approves your application."],
-    ["🗳️", "জনগণের ভোট", "Public voting", "অনুমোদিত সব স্টার্টআপ প্রকাশ হয়। এক ক্লিকে সবাই ভোট দিতে পারে।", "All approved startups go public. Anyone can vote in one click."],
-    ["🎤", "পিচ ও নম্বর", "Pitch & marks", "শার্ক ট্যাংকের মতো পিচ — বিচারকরা ১০০-এর মধ্যে নম্বর দেন।", "A Shark-Tank style pitch — judges give marks out of 100."],
-    ["🏆", "বিজয়ী ও সনদ", "Winners & certificates", "বিজয়ীরা পায় বিশেষ সুবিধা; অংশ নেওয়া সবাই পায় যাচাইযোগ্য সনদ।", "Winners get special perks; everyone who joined gets a verifiable certificate."],
+    ["🔎", "রাউন্ড ১ · প্রাথমিক বাছাই", "Round 1 · Preliminary selection", "অনুমোদিত স্টার্টআপগুলো থেকে VOSB টিম ফাইনালের জন্য সেরাদের বেছে নেয়। যারা বাছাইয়ে আসেননি, তাদের জন্য শুভকামনা — পরের ব্যাচে আবার চেষ্টা করুন।", "From all approved startups, the VOSB team picks the best for the final. If you are not selected, better luck next time — try the next batch."],
+    ["🗳️", "রাউন্ড ২ · ফাইনাল ভোট", "Round 2 · Final: public vote", "ফাইনালে নির্বাচিত স্টার্টআপগুলো প্রকাশ হয়। এক ক্লিকে সবাই ভোট দিতে পারে।", "The selected finalists go public. Anyone can vote in one click."],
+    ["🎤", "রাউন্ড ২ · পিচ ও নম্বর", "Round 2 · Final: pitch & marks", "শার্ক ট্যাংকের মতো পিচ — বিচারকরা ১০০-এর মধ্যে নম্বর দেন।", "A Shark-Tank style pitch — judges give marks out of 100."],
+    ["🏆", "বিজয়ী ও সনদ", "Winners & certificates", "বিজয়ীরা পায় বিশেষ সুবিধা; অনুমোদিত সবাই পায় যাচাইযোগ্য সনদ।", "Winners get special perks; every approved startup gets a verifiable certificate."],
   ];
   const FAQ = [
     ["কারা আবেদন করতে পারবেন?", "Who can apply?", "বাংলাদেশের যে কেউ — শিক্ষার্থী, চাকরিজীবী, প্রতিষ্ঠাতা বা ব্যবসায়ী। আপনার ব্যবসা আইডিয়া, চলমান বা স্কেলিং — যেকোনো পর্যায়ে হতে পারে।", "Anyone in Bangladesh — students, job holders, founders and business owners. Your business can be at idea, running or scaling stage."],
     ["আবেদনের ফি কত?", "How much does it cost?", "প্রতিটি ব্যাচের ঘোষণায় লেখা থাকে — কোনো ব্যাচ ফ্রি, কোনোটিতে সামান্য এন্ট্রি ফি থাকে। পেমেন্ট বিকাশ/নগদ ইত্যাদিতে, TrxID দিয়ে যাচাই হয়।", "It is written in each batch announcement — some batches are free, some have a small entry fee. You pay by bKash / Nagad etc. and enter the TrxID."],
-    ["ভোট কীভাবে কাজ করে?", "How does voting work?", "বিনামূল্যে অ্যাকাউন্ট খুলে ইমেইল নিশ্চিত করুন। প্রতিটি স্টার্টআপে একবার ভোট দেওয়া যায় এবং প্রতি ব্যাচে সীমিত সংখ্যক ভোট থাকে। নিজের স্টার্টআপে ভোট দেওয়া যায় না। ভুয়া ভোট বাতিল হয়।", "Make a free account and confirm your email. You can vote once per startup and each batch has a limited number of votes. You cannot vote for your own startup. Fake votes are removed."],
-    ["বিজয়ী কীভাবে ঠিক হয়?", "How are winners chosen?", "বিচারকদের নম্বর (১০০-এর মধ্যে) এবং জনগণের ভোট — দুটো মিলিয়ে চূড়ান্ত স্কোর। অনুপাত প্রতিটি ব্যাচ পেজে দেখানো থাকে। সব নম্বর ও আপডেটের সময় সবাই দেখতে পারে।", "Judges' marks (out of 100) plus public votes make the final score. The split is shown on each batch page. Everyone can see all marks and when they were updated."],
-    ["সনদ কীভাবে পাব ও কেউ জাল করলে?", "How do I get my certificate? What if someone fakes one?", "ফলাফল ঘোষণার সময় অংশ নেওয়া প্রতিটি প্রতিষ্ঠাতা ও টিম সদস্যের জন্য সনদ আপনা-আপনি তৈরি হয় (“আমার প্রতিযোগিতা” পেজে)। প্রতিটি সনদে অনন্য নম্বর ও QR কোড আছে; এই পেজের “সনদ যাচাই” অংশে যে কেউ তা মিলিয়ে দেখতে পারে।", "When results are announced, a certificate is created automatically for every founder and listed team member (in “My competition”). Each one has a unique number and QR code; anyone can check it in “Verify a certificate” on this page."],
+    ["ভোট কীভাবে কাজ করে?", "How does voting work?", "ফাইনালে নির্বাচিত স্টার্টআপগুলোতে ভোট দেওয়া যায়। বিনামূল্যে অ্যাকাউন্ট খুলে ইমেইল নিশ্চিত করুন। প্রতিটি স্টার্টআপে একবার ভোট দেওয়া যায় এবং প্রতি ব্যাচে সীমিত সংখ্যক ভোট থাকে। নিজের স্টার্টআপে ভোট দেওয়া যায় না। ভুয়া ভোট বাতিল হয়।", "You vote for the startups selected for the final. Make a free account and confirm your email. You can vote once per startup and each batch has a limited number of votes. You cannot vote for your own startup. Fake votes are removed."],
+    ["কীভাবে ফাইনালে যাওয়া যায়?", "How do I get into the final?", "প্রথমে আবেদন অনুমোদন হয়। এরপর রাউন্ড ১ — প্রাথমিক বাছাই: VOSB টিম অনুমোদিত স্টার্টআপ থেকে ফাইনালের জন্য সেরাদের বেছে নেয়। শুধু নির্বাচিতরাই ফাইনালে ভোট, পিচ ও নম্বরের প্রতিযোগিতায় থাকে। নির্বাচিত না হলে পরের ব্যাচে আবার আবেদন করতে পারবেন।", "First your application is approved. Then comes Round 1 — preliminary selection: the VOSB team picks the best approved startups for the final. Only selected startups compete in the final with votes, pitch and marks. If you are not selected, you can apply again in the next batch."],
+    ["বিজয়ী কীভাবে ঠিক হয়?", "How are winners chosen?", "ফাইনালে নির্বাচিতদের মধ্যে — বিচারকদের নম্বর (১০০-এর মধ্যে) এবং জনগণের ভোট — দুটো মিলিয়ে চূড়ান্ত স্কোর। অনুপাত প্রতিটি ব্যাচ পেজে দেখানো থাকে। সব নম্বর ও আপডেটের সময় সবাই দেখতে পারে।", "Among the finalists, judges' marks (out of 100) plus public votes make the final score. The split is shown on each batch page. Everyone can see all marks and when they were updated."],
+    ["সনদ কীভাবে পাব ও কেউ জাল করলে?", "How do I get my certificate? What if someone fakes one?", "ফলাফল ঘোষণার সময় অনুমোদিত প্রতিটি স্টার্টআপের প্রতিষ্ঠাতা ও টিম সদস্যের জন্য (প্রাথমিক বাছাইয়ে নির্বাচিত না হলেও) সনদ আপনা-আপনি তৈরি হয় (“আমার প্রতিযোগিতা” পেজে)। প্রতিটি সনদে অনন্য নম্বর ও QR কোড আছে; এই পেজের “সনদ যাচাই” অংশে যে কেউ তা মিলিয়ে দেখতে পারে।", "When results are announced, a certificate is created automatically for every founder and listed team member of each approved startup — even if not selected for the final (in “My competition”). Each one has a unique number and QR code; anyone can check it in “Verify a certificate” on this page."],
     ["আমি কি একাধিক ব্যাচে অংশ নিতে পারি?", "Can I join more than one batch?", "হ্যাঁ। প্রতি ব্যাচে সর্বোচ্চ ৩টি স্টার্টআপ জমা দেওয়া যায়।", "Yes. You can send up to 3 startups to one batch."],
   ];
 
@@ -148,19 +151,20 @@
       <div class="cp-b-act"><a class="btn ${a ? "btn-orange" : "btn-outline"}" href="#/b/${esc(b.slug)}">${a ? T("আবেদন করুন →", "Apply now →") : RANK[b.stage] === 4 ? T("ভোট দিন →", "Vote now →") : RANK[b.stage] >= 5 ? T("দেখুন →", "View →") : T("বিস্তারিত →", "Details →")}</a></div>
     </article>`;
   }
+  /* Yearly schedule: names are always English and the cards show no year (the schedule repeats every year). */
   function roadmap() {
-    const by = {}; (st.batches || []).forEach((b) => { by[b.season + b.tier] = b; });
-    const yr = (st.batches && st.batches[0] && st.batches[0].year) || new Date().getFullYear();
+    const by = {}; (st.batches || []).filter((b) => RANK[b.stage] >= 1).forEach((b) => { by[b.season + b.tier] = b; });   // later batch of the same slot wins; drafts are never shown
+    const MO = { springalpha: "Jan–Feb", springbravo: "Mar–Apr", summeralpha: "May–Jun", summerbravo: "Jul–Aug", fallalpha: "Sep–Oct", fallbravo: "Nov–Dec" };
     return `<div class="cp-road" role="list">${["spring", "summer", "fall"].map((se) => { const s = SEASON[se];
-      return `<div class="cp-rs cp-s-${se}" role="listitem"><h3>${s[0]} ${esc(T(s[1], s[2]))} <small>${esc(T(s[3], s[4]))}</small></h3>${["alpha", "bravo"].map((t) => { const b = by[se + t];
-        const nm = T(t === "alpha" ? "আলফা ব্যাচ" : "ব্রাভো ব্যাচ", t === "alpha" ? "Alpha Batch" : "Bravo Batch"), mo = se === "spring" ? (t === "alpha" ? ["জানু–ফেব্রু", "Jan–Feb"] : ["মার্চ–এপ্রিল", "Mar–Apr"]) : se === "summer" ? (t === "alpha" ? ["মে–জুন", "May–Jun"] : ["জুলাই–আগস্ট", "Jul–Aug"]) : (t === "alpha" ? ["সেপ্টেম্বর–অক্টোবর", "Sep–Oct"] : ["নভেম্বর–ডিসেম্বর", "Nov–Dec"]);
-        return b ? `<a class="cp-rb on" href="#/b/${esc(b.slug)}"><b>${esc(T(s[1], s[2]) + " " + nm)}</b><small>${esc(T(mo[0], mo[1]))} ${num(yr)}</small>${pill(STG[b.stage] || STG.draft)}</a>`
-          : `<div class="cp-rb"><b>${esc(T(s[1], s[2]) + " " + nm)}</b><small>${esc(T(mo[0], mo[1]))} ${num(yr)}</small><span class="ac-pill draft">${T("শীঘ্রই ঘোষণা", "To be announced")}</span></div>`; }).join("")}</div>`; }).join("")}</div>`;
+      return `<div class="cp-rs cp-s-${se}" role="listitem"><h3>${s[0]} ${esc(s[2])} <small>${esc(s[4])}</small></h3>${["alpha", "bravo"].map((t) => { const b = by[se + t];
+        const nm = s[2] + " " + (t === "alpha" ? "Alpha" : "Bravo") + " Batch", mo = MO[se + t];
+        return b ? `<a class="cp-rb on" href="#/b/${esc(b.slug)}"><b>${esc(nm)}</b><small>${esc(mo)}</small>${pill(STG[b.stage] || STG.draft)}</a>`
+          : `<div class="cp-rb"><b>${esc(nm)}</b><small>${esc(mo)}</small><span class="ac-pill draft">${T("শীঘ্রই ঘোষণা", "To be announced")}</span></div>`; }).join("")}</div>`; }).join("")}</div>`;
   }
   function perksHtml(list) {
     const ps = (list && list.length ? list.map((p) => [p.key, p.icon, p.bn, p.en, p.d_bn, p.d_en]) : PERKS);
     return `<div class="cp-perks">${ps.map((p) => `<div class="cp-perk"><span class="cp-pi" aria-hidden="true">${esc(p[1])}</span><div><h4>${esc(T(p[2], p[3]))}</h4><p>${esc(T(p[4], p[5]))}</p></div></div>`).join("")}</div>
-      <p class="cp-fine">${T("🎓 অংশ নেওয়া সবাই (বিজয়ী না হলেও) যাচাইযোগ্য অংশগ্রহণ সনদ পাবেন।", "🎓 Everyone who joins — even if not a winner — gets a verifiable participation certificate.")}</p>`;
+      <p class="cp-fine">${T("🎓 অনুমোদিত সবাই (ফাইনালে না গেলেও, বিজয়ী না হলেও) যাচাইযোগ্য অংশগ্রহণ সনদ পাবেন।", "🎓 Every approved startup — even if not in the final or not a winner — gets a verifiable participation certificate.")}</p>`;
   }
   function faqHtml() { return `<div class="cp-faq">${FAQ.map((f) => `<details><summary>${esc(T(f[0], f[1]))}</summary><p>${esc(T(f[2], f[3]))}</p></details>`).join("")}</div>`; }
   function loading() { root.innerHTML = `<div class="ac-skel" aria-hidden="true"></div><div class="ac-skel" aria-hidden="true"></div>`; }
@@ -175,6 +179,27 @@
     const hero = $("#cp-hero-cta"); if (!hero) return;
     hero.innerHTML = `<a class="btn btn-orange" href="#/">${T("ব্যাচ দেখুন", "See batches")}</a><a class="btn btn-outline cp-ghost" href="#/my">${T("আমার প্রতিযোগিতা", "My competition")}</a><a class="btn btn-outline cp-ghost" href="#/verify">${T("সনদ যাচাই", "Verify a certificate")}</a>`;
   }
+  function heroSide() {
+    const el = $("#cp-hero-side"); if (!el) return;
+    const fact = (n, bn, en) => `<div><b>${esc(n)}</b><small>${esc(T(bn, en))}</small></div>`;
+    el.innerHTML = `<div class="cp-nat" role="note">
+      <span class="cp-nat-badge">🇧🇩 ${T("জাতীয় পর্যায়", "National level")}</span>
+      <h2>${T("বাংলাদেশের সবচেয়ে বড় জাতীয় স্টার্টআপ প্ল্যাটফর্ম", "Bangladesh's biggest national startup platform")}</h2>
+      <p>${T("এটি কোনো স্থানীয় বা ক্যাম্পাস প্রতিযোগিতা নয়। সারা দেশের স্টার্টআপ এক মঞ্চে — একটিই জাতীয় প্ল্যাটফর্ম।", "This is not a local or campus contest. Startups from all over the country on one stage — one national platform.")}</p>
+      <div class="cp-nat-facts">${fact(num(6), "ব্যাচ প্রতি বছর", "batches a year")}${fact(num(64), "জেলা থেকে আবেদন", "districts can apply")}${fact(num(2), "রাউন্ড", "rounds")}${fact(num(30) + "K+", "মানুষের কাছে পৌঁছানো", "people reached")}</div>
+      <ol class="cp-nat-track" aria-label="${T("দুই রাউন্ড", "Two rounds")}"><li><span>1</span><b>${T("প্রাথমিক বাছাই", "Preliminary selection")}</b></li><li><span>2</span><b>${T("ফাইনাল", "The final")}</b><small>${T("ভোট + পিচ", "votes + pitch")}</small></li><li><span>🏆</span><b>${T("বিজয়ী", "Winners")}</b></li></ol></div>`;
+  }
+  function whyStrip() {
+    const items = [["🇧🇩", "একটিই জাতীয় মঞ্চ", "One national stage", "সারা বাংলাদেশের স্টার্টআপের জন্য একটিই বড় প্ল্যাটফর্ম — শুধু একটি শহর বা ক্যাম্পাসের জন্য নয়।", "One big platform for startups across Bangladesh — not just one city or campus."],
+      ["🔎", "দুই রাউন্ডে ন্যায্য বাছাই", "Fair, in two rounds", "আগে প্রাথমিক বাছাই, তারপর ফাইনাল। সেরারাই ফাইনালে পৌঁছায়।", "A preliminary selection first, then the final. The strongest reach the final."],
+      ["🗳️", "জনগণ + বিচারক", "People + judges", "ফাইনালে জনগণের ভোট ও বিচারকদের নম্বর মিলিয়ে বিজয়ী — সব নম্বর প্রকাশ্যে।", "In the final, winners come from public votes plus judges' marks — all marks are public."],
+      ["🎓", "যাচাইযোগ্য সনদ", "Verifiable certificate", "অনন্য নম্বর ও QR কোডসহ সনদ — যে কেউ অনলাইনে মিলিয়ে দেখতে পারে।", "A certificate with a unique number and QR code — anyone can check it online."]];
+    return `<div class="cp-why">${items.map((x) => `<div><span aria-hidden="true">${x[0]}</span><h3>${esc(T(x[1], x[2]))}</h3><p>${esc(T(x[3], x[4]))}</p></div>`).join("")}</div>`;
+  }
+  function roundsCard() {
+    return `<div class="cp-rounds"><div class="cp-round r1"><span class="cp-rn">${T("রাউন্ড ১", "Round 1")}</span><h3>🔎 ${T("প্রাথমিক বাছাই", "Preliminary selection")}</h3><p>${T("আবেদন জমা দেওয়ার পর VOSB টিম অনুমোদিত স্টার্টআপগুলো দেখে ফাইনালের জন্য সেরাদের বেছে নেয়।", "After you apply, the VOSB team looks at all approved startups and picks the best for the final.")}</p><p class="cp-luck">🍀 ${T("নির্বাচিত না হলে? শুভকামনা — পরের ব্যাচে আবার চেষ্টা করুন। আপনার অংশগ্রহণ সনদ তো থাকছেই।", "Not selected? Better luck next time — try the next batch. You still get your participation certificate.")}</p></div>
+      <div class="cp-round r2"><span class="cp-rn">${T("রাউন্ড ২", "Round 2")}</span><h3>🏆 ${T("ফাইনাল — বিজয়ীর লড়াই", "The final — the race for the win")}</h3><p>${T("শুধু নির্বাচিত স্টার্টআপগুলো জনগণের ভোট ও বিচারকদের পিচ-নম্বরে প্রতিযোগিতা করে। এখান থেকেই বিজয়ী ঠিক হয়।", "Only the selected startups compete — on public votes and the judges' pitch marks. The winners come from here.")}</p></div></div>`;
+  }
   function homeHtml() {
     const bs = (st.batches || []).filter((b) => RANK[b.stage] >= 1);
     const live = bs.filter((b) => ["applying", "voting", "pitching", "reviewing"].includes(b.stage));
@@ -182,9 +207,10 @@
     const past = bs.filter((b) => b.stage === "results" || b.stage === "closed");
     const group = (title, list) => (list.length ? `<h2 class="cp-h">${title}</h2><div class="cp-bgrid">${list.map(batchCard).join("")}</div>` : "");
     const none = !bs.length;
-    return `${none ? `<div class="ac-card cp-soon"><div class="ac-big" aria-hidden="true">🗓️</div><h2>${T("প্রথম ব্যাচ শীঘ্রই ঘোষণা হচ্ছে", "The first batch will be announced soon")}</h2><p class="muted">${T("নিচে এ বছরের ৬টি ব্যাচের সময়সূচি দেখুন। ঘোষণার সঙ্গে সঙ্গে এখানে আবেদন শুরু হবে।", "See this year's 6 batches below. Applications open here as soon as a batch is announced.")}</p></div>` : ""}
+    return `${whyStrip()}${none ? `<div class="ac-card cp-soon"><div class="ac-big" aria-hidden="true">🗓️</div><h2>${T("প্রথম ব্যাচ শীঘ্রই ঘোষণা হচ্ছে", "The first batch will be announced soon")}</h2><p class="muted">${T("নিচে বছরের ৬টি ব্যাচের সময়সূচি দেখুন। ঘোষণার সঙ্গে সঙ্গে এখানে আবেদন শুরু হবে।", "See the 6 batches of the year below. Applications open here as soon as a batch is announced.")}</p></div>` : ""}
       ${group(T("🔥 এখন চলছে", "🔥 Happening now"), live)}${group(T("🗓️ আসছে", "🗓️ Coming up"), upcoming.filter((b) => !live.includes(b)))}${group(T("🏆 সম্পন্ন ব্যাচ", "🏆 Past batches"), past)}
       <h2 class="cp-h">${T("📆 বছরের ৬টি ব্যাচ", "📆 Six batches a year")}</h2><p class="cp-sub">${T("স্প্রিং, সামার ও ফল — প্রতি ঋতুতে দুটি ব্যাচ (আলফা ও ব্রাভো)।", "Spring, Summer and Fall — two batches (Alpha and Bravo) in each season.")}</p>${roadmap()}
+      <h2 class="cp-h">${T("দুই রাউন্ডে প্রতিযোগিতা", "Two rounds to the win")}</h2>${roundsCard()}
       <h2 class="cp-h">${T("কীভাবে কাজ করে", "How it works")}</h2><ol class="cp-how">${HOW.map((h, i) => `<li><span class="cp-hn" aria-hidden="true">${esc(h[0])}</span><div><h3>${num(i + 1)}. ${esc(T(h[1], h[2]))}</h3><p>${esc(T(h[3], h[4]))}</p></div></li>`).join("")}</ol>
       <h2 class="cp-h">${T("বিজয়ীরা যা পান", "What winners get")}</h2>${perksHtml((bs[0] || {}).perks)}
       <h2 class="cp-h">${T("সাধারণ প্রশ্ন", "Questions")}</h2>${faqHtml()}
@@ -195,7 +221,7 @@
   function batchTabs(b, tab) {
     const r = RANK[b.stage];
     const tabs = [["overview", "📋", "পরিচিতি", "Overview"]];
-    if (r >= 4) tabs.push(["startups", "🚀", "স্টার্টআপ", "Startups"]);
+    if (r >= 4) tabs.push(["startups", "🚀", "ফাইনালিস্ট", "Finalists"]);
     if (r >= 4) tabs.push(["leaderboard", "🏅", "লিডারবোর্ড", "Leaderboard"]);
     tabs.push(["updates", "📣", "আপডেট", "Updates"], ["rules", "📜", "নিয়ম", "Rules"]);
     return `<div class="ac-tabs cp-tabs" role="tablist">${tabs.map((t) => `<button type="button" role="tab" aria-selected="${t[0] === tab}" data-tab="${t[0]}">${t[1]} <span>${esc(T(t[2], t[3]))}</span></button>`).join("")}</div>`;
@@ -244,9 +270,9 @@
     if (!L || L.id !== b.id) return "";
     const items = L.items || [];
     return `${voteBar(b)}<div class="cp-tools"><input type="search" id="cp-q" class="cp-search" placeholder="${T("স্টার্টআপ খুঁজুন…", "Search startups…")}" value="${esc(L.q || "")}" aria-label="${T("খুঁজুন", "Search")}" maxlength="60">
-      <select id="cp-sort" aria-label="${T("সাজান", "Sort")}"><option value="votes" ${L.sort === "votes" ? "selected" : ""}>${T("সবচেয়ে বেশি ভোট", "Most votes")}</option><option value="new" ${L.sort === "new" ? "selected" : ""}>${T("নতুন আগে", "Newest first")}</option><option value="name" ${L.sort === "name" ? "selected" : ""}>${T("নাম (A–Z)", "Name (A–Z)")}</option></select></div>
+      <select id="cp-sort" aria-label="${T("সাজান", "Sort")}"><option value="votes" ${L.sort === "votes" ? "selected" : ""}>${T("সবচেয়ে বেশি ভোট", "Most votes")}</option><option value="new" ${L.sort === "new" ? "selected" : ""}>${T("নতুন আগে", "Newest first")}</option><option value="name" ${L.sort === "name" ? "selected" : ""}>${T("নাম (A–Z)", "Name (A–Z)")}</option></select></div>${L.total ? `<p class="cp-fine">${T("এরা প্রাথমিক বাছাইয়ে নির্বাচিত ফাইনালিস্ট।", "These are the finalists selected in the preliminary round.")}</p>` : ""}
       ${L.err ? `<div class="ac-msg err">${esc(L.err)}</div>` : ""}
-      ${L.busy && !items.length ? `<div class="ac-skel" aria-hidden="true"></div>` : items.length ? `<div class="cp-sgrid">${items.map((it) => stuCard(it, b)).join("")}</div>` : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🔍</div><p>${L.q ? T("কিছু পাওয়া যায়নি।", "Nothing found.") : T("এখনও কোনো স্টার্টআপ প্রকাশ হয়নি।", "No startups published yet.")}</p></div>`}
+      ${L.busy && !items.length ? `<div class="ac-skel" aria-hidden="true"></div>` : items.length ? `<div class="cp-sgrid">${items.map((it) => stuCard(it, b)).join("")}</div>` : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🔍</div><p>${L.q ? T("কিছু পাওয়া যায়নি।", "Nothing found.") : T("ফাইনালিস্টদের তালিকা এখনও প্রকাশ হয়নি।", "The finalists have not been published yet.")}</p></div>`}
       ${items.length < (L.total || 0) ? `<p class="ac-acts" style="justify-content:center"><button type="button" class="btn btn-outline" data-act="more" ${L.busy ? "disabled" : ""}>${L.busy ? T("লোড হচ্ছে…", "Loading…") : T("আরও দেখুন", "Show more")} (${num(items.length)}/${num(L.total)})</button></p>` : ""}`;
   }
   function lbTab(b) {
@@ -415,7 +441,7 @@
   }
   function formHtml() {
     const F = st.form, b = F.b;
-    if (F.done) return `<div class="ac-card ac-center cp-done"><div class="ac-big" aria-hidden="true">🎉</div><h2>${T("আবেদন জমা হয়েছে!", "Application received!")}</h2><p class="muted">${T("VOSB টিম আপনার আবেদন রিভিউ করবে। অনুমোদন, নম্বর ও সব আপডেট “আমার প্রতিযোগিতা” পেজে এবং নোটিফিকেশনে পাবেন।", "The VOSB team will review it. Approval, marks and every update will appear in “My competition” and in your notifications.")}</p>
+    if (F.done) return `<div class="ac-card ac-center cp-done"><div class="ac-big" aria-hidden="true">🎉</div><h2>${T("আবেদন জমা হয়েছে!", "Application received!")}</h2><p class="muted">${T("VOSB টিম আপনার আবেদন রিভিউ করবে; অনুমোদিত হলে প্রাথমিক বাছাইয়ে যাবে, তারপর নির্বাচিতরা ফাইনালে। অনুমোদন, বাছাইয়ের ফল, নম্বর ও সব আপডেট “আমার প্রতিযোগিতা” পেজে এবং নোটিফিকেশনে পাবেন।", "The VOSB team will review it; once approved it goes into the preliminary selection, and the selected startups go on to the final. Approval, the selection result, marks and every update will appear in “My competition” and in your notifications.")}</p>
       <p class="ac-acts" style="justify-content:center"><a class="btn btn-orange" href="#/my">${T("আমার প্রতিযোগিতা", "My competition")}</a><a class="btn btn-outline" href="#/b/${esc(b.slug)}">${T("← ব্যাচ পেজ", "← Batch page")}</a></p></div>`;
     const secs = ["startup", "founder", "traction", "extra"].map((s) => [s, F.fields.filter((f) => f.section === s)]).filter((x) => x[1].length);
     const edit = !!F.app && F.app.status !== "draft", rn = F.app && F.app.review_note && F.app.status === "changes_requested";
@@ -470,10 +496,15 @@
     if (s === "waitlist") return T("আপনি অপেক্ষমাণ তালিকায় — জায়গা খালি হলে জানানো হবে।", "You are on the waiting list — we will tell you if a place opens.");
     if (s === "rejected") return T("এই আবেদনটি অনুমোদন করা যায়নি। পরের ব্যাচে আবার চেষ্টা করতে পারেন।", "This application was not approved. You are welcome to try the next batch.");
     if (s === "approved") {
-      if (rk <= 3) return T("🎉 আপনি প্রতিযোগিতায় আছেন! শীঘ্রই আপনার স্টার্টআপ ভোটের জন্য প্রকাশ হবে।", "🎉 You are in! Your startup will go public for voting soon.");
-      if (rk === 4) return T("🗳️ আপনার স্টার্টআপ এখন ভোটের জন্য প্রকাশিত — লিংক শেয়ার করে ভোট চান!", "🗳️ Your startup is live for voting — share your link and ask for votes!");
-      if (rk === 5) return a.pitch_at ? T("🎤 পিচের সময়: ", "🎤 Pitch time: ") + fmtDT(a.pitch_at) : T("🎤 পিচ রাউন্ড চলছে — আপনার সময় ঠিক হলে জানানো হবে।", "🎤 The pitch round is on — we will tell you your slot.");
-      return a.result === "winner" ? T("🏆 অভিনন্দন! আপনি বিজয়ী!", "🏆 Congratulations — you are a winner!") : T("ধন্যবাদ অংশ নেওয়ার জন্য। আপনার সনদ নিচে প্রস্তুত।", "Thank you for taking part. Your certificate is ready below.");
+      const pr = a.prelim || "pending";
+      if (pr === "not_selected") return rk >= 6 ? T("ধন্যবাদ অংশ নেওয়ার জন্য। এবার ফাইনালে নির্বাচিত হননি — পরের ব্যাচে শুভকামনা! আপনার অংশগ্রহণ সনদ নিচে।", "Thank you for taking part. You were not selected for the final this time — better luck next time! Your participation certificate is below.")
+        : T("ধন্যবাদ আবেদনের জন্য। এবার ফাইনালে নির্বাচিত হননি — পরের ব্যাচে শুভকামনা! ফলাফল ঘোষণার পর আপনার অংশগ্রহণ সনদ তৈরি হবে।", "Thank you for applying. You were not selected for the final this time — better luck next time! Your participation certificate is created when results are announced.");
+      if (pr === "pending") return rk >= 6 ? T("ধন্যবাদ অংশ নেওয়ার জন্য। আপনার সনদ নিচে প্রস্তুত।", "Thank you for taking part. Your certificate is ready below.")
+        : T("✅ আবেদন অনুমোদিত — আপনি প্রাথমিক বাছাইয়ে আছেন। কারা ফাইনালে যাচ্ছে তা শীঘ্রই জানানো হবে।", "✅ Approved — you are in the preliminary round. We will announce who goes to the final soon.");
+      if (rk <= 3) return T("🎉 অভিনন্দন! আপনি ফাইনালে নির্বাচিত হয়েছেন! ভোট শুরু হলে আপনার স্টার্টআপ প্রকাশ হবে।", "🎉 Congratulations — you are selected for the final! Your startup goes public when voting starts.");
+      if (rk === 4) return T("🗳️ আপনি ফাইনালে — আপনার স্টার্টআপ এখন ভোটের জন্য প্রকাশিত। লিংক শেয়ার করে ভোট চান!", "🗳️ You are in the final — your startup is live for voting. Share your link and ask for votes!");
+      if (rk === 5) return a.pitch_at ? T("🎤 পিচের সময়: ", "🎤 Pitch time: ") + fmtDT(a.pitch_at) : T("🎤 ফাইনালের পিচ রাউন্ড চলছে — আপনার সময় ঠিক হলে জানানো হবে।", "🎤 The final pitch round is on — we will tell you your slot.");
+      return a.result === "winner" ? T("🏆 অভিনন্দন! আপনি বিজয়ী!", "🏆 Congratulations — you are a winner!") : T("ধন্যবাদ ফাইনালে অংশ নেওয়ার জন্য। আপনার সনদ নিচে প্রস্তুত।", "Thank you for taking part in the final. Your certificate is ready below.");
     }
     return "";
   }
@@ -485,20 +516,21 @@
   function myCard(a) {
     const b = a.batch, bt = batchById(b.id) || b, canEdit = ["draft", "submitted", "changes_requested"].includes(a.status) && (a.status === "draft" ? open(bt) : RANK[b.stage] >= 2 && RANK[b.stage] <= 3), rk = RANK[b.stage];
     const canWd = ["draft", "submitted", "changes_requested", "under_review", "waitlist"].includes(a.status) && rk < 4;
-    const hasScores = (a.scores || []).some((s) => s.points != null);
+    const hasScores = (a.scores || []).some((s) => s.points != null), fin = a.status === "approved" && a.prelim === "selected";
     const pay = Number(b.entry_fee) > 0 && a.status !== "draft" ? `<span>${pill(PAYS[a.pay_status] || PAYS.none)}</span>` : "";
-    return `<article class="ac-card cp-my"><div class="cp-my-h">${logoBox(a.logo_url, a.startup_name, "cp-logo")}<div><h3>${esc(a.startup_name)}</h3><p class="muted">${esc(T(b.name_bn, b.name_en))}</p></div><div class="cp-my-p">${pill(AST[a.status] || AST.draft)}${pay}</div></div>
+    return `<article class="ac-card cp-my"><div class="cp-my-h">${logoBox(a.logo_url, a.startup_name, "cp-logo")}<div><h3>${esc(a.startup_name)}</h3><p class="muted">${esc(T(b.name_bn, b.name_en))}</p></div><div class="cp-my-p">${pill(AST[a.status] || AST.draft)}${a.status === "approved" ? pill(PRE[a.prelim] || PRE.pending) : ""}${pay}</div></div>
       <div class="ac-note cp-next">${esc(nextStep(a))}</div>
+      ${a.status === "approved" && a.prelim_note && a.prelim !== "pending" ? `<div class="ac-note">💬 <b>${T("প্রাথমিক বাছাই সম্পর্কে VOSB টিমের নোট:", "Note from the VOSB team on the preliminary selection:")}</b> ${esc(a.prelim_note)}</div>` : ""}
       ${a.review_note && ["changes_requested", "rejected", "approved", "waitlist"].includes(a.status) ? `<div class="ac-note">💬 <b>${T("VOSB টিমের নোট:", "Note from the VOSB team:")}</b> ${esc(a.review_note)}</div>` : ""}
       ${a.pay_status === "rejected" && a.pay_note ? `<div class="ac-note">💳 ${esc(a.pay_note)}</div>` : ""}
-      ${a.status === "approved" && rk >= 4 ? `<div class="ac-tiles cp-tiles"><div><b>${num(a.votes)}</b><small>${T("ভোট", "Votes")}</small></div>${a.judge != null ? `<div><b>${num(rr(a.judge))}</b><small>${T("বিচারকদের নম্বর", "Judges' marks")}</small></div>` : ""}${a.final != null && rk >= 5 ? `<div><b>${num(rr(a.final))}</b><small>${T("চূড়ান্ত স্কোর", "Final score")}</small></div>` : ""}${a.place && rk >= 5 ? `<div><b>#${num(a.place)}</b><small>${T("বর্তমান অবস্থান", "Current place")}</small></div>` : ""}</div>` : ""}
-      ${hasScores ? scoreCard(a.scores, a.judge, a.scores_updated_at, null) : ""}
-      ${a.feedback ? `<div class="ac-note">🗒️ <b>${T("বিচারকদের মন্তব্য:", "Judges' feedback:")}</b> ${esc(a.feedback)}</div>` : ""}
-      ${a.status === "approved" && rk >= 5 && (a.pitch_at || a.pitch_link) ? `<div class="ac-note">🎤 ${a.pitch_at ? esc(fmtDT(a.pitch_at)) : ""}${a.pitch_note ? " · " + esc(a.pitch_note) : ""} ${a.pitch_link ? `<a href="${esc(U().safeHref(a.pitch_link))}" target="_blank" rel="noopener nofollow">${T("লিংক", "Link")}</a>` : ""}</div>` : ""}
-      ${a.status === "approved" ? myPerks(a) : ""}
+      ${fin && rk >= 4 ? `<div class="ac-tiles cp-tiles"><div><b>${num(a.votes)}</b><small>${T("ভোট", "Votes")}</small></div>${a.judge != null ? `<div><b>${num(rr(a.judge))}</b><small>${T("বিচারকদের নম্বর", "Judges' marks")}</small></div>` : ""}${a.final != null && rk >= 5 ? `<div><b>${num(rr(a.final))}</b><small>${T("চূড়ান্ত স্কোর", "Final score")}</small></div>` : ""}${a.place && rk >= 5 ? `<div><b>#${num(a.place)}</b><small>${T("বর্তমান অবস্থান", "Current place")}</small></div>` : ""}</div>` : ""}
+      ${hasScores && fin ? scoreCard(a.scores, a.judge, a.scores_updated_at, null) : ""}
+      ${a.feedback && fin ? `<div class="ac-note">🗒️ <b>${T("বিচারকদের মন্তব্য:", "Judges' feedback:")}</b> ${esc(a.feedback)}</div>` : ""}
+      ${fin && rk >= 5 && (a.pitch_at || a.pitch_link) ? `<div class="ac-note">🎤 ${a.pitch_at ? esc(fmtDT(a.pitch_at)) : ""}${a.pitch_note ? " · " + esc(a.pitch_note) : ""} ${a.pitch_link ? `<a href="${esc(U().safeHref(a.pitch_link))}" target="_blank" rel="noopener nofollow">${T("লিংক", "Link")}</a>` : ""}</div>` : ""}
+      ${fin ? myPerks(a) : ""}
       ${(a.certs || []).length ? `<div class="cp-certs"><h4>🎓 ${T("আপনার সনদ", "Your certificates")}</h4>${a.certs.map((c, i) => `<div class="cp-cert"><span class="cp-cert-i">${c.kind === "winner" ? "🏆" : "🎓"}</span><div><b>${esc(c.holder_name)}</b><small>${esc(c.holder_role || "")} · <code>${esc(c.code)}</code></small></div><button type="button" class="btn btn-orange ac-sm" data-cert="${esc(a.id)}:${i}">${T("দেখুন / ডাউনলোড", "View / download")}</button></div>`).join("")}</div>` : a.status === "approved" && rk >= 6 ? `<p class="cp-fine">${T("সনদ তৈরি হচ্ছে — একটু পরে পেজটি রিফ্রেশ করুন।", "Your certificate is being prepared — refresh in a moment.")}</p>` : ""}
       ${(a.events || []).length ? `<details class="cp-evd" ${rk >= 3 ? "open" : ""}><summary>${T("সব আপডেট", "All updates")} (${num(a.events.length)})</summary><ol class="cp-tl">${a.events.map((e) => `<li><time>${esc(fmtDT(e.created_at))}</time><h4>${esc(T(e.title_bn, e.title_en))}</h4>${e.body_en || e.body_bn ? `<p>${esc(T(e.body_bn || e.body_en, e.body_en || e.body_bn))}</p>` : ""}</li>`).join("")}</ol></details>` : ""}
-      <div class="ac-btns">${canEdit ? `<a class="btn btn-orange ac-sm" href="#/edit/${esc(a.id)}">${a.status === "draft" ? T("শেষ করুন →", "Finish →") : T("সংশোধন", "Edit")}</a>` : ""}${a.status === "approved" && rk >= 4 ? `<a class="btn btn-outline ac-sm" href="#/s/${esc(a.id)}">${T("পাবলিক পেজ", "Public page")}</a><button type="button" class="btn btn-outline ac-sm" data-copy="${esc(shareUrl(a.id))}">🔗 ${T("লিংক কপি", "Copy link")}</button>` : ""}<a class="btn btn-outline ac-sm" href="#/b/${esc(b.slug)}">${T("ব্যাচ পেজ", "Batch page")}</a>${canWd ? `<button type="button" class="btn btn-outline ac-sm cp-wd" data-wd="${esc(a.id)}">${T("প্রত্যাহার", "Withdraw")}</button>` : ""}</div></article>`;
+      <div class="ac-btns">${canEdit ? `<a class="btn btn-orange ac-sm" href="#/edit/${esc(a.id)}">${a.status === "draft" ? T("শেষ করুন →", "Finish →") : T("সংশোধন", "Edit")}</a>` : ""}${fin && rk >= 4 ? `<a class="btn btn-outline ac-sm" href="#/s/${esc(a.id)}">${T("পাবলিক পেজ", "Public page")}</a><button type="button" class="btn btn-outline ac-sm" data-copy="${esc(shareUrl(a.id))}">🔗 ${T("লিংক কপি", "Copy link")}</button>` : ""}<a class="btn btn-outline ac-sm" href="#/b/${esc(b.slug)}">${T("ব্যাচ পেজ", "Batch page")}</a>${canWd ? `<button type="button" class="btn btn-outline ac-sm cp-wd" data-wd="${esc(a.id)}">${T("প্রত্যাহার", "Withdraw")}</button>` : ""}</div></article>`;
   }
   function myView() {
     if (!A().isIn()) return gate("আপনার আবেদন, নম্বর ও সনদ দেখতে লগইন করুন।", "Sign in to see your applications, marks and certificates.");
@@ -514,7 +546,7 @@
   }
   function render(keep) {
     const r = route(), y = window.scrollY;
-    heroTop(); setMeta(r);
+    heroTop(); heroSide(); setMeta(r);
     document.body.classList.toggle("cp-inner", r.v !== "home");
     if (st.batches == null && !st.err) { loading(); return; }
     if (st.batches == null) return errCard(st.err);
