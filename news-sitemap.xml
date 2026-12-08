@@ -2420,26 +2420,4 @@
       <news:title>FBCCI formed the board for the election of the board of directors</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/no-refunds-will-be-issued-to-any-customer-requesting-dollars-for-impor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:32:07.786Z</news:publication_date>
-      <news:title>আমদানির জন্য ডলার চাইলে কোনো গ্রাহককে ফেরানো যাবে না</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/no-refunds-will-be-issued-to-any-customer-requesting-dollars-for-impor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:32:07.786Z</news:publication_date>
-      <news:title>No refunds will be issued to any customer requesting dollars for imports</news:title>
-    </news:news>
-  </url>
 </urlset>
