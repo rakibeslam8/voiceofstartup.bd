@@ -2310,26 +2310,4 @@
       <news:title>UK MI6 spy chief warns of AI peril, says conflict with Russia not &#39;inexorable&#39;</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxbchgre4ea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T04:32:05.490Z</news:publication_date>
-      <news:title>বিলিয়ন ডলারে ফিরল ইয়াংওয়ান, অর্ধবিলিয়ন ছাড়াল প্রাণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxbchgre4ea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T04:32:05.490Z</news:publication_date>
-      <news:title>Yangwan returned to a billion dollars, half a billion lost his life</news:title>
-    </news:news>
-  </url>
 </urlset>
