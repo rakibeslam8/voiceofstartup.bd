@@ -1414,3 +1414,11 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 .cm-rep { border-left: 4px solid var(--red); }
 .tiles.five { grid-template-columns: repeat(5, 1fr); }
 @media (max-width: 900px) { .tiles.five { grid-template-columns: repeat(2, 1fr); } }
+
+/* admin company page: image upload + transfer (8 Dec) */
+.co-up { align-items: end; margin-top: 6px; }
+.co-up > div { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.co-thumb { width: 56px; height: 56px; object-fit: contain; border: 1px solid var(--line, #ddd); border-radius: 10px; background: #fff; }
+.co-thumb.wide { width: 120px; height: 56px; object-fit: cover; }
+.co-upb { cursor: pointer; display: inline-flex; align-items: center; }
+.co-xfer { margin: 14px 0 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }

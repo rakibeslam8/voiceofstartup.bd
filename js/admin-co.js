@@ -366,6 +366,9 @@ window.VOSB_ADMIN_CO = function (X) {
             ${area("f-use", "Use of funds", c.use_of_funds, 3, 1500)}</div>
           <div class="card"><h2>Images &amp; links</h2>
             <div class="co-2">${inp("f-logo", "Logo URL", c.logo_url, { type: "url", ph: "https://", max: 400 })}${inp("f-cover", "Cover image URL", c.cover_url, { type: "url", ph: "https://", max: 400 })}</div>
+            <div class="co-2 co-up"><div>${c.logo_url ? `<img class="co-thumb" src="${esc(c.logo_url)}" alt="" loading="lazy">` : ""}<label class="b b-line b-sm co-upb">⬆ Upload logo<input type="file" id="f-logo-file" accept="image/png,image/jpeg,image/webp" hidden></label></div>
+              <div>${c.cover_url ? `<img class="co-thumb wide" src="${esc(c.cover_url)}" alt="" loading="lazy">` : ""}<label class="b b-line b-sm co-upb">⬆ Upload cover<input type="file" id="f-cover-file" accept="image/png,image/jpeg,image/webp" hidden></label></div></div>
+            <p class="muted co-sub">Upload fills the box above — then press <b>Save</b>. PNG, JPG or WebP; the image is shrunk automatically.</p>
             <div class="co-3">${["facebook", "linkedin", "x", "instagram", "youtube"].map((k) => inp("f-s-" + k, k === "x" ? "X (Twitter)" : k[0].toUpperCase() + k.slice(1), soc[k], { type: "url", ph: "https://", max: 300 })).join("")}</div></div>
           <div class="card"><h2>Legal &amp; contact <span class="pill p-draft" style="vertical-align:middle">PRIVATE</span></h2><p class="muted co-sub">Only the owner and you can see this. Never shown on the site.</p>
             <div class="co-2">${inp("f-legal", "Registered legal name", p.legal_name, { max: 160 })}${inp("f-regt", "Registration type", p.reg_type, { max: 40, ph: "e.g. Limited company, Partnership, Sole proprietorship" })}</div>
@@ -393,7 +396,8 @@ window.VOSB_ADMIN_CO = function (X) {
             <label class="chk"><input type="checkbox" id="f-ver"${c.verified ? " checked" : ""}> Verified by VOSB ✔${c.verified_at ? ` <span class="muted" style="font-weight:500">since ${esc(fmtD(c.verified_at))}</span>` : ""}</label>
             <label class="chk" style="margin-top:8px"><input type="checkbox" id="f-feat"${c.featured ? " checked" : ""}> Featured on the directory</label>
             ${inp("f-slug", "Page address (slug)", c.slug, { max: 80, ph: "created on publish", hint: "a–z, 0–9, hyphens", cls: "co-slug" })}</div>
-          <div class="card"><h2>Owner</h2>${kv([["Name", esc(p.owner_name)], ["E-mail", p.owner_email ? `<a href="mailto:${esc(p.owner_email)}">${esc(p.owner_email)}</a>` : ""], ["Phone", esc(p.owner_phone)], ["Account ID", p.owner_id ? `<code>${esc(String(p.owner_id).slice(0, 8))}…</code> ${copyBtn(p.owner_id, "id")}` : "<span class='muted'>account deleted</span>"], ["Terms accepted", p.accepted_terms ? "Yes" + (p.accepted_at ? " · " + esc(fmtD(p.accepted_at)) : "") : "No"], ["Created", esc(fmtDT(c.created_at))], c.published_at ? ["Published", esc(fmtDT(c.published_at))] : null, ["Views", fmtN(c.views)], ["Rating", c.rating_count ? `${Number(c.rating_avg).toFixed(2)} (${fmtN(c.rating_count)})` : "—"], ["Investor interests", fmtN(c.interest_count)]])}</div>
+          <div class="card"><h2>Owner</h2>${kv([["Name", esc(p.owner_name)], ["E-mail", p.owner_email ? `<a href="mailto:${esc(p.owner_email)}">${esc(p.owner_email)}</a>` : ""], ["Phone", esc(p.owner_phone)], ["Account ID", p.owner_id ? `<code>${esc(String(p.owner_id).slice(0, 8))}…</code> ${copyBtn(p.owner_id, "id")}` : "<span class='muted'>account deleted</span>"], ["Terms accepted", p.accepted_terms ? "Yes" + (p.accepted_at ? " · " + esc(fmtD(p.accepted_at)) : "") : "No"], ["Created", esc(fmtDT(c.created_at))], c.published_at ? ["Published", esc(fmtDT(c.published_at))] : null, ["Views", fmtN(c.views)], ["Rating", c.rating_count ? `${Number(c.rating_avg).toFixed(2)} (${fmtN(c.rating_count)})` : "—"], ["Investor interests", fmtN(c.interest_count)]])}
+            <p class="co-xfer"><button type="button" class="b b-orange b-sm" data-a="xfer">Transfer to owner…</button> <span class="muted" style="font-size:.82rem">Hand this profile to the real owner (they need a VOSB account). Nothing is deleted; you can transfer it back.</span></p></div>
           <div class="card"><h2>Admin note <span class="pill p-draft" style="vertical-align:middle">ONLY YOU</span></h2>
             <textarea class="txt" id="f-note" rows="4" maxlength="4000" placeholder="Private notes: what you checked, calls made, red flags…" aria-label="Admin note">${esc(note.note || "")}</textarea>
             <p style="margin-top:8px"><button type="button" class="b b-line b-sm" data-a="note">Save note</button> ${note.updated_at ? `<span class="muted" style="font-size:.8rem">saved ${esc(fmtDT(note.updated_at))}</span>` : ""}</p></div>
@@ -456,6 +460,31 @@ window.VOSB_ADMIN_CO = function (X) {
     form.addEventListener("submit", (e) => { e.preventDefault(); busy($("#savebtn", view), async () => { if (await save()) await reload(); }); });
 
     /* ---- actions ---- */
+    view._h.xfer = (b) => busy(b, async () => {
+      const em = await ask({ title: "Transfer to the real owner", body: "Type the e-mail the owner used to sign up on VOSB. The company moves to their account and they can edit it. Nothing is deleted and you can transfer it back.", label: "Owner's VOSB account e-mail", required: true, ok: "Next" });
+      if (em === null) return;
+      if (!(await modal({ title: "Transfer " + (c.name || "this company") + "?", body: "Give full control to " + em + "? They will be notified. You can transfer it back at any time.", ok: "Transfer" }))) return;
+      const r = must(await sb.rpc("admin_transfer_company", { p_company: id, p_email: em, p_drop_curated: false }));
+      toast("Transferred to " + (r.owner_name || em), "ok"); await reload();
+    });
+    const shrink = (file, max) => new Promise((res, rej) => {
+      const u = URL.createObjectURL(file), img = new Image();
+      img.onload = () => { URL.revokeObjectURL(u); const k = Math.min(1, max / Math.max(img.width, img.height)), cv = document.createElement("canvas"); cv.width = Math.round(img.width * k); cv.height = Math.round(img.height * k); cv.getContext("2d").drawImage(img, 0, 0, cv.width, cv.height);
+        cv.toBlob((w) => { if (w && w.type === "image/webp") res({ blob: w, ext: "webp" }); else cv.toBlob((j) => (j ? res({ blob: j, ext: "jpg" }) : rej(new Error("Could not convert the image"))), "image/jpeg", 0.88); }, "image/webp", 0.88); };
+      img.onerror = () => { URL.revokeObjectURL(u); rej(new Error("Could not read this image")); }; img.src = u;
+    });
+    [["logo", 512], ["cover", 1400]].forEach(([kind, max]) => {
+      const fi = $("#f-" + kind + "-file", view); if (!fi) return;
+      fi.addEventListener("change", () => { const f = fi.files && fi.files[0]; fi.value = ""; if (!f) return; busy(fi.closest("label"), async () => {
+        if (!/^image\/(png|jpeg|webp)$/.test(f.type)) throw new Error("Please choose a PNG, JPG or WebP image");
+        if (f.size > 8 * 1024 * 1024) throw new Error("The image must be under 8 MB");
+        const { blob, ext } = await shrink(f, max), me = must(await sb.auth.getUser()).user;
+        const path = `${me.id}/${id}/${kind}-${Math.random().toString(36).slice(2, 10)}.${ext}`;
+        must(await sb.storage.from("company-logos").upload(path, blob, { contentType: blob.type, upsert: false, cacheControl: "31536000" }));
+        $("#f-" + kind, view).value = sb.storage.from("company-logos").getPublicUrl(path).data.publicUrl;
+        $("#f-" + kind, view).dispatchEvent(new Event("input", { bubbles: true })); toast("Uploaded — press Save to keep it", "ok");
+      }); });
+    });
     view._h.copy = (b) => copyV(b);
     view._h.note = (b) => busy(b, async () => {
       const t = v("f-note");
