@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:38:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:02:09 GMT</lastBuildDate>
+    <item>
+      <title>Forex market stays volatile despite $1.2b injection</title>
+      <link>https://www.voiceofstartup.bd/en/read/forex-market-stays-volatile-despite-1-2b-injection</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/forex-market-stays-volatile-despite-1-2b-injection</guid>
+      <pubDate>Tue, 08 Dec 2026 18:02:09 GMT</pubDate>
+      <category>Market Insights</category>
+      <description>The country’s foreign exchange market remains volatile despite the Bangladesh Bank selling nearly $1.2 billion from its reserves since September to support the taka, as rising import payments and a stronger US dollar keep pressure on the local currency.</description>
+    </item>
     <item>
       <title>Midland Bank signs MoU with CY Moulding on payroll, digital payments</title>
       <link>https://www.voiceofstartup.bd/en/read/midland-bank-signs-mou-with-cy-moulding-on-payroll-digital-payments</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 11:02:10 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The festival will be held at the Bangladesh-China Friendship Conference Center (BCFCC) in Agargaon in the capital. Visitors can enter with an entry fee of Rs.</description>
-    </item>
-    <item>
-      <title>Political solution needed to resolve Islami Bank crisis: Ahsan Mansur</title>
-      <link>https://www.voiceofstartup.bd/en/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</guid>
-      <pubDate>Tue, 08 Dec 2026 10:32:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>He says the bank had received a significant response from customers after being placed under a neutral board, with many returning to the institution.</description>
     </item>
   </channel>
 </rss>

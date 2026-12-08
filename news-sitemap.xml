@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/forex-market-stays-volatile-despite-1-2b-injection</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:02:09.311Z</news:publication_date>
+      <news:title>$1.2b ইনজেকশন সত্ত্বেও ফরেক্স মার্কেট অস্থির থাকে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/forex-market-stays-volatile-despite-1-2b-injection</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:02:09.311Z</news:publication_date>
+      <news:title>Forex market stays volatile despite $1.2b injection</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/midland-bank-signs-mou-with-cy-moulding-on-payroll-digital-payments</loc>
     <news:news>
       <news:publication>
@@ -2462,28 +2484,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T18:03:04.508Z</news:publication_date>
       <news:title>DHL donates funds for computer lab, solar panels at Mojar School</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ipdc-finance-celebrates-45-years-of-trust-innovation-and-excellence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:02:05.064Z</news:publication_date>
-      <news:title>IPDC ফাইন্যান্স ৪৫ বছর আস্থা, উদ্ভাবন এবং শ্রেষ্ঠত্ব উদযাপন করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ipdc-finance-celebrates-45-years-of-trust-innovation-and-excellence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:02:05.064Z</news:publication_date>
-      <news:title>IPDC Finance celebrates 45 years of trust, innovation and excellence</news:title>
     </news:news>
   </url>
 </urlset>

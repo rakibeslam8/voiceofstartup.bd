@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:38:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:02:09 GMT</lastBuildDate>
+    <item>
+      <title>$1.2b ইনজেকশন সত্ত্বেও ফরেক্স মার্কেট অস্থির থাকে</title>
+      <link>https://www.voiceofstartup.bd/read/forex-market-stays-volatile-despite-1-2b-injection</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/forex-market-stays-volatile-despite-1-2b-injection</guid>
+      <pubDate>Tue, 08 Dec 2026 18:02:09 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>ক্রমবর্ধমান আমদানি অর্থপ্রদান এবং শক্তিশালী মার্কিন ডলার স্থানীয় মুদ্রার উপর চাপ বজায় রাখার জন্য বাংলাদেশ ব্যাংক সেপ্টেম্বর থেকে তার রিজার্ভ থেকে প্রায় $১.২ বিলিয়ন ডলার বিক্রি করেও দেশের বৈদেশিক মুদ্রার বাজার অস্থিতিশীল রয়েছে।</description>
+    </item>
     <item>
       <title>মিডল্যান্ড ব্যাংক পে-রোল, ডিজিটাল পেমেন্ট নিয়ে সিওয়াই মোল্ডিংয়ের সাথে সমঝোতা স্মারক স্বাক্ষর করেছে</title>
       <link>https://www.voiceofstartup.bd/read/midland-bank-signs-mou-with-cy-moulding-on-payroll-digital-payments</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 11:02:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>রাজধানীর আগারগাঁওয়ে বাংলাদেশ-চীন মৈত্রী সম্মেলনকেন্দ্রে (বিসিএফসিসি) এ উৎসব অনুষ্ঠিত হবে। ১ টাকা প্রবেশমূল্যে দর্শনার্থীরা প্রবেশ করতে পারবেন।</description>
-    </item>
-    <item>
-      <title>ইসলামী ব্যাংক সংকট সমাধানে রাজনৈতিক সমাধান প্রয়োজন: আহসান মনসুর</title>
-      <link>https://www.voiceofstartup.bd/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</guid>
-      <pubDate>Tue, 08 Dec 2026 10:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>তিনি বলেছেন যে ব্যাংকটি একটি নিরপেক্ষ বোর্ডের অধীনে রাখার পরে গ্রাহকদের কাছ থেকে একটি উল্লেখযোগ্য সাড়া পেয়েছে, অনেক প্রতিষ্ঠানে ফিরে এসেছে।</description>
     </item>
   </channel>
 </rss>
