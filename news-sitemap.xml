@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/renata-s-generic-drug-macitentan-has-made-its-way-to-the-market-in-aus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:02:06.571Z</news:publication_date>
+      <news:title>রেনাটার জেনেরিক ওষুধ ম্যাসিটেন্টান অস্ট্রেলিয়ায় বাজারজাতের পথ তৈরি হলো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/renata-s-generic-drug-macitentan-has-made-its-way-to-the-market-in-aus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:02:06.571Z</news:publication_date>
+      <news:title>Renata&#39;s generic drug Macitentan has made its way to the market in Australia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/president-seeks-stronger-trade-investment-ties-with-jordan</loc>
     <news:news>
       <news:publication>
@@ -2286,28 +2308,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T12:32:06.902Z</news:publication_date>
       <news:title>Family Cards could lift 5.2 million people out of poverty: RAPID</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/no-reason-for-soybean-oil-price-hike-during-ramadan-commerce-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:02:04.103Z</news:publication_date>
-      <news:title>রমজানে সয়াবিন তেলের দাম বাড়ানোর কোনো কারণ নেই: বাণিজ্যমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/no-reason-for-soybean-oil-price-hike-during-ramadan-commerce-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:02:04.103Z</news:publication_date>
-      <news:title>No reason for soybean oil price hike during Ramadan: Commerce minister</news:title>
     </news:news>
   </url>
 </urlset>
