@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ipv6-and-routing-security-key-to-a-resilient-internet-jia-rong-low</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:03:12.570Z</news:publication_date>
+      <news:title>একটি স্থিতিস্থাপক ইন্টারনেটে IPv6 এবং রাউটিং সুরক্ষা কী: জিয়া রং লো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ipv6-and-routing-security-key-to-a-resilient-internet-jia-rong-low</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:03:12.570Z</news:publication_date>
+      <news:title>IPv6 and routing security key to a resilient internet: Jia Rong Low</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoper</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:02:07.212Z</news:publication_date>
+      <news:title>এনভিডিয়া, ওপেনএআই, মাইক্রোসফ্ট এআই এজেন্টদের ইন্টারঅপারেবল করার জন্য কনসোর্টিয়াম গঠন করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoper</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:02:07.212Z</news:publication_date>
+      <news:title>Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ucb-approves-tk-1-000cr-subordinated-bond</loc>
     <news:news>
       <news:publication>
@@ -2286,28 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T10:32:04.177Z</news:publication_date>
       <news:title>Soybean oil prices will not increase till Roza, expects the commerce minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxbm4q72gue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:02:07.355Z</news:publication_date>
-      <news:title>শেয়ারবাজারে লেনদেনের সময় ২০ মিনিট বাড়ছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxbm4q72gue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:02:07.355Z</news:publication_date>
-      <news:title>Trading time in stock market is increasing by 20 minutes</news:title>
     </news:news>
   </url>
 </urlset>
