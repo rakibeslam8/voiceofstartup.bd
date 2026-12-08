@@ -100,7 +100,7 @@
     if (p[0] === "verify") return { v: "verify", code: p[1] || "" };
     return { v: "home" };
   };
-  const go = (h) => { if (location.hash === h) render(); else location.hash = h; };
+  const go = (h) => { if (location.hash === h) render(); else { st.fwdAt = Date.now(); location.hash = h; } };
   const batchBySlug = (s) => (st.batches || []).find((b) => b.slug === s);
   const batchById = (id) => (st.batches || []).find((b) => b.id === id);
 
@@ -583,6 +583,18 @@
   /* new page: land on the top of the content (just under the header), never on the big hero, never below it */
   /* the site CSS has "scroll-behavior: smooth" (for in-page links); a new page must open in place, never slide up/down, so jump instantly */
   function jump(y) { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; window.scrollTo(0, y); d.style.scrollBehavior = p; }
+  /* Back / Forward: return to where the reader was on that page. The content may still be loading, so wait (max ~5 s) until the page is tall enough, then jump; stop as soon as the reader scrolls or touches. */
+  function settleTo(y) {
+    const t0 = Date.now(); let ok = 0;
+    const stop = () => { clearInterval(iv); ["wheel", "touchstart", "keydown", "mousedown"].forEach((e) => window.removeEventListener(e, stop, true)); };
+    const iv = setInterval(() => {
+      const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      if (max >= y - 2) { if (Math.abs(window.scrollY - y) > 2) jump(y); if (!ok) ok = Date.now(); if (Date.now() - ok > 1200) stop(); }
+      else if (Date.now() - t0 > 5000) { jump(max); stop(); }
+    }, 80);
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach((e) => window.addEventListener(e, stop, { capture: true, passive: true }));
+    st.scrolling = Date.now();
+  }
   function toContent(r) {
     if (r.v === "home") { jump(0); return; }
     const top = Math.max(0, root.getBoundingClientRect().top + window.scrollY - 76);
@@ -600,7 +612,7 @@
     else if (r.v === "verify") { root.innerHTML = verifyHtml(); if (r.code && !st.verify.res && !st.verify.busy && st.verify.auto !== r.code) { st.verify.auto = r.code; doVerify(r.code); } }
     else if (r.v === "my") myView();
     else if (r.v === "apply" || r.v === "edit") { if (!A().isIn()) gate("আবেদন করতে লগইন করুন।", "Sign in to apply."); else if (st.form && st.form.key === (r.v === "edit" ? "e" + r.id : "n" + r.slug)) root.innerHTML = formHtml(); else openForm(r); }
-    if (keep) { if (!(st.scrolling && Date.now() - st.scrolling < 1500)) jump(y); } else if (st.lastHash !== location.hash) toContent(r);
+    if (keep) { if (!(st.scrolling && Date.now() - st.scrolling < 1500)) jump(y); } else if (st.lastHash !== location.hash) { if (st.back != null) { const y0 = st.back; st.back = null; settleTo(y0); } else toContent(r); }
     if (st.goBatches && r.v === "home" && !keep) { st.goBatches = false; scrollToBatches(true); }
     st.lastHash = location.hash;
   }
@@ -685,9 +697,12 @@
     const a = e.target.closest && e.target.closest("[data-go='batches']"); if (!a) return;
     e.preventDefault();
     if (route().v === "home") { scrollToBatches(); return; }
-    st.goBatches = true; location.hash = "#/";
+    st.goBatches = true; st.fwdAt = Date.now(); location.hash = "#/";
   });
-  window.addEventListener("hashchange", () => { const r = route(); if (r.v !== "startup") st.detail = null; if (r.v !== "apply" && r.v !== "edit" && st.form && !st.form.done) st.form = null; if (st.form && st.form.done && r.v !== "apply" && r.v !== "edit") st.form = null; if (r.v !== "batch") st.list = null; if (r.v === "my") st.my = null; if (r.v === "verify") { st.verify.res = null; st.verify.auto = null; } render(); });
+  st.pos = {};
+  window.addEventListener("scroll", () => { if (!(st.hcAt && Date.now() - st.hcAt < 1800)) st.pos[location.hash] = window.scrollY; }, { passive: true });   // remember where the reader is on each page (not while a page change is settling)
+  document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href^='#']")) st.fwdAt = Date.now(); }, true);
+  window.addEventListener("hashchange", () => { st.hcAt = Date.now(); const viaForward = st.fwdAt && Date.now() - st.fwdAt < 800; st.back = !viaForward && st.pos[location.hash] != null && st.pos[location.hash] > 40 ? st.pos[location.hash] : null; const r = route(); if (r.v !== "startup") st.detail = null; if (r.v !== "apply" && r.v !== "edit" && st.form && !st.form.done) st.form = null; if (st.form && st.form.done && r.v !== "apply" && r.v !== "edit") st.form = null; if (r.v !== "batch") st.list = null; if (r.v === "my") st.my = null; if (r.v === "verify") { st.verify.res = null; st.verify.auto = null; } render(); });
 
   async function boot() { await Promise.all([loadBatches(), loadInfo()]); render(); }
   whenReady(() => {

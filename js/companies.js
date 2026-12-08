@@ -113,7 +113,7 @@
       if (st.inv) path += "&invest_open=eq.true";
       const q = clean(st.q); if (q) path += `&or=(name.ilike.*${encodeURIComponent(q)}*,name_bn.ilike.*${encodeURIComponent(q)}*,tagline.ilike.*${encodeURIComponent(q)}*,tagline_bn.ilike.*${encodeURIComponent(q)}*,tagline_en.ilike.*${encodeURIComponent(q)}*)`;
       try { const r = await rest(path, true); st.items = st.items.concat(r.rows); st.total = Math.max(r.total, st.items.length); st.state = "ready"; } catch (e) { st.state = "error"; }
-      drawGrid();
+      drawGrid(); saveList();
     }
     const draw = () => { drawFilters(); drawGrid(); const n = $("#co-note"); if (n) n.textContent = T(`৳${nd(CO.fee || 1000)} একবারের ফি — চিরকালের জন্য লিস্টেড`, `৳${CO.fee || 1000} one-time — listed forever`); if (qin) qin.value = st.q; };
     fbox.addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (!b) return; st.cat = b.dataset.cat; sync(); drawFilters(); load(true); });
@@ -126,10 +126,16 @@
       const tile = e.target.closest("[data-inv-tile]"); if (tile) { st.inv = !st.inv; sync(); drawFilters(); drawStats(); load(true); if (st.inv) { const f = $("#co-filters"); if (f && f.scrollIntoView) f.scrollIntoView({ behavior: "smooth", block: "center" }); } }
     });
     const stats = { n: null, open: null, val: null };
+    // remember the list (and how far it was opened) so Back from a profile shows the same cards at once
+    const CK = "vosb-co-list-v1", ckey = () => location.search;
+    const saveList = () => { try { if (st.state === "ready" && st.items.length) sessionStorage.setItem(CK, JSON.stringify({ k: ckey(), t: Date.now(), items: st.items.slice(0, 240), total: st.total, stats })); } catch (e) {} };
+    const readList = () => { try { const c = JSON.parse(sessionStorage.getItem(CK) || "null"); const n = performance.getEntriesByType("navigation")[0]; return c && c.k === ckey() && Date.now() - c.t < 30 * 60 * 1000 && n && n.type === "back_forward" && Array.isArray(c.items) && c.items.length ? c : null; } catch (e) { return null; } };
     const drawStats = () => { const el = $("#co-stats"); if (!el) return; if (stats.n == null) { el.innerHTML = ""; return; } el.innerHTML = [[stats.n, T("লিস্টেড কোম্পানি", "Listed companies")], [stats.open, T("বিনিয়োগে উন্মুক্ত", "Open to invest"), 1], [stats.val, T("ভ্যালুয়েশনসহ", "With valuation")]].map((x) => x[2] ? `<button type="button" class="co-stat co-stat-btn${st.inv ? " on" : ""}" data-inv-tile aria-pressed="${st.inv ? "true" : "false"}"><b>${nd(x[0] || 0)}</b><span>${x[1]}</span></button>` : `<div class="co-stat"><b>${nd(x[0] || 0)}</b><span>${x[1]}</span></div>`).join(""); };
-    (async () => { try { const base = "companies?select=id&status=eq.published&limit=1"; const [a, b, c] = await Promise.all([rest(base, true), rest(base + "&invest_open=eq.true", true), rest(base + "&vosb_valuation=not.is.null", true)]); stats.n = a.total; stats.open = b.total; stats.val = c.total; drawStats(); drawFilters(); } catch (e) { /* stats are optional */ } })();
+    (async () => { try { const base = "companies?select=id&status=eq.published&limit=1"; const [a, b, c] = await Promise.all([rest(base, true), rest(base + "&invest_open=eq.true", true), rest(base + "&vosb_valuation=not.is.null", true)]); stats.n = a.total; stats.open = b.total; stats.val = c.total; drawStats(); drawFilters(); saveList(); } catch (e) { /* stats are optional */ } })();
     U().onRender(() => { draw(); drawStats(); });
-    draw(); load(true);
+    const back = readList();
+    if (back) { st.items = back.items; st.total = back.total; st.state = "ready"; if (back.stats) Object.assign(stats, back.stats); draw(); drawStats(); }
+    else { draw(); load(true); }
   }
 
   /* ================= LANDING (/list-your-company) ================= */

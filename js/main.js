@@ -1315,6 +1315,62 @@
     document.head.appendChild(s);
   })();
 
+  /* ---------- Back button: return to the exact scroll position ----------
+     Lists (news, companies, topics) are drawn after the page loads, so the browser's own restore lands too high.
+     We remember the position per page and, on Back/Forward, wait until the page is tall enough, then jump there
+     (instantly, ignoring the smooth-scroll CSS). Stops as soon as the reader touches the page. */
+  (function () {
+    if (!("scrollRestoration" in history) || /^#\//.test(location.hash)) return;           // hash-route apps (competition, account, admin, PR) manage their own scrolling
+    const KEY = "vosb-scroll-v1", id = () => location.pathname + location.search;
+    const read = () => { try { return JSON.parse(sessionStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } };
+    let armed = false, timer = 0;
+    const save = () => {
+      if (!armed) return;
+      try {
+        const m = read(); m[id()] = { y: Math.round(window.pageYOffset || 0), t: Date.now() };
+        const ks = Object.keys(m); if (ks.length > 40) ks.sort((a, b) => m[a].t - m[b].t).slice(0, ks.length - 40).forEach((k) => delete m[k]);
+        sessionStorage.setItem(KEY, JSON.stringify(m));
+      } catch (e) {}
+    };
+    window.addEventListener("scroll", () => { clearTimeout(timer); timer = setTimeout(save, 120); }, { passive: true });
+    window.addEventListener("pagehide", save);
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") save(); });
+    document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href]")) save(); }, true);   // save right before leaving through a link
+
+    let back = false;
+    try { const n = performance.getEntriesByType("navigation")[0]; back = !!n && n.type === "back_forward"; } catch (e) {}
+    const want = back ? (read()[id()] || null) : null;
+    if (!want || !(want.y > 40) || Date.now() - want.t > 6 * 3600 * 1000) { armed = true; return; }
+    try { history.scrollRestoration = "manual"; } catch (e) {}
+    const y = want.y, t0 = Date.now();
+    let done = false, jumped = 0, mo, iv;
+    const jump = (v) => {
+      const de = document.documentElement, old = de.style.scrollBehavior;
+      de.style.scrollBehavior = "auto"; window.scrollTo(0, v); de.style.scrollBehavior = old;
+    };
+    const maxY = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    const stop = () => {
+      if (done) return; done = true;
+      clearInterval(iv); if (mo) mo.disconnect();
+      ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => window.removeEventListener(ev, stop, true));
+      armed = true;
+    };
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => window.addEventListener(ev, stop, { capture: true, passive: true }));
+    const tick = () => {
+      if (done) return;
+      const elapsed = Date.now() - t0;
+      if (maxY() >= y - 2) {
+        if (Math.abs((window.pageYOffset || 0) - y) > 2) jump(y);                       // keep correcting while the layout above is still settling
+        if (!jumped) jumped = Date.now();
+        if (Date.now() - jumped > 1500) stop();
+      } else if (elapsed > 7000) { jump(maxY()); stop(); }                             // the page never got that tall: go as far as we can
+      if (elapsed > 9000) stop();
+    };
+    iv = setInterval(tick, 80);
+    try { mo = new MutationObserver(tick); mo.observe(document.documentElement, { childList: true, subtree: true }); } catch (e) {}
+    tick();
+  })();
+
   document.addEventListener("DOMContentLoaded", () => {
     renderAll();
     loadPosts();
