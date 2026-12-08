@@ -69,7 +69,7 @@
   var timeOf = function (iso) { try { return new Date(iso).toLocaleTimeString(lang() === "bn" ? "bn-BD" : "en-GB", { hour: "numeric", minute: "2-digit" }); } catch (e) { return ""; } };
 
   /* ---------- state ---------- */
-  var st = { open: false, last: 0, ids: {}, status: null, busy: false, unread: 0, chips: null, started: false, contactAsked: false, pollT: null, loaded: false, cfg: {} };
+  var st = { open: false, last: 0, ids: {}, status: null, busy: false, unread: 0, chips: null, showChips: false, started: false, contactAsked: false, pollT: null, loaded: false, cfg: {} };
   var root, body, input, sendBtn, chipsEl, ctEl, fab;
 
   var ICON_CHAT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.800 8.800 0 0 1-3.600-.8L3 21l1.900-5.100A8.400 8.400 0 1 1 21 11.500z"/><path d="M8.500 10.500h7M8.500 14h4.500"/></svg>';
@@ -85,7 +85,7 @@
       '<div class="vh-chips" id="vh-chips" hidden></div>' +
       '<div class="vh-ct" id="vh-ct" hidden></div>' +
       '<form class="vh-form" id="vh-form" autocomplete="off"><textarea id="vh-in" rows="1" maxlength="1500" enterkeyhint="send"></textarea><button type="submit" class="vh-send" id="vh-send">' + ICON_SEND + '</button></form>' +
-      '<div class="vh-foot"><button type="button" class="vh-human" id="vh-human"></button><span id="vh-note"></span></div></section>';
+      '<div class="vh-foot"><button type="button" class="vh-qs" id="vh-qs" aria-expanded="false"></button><button type="button" class="vh-human" id="vh-human"></button><span id="vh-note"></span></div></section>';
     document.body.appendChild(root);
     body = $("#vh-body"); input = $("#vh-in"); sendBtn = $("#vh-send"); chipsEl = $("#vh-chips"); ctEl = $("#vh-ct"); fab = $("#vh-fab");
     fab.addEventListener("click", openPanel);
@@ -94,6 +94,7 @@
     input.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); sendText(); } });
     input.addEventListener("input", grow);
     $("#vh-human").addEventListener("click", function () { ask({ human: true }); });
+    $("#vh-qs").addEventListener("click", function () { st.showChips = !st.showChips; repaintChips(); if (st.showChips) { try { chipsEl.scrollIntoView({ block: "nearest" }); } catch (e) { } } });
     root.addEventListener("click", function (e) {
       var c = e.target.closest("[data-faq]"); if (c) { ask({ faq: c.getAttribute("data-faq"), label: c.textContent }); return; }
       var a = e.target.closest("[data-act]"); if (!a) return;
@@ -116,6 +117,7 @@
     input.placeholder = T("আপনার প্রশ্ন লিখুন…", "Type your question…");
     sendBtn.setAttribute("aria-label", T("পাঠান", "Send"));
     $("#vh-human").textContent = "👤 " + T("টিমের সাথে কথা বলুন", "Talk to the team");
+    $("#vh-qs").textContent = "❓ " + T("প্রশ্নগুলো", "Questions");
     $("#vh-note").textContent = T("স্বয়ংক্রিয় উত্তর + টিম", "Auto-replies + our team");
     $("#vh-panel").setAttribute("aria-label", T("সাহায্য চ্যাট", "Help chat"));
     badge();
@@ -141,7 +143,14 @@
     if (m.sender === "user") st.started = true;
     return el;
   }
-  function clearActions() { var a = body.querySelector(".vh-act"); if (a) a.remove(); }
+  function clearActions() { var a = body.querySelector(".vh-act"); if (a) a.remove(); var s = body.querySelector(".vh-sug"); if (s) s.remove(); }
+  function showSuggest(list) {
+    var s = body.querySelector(".vh-sug"); if (s) s.remove();
+    if (!Array.isArray(list) || !list.length) return;
+    var d = document.createElement("div"); d.className = "vh-sug";
+    d.innerHTML = list.slice(0, 3).map(function (x) { return '<button type="button" class="vh-chip" data-faq="' + esc(x.id) + '">' + esc(x.q) + "</button>"; }).join("");
+    body.appendChild(d);
+  }
   function addActions() {
     clearActions();
     var d = document.createElement("div"); d.className = "vh-act";
@@ -155,7 +164,8 @@
   }
   function sys(text, err) { bubble("sys" + (err ? " err" : ""), esc(text)); }
   function greet() {
-    bubble("bot", fmt(T("আসসালামু আলাইকুম! 👋 আমি VOSB সহায়ক।\nনিচের প্রশ্ন থেকে বেছে নিন, অথবা নিজের কথা লিখুন — বাংলা বা English, দুটোই চলবে। উত্তর না পেলে আমাদের টিমের কাছে পৌঁছে দেব।", "Hello! 👋 I am the VOSB helper.\nPick a question below or write your own — in Bangla or English. If I cannot answer, I will pass it to our team.")));
+    var g = bubble("bot", fmt(T("আসসালামু আলাইকুম! 👋 আমি VOSB সহায়ক।\nনিচের প্রশ্ন থেকে বেছে নিন, অথবা নিজের কথা লিখুন — বাংলা বা English, দুটোই চলবে। উত্তর না পেলে আমাদের টিমের কাছে পৌঁছে দেব।", "Hello! 👋 I am the VOSB helper.\nPick a question below or write your own — in Bangla or English. If I cannot answer, I will pass it to our team.")));
+    g.setAttribute("data-greet", "1"); body.insertBefore(g, body.firstChild);
   }
 
   /* ---------- quick questions ---------- */
@@ -164,8 +174,9 @@
   }
   function repaintChips() {
     if (!chipsEl) return;
-    var show = st.chips && st.chips.length && !st.started;
+    var show = st.chips && st.chips.length && (!st.started || st.showChips);
     chipsEl.hidden = !show;
+    var qb = $("#vh-qs"); if (qb) { qb.hidden = !(st.chips && st.chips.length); qb.setAttribute("aria-expanded", show && st.started ? "true" : "false"); }
     chipsEl.innerHTML = show ? st.chips.map(function (c) { return '<button type="button" class="vh-chip" data-faq="' + esc(c.id) + '">' + esc(lang() === "bn" ? c.q_bn : c.q_en) + "</button>"; }).join("") : "";
   }
 
@@ -177,7 +188,7 @@
   function ask(o) {
     if (st.busy) return; st.busy = true; sendBtn.disabled = true;
     if (o.text) bubble("user", fmt(o.text), "tmp"); else if (o.faq) bubble("user", fmt(o.label || ""), "tmp"); else if (o.human) bubble("user", fmt(T("আমি টিমের সাথে কথা বলতে চাই।", "I would like to talk to the team.")), "tmp");
-    st.started = true; repaintChips(); clearActions(); typing(true); scrollDown();
+    st.started = true; st.showChips = false; repaintChips(); clearActions(); typing(true); scrollDown();
     var u = signedUser(), meta = u && u.user_metadata || {};
     rpc("help_ask", { p_token: token(), p_page: PAGE, p_lang: lang(), p_text: o.text || null, p_faq: o.faq || null, p_human: !!o.human, p_name: S.name || meta.full_name || null, p_contact: S.contact || null })
       .then(function (r) {
@@ -185,6 +196,7 @@
         var last = null; ((r && r.messages) || []).forEach(function (m) { var e = add(m); if (e) last = m; });
         st.status = r && r.status; S.had = 1; save();
         if (last && last.sender === "bot" && st.status === "bot") addActions();
+        showSuggest(r && r.suggest);
         if (r && r.contact_needed && !st.contactAsked) showContact();
         startPoll(); scrollDown();
       })
@@ -243,14 +255,13 @@
     if (!st.loaded) {
       st.loaded = true; greet();
       var firstLoad = S.had ? rpc("help_poll", { p_token: token(), p_since: 0 }).then(function (r) {
-        if (r && r.messages && r.messages.length) { clearGreeting(); r.messages.forEach(add); st.started = true; st.status = r.status; if (r.status === "bot") { var l = r.messages[r.messages.length - 1]; if (l && l.sender === "bot") addActions(); } }
+        if (r && r.messages && r.messages.length) { r.messages.forEach(add); st.started = true; st.status = r.status; if (r.status === "bot") { var l = r.messages[r.messages.length - 1]; if (l && l.sender === "bot") addActions(); } }
       }).catch(function () { }) : Promise.resolve();
       firstLoad.then(loadChips).then(function () { scrollDown(); });
     } else { poll(); }
     startPoll();
     setTimeout(function () { try { input.focus({ preventScroll: true }); } catch (e) { } scrollDown(); }, 60);
   }
-  function clearGreeting() { var g = body.querySelector(".vh-m.bot"); if (g && !g.getAttribute("data-id")) g.remove(); }
   function closePanel() {
     st.open = false; root.setAttribute("data-open", "0"); $("#vh-panel").hidden = true; fab.setAttribute("aria-expanded", "false"); startPoll(); badge();
     try { fab.focus({ preventScroll: true }); } catch (e) { }

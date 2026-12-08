@@ -63,7 +63,13 @@ html[data-theme="dark"] .vh-m.admin { background: #12351f; border-color: #1f5a37
 .vh-send svg { width: 20px; height: 20px; }
 .vh-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 12px 10px; background: var(--card, #fff); font-size: 12px; color: var(--muted, #5d5d5d); }
 .vh-human { appearance: none; -webkit-appearance: none; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line, #ddd); background: var(--card, #fff); color: inherit; font: 700 13px/1.2 var(--font-body, system-ui, sans-serif); cursor: pointer; }
-.vh-human:hover { border-color: var(--vh-o); color: var(--vh-od); }
+.vh-human:hover, .vh-qs:hover { border-color: var(--vh-o); color: var(--vh-od); }
+.vh-qs { appearance: none; -webkit-appearance: none; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--vh-o); background: var(--orange-soft, #fff1e8); color: var(--vh-od); font: 700 13px/1.2 var(--font-body, system-ui, sans-serif); cursor: pointer; }
+.vh-qs:focus-visible { outline: 3px solid #1a6ef5; outline-offset: 2px; }
+.vh-foot { flex-wrap: wrap; justify-content: flex-start; }
+.vh-foot #vh-note { margin-left: auto; }
+.vh-sug { align-self: flex-start; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; max-width: 94%; margin: -2px 0 2px; }
+.vh-sug .vh-chip { border-radius: 14px; }
 
 /* phones: the app bar sits at the bottom, so lift the button; the window becomes a bottom sheet */
 @media (max-width: 760px) {
@@ -73,6 +79,7 @@ html[data-theme="dark"] .vh-m.admin { background: #12351f; border-color: #1f5a37
   .vh-panel { left: 0; right: 0; bottom: 0; width: auto; max-width: none; height: min(92dvh, 680px); border-radius: 22px 22px 0 0; border-width: 1px 0 0; }
   .vh-foot { padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px)); }
 }
+@media (max-width: 440px) { .vh-foot #vh-note { display: none; } }
 @media (max-width: 360px) { .vh-fab .vh-fab-t { display: none; } .vh-fab { padding: 0 14px; } }
 @media (prefers-reduced-motion: reduce) { .vh-panel, .vh-fab.vh-pulse::after, .vh-typing i { animation: none; } }
 @media print { .vh-root { display: none !important; } }
