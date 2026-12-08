@@ -4,3 +4,6 @@
 drop function if exists public._logo_copy_run(jsonb);
 drop function if exists public.logo_copy_secret_ok(text);
 delete from vault.secrets where name = 'logo_copy_once';
+
+-- Second use (8 Dec 2026, later): update_77 created the same temporary helper again, update_78 dropped it again.
+-- Logos for 12 more companies and sharper replacements for 6 were copied in; see claude/update-2026-12-08-vote-button-scroll-logos2.md.
