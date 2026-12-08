@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/suno-plans-new-labels-to-disclose-human-involvement-in-ai-generated-tr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:34:04.762Z</news:publication_date>
+      <news:title>সুনো এআই-উত্পন্ন ট্র্যাকগুলিতে মানুষের সম্পৃক্ততা প্রকাশ করার জন্য নতুন লেবেলগুলির পরিকল্পনা করেছে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/suno-plans-new-labels-to-disclose-human-involvement-in-ai-generated-tr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:34:04.762Z</news:publication_date>
+      <news:title>Suno plans new labels to disclose human involvement in AI-generated tracks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/in-case-of-loss-of-gold-ornaments-kept-in-bank-lockers-customers-will</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:33:10.288Z</news:publication_date>
+      <news:title>ব্যাংকের লকারে রাখা স্বর্ণালংকার নষ্ট হলে সঙ্গে সঙ্গে ক্ষতিপূরণ পাবেন গ্রাহকেরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/in-case-of-loss-of-gold-ornaments-kept-in-bank-lockers-customers-will</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:33:10.288Z</news:publication_date>
+      <news:title>In case of loss of gold ornaments kept in bank lockers, customers will get compensation immediately</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</loc>
     <news:news>
       <news:publication>
@@ -2374,50 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T14:02:08.773Z</news:publication_date>
       <news:title>Bangladesh is the Vice Chair of the Committee on Statistics of UNSCAP</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ctg-port-s-new-mooring-terminal-sets-new-record-with-5-963-teus-handle</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:33:06.167Z</news:publication_date>
-      <news:title>সিটিজি পোর্টের নিউ মুরিং টার্মিনাল ২৪ ঘন্টায় ৫,৯৬৩ টিইইউ হ্যান্ডেলের সাথে নতুন রেকর্ড স্থাপন করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ctg-port-s-new-mooring-terminal-sets-new-record-with-5-963-teus-handle</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:33:06.167Z</news:publication_date>
-      <news:title>Ctg port&#39;s New Mooring terminal sets new record with 5,963 TEUs handled in 24hrs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:32:09.171Z</news:publication_date>
-      <news:title>রাষ্ট্রীয় ব্যাঙ্কগুলিতে ১১,০০০ কোটি টাকা পুঁজি ইনজেকশন এড়াতে সরকারের চোখ নিয়ম পরিবর্তন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-eyes-rule-change-to-avoid-tk-11-000-crore-capital-injection-into</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:32:09.171Z</news:publication_date>
-      <news:title>Govt eyes rule change to avoid Tk 11,000 crore capital injection into state banks</news:title>
     </news:news>
   </url>
 </urlset>
