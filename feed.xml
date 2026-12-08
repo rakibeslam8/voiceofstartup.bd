@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:11:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:32:07 GMT</lastBuildDate>
+    <item>
+      <title>পোশাকের বাইরে: বাংলাদেশ কি তার পরবর্তী রপ্তানি সাফল্যের গল্প তৈরি করতে পারে?</title>
+      <link>https://www.voiceofstartup.bd/read/beyond-apparel-can-bangladesh-build-its-next-export-success-story</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/beyond-apparel-can-bangladesh-build-its-next-export-success-story</guid>
+      <pubDate>Tue, 08 Dec 2026 18:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>চীন এবং ভিয়েতনামের পাঠ দেখায় কিভাবে দক্ষ শ্রম রপ্তানি-নেতৃত্বাধীন শিল্প রূপান্তর চালাতে পারে</description>
+    </item>
     <item>
       <title>জ্বালানি খরচ বেড়ে যাওয়ায় গ্লোবাল এয়ারলাইনের মুনাফা কমে গেছে</title>
       <link>https://www.voiceofstartup.bd/read/global-airline-profits-tumble-on-soaring-fuel-costs</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 12:34:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>১ হাজার ৬৮১টি ইউনিয়ন ও ৪৪৫টি উপজেলা স্বাস্থ্য কমপ্লেক্সের অবকাঠামো নির্মাণ ও সংস্কারে দুটি প্রকল্প অনুমোদন দিয়েছে একনেক।</description>
-    </item>
-    <item>
-      <title>YouTube সাবস্ক্রিপশন আয় হারাতে সম্পূর্ণরূপে AI-উত্পন্ন সঙ্গীত</title>
-      <link>https://www.voiceofstartup.bd/read/fully-ai-generated-music-to-lose-youtube-subscription-revenue</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/fully-ai-generated-music-to-lose-youtube-subscription-revenue</guid>
-      <pubDate>Tue, 08 Dec 2026 12:33:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>YouTube সাবস্ক্রিপশন রাজস্ব পরিশোধ থেকে কৃত্রিম বুদ্ধিমত্তা (AI) দ্বারা উত্পন্ন সঙ্গীত সম্পূর্ণরূপে বাদ দিতে সেট করা হয়েছে।</description>
     </item>
   </channel>
 </rss>

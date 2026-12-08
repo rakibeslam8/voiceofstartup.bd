@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:11:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:32:07 GMT</lastBuildDate>
+    <item>
+      <title>Beyond apparel: Can Bangladesh build its next export success story?</title>
+      <link>https://www.voiceofstartup.bd/en/read/beyond-apparel-can-bangladesh-build-its-next-export-success-story</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/beyond-apparel-can-bangladesh-build-its-next-export-success-story</guid>
+      <pubDate>Tue, 08 Dec 2026 18:32:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Lessons from China and Vietnam show how skilled labour can drive export-led industrial transformation</description>
+    </item>
     <item>
       <title>Global airline profits tumble on soaring fuel costs</title>
       <link>https://www.voiceofstartup.bd/en/read/global-airline-profits-tumble-on-soaring-fuel-costs</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 12:34:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Eknek has approved two projects for construction and renovation of infrastructure of 1 thousand 681 unions and 445 upazila health complexes.</description>
-    </item>
-    <item>
-      <title>Fully AI-generated music to lose YouTube subscription revenue</title>
-      <link>https://www.voiceofstartup.bd/en/read/fully-ai-generated-music-to-lose-youtube-subscription-revenue</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/fully-ai-generated-music-to-lose-youtube-subscription-revenue</guid>
-      <pubDate>Tue, 08 Dec 2026 12:33:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>YouTube is set to exclude music generated entirely by artificial intelligence (AI) from subscription revenue payouts.</description>
     </item>
   </channel>
 </rss>

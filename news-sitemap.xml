@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/beyond-apparel-can-bangladesh-build-its-next-export-success-story</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:32:07.910Z</news:publication_date>
+      <news:title>পোশাকের বাইরে: বাংলাদেশ কি তার পরবর্তী রপ্তানি সাফল্যের গল্প তৈরি করতে পারে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/beyond-apparel-can-bangladesh-build-its-next-export-success-story</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:32:07.910Z</news:publication_date>
+      <news:title>Beyond apparel: Can Bangladesh build its next export success story?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/global-airline-profits-tumble-on-soaring-fuel-costs</loc>
     <news:news>
       <news:publication>
@@ -2396,28 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T18:33:05.569Z</news:publication_date>
       <news:title>Govt borrows Tk76,000cr from banks in first 5 months of FY27, 68% of annual target</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/export-diversification-better-worker-owner-relations-key-to-future-gro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:32:05.427Z</news:publication_date>
-      <news:title>ভবিষ্যৎ প্রবৃদ্ধির চাবিকাঠি রপ্তানি বহুমুখীকরণ ও ভালো শ্রমিক-মালিক সম্পর্ক: মুক্তাদির</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/export-diversification-better-worker-owner-relations-key-to-future-gro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:32:05.427Z</news:publication_date>
-      <news:title>Export diversification, better worker-owner relations key to future growth: Muktadir</news:title>
     </news:news>
   </url>
 </urlset>
