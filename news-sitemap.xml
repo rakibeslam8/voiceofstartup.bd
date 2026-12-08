@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/how-much-loan-does-a-bank-give-for-going-abroad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:33:15.031Z</news:publication_date>
+      <news:title>বিদেশ যেতে কোন ব্যাংক কত টাকা ঋণ দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-much-loan-does-a-bank-give-for-going-abroad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:33:15.031Z</news:publication_date>
+      <news:title>How much loan does a bank give for going abroad?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-ban-on-corporate-dollar-deals-may-raise-importers-costs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:32:25.741Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংকের কর্পোরেট ডলার লেনদেনের ওপর নিষেধাজ্ঞা আমদানিকারকদের খরচ বাড়িয়ে দিতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-ban-on-corporate-dollar-deals-may-raise-importers-costs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:32:25.741Z</news:publication_date>
+      <news:title>BB ban on corporate dollar deals may raise importers’ costs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/falling-inflation-rate-fails-to-ease-consumers-cost-of-living-burden-r</loc>
     <news:news>
       <news:publication>
@@ -2286,28 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T04:02:04.966Z</news:publication_date>
       <news:title>Bangladeshi astrophotographer&#39;s image made NASA&#39;s Picture of the Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxb8751n4ff</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:32:05.269Z</news:publication_date>
-      <news:title>এক কেজি লবণের দাম ৪৪ হাজার টাকা, বিশ্বের দামি লবণের ব্র্যান্ডগুলো কী, এত দাম কেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxb8751n4ff</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:32:05.269Z</news:publication_date>
-      <news:title>The price of one kg of salt is Tk 44 thousand, what are the most expensive salt brands in the world, why is it so expensive?</news:title>
     </news:news>
   </url>
 </urlset>
