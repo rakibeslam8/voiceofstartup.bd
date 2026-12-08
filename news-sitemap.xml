@@ -2376,26 +2376,4 @@
       <news:title>Bangladesh risks falling into middle-income trap: BIDS study</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/le-m-ridien-dhaka-hosts-festive-ginger-treat-decoration</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:32:06.364Z</news:publication_date>
-      <news:title>লে মেরিডিয়ান ঢাকা উৎসবের আদার ট্রিট ডেকোরেশনের আয়োজন করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/le-m-ridien-dhaka-hosts-festive-ginger-treat-decoration</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:32:06.364Z</news:publication_date>
-      <news:title>Le Méridien Dhaka hosts festive ginger treat decoration</news:title>
-    </news:news>
-  </url>
 </urlset>
