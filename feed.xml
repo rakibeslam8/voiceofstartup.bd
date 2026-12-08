@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:02:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:06:05 GMT</lastBuildDate>
+    <item>
+      <title>প্রধান খাদ্য আইটেমগুলির এক-পঞ্চমাংশ উৎপাদনের পরে হারিয়ে গেছে: জরিপ</title>
+      <link>https://www.voiceofstartup.bd/read/one-fifth-of-key-food-items-lost-after-production-survey</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/one-fifth-of-key-food-items-lost-after-production-survey</guid>
+      <pubDate>Tue, 08 Dec 2026 18:06:05 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>একটি সরকারী সমীক্ষা অনুসারে, বাংলাদেশ খামারের গেট এবং বাজারের মধ্যে বেশ কয়েকটি প্রধান খাদ্য পণ্যের প্রায় এক-পঞ্চমাংশ হারায়, যা দেশের খাদ্য সরবরাহ শৃঙ্খলে প্রধান অদক্ষতা তুলে ধরে।</description>
+    </item>
     <item>
       <title>$1.2b ইনজেকশন সত্ত্বেও ফরেক্স মার্কেট অস্থির থাকে</title>
       <link>https://www.voiceofstartup.bd/read/forex-market-stays-volatile-despite-1-2b-injection</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 11:04:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>পাওয়ার ডিস্ট্রিবিউশন নেটওয়ার্ক এনহ্যান্সমেন্ট প্রজেক্ট ১৩টি পল্লী বিদ্যুৎ সমিতিতে অবকাঠামো উন্নত করতে বিআরইবিকে সহায়তা করবে।</description>
-    </item>
-    <item>
-      <title>‘ডিসকাউন্ট ফেস্ট’ শুরু বৃহস্পতিবার, ছাড় সর্বোচ্চ ৭৫%</title>
-      <link>https://www.voiceofstartup.bd/read/discount-fest-begins-on-thursday-discounts-up-to-75</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/discount-fest-begins-on-thursday-discounts-up-to-75</guid>
-      <pubDate>Tue, 08 Dec 2026 11:02:10 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>রাজধানীর আগারগাঁওয়ে বাংলাদেশ-চীন মৈত্রী সম্মেলনকেন্দ্রে (বিসিএফসিসি) এ উৎসব অনুষ্ঠিত হবে। ১ টাকা প্রবেশমূল্যে দর্শনার্থীরা প্রবেশ করতে পারবেন।</description>
     </item>
   </channel>
 </rss>

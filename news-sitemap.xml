@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/one-fifth-of-key-food-items-lost-after-production-survey</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:06:05.508Z</news:publication_date>
+      <news:title>প্রধান খাদ্য আইটেমগুলির এক-পঞ্চমাংশ উৎপাদনের পরে হারিয়ে গেছে: জরিপ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/one-fifth-of-key-food-items-lost-after-production-survey</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:06:05.508Z</news:publication_date>
+      <news:title>One-fifth of key food items lost after production: survey</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/forex-market-stays-volatile-despite-1-2b-injection</loc>
     <news:news>
       <news:publication>
@@ -2396,94 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T18:08:07.586Z</news:publication_date>
       <news:title>Grid investment is the next big energy boom</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/freeing-reinsurance-from-regulatory-roadblocks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:07:06.400Z</news:publication_date>
-      <news:title>নিয়ন্ত্রক রাস্তার বাধা থেকে পুনর্বীমা মুক্ত করা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/freeing-reinsurance-from-regulatory-roadblocks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:07:06.400Z</news:publication_date>
-      <news:title>Freeing reinsurance from regulatory roadblocks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-asia-brings-npls-down-to-7-through-borrower-revival</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:06:08.757Z</news:publication_date>
-      <news:title>ব্যাংক এশিয়া ঋণগ্রহীতার পুনরুজ্জীবনের মাধ্যমে NPL ৭%-এ নামিয়ে আনে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-brings-npls-down-to-7-through-borrower-revival</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:06:08.757Z</news:publication_date>
-      <news:title>Bank Asia brings NPLs down to 7% through borrower revival</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/educated-unemployment-in-the-country-has-doubled-in-a-decade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:05:08.436Z</news:publication_date>
-      <news:title>দেশে এক দশকে শিক্ষিত বেকার বেড়ে দ্বিগুণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/educated-unemployment-in-the-country-has-doubled-in-a-decade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:05:08.436Z</news:publication_date>
-      <news:title>Educated unemployment in the country has doubled in a decade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dhl-donates-funds-for-computer-lab-solar-panels-at-mojar-school</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:03:04.508Z</news:publication_date>
-      <news:title>ডিএইচএল মোজার স্কুলে কম্পিউটার ল্যাব, সোলার প্যানেলের জন্য তহবিল দান করে৷</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dhl-donates-funds-for-computer-lab-solar-panels-at-mojar-school</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:03:04.508Z</news:publication_date>
-      <news:title>DHL donates funds for computer lab, solar panels at Mojar School</news:title>
     </news:news>
   </url>
 </urlset>

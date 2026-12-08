@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:02:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:06:05 GMT</lastBuildDate>
+    <item>
+      <title>One-fifth of key food items lost after production: survey</title>
+      <link>https://www.voiceofstartup.bd/en/read/one-fifth-of-key-food-items-lost-after-production-survey</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/one-fifth-of-key-food-items-lost-after-production-survey</guid>
+      <pubDate>Tue, 08 Dec 2026 18:06:05 GMT</pubDate>
+      <category>Market Insights</category>
+      <description>Bangladesh loses nearly one-fifth of several key food commodities between farm gates and markets, highlighting major inefficiencies in the country’s food supply chain, according to a government survey.</description>
+    </item>
     <item>
       <title>Forex market stays volatile despite $1.2b injection</title>
       <link>https://www.voiceofstartup.bd/en/read/forex-market-stays-volatile-despite-1-2b-injection</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 11:04:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The Power Distribution Network Enhancement Project will support BREB in upgrading infrastructure across 13 Palli Bidyut Samities</description>
-    </item>
-    <item>
-      <title>&#39;Discount Fest&#39; begins on Thursday, discounts up to 75%</title>
-      <link>https://www.voiceofstartup.bd/en/read/discount-fest-begins-on-thursday-discounts-up-to-75</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/discount-fest-begins-on-thursday-discounts-up-to-75</guid>
-      <pubDate>Tue, 08 Dec 2026 11:02:10 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The festival will be held at the Bangladesh-China Friendship Conference Center (BCFCC) in Agargaon in the capital. Visitors can enter with an entry fee of Rs.</description>
     </item>
   </channel>
 </rss>
