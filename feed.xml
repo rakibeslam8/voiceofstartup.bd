@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:37:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:38:04 GMT</lastBuildDate>
+    <item>
+      <title>মিডল্যান্ড ব্যাংক পে-রোল, ডিজিটাল পেমেন্ট নিয়ে সিওয়াই মোল্ডিংয়ের সাথে সমঝোতা স্মারক স্বাক্ষর করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/midland-bank-signs-mou-with-cy-moulding-on-payroll-digital-payments</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/midland-bank-signs-mou-with-cy-moulding-on-payroll-digital-payments</guid>
+      <pubDate>Tue, 08 Dec 2026 17:38:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>Midland Bank PLC CY Molding (BD) Co Ltd এর সাথে একটি সমঝোতা স্মারক (MoU) স্বাক্ষর করেছে যাতে কোম্পানির জন্য কর্পোরেট বেতন এবং ডিজিটাল পেমেন্ট পরিষেবাগুলি অন্বেষণ করা যায়।</description>
+    </item>
     <item>
       <title>ডিপিডিসি গ্রাহকরা এখন নগদের মাধ্যমে বিদ্যুৎ বিল পরিশোধ করতে পারবেন</title>
       <link>https://www.voiceofstartup.bd/read/dpdc-customers-can-now-pay-electricity-bills-through-nagad</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 10:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>তিনি বলেছেন যে ব্যাংকটি একটি নিরপেক্ষ বোর্ডের অধীনে রাখার পরে গ্রাহকদের কাছ থেকে একটি উল্লেখযোগ্য সাড়া পেয়েছে, অনেক প্রতিষ্ঠানে ফিরে এসেছে।</description>
-    </item>
-    <item>
-      <title>নভেম্বরের PMI শ্রম অসন্তোষের মধ্যে অর্থনীতির সংকোচনের দিকে ফিরে আসার ইঙ্গিত দেয়</title>
-      <link>https://www.voiceofstartup.bd/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</guid>
-      <pubDate>Tue, 08 Dec 2026 10:02:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সামগ্রিক হেডলাইন PMI স্কোর অক্টোবর থেকে ৬.১ পয়েন্ট কমে নভেম্বরে ৪৫.৭ এ নেমে এসেছে</description>
     </item>
   </channel>
 </rss>

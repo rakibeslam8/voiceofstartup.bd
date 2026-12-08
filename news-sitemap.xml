@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/midland-bank-signs-mou-with-cy-moulding-on-payroll-digital-payments</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:38:04.589Z</news:publication_date>
+      <news:title>মিডল্যান্ড ব্যাংক পে-রোল, ডিজিটাল পেমেন্ট নিয়ে সিওয়াই মোল্ডিংয়ের সাথে সমঝোতা স্মারক স্বাক্ষর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/midland-bank-signs-mou-with-cy-moulding-on-payroll-digital-payments</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:38:04.589Z</news:publication_date>
+      <news:title>Midland Bank signs MoU with CY Moulding on payroll, digital payments</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dpdc-customers-can-now-pay-electricity-bills-through-nagad</loc>
     <news:news>
       <news:publication>
