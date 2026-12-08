@@ -43,21 +43,24 @@
   const CTXK = "vosb-ctx";
   let ctx = (() => { try { const j = JSON.parse(localStorage.getItem(CTXK) || "null"); return j && user && j.id === user.id ? j : null; } catch (e) { return null; } })();
   function setCtx(d) {
-    ctx = d && user ? { id: user.id, type: d.user_type || "", co: +d.companies > 0, inv: +d.investing > 0, pr: +d.pr_orders > 0, cmp: +d.comp_apps > 0 } : null;
+    ctx = d && user ? { id: user.id, type: d.user_type || "", co: +d.companies > 0, inv: +d.investing > 0, pr: +d.pr_orders > 0, cmp: +d.comp_apps > 0, chat: +d.chats > 0 } : null;
     try { if (ctx) localStorage.setItem(CTXK, JSON.stringify(ctx)); else localStorage.removeItem(CTXK); } catch (e) {}
     paint();
   }
   /* unread company messages, shown as a small badge next to "Messages" in the menu */
   let chatN = 0;
   function setChatN(n) { n = Math.max(0, Number(n) || 0); if (n !== chatN) { chatN = n; paint(); } }
+  function refreshCtx() { if (!user) return; rpcR("my_context").then((x) => { if (!x.error && x.data) setCtx(x.data); }).catch(() => {}); }
   function loadChatN() { if (!user) return; rpcR("chat_unread_total").then((r) => { if (!r.error) setChatN(r.data); }).catch(() => {}); }
   function links() {
-    const L = [["/account", "👤", "আমার অ্যাকাউন্ট", "My account"], ["/account#messages", "💬", "বার্তা", "Messages", chatN]];
+    const L = [["/account", "👤", "আমার অ্যাকাউন্ট", "My account"]];
+    if ((ctx && ctx.chat) || chatN > 0) L.push(["/account#messages", "💬", "বার্তা", "Messages", chatN]);   // only people who have conversations
     if (!ctx) { L.push(["/companies", "🔎", "কোম্পানি দেখুন", "Browse companies"], ["/list-your-company", "➕", "কোম্পানি লিস্ট করুন", "List your company"]); return L; }
     const founder = ctx.type === "founder" || ctx.co, investor = ctx.type === "investor" || ctx.inv;
     if (founder) L.push(["/account#companies", "🏢", "আমার কোম্পানি", "My companies"]);
     if (investor) L.push(["/account#invest", "💼", "আমার বিনিয়োগ", "My investments"]);
     if (ctx.pr) L.push(["/pr#orders", "📣", "আমার PR অর্ডার", "My PR orders"]);
+    if (ctx.cmp) L.push(["/account#competition", "🏆", "আমার প্রতিযোগিতা", "My competition"]);   // only people who entered the competition
     if (founder) L.push(["/list-your-company", "➕", "কোম্পানি লিস্ট করুন", "List your company"]);
     if (!founder || investor) L.push(["/companies", "🔎", "কোম্পানি দেখুন", "Browse companies"]);
     return L;
@@ -419,7 +422,7 @@
     setTimeout(() => { client().then((c) => c.auth.getSession()).catch(() => {}); }, 1500);
   }
 
-  window.VOSB_AUTH = { ctx: () => ctx, setChatN, links, linkHtml, user: () => user, isIn, onChange, client, rpc, requireLogin, open, signOut, profile, paint, toast, setAvatar, loadNotifs, openNotifs, avatarHtml: (url, name, cls) => (url && /^https:\/\//.test(url) ? `<img class="${cls || "au-av"}" src="${esc(url)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="${cls || "au-av"}">${esc(((name || "?").trim()[0] || "?").toUpperCase())}</span>`) };
+  window.VOSB_AUTH = { ctx: () => ctx, refreshCtx, setChatN, links, linkHtml, user: () => user, isIn, onChange, client, rpc, requireLogin, open, signOut, profile, paint, toast, setAvatar, loadNotifs, openNotifs, avatarHtml: (url, name, cls) => (url && /^https:\/\//.test(url) ? `<img class="${cls || "au-av"}" src="${esc(url)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="${cls || "au-av"}">${esc(((name || "?").trim()[0] || "?").toUpperCase())}</span>`) };
   /* daily-active tracking: the database keeps one row per member per day (Dhaka time); this ping is rate-limited to once per 5 minutes per browser */
   function ping() {
     if (!user) return;

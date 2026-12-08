@@ -307,7 +307,7 @@
     async function message() {
       const u = await A().requireLogin("কোম্পানির মালিককে বার্তা পাঠাতে লগইন করুন।", "Log in to message the company owner."); if (!u) return;
       try {
-        if (!window.VOSB_CHAT) await new Promise((res, rej) => { const s = document.createElement("script"); s.src = "/js/chat.js?v=20261208a"; s.onload = res; s.onerror = () => rej(new Error("Network")); document.head.appendChild(s); });
+        if (!window.VOSB_CHAT) await new Promise((res, rej) => { const s = document.createElement("script"); s.src = "/js/chat.js?v=20261208b"; s.onload = res; s.onerror = () => rej(new Error("Network")); document.head.appendChild(s); });
         window.VOSB_CHAT.openCompany({ id: c.id });
       } catch (er) { toast(errText(er), "err"); }
     }

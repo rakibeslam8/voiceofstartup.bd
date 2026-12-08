@@ -229,11 +229,15 @@
   }
   function batchHead(b) {
     const stage = STG[b.stage] || STG.draft, a = open(b), s = SEASON[b.season] || SEASON.spring;
+    const last = a && b.apply_end ? T("আবেদনের শেষ তারিখ: ", "Last date to apply: ") + fmtD(b.apply_end)
+      : b.stage === "announced" && b.apply_start ? T("আবেদন শুরু: ", "Applications open: ") + fmtD(b.apply_start)
+      : b.stage === "applying" ? T("আবেদন এখন বন্ধ", "Applications are closed") : "";
     const cta = a ? `<a class="btn btn-orange" href="#/b/${esc(b.slug)}/apply">${T("এখনই আবেদন করুন →", "Apply now →")}</a>` : "";
-    return `<div class="ac-card cp-bhead cp-s-${esc(b.season)}"><div class="cp-bh-top"><a class="cp-back" href="#/">← ${T("সব ব্যাচ", "All batches")}</a>${pill(stage)}</div>
-      <p class="cp-season">${b.kind === "extra" ? "⚡ " + T("বিশেষ ব্যাচ", "Special batch") + " · " + num(b.year) : s[0] + " " + esc(T(s[1], s[2])) + " · " + num(b.year)}</p><h1>${esc(bname(b))}</h1><p class="cp-bsum">${esc(tx(b, "summary"))}</p>
-      <div class="ac-tiles cp-tiles"><div><b>${esc(feeTxt(b))}</b><small>${T("এন্ট্রি ফি", "Entry fee")}</small></div><div><b>${prizeBadge(b).replace(/^\S+\s/, "")}</b><small>${T("পুরস্কারের ধরন", "Prize type")}</small></div><div><b>${num(b.winners_count)}</b><small>${T("বিজয়ী", "Winners")}</small></div><div><b>${num(b.votes_per_user)}</b><small>${T("ভোট প্রতি জনে", "Votes per person")}</small></div></div>
-      ${stepper(b)}${cta ? `<p class="ac-acts">${cta}</p>` : ""}</div>`;
+    return `<section class="ac-card cp-bhead cp-s-${esc(b.season)}"><div class="cp-bh-top"><a class="cp-back" href="#/">← ${T("সব ব্যাচ", "All batches")}</a>${pill(stage)}</div>
+      <div class="cp-bh-grid"><div class="cp-bh-txt"><p class="cp-season">${b.kind === "extra" ? "⚡ " + T("বিশেষ ব্যাচ", "Special batch") + " · " + num(b.year) : s[0] + " " + esc(T(s[1], s[2])) + " · " + num(b.year)}</p><h1>${esc(bname(b))}</h1><p class="cp-bsum">${esc(tx(b, "summary"))}</p></div>
+      <div class="cp-bh-cta"><div class="cp-bh-fee"><small>${T("এন্ট্রি ফি", "Entry fee")}</small><b>${esc(feeTxt(b))}</b></div>${cta}${last ? `<p class="cp-bh-last">📅 ${esc(last)}</p>` : ""}</div></div>
+      <ul class="cp-facts"><li><span aria-hidden="true">🏆</span><b>${prizeBadge(b).replace(/^\S+\s/, "")}</b><small>${T("পুরস্কারের ধরন", "Prize type")}</small></li><li><span aria-hidden="true">🥇</span><b>${num(b.winners_count)}</b><small>${T("বিজয়ী", "Winners")}</small></li><li><span aria-hidden="true">🗳️</span><b>${num(b.votes_per_user)}</b><small>${T("ভোট প্রতি জনে", "Votes per person")}</small></li></ul>
+      ${stepper(b)}</section>`;
   }
   function overviewTab(b) {
     const crit = st.crit[b.id] || [], tot = crit.reduce((s, c) => s + c.max_points, 0);
@@ -401,7 +405,7 @@
       st.form = { key, b, app, appId: app ? app.id : null, fields: ff.data || [], vals, bad: new Set(), msg: "", busy: false, done: null, settings, pay: { method: "", sender: "", trx: "", coupon: "" }, quote: null };
       const live = Object.keys((settings && settings.methods) || {}).filter((k) => settings.methods[k] && settings.methods[k].enabled); st.form.pay.method = live[0] || "";
     } catch (e) { st.form = null; return errCard(err(e), "retry"); }
-    render();
+    render(); toContent({ v: "apply" });
   }
   const optLbl = (o) => T(o.bn || o.en, o.en || o.bn);
   function fieldHtml(f) {
@@ -429,21 +433,29 @@
   function payHtml(b, F) {
     if (!(Number(b.entry_fee) > 0)) return "";
     const app = F.app, ps = app && app.pay_status;
-    if (ps === "pending" || ps === "verified" || ps === "waived") return `<div class="ac-card"><h3>💳 ${T("এন্ট্রি ফি", "Entry fee")}</h3><p>${pill(PAYS[ps])}</p></div>`;
-    const S = F.settings, ms = (S && S.methods) || {}, live = (CFG().payMethods || []).filter((m) => ms[m.id] && ms[m.id].enabled), cur = ms[F.pay.method] || {};
-    const q = F.quote, cp = q && q.coupon ? q : null, free = !!(cp && Number(cp.amount) <= 0), pay = cp ? Number(cp.amount) : Number(b.entry_fee);
-    const cbox = `<div class="cp-coupon"><label for="pay-cpn">🎟️ ${T("কুপন কোড আছে?", "Have a coupon code?")} <small class="muted">(${T("ঐচ্ছিক", "optional")})</small></label>
-        <div class="cp-cpn-row"><input id="pay-cpn" data-pay="coupon" maxlength="24" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="${T("কুপন কোড লিখুন", "Enter coupon code")}" value="${esc(F.pay.coupon)}"><button type="button" class="btn btn-outline" data-act="coupon" ${F.cbusy ? "disabled" : ""}>${F.cbusy ? T("দেখা হচ্ছে…", "Checking…") : T("প্রয়োগ করুন", "Apply")}</button></div>
-        ${cp ? `<p class="cp-cpn-ok">✅ ${T("কুপন প্রয়োগ হয়েছে:", "Coupon applied:")} <b>${esc(cp.coupon)}</b> · ${T("ছাড়", "discount")} ${money(cp.discount)}${free ? " — " + T("আপনার ফি পুরোটাই মওকুফ, কোনো পেমেন্ট লাগবে না।", "your fee is fully covered, no payment needed.") : " — " + T("এখন পাঠাতে হবে", "you now pay") + " <b>" + money(cp.amount) + "</b>"}</p>` : q && q.coupon_error ? `<p class="cp-cpn-bad" role="alert">⚠️ ${esc(err("Coupon: " + q.coupon_error))}</p>` : ""}</div>`;
-    return `<div class="ac-card cp-pay"><h3>💳 ${T("এন্ট্রি ফি", "Entry fee")}: ${cp && Number(cp.discount) > 0 ? `<s class="muted">${money(b.entry_fee)}</s> ` : ""}<b>${money(free ? 0 : pay)}</b></h3>
+    const head = (amt, was, sub) => `<div class="pay-head"><div class="pay-brand"><span class="pay-vosb">VOSB</span><span>${T("প্রতিযোগিতার এন্ট্রি ফি", "Competition entry fee")}</span></div><div class="pay-amt">${was ? `<s class="pay-was">${money(was)}</s> ` : ""}${amt > 0 ? money(amt) : T("বিনামূল্যে", "Free")}<small>${sub}</small></div></div>`;
+    if (ps === "pending" || ps === "verified" || ps === "waived") return `<div class="ac-card pay-card pay-ok">${head(Number(app.pay_amount != null ? app.pay_amount : b.entry_fee), 0, esc(T(PAYS[ps][1], PAYS[ps][2])))}<div class="pay-state"><div class="pay-tick" aria-hidden="true">✓</div><h3>${pill(PAYS[ps])}</h3></div></div>`;
+    const S = F.settings, ms = (S && S.methods) || {}, live = (CFG().payMethods || []).filter((m) => ms[m.id] && ms[m.id].enabled);
+    if (live.length && !live.some((m) => m.id === F.pay.method)) F.pay.method = live[0].id;
+    const cur = ms[F.pay.method] || {}, m = live.find((x) => x.id === F.pay.method) || {};
+    const q = F.quote, cp = q && q.coupon ? q : null, free = !!(cp && Number(cp.amount) <= 0), pay = cp ? Number(cp.amount) : Number(b.entry_fee), off = cp ? Number(cp.discount) || 0 : 0;
+    const cbox = `<div class="pay-cpn"><label for="pay-cpn">${T("কুপন কোড আছে?", "Have a coupon code?")}</label><div class="pay-cpn-r"><input id="pay-cpn" data-pay="coupon" maxlength="24" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="${T("কোড লিখুন", "Enter code")}" value="${esc(F.pay.coupon)}"${cp ? " readonly" : ""}>
+      ${cp ? `<button type="button" class="btn btn-outline ac-sm" data-act="coupon-off">${T("সরান", "Remove")}</button>` : `<button type="button" class="btn btn-outline ac-sm" data-act="coupon"${F.cbusy ? " disabled" : ""}>${F.cbusy ? "…" : "Apply"}</button>`}</div>
+      <div class="pay-cpn-m ${cp ? "ok" : q && q.coupon_error ? "err" : ""}" role="status">${cp ? T(`✓ কুপন প্রয়োগ হয়েছে — ছাড় ${money(off)}`, `✓ Coupon applied — you save ${money(off)}`) : q && q.coupon_error ? esc(err("Coupon: " + q.coupon_error)) : ""}</div></div>`;
+    const sub = cp && off > 0 ? T(`কুপন ${esc(cp.coupon)} · ছাড় ${money(off)}`, `Coupon ${esc(cp.coupon)} · you save ${money(off)}`) : T("একবারের ফি · আবেদনের সময়", "one-time · paid with your application");
+    const body = free ? `<div class="ac-note"><b>${T("কুপনে সম্পূর্ণ ফি মওকুফ!", "This coupon covers the whole fee!")}</b> ${T("কোনো পেমেন্ট লাগবে না — সরাসরি আবেদন জমা দিন।", "No payment is needed — just submit your application.")}</div>`
+      : live.length ? `<h3 class="pay-h">${T("পেমেন্ট পদ্ধতি বেছে নিন", "Choose a payment method")}</h3>
+        <div class="pay-methods" role="radiogroup" aria-label="${T("পেমেন্ট পদ্ধতি", "Payment method")}">${live.map((x) => `<button type="button" role="radio" aria-checked="${F.pay.method === x.id}" class="pay-m on ${F.pay.method === x.id ? "sel" : ""}" data-pmb="${esc(x.id)}" style="--pc:${esc(x.color)}"><span class="pay-mlogo">${esc(x.name)}</span><span class="pay-mtxt">${T("এখন চালু", "Available now")}</span></button>`).join("")}</div>
+        <ol class="pay-how"><li>${T(`আপনার ${esc(m.name)} অ্যাপ খুলে <b>Send Money</b> বেছে নিন।`, `Open your ${esc(m.name)} app and choose <b>Send Money</b>.`)}</li><li>${T("নিচের নম্বরে ঠিক", "Send exactly")} <b>${money(pay)}</b> ${T("পাঠান।", "to the number below.")}</li><li>${T("পেমেন্টের SMS-এর <b>TrxID</b> ও আপনার নম্বর নিচে দিন।", "Enter the <b>TrxID</b> from the SMS and your number below.")}</li></ol>
+        ${cur.number ? `<div class="pay-num"><span class="pay-nl">${T("Send Money নম্বর", "Send Money number")}</span><b>${esc(cur.number)}</b><button type="button" class="btn btn-outline ac-sm" data-cpv="${esc(cur.number)}">${T("কপি", "Copy")}</button></div>` : `<div class="ac-note">${T("পেমেন্ট নম্বর দেখতে লগইন করুন।", "Sign in to see the payment number.")}</div>`}
+        <div class="pay-num pay-amt"><span class="pay-nl">${T("পাঠানোর পরিমাণ", "Amount to send")}</span><b>${money(pay)}</b><button type="button" class="btn btn-outline ac-sm" data-cpv="${Math.round(pay)}">${T("কপি", "Copy")}</button></div>
+        <div class="ac-fld"><label for="pay-snd">${T("যে নম্বর থেকে টাকা পাঠিয়েছেন", "The number you sent money from")}</label><input id="pay-snd" data-pay="sender" inputmode="tel" maxlength="16" autocomplete="tel" placeholder="01XXXXXXXXX" value="${esc(F.pay.sender)}"></div>
+        <div class="ac-fld"><label for="pay-trx">${T("ট্রানজেকশন আইডি (TrxID)", "Transaction ID (TrxID)")}</label><input id="pay-trx" data-pay="trx" maxlength="16" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="${T("যেমন: 9AB3C4D5EF", "e.g. 9AB3C4D5EF")}" value="${esc(F.pay.trx)}"></div>
+        <p class="pay-note">${T("পেমেন্ট ভেরিফাই হতে কিছু সময় লাগতে পারে। অনুমোদনের খবর নোটিফিকেশনে পাবেন।", "Verifying a payment can take a little while. You will get a notification once it is approved.")}</p>`
+      : `<div class="ac-note">${T("এই মুহূর্তে কোনো পেমেন্ট মাধ্যম চালু নেই। আপনি ড্রাফট সেভ করে পরে জমা দিতে পারেন।", "No payment method is available right now. You can save a draft and submit later.")}</div>`;
+    return `<div class="ac-card pay-card cp-pay">${head(free ? 0 : pay, off > 0 ? Number(b.entry_fee) : 0, sub)}
       ${ps === "rejected" ? `<div class="ac-note">${T("আগের পেমেন্ট গৃহীত হয়নি", "Your last payment was not accepted")}${app.pay_note ? ": " + esc(app.pay_note) : ""}. ${T("নতুন করে পেমেন্ট করুন।", "Please pay again.")}</div>` : ""}
-      ${cbox}
-      ${free ? "" : live.length ? `<p class="muted">${T("১) নিচের নম্বরে Send Money করুন। ২) যে নম্বর থেকে পাঠালেন এবং SMS-এর TrxID লিখুন।", "1) Send Money to the number below. 2) Enter the number you sent from and the TrxID from the SMS.")}</p>
-        <div class="cp-pm">${live.map((m) => `<label class="cp-pmo ${F.pay.method === m.id ? "on" : ""}"><input type="radio" name="pm" data-pm value="${esc(m.id)}" ${F.pay.method === m.id ? "checked" : ""}> <b style="color:${esc(m.color)}">${esc(m.name)}</b></label>`).join("")}</div>
-        <p class="cp-paynum">${cur.number ? `${T("এই নম্বরে পাঠান:", "Send to:")} <b>${esc(cur.number)}</b> (${esc(cur.kind || "")}) · ${money(pay)}` : T("পেমেন্ট নম্বর দেখতে লগইন করুন।", "Sign in to see the payment number.")}</p>
-        <div class="ac-grid2"><div class="ac-fld"><label for="pay-snd">${T("যে নম্বর থেকে পাঠিয়েছেন", "Number you sent from")}</label><input id="pay-snd" data-pay="sender" inputmode="tel" maxlength="16" placeholder="01XXXXXXXXX" value="${esc(F.pay.sender)}"></div>
-        <div class="ac-fld"><label for="pay-trx">TrxID</label><input id="pay-trx" data-pay="trx" maxlength="16" autocapitalize="characters" placeholder="8N7A6D5EE7" value="${esc(F.pay.trx)}"></div></div>`
-        : `<div class="ac-note">${T("এই মুহূর্তে কোনো পেমেন্ট মাধ্যম চালু নেই। আপনি ড্রাফট সেভ করে পরে জমা দিতে পারেন।", "No payment method is available right now. You can save a draft and submit later.")}</div>`}</div>`;
+      ${cbox}${body}</div>`;
   }
   function formHtml() {
     const F = st.form, b = F.b;
@@ -495,7 +507,7 @@
       const r = await rpc("comp_save_application", { p_batch: F.b.id, p_app: F.appId, p_data: F.vals, p_submit: !!submit, p_pay: submit && Number(F.b.entry_fee) > 0 ? { method: F.pay.method, sender: F.pay.sender, trx: F.pay.trx, coupon: F.quote && F.quote.coupon ? F.quote.coupon : "" } : null });
       F.appId = r.id; F.busy = false;
       if (r.missing && r.missing.length) { F.fields.filter((f) => r.missing.includes(f.label_en)).forEach((f) => F.bad.add(f.key)); F.msg = T("এই ঘরগুলো পূরণ করুন: ", "Please fill: ") + r.missing.join(", "); F.msgKind = "err"; render(true); return focusBad(); }
-      if (submit && r.status === "submitted") { F.done = true; try { localStorage.removeItem(draftKey(F.b.id)); } catch (e) {} st.my = null; render(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+      if (submit && r.status === "submitted") { F.done = true; try { localStorage.removeItem(draftKey(F.b.id)); } catch (e) {} st.my = null; render(); toContent({ v: "apply" }); return; }
       F.app = F.app || { status: "draft" }; F.msg = T("ড্রাফট সেভ হয়েছে ✓ — পরে ফিরে এসে শেষ করতে পারবেন।", "Draft saved ✓ — you can come back and finish later."); F.msgKind = "ok"; try { localStorage.removeItem(draftKey(F.b.id)); } catch (e) {}
       if (route().v !== "edit") history.replaceState(null, "", "#/edit/" + r.id), (st.form.key = "e" + r.id);
       render(true);
@@ -561,6 +573,12 @@
     const t = r.v === "batch" || r.v === "apply" ? (batchBySlug(r.slug) ? bname(batchBySlug(r.slug)) + " | " : "") : r.v === "my" ? T("আমার প্রতিযোগিতা | ", "My competition | ") : r.v === "verify" ? T("সনদ যাচাই | ", "Verify certificate | ") : "";
     document.title = t + T("জাতীয় স্টার্টআপ প্রতিযোগিতা | Voice of Startup Bangladesh", "National Startup Competition | Voice of Startup Bangladesh");
   }
+  /* new page: land on the top of the content (just under the header), never on the big hero, never below it */
+  function toContent(r) {
+    if (r.v === "home") { window.scrollTo(0, 0); return; }
+    const top = Math.max(0, root.getBoundingClientRect().top + window.scrollY - 76);
+    if (Math.abs(window.scrollY - top) > 2) window.scrollTo(0, top);
+  }
   function render(keep) {
     const r = route(), y = window.scrollY;
     heroTop(); heroSide(); setMeta(r);
@@ -573,7 +591,7 @@
     else if (r.v === "verify") { root.innerHTML = verifyHtml(); if (r.code && !st.verify.res && !st.verify.busy && st.verify.auto !== r.code) { st.verify.auto = r.code; doVerify(r.code); } }
     else if (r.v === "my") myView();
     else if (r.v === "apply" || r.v === "edit") { if (!A().isIn()) gate("আবেদন করতে লগইন করুন।", "Sign in to apply."); else if (st.form && st.form.key === (r.v === "edit" ? "e" + r.id : "n" + r.slug)) root.innerHTML = formHtml(); else openForm(r); }
-    if (keep) { if (!(st.scrolling && Date.now() - st.scrolling < 1500)) window.scrollTo(0, y); } else if (st.lastHash !== location.hash) window.scrollTo(0, 0);
+    if (keep) { if (!(st.scrolling && Date.now() - st.scrolling < 1500)) window.scrollTo(0, y); } else if (st.lastHash !== location.hash) toContent(r);
     if (st.goBatches && r.v === "home" && !keep) { st.goBatches = false; scrollToBatches(true); }
     st.lastHash = location.hash;
   }
@@ -599,6 +617,8 @@
     const d = t.dataset;
     if (d.tab) { const r = route(); go("#/b/" + r.slug + "/" + d.tab); return; }
     if (d.vote) return doVote(d.vote, t);
+    if (d.pmb && st.form) { st.form.pay.method = d.pmb; render(true); return; }
+    if (d.cpv) { try { await navigator.clipboard.writeText(d.cpv); toast(T("কপি হয়েছে ✓", "Copied ✓"), "ok"); } catch (x) { window.prompt(T("কপি করুন:", "Copy this:"), d.cpv); } return; }
     if (d.copy) { try { await navigator.clipboard.writeText(d.copy); toast(T("লিংক কপি হয়েছে ✓", "Link copied ✓"), "ok"); } catch (x) { window.prompt(T("লিংক কপি করুন:", "Copy this link:"), d.copy); } return; }
     if (d.cert) { const [id, i] = d.cert.split(":"), a = (st.my || []).find((x) => x.id === id), c = a && a.certs[+i]; if (c && window.VOSB_CERT) window.VOSB_CERT.open(c, (st.info && st.info.cert) || {}); else toast(T("সনদ লোড হচ্ছে, আবার চেষ্টা করুন।", "Certificate is loading, please try again."), "err"); return; }
     if (d.wd) { const dlg = dialog(`<button type="button" class="ac-dlg-x" data-x aria-label="${T("বন্ধ করুন", "Close")}">✕</button><h2>${T("আবেদন প্রত্যাহার?", "Withdraw this application?")}</h2><p class="muted">${T("প্রত্যাহার করলে আবেদনটি আর বিবেচনা করা হবে না।", "A withdrawn application is no longer considered.")}</p><div class="ac-acts"><button type="button" class="btn btn-orange" data-ok>${T("হ্যাঁ, প্রত্যাহার", "Yes, withdraw")}</button><button type="button" class="btn btn-outline" data-x>${T("না", "No")}</button></div>`);
@@ -611,6 +631,7 @@
       case "retry": st.err = ""; st.batches = null; loading(); await loadBatches(); render(); break;
       case "more": if (st.list) { const b = batchBySlug(route().slug); if (b) { loadList(b, true); render(true); } } break;
       case "coupon": applyCoupon(); break;
+      case "coupon-off": if (st.form) { st.form.quote = null; st.form.pay.coupon = ""; render(true); } break;
       case "draft": saveForm(false); break;
       case "submit": saveForm(true); break;
     }

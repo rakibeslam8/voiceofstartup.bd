@@ -138,8 +138,9 @@
       const founder = !known || type === "founder" || (c && c.co) || (st.cos && st.cos.length > 0);
       const investor = !known || type === "investor" || (c && c.inv) || !!(st.inv && ((st.inv.interests || []).length || (st.inv.investments || []).length));
       const hasPr = !!(c && c.pr) || !!(st.prs && st.prs.length);   // only people who already have a PR order see this tab
+      const hasChat = !!(c && c.chat) || st.tab === "messages" || /^#messages/.test(location.hash || "");   // only people who have conversations see this tab
       const hasCmp = !!(c && c.cmp) || !!(st.cmp && st.cmp.length);   // only people who joined the competition see this tab
-      return TABS.filter((t) => (t[0] === "companies" ? founder : t[0] === "invest" ? investor : t[0] === "prorders" ? hasPr : t[0] === "competition" ? hasCmp : true));
+      return TABS.filter((t) => (t[0] === "companies" ? founder : t[0] === "invest" ? investor : t[0] === "prorders" ? hasPr : t[0] === "competition" ? hasCmp : t[0] === "messages" ? hasChat : true));
     };
     const tabsHtml = () => tabsFor().map((t) => `<button type="button" role="tab" data-tab="${t[0]}" aria-selected="${st.tab === t[0]}"><span aria-hidden="true">${t[1]}</span> ${T(t[2], t[3])}${t[0] === "messages" && st.chatUnread > 0 ? `<span class="ch-tab-badge">${st.chatUnread > 9 ? "9+" : U().bnDigits(st.chatUnread)}</span>` : ""}</button>`).join("");
     const refreshTabs = () => { const n = $(".ac-tabs", root); if (n) n.innerHTML = tabsHtml(); };
@@ -148,7 +149,7 @@
     /* Messages tab: the chat code is loaded only when somebody opens it */
     async function chatLib() {
       if (window.VOSB_CHAT) return window.VOSB_CHAT;
-      await new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = "/js/chat.js?v=20261208a"; sc.onload = res; sc.onerror = () => rej(new Error("Network")); document.head.appendChild(sc); });
+      await new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = "/js/chat.js?v=20261208b"; sc.onload = res; sc.onerror = () => rej(new Error("Network")); document.head.appendChild(sc); });
       return window.VOSB_CHAT;
     }
     async function msgView(el) {

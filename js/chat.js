@@ -268,6 +268,7 @@
         await rpc("chat_send", { p_thread: S.id, p_body: txt, p_att_path: path, p_att_name: name });
         ta.value = ""; grow(); S.pend = null; paintAtt(); S.idleSince = Date.now();
         await load(false); box.scrollTop = box.scrollHeight;
+        try { if (window.VOSB_AUTH && window.VOSB_AUTH.refreshCtx) window.VOSB_AUTH.refreshCtx(); } catch (e) {}
         if (opts.onSent) opts.onSent();
       } catch (e) { toast(friendly(e), "err"); }
       finally { S.busy = false; sendBtn.disabled = false; form.classList.remove("busy"); try { ta.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
