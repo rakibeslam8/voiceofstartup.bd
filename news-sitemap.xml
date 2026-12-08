@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bsec-unfreezes-20-beximco-linked-bo-accounts-holding-over-tk200cr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:04:05.456Z</news:publication_date>
+      <news:title>বিএসইসি ২০০ কোটি টাকার বেশি ধারণকৃত ২০টি বেক্সিমকো-সংযুক্ত বিও অ্যাকাউন্ট আনফ্রিজ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsec-unfreezes-20-beximco-linked-bo-accounts-holding-over-tk200cr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:04:05.456Z</news:publication_date>
+      <news:title>BSEC unfreezes 20 Beximco-linked BO accounts holding over Tk200cr</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/five-million-customer-records-exposed-in-latest-australian-cyberattack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:03:03.811Z</news:publication_date>
+      <news:title>সর্বশেষ অস্ট্রেলিয়ান সাইবার আক্রমণে পাঁচ মিলিয়ন গ্রাহকের রেকর্ড প্রকাশিত হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/five-million-customer-records-exposed-in-latest-australian-cyberattack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:03:03.811Z</news:publication_date>
+      <news:title>Five million customer records exposed in latest Australian cyberattack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/rosa-organises-business-conference-in-china</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:02:10.424Z</news:publication_date>
+      <news:title>ROSA চীনে ব্যবসায়িক সম্মেলনের আয়োজন করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rosa-organises-business-conference-in-china</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:02:10.424Z</news:publication_date>
+      <news:title>ROSA organises business conference in China</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/suno-plans-new-labels-to-disclose-human-involvement-in-ai-generated-tr</loc>
     <news:news>
       <news:publication>
@@ -2352,72 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T14:06:07.930Z</news:publication_date>
       <news:title>Ganges treaty expires in six days, India yet to respond to calls for talks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/amh-enterprise-signs-financial-partnership-agreement-with-palmpay</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:04:18.648Z</news:publication_date>
-      <news:title>AMH এন্টারপ্রাইজ PalmPay-এর সাথে আর্থিক পার্টনারশিপ চুক্তি স্বাক্ষর করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/amh-enterprise-signs-financial-partnership-agreement-with-palmpay</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:04:18.648Z</news:publication_date>
-      <news:title>AMH Enterprise signs financial partnership agreement with PalmPay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-cost-of-a-plate-of-khichuri-for-a-daily-wage-worker-is-tk-38-in-na</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:03:10.898Z</news:publication_date>
-      <news:title>দিনমজুর শ্রমিকের এক প্লেট খিচুড়ির খরচ নারায়ণগঞ্জে ৩৮, নওগাঁয় ২৬ টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-cost-of-a-plate-of-khichuri-for-a-daily-wage-worker-is-tk-38-in-na</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:03:10.898Z</news:publication_date>
-      <news:title>The cost of a plate of khichuri for a daily wage worker is Tk 38 in Narayanganj, Tk 26 in Naogaon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-is-the-vice-chair-of-the-committee-on-statistics-of-unscap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:02:08.773Z</news:publication_date>
-      <news:title>ইউএনএসক্যাপের পরিসংখ্যান বিষয়ক কমিটির ভাইস চেয়ার হলো বাংলাদেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-is-the-vice-chair-of-the-committee-on-statistics-of-unscap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:02:08.773Z</news:publication_date>
-      <news:title>Bangladesh is the Vice Chair of the Committee on Statistics of UNSCAP</news:title>
     </news:news>
   </url>
 </urlset>
