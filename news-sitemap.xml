@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:32:06.081Z</news:publication_date>
+      <news:title>ইসলামী ব্যাংক সংকট সমাধানে রাজনৈতিক সমাধান প্রয়োজন: আহসান মনসুর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:32:06.081Z</news:publication_date>
+      <news:title>Political solution needed to resolve Islami Bank crisis: Ahsan Mansur</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</loc>
     <news:news>
       <news:publication>
@@ -2308,72 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T11:02:04.977Z</news:publication_date>
       <news:title>BCMEA Football Cup champions DBL Ceramics</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/openai-s-revenue-stalls-at-50-billion-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:34:04.231Z</news:publication_date>
-      <news:title>OpenAI এর রাজস্ব স্টল $৫০ বিলিয়ন: রিপোর্ট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/openai-s-revenue-stalls-at-50-billion-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:34:04.231Z</news:publication_date>
-      <news:title>OpenAI&#39;s revenue stalls at $50 billion: report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/new-font-makes-your-writing-invisible-to-ai-but-not-to-humans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:33:03.434Z</news:publication_date>
-      <news:title>নতুন ফন্ট আপনার লেখাকে AI এর কাছে অদৃশ্য করে তোলে, কিন্তু মানুষের কাছে নয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/new-font-makes-your-writing-invisible-to-ai-but-not-to-humans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:33:03.434Z</news:publication_date>
-      <news:title>New font makes your writing invisible to AI, but not to humans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxbpcefcxdr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:32:04.177Z</news:publication_date>
-      <news:title>রোজা পর্যন্ত সয়াবিন তেলের দাম বাড়বে না, প্রত্যাশা বাণিজ্যমন্ত্রীর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxbpcefcxdr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:32:04.177Z</news:publication_date>
-      <news:title>Soybean oil prices will not increase till Roza, expects the commerce minister</news:title>
     </news:news>
   </url>
 </urlset>
