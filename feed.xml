@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:32:05 GMT</lastBuildDate>
+    <item>
+      <title>অ্যামেক্স কার্ডের জন্য গুগল পে সেবা চালু করল সিটি ব্যাংক</title>
+      <link>https://www.voiceofstartup.bd/read/citibank-launched-google-pay-service-for-amex-cards</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/citibank-launched-google-pay-service-for-amex-cards</guid>
+      <pubDate>Tue, 08 Dec 2026 16:32:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এই সেবা চালুর ফলে এসব কার্ডের গ্রাহকেরা এখন থেকে অ্যান্ড্রয়েড স্মার্টফোন ব্যবহার করে কন্ট্যাক্টলেস (স্পর্শহীন) লেনদেন করতে পারবেন। সম্প্রতি এক অনুষ্ঠানের মাধ্যমে নতুন এই সেবা চালুর আনুষ্ঠানিক ঘোষণা দিয়েছে সিটি ব্যাংক।</description>
+    </item>
     <item>
       <title>ছোট ব্যবসায় বড় ঋণ উৎপাদনে ৫০ লাখ, সেবা ও বাণিজ্যে দেওয়া হবে ৪০ লাখ টাকা পর্যন্ত</title>
       <link>https://www.voiceofstartup.bd/read/50-lakhs-for-large-loans-in-small-business-production-up-to-40-lakhs-f</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 08:33:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ব্যাংকের বোর্ড ৭ ডিসেম্বর একটি সভায় প্রস্তাবিত UCB ৭ তম অধীনস্থ বন্ড অনুমোদন করেছে।</description>
-    </item>
-    <item>
-      <title>ওয়ালটন উন্মোচন করেছে লিথিয়াম চালিত টাকিয়ন ই-বাইক</title>
-      <link>https://www.voiceofstartup.bd/read/walton-unveils-lithium-powered-takyon-e-bike</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/walton-unveils-lithium-powered-takyon-e-bike</guid>
-      <pubDate>Tue, 08 Dec 2026 08:32:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>অনুষ্ঠানে সরকারি-বেসরকারি প্রতিষ্ঠানের ঊর্ধ্বতন কর্মকর্তা, ব্যবসায়ী এবং প্রযুক্তি উদ্যোক্তারা উপস্থিত ছিলেন।</description>
     </item>
   </channel>
 </rss>
