@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:06:05.680Z</news:publication_date>
+      <news:title>Reddit কিশোর ব্যবহারকারীদের সুরক্ষার জন্য কঠোর বয়স নিয়ন্ত্রণ প্রবর্তন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:06:05.680Z</news:publication_date>
+      <news:title>Reddit introduces stricter age controls to protect teenage users</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-takes-tk-548-crore-project-to-train-50-100-youths-in-freelancing</loc>
     <news:news>
       <news:publication>

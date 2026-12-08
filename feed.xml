@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:05:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:06:05 GMT</lastBuildDate>
+    <item>
+      <title>Reddit কিশোর ব্যবহারকারীদের সুরক্ষার জন্য কঠোর বয়স নিয়ন্ত্রণ প্রবর্তন করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</guid>
+      <pubDate>Tue, 08 Dec 2026 13:06:05 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>প্রাপ্তবয়স্ক বিষয়বস্তুতে কিশোর-কিশোরীদের অ্যাক্সেস সীমাবদ্ধ করতে এবং অন্যান্য ব্যবহারকারীদের সাথে তাদের মিথস্ক্রিয়া সীমিত করতে Reddit নতুন বয়স-সম্পর্কিত সুরক্ষা ব্যবস্থা চালু করছে।</description>
+    </item>
     <item>
       <title>৫০,১০০ যুবককে ফ্রিল্যান্সিং প্রশিক্ষণ দিতে ৫৪৮ কোটি টাকার প্রকল্প নিয়েছে সরকার</title>
       <link>https://www.voiceofstartup.bd/read/govt-takes-tk-548-crore-project-to-train-50-100-youths-in-freelancing</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 18:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বাণিজ্যসচিব বলেছেন, বাড়তি সময়টি প্রতিষ্ঠান শক্তিশালী করা, নীতিমালা হালনাগাদ এবং উত্তরণ-পরবর্তী বাণিজ্য চ্যালেঞ্জ মোকাবিলার প্রস্তুতিতে ব্যবহার করতে হবে।</description>
-    </item>
-    <item>
-      <title>প্রথম প্রান্তিকে বাজেট ব্যয় বেড়েছে ৩০ শতাংশ</title>
-      <link>https://www.voiceofstartup.bd/read/budgetary-expenditure-jumps-30-in-q1</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/budgetary-expenditure-jumps-30-in-q1</guid>
-      <pubDate>Mon, 07 Dec 2026 18:03:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>অর্থ বিভাগের তথ্য অনুযায়ী, মূলত ভর্তুকি ও ঋণের সুদ পরিশোধে বাড়তি খরচের কারণে চলতি ২০২৬-২৭ অর্থবছরের প্রথম তিন মাসে সরকারের বাজেট ব্যয় আগের বছরের একই সময়ের চেয়ে ৩০ শতাংশ বেড়েছে।</description>
     </item>
   </channel>
 </rss>

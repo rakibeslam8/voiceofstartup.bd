@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:05:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:06:05 GMT</lastBuildDate>
+    <item>
+      <title>Reddit introduces stricter age controls to protect teenage users</title>
+      <link>https://www.voiceofstartup.bd/en/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</guid>
+      <pubDate>Tue, 08 Dec 2026 13:06:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Reddit is introducing new age-related safeguards to restrict teenagers&#39; access to mature content and limit their interactions with other users.</description>
+    </item>
     <item>
       <title>Govt takes Tk 548 crore project to train 50,100 youths in freelancing</title>
       <link>https://www.voiceofstartup.bd/en/read/govt-takes-tk-548-crore-project-to-train-50-100-youths-in-freelancing</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 18:32:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Commerce secretary says additional time must be used to strengthen institutions, update policies and prepare for post-graduation trade challenges</description>
-    </item>
-    <item>
-      <title>Budgetary expenditure jumps 30% in Q1</title>
-      <link>https://www.voiceofstartup.bd/en/read/budgetary-expenditure-jumps-30-in-q1</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/budgetary-expenditure-jumps-30-in-q1</guid>
-      <pubDate>Mon, 07 Dec 2026 18:03:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The government’s budgetary expenditure increased by 30 percent year-on-year in the first three months of the current fiscal year (FY2026-27), driven largely by higher spending on subsidies and debt interest payments, according to Finance Division data.</description>
     </item>
   </channel>
 </rss>
