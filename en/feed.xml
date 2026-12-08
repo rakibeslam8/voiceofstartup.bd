@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:33:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:02:17 GMT</lastBuildDate>
+    <item>
+      <title>Why do the super-rich, who possess vast wealth, still take loans from banks?</title>
+      <link>https://www.voiceofstartup.bd/en/read/why-do-the-super-rich-who-possess-vast-wealth-still-take-loans-from-ba</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/why-do-the-super-rich-who-possess-vast-wealth-still-take-loans-from-ba</guid>
+      <pubDate>Tue, 08 Dec 2026 03:02:17 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Why do the world&#39;s wealthiest individuals borrow from banks despite possessing substantial assets? Let&#39;s find out how they keep their investments going and reduce their tax burden by taking loans against their assets instead of selling them.</description>
+    </item>
     <item>
       <title>Going abroad for work? Which banks lend, and how much</title>
       <link>https://www.voiceofstartup.bd/en/read/how-much-loan-does-a-bank-give-for-going-abroad</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 13:02:13 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Prime Bank PLC has upgraded its digital banking platform, Prime NOW, introducing a redesigned interface, personalised features and tools to simplify everyday banking.</description>
-    </item>
-    <item>
-      <title>Satya Nadella: capability alone won&#39;t win the AI race</title>
-      <link>https://www.voiceofstartup.bd/en/read/satya-nadella-capability-alone-won-t-win-the-ai-race</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/satya-nadella-capability-alone-won-t-win-the-ai-race</guid>
-      <pubDate>Mon, 07 Dec 2026 12:36:05 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Microsoft Chairman and CEO Satya Nadella has argued that the industry is fixated on the wrong frontier, warning that building ever more capable models without learning to deploy them economically amounts to &quot;building a railroad to nowhere&quot;.</description>
     </item>
   </channel>
 </rss>

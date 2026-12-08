@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:33:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:02:17 GMT</lastBuildDate>
+    <item>
+      <title>বিপুল অর্থের মালিক, তারপরও কেন ব্যাংক থেকে ঋণ নেন অতিধনীরা</title>
+      <link>https://www.voiceofstartup.bd/read/why-do-the-super-rich-who-possess-vast-wealth-still-take-loans-from-ba</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/why-do-the-super-rich-who-possess-vast-wealth-still-take-loans-from-ba</guid>
+      <pubDate>Tue, 08 Dec 2026 03:02:17 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিপুল সম্পদ থাকার পরও বিশ্বের অতিধনীরা কেন ব্যাংক থেকে ঋণ নেন? সম্পদ বিক্রি না করে তার বিপরীতে ঋণ নেওয়ার মাধ্যমে কীভাবে বিনিয়োগ সচল রাখেন ও করের বোঝা কমান তাঁরা, জেনে নেওয়া যাক।</description>
+    </item>
     <item>
       <title>বিদেশ যেতে কোন ব্যাংক কত টাকা ঋণ দেয়</title>
       <link>https://www.voiceofstartup.bd/read/how-much-loan-does-a-bank-give-for-going-abroad</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 13:02:13 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>প্রাইম ব্যাংক পিএলসি তাদের ডিজিটাল ব্যাংকিং প্ল্যাটফর্ম ‘প্রাইম নাও’ হালনাগাদ করেছে। দৈনন্দিন ব্যাংকিং সহজ করতে এতে যুক্ত হয়েছে নতুন নকশার ইন্টারফেস, পছন্দমতো সাজানোর সুবিধা ও নানা টুল।</description>
-    </item>
-    <item>
-      <title>শুধু সক্ষমতা দিয়ে এআই দৌড়ে জেতা যাবে না: সত্য নাদেলা</title>
-      <link>https://www.voiceofstartup.bd/read/satya-nadella-capability-alone-won-t-win-the-ai-race</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/satya-nadella-capability-alone-won-t-win-the-ai-race</guid>
-      <pubDate>Mon, 07 Dec 2026 12:36:05 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>মাইক্রোসফটের চেয়ারম্যান ও সিইও সত্য নাদেলার মতে, প্রযুক্তি খাত ভুল সীমানায় নজর দিয়ে বসে আছে। তাঁর সতর্কবার্তা, সাশ্রয়ীভাবে কাজে লাগাতে না শিখে ক্রমাগত আরও সক্ষম মডেল বানানো ‘গন্তব্যহীন রেলপথ’ তৈরির শামিল।</description>
     </item>
   </channel>
 </rss>
