@@ -256,7 +256,7 @@
         <div class="co-hrow">${logo(c, "co-logo lg")}<div class="co-hmain"><h1>${esc(v.name)}</h1><div class="co-badges">${c.verified ? verified() : ""}${c.category ? `<span class="co-b">${esc(label(CO.industries, c.category))}</span>` : ""}${c.stage ? `<span class="co-b">${esc(label(CO.stages, c.stage))}</span>` : ""}${c.curated ? "" : c.registered === false ? `<span class="co-b warn" title="${T("এখনও আইনগতভাবে নিবন্ধিত নয়", "Not yet legally registered")}">${T("নিবন্ধন হয়নি", "Not registered yet")}</span>` : ""}<span class="co-b ${c.invest_open === false ? "off" : "open"}">${c.invest_open === false ? T("এখন বিনিয়োগ নিচ্ছে না", "Not seeking investment now") : T("বিনিয়োগের জন্য উন্মুক্ত", "Open to investment")}</span></div>
           <p class="co-ptag">${esc(v.tagline || "")}</p><div id="co-hrate">${rating(c)}</div></div></div>
         ${c.curated ? `<p class="co-cur" role="note"><b>ℹ️ ${T("ভিএসওবি-র সংকলিত প্রোফাইল", "Compiled by VOSB from public sources")}</b> — ${T("এই প্রোফাইল প্রকাশ্য সূত্র থেকে তৈরি; কোম্পানি এটি নিজে দাবি বা সম্পাদনা করেনি।", "this profile was written from publicly available information and has not been claimed or edited by the company.")}${c.info_as_of ? ` ${T("তথ্য হালনাগাদ: ", "Information as of ")}${esc(U().formatDate(c.info_as_of))}.` : ""} <a href="/contact">${T("আপনি কি এই কোম্পানির প্রতিনিধি? যোগাযোগ করুন।", "Represent this company? Contact us.")}</a></p>` : ""}
-        <div class="co-actions">${c.website ? `<a class="btn btn-outline" href="${esc(U().safeHref(c.website))}" target="_blank" rel="noopener nofollow">🌐 ${T("ওয়েবসাইট", "Website")}</a>` : ""}<a class="btn btn-orange" href="#co-rev-h">★ ${T("রিভিউ দিন", "Rate & review")}</a>${c.invest_open === false ? `<button class="btn co-btn-off" type="button" disabled title="${T("কোম্পানিটি এখন বিনিয়োগ নিচ্ছে না", "This company is not seeking investment right now")}">💼 ${T("বিনিয়োগ বন্ধ", "Not seeking")}</button>` : `<button class="btn btn-green" type="button" id="co-invest">💼 ${T("বিনিয়োগে আগ্রহ জানান", "Show investor interest")}</button>`}<button class="btn btn-outline" type="button" id="co-share">↗ ${T("শেয়ার", "Share")}</button></div></header>
+        <div class="co-actions">${c.website ? `<a class="btn btn-outline" href="${esc(U().safeHref(c.website))}" target="_blank" rel="noopener nofollow">🌐 ${T("ওয়েবসাইট", "Website")}</a>` : ""}<a class="btn btn-orange" href="#co-rev-h">★ ${T("রিভিউ দিন", "Rate & review")}</a>${c.invest_open === false ? `<button class="btn co-btn-off" type="button" disabled title="${T("কোম্পানিটি এখন বিনিয়োগ নিচ্ছে না", "This company is not seeking investment right now")}">💼 ${T("বিনিয়োগ বন্ধ", "Not seeking")}</button>` : `<button class="btn btn-green" type="button" id="co-invest">💼 ${T("বিনিয়োগে আগ্রহ জানান", "Show investor interest")}</button>`}${c.curated ? "" : `<button class="btn btn-outline" type="button" id="co-msg">💬 ${T("মেসেজ", "Message")}</button>`}<button class="btn btn-outline" type="button" id="co-share">↗ ${T("শেয়ার", "Share")}</button></div></header>
       <div class="co-layout"><div class="co-main">
         <section class="co-sec"><h2>${T("পরিচিতি", "About")}</h2>${paras(v.description) || `<p class="muted">—</p>`}</section>
         ${v.business_model ? `<section class="co-sec"><h2>${T("ব্যবসার মডেল", "Business model")}</h2>${paras(v.business_model)}</section>` : ""}
@@ -292,6 +292,7 @@
       const cd = e.target.closest("[data-cdel]"); if (cd) { if (!confirm(T("কমেন্টটি মুছে ফেলবেন?", "Delete this comment?"))) return; try { await rpc("delete_my_comment", { p_id: cd.dataset.cdel }); await loadCom(); } catch (er) { toast(errText(er), "err"); } return; }
       if (e.target.closest("#co-share")) { const d = { title: loc(c).name, text: loc(c).tagline || loc(c).name, url: location.origin + "/company/" + c.slug }; if (navigator.share) navigator.share(d).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(d.url).then(() => toast(T("লিংক কপি হয়েছে ✓", "Link copied ✓"), "ok")).catch(() => {}); return; }
       if (e.target.closest("#co-invest")) invest();
+      if (e.target.closest("#co-msg")) message();
     });
     host.addEventListener("submit", async (e) => {
       const f = e.target.closest(".co-cform"); if (!f) return; e.preventDefault();
@@ -302,6 +303,14 @@
 
     /* /company/<slug>?invest=1 (the "Invest" button on a card) opens the interest form straight away */
     if (/[?&]invest=1/.test(location.search) && $("#co-invest")) setTimeout(() => { try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {} invest(); }, 500);
+    /* 💬 Message: sign-in first, then the chat window (js/chat.js is loaded only when somebody presses the button) */
+    async function message() {
+      const u = await A().requireLogin("কোম্পানির মালিককে বার্তা পাঠাতে লগইন করুন।", "Log in to message the company owner."); if (!u) return;
+      try {
+        if (!window.VOSB_CHAT) await new Promise((res, rej) => { const s = document.createElement("script"); s.src = "/js/chat.js?v=20261208a"; s.onload = res; s.onerror = () => rej(new Error("Network")); document.head.appendChild(s); });
+        window.VOSB_CHAT.openCompany({ id: c.id });
+      } catch (er) { toast(errText(er), "err"); }
+    }
     async function invest() {
       const u = await A().requireLogin("বিনিয়োগের আগ্রহ জানাতে লগইন করুন।", "Log in to show investor interest."); if (!u) return;
       const m = modal(`<button type="button" class="co-x" data-x aria-label="${T("বন্ধ করুন", "Close")}">✕</button><h2>💼 ${T("বিনিয়োগে আগ্রহ জানান", "Show investor interest")}</h2><p class="muted">${esc(loc(c).name)}</p>

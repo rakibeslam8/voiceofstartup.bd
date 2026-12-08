@@ -237,3 +237,4 @@ html[data-theme="dark"] .pay-num { background: #2b0f1c; }
 .pay-cpn-m { min-height: 1.2em; margin-top: 6px; font-size: .86rem; }
 .pay-cpn-m.ok { color: var(--green); font-weight: 700; } .pay-cpn-m.err { color: #c0392b; }
 .pay-was { opacity: .55; font-size: .7em; margin-right: 6px; font-weight: 600; }
+.ac-tabs .ch-tab-badge { display: inline-block; margin-left: 6px; min-width: 18px; padding: 0 5px; border-radius: 999px; background: var(--red); color: #fff; font: 800 .7rem/18px var(--font-body); text-align: center; }

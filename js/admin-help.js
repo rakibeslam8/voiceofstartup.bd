@@ -131,6 +131,8 @@ window.VOSB_ADMIN_HELP = function (X) {
     if (t.signed_in) facts.push(["Their activity", `${fmtN(t.comp_apps || 0)} competition application${t.comp_apps === 1 ? "" : "s"}${t.comp_pay_pending ? ` (${fmtN(t.comp_pay_pending)} payment to check)` : ""} · ${fmtN(t.pr_orders || 0)} ad order${t.pr_orders === 1 ? "" : "s"} · ${fmtN(t.companies || 0)} compan${t.companies === 1 ? "y" : "ies"}`]);
     const msg = (m) => `<div class="hd-m ${esc(m.sender)}"><small>${m.sender === "user" ? esc(who) : m.sender === "admin" ? "You (VOSB team)" : "Auto-reply"} · ${esc(fmtDT(m.at))}</small><div>${fmtBody(m.body)}</div></div>`;
     const canned = (list || []).filter((q) => q.active);
+    const ml = t.mail_last, mlLine = !ml ? "" : ml.status === "sent" ? ` Last e-mail: sent ${fmtDT(ml.at)}.` : ml.status === "failed" ? ` Last e-mail FAILED${ml.error ? " (" + String(ml.error).slice(0, 120) + ")" : ""}.` : ml.error ? ` Last e-mail is waiting — ${String(ml.error).slice(0, 140)}` : " The last e-mail is queued and goes out within a minute.";
+    const mailLine = (t.mail_to ? `Your reply is shown in the chat${t.signed_in ? ", sent as a notification in their account" : ""} <b>and e-mailed to ${esc(t.mail_to)}</b> automatically.${esc(mlLine)}` : `${t.signed_in ? "The visitor sees this in the chat and gets a notification in their account." : "This is a guest with no e-mail on file: they see your reply in the chat the next time they open that page on the same device."} (No e-mail address, so no e-mail copy can be sent.)`);
     view.innerHTML = head("Help desk", `<span class="acts"><a class="b b-line" href="#/help">← All conversations</a></span>`) + tabs("inbox") + `
       <div class="hd-grid">
         <div class="card hd-chat">
@@ -141,7 +143,7 @@ window.VOSB_ADMIN_HELP = function (X) {
             ${canned.length ? `<label class="hd-ins"><span class="muted">Insert a ready answer</span><select class="sel" id="hd-canned"><option value="">— choose —</option>${canned.map((q, i) => `<option value="${i}">${esc(topicName(q.topic))}: ${esc(snip(bn ? q.q_bn : q.q_en, 60))}</option>`).join("")}</select></label>` : ""}
             <textarea class="txt" id="hd-text" rows="4" maxlength="2000" placeholder="${bn ? "Write your reply (the visitor wrote Bangla — reply in Bangla)…" : "Write your reply…"}"></textarea>
             <div class="acts"><button type="button" class="b b-orange" data-a="reply">Send reply</button><button type="button" class="b b-line" data-a="replyres">Send &amp; mark resolved</button></div>
-            <p class="muted" style="font-size:.85rem;margin:6px 0 0">${t.signed_in ? "The visitor sees this in the chat bubble and also gets a notification in their account." : "This is a guest. They see your reply in the chat bubble the next time they open that page on the same device — if they left their e-mail or phone, you can also contact them directly."}</p>
+            <p class="muted" style="font-size:.85rem;margin:6px 0 0">${mailLine}</p>
           </div>`}
         </div>
         <div class="hd-side">

@@ -190,15 +190,30 @@
     if (o.text) bubble("user", fmt(o.text), "tmp"); else if (o.faq) bubble("user", fmt(o.label || ""), "tmp"); else if (o.human) bubble("user", fmt(T("আমি টিমের সাথে কথা বলতে চাই।", "I would like to talk to the team.")), "tmp");
     st.started = true; st.showChips = false; repaintChips(); clearActions(); typing(true); scrollDown();
     var u = signedUser(), meta = u && u.user_metadata || {};
+    var t0 = Date.now();
     rpc("help_ask", { p_token: token(), p_page: PAGE, p_lang: lang(), p_text: o.text || null, p_faq: o.faq || null, p_human: !!o.human, p_name: S.name || meta.full_name || null, p_contact: S.contact || null })
       .then(function (r) {
+        var msgs = (r && r.messages) || [], last = null;
         typing(false); Array.prototype.forEach.call(body.querySelectorAll(".tmp"), function (n) { n.remove(); });
-        var last = null; ((r && r.messages) || []).forEach(function (m) { var e = add(m); if (e) last = m; });
         st.status = r && r.status; S.had = 1; save();
-        if (last && last.sender === "bot" && st.status === "bot") addActions();
-        showSuggest(r && r.suggest);
-        if (r && r.contact_needed && !st.contactAsked) showContact();
-        startPoll(); scrollDown();
+        /* the visitor's own message shows at once; the helper "types" for a moment first, like a person would */
+        function finish() {
+          typing(false);
+          if (last && last.sender === "bot" && st.status === "bot") addActions();
+          showSuggest(r && r.suggest);
+          if (r && r.contact_needed && !st.contactAsked) showContact();
+          startPoll(); scrollDown();
+        }
+        function step(i) {
+          if (i >= msgs.length) { finish(); return Promise.resolve(); }
+          var m = msgs[i];
+          if (m.sender !== "bot") { add(m); return step(i + 1); }
+          typing(true); scrollDown();
+          var want = 650 + Math.min(String(m.body || "").length * 14, 1500) + Math.random() * 600;
+          var wait = Math.max(350, want - (i === firstBot(msgs) ? Date.now() - t0 : 0));
+          return new Promise(function (res) { setTimeout(res, wait); }).then(function () { typing(false); if (add(m)) last = m; scrollDown(); return step(i + 1); });
+        }
+        return step(0);
       })
       .catch(function (e) {
         typing(false); Array.prototype.forEach.call(body.querySelectorAll(".tmp"), function (n) { n.remove(); });
@@ -207,10 +222,11 @@
       })
       .then(function () { st.busy = false; sendBtn.disabled = false; });
   }
+  function firstBot(ms) { for (var i = 0; i < ms.length; i++) if (ms[i].sender === "bot") return i; return -1; }
   function showContact() {
     st.contactAsked = true;
     ctEl.hidden = false;
-    ctEl.innerHTML = '<p>' + esc(T("পেজ ছেড়ে গেলেও যেন আমরা যোগাযোগ করতে পারি — আপনার ইমেইল বা মোবাইল নম্বর দিন (ঐচ্ছিক)।", "So we can reach you even if you leave this page — add your email or mobile number (optional).")) + '</p>' +
+    ctEl.innerHTML = '<p>' + esc(T("পেজ ছেড়ে গেলেও যেন উত্তর পান — আপনার ইমেইল দিন, টিমের উত্তর ইমেইলেও পৌঁছে যাবে। মোবাইল নম্বরও দিতে পারেন (ঐচ্ছিক)।", "So you do not miss the reply — add your e-mail and the team's answer will be sent there too. A mobile number works as well (optional).")) + '</p>' +
       '<input id="vh-cn" type="text" maxlength="80" autocomplete="name" placeholder="' + esc(T("আপনার নাম", "Your name")) + '">' +
       '<input id="vh-cc" type="text" maxlength="60" inputmode="email" autocomplete="email" placeholder="' + esc(T("ইমেইল বা 01XXXXXXXXX", "Email or 01XXXXXXXXX")) + '">' +
       '<div class="row"><button type="button" class="pri" data-act="ctsave">' + esc(T("সংরক্ষণ", "Save")) + '</button><button type="button" data-act="ctskip">' + esc(T("এখন না", "Not now")) + '</button></div>';
@@ -232,7 +248,7 @@
 
   /* ---------- replies from the team (polling) ---------- */
   function poll() {
-    if (!S.had && !st.last) return;
+    if ((!S.had && !st.last) || st.busy) return;
     rpc("help_poll", { p_token: token(), p_since: st.last }).then(function (r) {
       if (!r) return;
       st.status = r.status;

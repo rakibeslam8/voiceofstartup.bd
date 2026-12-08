@@ -389,15 +389,40 @@
       const chips = (k) => all.filter((n) => cfg[k].includes(n.r)).map((n) => `<span class="mn-chip">${iconOf(n)}${esc(n.s || n.t)}</span>`).join("") || `<span class="muted">nothing</span>`;
       const more = (k) => all.filter((n) => !cfg[k].includes(n.r)).map((n) => esc(n.t)).join(", ") || "nothing";
       view.innerHTML = `<div class="page-h"><h1>Customize menu</h1><span class="acts"><button type="button" class="b b-line" data-a="reset">Reset to default</button><button type="button" class="b b-orange" data-a="save">Save</button></span></div>
-        <div class="msg info">Arrange every admin page. <b>↑ ↓</b> change the order (the same order is used everywhere). Tick <b>Phone bar</b> for the bottom bar on phones and tablets (up to ${NAV_MAX_PHONE}) and <b>Desktop bar</b> for the top bar on computers. Everything not ticked goes into <b>More</b>. Press <b>Save</b> — it is saved for all your devices.</div>
+        <div class="msg info">Arrange every admin page. <b>Drag the ⠿ handle</b> (or use <b>↑ ↓</b>) to change the order — the same order is used everywhere. Tick <b>Phone bar</b> for the bottom bar on phones and tablets (up to ${NAV_MAX_PHONE}) and <b>Desktop bar</b> for the top bar on computers. Everything not ticked goes into <b>More</b>. Press <b>Save</b> — it is saved for all your devices.</div>
         <div class="card mn-prev"><div><b>Phone bar</b> <small>(${cfg.phone.length}/${NAV_MAX_PHONE})</small><div class="mn-chips">${chips("phone")}<span class="mn-chip mn-more">⋯ More</span></div><p class="muted">In More: ${more("phone")}</p></div>
           <div><b>Desktop bar</b> <small>(${cfg.desk.length})</small><div class="mn-chips">${chips("desk")}<span class="mn-chip mn-more">⋯ More</span></div><p class="muted">In More: ${more("desk")}</p></div></div>
-        <div class="card mn-list">${all.map((n, i) => `<div class="mn-row" data-r="${esc(n.r)}"><span class="mn-n">${i + 1}</span><span class="mn-ic">${iconOf(n)}</span><b class="mn-t">${esc(n.t)}</b>
-          <span class="mn-ctl"><label class="chk"><input type="checkbox" data-k="phone" data-r="${esc(n.r)}"${cfg.phone.includes(n.r) ? " checked" : ""}> Phone bar</label><label class="chk"><input type="checkbox" data-k="desk" data-r="${esc(n.r)}"${cfg.desk.includes(n.r) ? " checked" : ""}> Desktop bar</label>
+        <div class="card mn-list">${all.map((n, i) => `<div class="mn-row" data-r="${esc(n.r)}"><span class="mn-grab" title="Drag to move" aria-hidden="true">⠿</span><span class="mn-n">${i + 1}</span><span class="mn-ic">${iconOf(n)}</span><b class="mn-t">${esc(n.t)}</b>
+          <span class="mn-ctl"><label class="chk"><input type="checkbox" data-k="phone" data-r="${esc(n.r)}"${cfg.phone.includes(n.r) ? " checked" : ""}> Phone</label><label class="chk"><input type="checkbox" data-k="desk" data-r="${esc(n.r)}"${cfg.desk.includes(n.r) ? " checked" : ""}> Desktop</label>
           <button type="button" class="b b-line b-sm" data-a="up" data-r="${esc(n.r)}" aria-label="Move ${esc(n.t)} up"${i === 0 ? " disabled" : ""}>↑</button><button type="button" class="b b-line b-sm" data-a="down" data-r="${esc(n.r)}" aria-label="Move ${esc(n.t)} down"${i === all.length - 1 ? " disabled" : ""}>↓</button></span></div>`).join("")}</div>`;
       if (focus) { const el = view.querySelector(`[data-a="${focus[0]}"][data-r="${CSS.escape(focus[1])}"]:not([disabled])`) || view.querySelector(`[data-a="${focus[0] === "up" ? "down" : "up"}"][data-r="${CSS.escape(focus[1])}"]`); if (el) el.focus(); focus = null; }
     };
     draw();
+    /* drag & drop (finger or mouse): grab the ⠿ handle, move up or down, let go. The row follows the pointer; a line shows where it will land. */
+    view.addEventListener("pointerdown", (e) => {
+      const h = e.target.closest(".mn-grab"); if (!h || (e.button != null && e.button > 0)) return;
+      const row = h.closest(".mn-row"), list = row && row.parentElement; if (!list) return;
+      e.preventDefault();
+      const rows = Array.from(list.querySelectorAll(".mn-row")), me = rows.indexOf(row);
+      const mids = rows.map((r) => { const b = r.getBoundingClientRect(); return b.top + window.scrollY + b.height / 2; });
+      const startY = e.clientY + window.scrollY; let target = me;
+      row.classList.add("mn-drag"); list.classList.add("mn-dragging");
+      const move = (ev) => {
+        if (ev.clientY < 110) window.scrollBy(0, -16); else if (ev.clientY > window.innerHeight - 120) window.scrollBy(0, 16);
+        const y = ev.clientY + window.scrollY; row.style.transform = "translateY(" + (y - startY) + "px)";
+        let t = 0; rows.forEach((r, i) => { if (i !== me && mids[i] < y) t++; }); target = t;
+        rows.forEach((r, i) => { r.classList.remove("mn-ins", "mn-ins-end"); });
+        const others = rows.filter((r, i) => i !== me);
+        if (target < others.length) others[target].classList.add("mn-ins"); else others[others.length - 1].classList.add("mn-ins-end");
+      };
+      const end = () => {
+        document.removeEventListener("pointermove", move); document.removeEventListener("pointerup", end); document.removeEventListener("pointercancel", end);
+        const ids = rows.map((r) => r.dataset.r), moved = ids.splice(me, 1)[0]; ids.splice(Math.min(target, ids.length), 0, moved);
+        if (ids.length === cfg.order.length) cfg.order = ids;
+        draw();
+      };
+      document.addEventListener("pointermove", move); document.addEventListener("pointerup", end); document.addEventListener("pointercancel", end);
+    });
     view.addEventListener("click", async (e) => {
       const b = e.target.closest("[data-a]"); if (!b) return; const r = b.dataset.r, a = b.dataset.a;
       if (a === "up" || a === "down") { const i = cfg.order.indexOf(r), j = a === "up" ? i - 1 : i + 1; if (i < 0 || j < 0 || j >= cfg.order.length) return; [cfg.order[i], cfg.order[j]] = [cfg.order[j], cfg.order[i]]; focus = [a, r]; draw(); }
@@ -435,6 +460,8 @@
   const PR = typeof window.VOSB_ADMIN_PR === "function" ? window.VOSB_ADMIN_PR({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll, coTabs: (a) => (CO ? CO.tabsHtml(a) : ""), userTabs: (a) => (CO ? CO.userTabsHtml(a) : ""), tools: () => TL }) : null;
   /* Help desk (js/admin-help.js): the pop-up help chat's conversations, automatic answers and settings */
   const HD = typeof window.VOSB_ADMIN_HELP === "function" ? window.VOSB_ADMIN_HELP({ sb, esc, toast, modal, fmtDT, fmtN, $, $$ }) : null;
+  /* Company messages (js/admin-chat.js): every conversation between members and company owners, company by company */
+  const CM = typeof window.VOSB_ADMIN_CHAT === "function" ? window.VOSB_ADMIN_CHAT({ sb, esc, toast, modal, fmtDT, fmtN, $, $$, tabsHtml: (a) => (CO ? CO.tabsHtml(a) : "") }) : null;
   /* Push notifications (js/admin-push.js): subscribed devices, automatic article alerts, announcements */
   const PU = typeof window.VOSB_ADMIN_PUSH === "function" ? window.VOSB_ADMIN_PUSH({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
 
@@ -569,7 +596,7 @@
 
   function markNav(r) {
     const base = r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
-      : (r === "companies" || r.startsWith("companies/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "valuations", "deals", "trash"].includes(r)) ? "companies"
+      : (r === "companies" || r.startsWith("companies/") || r.startsWith("company-messages/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "company-messages", "valuations", "deals", "trash"].includes(r)) ? "companies"
       : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
     { const mo = $("#bnMore"); if (mo) mo.classList.toggle("on", !!$("#bnSheet [data-r].on")); const tmb = $("#tabsMoreBtn"); if (tmb) tmb.classList.toggle("on", !!$("#tabsMenu [data-r].on")); }
@@ -602,6 +629,7 @@
       else if (PU && PU.handles(h)) await PU.render(h, view);
       else if (COMP && COMP.handles(h)) await COMP.render(h, view);
       else if (HD && HD.handles(h)) await HD.render(h, view);
+      else if (CM && CM.handles(h)) await CM.render(h, view);
       else if (PR && PR.handles(h)) await PR.render(h, view);
       else if (CO && CO.handles(h)) await CO.render(h, view);
       else { location.hash = homeRoute(); }

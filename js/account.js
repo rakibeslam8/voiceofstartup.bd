@@ -129,8 +129,8 @@
   function accountPage() {
     const root = $("#app");
     if (!root) return;
-    const st = { tab: "profile", prof: null, profErr: false, cos: null, cosErr: "", ints: {}, ov: {}, val: {}, inv: null, invErr: "", rendered: "", prs: null, prsErr: "", cmp: null, cmpErr: "" };
-    const TABS = [["profile", "👤", "প্রোফাইল", "Profile"], ["companies", "🏢", "আমার কোম্পানি", "My companies"], ["invest", "💼", "আমার বিনিয়োগ", "My investments"], ["prorders", "📣", "আমার PR অর্ডার", "My PR orders"], ["competition", "🏆", "আমার প্রতিযোগিতা", "My competition"], ["security", "🔒", "নিরাপত্তা", "Security"]];
+    const st = { tab: "profile", prof: null, profErr: false, cos: null, cosErr: "", ints: {}, ov: {}, val: {}, inv: null, invErr: "", rendered: "", prs: null, prsErr: "", cmp: null, cmpErr: "", inbox: null, chatUnread: 0 };
+    const TABS = [["profile", "👤", "প্রোফাইল", "Profile"], ["messages", "💬", "বার্তা", "Messages"], ["companies", "🏢", "আমার কোম্পানি", "My companies"], ["invest", "💼", "আমার বিনিয়োগ", "My investments"], ["prorders", "📣", "আমার PR অর্ডার", "My PR orders"], ["competition", "🏆", "আমার প্রতিযোগিতা", "My competition"], ["security", "🔒", "নিরাপত্তা", "Security"]];
     /* each person sees the tabs they need: founders → companies, investors → investments, readers → neither (unless they already have some) */
     const tabsFor = () => {
       const c = (A().ctx && A().ctx()) || null, type = (st.prof && st.prof.user_type) || (c && c.type) || "";
@@ -141,9 +141,25 @@
       const hasCmp = !!(c && c.cmp) || !!(st.cmp && st.cmp.length);   // only people who joined the competition see this tab
       return TABS.filter((t) => (t[0] === "companies" ? founder : t[0] === "invest" ? investor : t[0] === "prorders" ? hasPr : t[0] === "competition" ? hasCmp : true));
     };
-    const tabsHtml = () => tabsFor().map((t) => `<button type="button" role="tab" data-tab="${t[0]}" aria-selected="${st.tab === t[0]}"><span aria-hidden="true">${t[1]}</span> ${T(t[2], t[3])}</button>`).join("");
+    const tabsHtml = () => tabsFor().map((t) => `<button type="button" role="tab" data-tab="${t[0]}" aria-selected="${st.tab === t[0]}"><span aria-hidden="true">${t[1]}</span> ${T(t[2], t[3])}${t[0] === "messages" && st.chatUnread > 0 ? `<span class="ch-tab-badge">${st.chatUnread > 9 ? "9+" : U().bnDigits(st.chatUnread)}</span>` : ""}</button>`).join("");
     const refreshTabs = () => { const n = $(".ac-tabs", root); if (n) n.innerHTML = tabsHtml(); };
-    const hashTab = () => { const h = (location.hash || "").slice(1); return TABS.some((t) => t[0] === h) ? h : "profile"; };
+    const hashTab = () => { const h = (location.hash || "").slice(1).split("/")[0]; return TABS.some((t) => t[0] === h) ? h : "profile"; };
+    const hashThread = () => { const m = /^#messages\/([0-9a-f-]{36})$/i.exec(location.hash || ""); return m ? m[1].toLowerCase() : ""; };
+    /* Messages tab: the chat code is loaded only when somebody opens it */
+    async function chatLib() {
+      if (window.VOSB_CHAT) return window.VOSB_CHAT;
+      await new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = "/js/chat.js?v=20261208a"; sc.onload = res; sc.onerror = () => rej(new Error("Network")); document.head.appendChild(sc); });
+      return window.VOSB_CHAT;
+    }
+    async function msgView(el) {
+      if (st.inbox) { st.inbox.destroy(); st.inbox = null; }
+      el.innerHTML = `<div class="ac-skel" aria-hidden="true"></div>`;
+      try {
+        const CH = await chatLib(); if (st.tab !== "messages" || !el.isConnected) return;
+        el.innerHTML = ""; st.inbox = CH.inbox(el, { thread: hashThread(), onUnread: (n) => { if (n !== st.chatUnread) { st.chatUnread = n; refreshTabs(); } } });
+      } catch (e) { el.innerHTML = `<div class="ac-card ac-center"><p class="muted">${esc(friendly(e))}</p></div>`; }
+    }
+    async function loadChatBadge() { try { const r = await A().rpc("chat_unread_total"); if (r && !r.error) { const n = Number(r.data) || 0; if (n !== st.chatUnread) { st.chatUnread = n; refreshTabs(); } } } catch (e) { /* badge is optional */ } }
 
     function loginCard() {
       root.innerHTML = `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🔐</div>
@@ -168,7 +184,9 @@
       const el = $("#ac-panel"); if (!el) return;
       $$("[data-tab]", root).forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === st.tab)));
       { const nav = $(".ac-tabs", root), on = nav && $("[aria-selected=true]", nav); if (nav && on && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = on.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2; }   // phone: keep the open tab visible
+      if (st.inbox && st.tab !== "messages") { st.inbox.destroy(); st.inbox = null; }
       if (st.tab === "profile") profileView(el);
+      else if (st.tab === "messages") { if (st.inbox && $(".ch-inbox", el)) { if (hashThread()) st.inbox.open(hashThread()); } else msgView(el); }
       else if (st.tab === "companies") companiesView(el);
       else if (st.tab === "invest") investView(el);
       else if (st.tab === "prorders") prView(el);
@@ -547,7 +565,8 @@
       st.rendered = U().lang;
       if (!A() || !A().isIn()) { loginCard(); return; }
       st.tab = hashTab();
-      shell();
+      if (st.inbox) { st.inbox.destroy(); st.inbox = null; }
+      shell(); loadChatBadge();
       if (st.tab === "profile" && !st.prof) { await loadProfile(); panel(); refreshTabs(); }
       if (st.tab === "invest" && !st.inv && !st.invErr) { await loadInv(); panel(); }
       if (full || st.tab === "companies") { if (st.cos === null && !st.cosErr) { await loadCompanies(); panel(); } }
