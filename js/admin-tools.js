@@ -128,7 +128,9 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const bcfg = await bkCfg(), autoOn = !!(bcfg && bcfg.key_id), autoDays = autoOn && bcfg.last_run_at ? Math.floor((Date.now() - new Date(bcfg.last_run_at).getTime()) / 864e5) : null;
     const autoBad = autoOn && autoDays !== null && (autoDays > 9 || !/^ok/.test(bcfg.last_status || ""));
     const lastBk = Number(lget("vosb-last-backup") || 0), bkDays = lastBk ? Math.floor((Date.now() - lastBk) / 864e5) : null;
+    let helpWait = 0; try { const hs = must(await sb.rpc("admin_help_stats")) || {}; helpWait = Number(hs.waiting || 0); } catch (e) { /* help desk numbers are optional here */ }
     const cards = [
+      ["Help chats waiting for your reply", helpWait, "#/help", "Visitors asked on the Competition / Company / Ads page and the auto-reply could not answer."],
       ["Payments to verify (PR)", t.pr_payments, "#/pr", "Match the TrxID in bKash, then press Verify."],
       ["Company listing payments to verify", t.listing_payments, "#/payments", "Listing fees waiting for your check."],
       ["Quotes to price", t.quotes, "#/pr", "Buyers are waiting for a price."],

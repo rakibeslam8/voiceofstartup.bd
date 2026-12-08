@@ -401,8 +401,8 @@ window.VOSB_ADMIN_PR = function (X) {
     const st = { removed: false };
     const now = Date.now();
     const state = (c) => c.deleted_at ? "removed" : !c.active ? "off" : c.expires_at && new Date(c.expires_at) < now ? "expired" : c.starts_at && new Date(c.starts_at) > now ? "scheduled" : c.max_uses && (uses[c.code] || 0) >= c.max_uses ? "used up" : "live";
-    const mine = (c) => st.all || worksIn(c, ctx);
-    const liveN = rows.filter((c) => state(c) === "live" && worksIn(c, ctx)).length;
+    const mine = (c) => c.scope !== "competition" && (st.all || worksIn(c, ctx));   // competition coupons are managed in Competition → Coupons
+    const liveN = rows.filter((c) => c.scope !== "competition" && state(c) === "live" && worksIn(c, ctx)).length;
     view.innerHTML = hd(`<button type="button" class="b b-orange" data-a="add">➕ New coupon</button>`) + (await tb()) + `
       <div class="tiles"><div class="tile g"><small>Live coupons</small><b>${fmtN(liveN)}</b></div><div class="tile"><small>Times used ${L ? "on listing fees" : "on PR orders"}</small><b>${fmtN(totalUses)}</b></div><div class="tile k"><small>Discount given</small><b>${esc(bdt(totalDisc))}</b></div></div>
       <div class="msg info"><b>${L ? "Coupons for the company-listing fee." : "Coupons for PR services."}</b> The same coupon list is managed here and in ${L ? "Ads &amp; PR → Coupons" : "Companies → Coupons"} — a code you create in either place works wherever you let it. For each code choose <b>where it works</b>: everything, only the company-listing fee, all PR services, or just the services you tick. Buyers type the code on the order screen (PR) or on the listing payment screen and see the discount at once. A code counts as used once an order or payment with it exists; cancelled / rejected ones give the use back. A 100% coupon on the listing fee skips the payment step.</div>

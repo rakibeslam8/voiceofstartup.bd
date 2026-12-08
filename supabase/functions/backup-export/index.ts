@@ -13,7 +13,9 @@ const TABLES = ["posts", "post_comments", "post_likes", "companies", "company_pr
   // visitors, page views, dashboard numbers, notifications
   "site_visits", "site_visitors", "post_views", "stats_daily_dim", "company_view_days", "company_view_stats", "app_events", "notifications", "notif_state", "push_subscriptions", "push_outbox", "admin_meta", "admin_field_defs", "news_sources", "news_inbox", "news_run", "push_slot_state", "translate_runs",
   // National Startup Competition
-  "comp_batches", "comp_form_fields", "comp_criteria", "comp_applications", "comp_app_notes", "comp_app_perks", "comp_votes", "comp_scores", "comp_events", "comp_certificates", "comp_mail_outbox"];
+  "comp_batches", "comp_form_fields", "comp_criteria", "comp_applications", "comp_app_notes", "comp_app_perks", "comp_votes", "comp_scores", "comp_events", "comp_certificates", "comp_mail_outbox",
+  // Help chat (pop-up help on the Competition, List-your-company and Ads & PR pages)
+  "help_threads", "help_messages", "help_faq"];
 const PAGE = 1000;
 
 function b64(u: Uint8Array) { let s = ""; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode(...u.subarray(i, i + 0x8000)); return btoa(s); }

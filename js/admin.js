@@ -276,6 +276,7 @@
     inbox: '<path d="M4 13l2.500-7h11L20 13"/><path d="M4 13v5a1.500 1.500 0 0 0 1.500 1.500h13A1.500 1.500 0 0 0 20 18v-5h-4.500a3.500 3.500 0 0 1-7 0z"/>',
     more: '<circle cx="5" cy="12" r="1.700" fill="currentColor"/><circle cx="12" cy="12" r="1.700" fill="currentColor"/><circle cx="19" cy="12" r="1.700" fill="currentColor"/>',
     comp: '<path d="M7 4h10v4a5 5 0 0 1-10 0z"/><path d="M7 6H4.500a2.500 2.500 0 0 0 2.700 3.600M17 6h2.500a2.500 2.500 0 0 1-2.700 3.600"/><path d="M12 13v3.500M8.500 20h7M9.500 20l.5-3.500h4l.5 3.500"/>',
+    help: '<path d="M21 11.500a8.400 8.400 0 0 1-9 8.400 8.800 8.800 0 0 1-3.600-.8L3 21l1.900-5.100A8.400 8.400 0 1 1 21 11.500z"/><path d="M9.500 9.700a2.500 2.500 0 1 1 3.500 2.300c-.7.400-1 .9-1 1.700M12 16.500v.1"/>',
     site: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>',
   };
   const svg = (k, cls) => `<svg class="ic ${cls || ""}" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
@@ -291,6 +292,7 @@
     { r: "subscribers", t: "Subscribers", s: "Mail" },
     { r: "companies", t: "Companies", s: "Firms", badge: true },
     { r: "comp", t: "Competition", s: "Contest", badge: true },
+    { r: "help", t: "Help desk", s: "Help", badge: true },
     { r: "users", t: "Users" },
     { r: "settings", t: "Settings", s: "Setup" },
   ];
@@ -320,6 +322,8 @@
   /* Paid promotion (PR) control centre (js/admin-pr.js): orders, services, coupons, free campaigns, page stats */
   const COMP = typeof window.VOSB_ADMIN_COMP === "function" ? window.VOSB_ADMIN_COMP({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
   const PR = typeof window.VOSB_ADMIN_PR === "function" ? window.VOSB_ADMIN_PR({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll, coTabs: (a) => (CO ? CO.tabsHtml(a) : ""), userTabs: (a) => (CO ? CO.userTabsHtml(a) : ""), tools: () => TL }) : null;
+  /* Help desk (js/admin-help.js): the pop-up help chat's conversations, automatic answers and settings */
+  const HD = typeof window.VOSB_ADMIN_HELP === "function" ? window.VOSB_ADMIN_HELP({ sb, esc, toast, modal, fmtDT, fmtN, $, $$ }) : null;
   /* Push notifications (js/admin-push.js): subscribed devices, automatic article alerts, announcements */
   const PU = typeof window.VOSB_ADMIN_PUSH === "function" ? window.VOSB_ADMIN_PUSH({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
 
@@ -455,12 +459,13 @@
     if (CO) { try { CO.refreshBadges(true); } catch (e) {} }
     if (PR) { try { PR.refreshBadges(true); } catch (e) {} }
     if (COMP) { try { COMP.refreshBadges(true); } catch (e) {} }
+    if (HD && ROLE === "owner") { try { HD.refreshBadges(true); } catch (e) {} if (!window.__hdT) window.__hdT = setInterval(() => { if (session && document.visibilityState === "visible") HD.refreshBadges(true); }, 60000); }
     if (TL) { const ib = () => TL.inboxCount().then((n) => { $$("[data-badge='inbox']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); }); }); ib(); if (!window.__ibT) window.__ibT = setInterval(() => { if (session && document.visibilityState === "visible") ib(); }, 180000); }
     if (TL && ROLE === "owner") { const tb = () => TL.todayCount().then((n) => { $$("[data-badge='today']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); }); }); tb(); if (!window.__tdT) window.__tdT = setInterval(() => { if (session && document.visibilityState === "visible") tb(); }, 120000); }
   }
 
   function markNav(r) {
-    const base = r.startsWith("search") || r === "activity" || r === "team" || r === "backup" ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r.startsWith("newsletter") ? "subscribers"
+    const base = r.startsWith("search") || r === "activity" || r === "team" || r === "backup" ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
       : (r === "companies" || r.startsWith("companies/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "valuations", "deals", "trash"].includes(r)) ? "companies"
       : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r === "push" ? "subscribers" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
@@ -492,6 +497,7 @@
       else if (h.startsWith("edit/")) await viewEditor(view, h.slice(5));
       else if (PU && PU.handles(h)) await PU.render(h, view);
       else if (COMP && COMP.handles(h)) await COMP.render(h, view);
+      else if (HD && HD.handles(h)) await HD.render(h, view);
       else if (PR && PR.handles(h)) await PR.render(h, view);
       else if (CO && CO.handles(h)) await CO.render(h, view);
       else { location.hash = homeRoute(); }

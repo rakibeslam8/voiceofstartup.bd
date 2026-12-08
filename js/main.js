@@ -307,9 +307,11 @@
           <div>
             <h4>${T("এক্সপ্লোর", "Explore")}</h4>
             <ul>${C.categories.map((c) => `<li><a href="/${c.slug}">${ci(c)} ${esc(pick(c))}</a></li>`).join("")}
+            <li><a href="/competition">${T("🏆 জাতীয় স্টার্টআপ প্রতিযোগিতা", "🏆 National Startup Competition")}</a></li>
             <li><a href="/companies">${T("🏢 কোম্পানি ডিরেক্টরি", "🏢 Company Directory")}</a></li>
             <li><a href="/list-your-company">${T("কোম্পানি লিস্ট করুন", "List your company")}</a></li>
             <li><a href="/about">${T("আমাদের সম্পর্কে", "About us")}</a></li>
+            <li><a href="/contact">${T("যোগাযোগ করুন", "Contact us")}</a></li>
             <li><a href="/careers">${T("ক্যারিয়ার", "Careers")}</a></li></ul>
           </div>
           <div>
