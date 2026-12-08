@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:02:06 GMT</lastBuildDate>
+    <item>
+      <title>নভেম্বরের PMI শ্রম অসন্তোষের মধ্যে অর্থনীতির সংকোচনের দিকে ফিরে আসার ইঙ্গিত দেয়</title>
+      <link>https://www.voiceofstartup.bd/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</guid>
+      <pubDate>Tue, 08 Dec 2026 10:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সামগ্রিক হেডলাইন PMI স্কোর অক্টোবর থেকে ৬.১ পয়েন্ট কমে নভেম্বরে ৪৫.৭ এ নেমে এসেছে</description>
+    </item>
     <item>
       <title>চীনের ভান্ডারে আড়াই হাজার টন সোনা, ফ্রান্স ও ইতালিকে পেছনে ফেলে চতুর্থ সর্বোচ্চ সোনা মজুতকারী দেশ</title>
       <link>https://www.voiceofstartup.bd/read/china-has-2500-tons-of-gold-in-its-reserves-the-country-with-the-fourt</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 15:32:11 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>মার্কিন নিষেধাজ্ঞা কীভাবে হুয়াওয়েকে নিজস্ব প্রযুক্তি গড়তে ঠেলে দিয়েছে, আর সেমিকন্ডাক্টরে স্বনির্ভরতা অর্জনে চীন কোথায় হিমশিম খাচ্ছে।</description>
-    </item>
-    <item>
-      <title>আন্তর্জাতিক কার্ডে ৩০০ ডলারের সীমা শুধু সাধারণ অনলাইন কেনাকাটায় প্রযোজ্য: বাংলাদেশ ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/300-card-limit-applies-only-to-general-online-purchases-bangladesh-ban</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/300-card-limit-applies-only-to-general-online-purchases-bangladesh-ban</guid>
-      <pubDate>Mon, 07 Dec 2026 14:37:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আন্তর্জাতিক কার্ডে প্রতি লেনদেনে ৩০০ ডলারের সীমা কেবল সাধারণ অনলাইন কেনাকাটার ক্ষেত্রে প্রযোজ্য, অন্যান্য অনুমোদিত খাতের পেমেন্টে এটি বাধা নয়—স্পষ্ট করেছে বাংলাদেশ ব্যাংক।</description>
     </item>
   </channel>
 </rss>

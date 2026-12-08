@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:02:06 GMT</lastBuildDate>
+    <item>
+      <title>November PMI signals economy&#39;s return to contraction amid labour unrest</title>
+      <link>https://www.voiceofstartup.bd/en/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</guid>
+      <pubDate>Tue, 08 Dec 2026 10:02:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The overall headline PMI score fell by 6.1 points from October to 45.7 in November</description>
+    </item>
     <item>
       <title>China has 2500 tons of gold in its reserves, the country with the fourth highest gold reserves behind France and Italy</title>
       <link>https://www.voiceofstartup.bd/en/read/china-has-2500-tons-of-gold-in-its-reserves-the-country-with-the-fourt</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 15:32:11 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>How US restrictions pushed Huawei to develop domestic technology as China struggles to achieve semiconductor independence.</description>
-    </item>
-    <item>
-      <title>$300 card limit applies only to general online purchases: Bangladesh Bank</title>
-      <link>https://www.voiceofstartup.bd/en/read/300-card-limit-applies-only-to-general-online-purchases-bangladesh-ban</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/300-card-limit-applies-only-to-general-online-purchases-bangladesh-ban</guid>
-      <pubDate>Mon, 07 Dec 2026 14:37:09 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh Bank today clarified that the $300 per-transaction limit on international card payments applies only to general online purchases and does not restrict payments for other permitted purposes</description>
     </item>
   </channel>
 </rss>

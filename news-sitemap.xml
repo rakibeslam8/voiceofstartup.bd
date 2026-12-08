@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:02:06.671Z</news:publication_date>
+      <news:title>নভেম্বরের PMI শ্রম অসন্তোষের মধ্যে অর্থনীতির সংকোচনের দিকে ফিরে আসার ইঙ্গিত দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:02:06.671Z</news:publication_date>
+      <news:title>November PMI signals economy&#39;s return to contraction amid labour unrest</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/china-has-2500-tons-of-gold-in-its-reserves-the-country-with-the-fourt</loc>
     <news:news>
       <news:publication>
