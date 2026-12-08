@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/popular-pharmaceuticals-receives-pic-s-gmp-certificate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:02:03.847Z</news:publication_date>
+      <news:title>জনপ্রিয় ফার্মাসিউটিক্যালস PIC/S GMP সার্টিফিকেট পায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/popular-pharmaceuticals-receives-pic-s-gmp-certificate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:02:03.847Z</news:publication_date>
+      <news:title>Popular Pharmaceuticals receives PIC/S GMP certificate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/china-s-trade-surplus-hits-record-1-16-trillion-as-ai-demand-powers-ex</loc>
     <news:news>
       <news:publication>
@@ -2308,50 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T07:32:03.890Z</news:publication_date>
       <news:title>Want to reduce inflation to 6 percent: Finance Minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/meta-removes-1-5-million-teen-accounts-under-australia-s-social-media</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:03:03.476Z</news:publication_date>
-      <news:title>মেটা অস্ট্রেলিয়ার সোশ্যাল মিডিয়া নিষেধাজ্ঞার অধীনে ১.৫ মিলিয়ন কিশোর অ্যাকাউন্ট মুছে ফেলেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/meta-removes-1-5-million-teen-accounts-under-australia-s-social-media</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:03:03.476Z</news:publication_date>
-      <news:title>Meta removes 1.5 million teen accounts under Australia&#39;s social media ban</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/vegetable-prices-more-than-double-in-10-days-in-rangpur</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:02:03.574Z</news:publication_date>
-      <news:title>রংপুরে ১০ দিনে সবজির দাম দ্বিগুণেরও বেশি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/vegetable-prices-more-than-double-in-10-days-in-rangpur</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:02:03.574Z</news:publication_date>
-      <news:title>Vegetable prices more than double in 10 days in Rangpur</news:title>
     </news:news>
   </url>
 </urlset>

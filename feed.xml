@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:34:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:02:03 GMT</lastBuildDate>
+    <item>
+      <title>জনপ্রিয় ফার্মাসিউটিক্যালস PIC/S GMP সার্টিফিকেট পায়</title>
+      <link>https://www.voiceofstartup.bd/read/popular-pharmaceuticals-receives-pic-s-gmp-certificate</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/popular-pharmaceuticals-receives-pic-s-gmp-certificate</guid>
+      <pubDate>Tue, 08 Dec 2026 07:02:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>পপুলার ফার্মাসিউটিক্যালস পিএলসি টঙ্গী শিল্প এলাকার মন্নুনগরে তার উৎপাদন সুবিধার জন্য পিআইসি/এস জিএমপি শংসাপত্র পেয়েছে</description>
+    </item>
     <item>
       <title>এআই চাহিদায় রপ্তানি চাঙা, রেকর্ড ১.১৬ ট্রিলিয়ন ডলারে চীনের বাণিজ্য উদ্বৃত্ত</title>
       <link>https://www.voiceofstartup.bd/read/china-s-trade-surplus-hits-record-1-16-trillion-as-ai-demand-powers-ex</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 13:35:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>টিউশন ফি, ভিসা প্রক্রিয়াকরণ, উড়োজাহাজের টিকিট এবং যোগ্য বৈদেশিক মুদ্রা হিসাব থেকে পরিশোধও এই ছাড়ের আওতায় থাকবে।</description>
-    </item>
-    <item>
-      <title>রেমিট্যান্সের অভিযোগ নিতে ব্যাংকগুলোকে আলাদা হটলাইন চালুর নির্দেশ</title>
-      <link>https://www.voiceofstartup.bd/read/banks-must-set-up-dedicated-hotlines-for-remittance-complaints</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/banks-must-set-up-dedicated-hotlines-for-remittance-complaints</guid>
-      <pubDate>Mon, 07 Dec 2026 13:34:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সব অনুমোদিত ডিলার ব্যাংককে নিজ নিজ ওয়েবসাইটে যোগাযোগের নম্বর প্রকাশ এবং অভিযোগের দ্রুত নিষ্পত্তি নিশ্চিত করতে বলেছে কেন্দ্রীয় ব্যাংক।</description>
     </item>
   </channel>
 </rss>
