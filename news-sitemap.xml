@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxeev75tmak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:02:03.968Z</news:publication_date>
+      <news:title>সহজ আয়ের হাতছানি, সরকারি সিকিউরিটিজে বিনিয়োগ করতে চায় কৃষি ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxeev75tmak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:02:03.968Z</news:publication_date>
+      <news:title>Grabbing easy income, Krishi Bank wants to invest in government securities</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxedsn61cje</loc>
     <news:news>
       <news:publication>
@@ -2286,50 +2308,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T08:32:03.843Z</news:publication_date>
       <news:title>Bangladesh’s GDP growth projected at 4.4% in FY27: BIDS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/unpopular-decisions-may-be-needed-to-revive-economy-finance-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:04:02.526Z</news:publication_date>
-      <news:title>অর্থনীতিকে চাঙ্গা করতে অজনপ্রিয় সিদ্ধান্তের প্রয়োজন হতে পারে: অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/unpopular-decisions-may-be-needed-to-revive-economy-finance-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:04:02.526Z</news:publication_date>
-      <news:title>Unpopular decisions may be needed to revive economy: finance minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/invest-bangladesh-opens-portal-for-fdi-incentive-scheme</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:03:03.302Z</news:publication_date>
-      <news:title>ইনভেস্ট বাংলাদেশ এফডিআই প্রণোদনা স্কিমের জন্য পোর্টাল খুলেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/invest-bangladesh-opens-portal-for-fdi-incentive-scheme</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:03:03.302Z</news:publication_date>
-      <news:title>Invest Bangladesh opens portal for FDI incentive scheme</news:title>
     </news:news>
   </url>
 </urlset>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:02:03 GMT</lastBuildDate>
+    <item>
+      <title>সহজ আয়ের হাতছানি, সরকারি সিকিউরিটিজে বিনিয়োগ করতে চায় কৃষি ব্যাংক</title>
+      <link>https://www.voiceofstartup.bd/read/post-mxeev75tmak</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxeev75tmak</guid>
+      <pubDate>Tue, 08 Dec 2026 08:02:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্যাংকটির নিজস্ব আইনে সরকারের পূর্বানুমতি ছাড়া ৫০ লাখ টাকার বেশি বিনিয়োগের সুযোগ নেই। যেকোনো পরিমাণ বিনিয়োগের অনুমতি চেয়ে আর্থিক প্রতিষ্ঠান বিভাগের সচিবকে চিঠি দিয়েছে ব্যাংকটি।</description>
+    </item>
     <item>
       <title>দেশের ব্যাংক খাত ‘খুব দুর্বল’, খেলাপি ঋণের বোঝা কাটাতে সময় লাগবে, মুডিসের প্রতিবেদন</title>
       <link>https://www.voiceofstartup.bd/read/post-mxedsn61cje</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 14:02:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>‘উদ্যোগ’ কর্মসূচির আওতায় নির্বাচিত প্রত্যেক উদ্যোক্তা শর্তসাপেক্ষে সর্বোচ্চ ১০ লাখ টাকা জামানতবিহীন ঋণের পাশাপাশি সর্বোচ্চ ১০ লাখ টাকা পর্যন্ত সিএসআর অনুদান বা প্রণোদনা পাওয়ার সুযোগ পাবেন।</description>
-    </item>
-    <item>
-      <title>আমদানি বাড়ায় বাণিজ্য ঘাটতি ৩৬ শতাংশ বেড়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/trade-deficit-widens-36-as-imports-outpace-exports</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/trade-deficit-widens-36-as-imports-outpace-exports</guid>
-      <pubDate>Mon, 07 Dec 2026 13:36:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>চলতি অর্থবছরের প্রথম চার মাসে রপ্তানি আয়ের চেয়ে আমদানি ব্যয় দ্রুত বাড়ায় বাংলাদেশের বাণিজ্য ঘাটতি এক বছরের ব্যবধানে ৩৬ দশমিক ৪৩ শতাংশ বেড়েছে।</description>
     </item>
   </channel>
 </rss>
