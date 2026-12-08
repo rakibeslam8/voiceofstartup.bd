@@ -69,7 +69,7 @@
   var timeOf = function (iso) { try { return new Date(iso).toLocaleTimeString(lang() === "bn" ? "bn-BD" : "en-GB", { hour: "numeric", minute: "2-digit" }); } catch (e) { return ""; } };
 
   /* ---------- state ---------- */
-  var st = { open: false, last: 0, ids: {}, status: null, busy: false, unread: 0, chips: null, showChips: false, started: false, contactAsked: false, pollT: null, loaded: false, cfg: {} };
+  var st = { open: false, last: 0, maxAdmin: 0, ids: {}, status: null, busy: false, unread: 0, chips: null, showChips: false, started: false, contactAsked: false, pollT: null, loaded: false, cfg: {} };
   var root, body, input, sendBtn, chipsEl, ctEl, fab;
 
   var ICON_CHAT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.800 8.800 0 0 1-3.600-.8L3 21l1.900-5.100A8.400 8.400 0 1 1 21 11.500z"/><path d="M8.500 10.500h7M8.500 14h4.500"/></svg>';
@@ -136,7 +136,7 @@
   }
   function add(m) {
     if (m.id && st.ids[m.id]) return null;
-    if (m.id) { st.ids[m.id] = 1; if (m.id > st.last) st.last = m.id; }
+    if (m.id) { st.ids[m.id] = 1; if (m.id > st.last) st.last = m.id; if (m.sender === "admin" && m.id > st.maxAdmin) st.maxAdmin = m.id; }
     clearActions();
     if (m.sender === "admin") { var w = document.createElement("div"); w.className = "vh-who"; w.textContent = T("VOSB টিম", "VOSB team"); body.appendChild(w); }
     var el = bubble(m.sender === "user" ? "user" : m.sender === "admin" ? "admin" : "bot", fmt(m.body) + (m.sender === "admin" && m.at ? "<small>" + esc(timeOf(m.at)) + "</small>" : ""));
@@ -252,12 +252,15 @@
     rpc("help_poll", { p_token: token(), p_since: st.last }).then(function (r) {
       if (!r) return;
       st.status = r.status;
-      var fresh = 0;
-      (r.messages || []).forEach(function (m) { var e = add(m); if (e && m.sender === "admin") fresh++; });
+      var fresh = 0, seen0 = S.seen;   /* S.seen = newest team reply the person has already looked at (kept in the browser, so a new page load does not count old replies again) */
+      (r.messages || []).forEach(function (m) { var e = add(m); if (e && m.sender === "admin" && seen0 != null && m.id > seen0) fresh++; });
+      if (seen0 == null) { S.seen = st.maxAdmin; save(); }   /* first run after this fix: replies that already exist count as seen */
       if (fresh) { if (!st.open) { st.unread += fresh; badge(); } else { scrollDown(); } }
+      if (st.open) markSeen();
       if ((r.messages || []).length) st.started = true;
     }).catch(function () { /* network blip: try again next time */ });
   }
+  function markSeen() { if (st.maxAdmin > (S.seen || 0)) { S.seen = st.maxAdmin; save(); } st.unread = 0; badge(); }
   function startPoll() {
     stopPoll();
     var every = st.open ? 7000 : 45000;
@@ -273,7 +276,7 @@
       var firstLoad = S.had ? rpc("help_poll", { p_token: token(), p_since: 0 }).then(function (r) {
         if (r && r.messages && r.messages.length) { r.messages.forEach(add); st.started = true; st.status = r.status; if (r.status === "bot") { var l = r.messages[r.messages.length - 1]; if (l && l.sender === "bot") addActions(); } }
       }).catch(function () { }) : Promise.resolve();
-      firstLoad.then(loadChips).then(function () { scrollDown(); });
+      firstLoad.then(function () { markSeen(); }).then(loadChips).then(function () { scrollDown(); });
     } else { poll(); }
     startPoll();
     setTimeout(function () { try { input.focus({ preventScroll: true }); } catch (e) { } scrollDown(); }, 60);

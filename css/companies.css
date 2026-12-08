@@ -386,3 +386,8 @@ li.co-hasav.re .co-av { width: 30px; height: 30px; font-size: .8rem; }
 .co-chiprow .co-chips { flex: 1 1 auto; min-width: 0; }
 button.co-stat-btn { font: inherit; width: 100%; cursor: pointer; color: inherit; }
 .co-stat-btn:hover { border-color: var(--green); } .co-stat-btn.on { border-color: var(--green); background: rgba(11, 138, 75, .08); }
+
+/* idea-record benefit card spans the full row */
+.co-ben-idea { grid-column: 1 / -1; border-color: #f4c08f; background: var(--orange-soft); }
+.co-ben-idea .co-ben-fine { margin-top: 8px; font-size: .84rem; }
+html[data-theme="dark"] .co-ben-idea { border-color: #5a3a22; }
