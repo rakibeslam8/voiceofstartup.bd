@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxedsn61cje</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:32:05.144Z</news:publication_date>
+      <news:title>দেশের ব্যাংক খাত ‘খুব দুর্বল’, খেলাপি ঋণের বোঝা কাটাতে সময় লাগবে, মুডিসের প্রতিবেদন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxedsn61cje</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:32:05.144Z</news:publication_date>
+      <news:title>Country&#39;s banking sector &#39;very weak&#39;, debt burden will take time to clear, Moody&#39;s report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/popular-pharmaceuticals-receives-pic-s-gmp-certificate</loc>
     <news:news>
       <news:publication>
@@ -2308,28 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T08:03:03.302Z</news:publication_date>
       <news:title>Invest Bangladesh opens portal for FDI incentive scheme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxbiwww21yq</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:32:03.890Z</news:publication_date>
-      <news:title>মূল্যস্ফীতি ৬ শতাংশে নামিয়ে আনতে চাই: অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxbiwww21yq</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:32:03.890Z</news:publication_date>
-      <news:title>Want to reduce inflation to 6 percent: Finance Minister</news:title>
     </news:news>
   </url>
 </urlset>
