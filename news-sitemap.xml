@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bsec-raises-block-market-trade-floor-tenfold-to-tk50-lakh-imposes-5-pr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:03:05.999Z</news:publication_date>
+      <news:title>BSEC ব্লক মার্কেট ট্রেড ফ্লোর দশগুণ বাড়িয়ে ৫০ লাখ টাকায়, ৫% মূল্য সীমা আরোপ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsec-raises-block-market-trade-floor-tenfold-to-tk50-lakh-imposes-5-pr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:03:05.999Z</news:publication_date>
+      <news:title>BSEC raises block market trade floor tenfold to Tk50 lakh, imposes 5% price limit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/us-stock-market-trades-23-hours-a-day-why-this-new-schedule-why-this-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:02:14.918Z</news:publication_date>
+      <news:title>যুক্তরাষ্ট্রের শেয়ারবাজারে প্রতিদিন ২৩ ঘণ্টা লেনদেন, নতুন এই সূচি কেন, কেন এই পরিবর্তন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-stock-market-trades-23-hours-a-day-why-this-new-schedule-why-this-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:02:14.918Z</news:publication_date>
+      <news:title>US stock market trades 23 hours a day, why this new schedule, why this change</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bsec-unfreezes-20-beximco-linked-bo-accounts-holding-over-tk200cr</loc>
     <news:news>
       <news:publication>
@@ -2352,28 +2396,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T15:31:07.992Z</news:publication_date>
       <news:title>Four exporters win HSBC excellence awards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-risks-falling-into-middle-income-trap-bids-study</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:02:09.491Z</news:publication_date>
-      <news:title>বাংলাদেশ মধ্যম আয়ের ফাঁদে পড়ার ঝুঁকি: বিআইডিএস সমীক্ষা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-risks-falling-into-middle-income-trap-bids-study</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:02:09.491Z</news:publication_date>
-      <news:title>Bangladesh risks falling into middle-income trap: BIDS study</news:title>
     </news:news>
   </url>
 </urlset>
