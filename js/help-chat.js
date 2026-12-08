@@ -6,7 +6,7 @@
 (function () {
   "use strict";
   var me = document.currentScript, PAGE = me && me.getAttribute("data-page");
-  if (!/^(competition|list-your-company|pr)$/.test(PAGE || "") || document.getElementById("vh-root")) return;
+  if (!/^(competition|list-your-company|pr|contact)$/.test(PAGE || "") || document.getElementById("vh-root")) return;
   var CFG = (window.VOSB && window.VOSB.supabase) || {};
   if (!CFG.url || !CFG.anonKey) return;
   var KEY = "vosb-help-v1", AUTHKEY = "vosb-user-auth";

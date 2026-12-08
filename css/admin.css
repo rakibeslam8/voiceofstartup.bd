@@ -1348,3 +1348,47 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
   .hd-msgs { max-height: 50vh; }
   .hd-m { max-width: 94%; }
 }
+
+/* ---- Customizable menu: desktop "More" dropdown + the Customize menu page (js/admin.js) ---- */
+.topbar .tabs { align-items: center; }
+.tabs-more { position: relative; flex: none; }
+.topbar .tabs .tabs-more-btn { position: relative; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 13px; border: 0; border-radius: 10px; background: transparent; color: #c9c9c9; font-weight: 600; font-size: .92rem; cursor: pointer; white-space: nowrap; }
+.topbar .tabs .tabs-more-btn:hover, .topbar .tabs .tabs-more-btn[aria-expanded="true"] { background: #ffffff14; color: #fff; }
+.topbar .tabs .tabs-more-btn.on { background: var(--orange); color: #fff; }
+.topbar .tabs .tabs-more-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.topbar .tabs .tabs-more-btn .nbadge { position: absolute; top: 4px; right: 4px; }
+.topbar .tabs .tabs-menu { position: absolute; top: calc(100% + 8px); left: 0; z-index: 70; min-width: 240px; max-height: min(70vh, 560px); overflow-y: auto; padding: 8px; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .22); }
+.topbar .tabs .tabs-menu[hidden] { display: none; }
+.topbar .tabs .tabs-menu a { position: relative; display: flex; align-items: center; gap: 10px; height: auto; min-height: 42px; width: auto; justify-content: flex-start; padding: 8px 12px; border-radius: 10px; color: var(--text); font-weight: 600; font-size: .94rem; background: transparent; box-shadow: none; }
+.topbar .tabs .tabs-menu a:hover { background: var(--orange-soft); color: var(--text); }
+.topbar .tabs .tabs-menu a.on { background: var(--orange); color: #fff; }
+.topbar .tabs .tabs-menu a .lbl { display: inline; }
+.topbar .tabs .tabs-menu a .ic { color: var(--orange-dark); }
+.topbar .tabs .tabs-menu a.on .ic { color: #fff; }
+.topbar .tabs .tabs-menu hr { border: 0; border-top: 1px solid var(--line); margin: 6px 4px; }
+.topbar .tabs .tabs-menu .nbadge { position: static; margin-left: auto; }
+@media (max-width: 1179px) and (min-width: 901px) {
+  .topbar .tabs .tabs-more-btn:not(.on) .lbl { display: none; }
+  .topbar .tabs .tabs-more-btn:not(.on) { width: 42px; justify-content: center; padding: 0; }
+}
+.mn-prev { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 14px; }
+.mn-prev small { color: var(--muted); font-weight: 600; }
+.mn-prev p { font-size: .85rem; margin-top: 6px; }
+.mn-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.mn-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; background: var(--orange-soft); border: 1px solid var(--line); font-size: .82rem; font-weight: 700; }
+.mn-chip .ic { width: 16px; height: 16px; color: var(--orange-dark); }
+.mn-chip.mn-more { background: #fff; color: var(--muted); }
+.mn-list { padding: 6px; display: grid; gap: 4px; }
+.mn-row { display: grid; grid-template-columns: 28px 36px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px; border: 1px solid transparent; }
+.mn-row:hover { background: var(--orange-soft); border-color: var(--line); }
+.mn-n { color: var(--muted); font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
+.mn-ic { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); color: var(--orange-dark); }
+.mn-t { min-width: 0; overflow-wrap: anywhere; }
+.mn-ctl { display: flex; align-items: center; gap: 6px 14px; flex-wrap: wrap; justify-content: flex-end; }
+.mn-ctl .chk { display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; font-weight: 600; white-space: nowrap; }
+.mn-ctl .b-sm { min-width: 40px; min-height: 40px; }
+@media (max-width: 760px) {
+  .mn-prev { grid-template-columns: 1fr; }
+  .mn-row { grid-template-columns: 24px 34px minmax(0, 1fr); }
+  .mn-ctl { grid-column: 1 / -1; justify-content: flex-start; padding-left: 34px; }
+}

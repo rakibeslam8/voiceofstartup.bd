@@ -880,7 +880,7 @@ window.VOSB_ADMIN_COMP = function (X) {
   function loadCertLib() {
     if (certLib) return certLib;
     const add = (src) => new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = () => rej(new Error("Could not load " + src)); document.head.appendChild(s); });
-    certLib = (window.qrcode ? Promise.resolve() : add("/js/vendor/qrcode.js?v=1.4.4")).then(() => (window.VOSB_CERT ? null : add("/js/certificate.js?v=20261208a"))).then(() => window.VOSB_CERT);
+    certLib = (window.qrcode ? Promise.resolve() : add("/js/vendor/qrcode.js?v=1.4.4")).then(() => (window.VOSB_CERT ? null : add("/js/certificate.js?v=20261208b"))).then(() => window.VOSB_CERT);
     certLib.catch(() => { certLib = null; });
     return certLib;
   }
@@ -889,7 +889,7 @@ window.VOSB_ADMIN_COMP = function (X) {
   async function previewCert(c, b) {
     const [lib, info] = await Promise.all([loadCertLib(), certSettings()]);
     const cv = await lib.draw(Object.assign({}, c, { batch_en: b.name_en, batch_bn: b.name_bn }), info);
-    cv.style.cssText = "width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.18)";
+    cv.style.cssText = "width:100%;max-width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.18)";
     await dialog({ title: "Certificate " + c.code, noSave: true, wide: true, html: `<div id="cv-host"></div><p><button type="button" class="b b-orange b-sm" id="cv-dl">⬇ Download PNG</button></p>`,
       onOpen: (bg) => { bg.querySelector("#cv-host").appendChild(cv); bg.querySelector("#cv-dl").addEventListener("click", () => cv.toBlob((bl) => { const u = URL.createObjectURL(bl), a = document.createElement("a"); a.href = u; a.download = "VOSB-certificate-" + c.code + ".png"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); }, "image/png")); } });
   }

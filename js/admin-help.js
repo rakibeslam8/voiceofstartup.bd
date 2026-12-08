@@ -15,7 +15,7 @@ window.VOSB_ADMIN_HELP = function (X) {
   const loadingCard = () => `<div class="card"><p class="muted">Loading…</p></div>`;
   const errorCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
   const pill = (cls, t) => `<span class="pill ${esc(cls)}">${esc(t)}</span>`;
-  const PAGES = { competition: ["Competition", "/competition"], "list-your-company": ["List your company", "/list-your-company"], pr: ["Ads & PR", "/pr"] };
+  const PAGES = { competition: ["Competition", "/competition"], "list-your-company": ["List your company", "/list-your-company"], pr: ["Ads & PR", "/pr"], contact: ["Contact", "/contact"] };
   const ST = { bot: ["Auto-answered", "sched"], needs_admin: ["Needs your reply", "top"], answered: ["You replied", "live"], resolved: ["Resolved", "live"], spam: ["Spam", "draft"] };
   const TOPICS = { general: "General", account: "Account & login", payment: "Payment", fee: "Fees", apply: "How to apply", vote: "Voting", certificate: "Certificate", batch: "Batches & dates", coupon: "Coupons", refund: "Refund", pr: "Ads & PR", listing: "Company listing", other: "Other" };
   const topicName = (t) => TOPICS[t] || (t ? String(t).replace(/[_-]+/g, " ") : "Other");
@@ -181,7 +181,7 @@ window.VOSB_ADMIN_HELP = function (X) {
     try { rows = must(await sb.from("help_faq").select("*").order("sort", { ascending: true }).order("created_at", { ascending: true })) || []; faqCache = null; }
     catch (e) { view.innerHTML = head("Help desk") + tabs("answers") + errorCard(e); return; }
     if (!view.isConnected) return;
-    const pageTxt = (p) => (!p || !p.length ? "All 3 pages" : p.map((x) => (PAGES[x] || [x])[0]).join(", "));
+    const pageTxt = (p) => (!p || !p.length ? "All pages" : p.map((x) => (PAGES[x] || [x])[0]).join(", "));
     view.innerHTML = head("Help desk", `<span class="acts"><button type="button" class="b b-orange" data-a="new">➕ New answer</button></span>`) + tabs("answers") + `
       <div class="msg info">When a visitor writes a question, the help bubble looks for the best match here and replies at once, in the visitor's language. If nothing matches well, the chat comes to <b>Conversations → Needs reply</b> for you. “Quick question” answers appear as buttons when the bubble opens. <b>Please read every answer once and correct anything that is not true for your business</b> (fees, time limits, refund rules).</div>
       <div class="card" style="padding:0"><div class="table-wrap"><table class="tbl hd-tbl"><thead><tr><th>Question (English / বাংলা)</th><th>Topic</th><th>Shown on</th><th>Used</th><th>On</th><th></th></tr></thead><tbody>

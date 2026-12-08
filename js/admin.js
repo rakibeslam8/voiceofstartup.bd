@@ -297,18 +297,129 @@
     { r: "settings", t: "Settings", s: "Setup" },
   ];
   const NAV_EDITOR = [{ r: "posts", t: "Articles", s: "Posts" }, { r: "edit/new", t: "New article", s: "New" }, { r: "inbox", t: "News inbox", s: "Inbox", badge: true }];
-  const navList = () => (ROLE === "editor" ? NAV_EDITOR : NAV_OWNER);
   const homeRoute = () => (ROLE === "editor" ? "#/posts" : "#/today");
-  /* phone / tablet bottom bar: 7 main tabs + "More" (a sheet with every other page). An editor has only 3 pages, so no "More". */
-  const BN_MAIN = ["today", "dashboard", "posts", "edit/new", "inbox", "ads", "companies"];
-  const bottomNav = () => {
-    const L = navList(), badge = (n) => (n.badge ? `<i class="nbadge" data-badge="${n.r}" hidden></i>` : "");
-    const main = ROLE === "editor" ? L : L.filter((n) => BN_MAIN.includes(n.r)).sort((a, b) => BN_MAIN.indexOf(a.r) - BN_MAIN.indexOf(b.r));
-    const rest = ROLE === "editor" ? [] : L.filter((n) => !BN_MAIN.includes(n.r));
-    const tab = (n) => `<a href="#/${n.r}" data-r="${n.r}"${n.r === "edit/new" ? ' class="bn-new"' : ""}><span class="bn-ic">${svg(n.r)}</span><em>${n.s || n.t}</em>${badge(n)}</a>`;
-    return `<nav class="bottom-nav" id="bnav" aria-label="Admin">${main.map(tab).join("")}${rest.length ? `<button type="button" class="bn-more" id="bnMore" aria-haspopup="dialog" aria-expanded="false" aria-controls="bnSheet"><span class="bn-ic">${svg("more")}</span><em>More</em><i class="nbadge bn-dot" id="bnMoreDot" hidden></i></button>` : ""}</nav>
-      ${rest.length ? `<div class="bn-sheet" id="bnSheet" hidden><div class="bn-bg" data-bn-close></div><div class="bn-panel" role="dialog" aria-modal="true" aria-label="All admin pages"><div class="bn-grab" aria-hidden="true"></div><div class="bn-grid">${rest.map((n) => `<a href="#/${n.r}" data-r="${n.r}"><span class="bn-ic">${svg(n.r)}</span><span class="bn-l">${n.t}</span>${badge(n)}</a>`).join("")}<a href="#/activity" data-r="activity"><span class="bn-ic">${svg("dashboard")}</span><span class="bn-l">Activity log</span></a><a href="/" target="_blank" rel="noopener"><span class="bn-ic">${svg("site")}</span><span class="bn-l">View website</span></a></div></div></div>` : ""}`;
+  /* ---- menu layout (owner can change it: Admin → Customize menu). One shared order; each page is in the phone bar, the desktop bar, both, or only in "More". ---- */
+  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }];
+  const ALL_OWNER = NAV_OWNER.concat(NAV_EXTRA);
+  const iconOf = (n) => svg(n.ic || n.r);
+  const NAV_DEF = { order: ALL_OWNER.map((n) => n.r), phone: ["today", "dashboard", "posts", "edit/new", "inbox", "ads", "companies"], desk: ["today", "dashboard", "visitors", "posts", "edit/new", "inbox", "ads", "companies", "comp", "help"] };
+  const NAV_KEY = "vosb-admin-nav-v1", NAV_MAX_PHONE = 7;
+  const cleanNav = (c) => {
+    const known = ALL_OWNER.map((n) => n.r); c = c && typeof c === "object" ? c : {};
+    const pick = (a) => (Array.isArray(a) ? a.filter((r, i) => known.includes(r) && a.indexOf(r) === i) : null);
+    const order = pick(c.order) || []; known.forEach((r) => { if (!order.includes(r)) order.push(r); });
+    return { order, phone: (pick(c.phone) || NAV_DEF.phone.slice()).slice(0, NAV_MAX_PHONE), desk: pick(c.desk) || NAV_DEF.desk.slice() };
   };
+  let navCfg = null;
+  const navGet = () => { if (!navCfg) { let j = null; try { j = JSON.parse(localStorage.getItem(NAV_KEY) || "null"); } catch (e) { j = null; } navCfg = cleanNav(j); } return navCfg; };
+  const navAll = () => navGet().order.map((r) => ALL_OWNER.find((n) => n.r === r)).filter(Boolean);
+  const navBadge = (n) => (n.badge ? `<i class="nbadge" data-badge="${n.r}" hidden></i>` : "");
+  const topTabsInner = () => {
+    const a = (n) => `<a href="#/${n.r}" data-r="${n.r}" title="${n.t}">${iconOf(n)}<span class="lbl">${n.t}</span>${navBadge(n)}</a>`;
+    if (ROLE === "editor") return NAV_EDITOR.map(a).join("");
+    const cfg = navGet(), all = navAll(), bar = all.filter((n) => cfg.desk.includes(n.r)), rest = all.filter((n) => !cfg.desk.includes(n.r));
+    return bar.map(a).join("") + `<div class="tabs-more"><button type="button" class="tabs-more-btn" id="tabsMoreBtn" aria-haspopup="true" aria-expanded="false" title="More pages">${svg("more")}<span class="lbl">More</span><i class="nbadge" id="tabsMoreDot" hidden></i></button>
+      <div class="tabs-menu" id="tabsMenu" hidden>${rest.map((n) => `<a href="#/${n.r}" data-r="${n.r}">${iconOf(n)}<span>${n.t}</span>${navBadge(n)}</a>`).join("")}${rest.length ? "<hr>" : ""}<a href="#/menu" data-r="menu">${svg("settings")}<span>Customize menu</span></a></div></div>`;
+  };
+  /* phone / tablet bottom bar: the pages ticked "Phone bar" + "More" (a sheet with every other page). An editor has only 3 pages, so no "More". */
+  const bottomNav = () => {
+    const badge = navBadge;
+    const cfg = navGet(), all = ROLE === "editor" ? NAV_EDITOR : navAll();
+    const main = ROLE === "editor" ? all : all.filter((n) => cfg.phone.includes(n.r));
+    const rest = ROLE === "editor" ? [] : all.filter((n) => !cfg.phone.includes(n.r));
+    const tab = (n) => `<a href="#/${n.r}" data-r="${n.r}"${n.r === "edit/new" ? ' class="bn-new"' : ""}><span class="bn-ic">${iconOf(n)}</span><em>${n.s || n.t}</em>${badge(n)}</a>`;
+    const more = ROLE !== "editor";
+    return `<nav class="bottom-nav" id="bnav" aria-label="Admin">${main.map(tab).join("")}${more ? `<button type="button" class="bn-more" id="bnMore" aria-haspopup="dialog" aria-expanded="false" aria-controls="bnSheet"><span class="bn-ic">${svg("more")}</span><em>More</em><i class="nbadge bn-dot" id="bnMoreDot" hidden></i></button>` : ""}</nav>
+      ${more ? `<div class="bn-sheet" id="bnSheet" hidden><div class="bn-bg" data-bn-close></div><div class="bn-panel" role="dialog" aria-modal="true" aria-label="All admin pages"><div class="bn-grab" aria-hidden="true"></div><div class="bn-grid">${rest.map((n) => `<a href="#/${n.r}" data-r="${n.r}"><span class="bn-ic">${iconOf(n)}</span><span class="bn-l">${n.t}</span>${badge(n)}</a>`).join("")}<a href="#/menu" data-r="menu"><span class="bn-ic">${svg("settings")}</span><span class="bn-l">Customize menu</span></a><a href="/" target="_blank" rel="noopener"><span class="bn-ic">${svg("site")}</span><span class="bn-l">View website</span></a></div></div></div>` : ""}`;
+  };
+  let navBound = false;
+  function bindNav() {
+    const sheet = $("#bnSheet"), more = $("#bnMore");
+    if (sheet && more) {
+      const setSheet = (open) => { sheet.hidden = !open; more.setAttribute("aria-expanded", String(open)); document.body.classList.toggle("bn-lock", open); };
+      more.onclick = () => setSheet(sheet.hidden);
+      sheet.addEventListener("click", (e) => { if (e.target.closest("[data-bn-close]") || e.target.closest("a")) setSheet(false); });
+    }
+    const tb = $("#tabsMoreBtn"), tm = $("#tabsMenu");
+    if (tb && tm) {
+      tb.onclick = (e) => { e.stopPropagation(); const open = tm.hidden; tm.hidden = !open; tb.setAttribute("aria-expanded", String(open)); };
+      tm.addEventListener("click", (e) => { if (e.target.closest("a")) { tm.hidden = true; tb.setAttribute("aria-expanded", "false"); } });
+    }
+    if (navBound) return; navBound = true;
+    const closeAll = (focus) => {
+      const s = $("#bnSheet"), m = $("#bnMore"), t = $("#tabsMenu"), b = $("#tabsMoreBtn");
+      if (s && !s.hidden) { s.hidden = true; if (m) { m.setAttribute("aria-expanded", "false"); if (focus) m.focus(); } document.body.classList.remove("bn-lock"); }
+      if (t && !t.hidden) { t.hidden = true; if (b) { b.setAttribute("aria-expanded", "false"); if (focus) b.focus(); } }
+    };
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeAll(true); });
+    document.addEventListener("click", (e) => { const t = $("#tabsMenu"); if (t && !t.hidden && !e.target.closest(".tabs-more")) closeAll(false); });
+    window.addEventListener("hashchange", () => closeAll(false));
+    setInterval(() => {
+      const d = $("#bnMoreDot"); if (d) d.hidden = !$$("#bnSheet .nbadge").some((x) => !x.hidden);
+      const d2 = $("#tabsMoreDot"); if (d2) d2.hidden = !$$("#tabsMenu .nbadge").some((x) => !x.hidden);
+    }, 2500);
+  }
+  /* redraw both bars after the layout changed (no page reload) */
+  function paintNav() {
+    const t = $("#tabs"); if (t) t.innerHTML = topTabsInner();
+    const o1 = $("#bnav"), o2 = $("#bnSheet"); if (o1) o1.remove(); if (o2) o2.remove();
+    app.insertAdjacentHTML("beforeend", bottomNav()); bindNav();
+    markNav((location.hash || "").replace(/^#\/?/, "")); refreshAllBadges();
+  }
+  function refreshAllBadges() {
+    [CO, PR, COMP].forEach((m) => { if (m) { try { m.refreshBadges(true); } catch (e) {} } });
+    if (HD && ROLE === "owner") { try { HD.refreshBadges(true); } catch (e) {} }
+    const set = (k, n) => $$("[data-badge='" + k + "']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); });
+    if (TL) { TL.inboxCount().then((n) => set("inbox", n)).catch(() => {}); if (ROLE === "owner") TL.todayCount().then((n) => set("today", n)).catch(() => {}); }
+  }
+  async function loadNavFromDb() {
+    try {
+      const { data } = await sb.from("site_settings").select("value").eq("key", "admin_nav").maybeSingle();
+      if (!data || !data.value) return;
+      const c = cleanNav(data.value);
+      if (JSON.stringify(c) === JSON.stringify(navGet())) return;
+      navCfg = c; try { localStorage.setItem(NAV_KEY, JSON.stringify(c)); } catch (e) {} paintNav();
+    } catch (e) { /* keep the layout saved on this device */ }
+  }
+  function viewMenu(view) {
+    let cfg = JSON.parse(JSON.stringify(navGet())), focus = null;
+    const label = (r) => { const n = ALL_OWNER.find((x) => x.r === r); return n ? n.t : r; };
+    const draw = () => {
+      const all = cfg.order.map((r) => ALL_OWNER.find((n) => n.r === r)).filter(Boolean);
+      const chips = (k) => all.filter((n) => cfg[k].includes(n.r)).map((n) => `<span class="mn-chip">${iconOf(n)}${esc(n.s || n.t)}</span>`).join("") || `<span class="muted">nothing</span>`;
+      const more = (k) => all.filter((n) => !cfg[k].includes(n.r)).map((n) => esc(n.t)).join(", ") || "nothing";
+      view.innerHTML = `<div class="page-h"><h1>Customize menu</h1><span class="acts"><button type="button" class="b b-line" data-a="reset">Reset to default</button><button type="button" class="b b-orange" data-a="save">Save</button></span></div>
+        <div class="msg info">Arrange every admin page. <b>↑ ↓</b> change the order (the same order is used everywhere). Tick <b>Phone bar</b> for the bottom bar on phones and tablets (up to ${NAV_MAX_PHONE}) and <b>Desktop bar</b> for the top bar on computers. Everything not ticked goes into <b>More</b>. Press <b>Save</b> — it is saved for all your devices.</div>
+        <div class="card mn-prev"><div><b>Phone bar</b> <small>(${cfg.phone.length}/${NAV_MAX_PHONE})</small><div class="mn-chips">${chips("phone")}<span class="mn-chip mn-more">⋯ More</span></div><p class="muted">In More: ${more("phone")}</p></div>
+          <div><b>Desktop bar</b> <small>(${cfg.desk.length})</small><div class="mn-chips">${chips("desk")}<span class="mn-chip mn-more">⋯ More</span></div><p class="muted">In More: ${more("desk")}</p></div></div>
+        <div class="card mn-list">${all.map((n, i) => `<div class="mn-row" data-r="${esc(n.r)}"><span class="mn-n">${i + 1}</span><span class="mn-ic">${iconOf(n)}</span><b class="mn-t">${esc(n.t)}</b>
+          <span class="mn-ctl"><label class="chk"><input type="checkbox" data-k="phone" data-r="${esc(n.r)}"${cfg.phone.includes(n.r) ? " checked" : ""}> Phone bar</label><label class="chk"><input type="checkbox" data-k="desk" data-r="${esc(n.r)}"${cfg.desk.includes(n.r) ? " checked" : ""}> Desktop bar</label>
+          <button type="button" class="b b-line b-sm" data-a="up" data-r="${esc(n.r)}" aria-label="Move ${esc(n.t)} up"${i === 0 ? " disabled" : ""}>↑</button><button type="button" class="b b-line b-sm" data-a="down" data-r="${esc(n.r)}" aria-label="Move ${esc(n.t)} down"${i === all.length - 1 ? " disabled" : ""}>↓</button></span></div>`).join("")}</div>`;
+      if (focus) { const el = view.querySelector(`[data-a="${focus[0]}"][data-r="${CSS.escape(focus[1])}"]:not([disabled])`) || view.querySelector(`[data-a="${focus[0] === "up" ? "down" : "up"}"][data-r="${CSS.escape(focus[1])}"]`); if (el) el.focus(); focus = null; }
+    };
+    draw();
+    view.addEventListener("click", async (e) => {
+      const b = e.target.closest("[data-a]"); if (!b) return; const r = b.dataset.r, a = b.dataset.a;
+      if (a === "up" || a === "down") { const i = cfg.order.indexOf(r), j = a === "up" ? i - 1 : i + 1; if (i < 0 || j < 0 || j >= cfg.order.length) return; [cfg.order[i], cfg.order[j]] = [cfg.order[j], cfg.order[i]]; focus = [a, r]; draw(); }
+      else if (a === "reset") { cfg = cleanNav(null); draw(); toast("Default layout shown — press Save to keep it", "ok"); }
+      else if (a === "save") {
+        b.disabled = true;
+        try {
+          const clean = cleanNav(cfg);
+          const { error } = await sb.from("site_settings").upsert({ key: "admin_nav", value: clean, updated_at: new Date().toISOString() }, { onConflict: "key" });
+          if (error) throw error;
+          navCfg = clean; try { localStorage.setItem(NAV_KEY, JSON.stringify(clean)); } catch (x) {} paintNav(); toast("Menu saved ✓", "ok");
+        } catch (x) { toast("Could not save: " + (x.message || x), "err"); }
+        finally { b.disabled = false; }
+      }
+    });
+    view.addEventListener("change", (e) => {
+      const c = e.target.closest("input[data-k]"); if (!c) return; const k = c.dataset.k, r = c.dataset.r, list = cfg[k];
+      if (c.checked) { if (k === "phone" && list.length >= NAV_MAX_PHONE) { c.checked = false; toast("The phone bar holds up to " + NAV_MAX_PHONE + " pages — untick one first.", "err"); return; } if (!list.includes(r)) list.push(r); }
+      else cfg[k] = list.filter((x) => x !== r);
+      draw();
+    });
+  }
   async function roleOf(user) {
     const em = (user && user.email || "").toLowerCase();
     if (em === ADMIN_EMAIL) return "owner";
@@ -417,7 +528,7 @@
       <header class="topbar"><div class="topbar-in">
         <a class="brand" href="${homeRoute()}" aria-label="Dashboard"><img src="/assets/logo.png" alt="Voice of Startup Bangladesh" width="90" height="36"></a>
         <span class="tag">Admin</span>
-        <nav class="tabs" id="tabs" aria-label="Admin">${navList().map((n) => `<a href="#/${n.r}" data-r="${n.r}" title="${n.t}">${svg(n.r)}<span class="lbl">${n.t}</span>${n.badge ? `<i class="nbadge" data-badge="${n.r}" hidden></i>` : ""}</a>`).join("")}</nav>
+        <nav class="tabs" id="tabs" aria-label="Admin">${topTabsInner()}</nav>
         <span class="sp"></span>
         ${ROLE === "owner" ? `<a class="bell-btn" href="#/search" id="searchBtn" title="Search everything" aria-label="Search everything">${svg("search")}</a>` : ""}
         <a class="bell-btn"${ROLE === "owner" ? "" : " hidden"} href="#/alerts" id="alertBell" title="Admin alerts" aria-label="Admin alerts">${svg("bell")}<i id="alertBadge" hidden></i></a>
@@ -429,7 +540,7 @@
             <div class="acct-id"><span class="av lg">${esc(ini)}</span><div><b>${ROLE === "editor" ? "Editor" : "Administrator"}</b><small title="${esc(email)}">${esc(email)}</small></div></div>
             <a role="menuitem" href="/" target="_blank" rel="noopener">${svg("site", "sm")}View website</a>
             <button role="menuitem" type="button" data-install hidden>${svg("dl", "sm")}Install admin app</button>
-            ${ROLE === "owner" ? `<a role="menuitem" href="#/activity">${svg("dashboard", "sm")}Activity log</a><a role="menuitem" href="#/team">${svg("visitors", "sm")}Team</a><a role="menuitem" href="#/backup">${svg("dl", "sm")}Backup</a><a role="menuitem" href="#/settings">${svg("settings", "sm")}Settings</a>` : ""}
+            ${ROLE === "owner" ? `<a role="menuitem" href="#/activity">${svg("dashboard", "sm")}Activity log</a><a role="menuitem" href="#/team">${svg("visitors", "sm")}Team</a><a role="menuitem" href="#/backup">${svg("dl", "sm")}Backup</a><a role="menuitem" href="#/menu">${svg("settings", "sm")}Customize menu</a><a role="menuitem" href="#/settings">${svg("settings", "sm")}Settings</a>` : ""}
             <button role="menuitem" class="danger" id="out">${svg("out", "sm")}Sign out</button>
           </div>
         </div>
@@ -439,22 +550,14 @@
       ${bottomNav()}`;
     const btn = $("#acctBtn"), menu = $("#acctMenu");
     const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
-    { const sheet = $("#bnSheet"), more = $("#bnMore");
-      if (sheet && more) {
-        const setSheet = (open) => { sheet.hidden = !open; more.setAttribute("aria-expanded", String(open)); document.body.classList.toggle("bn-lock", open); };
-        more.onclick = () => setSheet(sheet.hidden);
-        sheet.addEventListener("click", (e) => { if (e.target.closest("[data-bn-close]") || e.target.closest("a")) setSheet(false); });
-        document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !sheet.hidden) { setSheet(false); more.focus(); } });
-        window.addEventListener("hashchange", () => setSheet(false));
-        const dot = () => { const d = $("#bnMoreDot"); if (d) d.hidden = !$$("#bnSheet .nbadge").some((b) => !b.hidden); };
-        setInterval(dot, 2500); setTimeout(dot, 1000);
-      } }
+    bindNav();
     btn.onclick = (e) => { e.stopPropagation(); const open = menu.hidden; menu.hidden = !open; btn.setAttribute("aria-expanded", String(open)); };
     menu.addEventListener("click", (e) => { if (e.target.closest("a")) close(); });
     document.addEventListener("click", (e) => { if (!menu.hidden && !e.target.closest("#acct")) close(); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !menu.hidden) { close(); btn.focus(); } });
     $("#out").onclick = () => { close(); logout("You have been signed out."); };
     shellOn = true;
+    if (ROLE === "owner") loadNavFromDb();
     startAdminApp();
     if (CO) { try { CO.refreshBadges(true); } catch (e) {} }
     if (PR) { try { PR.refreshBadges(true); } catch (e) {} }
@@ -465,11 +568,11 @@
   }
 
   function markNav(r) {
-    const base = r.startsWith("search") || r === "activity" || r === "team" || r === "backup" ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
+    const base = r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
       : (r === "companies" || r.startsWith("companies/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "valuations", "deals", "trash"].includes(r)) ? "companies"
-      : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r === "push" ? "subscribers" : r;
+      : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
-    { const mo = $("#bnMore"); if (mo) mo.classList.toggle("on", !!$("#bnSheet [data-r].on")); }
+    { const mo = $("#bnMore"); if (mo) mo.classList.toggle("on", !!$("#bnSheet [data-r].on")); const tmb = $("#tabsMoreBtn"); if (tmb) tmb.classList.toggle("on", !!$("#tabsMenu [data-r].on")); }
   }
 
   async function router() {
@@ -486,6 +589,7 @@
     try { let tm; new MutationObserver(() => { clearTimeout(tm); tm = setTimeout(() => fitTiles(view), 30); }).observe(view, { childList: true, subtree: true }); } catch (e) {}
     try {
       if (TL && (ROLE === "owner" || h === "inbox") && TL.handles(h)) await TL.render(h, view);
+      else if (h === "menu" && ROLE === "owner") viewMenu(view);
       else if (h === "dashboard") await viewDashboard(view);
       else if (h === "visitors") await viewVisitors(view);
       else if (h === "ads") await viewAds(view);
