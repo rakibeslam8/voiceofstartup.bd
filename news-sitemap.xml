@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/president-seeks-stronger-trade-investment-ties-with-jordan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:32:06.079Z</news:publication_date>
+      <news:title>প্রেসিডেন্ট জর্ডানের সঙ্গে বাণিজ্য ও বিনিয়োগ সম্পর্ক আরও জোরদার করতে চান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/president-seeks-stronger-trade-investment-ties-with-jordan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:32:06.079Z</news:publication_date>
+      <news:title>President seeks stronger trade, investment ties with Jordan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/adb-to-lend-200-million-to-upgrade-bangladesh-s-power-network</loc>
     <news:news>
       <news:publication>
@@ -2286,50 +2308,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T12:02:04.103Z</news:publication_date>
       <news:title>No reason for soybean oil price hike during Ramadan: Commerce minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nearly-30-of-rural-farm-households-in-bangladesh-have-no-savings-study</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:33:02.283Z</news:publication_date>
-      <news:title>দেশের গ্রামীণ কৃষক পরিবারের প্রায় ৩০ শতাংশের কোনো সঞ্চয় নেই: গবেষণা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nearly-30-of-rural-farm-households-in-bangladesh-have-no-savings-study</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:33:02.283Z</news:publication_date>
-      <news:title>Nearly 30% of rural farm households in Bangladesh have no savings, study finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxbrhjxjuap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:32:03.798Z</news:publication_date>
-      <news:title>রাষ্ট্রমালিকানাধীন ছয় ব্যাংকের কার কত জমিজমা ও ভবন আছে, দাম কেমন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxbrhjxjuap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:32:03.798Z</news:publication_date>
-      <news:title>Six state-owned banks&#39; land and buildings: who holds how much, and what they are worth</news:title>
     </news:news>
   </url>
 </urlset>

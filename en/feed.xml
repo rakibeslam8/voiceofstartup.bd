@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:04:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:32:06 GMT</lastBuildDate>
+    <item>
+      <title>President seeks stronger trade, investment ties with Jordan</title>
+      <link>https://www.voiceofstartup.bd/en/read/president-seeks-stronger-trade-investment-ties-with-jordan</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/president-seeks-stronger-trade-investment-ties-with-jordan</guid>
+      <pubDate>Tue, 08 Dec 2026 11:32:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The president made the call when a delegation led by Sheikh Dr Ayman Odeh Al-Badawa, president of the Jordan-Bangladesh Friendship Association, paid a courtesy call on him at Hilton Dead Sea Resort this morning (local time)</description>
+    </item>
     <item>
       <title>ADB to lend $200 million to upgrade Bangladesh&#39;s power network</title>
       <link>https://www.voiceofstartup.bd/en/read/adb-to-lend-200-million-to-upgrade-bangladesh-s-power-network</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 17:33:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The project will upgrade upazila health complexes to 151 beds in phases, build new hospital and residential buildings, and add modern services including ICUs, dialysis and cancer screening.</description>
-    </item>
-    <item>
-      <title>Poverty risk higher in disaster-prone areas, seats of MPs facing cases: Sanem</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-risk-of-poverty-is-high-in-disaster-prone-areas-and-mp-constituenc</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-risk-of-poverty-is-high-in-disaster-prone-areas-and-mp-constituenc</guid>
-      <pubDate>Mon, 07 Dec 2026 17:32:08 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>A Sanem study links climate vulnerability and political representation to households&#39; risk of falling into poverty.</description>
     </item>
   </channel>
 </rss>
