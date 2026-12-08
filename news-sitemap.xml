@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/adb-to-lend-200-million-to-upgrade-bangladesh-s-power-network</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:04:05.348Z</news:publication_date>
+      <news:title>এডিবি বাংলাদেশের বিদ্যুৎ নেটওয়ার্ককে উন্নত করতে ২০০ মিলিয়ন ডলার ঋণ দেবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adb-to-lend-200-million-to-upgrade-bangladesh-s-power-network</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:04:05.348Z</news:publication_date>
+      <news:title>ADB to lend $200 million to upgrade Bangladesh&#39;s power network</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/discount-fest-begins-on-thursday-discounts-up-to-75</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:02:10.175Z</news:publication_date>
+      <news:title>‘ডিসকাউন্ট ফেস্ট’ শুরু বৃহস্পতিবার, ছাড় সর্বোচ্চ ৭৫%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/discount-fest-begins-on-thursday-discounts-up-to-75</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:02:10.175Z</news:publication_date>
+      <news:title>&#39;Discount Fest&#39; begins on Thursday, discounts up to 75%</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</loc>
     <news:news>
       <news:publication>
@@ -2286,50 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T11:32:03.798Z</news:publication_date>
       <news:title>Six state-owned banks&#39; land and buildings: who holds how much, and what they are worth</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxbqg8ibhpx</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:03:02.787Z</news:publication_date>
-      <news:title>চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxbqg8ibhpx</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:03:02.787Z</news:publication_date>
-      <news:title>Growth likely at 4.4% this fiscal year, inflation around 7.1%: BIDS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxbqeztqrk6</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:02:04.977Z</news:publication_date>
-      <news:title>বিসিএমইএ ফুটবল কাপে চ্যাম্পিয়ন ডিবিএল সিরামিকস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxbqeztqrk6</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T11:02:04.977Z</news:publication_date>
-      <news:title>BCMEA Football Cup champions DBL Ceramics</news:title>
     </news:news>
   </url>
 </urlset>
