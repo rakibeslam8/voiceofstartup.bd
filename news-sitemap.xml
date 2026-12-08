@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/global-airline-profits-tumble-on-soaring-fuel-costs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:11:04.036Z</news:publication_date>
+      <news:title>জ্বালানি খরচ বেড়ে যাওয়ায় গ্লোবাল এয়ারলাইনের মুনাফা কমে গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/global-airline-profits-tumble-on-soaring-fuel-costs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:11:04.036Z</news:publication_date>
+      <news:title>Global airline profits tumble on soaring fuel costs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/china-s-1-16tn-trade-surplus-raises-stakes-for-xi-trump-summit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:10:07.028Z</news:publication_date>
+      <news:title>চীনের $১.১৬ ট্রিলিয়ন বাণিজ্য উদ্বৃত্ত শি-ট্রাম্প শীর্ষ সম্মেলনের জন্য বাজি ধরেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/china-s-1-16tn-trade-surplus-raises-stakes-for-xi-trump-summit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:10:07.028Z</news:publication_date>
+      <news:title>China’s $1.16tn trade surplus raises stakes for Xi-Trump summit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/adani-to-invest-10-8b-in-ai-data-centres</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:09:04.534Z</news:publication_date>
+      <news:title>আদানি AI ডেটা সেন্টারে $10.8b বিনিয়োগ করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adani-to-invest-10-8b-in-ai-data-centres</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:09:04.534Z</news:publication_date>
+      <news:title>Adani to invest $10.8b in AI data centres</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/japanese-businesses-eye-1tn-yen-investment-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:08:07.545Z</news:publication_date>
+      <news:title>জাপানি ব্যবসা প্রতিষ্ঠানগুলো বাংলাদেশে ১ ট্রিলিয়ন ইয়েন বিনিয়োগ করতে চায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/japanese-businesses-eye-1tn-yen-investment-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:08:07.545Z</news:publication_date>
+      <news:title>Japanese businesses eye 1tn yen investment in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/one-fifth-of-key-food-items-lost-after-production-survey</loc>
     <news:news>
       <news:publication>
@@ -2330,94 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T18:32:05.427Z</news:publication_date>
       <news:title>Export diversification, better worker-owner relations key to future growth: Muktadir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/unilever-ties-up-with-metlife-for-employee-health-coverage</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:12:05.348Z</news:publication_date>
-      <news:title>ইউনিলিভার কর্মীদের স্বাস্থ্য কভারেজের জন্য MetLife-এর সাথে চুক্তি করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/unilever-ties-up-with-metlife-for-employee-health-coverage</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:12:05.348Z</news:publication_date>
-      <news:title>Unilever ties up with MetLife for employee health coverage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-asia-to-offer-home-loans-to-finlay-apartment-buyers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:11:04.298Z</news:publication_date>
-      <news:title>ফিনলে অ্যাপার্টমেন্ট ক্রেতাদের হোম লোন দেবে ব্যাংক এশিয়া</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-to-offer-home-loans-to-finlay-apartment-buyers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:11:04.298Z</news:publication_date>
-      <news:title>Bank Asia to offer home loans to Finlay apartment buyers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-farm-income-drops-nearly-15</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:09:05.627Z</news:publication_date>
-      <news:title>মার্কিন খামার আয় প্রায় ১৫% কমেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-farm-income-drops-nearly-15</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:09:05.627Z</news:publication_date>
-      <news:title>US farm income drops nearly 15%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/grid-investment-is-the-next-big-energy-boom</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:08:07.586Z</news:publication_date>
-      <news:title>গ্রিড বিনিয়োগ পরবর্তী বড় শক্তি বুম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/grid-investment-is-the-next-big-energy-boom</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:08:07.586Z</news:publication_date>
-      <news:title>Grid investment is the next big energy boom</news:title>
     </news:news>
   </url>
 </urlset>
