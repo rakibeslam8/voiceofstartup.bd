@@ -149,7 +149,7 @@
       <h3>${esc(bname(b))}</h3>
       <p class="cp-dates">📅 ${esc(dr(dday(b.starts_on), dday(b.ends_on)))}</p>
       <ul class="cp-facts"><li>🎟️ <b>${esc(feeTxt(b))}</b> ${T("এন্ট্রি", "entry")}</li><li>${prizeBadge(b)}</li><li>🏆 ${T("সেরা", "Top")} ${num(b.winners_count)} ${T("বিজয়ী", "winners")}</li>${stat.applied ? `<li>🚀 ${num(stat.applied)} ${T("আবেদন", "applied")}</li>` : ""}</ul>
-      <div class="cp-b-act"><a class="btn ${a ? "btn-orange" : "btn-outline"}" href="#/b/${esc(b.slug)}">${a ? T("আবেদন করুন →", "Apply now →") : RANK[b.stage] === 4 ? T("ভোট দিন →", "Vote now →") : RANK[b.stage] >= 5 ? T("দেখুন →", "View →") : T("বিস্তারিত →", "Details →")}</a></div>
+      <div class="cp-b-act">${RANK[b.stage] === 4 ? `<a class="btn btn-orange" href="#/b/${esc(b.slug)}/startups">🗳️ ${T("ভোট দিন →", "Vote now →")}</a><a class="btn btn-outline" href="#/b/${esc(b.slug)}">${T("বিস্তারিত", "Details")}</a>` : `<a class="btn ${a ? "btn-orange" : "btn-outline"}" href="#/b/${esc(b.slug)}">${a ? T("আবেদন করুন →", "Apply now →") : RANK[b.stage] >= 5 ? T("দেখুন →", "View →") : T("বিস্তারিত →", "Details →")}</a>`}</div>
     </article>`;
   }
   /* Yearly schedule: names are always English and the cards show no year (the schedule repeats every year). */
@@ -232,7 +232,7 @@
     const last = a && b.apply_end ? T("আবেদনের শেষ তারিখ: ", "Last date to apply: ") + fmtD(b.apply_end)
       : b.stage === "announced" && b.apply_start ? T("আবেদন শুরু: ", "Applications open: ") + fmtD(b.apply_start)
       : b.stage === "applying" ? T("আবেদন এখন বন্ধ", "Applications are closed") : "";
-    const cta = a ? `<a class="btn btn-orange" href="#/b/${esc(b.slug)}/apply">${T("এখনই আবেদন করুন →", "Apply now →")}</a>` : "";
+    const cta = a ? `<a class="btn btn-orange" href="#/b/${esc(b.slug)}/apply">${T("এখনই আবেদন করুন →", "Apply now →")}</a>` : RANK[b.stage] === 4 ? `<a class="btn btn-orange" href="#/b/${esc(b.slug)}/startups">🗳️ ${T("ভোট দিন →", "Vote now →")}</a>` : "";
     return `<section class="ac-card cp-bhead cp-s-${esc(b.season)}"><div class="cp-bh-top"><a class="cp-back" href="#/">← ${T("সব ব্যাচ", "All batches")}</a>${pill(stage)}</div>
       <div class="cp-bh-grid"><div class="cp-bh-txt"><p class="cp-season">${b.kind === "extra" ? "⚡ " + T("বিশেষ ব্যাচ", "Special batch") + " · " + num(b.year) : s[0] + " " + esc(T(s[1], s[2])) + " · " + num(b.year)}</p><h1>${esc(bname(b))}</h1><p class="cp-bsum">${esc(tx(b, "summary"))}</p></div>
       <div class="cp-bh-cta"><div class="cp-bh-fee"><small>${T("এন্ট্রি ফি", "Entry fee")}</small><b>${esc(feeTxt(b))}</b></div>${cta}${last ? `<p class="cp-bh-last">📅 ${esc(last)}</p>` : ""}</div></div>
@@ -574,10 +574,12 @@
     document.title = t + T("জাতীয় স্টার্টআপ প্রতিযোগিতা | Voice of Startup Bangladesh", "National Startup Competition | Voice of Startup Bangladesh");
   }
   /* new page: land on the top of the content (just under the header), never on the big hero, never below it */
+  /* the site CSS has "scroll-behavior: smooth" (for in-page links); a new page must open in place, never slide up/down, so jump instantly */
+  function jump(y) { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; window.scrollTo(0, y); d.style.scrollBehavior = p; }
   function toContent(r) {
-    if (r.v === "home") { window.scrollTo(0, 0); return; }
+    if (r.v === "home") { jump(0); return; }
     const top = Math.max(0, root.getBoundingClientRect().top + window.scrollY - 76);
-    if (Math.abs(window.scrollY - top) > 2) window.scrollTo(0, top);
+    if (Math.abs(window.scrollY - top) > 2) jump(top);
   }
   function render(keep) {
     const r = route(), y = window.scrollY;
@@ -591,7 +593,7 @@
     else if (r.v === "verify") { root.innerHTML = verifyHtml(); if (r.code && !st.verify.res && !st.verify.busy && st.verify.auto !== r.code) { st.verify.auto = r.code; doVerify(r.code); } }
     else if (r.v === "my") myView();
     else if (r.v === "apply" || r.v === "edit") { if (!A().isIn()) gate("আবেদন করতে লগইন করুন।", "Sign in to apply."); else if (st.form && st.form.key === (r.v === "edit" ? "e" + r.id : "n" + r.slug)) root.innerHTML = formHtml(); else openForm(r); }
-    if (keep) { if (!(st.scrolling && Date.now() - st.scrolling < 1500)) window.scrollTo(0, y); } else if (st.lastHash !== location.hash) toContent(r);
+    if (keep) { if (!(st.scrolling && Date.now() - st.scrolling < 1500)) jump(y); } else if (st.lastHash !== location.hash) toContent(r);
     if (st.goBatches && r.v === "home" && !keep) { st.goBatches = false; scrollToBatches(true); }
     st.lastHash = location.hash;
   }

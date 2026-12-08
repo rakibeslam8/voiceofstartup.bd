@@ -507,7 +507,7 @@
     if (!st.id && step !== "info") return;
     if (st.step === "info" && $("#ap-form") && editable()) { try { await saveNow(true); } catch (e) { const m = $("#ap-msg"); if (m) { m.className = "ac-msg err"; m.textContent = friendly(e); } return; } }
     if (step === "pay") { try { await reloadParts(); } catch (e) {} }
-    st.step = step; st.subMsg = ""; render(); try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) {}
+    st.step = step; st.subMsg = ""; render(); try { const d = document.documentElement, pv = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; window.scrollTo(0, 0); d.style.scrollBehavior = pv; } catch (e) {}
   }
 
   /* ---------- events ---------- */

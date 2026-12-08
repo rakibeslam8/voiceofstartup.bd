@@ -85,6 +85,8 @@
     if (h === "#orders") return { v: "orders" };
     return { v: "home", anchor: h.slice(1) };
   }
+  /* the site CSS has "scroll-behavior: smooth"; a new step/page must open in place, so jump instantly */
+  function jumpTo(y) { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; window.scrollTo(0, y); d.style.scrollBehavior = p; }
   function go(h) { if (location.hash === h) render(); else location.hash = h; }
   window.addEventListener("hashchange", () => { st.done = null; st.payFor = null; st.cancelAsk = null; render(true); });
 
@@ -609,11 +611,11 @@
     } else {
       st.o = st.o && st.o.busy ? st.o : null;
       root.innerHTML = homeHtml();
-      if (r.anchor && changed) { const el = document.getElementById(r.anchor); if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 30); }
-      else if (keepScroll !== true && changed) window.scrollTo(0, 0);
+      if (r.anchor && changed) { const el = document.getElementById(r.anchor); if (el) setTimeout(() => { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; el.scrollIntoView({ block: "start" }); d.style.scrollBehavior = p; }, 30); }
+      else if (keepScroll !== true && changed) jumpTo(0);
       return;
     }
-    if (changed && keepScroll !== true) { const h = $(".pr-hero"); window.scrollTo(0, h ? h.offsetTop + h.offsetHeight - 10 : 0); }
+    if (changed && keepScroll !== true) { const h = $(".pr-hero"); jumpTo(h ? h.offsetTop + h.offsetHeight - 10 : 0); }
   }
 
   /* ---------- events ---------- */

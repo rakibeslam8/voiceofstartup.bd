@@ -65,7 +65,7 @@ body.cp-inner .cp-hero h1 { font-size: clamp(1.25rem, 2.6vw, 1.7rem); }
 .cp-dates { color: var(--muted); font-size: .9rem; margin: 0; }
 .cp-facts { display: flex; flex-wrap: wrap; gap: 6px; }
 .cp-facts li { background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; font-size: .84rem; }
-.cp-b-act { margin-top: 6px; }
+.cp-b-act { margin-top: 6px; display: grid; gap: 8px; }
 .cp-b-act .btn { width: 100%; text-align: center; }
 
 /* yearly roadmap */
