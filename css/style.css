@@ -2329,3 +2329,7 @@ html[data-theme="dark"] .month-panel { box-shadow: 0 18px 44px rgba(0, 0, 0, .7)
 html[data-theme="dark"] :is(.pchip.on, .mp-m.on) { color: #ffa066; }
 html[data-theme="dark"] .mp-x { background: var(--orange-soft); color: #ffa066; }
 html[data-theme="dark"] .mp-o small { background: #26272b; }
+
+/* unread count beside "Messages" in the account menu */
+.au-dd a .au-dot.au-ln, .st-links a .au-dot.au-ln { position: static; display: inline-block; margin-left: 6px; vertical-align: middle; box-shadow: none; }
+.st-links a .au-dot.au-ln { margin-left: auto; }

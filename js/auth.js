@@ -47,8 +47,12 @@
     try { if (ctx) localStorage.setItem(CTXK, JSON.stringify(ctx)); else localStorage.removeItem(CTXK); } catch (e) {}
     paint();
   }
+  /* unread company messages, shown as a small badge next to "Messages" in the menu */
+  let chatN = 0;
+  function setChatN(n) { n = Math.max(0, Number(n) || 0); if (n !== chatN) { chatN = n; paint(); } }
+  function loadChatN() { if (!user) return; rpcR("chat_unread_total").then((r) => { if (!r.error) setChatN(r.data); }).catch(() => {}); }
   function links() {
-    const L = [["/account", "👤", "আমার অ্যাকাউন্ট", "My account"]];
+    const L = [["/account", "👤", "আমার অ্যাকাউন্ট", "My account"], ["/account#messages", "💬", "বার্তা", "Messages", chatN]];
     if (!ctx) { L.push(["/companies", "🔎", "কোম্পানি দেখুন", "Browse companies"], ["/list-your-company", "➕", "কোম্পানি লিস্ট করুন", "List your company"]); return L; }
     const founder = ctx.type === "founder" || ctx.co, investor = ctx.type === "investor" || ctx.inv;
     if (founder) L.push(["/account#companies", "🏢", "আমার কোম্পানি", "My companies"]);
@@ -58,7 +62,7 @@
     if (!founder || investor) L.push(["/companies", "🔎", "কোম্পানি দেখুন", "Browse companies"]);
     return L;
   }
-  const linkHtml = (cls) => links().map((l) => `<a ${cls ? `class="${cls}" ` : ""}role="menuitem" href="${l[0]}"><span aria-hidden="true">${l[1]}</span> ${T(l[2], l[3])}</a>`).join("");
+  const linkHtml = (cls) => links().map((l) => `<a ${cls ? `class="${cls}" ` : ""}role="menuitem" href="${l[0]}"><span aria-hidden="true">${l[1]}</span> ${T(l[2], l[3])}${l[4] > 0 ? `<i class="au-dot au-ln">${l[4] > 9 ? "9+" : l[4]}</i>` : ""}</a>`).join("");
 
   /* a small, safe copy of a chosen photo (max 384px) */
   function shrink(file, max) {
@@ -145,7 +149,7 @@
     const mine = rpcR("ensure_profile").then((r) => {
       profileRow = r.error ? null : r.data;
       if (profileRow) {
-        rpcR("my_context").then((x) => { if (!x.error && x.data) setCtx(x.data); }).catch(() => {});
+        rpcR("my_context").then((x) => { if (!x.error && x.data) setCtx(x.data); }).catch(() => {}); loadChatN();
         applyPending();
         setAvatar(/^https:\/\//.test(profileRow.avatar_url || "") ? profileRow.avatar_url : "");
       }
@@ -381,7 +385,7 @@
       if (kind === "sheet") {
         el.innerHTML = `<a class="ab-login ab-in" href="/account">${avatar(user, "au-av")}<span class="ab-login-tx"><b>${esc(nm)}</b><small>${T("আমার অ্যাকাউন্ট", "My account")}</small></span></a>
           <div class="ab-acct-row"><button type="button" data-act="notifs">🔔 ${T("নোটিফিকেশন", "Notifications")} <i class="au-dot" ${notif.unread ? "" : "hidden"}>${notif.unread > 9 ? "9+" : notif.unread}</i></button><button type="button" data-act="signout">${T("লগআউট", "Log out")}</button></div>
-          <div class="st-links">${links().slice(1).map((l) => `<a href="${l[0]}"><span aria-hidden="true">${l[1]}</span><span>${T(l[2], l[3])}</span></a>`).join("")}</div>`;
+          <div class="st-links">${links().slice(1).map((l) => `<a href="${l[0]}"><span aria-hidden="true">${l[1]}</span><span>${T(l[2], l[3])}</span>${l[4] > 0 ? `<i class="au-dot au-ln">${l[4] > 9 ? "9+" : l[4]}</i>` : ""}</a>`).join("")}</div>`;
       } else {
         el.innerHTML = `<div class="au-bellwrap"><button type="button" class="au-bell" data-bell aria-label="${T("নোটিফিকেশন", "Notifications")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17h12l-1.5-2V11a4.500 4.500 0 0 0-9 0v4zM10 20a2 2 0 0 0 4 0"/></svg><i class="au-dot" ${notif.unread ? "" : "hidden"}>${notif.unread > 9 ? "9+" : notif.unread}</i></button></div><div class="au-menu"><button type="button" class="au-avb" aria-haspopup="menu" aria-expanded="false" aria-label="${T("অ্যাকাউন্ট মেনু", "Account menu")}">${avatar(user, "au-av")}</button>
           <div class="au-dd" role="menu" hidden><div class="au-who">${avatar(user, "au-av lg")}<div><b>${esc(nm)}</b><small>${esc(user.email)}</small></div></div>
@@ -415,7 +419,7 @@
     setTimeout(() => { client().then((c) => c.auth.getSession()).catch(() => {}); }, 1500);
   }
 
-  window.VOSB_AUTH = { ctx: () => ctx, links, linkHtml, user: () => user, isIn, onChange, client, rpc, requireLogin, open, signOut, profile, paint, toast, setAvatar, loadNotifs, openNotifs, avatarHtml: (url, name, cls) => (url && /^https:\/\//.test(url) ? `<img class="${cls || "au-av"}" src="${esc(url)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="${cls || "au-av"}">${esc(((name || "?").trim()[0] || "?").toUpperCase())}</span>`) };
+  window.VOSB_AUTH = { ctx: () => ctx, setChatN, links, linkHtml, user: () => user, isIn, onChange, client, rpc, requireLogin, open, signOut, profile, paint, toast, setAvatar, loadNotifs, openNotifs, avatarHtml: (url, name, cls) => (url && /^https:\/\//.test(url) ? `<img class="${cls || "au-av"}" src="${esc(url)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="${cls || "au-av"}">${esc(((name || "?").trim()[0] || "?").toUpperCase())}</span>`) };
   /* daily-active tracking: the database keeps one row per member per day (Dhaka time); this ping is rate-limited to once per 5 minutes per browser */
   function ping() {
     if (!user) return;

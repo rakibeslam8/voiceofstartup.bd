@@ -399,3 +399,24 @@ body.cp-inner .cp-hero h1 { font-size: clamp(1.25rem, 2.6vw, 1.7rem); line-heigh
 .cp-cpn-row input{flex:1 1 180px;min-width:0;text-transform:uppercase;letter-spacing:.04em}
 .cp-cpn-ok{margin:10px 0 0;color:#0a7a3d;font-weight:600}
 .cp-cpn-bad{margin:10px 0 0;color:#b3261e;font-weight:600}
+
+/* batch page header on phones — compact so the tabs and content are visible without scrolling (8 Dec) */
+@media (max-width: 699px) {
+  #app .ac-card.cp-bhead { padding: 12px 14px 14px; margin-bottom: 14px; border-radius: 16px; }
+  .cp-bhead .cp-bh-top { gap: 6px; flex-wrap: nowrap; }
+  .cp-bhead .cp-bh-top .cp-back { font-size: .85rem; }
+  .cp-bhead .cp-bh-top .ac-pill, .cp-bhead .cp-bh-top .pill { font-size: .72rem; padding: 3px 10px; white-space: nowrap; }
+  .cp-bhead .cp-season { margin: 6px 0 0; font-size: .8rem; line-height: 1.4; }
+  .cp-bhead h1 { font-size: 1.28rem; line-height: 1.3; margin: 2px 0 4px; }
+  .cp-bhead .cp-bsum { font-size: .86rem; line-height: 1.55; margin: 0 0 10px; }
+  .cp-bhead .cp-tiles { gap: 6px; margin: 0 0 10px; }
+  .cp-bhead .cp-tiles > div { padding: 7px 10px; border-radius: 10px; gap: 0; }
+  .cp-bhead .cp-tiles b { font-size: .95rem; line-height: 1.25; }
+  .cp-bhead .cp-tiles small { font-size: .7rem; line-height: 1.3; }
+  .cp-bhead .cp-steps { margin: 4px 0 0; }
+  .cp-bhead .cp-sd { width: 26px; height: 26px; font-size: .78rem; border-width: 1.5px; }
+  .cp-bhead .cp-steps li::before { top: 12px; height: 2px; }
+  .cp-bhead .cp-steps b { font-size: .64rem; line-height: 1.25; }
+  .cp-bhead .ac-acts { margin: 10px 0 0; }
+  #app .cp-tabs { margin-bottom: 16px; }
+}

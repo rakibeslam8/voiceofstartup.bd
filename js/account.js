@@ -156,10 +156,10 @@
       el.innerHTML = `<div class="ac-skel" aria-hidden="true"></div>`;
       try {
         const CH = await chatLib(); if (st.tab !== "messages" || !el.isConnected) return;
-        el.innerHTML = ""; st.inbox = CH.inbox(el, { thread: hashThread(), onUnread: (n) => { if (n !== st.chatUnread) { st.chatUnread = n; refreshTabs(); } } });
+        el.innerHTML = ""; st.inbox = CH.inbox(el, { thread: hashThread(), onUnread: (n) => { if (n !== st.chatUnread) { st.chatUnread = n; refreshTabs(); } if (A().setChatN) A().setChatN(n); } });
       } catch (e) { el.innerHTML = `<div class="ac-card ac-center"><p class="muted">${esc(friendly(e))}</p></div>`; }
     }
-    async function loadChatBadge() { try { const r = await A().rpc("chat_unread_total"); if (r && !r.error) { const n = Number(r.data) || 0; if (n !== st.chatUnread) { st.chatUnread = n; refreshTabs(); } } } catch (e) { /* badge is optional */ } }
+    async function loadChatBadge() { try { const r = await A().rpc("chat_unread_total"); if (r && !r.error) { const n = Number(r.data) || 0; if (n !== st.chatUnread) { st.chatUnread = n; refreshTabs(); } if (A().setChatN) A().setChatN(n); } } catch (e) { /* badge is optional */ } }
 
     function loginCard() {
       root.innerHTML = `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🔐</div>
