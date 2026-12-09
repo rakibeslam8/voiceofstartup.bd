@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-meets-its-match-the-rising-cost-of-money</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:03:05.245Z</news:publication_date>
+      <news:title>AI এর মিল পূরণ করে। টাকার দাম বাড়ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-meets-its-match-the-rising-cost-of-money</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:03:05.245Z</news:publication_date>
+      <news:title>AI meets its match. The rising cost of money</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/sugar-mills-bleed-as-farmers-turn-to-more-profitable-crops</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:02:14.628Z</news:publication_date>
+      <news:title>কৃষকরা অধিক লাভজনক ফসলের দিকে ঝুঁকে পড়ায় চিনিকলগুলো রক্তপাত করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sugar-mills-bleed-as-farmers-turn-to-more-profitable-crops</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:02:14.628Z</news:publication_date>
+      <news:title>Sugar mills bleed as farmers turn to more profitable crops</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/foreign-chamber-urged-to-remove-unnecessary-complications-of-business</loc>
     <news:news>
       <news:publication>
@@ -2110,50 +2154,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:32:06.661Z</news:publication_date>
       <news:title>Bangladesh to use three-year LDC graduation extension for preparations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/budgetary-expenditure-jumps-30-in-q1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:03:07.787Z</news:publication_date>
-      <news:title>প্রথম প্রান্তিকে বাজেট ব্যয় বেড়েছে ৩০ শতাংশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/budgetary-expenditure-jumps-30-in-q1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:03:07.787Z</news:publication_date>
-      <news:title>Budgetary expenditure jumps 30% in Q1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/moody-s-warns-bangladesh-s-banks-in-very-weak-shape</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:02:07.826Z</news:publication_date>
-      <news:title>বাংলাদেশের ব্যাংক খাত ‘খুবই দুর্বল’ অবস্থায়: মুডিজ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/moody-s-warns-bangladesh-s-banks-in-very-weak-shape</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:02:07.826Z</news:publication_date>
-      <news:title>Moody’s warns Bangladesh’s banks in ‘very weak’ shape</news:title>
     </news:news>
   </url>
 </urlset>

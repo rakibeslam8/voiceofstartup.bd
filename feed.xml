@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:03:05 GMT</lastBuildDate>
+    <item>
+      <title>AI এর মিল পূরণ করে। টাকার দাম বাড়ছে</title>
+      <link>https://www.voiceofstartup.bd/read/ai-meets-its-match-the-rising-cost-of-money</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-meets-its-match-the-rising-cost-of-money</guid>
+      <pubDate>Wed, 09 Dec 2026 18:03:05 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>টেসলা এবং স্পেসএক্স সোমবার তাদের প্রস্তাবিত একীভূতকরণে প্লাগটি টেনে এনেছে, এআই সম্মুখভাগে আরেকটি ফাটল উন্মোচিত করেছে। মাল্টি-ট্রিলিয়ন-ডলারের AI বুমের জন্য অনেক ব্যাখ্যার নীচে বইয়ের সবচেয়ে পুরানোটি রয়েছে: অর্থের ক্রমবর্ধমান ব্যয়।</description>
+    </item>
+    <item>
+      <title>কৃষকরা অধিক লাভজনক ফসলের দিকে ঝুঁকে পড়ায় চিনিকলগুলো রক্তপাত করছে</title>
+      <link>https://www.voiceofstartup.bd/read/sugar-mills-bleed-as-farmers-turn-to-more-profitable-crops</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/sugar-mills-bleed-as-farmers-turn-to-more-profitable-crops</guid>
+      <pubDate>Wed, 09 Dec 2026 18:02:14 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ঝিনাইদহের একমাত্র ভারী শিল্প প্রতিষ্ঠান মোবারকগঞ্জ চিনিকলটি প্রায় দুই দশক ধরে লোকসানে চলছে।</description>
+    </item>
     <item>
       <title>ব্যবসার অপ্রয়োজনীয় জটিলতা দূর করার তাগিদ দিল ফরেন চেম্বার</title>
       <link>https://www.voiceofstartup.bd/read/foreign-chamber-urged-to-remove-unnecessary-complications-of-business</link>
@@ -230,22 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 08:32:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>নিম্নগামী সংশোধনটি অন্যান্য বহুপাক্ষিক ঋণদাতাদের অনুসরণ করে যারা আগে বাংলাদেশের অর্থনৈতিক প্রবৃদ্ধির পূর্বাভাস কমিয়ে দিয়েছিল।</description>
-    </item>
-    <item>
-      <title>১৬ ডিসেম্বর ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করবেন রাষ্ট্রপতি ফখরুল</title>
-      <link>https://www.voiceofstartup.bd/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</guid>
-      <pubDate>Wed, 09 Dec 2026 08:03:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>টার্মিনাল, দেশের বৃহত্তম বিমান পরিকাঠামো প্রকল্পগুলির মধ্যে একটি, ২২.৫ লক্ষ বর্গফুট বিস্তৃত।</description>
-    </item>
-    <item>
-      <title>পাকিস্তানে অ্যাপল পে চালু হয়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/apple-pay-launches-in-pakistan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/apple-pay-launches-in-pakistan</guid>
-      <pubDate>Wed, 09 Dec 2026 07:35:10 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>Apple Pay এখন পাকিস্তানে উপলব্ধ, যা অংশগ্রহণকারী ব্যাঙ্ক এবং ডিজিটাল ওয়ালেটগুলির গ্রাহকদের সমর্থিত অ্যাপ এবং ওয়েবসাইটের মাধ্যমে কেনাকাটার পাশাপাশি সামঞ্জস্যপূর্ণ iPhone এবং Apple ঘড়িগুলির সাথে যোগাযোগহীন অর্থ প্রদানের অনুমতি দেয়৷</description>
     </item>
   </channel>
 </rss>
