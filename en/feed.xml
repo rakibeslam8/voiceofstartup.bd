@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:35:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:03:03 GMT</lastBuildDate>
+    <item>
+      <title>President Fakhrul to inaugurate Dhaka airport third terminal on 16 December</title>
+      <link>https://www.voiceofstartup.bd/en/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</guid>
+      <pubDate>Wed, 09 Dec 2026 08:03:03 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The terminal, one of the country&#39;s largest aviation infrastructure projects, spans 22.5 lakh square feet.</description>
+    </item>
     <item>
       <title>Apple Pay launches in Pakistan</title>
       <link>https://www.voiceofstartup.bd/en/read/apple-pay-launches-in-pakistan</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 15:32:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Food Minister Afroza Khanam has called for a five-year master plan to ensure food safety</description>
-    </item>
-    <item>
-      <title>BSEC raises block market trade floor tenfold to Tk50 lakh, imposes 5% price limit</title>
-      <link>https://www.voiceofstartup.bd/en/read/bsec-raises-block-market-trade-floor-tenfold-to-tk50-lakh-imposes-5-pr</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bsec-raises-block-market-trade-floor-tenfold-to-tk50-lakh-imposes-5-pr</guid>
-      <pubDate>Tue, 08 Dec 2026 15:03:05 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>The regulator has also introduced a 5% circuit breaker for block market transactions, restricting price movements within the specified limit.</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:35:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:03:03 GMT</lastBuildDate>
+    <item>
+      <title>১৬ ডিসেম্বর ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করবেন রাষ্ট্রপতি ফখরুল</title>
+      <link>https://www.voiceofstartup.bd/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</guid>
+      <pubDate>Wed, 09 Dec 2026 08:03:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>টার্মিনাল, দেশের বৃহত্তম বিমান পরিকাঠামো প্রকল্পগুলির মধ্যে একটি, ২২.৫ লক্ষ বর্গফুট বিস্তৃত।</description>
+    </item>
     <item>
       <title>পাকিস্তানে অ্যাপল পে চালু হয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/apple-pay-launches-in-pakistan</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 15:32:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>খাদ্য নিরাপত্তা নিশ্চিত করতে পাঁচ বছর মেয়াদী মহাপরিকল্পনা প্রণয়নের আহ্বান জানিয়েছেন খাদ্যমন্ত্রী আফরোজা খানম</description>
-    </item>
-    <item>
-      <title>BSEC ব্লক মার্কেট ট্রেড ফ্লোর দশগুণ বাড়িয়ে ৫০ লাখ টাকায়, ৫% মূল্য সীমা আরোপ করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/bsec-raises-block-market-trade-floor-tenfold-to-tk50-lakh-imposes-5-pr</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bsec-raises-block-market-trade-floor-tenfold-to-tk50-lakh-imposes-5-pr</guid>
-      <pubDate>Tue, 08 Dec 2026 15:03:05 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>নিয়ন্ত্রক ব্লক মার্কেট লেনদেনের জন্য একটি ৫% সার্কিট ব্রেকারও চালু করেছে, নির্দিষ্ট সীমার মধ্যে দামের গতিবিধি সীমাবদ্ধ করে।</description>
     </item>
   </channel>
 </rss>
