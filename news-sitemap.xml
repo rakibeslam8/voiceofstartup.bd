@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/spotify-to-cut-around-400-jobs-in-restructuring-push</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:34:03.766Z</news:publication_date>
+      <news:title>Spotify পুনর্গঠন পুশ প্রায় ৪০০ কাজ কাটা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/spotify-to-cut-around-400-jobs-in-restructuring-push</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:34:03.766Z</news:publication_date>
+      <news:title>Spotify to cut around 400 jobs in restructuring push</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/how-to-adopt-a-pixel-from-nasa-s-new-carina-nebula-image</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:33:07.260Z</news:publication_date>
+      <news:title>নাসার নতুন কারিনা নেবুলা ইমেজ থেকে একটি পিক্সেল কীভাবে &#39;দত্তক&#39; নেওয়া যায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-to-adopt-a-pixel-from-nasa-s-new-carina-nebula-image</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:33:07.260Z</news:publication_date>
+      <news:title>How to &#39;adopt&#39; a pixel from NASA&#39;s new Carina Nebula image</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/adb-cuts-bangladesh-s-fy27-growth-forecast-to-3-5-following-imf-world</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:32:04.968Z</news:publication_date>
+      <news:title>আইএমএফ, বিশ্বব্যাংককে অনুসরণ করে ADB বাংলাদেশের FY27 প্রবৃদ্ধির পূর্বাভাস ৩.৫% কম করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adb-cuts-bangladesh-s-fy27-growth-forecast-to-3-5-following-imf-world</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:32:04.968Z</news:publication_date>
+      <news:title>ADB cuts Bangladesh’s FY27 growth forecast to 3.5%, following IMF, World Bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</loc>
     <news:news>
       <news:publication>
