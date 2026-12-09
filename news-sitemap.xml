@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-reluctant-to-disburse-bb-s-low-interest-export-funds-business-le</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:02:06.976Z</news:publication_date>
+      <news:title>বিবির স্বল্প সুদে রপ্তানি তহবিল বিতরণে অনিচ্ছুক ব্যাংক: ব্যবসায়ী নেতারা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-reluctant-to-disburse-bb-s-low-interest-export-funds-business-le</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:02:06.976Z</news:publication_date>
+      <news:title>Banks reluctant to disburse BB&#39;s low-interest export funds: Business leaders</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bank-can-break-unused-lockers-for-three-years</loc>
     <news:news>
       <news:publication>
@@ -2242,28 +2264,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T16:32:09.500Z</news:publication_date>
       <news:title>Falling inflation figures bring ordinary people no relief: Rehman Sobhan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/new-york-times-to-buy-film-community-platform-letterboxd-for-330-milli</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:02:08.034Z</news:publication_date>
-      <news:title>চলচ্চিত্রপ্রেমীদের প্ল্যাটফর্ম লেটারবক্সড ৩৩ কোটি ডলারে কিনছে নিউইয়র্ক টাইমস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/new-york-times-to-buy-film-community-platform-letterboxd-for-330-milli</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:02:08.034Z</news:publication_date>
-      <news:title>New York Times to buy film community platform Letterboxd for $330 million</news:title>
     </news:news>
   </url>
 </urlset>
