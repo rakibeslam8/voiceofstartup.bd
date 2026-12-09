@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/what-s-the-point-of-saving-british-seniors-are-now-spending-for-fear-o</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T02:32:10.402Z</news:publication_date>
+      <news:title>সঞ্চয় রেখে লাভ কী, উত্তরাধিকার করের ভয়ে এখনই খরচ করছেন ব্রিটিশ প্রবীণেরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/what-s-the-point-of-saving-british-seniors-are-now-spending-for-fear-o</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T02:32:10.402Z</news:publication_date>
+      <news:title>What&#39;s the point of saving, British seniors are now spending for fear of inheritance tax</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/gas-consumption-falls-to-11-year-low-as-domestic-production-drops-9</loc>
     <news:news>
       <news:publication>
