@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/how-students-freelancers-can-apply-to-redesign-govt-websites</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:03:03.558Z</news:publication_date>
+      <news:title>কিভাবে ছাত্র, ফ্রিল্যান্সাররা সরকারি ওয়েবসাইট রিডিজাইন করতে আবেদন করতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-students-freelancers-can-apply-to-redesign-govt-websites</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:03:03.558Z</news:publication_date>
+      <news:title>How students, freelancers can apply to redesign govt websites</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/fdi-investment-scheme-your-chance-to-become-an-investment-ambassador-f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:02:06.435Z</news:publication_date>
+      <news:title>এফডিআই বিনিয়োগ স্কিম: আপনার বাংলাদেশের জন্য বিনিয়োগ দূত হওয়ার সুযোগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/fdi-investment-scheme-your-chance-to-become-an-investment-ambassador-f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:02:06.435Z</news:publication_date>
+      <news:title>FDI investment scheme: your chance to become an investment ambassador for Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/new-york-times-sues-spacexsi</loc>
     <news:news>
       <news:publication>
@@ -2396,28 +2440,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T11:32:05.396Z</news:publication_date>
       <news:title>Inflation falls to 7.97% in Nov, lowest in 52 months</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/amy-there-is-a-journey-before-reaching-the-destination</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:02:10.917Z</news:publication_date>
-      <news:title>এমি: গন্তব্যে পৌঁছানোর আগেও একটা যাত্রা থাকে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/amy-there-is-a-journey-before-reaching-the-destination</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:02:10.917Z</news:publication_date>
-      <news:title>Amy: There is a journey before the destination</news:title>
     </news:news>
   </url>
 </urlset>
