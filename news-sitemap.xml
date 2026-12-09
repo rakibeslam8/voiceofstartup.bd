@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bank-can-break-unused-lockers-for-three-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:33:05.253Z</news:publication_date>
+      <news:title>তিন বছর অব্যবহৃত লকার ভাঙতে পারবে ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bank-can-break-unused-lockers-for-three-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:33:05.253Z</news:publication_date>
+      <news:title>Bank can break unused lockers for three years</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</loc>
     <news:news>
       <news:publication>
