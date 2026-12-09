@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:02:06 GMT</lastBuildDate>
+    <item>
+      <title>নিউরালিজ কী, এআই &#39;ভাষা&#39; মাইক্রোসফ্টকে উদ্বিগ্ন করে?</title>
+      <link>https://www.voiceofstartup.bd/read/what-is-neuralese-the-ai-language-worrying-microsoft</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/what-is-neuralese-the-ai-language-worrying-microsoft</guid>
+      <pubDate>Wed, 09 Dec 2026 13:02:06 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>মাইক্রোসফ্ট উদ্বেগ প্রকাশ করেছে যে কৃত্রিম বুদ্ধিমত্তা সিস্টেমগুলি এমনভাবে যোগাযোগ করতে শুরু করেছে যা মানুষ বুঝতে পারে না, &quot;নিউরালিজ&quot; এর প্রতি নতুন মনোযোগ এনেছে।</description>
+    </item>
     <item>
       <title>মাতারবাড়ি বন্দরের জন্য আন্তর্জাতিক অপারেটর নিয়োগের পিপিপি পরিকল্পনা অনুমোদন করেছে সরকার</title>
       <link>https://www.voiceofstartup.bd/read/govt-approves-ppp-plan-to-appoint-international-operator-for-matarbari</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 18:10:07 GMT</pubDate>
       <category>ইভেন্ট ও ওয়ার্কশপ</category>
       <description>বছরের প্রথম ১১ মাসে চীনের বাণিজ্য উদ্বৃত্ত $১.১৬ ট্রিলিয়ন-এ বেড়েছে, যা ২০২৫-এর সর্বোচ্চ রেকর্ড ছাড়িয়ে যাওয়ার পথে এবং প্রেসিডেন্ট শি জিনপিং এবং তার মার্কিন প্রতিপক্ষ ডোনাল্ড ট্রাম্পের মধ্যে একটি প্রত্যাশিত শীর্ষ বৈঠকের জন্য বাজি ধরেছে।</description>
-    </item>
-    <item>
-      <title>আদানি AI ডেটা সেন্টারে $10.8b বিনিয়োগ করবে</title>
-      <link>https://www.voiceofstartup.bd/read/adani-to-invest-10-8b-in-ai-data-centres</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/adani-to-invest-10-8b-in-ai-data-centres</guid>
-      <pubDate>Tue, 08 Dec 2026 18:09:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>ভারতের আদানি গ্রুপ বলেছে যে তারা দক্ষিণ তেলেঙ্গানা রাজ্যে পাঁচ বছরের মধ্যে ডেটা সেন্টারে ১০.৮ বিলিয়ন ডলার বিনিয়োগ করবে, কারণ সরকার দেশটিকে একটি প্রধান কৃত্রিম বুদ্ধিমত্তা কেন্দ্রে পরিণত করার জন্য চাপ দিচ্ছে।</description>
     </item>
   </channel>
 </rss>
