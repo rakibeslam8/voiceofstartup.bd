@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bsec-fines-former-sonali-paper-officials-tk-113-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:04:03.826Z</news:publication_date>
+      <news:title>সোনালী কাগজের সাবেক কর্মকর্তাদের ১১৩ কোটি টাকা জরিমানা করেছে বিএসইসি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsec-fines-former-sonali-paper-officials-tk-113-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:04:03.826Z</news:publication_date>
+      <news:title>BSEC fines former Sonali Paper officials Tk 113 crore</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/meta-loses-court-fight-against-eu-ban-on-targeted-advertising</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:03:06.033Z</news:publication_date>
+      <news:title>লক্ষ্যযুক্ত বিজ্ঞাপনে EU নিষেধাজ্ঞার বিরুদ্ধে আদালতের লড়াইয়ে হেরেছে মেটা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/meta-loses-court-fight-against-eu-ban-on-targeted-advertising</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:03:06.033Z</news:publication_date>
+      <news:title>Meta loses court fight against EU ban on targeted advertising</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dhaka-bank-to-raise-tk-300-crore-through-preference-shares</loc>
     <news:news>
       <news:publication>
@@ -2374,28 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T10:32:07.619Z</news:publication_date>
       <news:title>How trends are reshaping the travel experience</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:02:07.953Z</news:publication_date>
-      <news:title>এআই নিয়ে বিতর্কে ‘কল্পবিজ্ঞান বেশি, সাদামাটা বাস্তবতা কম’: স্যাম অল্টম্যান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-debate-is-too-sci-fi-and-not-enough-boring-says-sam-altman</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:02:07.953Z</news:publication_date>
-      <news:title>AI debate is &quot;too sci-fi and not enough boring&quot;, says Sam Altman</news:title>
     </news:news>
   </url>
 </urlset>
