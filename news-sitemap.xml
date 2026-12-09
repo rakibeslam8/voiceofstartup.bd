@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-bank-to-raise-tk-300-crore-through-preference-shares</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:32:04.682Z</news:publication_date>
+      <news:title>অগ্রাধিকার শেয়ারের মাধ্যমে ৩০০ কোটি টাকা সংগ্রহ করবে ঢাকা ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-bank-to-raise-tk-300-crore-through-preference-shares</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:32:04.682Z</news:publication_date>
+      <news:title>Dhaka Bank to raise Tk 300 crore through preference shares</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/in-the-current-financial-year-gdp-growth-is-3-5-percent-inflation-is-9</loc>
     <news:news>
       <news:publication>
@@ -2374,28 +2396,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T10:02:07.953Z</news:publication_date>
       <news:title>AI debate is &quot;too sci-fi and not enough boring&quot;, says Sam Altman</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/production-increased-in-large-factories-decreased-in-small-factories</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:32:08.641Z</news:publication_date>
-      <news:title>বড় কারখানায় উৎপাদন বেড়েছে, ছোট কারখানায় কমেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/production-increased-in-large-factories-decreased-in-small-factories</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:32:08.641Z</news:publication_date>
-      <news:title>Large factories raise output as smaller ones slip</news:title>
     </news:news>
   </url>
 </urlset>
