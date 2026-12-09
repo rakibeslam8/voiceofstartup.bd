@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-apparel-exports-to-us-fall-2-29-in-jan-oct</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:03:05.044Z</news:publication_date>
+      <news:title>জানুয়ারি-অক্টোবরে যুক্তরাষ্ট্রে বাংলাদেশের পোশাক রপ্তানি ২.২৯% কমেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-apparel-exports-to-us-fall-2-29-in-jan-oct</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:03:05.044Z</news:publication_date>
+      <news:title>Bangladesh&#39;s apparel exports to US fall 2.29% in Jan-Oct</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/us-bangla-is-launching-flights-to-penang-and-johor-bahru-in-malaysia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:02:08.225Z</news:publication_date>
+      <news:title>মালয়েশিয়ার পেনাং ও জোহর বাহরুতে ফ্লাইট চালু করছে ইউএস-বাংলা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-bangla-is-launching-flights-to-penang-and-johor-bahru-in-malaysia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:02:08.225Z</news:publication_date>
+      <news:title>US-Bangla is launching flights to Penang and Johor Bahru in Malaysia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/what-is-neuralese-the-ai-language-worrying-microsoft</loc>
     <news:news>
       <news:publication>
@@ -2220,28 +2264,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T14:32:09.533Z</news:publication_date>
       <news:title>Debt burden becoming economy&#39;s fourth fragility: Debapriya Bhattacharya</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-is-giving-collateral-free-loans-to-640-young-entrepren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:02:00.000Z</news:publication_date>
-      <news:title>৬৪ উপজেলার ৬৪০ তরুণ উদ্যোক্তাকে জামানতবিহীন ঋণ দিচ্ছে বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-is-giving-collateral-free-loans-to-640-young-entrepren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:02:00.000Z</news:publication_date>
-      <news:title>Bangladesh Bank is giving collateral-free loans to 640 young entrepreneurs of 64 upazilas</news:title>
     </news:news>
   </url>
 </urlset>
