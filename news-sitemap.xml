@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nmb-bank-of-nepal-to-exchange-experience-with-brac-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:32:07.569Z</news:publication_date>
+      <news:title>ব্র্যাক ব্যাংকের সঙ্গে অভিজ্ঞতা বিনিময়ে নেপালের এনএমবি ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nmb-bank-of-nepal-to-exchange-experience-with-brac-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:32:07.569Z</news:publication_date>
+      <news:title>NMB Bank of Nepal to exchange experience with BRAC Bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technolo</loc>
     <news:news>
       <news:publication>
@@ -2308,50 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T07:02:07.381Z</news:publication_date>
       <news:title>New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/btrc-to-cut-sim-limit-to-five-per-nid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T06:33:10.011Z</news:publication_date>
-      <news:title>এক এনআইডিতে সিমের সীমা কমিয়ে পাঁচটি করতে চায় বিটিআরসি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/btrc-to-cut-sim-limit-to-five-per-nid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T06:33:10.011Z</news:publication_date>
-      <news:title>BTRC to cut SIM limit to five per NID</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nrb-bank-disbursement-of-agricultural-loans-in-durgapur-rajshahi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T06:32:05.757Z</news:publication_date>
-      <news:title>রাজশাহীর দুর্গাপুরে এনআরবি ব্যাংকের কৃষিঋণ বিতরণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nrb-bank-disbursement-of-agricultural-loans-in-durgapur-rajshahi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T06:32:05.757Z</news:publication_date>
-      <news:title>NRB Bank disburses Tk 1.015 crore in farm loans in Rajshahi&#39;s Durgapur</news:title>
     </news:news>
   </url>
 </urlset>

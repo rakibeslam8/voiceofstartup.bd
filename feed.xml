@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:04:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:32:07 GMT</lastBuildDate>
+    <item>
+      <title>ব্র্যাক ব্যাংকের সঙ্গে অভিজ্ঞতা বিনিময়ে নেপালের এনএমবি ব্যাংক</title>
+      <link>https://www.voiceofstartup.bd/read/nmb-bank-of-nepal-to-exchange-experience-with-brac-bank</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nmb-bank-of-nepal-to-exchange-experience-with-brac-bank</guid>
+      <pubDate>Wed, 09 Dec 2026 06:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্র্যাক ব্যাংকের এমডি তারেক রেফাত উল্লাহ খান বলেন, এ কর্মসূচি দুই ব্যাংকের মধ্যে দীর্ঘস্থায়ী অংশীদারত্বের ভিত্তি তৈরি করবে।</description>
+    </item>
     <item>
       <title>মার্কিন যুক্তরাষ্ট্রের অভিযোগ, চীনা সিইও এনভিডিয়া প্রযুক্তিকে চীনে নিয়ে যাওয়ার জন্য মেগাস্পিডের সাথে কাজ করেছেন</title>
       <link>https://www.voiceofstartup.bd/read/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technolo</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 14:02:10 GMT</pubDate>
       <category>ইভেন্ট ও ওয়ার্কশপ</category>
       <description>আকিজবাশির গ্রুপের স্যানিটারিওয়্যার এবং বাথওয়্যার পণ্যের একটি নেতৃস্থানীয় ব্র্যান্ড ROSA, চীনের গুয়াংজুতে পার্ল রিভার ইন্টারন্যাশনাল হোটেলে &quot;ইভলভ বিয়ন্ড বিজনেস কনফারেন্স ২০২৬&quot; আয়োজন করেছে।</description>
-    </item>
-    <item>
-      <title>সুনো এআই-উত্পন্ন ট্র্যাকগুলিতে মানুষের সম্পৃক্ততা প্রকাশ করার জন্য নতুন লেবেলগুলির পরিকল্পনা করেছে৷</title>
-      <link>https://www.voiceofstartup.bd/read/suno-plans-new-labels-to-disclose-human-involvement-in-ai-generated-tr</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/suno-plans-new-labels-to-disclose-human-involvement-in-ai-generated-tr</guid>
-      <pubDate>Tue, 08 Dec 2026 13:34:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>এআই মিউজিক-জেনারেশন প্ল্যাটফর্ম সুনো ন্যূনতম মানব ইনপুট দিয়ে তৈরি ট্র্যাক এবং ব্যবহারকারীদের বৃহত্তর অংশগ্রহণের সাথে জড়িত ট্র্যাকগুলির মধ্যে পার্থক্য করার জন্য নতুন লেবেল প্রবর্তনের পরিকল্পনা করেছে।</description>
     </item>
   </channel>
 </rss>

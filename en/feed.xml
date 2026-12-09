@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:04:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:32:07 GMT</lastBuildDate>
+    <item>
+      <title>NMB Bank of Nepal to exchange experience with BRAC Bank</title>
+      <link>https://www.voiceofstartup.bd/en/read/nmb-bank-of-nepal-to-exchange-experience-with-brac-bank</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/nmb-bank-of-nepal-to-exchange-experience-with-brac-bank</guid>
+      <pubDate>Wed, 09 Dec 2026 06:32:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>BRAC Bank MD Tarek Refat Ullah Khan said that this program will form the basis of a long-lasting partnership between the two banks.</description>
+    </item>
     <item>
       <title>US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China</title>
       <link>https://www.voiceofstartup.bd/en/read/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technolo</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 14:02:10 GMT</pubDate>
       <category>Events &amp; Workshops</category>
       <description>ROSA, a leading brand of sanitaryware and bathware products of AkijBashir Group, hosted its “Evolve Beyond Business Conference 2026” at Pearl River International Hotel in Guangzhou, China.</description>
-    </item>
-    <item>
-      <title>Suno plans new labels to disclose human involvement in AI-generated tracks</title>
-      <link>https://www.voiceofstartup.bd/en/read/suno-plans-new-labels-to-disclose-human-involvement-in-ai-generated-tr</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/suno-plans-new-labels-to-disclose-human-involvement-in-ai-generated-tr</guid>
-      <pubDate>Tue, 08 Dec 2026 13:34:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>AI music-generation platform Suno plans to introduce new labels to distinguish between tracks created with minimal human input and those involving greater participation from users.</description>
     </item>
   </channel>
 </rss>
