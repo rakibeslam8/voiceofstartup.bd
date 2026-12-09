@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/new-york-times-sues-spacexsi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:34:03.920Z</news:publication_date>
+      <news:title>নিউইয়র্ক টাইমস SpaceXSI এর বিরুদ্ধে মামলা করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/new-york-times-sues-spacexsi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:34:03.920Z</news:publication_date>
+      <news:title>New York Times sues SpaceXSI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/trump-admin-to-hire-ai-savvy-cybersecurity-engineers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:33:04.011Z</news:publication_date>
+      <news:title>ট্রাম্প প্রশাসক এআই-বুদ্ধিমান সাইবার সিকিউরিটি ইঞ্জিনিয়ারদের নিয়োগ দেবেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/trump-admin-to-hire-ai-savvy-cybersecurity-engineers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:33:04.011Z</news:publication_date>
+      <news:title>Trump admin to hire AI-savvy cybersecurity engineers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-has-no-plan-to-phase-out-feature-phones-pm-s-adviser</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:32:05.929Z</news:publication_date>
+      <news:title>ফিচার ফোন বন্ধ করার কোনো পরিকল্পনা সরকারের নেই: প্রধানমন্ত্রীর উপদেষ্টা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-has-no-plan-to-phase-out-feature-phones-pm-s-adviser</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:32:05.929Z</news:publication_date>
+      <news:title>Govt has no plan to phase out feature phones: PM&#39;s adviser</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bsec-fines-former-sonali-paper-officials-tk-113-crore</loc>
     <news:news>
       <news:publication>
@@ -2352,72 +2418,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T11:02:10.917Z</news:publication_date>
       <news:title>Amy: There is a journey before the destination</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/big-upheaval-in-job-market-due-to-ai-fear-of-13-crore-job-loss-where-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:34:08.443Z</news:publication_date>
-      <news:title>এআইয়ের দাপটে চাকরির বাজারে বড় ওলট–পালট, ১৩ কোটি চাকরি হারানোর শঙ্কা, সম্ভাবনা কোথায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/big-upheaval-in-job-market-due-to-ai-fear-of-13-crore-job-loss-where-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:34:08.443Z</news:publication_date>
-      <news:title>AI shakes up job market: 130 million jobs at risk, so where are the opportunities?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/travel-content-creation-how-to-make-money-while-traveling</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:33:08.775Z</news:publication_date>
-      <news:title>ভ্রমণে কনটেন্ট তৈরি: ঘোরাঘুরির সঙ্গে আয়ও করবেন যেভাবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/travel-content-creation-how-to-make-money-while-traveling</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:33:08.775Z</news:publication_date>
-      <news:title>Travel content creation: How to earn while you explore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-trends-are-changing-the-travel-experience</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:32:07.619Z</news:publication_date>
-      <news:title>ট্রেন্ডের প্রভাবে যেভাবে বদলে যাচ্ছে ভ্রমণের অভিজ্ঞতা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-trends-are-changing-the-travel-experience</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:32:07.619Z</news:publication_date>
-      <news:title>How trends are reshaping the travel experience</news:title>
     </news:news>
   </url>
 </urlset>
