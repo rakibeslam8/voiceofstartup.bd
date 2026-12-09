@@ -177,6 +177,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/read/each-person-throws-away-83kg-of-food-at-home-yearly</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:05:06.612Z</news:publication_date>
+      <news:title>প্রত্যেক ব্যক্তি বার্ষিক ৮৩ কেজি খাবার বাড়িতে ফেলে দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/each-person-throws-away-83kg-of-food-at-home-yearly</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:05:06.612Z</news:publication_date>
+      <news:title>Each person throws away 83kg of food at home yearly</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/forex-market-stays-volatile-despite-1-2b-injection</loc>
     <news:news>
       <news:publication>
@@ -570,6 +592,28 @@
       </news:publication>
       <news:publication_date>2026-12-08T13:33:10.288Z</news:publication_date>
       <news:title>In case of loss of gold ornaments kept in bank lockers, customers will get compensation immediately</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-discount-fest-to-feature-over-150-brands-offer-discounts-of-up-t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:32:06.952Z</news:publication_date>
+      <news:title>ঢাকা ডিসকাউন্ট ফেস্টে ১৫০ টিরও বেশি ব্র্যান্ড থাকবে, ৭৫% পর্যন্ত ডিসকাউন্ট অফার করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-discount-fest-to-feature-over-150-brands-offer-discounts-of-up-t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:32:06.952Z</news:publication_date>
+      <news:title>Dhaka Discount Fest to feature over 150 brands, offer discounts of up to 75%</news:title>
     </news:news>
   </url>
   <url>
