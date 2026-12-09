@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/apple-pay-launches-in-pakistan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:35:10.943Z</news:publication_date>
+      <news:title>পাকিস্তানে অ্যাপল পে চালু হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/apple-pay-launches-in-pakistan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:35:10.943Z</news:publication_date>
+      <news:title>Apple Pay launches in Pakistan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/uk-launches-national-cyber-action-plan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:34:05.026Z</news:publication_date>
+      <news:title>যুক্তরাজ্য জাতীয় সাইবার অ্যাকশন প্ল্যান চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/uk-launches-national-cyber-action-plan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:34:05.026Z</news:publication_date>
+      <news:title>UK launches National Cyber Action Plan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-s-new-locker-rules-5-things-to-know</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:33:08.874Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংকের নতুন লকারের নিয়ম: ৫টি জিনিস জেনে নিন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-s-new-locker-rules-5-things-to-know</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:33:08.874Z</news:publication_date>
+      <news:title>Bangladesh Bank&#39;s new locker rules: 5 things to know</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/jaya-ahsan-becomes-brand-ambassador-for-maya-marula-skincare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:32:06.313Z</news:publication_date>
+      <news:title>মায়া মারুলা স্কিনকেয়ারের ব্র্যান্ড অ্যাম্বাসেডর হলেন জয়া আহসান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/jaya-ahsan-becomes-brand-ambassador-for-maya-marula-skincare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:32:06.313Z</news:publication_date>
+      <news:title>Jaya Ahsan becomes brand ambassador for MAYA Marula skincare</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nmb-bank-of-nepal-to-exchange-experience-with-brac-bank</loc>
     <news:news>
       <news:publication>
@@ -2242,28 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T09:02:05.893Z</news:publication_date>
       <news:title>Anthropic and OpenAI reveal cryptography flaws found by AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:32:07.928Z</news:publication_date>
-      <news:title>টানা তিন দিন কমল বিশ্ববাজারে তেলের দাম, আজ ব্যারেলপ্রতি ৯২ ডলার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-price-of-oil-in-the-world-market-has-fallen-for-three-consecutive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:32:07.928Z</news:publication_date>
-      <news:title>Oil falls for third straight day, trades near $92 a barrel</news:title>
     </news:news>
   </url>
 </urlset>
