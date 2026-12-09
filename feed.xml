@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:02:07 GMT</lastBuildDate>
+    <item>
+      <title>ব্যবসার অপ্রয়োজনীয় জটিলতা দূর করার তাগিদ দিল ফরেন চেম্বার</title>
+      <link>https://www.voiceofstartup.bd/read/foreign-chamber-urged-to-remove-unnecessary-complications-of-business</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/foreign-chamber-urged-to-remove-unnecessary-complications-of-business</guid>
+      <pubDate>Wed, 09 Dec 2026 17:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এফআইসিসিআইর সভাপতি রূপালী হক চৌধুরী বলেন, বৃহৎ ভোক্তাবাজার, কৌশলগত ভৌগোলিক অবস্থান, অবকাঠামো উন্নয়ন এবং শক্তিশালী উৎপাদন খাত বাংলাদেশের অর্থনৈতিক সম্ভাবনাকে আরও উজ্জ্বল করেছে।</description>
+    </item>
     <item>
       <title>ইন্ট্রাডে ট্রেডিং: তারল্য বৃদ্ধি বা বাজারের ঝুঁকির নতুন উৎস?</title>
       <link>https://www.voiceofstartup.bd/read/intraday-trading-liquidity-boost-or-fresh-source-of-market-risks</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 07:35:10 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>Apple Pay এখন পাকিস্তানে উপলব্ধ, যা অংশগ্রহণকারী ব্যাঙ্ক এবং ডিজিটাল ওয়ালেটগুলির গ্রাহকদের সমর্থিত অ্যাপ এবং ওয়েবসাইটের মাধ্যমে কেনাকাটার পাশাপাশি সামঞ্জস্যপূর্ণ iPhone এবং Apple ঘড়িগুলির সাথে যোগাযোগহীন অর্থ প্রদানের অনুমতি দেয়৷</description>
-    </item>
-    <item>
-      <title>যুক্তরাজ্য জাতীয় সাইবার অ্যাকশন প্ল্যান চালু করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/uk-launches-national-cyber-action-plan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/uk-launches-national-cyber-action-plan</guid>
-      <pubDate>Wed, 09 Dec 2026 07:34:05 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>যুক্তরাজ্য সরকার দেশের সাইবার প্রতিরক্ষাকে শক্তিশালী করার জন্য ৪০টিরও বেশি পদক্ষেপ সহ একটি জাতীয় সাইবার অ্যাকশন প্ল্যান উন্মোচন করেছে।</description>
     </item>
   </channel>
 </rss>

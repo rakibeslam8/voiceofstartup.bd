@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/foreign-chamber-urged-to-remove-unnecessary-complications-of-business</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:02:07.712Z</news:publication_date>
+      <news:title>ব্যবসার অপ্রয়োজনীয় জটিলতা দূর করার তাগিদ দিল ফরেন চেম্বার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/foreign-chamber-urged-to-remove-unnecessary-complications-of-business</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:02:07.712Z</news:publication_date>
+      <news:title>Foreign Chamber urged to remove unnecessary complications of business</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/intraday-trading-liquidity-boost-or-fresh-source-of-market-risks</loc>
     <news:news>
       <news:publication>
