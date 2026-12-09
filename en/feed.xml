@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:32:09 GMT</lastBuildDate>
+    <item>
+      <title>Gas consumption falls to 11-year low as domestic production drops 9%</title>
+      <link>https://www.voiceofstartup.bd/en/read/gas-consumption-falls-to-11-year-low-as-domestic-production-drops-9</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/gas-consumption-falls-to-11-year-low-as-domestic-production-drops-9</guid>
+      <pubDate>Wed, 09 Dec 2026 01:32:09 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Reducing transmission and distribution losses could save up to $800m worth of gas annually</description>
+    </item>
     <item>
       <title>Beyond apparel: Can Bangladesh build its next export success story?</title>
       <link>https://www.voiceofstartup.bd/en/read/beyond-apparel-can-bangladesh-build-its-next-export-success-story</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 13:02:08 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Four main sectors of the country&#39;s economy contracted again in November after returning to expansion in October. PMI fell to 45.7 points.</description>
-    </item>
-    <item>
-      <title>Union to upazila, 58 thousand crore project in health infrastructure</title>
-      <link>https://www.voiceofstartup.bd/en/read/union-to-upazila-58-thousand-crore-project-in-health-infrastructure</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/union-to-upazila-58-thousand-crore-project-in-health-infrastructure</guid>
-      <pubDate>Tue, 08 Dec 2026 12:34:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Eknek has approved two projects for construction and renovation of infrastructure of 1 thousand 681 unions and 445 upazila health complexes.</description>
     </item>
   </channel>
 </rss>
