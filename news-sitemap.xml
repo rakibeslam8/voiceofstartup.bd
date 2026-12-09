@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:32:08.527Z</news:publication_date>
+      <news:title>বিশ্বের মোট ঋণ ৩৭২ ট্রিলিয়ন ডলার, বাংলাদেশের জিডিপির ৭৪৩ গুণ বড়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:32:08.527Z</news:publication_date>
+      <news:title>The world&#39;s total debt is 372 trillion dollars, 743 times the GDP of Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-to-work-towards-preferential-opportunities-for-domestic-industrie</loc>
     <news:news>
       <news:publication>
@@ -2220,28 +2242,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T16:02:08.034Z</news:publication_date>
       <news:title>New York Times to buy film community platform Letterboxd for $330 million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-s-battle-for-technological-independence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:32:11.340Z</news:publication_date>
-      <news:title>প্রযুক্তিগত স্বাধীনতার লড়াইয়ে চীন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-s-battle-for-technological-independence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:32:11.340Z</news:publication_date>
-      <news:title>China&#39;s battle for technological independence</news:title>
     </news:news>
   </url>
 </urlset>

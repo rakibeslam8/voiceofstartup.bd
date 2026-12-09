@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:05:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:32:08 GMT</lastBuildDate>
+    <item>
+      <title>The world&#39;s total debt is 372 trillion dollars, 743 times the GDP of Bangladesh</title>
+      <link>https://www.voiceofstartup.bd/en/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</guid>
+      <pubDate>Wed, 09 Dec 2026 15:32:08 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Total debt in the world has increased to a record 372 trillion dollars. Its amount in Bangladeshi currency is 46 thousand 500 lakh crores.</description>
+    </item>
     <item>
       <title>Govt to work towards preferential opportunities for domestic industries in public procurement</title>
       <link>https://www.voiceofstartup.bd/en/read/govt-to-work-towards-preferential-opportunities-for-domestic-industrie</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 06:03:05 GMT</pubDate>
       <category>Market Insights</category>
       <description>The producer price index -- which measures the cost of goods as they leave the factory -- hit 5.3 percent in November</description>
-    </item>
-    <item>
-      <title>The bank account has increased by Tk 9 lakh crore as deposits of Tk 1.5 lakh</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-bank-account-has-increased-by-tk-9-lakh-crore-as-deposits-of-tk-1</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-bank-account-has-increased-by-tk-9-lakh-crore-as-deposits-of-tk-1</guid>
-      <pubDate>Wed, 09 Dec 2026 06:02:09 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>During the last July-September period, the number of bank accounts with more than one crore rupees has increased by 3 thousand 918. At the same time, deposits have increased by Tk 28 thousand 415 crore.</description>
     </item>
   </channel>
 </rss>

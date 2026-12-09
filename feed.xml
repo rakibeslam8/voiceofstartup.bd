@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:05:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:32:08 GMT</lastBuildDate>
+    <item>
+      <title>বিশ্বের মোট ঋণ ৩৭২ ট্রিলিয়ন ডলার, বাংলাদেশের জিডিপির ৭৪৩ গুণ বড়</title>
+      <link>https://www.voiceofstartup.bd/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</guid>
+      <pubDate>Wed, 09 Dec 2026 15:32:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিশ্বে মোট ঋণ বেড়ে রেকর্ড ৩৭২ ট্রিলিয়ন ডলারে পৌঁছেছে। বাংলাদেশি মুদ্রায় এর পরিমাণ ৪৬ হাজার ৫০০ লাখ কোটি টাকা।</description>
+    </item>
     <item>
       <title>সরকার পাবলিক প্রকিউরমেন্টে দেশীয় শিল্পের জন্য অগ্রাধিকারমূলক সুযোগের দিকে কাজ করবে</title>
       <link>https://www.voiceofstartup.bd/read/govt-to-work-towards-preferential-opportunities-for-domestic-industrie</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 06:03:05 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>উৎপাদক মূল্য সূচক -- যা পণ্যের মূল্য পরিমাপ করে যখন তারা কারখানা ছেড়ে যায় -- নভেম্বরে ৫.৩ শতাংশে আঘাত হানে</description>
-    </item>
-    <item>
-      <title>কোটি টাকার ব্যাংক হিসাব বেড়েছে, ৯ লাখ কোটি টাকা জমা দেড় লাখ হিসাবে</title>
-      <link>https://www.voiceofstartup.bd/read/the-bank-account-has-increased-by-tk-9-lakh-crore-as-deposits-of-tk-1</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-bank-account-has-increased-by-tk-9-lakh-crore-as-deposits-of-tk-1</guid>
-      <pubDate>Wed, 09 Dec 2026 06:02:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>গত জুলাই–সেপ্টেম্বর সময়ে কোটি টাকার বেশি আমানত আছে, এমন ব্যাংক হিসাবের সংখ্যা বেড়েছে ৩ হাজার ৯১৮টি। একই সময়ে এসব হিসাবে আমানত বেড়েছে ২৮ হাজার ৪১৫ কোটি টাকা।</description>
     </item>
   </channel>
 </rss>
