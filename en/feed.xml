@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:04:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:32:08 GMT</lastBuildDate>
+    <item>
+      <title>Intraday trading: Liquidity boost or fresh source of market risks?</title>
+      <link>https://www.voiceofstartup.bd/en/read/intraday-trading-liquidity-boost-or-fresh-source-of-market-risks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/intraday-trading-liquidity-boost-or-fresh-source-of-market-risks</guid>
+      <pubDate>Wed, 09 Dec 2026 16:32:08 GMT</pubDate>
+      <category>Market Insights</category>
+      <description>A senior DSE official told The Business Standard that the exchange is reviewing the eligible securities list to exclude highly risky and fundamentally weak companies.</description>
+    </item>
     <item>
       <title>Tamim Iqbal becomes brand ambassador of Taptap Send in Bangladesh</title>
       <link>https://www.voiceofstartup.bd/en/read/tamim-iqbal-becomes-brand-ambassador-of-taptap-send-in-bangladesh</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 07:34:05 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>The UK government has unveiled a National Cyber Action Plan with more than 40 measures to strengthen the country&#39;s cyber defences.</description>
-    </item>
-    <item>
-      <title>Bangladesh Bank&#39;s new locker rules: 5 things to know</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-s-new-locker-rules-5-things-to-know</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-bank-s-new-locker-rules-5-things-to-know</guid>
-      <pubDate>Wed, 09 Dec 2026 07:33:08 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Here is what the rules say, in brief</description>
     </item>
   </channel>
 </rss>

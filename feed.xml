@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:04:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:32:08 GMT</lastBuildDate>
+    <item>
+      <title>ইন্ট্রাডে ট্রেডিং: তারল্য বৃদ্ধি বা বাজারের ঝুঁকির নতুন উৎস?</title>
+      <link>https://www.voiceofstartup.bd/read/intraday-trading-liquidity-boost-or-fresh-source-of-market-risks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/intraday-trading-liquidity-boost-or-fresh-source-of-market-risks</guid>
+      <pubDate>Wed, 09 Dec 2026 16:32:08 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>ডিএসইর একজন সিনিয়র কর্মকর্তা দ্য বিজনেস স্ট্যান্ডার্ডকে বলেছেন যে এক্সচেঞ্জ অত্যন্ত ঝুঁকিপূর্ণ এবং মৌলিকভাবে দুর্বল কোম্পানিগুলিকে বাদ দিতে যোগ্য সিকিউরিটিজ তালিকা পর্যালোচনা করছে।</description>
+    </item>
     <item>
       <title>বাংলাদেশে Taptap Send-এর ব্র্যান্ড অ্যাম্বাসেডর হলেন তামিম ইকবাল</title>
       <link>https://www.voiceofstartup.bd/read/tamim-iqbal-becomes-brand-ambassador-of-taptap-send-in-bangladesh</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 07:34:05 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>যুক্তরাজ্য সরকার দেশের সাইবার প্রতিরক্ষাকে শক্তিশালী করার জন্য ৪০টিরও বেশি পদক্ষেপ সহ একটি জাতীয় সাইবার অ্যাকশন প্ল্যান উন্মোচন করেছে।</description>
-    </item>
-    <item>
-      <title>বাংলাদেশ ব্যাংকের নতুন লকারের নিয়ম: ৫টি জিনিস জেনে নিন</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-bank-s-new-locker-rules-5-things-to-know</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-bank-s-new-locker-rules-5-things-to-know</guid>
-      <pubDate>Wed, 09 Dec 2026 07:33:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>এখানে সংক্ষেপে নিয়ম কি বলে</description>
     </item>
   </channel>
 </rss>

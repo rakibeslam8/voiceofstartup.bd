@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/intraday-trading-liquidity-boost-or-fresh-source-of-market-risks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:32:08.120Z</news:publication_date>
+      <news:title>ইন্ট্রাডে ট্রেডিং: তারল্য বৃদ্ধি বা বাজারের ঝুঁকির নতুন উৎস?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/intraday-trading-liquidity-boost-or-fresh-source-of-market-risks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:32:08.120Z</news:publication_date>
+      <news:title>Intraday trading: Liquidity boost or fresh source of market risks?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/tamim-iqbal-becomes-brand-ambassador-of-taptap-send-in-bangladesh</loc>
     <news:news>
       <news:publication>
@@ -2286,28 +2308,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T17:32:08.745Z</news:publication_date>
       <news:title>Poverty risk higher in disaster-prone areas, seats of MPs facing cases: Sanem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/common-man-not-relieved-by-low-inflation-figures-rehman-sobhan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:32:09.500Z</news:publication_date>
-      <news:title>মূল্যস্ফীতি কমার পরিসংখ্যানে সাধারণ মানুষের স্বস্তি নেই: রেহমান সোবহান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/common-man-not-relieved-by-low-inflation-figures-rehman-sobhan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:32:09.500Z</news:publication_date>
-      <news:title>Falling inflation figures bring ordinary people no relief: Rehman Sobhan</news:title>
     </news:news>
   </url>
 </urlset>
