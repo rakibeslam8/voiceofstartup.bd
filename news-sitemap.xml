@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/in-the-current-financial-year-gdp-growth-is-3-5-percent-inflation-is-9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:02:09.027Z</news:publication_date>
+      <news:title>চলতি অর্থবছরে জিডিপি প্রবৃদ্ধি সাড়ে ৩ শতাংশ, মূল্যস্ফীতি সাড়ে ৯ শতাংশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/in-the-current-financial-year-gdp-growth-is-3-5-percent-inflation-is-9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:02:09.027Z</news:publication_date>
+      <news:title>In the current financial year, GDP growth is 3.5 percent, inflation is 9.5 percent</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/spotify-to-cut-around-400-jobs-in-restructuring-push</loc>
     <news:news>
       <news:publication>
@@ -2374,50 +2396,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T09:32:08.641Z</news:publication_date>
       <news:title>Large factories raise output as smaller ones slip</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/cd-projekt-red-to-grow-development-team-by-over-20</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:03:06.924Z</news:publication_date>
-      <news:title>গেম ডেভেলপার দল ২০ শতাংশের বেশি বড় করবে সিডি প্রজেক্ট রেড</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/cd-projekt-red-to-grow-development-team-by-over-20</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:03:06.924Z</news:publication_date>
-      <news:title>CD Projekt RED to grow development team by over 20%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-and-openai-reveal-cryptography-flaws-found-by-ai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:02:05.893Z</news:publication_date>
-      <news:title>এআই খুঁজে পেল ক্রিপ্টোগ্রাফির দুর্বলতা, জানাল অ্যানথ্রপিক ও ওপেনএআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-and-openai-reveal-cryptography-flaws-found-by-ai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:02:05.893Z</news:publication_date>
-      <news:title>Anthropic and OpenAI reveal cryptography flaws found by AI</news:title>
     </news:news>
   </url>
 </urlset>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:02:09 GMT</lastBuildDate>
+    <item>
+      <title>চলতি অর্থবছরে জিডিপি প্রবৃদ্ধি সাড়ে ৩ শতাংশ, মূল্যস্ফীতি সাড়ে ৯ শতাংশ</title>
+      <link>https://www.voiceofstartup.bd/read/in-the-current-financial-year-gdp-growth-is-3-5-percent-inflation-is-9</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/in-the-current-financial-year-gdp-growth-is-3-5-percent-inflation-is-9</guid>
+      <pubDate>Wed, 09 Dec 2026 09:02:09 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এডিবির পূর্বাভাস</description>
+    </item>
     <item>
       <title>Spotify পুনর্গঠন পুশ প্রায় ৪০০ কাজ কাটা</title>
       <link>https://www.voiceofstartup.bd/read/spotify-to-cut-around-400-jobs-in-restructuring-push</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 16:32:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>এই সেবা চালুর ফলে এসব কার্ডের গ্রাহকেরা এখন থেকে অ্যান্ড্রয়েড স্মার্টফোন ব্যবহার করে কন্ট্যাক্টলেস (স্পর্শহীন) লেনদেন করতে পারবেন। সম্প্রতি এক অনুষ্ঠানের মাধ্যমে নতুন এই সেবা চালুর আনুষ্ঠানিক ঘোষণা দিয়েছে সিটি ব্যাংক।</description>
-    </item>
-    <item>
-      <title>ছোট ব্যবসায় বড় ঋণ উৎপাদনে ৫০ লাখ, সেবা ও বাণিজ্যে দেওয়া হবে ৪০ লাখ টাকা পর্যন্ত</title>
-      <link>https://www.voiceofstartup.bd/read/50-lakhs-for-large-loans-in-small-business-production-up-to-40-lakhs-f</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/50-lakhs-for-large-loans-in-small-business-production-up-to-40-lakhs-f</guid>
-      <pubDate>Tue, 08 Dec 2026 16:04:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ক্ষুদ্র ও ছোট উদ্যোক্তাদের প্রাতিষ্ঠানিক অর্থায়নের আওতা বাড়াতে সর্বোচ্চ ৫০ লাখ টাকা পর্যন্ত ঋণ দেওয়ার সুযোগ তৈরি করছে সরকার।</description>
     </item>
   </channel>
 </rss>
