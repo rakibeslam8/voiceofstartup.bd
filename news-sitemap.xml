@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/area-wise-fixed-vat-for-shops-businesses-planned</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:32:06.930Z</news:publication_date>
+      <news:title>দোকান, ব্যবসার জন্য এলাকাভিত্তিক নির্দিষ্ট ভ্যাট পরিকল্পিত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/area-wise-fixed-vat-for-shops-businesses-planned</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:32:06.930Z</news:publication_date>
+      <news:title>Area-wise fixed VAT for shops, businesses planned</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/what-s-the-point-of-saving-british-seniors-are-now-spending-for-fear-o</loc>
     <news:news>
       <news:publication>
@@ -2308,50 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T06:02:05.271Z</news:publication_date>
       <news:title>Mobile financial services can boost rural income by Tk1.33 lakh a year: BIDS study</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T04:33:05.002Z</news:publication_date>
-      <news:title>যুক্তরাষ্ট্রের শেয়ারবাজারে শুরু ২৩ ঘণ্টার লেনদেন, ওয়াল স্ট্রিটে নতুন যুগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T04:33:05.002Z</news:publication_date>
-      <news:title>US stocks begin 23-hour trading in new era for Wall Street</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T04:32:06.393Z</news:publication_date>
-      <news:title>সাইবার হামলায় বিপর্যস্ত এশিয়ার করপোরেট জগৎ, থমকে যাচ্ছে কারখানা থেকে আইপিও পরিকল্পনা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T04:32:06.393Z</news:publication_date>
-      <news:title>Cyberattacks hamper Asia Inc, from factory floors to IPO plans</news:title>
     </news:news>
   </url>
 </urlset>
