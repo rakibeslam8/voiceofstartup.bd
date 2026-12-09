@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/tamim-iqbal-becomes-brand-ambassador-of-taptap-send-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:04:05.670Z</news:publication_date>
+      <news:title>বাংলাদেশে Taptap Send-এর ব্র্যান্ড অ্যাম্বাসেডর হলেন তামিম ইকবাল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tamim-iqbal-becomes-brand-ambassador-of-taptap-send-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:04:05.670Z</news:publication_date>
+      <news:title>Tamim Iqbal becomes brand ambassador of Taptap Send in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-gains-us-apparel-market-share-as-imports-from-china-india-d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:03:03.894Z</news:publication_date>
+      <news:title>চীন ও ভারত থেকে আমদানি কমে যাওয়ায় বাংলাদেশ যুক্তরাষ্ট্রের পোশাকের বাজারের শেয়ার লাভ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-gains-us-apparel-market-share-as-imports-from-china-india-d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:03:03.894Z</news:publication_date>
+      <news:title>Bangladesh gains US apparel market share as imports from China, India decline</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/banks-reluctant-to-disburse-bb-s-low-interest-export-funds-business-le</loc>
     <news:news>
       <news:publication>
