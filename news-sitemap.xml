@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/fta-talks-with-eu-begin-on-dec-15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:08:05.779Z</news:publication_date>
+      <news:title>১৫ ডিসেম্বর থেকে EU-এর সাথে FTA আলোচনা শুরু হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/fta-talks-with-eu-begin-on-dec-15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:08:05.779Z</news:publication_date>
+      <news:title>FTA talks with EU begin on Dec 15</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/pharma-industry-expands-footprint-in-latin-america-africa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:07:08.102Z</news:publication_date>
+      <news:title>ফার্মা শিল্প ল্যাটিন আমেরিকা, আফ্রিকাতে পদচিহ্ন প্রসারিত করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pharma-industry-expands-footprint-in-latin-america-africa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:07:08.102Z</news:publication_date>
+      <news:title>Pharma industry expands footprint in Latin America, Africa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-faces-s-asia-s-second-lowest-growth-highest-inflation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:06:07.814Z</news:publication_date>
+      <news:title>বাংলাদেশ দক্ষিণ এশিয়ার দ্বিতীয় সর্বনিম্ন প্রবৃদ্ধি, সর্বোচ্চ মুদ্রাস্ফীতির মুখোমুখি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-faces-s-asia-s-second-lowest-growth-highest-inflation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:06:07.814Z</news:publication_date>
+      <news:title>Bangladesh faces S Asia’s second lowest growth, highest inflation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/put-country-people-first</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:05:05.438Z</news:publication_date>
+      <news:title>দেশ, জনগণকে প্রথমে রাখুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/put-country-people-first</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:05:05.438Z</news:publication_date>
+      <news:title>Put country, people first</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-meets-its-match-the-rising-cost-of-money</loc>
     <news:news>
       <news:publication>
