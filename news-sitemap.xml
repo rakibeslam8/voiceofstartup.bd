@@ -2244,48 +2244,4 @@
       <news:title>High fuel prices fail to lift Asian refiners’ profits</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/stronger-ip-protection-key-to-ldc-graduation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:37:04.623Z</news:publication_date>
-      <news:title>এলডিসি উত্তরণে জোরদার মেধাস্বত্ব সুরক্ষা জরুরি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/stronger-ip-protection-key-to-ldc-graduation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:37:04.623Z</news:publication_date>
-      <news:title>Stronger IP protection key to LDC graduation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/prime-bank-leads-training-of-37-inclusive-banking-trainers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:36:05.602Z</news:publication_date>
-      <news:title>প্রাইম ব্যাংকের নেতৃত্বে ৩৭ জন অন্তর্ভুক্তিমূলক ব্যাংকিং প্রশিক্ষক তৈরি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-leads-training-of-37-inclusive-banking-trainers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:36:05.602Z</news:publication_date>
-      <news:title>Prime Bank leads training of 37 inclusive banking trainers</news:title>
-    </news:news>
-  </url>
 </urlset>
