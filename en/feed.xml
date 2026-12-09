@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:08:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:10:07 GMT</lastBuildDate>
+    <item>
+      <title>Over 95% of solar products still imported</title>
+      <link>https://www.voiceofstartup.bd/en/read/over-95-of-solar-products-still-imported</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/over-95-of-solar-products-still-imported</guid>
+      <pubDate>Wed, 09 Dec 2026 18:10:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>More than 95 percent of solar products used in Bangladesh are imported, while local activities, mainly assembly, installation and distribution, add only 10 to 15 percent of their value, according to a new assessment by the South Asian Network on Economic Modeling (SANEM).</description>
+    </item>
     <item>
       <title>FTA talks with EU begin on Dec 15</title>
       <link>https://www.voiceofstartup.bd/en/read/fta-talks-with-eu-begin-on-dec-15</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 10:03:06 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>While the US tech giant has since then moved to a consent-based ads model and later a subscription model in Europe, the ruling reinforces the European Data Protection Board&#39;s (EDPB) power to intervene.</description>
-    </item>
-    <item>
-      <title>Dhaka Bank to raise Tk 300 crore through preference shares</title>
-      <link>https://www.voiceofstartup.bd/en/read/dhaka-bank-to-raise-tk-300-crore-through-preference-shares</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/dhaka-bank-to-raise-tk-300-crore-through-preference-shares</guid>
-      <pubDate>Wed, 09 Dec 2026 09:32:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The private commercial bank&#39;s board made the decision at a meeting on December 8</description>
     </item>
   </channel>
 </rss>
