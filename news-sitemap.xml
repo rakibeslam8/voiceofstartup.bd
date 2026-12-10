@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ficci-urges-govt-to-speed-up-deregulation-reforms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:33:03.943Z</news:publication_date>
+      <news:title>FICCI ডিরেগুলেশন সংস্কার দ্রুত করার জন্য সরকারকে অনুরোধ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ficci-urges-govt-to-speed-up-deregulation-reforms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:33:03.943Z</news:publication_date>
+      <news:title>FICCI urges govt to speed up deregulation reforms</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/half-of-the-buyers-in-nawabganj-s-bandura-market-are-women</loc>
     <news:news>
       <news:publication>
@@ -2308,28 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T08:02:03.968Z</news:publication_date>
       <news:title>Grabbing easy income, Krishi Bank wants to invest in government securities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxedsn61cje</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:32:05.144Z</news:publication_date>
-      <news:title>দেশের ব্যাংক খাত ‘খুব দুর্বল’, খেলাপি ঋণের বোঝা কাটাতে সময় লাগবে, মুডিসের প্রতিবেদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxedsn61cje</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:32:05.144Z</news:publication_date>
-      <news:title>Bangladesh&#39;s banking sector &#39;very weak&#39;, bad loan burden will take time to clear: Moody&#39;s</news:title>
     </news:news>
   </url>
 </urlset>
