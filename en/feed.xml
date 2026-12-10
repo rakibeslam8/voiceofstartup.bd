@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:02:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:03:11 GMT</lastBuildDate>
+    <item>
+      <title>Is Meta really introducing a night curfew for teens?</title>
+      <link>https://www.voiceofstartup.bd/en/read/is-meta-really-introducing-a-night-curfew-for-teens</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/is-meta-really-introducing-a-night-curfew-for-teens</guid>
+      <pubDate>Thu, 10 Dec 2026 14:03:11 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Social media has recently been abuzz with reports that Meta is introducing a night-time curfew for teenagers, restricting their access to Facebook and Instagram between midnight and 6am. But is the company really planning to impose such restrictions worldwide?</description>
+    </item>
     <item>
       <title>BSEC allows fresh compensation claims against four defunct brokers</title>
       <link>https://www.voiceofstartup.bd/en/read/bsec-allows-fresh-compensation-claims-against-four-defunct-brokers</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 19:04:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>They made the proposal at a meeting with the central bank on December 9 at its headquarters in Dhaka</description>
-    </item>
-    <item>
-      <title>Bangladesh seeks stronger global support to navigate LDC graduation</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-seeks-stronger-global-support-to-navigate-ldc-graduation</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-seeks-stronger-global-support-to-navigate-ldc-graduation</guid>
-      <pubDate>Wed, 09 Dec 2026 19:03:08 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>At OECD meeting in Paris, Dhaka highlights six priorities, including predictable market access, affordable financing, investment and climate resilience</description>
     </item>
   </channel>
 </rss>

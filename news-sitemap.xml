@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/is-meta-really-introducing-a-night-curfew-for-teens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:03:11.466Z</news:publication_date>
+      <news:title>মেটা কি সত্যিই কিশোরদের জন্য রাতের কারফিউ চালু করছে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/is-meta-really-introducing-a-night-curfew-for-teens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:03:11.466Z</news:publication_date>
+      <news:title>Is Meta really introducing a night curfew for teens?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bsec-allows-fresh-compensation-claims-against-four-defunct-brokers</loc>
     <news:news>
       <news:publication>
@@ -2154,50 +2176,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T15:02:14.918Z</news:publication_date>
       <news:title>US stock market trades 23 hours a day, why this new schedule, why this change</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bsec-unfreezes-20-beximco-linked-bo-accounts-holding-over-tk200cr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:04:05.456Z</news:publication_date>
-      <news:title>বিএসইসি ২০০ কোটি টাকার বেশি ধারণকৃত ২০টি বেক্সিমকো-সংযুক্ত বিও অ্যাকাউন্ট আনফ্রিজ করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bsec-unfreezes-20-beximco-linked-bo-accounts-holding-over-tk200cr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:04:05.456Z</news:publication_date>
-      <news:title>BSEC unfreezes 20 Beximco-linked BO accounts holding over Tk200cr</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/five-million-customer-records-exposed-in-latest-australian-cyberattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:03:03.811Z</news:publication_date>
-      <news:title>সর্বশেষ অস্ট্রেলিয়ান সাইবার আক্রমণে পাঁচ মিলিয়ন গ্রাহকের রেকর্ড প্রকাশিত হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/five-million-customer-records-exposed-in-latest-australian-cyberattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:03:03.811Z</news:publication_date>
-      <news:title>Five million customer records exposed in latest Australian cyberattack</news:title>
     </news:news>
   </url>
 </urlset>
