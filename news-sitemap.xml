@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/openai-reveals-extent-of-chatgpt-s-water-electricity-consumption</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T02:33:05.458Z</news:publication_date>
+      <news:title>OpenAI ChatGPT এর জল, বিদ্যুৎ খরচের পরিমাণ প্রকাশ করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/openai-reveals-extent-of-chatgpt-s-water-electricity-consumption</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T02:33:05.458Z</news:publication_date>
+      <news:title>OpenAI reveals extent of ChatGPT&#39;s water, electricity consumption</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/oqt-agrees-to-supply-only-14-of-32-contracted-lng-cargoes-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T02:32:06.467Z</news:publication_date>
+      <news:title>OQT ২০২৭ সালে চুক্তিবদ্ধ ৩২টি এলএনজি কার্গোর মধ্যে মাত্র ১৪টি সরবরাহ করতে সম্মত হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oqt-agrees-to-supply-only-14-of-32-contracted-lng-cargoes-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T02:32:06.467Z</news:publication_date>
+      <news:title>OQT agrees to supply only 14 of 32 contracted LNG cargoes in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/garment-owners-seek-low-cost-fund-to-pay-workers-salaries</loc>
     <news:news>
       <news:publication>
@@ -2242,50 +2286,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T03:02:17.395Z</news:publication_date>
       <news:title>Why do the super-rich still borrow from banks?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-much-loan-does-a-bank-give-for-going-abroad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T02:33:15.031Z</news:publication_date>
-      <news:title>বিদেশ যেতে কোন ব্যাংক কত টাকা ঋণ দেয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-much-loan-does-a-bank-give-for-going-abroad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T02:33:15.031Z</news:publication_date>
-      <news:title>Going abroad for work? Which banks lend, and how much</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-ban-on-corporate-dollar-deals-may-raise-importers-costs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T02:32:25.741Z</news:publication_date>
-      <news:title>করপোরেট ডলার লেনদেনে বাংলাদেশ ব্যাংকের নিষেধাজ্ঞা, বাড়তে পারে আমদানি ব্যয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-ban-on-corporate-dollar-deals-may-raise-importers-costs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T02:32:25.741Z</news:publication_date>
-      <news:title>BB ban on corporate dollar deals may raise importers’ costs</news:title>
     </news:news>
   </url>
 </urlset>
