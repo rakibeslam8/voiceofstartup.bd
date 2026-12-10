@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:03:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:32:06 GMT</lastBuildDate>
+    <item>
+      <title>ইনভেস্ট বাংলাদেশের গভর্নিং বোর্ডের সদস্য হলেন চার ব্যবসায়ী</title>
+      <link>https://www.voiceofstartup.bd/read/four-businessmen-are-members-of-the-governing-board-of-invest-banglade</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/four-businessmen-are-members-of-the-governing-board-of-invest-banglade</guid>
+      <pubDate>Thu, 10 Dec 2026 14:32:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>চার ব্যবসায়ী হলেন আবুল খায়ের গ্রুপের পরিচালক মো. আবু সাঈদ চৌধুরী, সালমা গ্রুপের চেয়ারম্যান ও এমডি চৌধুরী মোহাম্মদ হানিফ শোয়েব, ট্রান্সকম গ্রুপের গ্রুপ সিইও সিমিন রহমান এবং প্রাণ-আরএফএল গ্রুপের পরিচালক (অর্থ) উজমা চৌধুরী।</description>
+    </item>
     <item>
       <title>মেটা কি সত্যিই কিশোরদের জন্য রাতের কারফিউ চালু করছে?</title>
       <link>https://www.voiceofstartup.bd/read/is-meta-really-introducing-a-night-curfew-for-teens</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 02:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>একটি সংশোধিত বিতরণ পরিকল্পনার অধীনে, ১৩ এবং ১৫ জানুয়ারীতে দুটি কার্গো অস্থায়ীভাবে নির্ধারিত হয়েছে।</description>
-    </item>
-    <item>
-      <title>গার্মেন্ট মালিকরা শ্রমিকদের বেতন পরিশোধের জন্য স্বল্পমূল্যের তহবিল চান</title>
-      <link>https://www.voiceofstartup.bd/read/garment-owners-seek-low-cost-fund-to-pay-workers-salaries</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/garment-owners-seek-low-cost-fund-to-pay-workers-salaries</guid>
-      <pubDate>Wed, 09 Dec 2026 19:04:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>গত ৯ ডিসেম্বর ঢাকায় কেন্দ্রীয় ব্যাংকের প্রধান কার্যালয়ে এক বৈঠকে তারা এ প্রস্তাব দেন</description>
     </item>
   </channel>
 </rss>

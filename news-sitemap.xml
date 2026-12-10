@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/four-businessmen-are-members-of-the-governing-board-of-invest-banglade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:32:06.323Z</news:publication_date>
+      <news:title>ইনভেস্ট বাংলাদেশের গভর্নিং বোর্ডের সদস্য হলেন চার ব্যবসায়ী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/four-businessmen-are-members-of-the-governing-board-of-invest-banglade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:32:06.323Z</news:publication_date>
+      <news:title>Four businessmen are members of the governing board of Invest Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/is-meta-really-introducing-a-night-curfew-for-teens</loc>
     <news:news>
       <news:publication>
