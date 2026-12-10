@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/brac-bank-eastern-city-score-2-8-out-of-10-on-esg-policy-disclosure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:02:07.806Z</news:publication_date>
+      <news:title>ব্র্যাক ব্যাংক, ইস্টার্ন, সিটি ইএসজি নীতি প্রকাশে ১০ এর মধ্যে ২.৮ স্কোর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brac-bank-eastern-city-score-2-8-out-of-10-on-esg-policy-disclosure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:02:07.806Z</news:publication_date>
+      <news:title>BRAC Bank, Eastern, City score 2.8 out of 10 on ESG policy disclosure</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/households-businesses-and-states-cash-crunch-everywhere-titumir</loc>
     <news:news>
       <news:publication>
@@ -2198,116 +2220,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T13:32:06.952Z</news:publication_date>
       <news:title>Dhaka Discount Fest to feature over 150 brands, offer discounts of up to 75%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:06:05.680Z</news:publication_date>
-      <news:title>Reddit কিশোর ব্যবহারকারীদের সুরক্ষার জন্য কঠোর বয়স নিয়ন্ত্রণ প্রবর্তন করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/reddit-introduces-stricter-age-controls-to-protect-teenage-users</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:06:05.680Z</news:publication_date>
-      <news:title>Reddit introduces stricter age controls to protect teenage users</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-takes-tk-548-crore-project-to-train-50-100-youths-in-freelancing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:05:07.013Z</news:publication_date>
-      <news:title>৫০,১০০ যুবককে ফ্রিল্যান্সিং প্রশিক্ষণ দিতে ৫৪৮ কোটি টাকার প্রকল্প নিয়েছে সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-takes-tk-548-crore-project-to-train-50-100-youths-in-freelancing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:05:07.013Z</news:publication_date>
-      <news:title>Govt takes Tk 548 crore project to train 50,100 youths in freelancing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/firdausi-qadri-wins-rotary-seed-award-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:04:04.753Z</news:publication_date>
-      <news:title>ফিরদৌসি কাদরী &#39;রোটারি সিড অ্যাওয়ার্ড ২০২৬&#39; জিতেছেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/firdausi-qadri-wins-rotary-seed-award-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:04:04.753Z</news:publication_date>
-      <news:title>Firdausi Qadri wins ‘Rotary SEED Award 2026’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/air-astra-is-one-of-the-most-trusted-names-in-aviation-with-services-g</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:03:09.302Z</news:publication_date>
-      <news:title>সেবা, লক্ষ্য ও স্বপ্ন নিয়ে আকাশপথে আস্থার অন্যতম নাম এয়ার এ্যাস্ট্রা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/air-astra-is-one-of-the-most-trusted-names-in-aviation-with-services-g</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:03:09.302Z</news:publication_date>
-      <news:title>Air Astra is one of the most trusted names in aviation with services, goals and dreams</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/economy-slows-in-november-pmi-reveals</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:02:08.760Z</news:publication_date>
-      <news:title>নভেম্বরে অর্থনীতির গতি কমল, পিএমআই প্রকাশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/economy-slows-in-november-pmi-reveals</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:02:08.760Z</news:publication_date>
-      <news:title>Economy slows in November, PMI reveals</news:title>
     </news:news>
   </url>
 </urlset>
