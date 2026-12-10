@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bsec-allows-fresh-compensation-claims-against-four-defunct-brokers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:02:04.762Z</news:publication_date>
+      <news:title>বিএসইসি চারটি বিলুপ্ত দালালের বিরুদ্ধে নতুন ক্ষতিপূরণ দাবি করার অনুমতি দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsec-allows-fresh-compensation-claims-against-four-defunct-brokers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:02:04.762Z</news:publication_date>
+      <news:title>BSEC allows fresh compensation claims against four defunct brokers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dcci-for-stronger-trade-ties-with-chile</loc>
     <news:news>
       <news:publication>
@@ -2176,28 +2198,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T14:03:03.811Z</news:publication_date>
       <news:title>Five million customer records exposed in latest Australian cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/rosa-organises-business-conference-in-china</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:02:10.424Z</news:publication_date>
-      <news:title>ROSA চীনে ব্যবসায়িক সম্মেলনের আয়োজন করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/rosa-organises-business-conference-in-china</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:02:10.424Z</news:publication_date>
-      <news:title>ROSA organises business conference in China</news:title>
     </news:news>
   </url>
 </urlset>
