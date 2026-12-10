@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/savings-certificate-server-expected-to-resume-by-13-dec-after-security</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:03:06.402Z</news:publication_date>
+      <news:title>নিরাপত্তা আপগ্রেডের পর ১৩ ডিসেম্বরের মধ্যে সেভিংস সার্টিফিকেট সার্ভার পুনরায় চালু হবে বলে আশা করা হচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/savings-certificate-server-expected-to-resume-by-13-dec-after-security</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:03:06.402Z</news:publication_date>
+      <news:title>Savings certificate server expected to resume by 13 Dec after security upgrade</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/need-to-make-tariff-structure-simple-rational-and-business-friendly-co</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:02:07.370Z</news:publication_date>
+      <news:title>শুল্ককাঠামো সহজ, যৌক্তিক ও ব্যবসাবান্ধব করা জরুরি: বাণিজ্যমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/need-to-make-tariff-structure-simple-rational-and-business-friendly-co</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:02:07.370Z</news:publication_date>
+      <news:title>Need to make tariff structure simple, rational and business friendly: Commerce Minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-250-year-old-bandura-bazaar-was-once-the-center-of-maritime-trade</loc>
     <news:news>
       <news:publication>
@@ -2286,50 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T11:32:06.079Z</news:publication_date>
       <news:title>President seeks stronger trade, investment ties with Jordan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/adb-to-lend-200-million-to-upgrade-bangladesh-s-power-network</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:04:05.348Z</news:publication_date>
-      <news:title>এডিবি বাংলাদেশের বিদ্যুৎ নেটওয়ার্ককে উন্নত করতে ২০০ মিলিয়ন ডলার ঋণ দেবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/adb-to-lend-200-million-to-upgrade-bangladesh-s-power-network</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:04:05.348Z</news:publication_date>
-      <news:title>ADB to lend $200 million to upgrade Bangladesh&#39;s power network</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/discount-fest-begins-on-thursday-discounts-up-to-75</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:02:10.175Z</news:publication_date>
-      <news:title>‘ডিসকাউন্ট ফেস্ট’ শুরু বৃহস্পতিবার, ছাড় সর্বোচ্চ ৭৫%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/discount-fest-begins-on-thursday-discounts-up-to-75</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:02:10.175Z</news:publication_date>
-      <news:title>&#39;Discount Fest&#39; begins on Thursday, discounts up to 75%</news:title>
     </news:news>
   </url>
 </urlset>
