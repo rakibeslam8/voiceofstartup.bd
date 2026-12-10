@@ -2332,26 +2332,4 @@
       <news:title>Bangladesh&#39;s banking sector &#39;very weak&#39;, bad loan burden will take time to clear: Moody&#39;s</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/popular-pharmaceuticals-receives-pic-s-gmp-certificate</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:02:03.847Z</news:publication_date>
-      <news:title>পিআইসি/এস জিএমপি সনদ পেল পপুলার ফার্মাসিউটিক্যালস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/popular-pharmaceuticals-receives-pic-s-gmp-certificate</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:02:03.847Z</news:publication_date>
-      <news:title>Popular Pharmaceuticals receives PIC/S GMP certificate</news:title>
-    </news:news>
-  </url>
 </urlset>
