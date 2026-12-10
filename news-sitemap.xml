@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-250-year-old-bandura-bazaar-was-once-the-center-of-maritime-trade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:02:10.168Z</news:publication_date>
+      <news:title>আড়াই শ বছরের পুরোনো বান্দুরা বাজার, একসময় ছিল নৌ-বাণিজ্যের কেন্দ্র</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-250-year-old-bandura-bazaar-was-once-the-center-of-maritime-trade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:02:10.168Z</news:publication_date>
+      <news:title>The 250-year-old Bandura Bazaar was once the center of maritime trade</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/reducing-tariffs-to-reasonable-levels-could-boost-revenue-gdp-growth-c</loc>
     <news:news>
       <news:publication>
@@ -2330,28 +2352,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T10:32:06.081Z</news:publication_date>
       <news:title>Political solution needed to resolve Islami Bank crisis: Ahsan Mansur</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:02:06.671Z</news:publication_date>
-      <news:title>নভেম্বরের PMI শ্রম অসন্তোষের মধ্যে অর্থনীতির সংকোচনের দিকে ফিরে আসার ইঙ্গিত দেয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/november-pmi-signals-economy-s-return-to-contraction-amid-labour-unres</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:02:06.671Z</news:publication_date>
-      <news:title>November PMI signals economy&#39;s return to contraction amid labour unrest</news:title>
     </news:news>
   </url>
 </urlset>
