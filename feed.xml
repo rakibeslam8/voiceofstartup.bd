@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:02:14 GMT</lastBuildDate>
+    <item>
+      <title>মূল্যস্ফীতি নিয়ন্ত্রণে সুদহার বাড়াল ফেড, উল্টো কমল বন্ডের সুদ, বাড়ল সোনার দাম</title>
+      <link>https://www.voiceofstartup.bd/read/fed-hikes-interest-rates-to-control-inflation-bond-yields-fall-gold-pr</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/fed-hikes-interest-rates-to-control-inflation-bond-yields-fall-gold-pr</guid>
+      <pubDate>Thu, 10 Dec 2026 05:02:14 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>যুক্তরাষ্ট্রে মূল্যস্ফীতি ৩ দশমিক ৮ শতাংশে পৌঁছেছে, যদিও ফেডের লক্ষ্যমাত্রা ২ শতাংশ। আগামী বছর সুদহার আরও বাড়তে পারে বলে ইঙ্গিত দিয়েছেন ফেড চেয়ারম্যান কেভিন ওয়ার্শ।</description>
+    </item>
     <item>
       <title>বিএসআইসি বাংলাদেশের স্টার্টআপে বিনিয়োগের জন্য $১ মিলিয়ন প্রতিশ্রুতি দিয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/bsic-commits-1m-to-invest-in-bangladesh-startups</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 12:32:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>এই পদক্ষেপের ফলে চট্টগ্রাম বন্দর কর্তৃপক্ষ (সিপিএ) টার্মিনাল অপারেটিং ইকুইপমেন্টে বিনিয়োগ না করেই নির্মাণ কাজ শেষ করতে পারবে।</description>
-    </item>
-    <item>
-      <title>এশিয়ার ১০ ধনকুবের ও তাঁদের পরিবারের দাতব্য কর্মকাণ্ড, কে কত দিলেন</title>
-      <link>https://www.voiceofstartup.bd/read/charity-activities-of-asia-s-10-billionaires-and-their-families-who-ga</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/charity-activities-of-asia-s-10-billionaires-and-their-families-who-ga</guid>
-      <pubDate>Wed, 09 Dec 2026 11:32:10 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>শিক্ষা, স্বাস্থ্যসেবা ও গবেষণায় বিপুল অর্থ দিচ্ছেন এশিয়ার ধনীরা। চীনের ঝং শানশান দিয়েছেন ১৫০ কোটি ডলারের শেয়ার, ভারতের শিব নাদারের অনুদান ২৫ কোটি ৪০ লাখ ডলার।</description>
     </item>
   </channel>
 </rss>
