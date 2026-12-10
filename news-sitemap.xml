@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cenbank-sells-88m-to-banks-for-public-private-lc-payments</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:36:07.473Z</news:publication_date>
+      <news:title>Cenbank পাবলিক, প্রাইভেট এলসি পেমেন্টের জন্য ব্যাঙ্কের কাছে $88m বিক্রি করে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cenbank-sells-88m-to-banks-for-public-private-lc-payments</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:36:07.473Z</news:publication_date>
+      <news:title>Cenbank sells $88m to banks for public, private LC payments</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-has-only-16-years-to-get-maximum-demographic-dividend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:35:07.479Z</news:publication_date>
+      <news:title>সর্বোচ্চ ডেমোগ্রাফিক ডিভিডেন্ড পেতে বাংলাদেশের হাতে আছে মাত্র ১৬ বছর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-has-only-16-years-to-get-maximum-demographic-dividend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:35:07.479Z</news:publication_date>
+      <news:title>Bangladesh has only 16 years to get maximum demographic dividend</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/personal-data-of-1-7-million-passengers-exposed-in-singapore-s-changi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:34:14.527Z</news:publication_date>
+      <news:title>সিঙ্গাপুরের চাঙ্গি বিমানবন্দর সাইবার আক্রমণে ১.৭ মিলিয়ন যাত্রীর ব্যক্তিগত তথ্য উন্মুক্ত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/personal-data-of-1-7-million-passengers-exposed-in-singapore-s-changi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:34:14.527Z</news:publication_date>
+      <news:title>Personal data of 1.7 million passengers exposed in Singapore’s Changi Airport cyberattack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-sells-89-million-more-to-ease-forex-pressure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:33:04.203Z</news:publication_date>
+      <news:title>বিবি ফরেক্স চাপ কমাতে আরও $৮৯ মিলিয়ন বিক্রি করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-sells-89-million-more-to-ease-forex-pressure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:33:04.203Z</news:publication_date>
+      <news:title>BB sells $89 million more to ease forex pressure</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/four-businessmen-are-members-of-the-governing-board-of-invest-banglade</loc>
     <news:news>
       <news:publication>
