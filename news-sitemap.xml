@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/why-are-the-prices-of-bangladeshi-made-clothes-falling-in-the-us-marke</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:02:11.165Z</news:publication_date>
+      <news:title>যুক্তরাষ্ট্রের বাজারে বাংলাদেশি তৈরি পোশাকের দাম কমছে কেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/why-are-the-prices-of-bangladeshi-made-clothes-falling-in-the-us-marke</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:02:11.165Z</news:publication_date>
+      <news:title>Why are the prices of Bangladeshi-made clothes falling in the US market?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/openai-reveals-extent-of-chatgpt-s-water-electricity-consumption</loc>
     <news:news>
       <news:publication>
@@ -2264,28 +2286,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T06:32:13.861Z</news:publication_date>
       <news:title>Moody&#39;s &#39;Very Weak+&#39; assessment exposes Bangladesh&#39;s deep banking sector crisis, says economist Selim Raihan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/why-do-the-super-rich-who-possess-vast-wealth-still-take-loans-from-ba</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T03:02:17.395Z</news:publication_date>
-      <news:title>বিপুল অর্থের মালিক, তারপরও কেন ব্যাংক থেকে ঋণ নেন অতিধনীরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/why-do-the-super-rich-who-possess-vast-wealth-still-take-loans-from-ba</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T03:02:17.395Z</news:publication_date>
-      <news:title>Why do the super-rich still borrow from banks?</news:title>
     </news:news>
   </url>
 </urlset>
