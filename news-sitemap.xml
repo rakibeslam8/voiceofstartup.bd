@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/hackers-breach-government-systems-cirt-issues-critical-alert</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:33:05.420Z</news:publication_date>
+      <news:title>হ্যাকাররা সরকারী ব্যবস্থা লঙ্ঘন করে; CIRT সমালোচনামূলক সতর্কতা জারি করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/hackers-breach-government-systems-cirt-issues-critical-alert</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:33:05.420Z</news:publication_date>
+      <news:title>Hackers breach government systems; CIRT issues critical alert</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/buy-tk-600-per-kg-show-45-for-export-what-is-the-secret</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:32:08.900Z</news:publication_date>
+      <news:title>কেনেন ৬০০ টাকা কেজি, রপ্তানিতে দেখান ৪৫, এর রহস্যটা কি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/buy-tk-600-per-kg-show-45-for-export-what-is-the-secret</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:32:08.900Z</news:publication_date>
+      <news:title>Buy Tk 600 per kg, show 45 for export, what is the secret</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/house-passes-bill-to-ban-us-imports-of-chinese-autos</loc>
     <news:news>
       <news:publication>
@@ -2308,50 +2352,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:02:07.212Z</news:publication_date>
       <news:title>Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ucb-approves-tk-1-000cr-subordinated-bond</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:33:05.398Z</news:publication_date>
-      <news:title>UCB ১০০০ কোটি টাকার অধীনস্থ বন্ড অনুমোদন করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ucb-approves-tk-1-000cr-subordinated-bond</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:33:05.398Z</news:publication_date>
-      <news:title>UCB approves Tk 1,000cr subordinated bond</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/walton-unveils-lithium-powered-takyon-e-bike</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:32:07.006Z</news:publication_date>
-      <news:title>ওয়ালটন উন্মোচন করেছে লিথিয়াম চালিত টাকিয়ন ই-বাইক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/walton-unveils-lithium-powered-takyon-e-bike</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:32:07.006Z</news:publication_date>
-      <news:title>Walton unveils lithium-powered Takyon e-bike</news:title>
     </news:news>
   </url>
 </urlset>
