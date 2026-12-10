@@ -2354,26 +2354,4 @@
       <news:title>Households in Bangladesh waste 83kg of food per person annually: BBS</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/renata-s-generic-drug-macitentan-has-made-its-way-to-the-market-in-aus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:02:06.571Z</news:publication_date>
-      <news:title>রেনাটার জেনেরিক ওষুধ ম্যাসিটেন্টান অস্ট্রেলিয়ায় বাজারজাতের পথ তৈরি হলো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/renata-s-generic-drug-macitentan-has-made-its-way-to-the-market-in-aus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:02:06.571Z</news:publication_date>
-      <news:title>Renata&#39;s generic drug Macitentan has made its way to the market in Australia</news:title>
-    </news:news>
-  </url>
 </urlset>
