@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/kodak-brings-back-microfilm-as-cyber-threats-put-digital-archives-at-r</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:35:04.292Z</news:publication_date>
+      <news:title>কোডাক মাইক্রোফিল্ম ফিরিয়ে আনে কারণ সাইবার হুমকি ডিজিটাল আর্কাইভগুলিকে ঝুঁকিতে ফেলেছে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/kodak-brings-back-microfilm-as-cyber-threats-put-digital-archives-at-r</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:35:04.292Z</news:publication_date>
+      <news:title>Kodak brings back microfilm as cyber threats put digital archives at risk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-sustainable-growth-cannot-rely-on-cheap-labour-finance-mi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:33:06.145Z</news:publication_date>
+      <news:title>বাংলাদেশের টেকসই প্রবৃদ্ধি সস্তা শ্রমের ওপর নির্ভর করতে পারে না: অর্থমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-sustainable-growth-cannot-rely-on-cheap-labour-finance-mi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:33:06.145Z</news:publication_date>
+      <news:title>Bangladesh’s sustainable growth cannot rely on cheap labour: Finance minister</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bandura-s-haat-bazaar-trades-tk-500-crore-annually</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:32:07.096Z</news:publication_date>
+      <news:title>বান্দুরার হাট-বাজারে বছরে ৫০০ কোটি টাকার লেনদেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bandura-s-haat-bazaar-trades-tk-500-crore-annually</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:32:07.096Z</news:publication_date>
+      <news:title>Bandura&#39;s haat-bazaar trades Tk 500 crore annually</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/savings-certificate-server-expected-to-resume-by-13-dec-after-security</loc>
     <news:news>
       <news:publication>
@@ -2308,28 +2374,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T12:02:06.571Z</news:publication_date>
       <news:title>Renata&#39;s generic drug Macitentan has made its way to the market in Australia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/president-seeks-stronger-trade-investment-ties-with-jordan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:32:06.079Z</news:publication_date>
-      <news:title>প্রেসিডেন্ট জর্ডানের সঙ্গে বাণিজ্য ও বিনিয়োগ সম্পর্ক আরও জোরদার করতে চান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/president-seeks-stronger-trade-investment-ties-with-jordan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:32:06.079Z</news:publication_date>
-      <news:title>President seeks stronger trade, investment ties with Jordan</news:title>
     </news:news>
   </url>
 </urlset>
