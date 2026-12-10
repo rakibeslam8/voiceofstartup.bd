@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/households-businesses-and-states-cash-crunch-everywhere-titumir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:32:08.299Z</news:publication_date>
+      <news:title>পরিবার, ব্যবসাপ্রতিষ্ঠান ও রাষ্ট্র—সবখানেই নগদ অর্থের সংকট: তিতুমীর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/households-businesses-and-states-cash-crunch-everywhere-titumir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:32:08.299Z</news:publication_date>
+      <news:title>Households, businesses and states—cash crunch everywhere: Titumir</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/kodak-brings-back-microfilm-as-cyber-threats-put-digital-archives-at-r</loc>
     <news:news>
       <news:publication>
@@ -2286,72 +2308,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T13:02:08.760Z</news:publication_date>
       <news:title>Economy slows in November, PMI reveals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/union-to-upazila-58-thousand-crore-project-in-health-infrastructure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:34:07.136Z</news:publication_date>
-      <news:title>ইউনিয়ন থেকে উপজেলা, স্বাস্থ্য অবকাঠামোয় ৫৮ হাজার কোটি টাকার প্রকল্প</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/union-to-upazila-58-thousand-crore-project-in-health-infrastructure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:34:07.136Z</news:publication_date>
-      <news:title>Union to upazila, 58 thousand crore project in health infrastructure</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/fully-ai-generated-music-to-lose-youtube-subscription-revenue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:33:04.159Z</news:publication_date>
-      <news:title>YouTube সাবস্ক্রিপশন আয় হারাতে সম্পূর্ণরূপে AI-উত্পন্ন সঙ্গীত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/fully-ai-generated-music-to-lose-youtube-subscription-revenue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:33:04.159Z</news:publication_date>
-      <news:title>Fully AI-generated music to lose YouTube subscription revenue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/households-in-bangladesh-waste-83kg-of-food-per-person-annually-bbs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:32:08.376Z</news:publication_date>
-      <news:title>বাংলাদেশে পরিবার প্রতি বছরে ৮৩ কেজি খাদ্য অপচয় করে: বিবিএস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/households-in-bangladesh-waste-83kg-of-food-per-person-annually-bbs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:32:08.376Z</news:publication_date>
-      <news:title>Households in Bangladesh waste 83kg of food per person annually: BBS</news:title>
     </news:news>
   </url>
 </urlset>
