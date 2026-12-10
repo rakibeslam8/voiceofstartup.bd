@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bsic-commits-1m-to-invest-in-bangladesh-startups</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:32:05.185Z</news:publication_date>
+      <news:title>বিএসআইসি বাংলাদেশের স্টার্টআপে বিনিয়োগের জন্য $১ মিলিয়ন প্রতিশ্রুতি দিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsic-commits-1m-to-invest-in-bangladesh-startups</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:32:05.185Z</news:publication_date>
+      <news:title>BSIC commits $1m to invest in Bangladesh startups</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/why-are-the-prices-of-bangladeshi-made-clothes-falling-in-the-us-marke</loc>
     <news:news>
       <news:publication>

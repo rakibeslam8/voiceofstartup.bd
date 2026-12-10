@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:02:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:32:05 GMT</lastBuildDate>
+    <item>
+      <title>বিএসআইসি বাংলাদেশের স্টার্টআপে বিনিয়োগের জন্য $১ মিলিয়ন প্রতিশ্রুতি দিয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/bsic-commits-1m-to-invest-in-bangladesh-startups</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bsic-commits-1m-to-invest-in-bangladesh-startups</guid>
+      <pubDate>Thu, 10 Dec 2026 04:32:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>মুভ দেখবে রাজ্য-সমর্থিত বিনিয়োগ কোম্পানির অর্থায়ন অন্য বিনিয়োগকারীদের দ্বারা এক্সেলারেটিং এশিয়া দ্বারা সমর্থিত নির্বাচিত স্টার্টআপে।</description>
+    </item>
     <item>
       <title>যুক্তরাষ্ট্রের বাজারে বাংলাদেশি তৈরি পোশাকের দাম কমছে কেন</title>
       <link>https://www.voiceofstartup.bd/read/why-are-the-prices-of-bangladeshi-made-clothes-falling-in-the-us-marke</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 11:32:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>শিক্ষা, স্বাস্থ্যসেবা ও গবেষণায় বিপুল অর্থ দিচ্ছেন এশিয়ার ধনীরা। চীনের ঝং শানশান দিয়েছেন ১৫০ কোটি ডলারের শেয়ার, ভারতের শিব নাদারের অনুদান ২৫ কোটি ৪০ লাখ ডলার।</description>
-    </item>
-    <item>
-      <title>কিভাবে ছাত্র, ফ্রিল্যান্সাররা সরকারি ওয়েবসাইট রিডিজাইন করতে আবেদন করতে পারে</title>
-      <link>https://www.voiceofstartup.bd/read/how-students-freelancers-can-apply-to-redesign-govt-websites</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/how-students-freelancers-can-apply-to-redesign-govt-websites</guid>
-      <pubDate>Wed, 09 Dec 2026 11:03:03 GMT</pubDate>
-      <category>সুযোগ ও কাজের তথ্য</category>
-      <description>সরকার সরকারি ওয়েবসাইটের ব্যবহারযোগ্যতা উন্নত করতে এবং নাগরিকদের কাছে জনসাধারণের পরিষেবাগুলিকে আরও সহজলভ্য করার জন্য ডিজাইন জমা দেওয়ার জন্য ছাত্র এবং ফ্রিল্যান্সারদের আমন্ত্রণ জানিয়ে একটি প্রতিযোগিতা শুরু করেছে।</description>
     </item>
   </channel>
 </rss>
