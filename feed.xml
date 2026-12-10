@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:02:11 GMT</lastBuildDate>
+    <item>
+      <title>একা নাকি দুজন মিলে, জানুন যৌথ হোম লোনের সুবিধা</title>
+      <link>https://www.voiceofstartup.bd/read/alone-or-together-know-the-benefits-of-a-joint-home-loan</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/alone-or-together-know-the-benefits-of-a-joint-home-loan</guid>
+      <pubDate>Thu, 10 Dec 2026 09:02:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>স্বামী-স্ত্রী দুজনেরই আয় থাকলে যৌথ হোম লোন হতে পারে অর্থ ব্যবস্থাপনার একটি কার্যকর উপায়।কিছু ক্ষেত্রে পরিবারের নির্দিষ্ট সদস্যরাও যৌথ আবেদনকারী হতে পারেন। তবে বিষয়টি ব্যাংক বা আর্থিক প্রতিষ্ঠানের নীতিমালার ওপর নির্ভর করে।</description>
+    </item>
     <item>
       <title>হ্যাকাররা সরকারী ব্যবস্থা লঙ্ঘন করে; CIRT সমালোচনামূলক সতর্কতা জারি করেছে</title>
       <link>https://www.voiceofstartup.bd/read/hackers-breach-government-systems-cirt-issues-critical-alert</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 16:02:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ব্যবসায়ীরা সচেতনতা বাড়াতে এবং প্রতিবন্ধকতা দূর করতে ব্যাঙ্ক-রপ্তানিকারক কর্মশালা খোঁজে।</description>
-    </item>
-    <item>
-      <title>তিন বছর অব্যবহৃত লকার ভাঙতে পারবে ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/bank-can-break-unused-lockers-for-three-years</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bank-can-break-unused-lockers-for-three-years</guid>
-      <pubDate>Wed, 09 Dec 2026 15:33:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>তিন বছর অব্যবহৃত লকার ভাঙতে পারবে ব্যাংক</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/alone-or-together-know-the-benefits-of-a-joint-home-loan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:02:11.722Z</news:publication_date>
+      <news:title>একা নাকি দুজন মিলে, জানুন যৌথ হোম লোনের সুবিধা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/alone-or-together-know-the-benefits-of-a-joint-home-loan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:02:11.722Z</news:publication_date>
+      <news:title>Alone or together, know the benefits of a joint home loan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/hackers-breach-government-systems-cirt-issues-critical-alert</loc>
     <news:news>
       <news:publication>
@@ -2308,50 +2330,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:32:07.782Z</news:publication_date>
       <news:title>China has 2500 tons of gold in its reserves, the country with the fourth highest gold reserves behind France and Italy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ipv6-and-routing-security-key-to-a-resilient-internet-jia-rong-low</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:03:12.570Z</news:publication_date>
-      <news:title>একটি স্থিতিস্থাপক ইন্টারনেটে IPv6 এবং রাউটিং সুরক্ষা কী: জিয়া রং লো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ipv6-and-routing-security-key-to-a-resilient-internet-jia-rong-low</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:03:12.570Z</news:publication_date>
-      <news:title>IPv6 and routing security key to a resilient internet: Jia Rong Low</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoper</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:02:07.212Z</news:publication_date>
-      <news:title>এনভিডিয়া, ওপেনএআই, মাইক্রোসফ্ট এআই এজেন্টদের ইন্টারঅপারেবল করার জন্য কনসোর্টিয়াম গঠন করবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoper</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:02:07.212Z</news:publication_date>
-      <news:title>Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable</news:title>
     </news:news>
   </url>
 </urlset>
