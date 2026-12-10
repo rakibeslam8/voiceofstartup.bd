@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/half-of-the-buyers-in-nawabganj-s-bandura-market-are-women</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:32:11.553Z</news:publication_date>
+      <news:title>নবাবগঞ্জের বান্দুরা বাজারে ক্রেতাদের অর্ধেকই নারী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/half-of-the-buyers-in-nawabganj-s-bandura-market-are-women</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:32:11.553Z</news:publication_date>
+      <news:title>Half of the buyers in Nawabganj&#39;s Bandura market are women</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/here-is-how-the-latest-rate-hike-will-impact-your-money</loc>
     <news:news>
       <news:publication>
@@ -2330,72 +2352,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T07:02:03.847Z</news:publication_date>
       <news:title>Popular Pharmaceuticals receives PIC/S GMP certificate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-s-trade-surplus-hits-record-1-16-trillion-as-ai-demand-powers-ex</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:34:04.591Z</news:publication_date>
-      <news:title>এআই চাহিদায় রপ্তানি চাঙা, রেকর্ড ১.১৬ ট্রিলিয়ন ডলারে চীনের বাণিজ্য উদ্বৃত্ত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-s-trade-surplus-hits-record-1-16-trillion-as-ai-demand-powers-ex</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:34:04.591Z</news:publication_date>
-      <news:title>China&#39;s trade surplus hits record $1.16 trillion as AI demand powers exports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/takeaways-from-nvidia-lawyer-s-testimony-on-china-chip-sales</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:33:04.579Z</news:publication_date>
-      <news:title>চীনে চিপ বিক্রি: এনভিডিয়ার শীর্ষ আইনজীবীর সাক্ষ্যে যা জানা গেল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/takeaways-from-nvidia-lawyer-s-testimony-on-china-chip-sales</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:33:04.579Z</news:publication_date>
-      <news:title>Takeaways from Nvidia lawyer&#39;s testimony on China chip sales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/moody-s-very-weak-assessment-exposes-bangladesh-s-deep-banking-sector</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:32:13.861Z</news:publication_date>
-      <news:title>মুডিসের ‘ভেরি উইক প্লাস’ মূল্যায়নে ব্যাংক খাতের গভীর সংকট ফুটে উঠেছে: সেলিম রায়হান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/moody-s-very-weak-assessment-exposes-bangladesh-s-deep-banking-sector</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:32:13.861Z</news:publication_date>
-      <news:title>Moody&#39;s &#39;Very Weak+&#39; assessment exposes Bangladesh&#39;s deep banking sector crisis, says economist Selim Raihan</news:title>
     </news:news>
   </url>
 </urlset>

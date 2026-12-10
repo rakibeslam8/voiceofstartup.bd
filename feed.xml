@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:03:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:32:11 GMT</lastBuildDate>
+    <item>
+      <title>নবাবগঞ্জের বান্দুরা বাজারে ক্রেতাদের অর্ধেকই নারী</title>
+      <link>https://www.voiceofstartup.bd/read/half-of-the-buyers-in-nawabganj-s-bandura-market-are-women</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/half-of-the-buyers-in-nawabganj-s-bandura-market-are-women</guid>
+      <pubDate>Thu, 10 Dec 2026 06:32:11 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>হাটবাজার</description>
+    </item>
     <item>
       <title>সর্বশেষ হার বৃদ্ধি আপনার অর্থকে কীভাবে প্রভাবিত করবে তা এখানে</title>
       <link>https://www.voiceofstartup.bd/read/here-is-how-the-latest-rate-hike-will-impact-your-money</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 15:02:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আগামী পাঁচ বছরের জন্য যমুনা সেতুর পরিচালনা, রক্ষণাবেক্ষণ ও টোল আদায়ের দায়িত্ব পাচ্ছে চায়না রেলওয়ে মেজর ব্রিজ ইঞ্জিনিয়ারিং গ্রুপ এবং বাংলাদেশের শামীম এন্টারপ্রাইজের যৌথ উদ্যোগ।</description>
-    </item>
-    <item>
-      <title>জানুয়ারি-অক্টোবরে যুক্তরাষ্ট্রে বাংলাদেশের পোশাক রপ্তানি ২.২৯% কমেছে</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-s-apparel-exports-to-us-fall-2-29-in-jan-oct</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-s-apparel-exports-to-us-fall-2-29-in-jan-oct</guid>
-      <pubDate>Wed, 09 Dec 2026 14:03:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>জানুয়ারি-অক্টোবর সময়ের মধ্যে বাংলাদেশ থেকে মার্কিন যুক্তরাষ্ট্রে পোশাক রপ্তানি ২.২৯ শতাংশ কমে $৬.৯২ বিলিয়ন হয়েছে কারণ আমেরিকান ক্রেতাদের সামগ্রিক পোশাক আমদানিও এই সময়ে কমেছে।</description>
     </item>
   </channel>
 </rss>
