@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/women-losing-ground-in-bangladesh-s-job-market</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:32:07.944Z</news:publication_date>
+      <news:title>বাংলাদেশের চাকরির বাজারে নারীরা জায়গা হারাচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/women-losing-ground-in-bangladesh-s-job-market</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:32:07.944Z</news:publication_date>
+      <news:title>Women losing ground in Bangladesh&#39;s job market</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/experts-call-for-blending-science-local-knowledge-to-tackle-climate-ri</loc>
     <news:news>
       <news:publication>
@@ -2264,28 +2286,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T16:02:08.503Z</news:publication_date>
       <news:title>Crowne Plaza Dhaka launches 2nd RRR Christmas campaign</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/food-minister-calls-for-5-year-master-plan-to-ensure-food-safety</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:32:07.766Z</news:publication_date>
-      <news:title>খাদ্য নিরাপত্তা নিশ্চিত করতে ৫ বছর মেয়াদী মহাপরিকল্পনার আহ্বান জানিয়েছেন খাদ্যমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/food-minister-calls-for-5-year-master-plan-to-ensure-food-safety</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:32:07.766Z</news:publication_date>
-      <news:title>Food minister calls for 5-year master plan to ensure food safety</news:title>
     </news:news>
   </url>
 </urlset>

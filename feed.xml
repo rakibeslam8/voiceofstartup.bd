@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:04:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:32:07 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশের চাকরির বাজারে নারীরা জায়গা হারাচ্ছে</title>
+      <link>https://www.voiceofstartup.bd/read/women-losing-ground-in-bangladesh-s-job-market</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/women-losing-ground-in-bangladesh-s-job-market</guid>
+      <pubDate>Thu, 10 Dec 2026 15:32:07 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>এলডিসি গ্র্যাজুয়েশনের আগে অর্থনৈতিক অবকাঠামোর অংশ হিসেবে র‌্যাপিড নিরাপদ কর্মক্ষেত্র, শিশু যত্ন এবং নিরাপদ পরিবহনের আহ্বান জানায়</description>
+    </item>
     <item>
       <title>বিশেষজ্ঞরা জলবায়ু ঝুঁকি মোকাবেলায় বিজ্ঞান, স্থানীয় জ্ঞানের মিশ্রণের আহ্বান জানান</title>
       <link>https://www.voiceofstartup.bd/read/experts-call-for-blending-science-local-knowledge-to-tackle-climate-ri</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 06:03:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>হার বৃদ্ধি আপনার অর্থকে কীভাবে প্রভাবিত করবে তা এখানে।</description>
-    </item>
-    <item>
-      <title>এনভিডিয়া বস জেনসেন হুয়াং $১ বেতনে সম্মত হয়েছেন, $১৮৯ মিলিয়ন স্টক বাজেয়াপ্ত করেছেন</title>
-      <link>https://www.voiceofstartup.bd/read/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-st</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-st</guid>
-      <pubDate>Thu, 10 Dec 2026 06:02:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>হুয়াং ১১ নভেম্বর, ২০২৬-এ কোম্পানির আচরণবিধি লঙ্ঘনের জন্য পদত্যাগ করেন, প্রায় $১৮৯ মিলিয়ন মূল্যের সমস্ত বিনিয়োগ না করা ইক্যুইটি পুরস্কার বাজেয়াপ্ত করেন</description>
     </item>
   </channel>
 </rss>
