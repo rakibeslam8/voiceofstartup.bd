@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/house-passes-bill-to-ban-us-imports-of-chinese-autos</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:03:06.797Z</news:publication_date>
+      <news:title>মার্কিন যুক্তরাষ্ট্রে চীনা গাড়ি আমদানি নিষিদ্ধ করার বিল পাস করেছে হাউস</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/house-passes-bill-to-ban-us-imports-of-chinese-autos</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:03:06.797Z</news:publication_date>
+      <news:title>House passes bill to ban US imports of Chinese autos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bandura-s-shanti-confectionery-has-a-tradition-of-130-years-what-s-ava</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:02:07.478Z</news:publication_date>
+      <news:title>১৩০ বছরের ঐতিহ্য ধরে রেখেছে বান্দুরার শান্তি মিষ্টান্ন ভান্ডার, কী পাওয়া যায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bandura-s-shanti-confectionery-has-a-tradition-of-130-years-what-s-ava</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:02:07.478Z</news:publication_date>
+      <news:title>Bandura&#39;s Shanti Confectionery has a tradition of 130 years, what&#39;s available</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ficci-urges-govt-to-speed-up-deregulation-reforms</loc>
     <news:news>
       <news:publication>
@@ -2308,28 +2352,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T08:32:07.006Z</news:publication_date>
       <news:title>Walton unveils lithium-powered Takyon e-bike</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxeev75tmak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:02:03.968Z</news:publication_date>
-      <news:title>সহজ আয়ের হাতছানি, সরকারি সিকিউরিটিজে বিনিয়োগ করতে চায় কৃষি ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxeev75tmak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:02:03.968Z</news:publication_date>
-      <news:title>Grabbing easy income, Krishi Bank wants to invest in government securities</news:title>
     </news:news>
   </url>
 </urlset>
