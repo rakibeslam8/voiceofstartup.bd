@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:02:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:31:07 GMT</lastBuildDate>
+    <item>
+      <title>Fed raises rates, sees more hikes coming; Warsh says inflation is too high</title>
+      <link>https://www.voiceofstartup.bd/en/read/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-hi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-hi</guid>
+      <pubDate>Thu, 10 Dec 2026 05:31:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The hike, which pushed the central bank&#39;s overnight interest rate to the 4.00%-4.25% range, was approved unanimously by a central bank united in the need for higher rates and now poised to keep borrowing costs elevated for longer.</description>
+    </item>
     <item>
       <title>Fed hikes interest rates to control inflation, bond yields fall, gold prices rise</title>
       <link>https://www.voiceofstartup.bd/en/read/fed-hikes-interest-rates-to-control-inflation-bond-yields-fall-gold-pr</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 13:02:06 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Microsoft has raised concerns that artificial intelligence systems are beginning to communicate in ways humans cannot understand, bringing fresh attention to “neuralese”.</description>
-    </item>
-    <item>
-      <title>Govt approves PPP plan to appoint international operator for Matarbari port</title>
-      <link>https://www.voiceofstartup.bd/en/read/govt-approves-ppp-plan-to-appoint-international-operator-for-matarbari</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/govt-approves-ppp-plan-to-appoint-international-operator-for-matarbari</guid>
-      <pubDate>Wed, 09 Dec 2026 12:32:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The move will allow Chittagong Port Authority (CPA) to complete construction without investing in terminal operating equipment.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-hi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:31:07.228Z</news:publication_date>
+      <news:title>ফেড রেট বাড়ায়, আরও হাইকস আসছে; ওয়ার্শ বলেছেন মুদ্রাস্ফীতি খুব বেশি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-hi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T05:31:07.228Z</news:publication_date>
+      <news:title>Fed raises rates, sees more hikes coming; Warsh says inflation is too high</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/fed-hikes-interest-rates-to-control-inflation-bond-yields-fall-gold-pr</loc>
     <news:news>
       <news:publication>
