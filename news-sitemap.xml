@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/reducing-tariffs-to-reasonable-levels-could-boost-revenue-gdp-growth-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:33:05.835Z</news:publication_date>
+      <news:title>যৌক্তিক মাত্রায় শুল্ক কমানো রাজস্ব, জিডিপি প্রবৃদ্ধি বাড়াতে পারে: বাণিজ্যমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/reducing-tariffs-to-reasonable-levels-could-boost-revenue-gdp-growth-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:33:05.835Z</news:publication_date>
+      <news:title>Reducing tariffs to reasonable levels could boost revenue, GDP growth: Commerce minister</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/online-servers-of-savings-cards-are-closed-services-including-purchase</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:32:05.482Z</news:publication_date>
+      <news:title>সঞ্চয়পত্রের অনলাইন সার্ভার বন্ধ, সঞ্চয়পত্র কেনা, ভাঙানোসহ সেবা বিঘ্নিত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/online-servers-of-savings-cards-are-closed-services-including-purchase</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:32:05.482Z</news:publication_date>
+      <news:title>Online servers of savings cards are closed, services including purchase and redemption of savings cards are disrupted</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/alone-or-together-know-the-benefits-of-a-joint-home-loan</loc>
     <news:news>
       <news:publication>
@@ -2308,28 +2352,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T10:02:06.671Z</news:publication_date>
       <news:title>November PMI signals economy&#39;s return to contraction amid labour unrest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-has-2500-tons-of-gold-in-its-reserves-the-country-with-the-fourt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:32:07.782Z</news:publication_date>
-      <news:title>চীনের ভান্ডারে আড়াই হাজার টন সোনা, ফ্রান্স ও ইতালিকে পেছনে ফেলে চতুর্থ সর্বোচ্চ সোনা মজুতকারী দেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-has-2500-tons-of-gold-in-its-reserves-the-country-with-the-fourt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:32:07.782Z</news:publication_date>
-      <news:title>China has 2500 tons of gold in its reserves, the country with the fourth highest gold reserves behind France and Italy</news:title>
     </news:news>
   </url>
 </urlset>
