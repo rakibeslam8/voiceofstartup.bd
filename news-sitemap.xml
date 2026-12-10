@@ -2332,26 +2332,4 @@
       <news:title>&#39;Discount Fest&#39; begins on Thursday, discounts up to 75%</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:32:06.081Z</news:publication_date>
-      <news:title>ইসলামী ব্যাংক সংকট সমাধানে রাজনৈতিক সমাধান প্রয়োজন: আহসান মনসুর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/political-solution-needed-to-resolve-islami-bank-crisis-ahsan-mansur</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:32:06.081Z</news:publication_date>
-      <news:title>Political solution needed to resolve Islami Bank crisis: Ahsan Mansur</news:title>
-    </news:news>
-  </url>
 </urlset>
