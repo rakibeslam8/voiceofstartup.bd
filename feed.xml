@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:04:12 GMT</lastBuildDate>
+    <item>
+      <title>বিশেষজ্ঞরা জলবায়ু ঝুঁকি মোকাবেলায় বিজ্ঞান, স্থানীয় জ্ঞানের মিশ্রণের আহ্বান জানান</title>
+      <link>https://www.voiceofstartup.bd/read/experts-call-for-blending-science-local-knowledge-to-tackle-climate-ri</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/experts-call-for-blending-science-local-knowledge-to-tackle-climate-ri</guid>
+      <pubDate>Thu, 10 Dec 2026 15:04:12 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিশেষজ্ঞ এবং শিক্ষাবিদরা ক্রমবর্ধমান জলবায়ু চ্যালেঞ্জ মোকাবেলায় বৈজ্ঞানিক উদ্ভাবন, আদিবাসী জ্ঞান এবং সম্প্রদায়-ভিত্তিক অভিযোজনকে একীভূত করার আহ্বান জানিয়েছেন।</description>
+    </item>
     <item>
       <title>FSRU রক্ষণাবেক্ষণের জন্য শুক্রবার গ্যাস সরবরাহ 400mmcfd কমে যাবে</title>
       <link>https://www.voiceofstartup.bd/read/gas-supply-to-fall-by-400mmcfd-on-friday-for-fsru-maintenance</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 06:02:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>হুয়াং ১১ নভেম্বর, ২০২৬-এ কোম্পানির আচরণবিধি লঙ্ঘনের জন্য পদত্যাগ করেন, প্রায় $১৮৯ মিলিয়ন মূল্যের সমস্ত বিনিয়োগ না করা ইক্যুইটি পুরস্কার বাজেয়াপ্ত করেন</description>
-    </item>
-    <item>
-      <title>ফেড রেট বাড়ায়, আরও হাইকস আসছে; ওয়ার্শ বলেছেন মুদ্রাস্ফীতি খুব বেশি</title>
-      <link>https://www.voiceofstartup.bd/read/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-hi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-hi</guid>
-      <pubDate>Thu, 10 Dec 2026 05:31:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>এই বৃদ্ধি, যা কেন্দ্রীয় ব্যাঙ্কের রাতারাতি সুদের হারকে ৪.০০%-৪.২৫% রেঞ্জে ঠেলে দিয়েছে, উচ্চ হারের প্রয়োজনে একত্রিত একটি কেন্দ্রীয় ব্যাঙ্ক সর্বসম্মতিক্রমে অনুমোদিত হয়েছিল এবং এখন ঋণ নেওয়ার খরচগুলিকে দীর্ঘ সময়ের জন্য উন্নীত রাখার জন্য প্রস্তুত।</description>
     </item>
   </channel>
 </rss>
