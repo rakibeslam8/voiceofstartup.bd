@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-pull-back-on-lending-despite-central-bank-s-rate-cut-push</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:02:08.728Z</news:publication_date>
+      <news:title>কেন্দ্রীয় ব্যাংকের রেট কমানোর চাপ সত্ত্বেও ব্যাংকগুলি ঋণ দেওয়া থেকে পিছিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-pull-back-on-lending-despite-central-bank-s-rate-cut-push</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:02:08.728Z</news:publication_date>
+      <news:title>Banks pull back on lending despite central bank’s rate-cut push</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/top-10-districts-in-poverty-but-bottom-10-in-expat-income-why</loc>
     <news:news>
       <news:publication>
