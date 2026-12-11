@@ -1892,26 +1892,4 @@
       <news:title>Charity activities of Asia&#39;s 10 billionaires and their families, who gave how much</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-students-freelancers-can-apply-to-redesign-govt-websites</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:03:03.558Z</news:publication_date>
-      <news:title>কিভাবে ছাত্র, ফ্রিল্যান্সাররা সরকারি ওয়েবসাইট রিডিজাইন করতে আবেদন করতে পারে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-students-freelancers-can-apply-to-redesign-govt-websites</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:03:03.558Z</news:publication_date>
-      <news:title>How students, freelancers can apply to redesign govt websites</news:title>
-    </news:news>
-  </url>
 </urlset>
