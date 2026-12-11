@@ -1804,26 +1804,4 @@
       <news:title>A Chinese and domestic owned company was given the responsibility of operating the Yamuna Bridge at a cost of 327 crores</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-apparel-exports-to-us-fall-2-29-in-jan-oct</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:03:05.044Z</news:publication_date>
-      <news:title>জানুয়ারি-অক্টোবরে যুক্তরাষ্ট্রে বাংলাদেশের পোশাক রপ্তানি ২.২৯% কমেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-apparel-exports-to-us-fall-2-29-in-jan-oct</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:03:05.044Z</news:publication_date>
-      <news:title>Bangladesh&#39;s apparel exports to US fall 2.29% in Jan-Oct</news:title>
-    </news:news>
-  </url>
 </urlset>
