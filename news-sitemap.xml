@@ -1716,48 +1716,4 @@
       <news:title>Banks reluctant to disburse BB&#39;s low-interest export funds: Business leaders</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-can-break-unused-lockers-for-three-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:33:05.253Z</news:publication_date>
-      <news:title>তিন বছর অব্যবহৃত লকার ভাঙতে পারবে ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-can-break-unused-lockers-for-three-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:33:05.253Z</news:publication_date>
-      <news:title>Bank can break unused lockers for three years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:32:08.527Z</news:publication_date>
-      <news:title>বিশ্বের মোট ঋণ ৩৭২ ট্রিলিয়ন ডলার, বাংলাদেশের জিডিপির ৭৪৩ গুণ বড়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-world-s-total-debt-is-372-trillion-dollars-743-times-the-gdp-of-ba</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:32:08.527Z</news:publication_date>
-      <news:title>The world&#39;s total debt is 372 trillion dollars, 743 times the GDP of Bangladesh</news:title>
-    </news:news>
-  </url>
 </urlset>
