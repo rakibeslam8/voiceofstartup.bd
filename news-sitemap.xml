@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/reserve-money-should-be-used-strategically</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:02:07.656Z</news:publication_date>
+      <news:title>রিজার্ভের অর্থ ব্যবহারে কৌশলী হতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/reserve-money-should-be-used-strategically</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:02:07.656Z</news:publication_date>
+      <news:title>Reserve money should be used strategically</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-total-deposits-in-the-bank-sector-are-tk-22-lakh-crore-20-percent</loc>
     <news:news>
       <news:publication>
@@ -2176,72 +2198,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T06:32:07.569Z</news:publication_date>
       <news:title>NMB Bank of Nepal to exchange experience with BRAC Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technolo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:04:05.911Z</news:publication_date>
-      <news:title>মার্কিন যুক্তরাষ্ট্রের অভিযোগ, চীনা সিইও এনভিডিয়া প্রযুক্তিকে চীনে নিয়ে যাওয়ার জন্য মেগাস্পিডের সাথে কাজ করেছেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technolo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:04:05.911Z</news:publication_date>
-      <news:title>US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-s-producer-prices-ease-for-first-time-in-four-months</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:03:05.249Z</news:publication_date>
-      <news:title>চীনের প্রযোজকের দাম চার মাসের মধ্যে প্রথমবারের মতো সহজ হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-s-producer-prices-ease-for-first-time-in-four-months</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:03:05.249Z</news:publication_date>
-      <news:title>China&#39;s producer prices ease for first time in four months</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-bank-account-has-increased-by-tk-9-lakh-crore-as-deposits-of-tk-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:02:09.544Z</news:publication_date>
-      <news:title>কোটি টাকার ব্যাংক হিসাব বেড়েছে, ৯ লাখ কোটি টাকা জমা দেড় লাখ হিসাবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-bank-account-has-increased-by-tk-9-lakh-crore-as-deposits-of-tk-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T06:02:09.544Z</news:publication_date>
-      <news:title>The bank account has increased by Tk 9 lakh crore as deposits of Tk 1.5 lakh</news:title>
     </news:news>
   </url>
 </urlset>
