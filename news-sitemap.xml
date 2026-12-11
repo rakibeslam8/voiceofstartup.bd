@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-new-export-product-is-soy-cake-starting-again-from-scratch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:02:10.882Z</news:publication_date>
+      <news:title>নতুন রপ্তানি পণ্য সয়া কেক, শূন্য থেকে আবার শুরু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-new-export-product-is-soy-cake-starting-again-from-scratch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:02:10.882Z</news:publication_date>
+      <news:title>The new export product is soy cake, starting again from scratch</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/celebrating-20-years-of-greatwall-ceramics</loc>
     <news:news>
       <news:publication>
@@ -2110,28 +2132,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:32:04.968Z</news:publication_date>
       <news:title>ADB cuts Bangladesh’s FY27 growth forecast to 3.5%, following IMF, World Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:03:03.524Z</news:publication_date>
-      <news:title>১৬ ডিসেম্বর ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করবেন রাষ্ট্রপতি ফখরুল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/president-fakhrul-to-inaugurate-dhaka-airport-third-terminal-on-16-dec</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:03:03.524Z</news:publication_date>
-      <news:title>President Fakhrul to inaugurate Dhaka airport third terminal on 16 December</news:title>
     </news:news>
   </url>
 </urlset>

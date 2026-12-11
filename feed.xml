@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:03:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:02:10 GMT</lastBuildDate>
+    <item>
+      <title>নতুন রপ্তানি পণ্য সয়া কেক, শূন্য থেকে আবার শুরু</title>
+      <link>https://www.voiceofstartup.bd/read/the-new-export-product-is-soy-cake-starting-again-from-scratch</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-new-export-product-is-soy-cake-starting-again-from-scratch</guid>
+      <pubDate>Fri, 11 Dec 2026 08:02:10 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>একসময় পুরোপুরি আমদানিনির্ভর ছিল। এখন দেশীয় কারখানার উৎপাদন সক্ষমতা চাহিদার চেয়েও ৫০ শতাংশ বেশি। ২০২১ সাল থেকে রপ্তানি শুরু। ২০২৪ সালে তা শূন্যে নেমে এসেছিল।</description>
+    </item>
     <item>
       <title>গ্রেটওয়াল সিরামিকের ২০ বছর পূর্তি উদ্‌যাপন</title>
       <link>https://www.voiceofstartup.bd/read/celebrating-20-years-of-greatwall-ceramics</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 14:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>চার ব্যবসায়ী হলেন আবুল খায়ের গ্রুপের পরিচালক মো. আবু সাঈদ চৌধুরী, সালমা গ্রুপের চেয়ারম্যান ও এমডি চৌধুরী মোহাম্মদ হানিফ শোয়েব, ট্রান্সকম গ্রুপের গ্রুপ সিইও সিমিন রহমান এবং প্রাণ-আরএফএল গ্রুপের পরিচালক (অর্থ) উজমা চৌধুরী।</description>
-    </item>
-    <item>
-      <title>কিশোরদের জন্য কি সত্যিই রাতের কারফিউ আনছে মেটা?</title>
-      <link>https://www.voiceofstartup.bd/read/is-meta-really-introducing-a-night-curfew-for-teens</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/is-meta-really-introducing-a-night-curfew-for-teens</guid>
-      <pubDate>Thu, 10 Dec 2026 14:03:11 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>মধ্যরাত থেকে সকাল ৬টা পর্যন্ত কিশোর-কিশোরীদের ফেসবুক ও ইনস্টাগ্রাম ব্যবহার সীমিত করতে মেটা রাতের কারফিউ আনছে—এমন খবর নিয়ে সম্প্রতি সামাজিক যোগাযোগমাধ্যমে আলোচনা চলছে। কিন্তু প্রতিষ্ঠানটি কি সত্যিই বিশ্বজুড়ে এমন বিধিনিষেধ আরোপের পরিকল্পনা করছে?</description>
     </item>
   </channel>
 </rss>
