@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:35:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:02:08 GMT</lastBuildDate>
+    <item>
+      <title>Govt plans 300MW fourth power plant at Barapukuria</title>
+      <link>https://www.voiceofstartup.bd/en/read/govt-plans-300mw-fourth-power-plant-at-barapukuria</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/govt-plans-300mw-fourth-power-plant-at-barapukuria</guid>
+      <pubDate>Fri, 11 Dec 2026 03:02:08 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Construction is scheduled to begin in July 2027 and finish by June 2031.</description>
+    </item>
     <item>
       <title>Over-reliance on bank loans hurting businesses: Finance minister</title>
       <link>https://www.voiceofstartup.bd/en/read/over-reliance-on-bank-loans-hurting-businesses-finance-minister</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 11:35:04 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Kodak is returning to microfilm manufacturing, promoting the technology long used to preserve newspapers and official records as a safeguard against cyberattacks and the loss of digital archives.</description>
-    </item>
-    <item>
-      <title>Bangladesh’s sustainable growth cannot rely on cheap labour: Finance minister</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-s-sustainable-growth-cannot-rely-on-cheap-labour-finance-mi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-s-sustainable-growth-cannot-rely-on-cheap-labour-finance-mi</guid>
-      <pubDate>Thu, 10 Dec 2026 11:33:06 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>Bangladesh cannot achieve sustainable growth by relying solely on cheap labour. Instead, it should enhance its economic resilience by increasing productivity and promoting technological innovation, Finance and Planning Minister Amir Khosru Mahmud Chowdhury said today</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:35:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:02:08 GMT</lastBuildDate>
+    <item>
+      <title>বড়পুকুরিয়ায় ৩০০ মেগাওয়াটের চতুর্থ বিদ্যুৎকেন্দ্রের পরিকল্পনা করছে সরকার</title>
+      <link>https://www.voiceofstartup.bd/read/govt-plans-300mw-fourth-power-plant-at-barapukuria</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-plans-300mw-fourth-power-plant-at-barapukuria</guid>
+      <pubDate>Fri, 11 Dec 2026 03:02:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>২০২৭ সালের জুলাই মাসে নির্মাণ শুরু হবে এবং ২০৩১ সালের জুনের মধ্যে শেষ হবে।</description>
+    </item>
     <item>
       <title>ব্যাংকঋণে অতিনির্ভরতায় ক্ষতিগ্রস্ত হচ্ছে ব্যবসা: অর্থমন্ত্রী</title>
       <link>https://www.voiceofstartup.bd/read/over-reliance-on-bank-loans-hurting-businesses-finance-minister</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 11:35:04 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>সাইবার হামলা ও ডিজিটাল আর্কাইভ হারানোর ঝুঁকি থেকে সুরক্ষা দিতে আবার মাইক্রোফিল্ম উৎপাদনে ফিরছে কোডাক। সংবাদপত্র ও সরকারি নথি সংরক্ষণে প্রযুক্তিটি দীর্ঘদিন ব্যবহৃত হয়েছে।</description>
-    </item>
-    <item>
-      <title>সস্তা শ্রমে ভর করে টেকসই প্রবৃদ্ধি সম্ভব নয়: অর্থমন্ত্রী</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-s-sustainable-growth-cannot-rely-on-cheap-labour-finance-mi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-s-sustainable-growth-cannot-rely-on-cheap-labour-finance-mi</guid>
-      <pubDate>Thu, 10 Dec 2026 11:33:06 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>শুধু সস্তা শ্রমের ওপর নির্ভর করে বাংলাদেশ টেকসই প্রবৃদ্ধি অর্জন করতে পারবে না বলে মন্তব্য করেছেন অর্থ ও পরিকল্পনামন্ত্রী আমির খসরু মাহমুদ চৌধুরী। উৎপাদনশীলতা বাড়ানো ও প্রযুক্তিগত উদ্ভাবনের ওপর জোর দিয়েছেন তিনি।</description>
     </item>
   </channel>
 </rss>
