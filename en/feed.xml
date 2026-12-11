@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:32:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:32:10 GMT</lastBuildDate>
+    <item>
+      <title>Moody&#39;s report did not reduce credit rating, says Finance Ministry</title>
+      <link>https://www.voiceofstartup.bd/en/read/moody-s-report-did-not-reduce-credit-rating-says-finance-ministry</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/moody-s-report-did-not-reduce-credit-rating-says-finance-ministry</guid>
+      <pubDate>Fri, 11 Dec 2026 13:32:10 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The Ministry of Finance said that while the Moody&#39;s report highlights the weakness of the banking sector, it is not a new assessment of the country&#39;s sovereign credit quality. Last year&#39;s report had the same assessment.</description>
+    </item>
     <item>
       <title>Envoy Textiles approves 32.5% cash dividend</title>
       <link>https://www.voiceofstartup.bd/en/read/envoy-textiles-approves-32-5-cash-dividend</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 14:34:14 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Singapore&#39;s Changi Airport is investigating a cybersecurity breach that may have exposed the personal information of about 1.7 million passengers, including passport details, after hackers gained unauthorised access to one of its cloud-based computing environments.</description>
-    </item>
-    <item>
-      <title>BB sells $89 million more to ease forex pressure</title>
-      <link>https://www.voiceofstartup.bd/en/read/bb-sells-89-million-more-to-ease-forex-pressure</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bb-sells-89-million-more-to-ease-forex-pressure</guid>
-      <pubDate>Thu, 10 Dec 2026 14:33:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Since September 15 this year, the central bank has sold more than $1.19 billion</description>
     </item>
   </channel>
 </rss>
