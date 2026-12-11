@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/celebrating-20-years-of-greatwall-ceramics</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:03:10.633Z</news:publication_date>
+      <news:title>গ্রেটওয়াল সিরামিকের ২০ বছর পূর্তি উদ্‌যাপন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/celebrating-20-years-of-greatwall-ceramics</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:03:10.633Z</news:publication_date>
+      <news:title>Celebrating 20 years of Greatwall Ceramics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/laxfo-has-launched-a-new-ceiling-fan-with-a-10-year-warranty</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:02:08.809Z</news:publication_date>
+      <news:title>১০ বছরের ওয়ারেন্টিসহ নতুন সিলিং ফ্যান আনল ল্যাক্সফো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/laxfo-has-launched-a-new-ceiling-fan-with-a-10-year-warranty</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:02:08.809Z</news:publication_date>
+      <news:title>Laxfo has launched a new ceiling fan with a 10-year warranty</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/reserve-money-should-be-used-strategically</loc>
     <news:news>
       <news:publication>
