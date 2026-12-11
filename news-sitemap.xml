@@ -2002,48 +2002,4 @@
       <news:title>Govt has no plan to phase out feature phones: PM&#39;s adviser</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bsec-fines-former-sonali-paper-officials-tk-113-crore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:04:03.826Z</news:publication_date>
-      <news:title>সোনালী কাগজের সাবেক কর্মকর্তাদের ১১৩ কোটি টাকা জরিমানা করেছে বিএসইসি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bsec-fines-former-sonali-paper-officials-tk-113-crore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:04:03.826Z</news:publication_date>
-      <news:title>BSEC fines former Sonali Paper officials Tk 113 crore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/meta-loses-court-fight-against-eu-ban-on-targeted-advertising</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:03:06.033Z</news:publication_date>
-      <news:title>লক্ষ্যযুক্ত বিজ্ঞাপনে EU নিষেধাজ্ঞার বিরুদ্ধে আদালতের লড়াইয়ে হেরেছে মেটা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/meta-loses-court-fight-against-eu-ban-on-targeted-advertising</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:03:06.033Z</news:publication_date>
-      <news:title>Meta loses court fight against EU ban on targeted advertising</news:title>
-    </news:news>
-  </url>
 </urlset>
