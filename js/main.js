@@ -1315,19 +1315,33 @@
     document.head.appendChild(s);
   })();
 
-  /* ---------- Back button: return to the exact scroll position ----------
-     Lists (news, companies, topics) are drawn after the page loads, so the browser's own restore lands too high.
-     We remember the position per page and, on Back/Forward, wait until the page is tall enough, then jump there
-     (instantly, ignoring the smooth-scroll CSS). Stops as soon as the reader touches the page. */
+  /* ---------- Back button: return to the exact place you were reading ----------
+     Lists (news, companies, topics) are drawn after the page loads and web fonts arrive late, so heights above the reader change
+     while the page settles. We therefore remember WHAT the reader was looking at (the first visible link in the main area and how far
+     from the top of the screen it was), plus the plain pixel position as a fallback. On Back/Forward we keep that item at the same
+     place on screen until the layout is calm (or the reader touches the page). Jumps are instant (no smooth scrolling). */
   (function () {
     if (!("scrollRestoration" in history) || /^#\//.test(location.hash)) return;           // hash-route apps (competition, account, admin, PR) manage their own scrolling
-    const KEY = "vosb-scroll-v1", id = () => location.pathname + location.search;
+    const KEY = "vosb-scroll-v2", id = () => location.pathname + location.search;
     const read = () => { try { return JSON.parse(sessionStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } };
+    const root = () => document.querySelector("main") || document.body;
+    const links = (h) => Array.prototype.filter.call(root().querySelectorAll("a[href]"), (a) => a.getAttribute("href") === h);
+    function anchor() {                                                                    // first link of the main area that is on screen
+      const all = root().querySelectorAll("a[href]");
+      for (let k = 0; k < all.length; k++) {
+        const r = all[k].getBoundingClientRect();
+        if (r.height > 4 && r.bottom > 60 && r.top < window.innerHeight - 60) {
+          const h = all[k].getAttribute("href"), same = links(h);
+          return { h: h, n: same.indexOf(all[k]), off: Math.round(r.top) };
+        }
+      }
+      return null;
+    }
     let armed = false, timer = 0;
     const save = () => {
       if (!armed) return;
       try {
-        const m = read(); m[id()] = { y: Math.round(window.pageYOffset || 0), t: Date.now() };
+        const m = read(); m[id()] = { y: Math.round(window.pageYOffset || 0), a: anchor(), t: Date.now() };
         const ks = Object.keys(m); if (ks.length > 40) ks.sort((a, b) => m[a].t - m[b].t).slice(0, ks.length - 40).forEach((k) => delete m[k]);
         sessionStorage.setItem(KEY, JSON.stringify(m));
       } catch (e) {}
@@ -1343,31 +1357,41 @@
     if (!want || !(want.y > 40) || Date.now() - want.t > 6 * 3600 * 1000) { armed = true; return; }
     try { history.scrollRestoration = "manual"; } catch (e) {}
     const y = want.y, t0 = Date.now();
-    let done = false, jumped = 0, mo, iv;
+    let done = false, lastFix = 0, iv, ro, mo;
     const jump = (v) => {
       const de = document.documentElement, old = de.style.scrollBehavior;
-      de.style.scrollBehavior = "auto"; window.scrollTo(0, v); de.style.scrollBehavior = old;
+      de.style.scrollBehavior = "auto"; window.scrollTo(0, Math.max(0, v)); de.style.scrollBehavior = old;
     };
     const maxY = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
     const stop = () => {
       if (done) return; done = true;
-      clearInterval(iv); if (mo) mo.disconnect();
+      clearInterval(iv); if (mo) mo.disconnect(); if (ro) ro.disconnect();
       ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => window.removeEventListener(ev, stop, true));
       armed = true;
     };
     ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => window.addEventListener(ev, stop, { capture: true, passive: true }));
+    const target = () => {                                                                 // where the page should be scrolled to right now, or null if not ready
+      if (want.a) {
+        const el = links(want.a.h)[want.a.n];
+        if (el) return (window.pageYOffset || 0) + el.getBoundingClientRect().top - want.a.off;
+      }
+      return maxY() >= y - 2 ? y : null;
+    };
     const tick = () => {
       if (done) return;
-      const elapsed = Date.now() - t0;
-      if (maxY() >= y - 2) {
-        if (Math.abs((window.pageYOffset || 0) - y) > 2) jump(y);                       // keep correcting while the layout above is still settling
-        if (!jumped) jumped = Date.now();
-        if (Date.now() - jumped > 1500) stop();
-      } else if (elapsed > 7000) { jump(maxY()); stop(); }                             // the page never got that tall: go as far as we can
-      if (elapsed > 9000) stop();
+      const elapsed = Date.now() - t0, tg = target();
+      if (tg !== null) {
+        if (Math.abs((window.pageYOffset || 0) - tg) > 2 && tg <= maxY() + 2) { jump(tg); lastFix = Date.now(); }
+        if (!lastFix) lastFix = Date.now();
+        // calm = nothing had to be corrected for 2 s, and the web fonts have arrived
+        const fontsOk = !document.fonts || document.fonts.status === "loaded";
+        if (Date.now() - lastFix > 2000 && fontsOk && document.readyState === "complete") stop();
+      } else if (elapsed > 7000) { jump(maxY()); stop(); }                                // the page never got that tall: go as far as we can
+      if (elapsed > 12000) stop();
     };
     iv = setInterval(tick, 80);
     try { mo = new MutationObserver(tick); mo.observe(document.documentElement, { childList: true, subtree: true }); } catch (e) {}
+    try { ro = new ResizeObserver(tick); ro.observe(document.documentElement); } catch (e) {}   // heights changing (fonts, images) re-trigger the correction at once
     tick();
   })();
 
