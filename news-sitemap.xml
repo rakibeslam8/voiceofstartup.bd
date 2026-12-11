@@ -2046,26 +2046,4 @@
       <news:title>Dhaka Bank to raise Tk 300 crore through preference shares</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/in-the-current-financial-year-gdp-growth-is-3-5-percent-inflation-is-9</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:02:09.027Z</news:publication_date>
-      <news:title>চলতি অর্থবছরে জিডিপি প্রবৃদ্ধি সাড়ে ৩ শতাংশ, মূল্যস্ফীতি সাড়ে ৯ শতাংশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/in-the-current-financial-year-gdp-growth-is-3-5-percent-inflation-is-9</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:02:09.027Z</news:publication_date>
-      <news:title>In the current financial year, GDP growth is 3.5 percent, inflation is 9.5 percent</news:title>
-    </news:news>
-  </url>
 </urlset>
