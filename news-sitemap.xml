@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-price-of-gold-fell-by-tk-5-thousand-in-the-morning-and-increased-b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:02:08.079Z</news:publication_date>
+      <news:title>সোনার দাম ভরিতে সকালে কমল ৫ হাজার টাকা, বিকেলে বাড়ল আড়াই হাজার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-price-of-gold-fell-by-tk-5-thousand-in-the-morning-and-increased-b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:02:08.079Z</news:publication_date>
+      <news:title>The price of gold fell by Tk 5 thousand in the morning and increased by Tk 2.5 thousand in the afternoon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/economic-recovery-needs-time-and-partnership-khosru</loc>
     <news:news>
       <news:publication>
@@ -1780,50 +1802,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T15:04:06.202Z</news:publication_date>
       <news:title>Microcredit regulatory body sets loan ceilings of Tk50 lakh for small manufacturing enterprises</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/if-you-don-t-open-the-locker-for-three-years-you-will-lose-your-wealth</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:03:07.692Z</news:publication_date>
-      <news:title>তিন বছর লকার না খুললে কি সম্পদ হারাবেন, কী বলছে বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/if-you-don-t-open-the-locker-for-three-years-you-will-lose-your-wealth</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:03:07.692Z</news:publication_date>
-      <news:title>If you don&#39;t open the locker for three years, you will lose your wealth, what is Bangladesh Bank saying?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/a-chinese-and-domestic-owned-company-was-given-the-responsibility-of-o</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:02:05.135Z</news:publication_date>
-      <news:title>৩২৭ কোটি টাকায় যমুনা সেতু পরিচালনার দায়িত্ব পেল চীনা ও দেশীয় মালিকানার প্রতিষ্ঠান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/a-chinese-and-domestic-owned-company-was-given-the-responsibility-of-o</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:02:05.135Z</news:publication_date>
-      <news:title>A Chinese and domestic owned company was given the responsibility of operating the Yamuna Bridge at a cost of 327 crores</news:title>
     </news:news>
   </url>
 </urlset>
