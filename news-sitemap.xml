@@ -1936,48 +1936,4 @@
       <news:title>FDI investment scheme: your chance to become an investment ambassador for Bangladesh</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/new-york-times-sues-spacexsi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:34:03.920Z</news:publication_date>
-      <news:title>নিউইয়র্ক টাইমস SpaceXSI এর বিরুদ্ধে মামলা করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/new-york-times-sues-spacexsi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:34:03.920Z</news:publication_date>
-      <news:title>New York Times sues SpaceXSI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/trump-admin-to-hire-ai-savvy-cybersecurity-engineers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:33:04.011Z</news:publication_date>
-      <news:title>ট্রাম্প প্রশাসক এআই-বুদ্ধিমান সাইবার সিকিউরিটি ইঞ্জিনিয়ারদের নিয়োগ দেবেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/trump-admin-to-hire-ai-savvy-cybersecurity-engineers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:33:04.011Z</news:publication_date>
-      <news:title>Trump admin to hire AI-savvy cybersecurity engineers</news:title>
-    </news:news>
-  </url>
 </urlset>
