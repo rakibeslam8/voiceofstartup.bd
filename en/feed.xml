@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:32:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:32:05 GMT</lastBuildDate>
+    <item>
+      <title>Economic recovery needs time and partnership: Khosru</title>
+      <link>https://www.voiceofstartup.bd/en/read/economic-recovery-needs-time-and-partnership-khosru</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/economic-recovery-needs-time-and-partnership-khosru</guid>
+      <pubDate>Fri, 11 Dec 2026 14:32:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>He says inflation has fallen from 9.6% to 8.4% despite the Middle East war&#39;s pressure, and projects a trillion-dollar economy by 2034.</description>
+    </item>
     <item>
       <title>Moody&#39;s report did not reduce credit rating, says Finance Ministry</title>
       <link>https://www.voiceofstartup.bd/en/read/moody-s-report-did-not-reduce-credit-rating-says-finance-ministry</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 14:35:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The UNFPA official said Bangladesh must translate its demographic advantage into measurable development outcomes through coordinated policies and time-bound actions, as the opportunity would not remain open indefinitely.</description>
-    </item>
-    <item>
-      <title>Personal data of 1.7 million passengers exposed in Singapore’s Changi Airport cyberattack</title>
-      <link>https://www.voiceofstartup.bd/en/read/personal-data-of-1-7-million-passengers-exposed-in-singapore-s-changi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/personal-data-of-1-7-million-passengers-exposed-in-singapore-s-changi</guid>
-      <pubDate>Thu, 10 Dec 2026 14:34:14 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Singapore&#39;s Changi Airport is investigating a cybersecurity breach that may have exposed the personal information of about 1.7 million passengers, including passport details, after hackers gained unauthorised access to one of its cloud-based computing environments.</description>
     </item>
   </channel>
 </rss>
