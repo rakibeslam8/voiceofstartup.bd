@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:02:06 GMT</lastBuildDate>
+    <item>
+      <title>ব্যাংক খাতে মোট আমানত ২২ লাখ কোটি টাকা, ২০ শতাংশই মতিঝিল ও গুলশানে</title>
+      <link>https://www.voiceofstartup.bd/read/the-total-deposits-in-the-bank-sector-are-tk-22-lakh-crore-20-percent</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-total-deposits-in-the-bank-sector-are-tk-22-lakh-crore-20-percent</guid>
+      <pubDate>Fri, 11 Dec 2026 05:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>দেশের মধ্যে সবচেয়ে বেশি ব্যাংক আমানত রয়েছে রাজধানীর মতিঝিলে। এরপর রয়েছে গুলশান ও চট্টগ্রামের ডবলমুরিং। দেশের মোট ব্যাংক আমানতের ৩৯ শতাংশই কেন্দ্রীভূত ১০টি থানায়।</description>
+    </item>
     <item>
       <title>কেন্দ্রীয় ব্যাংকের রেট কমানোর চাপ সত্ত্বেও ব্যাংকগুলি ঋণ দেওয়া থেকে পিছিয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/banks-pull-back-on-lending-despite-central-bank-s-rate-cut-push</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 13:31:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>হাটবাজার</description>
-    </item>
-    <item>
-      <title>ইএসজি নীতি প্রকাশে ব্র্যাক, ইস্টার্ন ও সিটি ব্যাংকের স্কোর ১০-এ ২.৮</title>
-      <link>https://www.voiceofstartup.bd/read/brac-bank-eastern-city-score-2-8-out-of-10-on-esg-policy-disclosure</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/brac-bank-eastern-city-score-2-8-out-of-10-on-esg-policy-disclosure</guid>
-      <pubDate>Thu, 10 Dec 2026 13:02:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>প্রকাশ্য পরিবেশগত, সামাজিক ও সুশাসন (ইএসজি) নীতিতে দেশের শীর্ষ রেটিংয়ের তিন বেসরকারি ব্যাংকের গড় স্কোর ১০-এর মধ্যে ২.৮ বলে উঠে এসেছে নতুন এক মূল্যায়নে।</description>
     </item>
   </channel>
 </rss>
