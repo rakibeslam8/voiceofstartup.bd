@@ -1914,26 +1914,4 @@
       <news:title>How students, freelancers can apply to redesign govt websites</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/fdi-investment-scheme-your-chance-to-become-an-investment-ambassador-f</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:02:06.435Z</news:publication_date>
-      <news:title>এফডিআই বিনিয়োগ স্কিম: আপনার বাংলাদেশের জন্য বিনিয়োগ দূত হওয়ার সুযোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/fdi-investment-scheme-your-chance-to-become-an-investment-ambassador-f</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:02:06.435Z</news:publication_date>
-      <news:title>FDI investment scheme: your chance to become an investment ambassador for Bangladesh</news:title>
-    </news:news>
-  </url>
 </urlset>
