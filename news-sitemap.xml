@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/google-s-senior-official-showed-how-frugal-a-person-can-be</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:03:06.513Z</news:publication_date>
+      <news:title>একটা মানুষ কতটা সঞ্চয়ী হতে পারে দেখালেন গুগলের বড় কর্মকর্তা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/google-s-senior-official-showed-how-frugal-a-person-can-be</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:03:06.513Z</news:publication_date>
+      <news:title>Google&#39;s senior official showed how frugal a person can be</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/no-winter-relief-as-vegetable-prices-soar-in-capital-markets-most-sell</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:02:04.874Z</news:publication_date>
+      <news:title>রাজধানীর বাজারে সবজির দাম বেড়ে যাওয়ায় শীতে স্বস্তি নেই; সবচেয়ে বেশি বিক্রি হচ্ছে ১০০ টাকা/কেজির উপরে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/no-winter-relief-as-vegetable-prices-soar-in-capital-markets-most-sell</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T18:02:04.874Z</news:publication_date>
+      <news:title>No winter relief as vegetable prices soar in capital markets; most selling above Tk100/kg</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-price-of-gold-fell-by-tk-5-thousand-in-the-morning-and-increased-b</loc>
     <news:news>
       <news:publication>
@@ -1560,50 +1604,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T18:05:05.438Z</news:publication_date>
       <news:title>Put country, people first</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-meets-its-match-the-rising-cost-of-money</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T18:03:05.245Z</news:publication_date>
-      <news:title>AI এর মিল পূরণ করে। টাকার দাম বাড়ছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-meets-its-match-the-rising-cost-of-money</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T18:03:05.245Z</news:publication_date>
-      <news:title>AI meets its match. The rising cost of money</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/sugar-mills-bleed-as-farmers-turn-to-more-profitable-crops</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T18:02:14.628Z</news:publication_date>
-      <news:title>কৃষকরা অধিক লাভজনক ফসলের দিকে ঝুঁকে পড়ায় চিনিকলগুলো রক্তপাত করছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/sugar-mills-bleed-as-farmers-turn-to-more-profitable-crops</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T18:02:14.628Z</news:publication_date>
-      <news:title>Sugar mills bleed as farmers turn to more profitable crops</news:title>
     </news:news>
   </url>
 </urlset>
