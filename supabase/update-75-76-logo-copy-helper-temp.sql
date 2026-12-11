@@ -10,8 +10,7 @@ delete from vault.secrets where name = 'logo_copy_once';
 
 -- Third use (11 Dec 2026): update_79 created the same temporary helper (secret logo_copy_once + logo_copy_secret_ok + _logo_copy_run) and the edge function was redeployed
 -- with a one-time secret check. Two covers were copied (ACI Limited, Paperfly). The function is a 410 stub again (v6, verify_jwt on).
--- update_80 (the drops below) was SENT but the database tool waited for a confirmation that was not answered, so the helpers were still present at the time of writing.
--- Run once to finish the clean-up (safe, idempotent):
+-- update_80 (the drops below) was confirmed and applied on 11 Dec 2026 ~08:32 Dhaka: 0 helper functions and 0 secrets left. Nothing to run again.
 drop function if exists public._logo_copy_run(jsonb);
 drop function if exists public.logo_copy_secret_ok(text);
 delete from vault.secrets where name = 'logo_copy_once';
