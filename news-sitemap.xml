@@ -2222,26 +2222,4 @@
       <news:title>The bank account has increased by Tk 9 lakh crore as deposits of Tk 1.5 lakh</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/area-wise-fixed-vat-for-shops-businesses-planned</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T04:32:06.930Z</news:publication_date>
-      <news:title>দোকান, ব্যবসার জন্য এলাকাভিত্তিক নির্দিষ্ট ভ্যাট পরিকল্পিত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/area-wise-fixed-vat-for-shops-businesses-planned</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T04:32:06.930Z</news:publication_date>
-      <news:title>Area-wise fixed VAT for shops, businesses planned</news:title>
-    </news:news>
-  </url>
 </urlset>
