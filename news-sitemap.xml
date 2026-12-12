@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/patenga-container-terminal-cargo-handling-surges-nearly-80-in-jul-nov</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:03:04.282Z</news:publication_date>
+      <news:title>পতেঙ্গা কন্টেইনার টার্মিনাল কার্গো হ্যান্ডলিং জুলাই-নভেম্বরে প্রায় ৮০% বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/patenga-container-terminal-cargo-handling-surges-nearly-80-in-jul-nov</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:03:04.282Z</news:publication_date>
+      <news:title>Patenga Container Terminal cargo handling surges nearly 80% in Jul-Nov</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/path-to-1-trillion-economy-by-2034-challenging-but-attainable-titumir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:02:05.664Z</news:publication_date>
+      <news:title>২০৩৪ সালের মধ্যে $১ ট্রিলিয়ন অর্থনীতির পথ চ্যালেঞ্জিং কিন্তু অর্জনযোগ্য: তিতুমীর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/path-to-1-trillion-economy-by-2034-challenging-but-attainable-titumir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:02:05.664Z</news:publication_date>
+      <news:title>Path to $1 trillion economy by 2034 challenging but attainable: Titumir</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/icb-to-seek-five-year-extension-for-beximco-sukuk</loc>
     <news:news>
       <news:publication>
