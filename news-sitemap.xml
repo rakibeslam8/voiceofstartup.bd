@@ -1320,26 +1320,4 @@
       <news:title>Half of the buyers in Nawabganj&#39;s Bandura market are women</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/here-is-how-the-latest-rate-hike-will-impact-your-money</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:03:07.387Z</news:publication_date>
-      <news:title>সর্বশেষ হার বৃদ্ধি আপনার অর্থকে কীভাবে প্রভাবিত করবে তা এখানে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/here-is-how-the-latest-rate-hike-will-impact-your-money</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:03:07.387Z</news:publication_date>
-      <news:title>Here is how the latest rate hike will impact your money</news:title>
-    </news:news>
-  </url>
 </urlset>
