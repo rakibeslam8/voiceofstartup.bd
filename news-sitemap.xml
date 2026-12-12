@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:02:07.337Z</news:publication_date>
+      <news:title>ইরান যুদ্ধ ঠেকাতে মার্কিন হাউস ভোটে তেল পড়েছে, নেতানিয়াহুর প্রস্থান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:02:07.337Z</news:publication_date>
+      <news:title>Oil falls on US House vote to curb Iran war, Netanyahu departure</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/esg-the-dilemma-facing-bangladesh-s-exporters</loc>
     <news:news>
       <news:publication>
