@@ -1276,26 +1276,4 @@
       <news:title>250-year-old Bandura Bazaar was once a hub of river trade</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/reducing-tariffs-to-reasonable-levels-could-boost-revenue-gdp-growth-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:33:05.835Z</news:publication_date>
-      <news:title>শুল্ক যৌক্তিক করলে বাড়তে পারে রাজস্ব ও জিডিপি প্রবৃদ্ধি: বাণিজ্যমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/reducing-tariffs-to-reasonable-levels-could-boost-revenue-gdp-growth-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:33:05.835Z</news:publication_date>
-      <news:title>Reducing tariffs to reasonable levels could boost revenue, GDP growth: Commerce minister</news:title>
-    </news:news>
-  </url>
 </urlset>
