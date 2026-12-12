@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-prepares-for-us-tariff-hearing-on-jan-25</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:36:07.444Z</news:publication_date>
+      <news:title>সরকার ২৫ জানুয়ারী মার্কিন শুল্ক শুনানির জন্য প্রস্তুত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-prepares-for-us-tariff-hearing-on-jan-25</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:36:07.444Z</news:publication_date>
+      <news:title>Govt prepares for US tariff hearing on Jan 25</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/food-price-risks-persist-for-bangladesh-amid-hormuz-disruption</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:34:05.619Z</news:publication_date>
+      <news:title>হরমুজ বিপর্যয়ের মধ্যে বাংলাদেশের জন্য খাদ্য মূল্যের ঝুঁকি রয়ে গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/food-price-risks-persist-for-bangladesh-amid-hormuz-disruption</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:34:05.619Z</news:publication_date>
+      <news:title>Food price risks persist for Bangladesh amid Hormuz disruption</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-bets-on-chip-rentals-over-sales</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:33:06.725Z</news:publication_date>
+      <news:title>Nvidia বিক্রয়ের চেয়ে চিপ ভাড়ার উপর বাজি ধরেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-bets-on-chip-rentals-over-sales</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:33:06.725Z</news:publication_date>
+      <news:title>Nvidia bets on chip rentals over sales</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bkash-tops-most-loved-brand-list</loc>
     <news:news>
       <news:publication>
