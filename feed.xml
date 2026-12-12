@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:02:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:32:10 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশের অর্থনীতিতে তিন চ্যালেঞ্জ দেখছেন নোবেল বিজয়ী অর্থনীতিবিদ মাইকেল ক্রেমার</title>
+      <link>https://www.voiceofstartup.bd/read/nobel-laureate-economist-michael-cramer-sees-three-challenges-in-bangl</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nobel-laureate-economist-michael-cramer-sees-three-challenges-in-bangl</guid>
+      <pubDate>Sat, 12 Dec 2026 10:32:10 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>মাইকেল ক্রেমার বলেন, বাংলাদেশ বিশ্বের অন্যতম বিস্ময় হয়ে উঠেছে। অগ্রগতির দিক থেকে দেশটি বিশ্বের কাছে একটি মডেল হিসেবে বিবেচিত হয়েছে।</description>
+    </item>
     <item>
       <title>Rancon বাংলাদেশে ইলেকট্রিক স্কুটার চালু করতে Yadea এর সাথে অংশীদারিত্ব করেছে</title>
       <link>https://www.voiceofstartup.bd/read/rancon-partners-with-yadea-to-launch-electric-scooters-in-bangladesh</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 18:09:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>রিসার্চ অ্যান্ড পলিসি ইন্টিগ্রেশন ফর ডেভেলপমেন্টের (র‍্যাপিড) নতুন গবেষণা বলছে, শুল্ক ব্যাপক হারে কমালে বাংলাদেশ ২৪০ কোটি ডলার পর্যন্ত রাজস্ব হারাতে পারে, যা আমদানি থেকে আদায় করা করের প্রায় এক-চতুর্থাংশ।</description>
-    </item>
-    <item>
-      <title>সততাই সর্বোত্তম পন্থা, তবে শর্ত প্রযোজ্য</title>
-      <link>https://www.voiceofstartup.bd/read/honesty-is-the-best-policy-terms-and-conditions-apply</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/honesty-is-the-best-policy-terms-and-conditions-apply</guid>
-      <pubDate>Thu, 10 Dec 2026 18:08:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>এক কৃষকের দুটি গাধা ছিল। একটি বিনা অভিযোগে সব বোঝা বইত, অন্যটি নড়তেই চাইত না। তাই কৃষক প্রথমটির বোঝা দ্বিগুণ করে দিলেন। আমাদের দেশে সারি দীর্ঘ হয় শুধু তাঁদের জন্যই, যাঁরা সারিতে দাঁড়ান।</description>
     </item>
   </channel>
 </rss>
