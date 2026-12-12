@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-wages-of-garment-workers-cannot-be-increased-by-less-than-tk-2-tho</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:32:10.192Z</news:publication_date>
+      <news:title>পোশাকশ্রমিকের মজুরি ২ হাজার টাকার কম বাড়তে পারবে না, হিসাব হবে যেভাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-wages-of-garment-workers-cannot-be-increased-by-less-than-tk-2-tho</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:32:10.192Z</news:publication_date>
+      <news:title>The wages of garment workers cannot be increased by less than Tk 2 thousand, the calculation will be as follows</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/walton-hi-tech-sets-5-january-record-date-for-780-234-share-allotment</loc>
     <news:news>
       <news:publication>
@@ -1010,28 +1032,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T17:02:05.687Z</news:publication_date>
       <news:title>AAAB holds storytelling session for advertising professionals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-responds-to-moody-s-banking-report-with-15-point-reform-agenda</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:32:11.317Z</news:publication_date>
-      <news:title>মুডিসের ব্যাংকিং প্রতিবেদনের জবাবে ১৫ দফা সংস্কার কর্মসূচি দিল সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-responds-to-moody-s-banking-report-with-15-point-reform-agenda</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:32:11.317Z</news:publication_date>
-      <news:title>Govt responds to Moody&#39;s banking report with 15-point reform agenda</news:title>
     </news:news>
   </url>
 </urlset>
