@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:02:08 GMT</lastBuildDate>
+    <item>
+      <title>জিডিপিতে এসএমই অবদান ৬০ শতাংশে উন্নীত করার লক্ষ্য সরকারের: মুক্তাদির</title>
+      <link>https://www.voiceofstartup.bd/read/govt-aims-to-raise-sme-contribution-to-gdp-to-60-muktadir</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-aims-to-raise-sme-contribution-to-gdp-to-60-muktadir</guid>
+      <pubDate>Sat, 12 Dec 2026 20:02:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>মাহদি আমিন বলেছেন যে সরকার পরিবার এবং কৃষক কার্ডের পাশাপাশি স্বাস্থ্য, প্রবাসী এবং জাতীয় কার্ড চালু করার পরিকল্পনা করছে।</description>
+    </item>
     <item>
       <title>পতেঙ্গা কন্টেইনার টার্মিনাল কার্গো হ্যান্ডলিং জুলাই-নভেম্বরে প্রায় ৮০% বেড়েছে</title>
       <link>https://www.voiceofstartup.bd/read/patenga-container-terminal-cargo-handling-surges-nearly-80-in-jul-nov</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 06:33:09 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>৫ ডিসেম্বর, আন্তর্জাতিক পোশাকের ব্র্যান্ড এবং খুচরা বিক্রেতারা ঢাকায় বাণিজ্যমন্ত্রী খন্দকার আবদুল মুক্তাদিরের সাথে দেখা করে, পোশাক শ্রমিকদের জন্য বার্ষিক মুদ্রাস্ফীতি-সংযুক্ত মজুরি সমন্বয় এবং উত্পাদনশীলতা বাড়াতে অটোমেশন, প্রযুক্তি এবং দক্ষতায় আরও বিনিয়োগের প্রস্তাব দেয়।</description>
-    </item>
-    <item>
-      <title>আগস্টের পর বিশ্ববাজারে তেলের দাম সর্বনিম্ন, ব্যারেলপ্রতি দাম ৮৫ ডলার</title>
-      <link>https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-is-the-lowest-since-august-the-pr</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-is-the-lowest-since-august-the-pr</guid>
-      <pubDate>Sat, 12 Dec 2026 06:32:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>মধ্যপ্রাচ্যের যুদ্ধের অবসানের সম্ভাবনায় বিশ্ববাজারে জ্বালানি তেলের দাম ৬ শতাংশ কমেছে। এতে নিত্যপণ্যের ব্যয় কমার আশা তৈরি হলেও সরবরাহব্যবস্থার সংকট এখনো কাটেনি।</description>
     </item>
   </channel>
 </rss>
