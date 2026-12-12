@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:32:08 GMT</lastBuildDate>
+    <item>
+      <title>এক দশকে দেশের ৩০০ রপ্তানিকারক ব্যবসা থেকে হারিয়ে গেছে</title>
+      <link>https://www.voiceofstartup.bd/read/in-a-decade-300-exporters-of-the-country-have-gone-out-of-business</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/in-a-decade-300-exporters-of-the-country-have-gone-out-of-business</guid>
+      <pubDate>Sat, 12 Dec 2026 02:32:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্যবসায়ীরা বলছেন, ব্যাংকগুলো সেভাবে সহায়তা করছে না। ফলে জটিল পরিস্থিতির মুখোমুখি হতে হচ্ছে অনেক ক্ষুদ্র ও মাঝারি প্রতিষ্ঠানকে।</description>
+    </item>
     <item>
       <title>অর্থনৈতিক মন্দার কারণে চট্টগ্রাম বন্দরের কনটেইনার ট্রাফিক ৪.৭% কমেছে</title>
       <link>https://www.voiceofstartup.bd/read/economic-slowdown-cuts-chattogram-port-container-traffic-by-4-7</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 16:02:08 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>অর্থ মন্ত্রণালয় আজ জানিয়েছে, আন্তর্জাতিক ঋণমান সংস্থা মুডিস ব্যাংক খাতের সমস্যাগুলোকে ‘গুরুতর’ বলে উল্লেখ করেছে এবং সরকার সেগুলো সমাধানে কাজ করছে।</description>
-    </item>
-    <item>
-      <title>বাংলাদেশের চাকরির বাজারে পিছিয়ে পড়ছেন নারীরা</title>
-      <link>https://www.voiceofstartup.bd/read/women-losing-ground-in-bangladesh-s-job-market</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/women-losing-ground-in-bangladesh-s-job-market</guid>
-      <pubDate>Thu, 10 Dec 2026 15:32:07 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>এলডিসি থেকে উত্তরণের আগে নিরাপদ কর্মক্ষেত্র, শিশুযত্ন ও নিরাপদ পরিবহনকে অর্থনৈতিক অবকাঠামোর অংশ হিসেবে বিবেচনার আহ্বান জানিয়েছে র‍্যাপিড।</description>
     </item>
   </channel>
 </rss>

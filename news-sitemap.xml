@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/in-a-decade-300-exporters-of-the-country-have-gone-out-of-business</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T02:32:08.326Z</news:publication_date>
+      <news:title>এক দশকে দেশের ৩০০ রপ্তানিকারক ব্যবসা থেকে হারিয়ে গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/in-a-decade-300-exporters-of-the-country-have-gone-out-of-business</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T02:32:08.326Z</news:publication_date>
+      <news:title>In a decade, 300 exporters of the country have gone out of business</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/economic-slowdown-cuts-chattogram-port-container-traffic-by-4-7</loc>
     <news:news>
       <news:publication>
@@ -1428,28 +1450,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T02:33:05.458Z</news:publication_date>
       <news:title>OpenAI reveals extent of ChatGPT&#39;s water, electricity consumption</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/oqt-agrees-to-supply-only-14-of-32-contracted-lng-cargoes-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T02:32:06.467Z</news:publication_date>
-      <news:title>OQT ২০২৭ সালে চুক্তিবদ্ধ ৩২টি এলএনজি কার্গোর মধ্যে মাত্র ১৪টি সরবরাহ করতে সম্মত হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/oqt-agrees-to-supply-only-14-of-32-contracted-lng-cargoes-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T02:32:06.467Z</news:publication_date>
-      <news:title>OQT agrees to supply only 14 of 32 contracted LNG cargoes in 2027</news:title>
     </news:news>
   </url>
 </urlset>
