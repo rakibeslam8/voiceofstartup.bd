@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/icb-to-seek-five-year-extension-for-beximco-sukuk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:05:07.840Z</news:publication_date>
+      <news:title>বেক্সিমকো সুকুকের জন্য পাঁচ বছরের মেয়াদ বাড়াতে চাইছে আইসিবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/icb-to-seek-five-year-extension-for-beximco-sukuk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:05:07.840Z</news:publication_date>
+      <news:title>ICB to seek five-year extension for Beximco sukuk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/eu-business-climate-worsened-for-7th-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:04:06.558Z</news:publication_date>
+      <news:title>ইইউ ব্যবসার পরিবেশ ৭ তম বছরের জন্য খারাপ হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/eu-business-climate-worsened-for-7th-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:04:06.558Z</news:publication_date>
+      <news:title>EU business climate worsened for 7th year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/iea-sees-smaller-oil-surplus-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:03:04.119Z</news:publication_date>
+      <news:title>IEA ২০২৭ সালে ছোট তেল উদ্বৃত্ত দেখে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/iea-sees-smaller-oil-surplus-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:03:04.119Z</news:publication_date>
+      <news:title>IEA sees smaller oil surplus in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/industrial-licensing-reforms-face-implementation-test</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:02:07.943Z</news:publication_date>
+      <news:title>শিল্প লাইসেন্স সংস্কার বাস্তবায়ন পরীক্ষার সম্মুখীন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/industrial-licensing-reforms-face-implementation-test</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:02:07.943Z</news:publication_date>
+      <news:title>Industrial licensing reforms face implementation test</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/square-set-to-take-a-scoop-of-over-tk-3-000cr-ice-cream-market</loc>
     <news:news>
       <news:publication>
@@ -1054,72 +1142,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T18:07:07.882Z</news:publication_date>
       <news:title>Beauty’s long road from stigma to recognition</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/invest-bangladesh-board-gets-four-business-heavyweights</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:06:06.746Z</news:publication_date>
-      <news:title>ইনভেস্ট বাংলাদেশের বোর্ডে চার শীর্ষ ব্যবসায়ী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/invest-bangladesh-board-gets-four-business-heavyweights</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:06:06.746Z</news:publication_date>
-      <news:title>Invest Bangladesh board gets four business heavyweights</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/revenue-collection-falls-0-5-in-q1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:05:05.337Z</news:publication_date>
-      <news:title>প্রথম প্রান্তিকে রাজস্ব আদায় কমল ০.৫%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/revenue-collection-falls-0-5-in-q1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:05:05.337Z</news:publication_date>
-      <news:title>Revenue collection falls 0.5% in Q1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/btrc-backs-meta-running-own-network-hubs-without-licence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:02:05.200Z</news:publication_date>
-      <news:title>লাইসেন্স ছাড়াই মেটার নিজস্ব নেটওয়ার্ক হাবে সায় বিটিআরসির</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/btrc-backs-meta-running-own-network-hubs-without-licence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:02:05.200Z</news:publication_date>
-      <news:title>BTRC backs Meta running own network hubs without licence</news:title>
     </news:news>
   </url>
 </urlset>
