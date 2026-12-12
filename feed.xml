@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:01:10 GMT</lastBuildDate>
+    <item>
+      <title>পুঁজি সংহতি, এফডিআই, শিল্প বৈচিত্র্যকরণ চাকরি সৃষ্টির চাবিকাঠি: তানভীর</title>
+      <link>https://www.voiceofstartup.bd/read/capital-mobilisation-fdi-industry-diversification-key-to-job-creation</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/capital-mobilisation-fdi-industry-diversification-key-to-job-creation</guid>
+      <pubDate>Sat, 12 Dec 2026 13:01:10 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>তিনি নিম্ন-আয়ের পরিবারের জন্য লক্ষ্যযুক্ত সহায়তার পাশাপাশি অনুমানযোগ্য, খরচ-প্রতিফলিত শক্তির শুল্কের পক্ষে কথা বলেন।</description>
+    </item>
     <item>
       <title>ব্যাংকিং, জ্বালানি, রাজস্ব সংগ্রহ বাংলাদেশের চ্যালেঞ্জের শীর্ষে: নোবেল বিজয়ী ক্রেমার</title>
       <link>https://www.voiceofstartup.bd/read/banking-energy-revenue-mobilisation-top-bangladesh-s-challenges-nobel</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 18:35:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>উচ্চ সুদের চাপ এড়াতে ব্যবসায়ীদের বন্ড ও শেয়ারবাজার থেকে অর্থ সংগ্রহের আহ্বান জানিয়েছেন আমীর খসরু</description>
-    </item>
-    <item>
-      <title>ওষুধ রপ্তানিতে ৫ বছরে ৫ বিলিয়ন ডলারের লক্ষ্য অর্জনে লাগবে ১৫ বছর</title>
-      <link>https://www.voiceofstartup.bd/read/it-will-take-15-years-to-achieve-the-target-of-5-billion-dollars-in-5</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/it-will-take-15-years-to-achieve-the-target-of-5-billion-dollars-in-5</guid>
-      <pubDate>Thu, 10 Dec 2026 18:33:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>পিআরআইয়ের কর্মশালা</description>
     </item>
   </channel>
 </rss>
