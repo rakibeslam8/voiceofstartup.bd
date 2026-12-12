@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/postal-department-will-not-renew-contract-with-cash-what-is-the-future</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:02:13.252Z</news:publication_date>
+      <news:title>নগদের সঙ্গে চুক্তি নবায়ন করবে না ডাক বিভাগ, নগদের ভবিষ্যৎ কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/postal-department-will-not-renew-contract-with-cash-what-is-the-future</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:02:13.252Z</news:publication_date>
+      <news:title>Postal department will not renew contract with cash, what is the future of cash?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nobel-laureate-economist-michael-cramer-sees-three-challenges-in-bangl</loc>
     <news:news>
       <news:publication>
@@ -1230,50 +1252,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T11:32:07.096Z</news:publication_date>
       <news:title>Bandura&#39;s weekly haat and bazaar trade Tk 500 crore a year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/savings-certificate-server-expected-to-resume-by-13-dec-after-security</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:03:06.402Z</news:publication_date>
-      <news:title>নিরাপত্তা জোরদারের পর ১৩ ডিসেম্বরের মধ্যে চালু হতে পারে সঞ্চয়পত্রের সার্ভার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/savings-certificate-server-expected-to-resume-by-13-dec-after-security</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:03:06.402Z</news:publication_date>
-      <news:title>Savings certificate server expected to resume by 13 Dec after security upgrade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/need-to-make-tariff-structure-simple-rational-and-business-friendly-co</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:02:07.370Z</news:publication_date>
-      <news:title>শুল্ককাঠামো সহজ, যৌক্তিক ও ব্যবসাবান্ধব করা জরুরি: বাণিজ্যমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/need-to-make-tariff-structure-simple-rational-and-business-friendly-co</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:02:07.370Z</news:publication_date>
-      <news:title>Make tariff structure simple and business-friendly: Commerce minister</news:title>
     </news:news>
   </url>
 </urlset>
