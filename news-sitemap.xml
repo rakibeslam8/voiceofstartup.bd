@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/esg-the-dilemma-facing-bangladesh-s-exporters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:33:09.489Z</news:publication_date>
+      <news:title>ইএসজি: বাংলাদেশের রপ্তানিকারকদের মুখোমুখি দ্বিধা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/esg-the-dilemma-facing-bangladesh-s-exporters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:33:09.489Z</news:publication_date>
+      <news:title>ESG: The dilemma facing Bangladesh’s exporters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-price-of-oil-in-the-world-market-is-the-lowest-since-august-the-pr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:32:09.098Z</news:publication_date>
+      <news:title>আগস্টের পর বিশ্ববাজারে তেলের দাম সর্বনিম্ন, ব্যারেলপ্রতি দাম ৮৫ ডলার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-price-of-oil-in-the-world-market-is-the-lowest-since-august-the-pr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:32:09.098Z</news:publication_date>
+      <news:title>The price of oil in the world market is the lowest since August, the price of 85 dollars per barrel</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21</loc>
     <news:news>
       <news:publication>
