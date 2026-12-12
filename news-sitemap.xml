@@ -1386,26 +1386,4 @@
       <news:title>Fed raises rates, sees more hikes coming; Warsh says inflation is too high</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/fed-hikes-interest-rates-to-control-inflation-bond-yields-fall-gold-pr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:02:14.801Z</news:publication_date>
-      <news:title>মূল্যস্ফীতি নিয়ন্ত্রণে সুদহার বাড়াল ফেড, উল্টো কমল বন্ডের সুদ, বাড়ল সোনার দাম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/fed-hikes-interest-rates-to-control-inflation-bond-yields-fall-gold-pr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:02:14.801Z</news:publication_date>
-      <news:title>Fed hikes interest rates to control inflation, bond yields fall, gold prices rise</news:title>
-    </news:news>
-  </url>
 </urlset>
