@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/rancon-partners-with-yadea-to-launch-electric-scooters-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:02:04.604Z</news:publication_date>
+      <news:title>Rancon বাংলাদেশে ইলেকট্রিক স্কুটার চালু করতে Yadea এর সাথে অংশীদারিত্ব করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rancon-partners-with-yadea-to-launch-electric-scooters-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:02:04.604Z</news:publication_date>
+      <news:title>Rancon partners with Yadea to launch electric scooters in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/modhumoti-bank-celebrates-tk-200-crore-milestone-in-agent-banking</loc>
     <news:news>
       <news:publication>
@@ -1296,28 +1318,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T09:32:05.482Z</news:publication_date>
       <news:title>Savings certificate server down, disrupting purchases and encashment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/alone-or-together-know-the-benefits-of-a-joint-home-loan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:02:11.722Z</news:publication_date>
-      <news:title>একা নাকি দুজন মিলে, জানুন যৌথ হোম লোনের সুবিধা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/alone-or-together-know-the-benefits-of-a-joint-home-loan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:02:11.722Z</news:publication_date>
-      <news:title>Alone or together, know the benefits of a joint home loan</news:title>
     </news:news>
   </url>
 </urlset>

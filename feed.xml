@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:03:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:02:04 GMT</lastBuildDate>
+    <item>
+      <title>Rancon বাংলাদেশে ইলেকট্রিক স্কুটার চালু করতে Yadea এর সাথে অংশীদারিত্ব করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/rancon-partners-with-yadea-to-launch-electric-scooters-in-bangladesh</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/rancon-partners-with-yadea-to-launch-electric-scooters-in-bangladesh</guid>
+      <pubDate>Sat, 12 Dec 2026 09:02:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>Rancon ইলেকট্রিক ভেহিকেল লিমিটেড চীনের বৈদ্যুতিক যানবাহন প্রস্তুতকারক Yadea-এর সাথে অংশীদারিত্বের মাধ্যমে পাঁচটি মডেল প্রবর্তন করে বাংলাদেশে একটি নতুন ইলেকট্রিক টু-হুইলার ব্র্যান্ড মডার্ন লঞ্চ করেছে।</description>
+    </item>
     <item>
       <title>মধুমতি ব্যাংক এজেন্ট ব্যাংকিংয়ে ২০০ কোটি টাকার মাইলফলক উদযাপন করেছে</title>
       <link>https://www.voiceofstartup.bd/read/modhumoti-bank-celebrates-tk-200-crore-milestone-in-agent-banking</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 18:08:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>এক কৃষকের দুটি গাধা ছিল। একটি বিনা অভিযোগে সব বোঝা বইত, অন্যটি নড়তেই চাইত না। তাই কৃষক প্রথমটির বোঝা দ্বিগুণ করে দিলেন। আমাদের দেশে সারি দীর্ঘ হয় শুধু তাঁদের জন্যই, যাঁরা সারিতে দাঁড়ান।</description>
-    </item>
-    <item>
-      <title>গঞ্জনা থেকে স্বর্ণপদক: বিউটি বেগমের দীর্ঘ লড়াই</title>
-      <link>https://www.voiceofstartup.bd/read/beauty-s-long-road-from-stigma-to-recognition</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/beauty-s-long-road-from-stigma-to-recognition</guid>
-      <pubDate>Thu, 10 Dec 2026 18:07:07 GMT</pubDate>
-      <category>লাইফস্টাইল</category>
-      <description>জয়পুরহাটের ক্ষেতলাল উপজেলার বজরবরাহী গ্রামের ৪৩ বছর বয়সী বিউটি বেগম যে কাজের জন্য ২৫ বছর ধরে গ্রামবাসীর উপহাস, অবহেলা ও সমালোচনা সয়েছেন, সেই কাজেই পেলেন জাতীয় স্বর্ণপদক।</description>
     </item>
   </channel>
 </rss>
