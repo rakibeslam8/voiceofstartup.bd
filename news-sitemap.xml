@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/banking-energy-revenue-mobilisation-top-bangladesh-s-challenges-nobel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:32:05.459Z</news:publication_date>
+      <news:title>ব্যাংকিং, জ্বালানি, রাজস্ব সংগ্রহ বাংলাদেশের চ্যালেঞ্জের শীর্ষে: নোবেল বিজয়ী ক্রেমার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banking-energy-revenue-mobilisation-top-bangladesh-s-challenges-nobel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:32:05.459Z</news:publication_date>
+      <news:title>Banking, energy, revenue mobilisation top Bangladesh&#39;s challenges: Nobel laureate Kremer</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nrbc-bank-holds-annual-aml-cft-conference</loc>
     <news:news>
       <news:publication>
@@ -1186,28 +1208,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T13:02:07.806Z</news:publication_date>
       <news:title>BRAC Bank, Eastern, City score 2.8 out of 10 on ESG policy disclosure</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/households-businesses-and-states-cash-crunch-everywhere-titumir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:32:08.299Z</news:publication_date>
-      <news:title>পরিবার, ব্যবসাপ্রতিষ্ঠান ও রাষ্ট্র—সবখানেই নগদ অর্থের সংকট: তিতুমীর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/households-businesses-and-states-cash-crunch-everywhere-titumir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:32:08.299Z</news:publication_date>
-      <news:title>Households, businesses, state all strapped for cash: Titumir</news:title>
     </news:news>
   </url>
 </urlset>
