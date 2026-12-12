@@ -1210,26 +1210,4 @@
       <news:title>Bandura&#39;s river-borne timber trade still holds on</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brac-bank-eastern-city-score-2-8-out-of-10-on-esg-policy-disclosure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:02:07.806Z</news:publication_date>
-      <news:title>ইএসজি নীতি প্রকাশে ব্র্যাক, ইস্টার্ন ও সিটি ব্যাংকের স্কোর ১০-এ ২.৮</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brac-bank-eastern-city-score-2-8-out-of-10-on-esg-policy-disclosure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:02:07.806Z</news:publication_date>
-      <news:title>BRAC Bank, Eastern, City score 2.8 out of 10 on ESG policy disclosure</news:title>
-    </news:news>
-  </url>
 </urlset>
