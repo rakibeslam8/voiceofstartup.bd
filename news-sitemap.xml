@@ -1298,26 +1298,4 @@
       <news:title>Reducing tariffs to reasonable levels could boost revenue, GDP growth: Commerce minister</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/online-servers-of-savings-cards-are-closed-services-including-purchase</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:32:05.482Z</news:publication_date>
-      <news:title>সঞ্চয়পত্রের অনলাইন সার্ভার বন্ধ, সঞ্চয়পত্র কেনা, ভাঙানোসহ সেবা বিঘ্নিত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/online-servers-of-savings-cards-are-closed-services-including-purchase</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:32:05.482Z</news:publication_date>
-      <news:title>Savings certificate server down, disrupting purchases and encashment</news:title>
-    </news:news>
-  </url>
 </urlset>
