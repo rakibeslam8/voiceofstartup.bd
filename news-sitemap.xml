@@ -1254,26 +1254,4 @@
       <news:title>Make tariff structure simple and business-friendly: Commerce minister</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-250-year-old-bandura-bazaar-was-once-the-center-of-maritime-trade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:02:10.168Z</news:publication_date>
-      <news:title>আড়াই শ বছরের পুরোনো বান্দুরা বাজার, একসময় ছিল নৌ-বাণিজ্যের কেন্দ্র</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-250-year-old-bandura-bazaar-was-once-the-center-of-maritime-trade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:02:10.168Z</news:publication_date>
-      <news:title>250-year-old Bandura Bazaar was once a hub of river trade</news:title>
-    </news:news>
-  </url>
 </urlset>
