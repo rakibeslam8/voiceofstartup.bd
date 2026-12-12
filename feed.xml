@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:31:06 GMT</lastBuildDate>
+    <item>
+      <title>কিভাবে US Fed হার বৃদ্ধি বাংলাদেশের অর্থনৈতিক নীতির কক্ষকে সংকুচিত করতে পারে</title>
+      <link>https://www.voiceofstartup.bd/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</guid>
+      <pubDate>Sat, 12 Dec 2026 07:31:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশ ৫২ মাসে প্রথমবারের মতো মূল্যস্ফীতি ৮ শতাংশের নিচে নিয়ে এসেছে। ইউএস ফেডারেল রিজার্ভ এটিকে সেখানে রাখা কঠিন করে তুলতে পারে। ফেড ৯ ডিসেম্বর তার বেঞ্চমার্ক হার এক চতুর্থাংশ শতাংশ পয়েন্ট বাড়িয়ে ৪% -৪.২৫% এ উন্নীত করেছে, এই বছর এটি দ্বিতীয় বৃদ্ধি পেয়েছে এবং ২০২৭ সালে আরও দুটি ইঙ্গিত দিয়েছে</description>
+    </item>
     <item>
       <title>ইরান যুদ্ধ ঠেকাতে মার্কিন হাউস ভোটে তেল পড়েছে, নেতানিয়াহুর প্রস্থান</title>
       <link>https://www.voiceofstartup.bd/read/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 18:05:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>চলতি ২০২৬-২৭ অর্থবছরের প্রথম প্রান্তিকে সরকারের রাজস্ব আদায় কমেছে। এতে উচ্চাভিলাষী বার্ষিক লক্ষ্যমাত্রা অর্জন নিয়ে উদ্বেগ তৈরি হয়েছে।</description>
-    </item>
-    <item>
-      <title>লাইসেন্স ছাড়াই মেটার নিজস্ব নেটওয়ার্ক হাবে সায় বিটিআরসির</title>
-      <link>https://www.voiceofstartup.bd/read/btrc-backs-meta-running-own-network-hubs-without-licence</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/btrc-backs-meta-running-own-network-hubs-without-licence</guid>
-      <pubDate>Thu, 10 Dec 2026 18:02:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সরকারের অনুমোদন সাপেক্ষে প্রচলিত টেলিকম লাইসেন্স ছাড়াই ফেসবুক, ইনস্টাগ্রাম ও হোয়াটসঅ্যাপের মূল প্রতিষ্ঠান মেটাকে দেশে নিজস্ব নেটওয়ার্ক হাব স্থাপন ও পরিচালনার সুযোগ দিতে উদ্যোগ নিয়েছে টেলিযোগাযোগ নিয়ন্ত্রক সংস্থা।</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:31:06.574Z</news:publication_date>
+      <news:title>কিভাবে US Fed হার বৃদ্ধি বাংলাদেশের অর্থনৈতিক নীতির কক্ষকে সংকুচিত করতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:31:06.574Z</news:publication_date>
+      <news:title>How US Fed rate hike may narrow Bangladesh&#39;s economic policy room</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure</loc>
     <news:news>
       <news:publication>

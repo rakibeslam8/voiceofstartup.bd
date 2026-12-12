@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:31:06 GMT</lastBuildDate>
+    <item>
+      <title>How US Fed rate hike may narrow Bangladesh&#39;s economic policy room</title>
+      <link>https://www.voiceofstartup.bd/en/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</guid>
+      <pubDate>Sat, 12 Dec 2026 07:31:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh has just brought inflation below 8% for the first time in 52 months. The US Federal Reserve may have made it harder to keep it there. The Fed on 9 December raised its benchmark rate by a quarter percentage point to 4%-4.25%, its second increase this year, and signalled two more in 2027. T</description>
+    </item>
     <item>
       <title>Oil falls on US House vote to curb Iran war, Netanyahu departure</title>
       <link>https://www.voiceofstartup.bd/en/read/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 18:05:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The government’s revenue collection declined in the first quarter of the current fiscal year (FY27), raising concerns about its ability to meet an ambitious annual target.</description>
-    </item>
-    <item>
-      <title>BTRC backs Meta running own network hubs without licence</title>
-      <link>https://www.voiceofstartup.bd/en/read/btrc-backs-meta-running-own-network-hubs-without-licence</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/btrc-backs-meta-running-own-network-hubs-without-licence</guid>
-      <pubDate>Thu, 10 Dec 2026 18:02:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh’s telecom regulator has moved to let Meta -- the parent company of Facebook, Instagram and WhatsApp -- set up and run its own network hubs in the country without a conventional telecom licence, subject to government approval.</description>
     </item>
   </channel>
 </rss>
