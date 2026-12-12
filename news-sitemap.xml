@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bkash-tops-most-loved-brand-list</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:02:05.172Z</news:publication_date>
+      <news:title>সবচেয়ে প্রিয় ব্র্যান্ডের তালিকায় বিকাশ শীর্ষে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bkash-tops-most-loved-brand-list</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:02:05.172Z</news:publication_date>
+      <news:title>bKash tops most-loved brand list</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-wages-of-garment-workers-cannot-be-increased-by-less-than-tk-2-tho</loc>
     <news:news>
       <news:publication>
@@ -1010,28 +1032,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T18:02:05.200Z</news:publication_date>
       <news:title>BTRC backs Meta running own network hubs without licence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/aaab-holds-storytelling-session-for-advertising-professionals</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:02:05.687Z</news:publication_date>
-      <news:title>বিজ্ঞাপন পেশাজীবীদের জন্য এএএবির স্টোরিটেলিং সেশন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/aaab-holds-storytelling-session-for-advertising-professionals</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:02:05.687Z</news:publication_date>
-      <news:title>AAAB holds storytelling session for advertising professionals</news:title>
     </news:news>
   </url>
 </urlset>
