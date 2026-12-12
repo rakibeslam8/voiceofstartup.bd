@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:02:06 GMT</lastBuildDate>
+    <item>
+      <title>Nobel laureate Kremer flags three key challenges to Bangladesh’s growth</title>
+      <link>https://www.voiceofstartup.bd/en/read/nobel-laureate-kremer-flags-three-key-challenges-to-bangladesh-s-growt</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/nobel-laureate-kremer-flags-three-key-challenges-to-bangladesh-s-growt</guid>
+      <pubDate>Sat, 12 Dec 2026 14:02:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Nobel laureate Michael Kremer identified three major macroeconomic challenges for Bangladesh: restoring financial sector stability, putting the energy sector on a sustainable footing and mobilising domestic revenue.</description>
+    </item>
     <item>
       <title>Capital mobilisation, FDI, industry diversification key to job creation: Tanvir</title>
       <link>https://www.voiceofstartup.bd/en/read/capital-mobilisation-fdi-industry-diversification-key-to-job-creation</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 03:02:08 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Construction is scheduled to begin in July 2027 and finish by June 2031.</description>
-    </item>
-    <item>
-      <title>Over-reliance on bank loans hurting businesses: Finance minister</title>
-      <link>https://www.voiceofstartup.bd/en/read/over-reliance-on-bank-loans-hurting-businesses-finance-minister</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/over-reliance-on-bank-loans-hurting-businesses-finance-minister</guid>
-      <pubDate>Thu, 10 Dec 2026 18:35:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Amir Khosru urges businesses to tap bonds and the stock market to beat high borrowing costs</description>
     </item>
   </channel>
 </rss>
