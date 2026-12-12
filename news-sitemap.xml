@@ -1166,26 +1166,4 @@
       <news:title>BSEC allows fresh compensation claims against four defunct brokers</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dcci-for-stronger-trade-ties-with-chile</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:32:07.772Z</news:publication_date>
-      <news:title>চিলির সঙ্গে বাণিজ্য সম্পর্ক জোরদার চায় ডিসিসিআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dcci-for-stronger-trade-ties-with-chile</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:32:07.772Z</news:publication_date>
-      <news:title>DCCI for stronger trade ties with Chile</news:title>
-    </news:news>
-  </url>
 </urlset>
