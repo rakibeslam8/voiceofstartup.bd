@@ -1364,26 +1364,4 @@
       <news:title>Bandura&#39;s Shanti Confectionery has a tradition of 130 years, what&#39;s available</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ficci-urges-govt-to-speed-up-deregulation-reforms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:33:03.943Z</news:publication_date>
-      <news:title>FICCI ডিরেগুলেশন সংস্কার দ্রুত করার জন্য সরকারকে অনুরোধ করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ficci-urges-govt-to-speed-up-deregulation-reforms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:33:03.943Z</news:publication_date>
-      <news:title>FICCI urges govt to speed up deregulation reforms</news:title>
-    </news:news>
-  </url>
 </urlset>
