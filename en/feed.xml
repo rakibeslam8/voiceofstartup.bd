@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:32:07 GMT</lastBuildDate>
+    <item>
+      <title>Economic slowdown cuts Chattogram Port container traffic by 4.7%</title>
+      <link>https://www.voiceofstartup.bd/en/read/economic-slowdown-cuts-chattogram-port-container-traffic-by-4-7</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/economic-slowdown-cuts-chattogram-port-container-traffic-by-4-7</guid>
+      <pubDate>Sat, 12 Dec 2026 01:32:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The port handled 1,428,527 twenty-foot equivalent units (TEUs) between July and November, down from 1,499,153 TEUs in the same period of FY2025-26, according to Chittagong Port Authority (CPA) data</description>
+    </item>
     <item>
       <title>Google&#39;s senior official showed how frugal a person can be</title>
       <link>https://www.voiceofstartup.bd/en/read/google-s-senior-official-showed-how-frugal-a-person-can-be</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 15:32:07 GMT</pubDate>
       <category>Market Insights</category>
       <description>RAPID urges safe workplaces, childcare and safe transport as part of economic infrastructure ahead of LDC graduation</description>
-    </item>
-    <item>
-      <title>Experts call for blending science, local knowledge to tackle climate risks</title>
-      <link>https://www.voiceofstartup.bd/en/read/experts-call-for-blending-science-local-knowledge-to-tackle-climate-ri</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/experts-call-for-blending-science-local-knowledge-to-tackle-climate-ri</guid>
-      <pubDate>Thu, 10 Dec 2026 15:04:12 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Experts and academicians have called for integrating scientific innovation, indigenous knowledge and community-based adaptation to address growing climate challenges.</description>
     </item>
   </channel>
 </rss>
