@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/modhumoti-bank-celebrates-tk-200-crore-milestone-in-agent-banking</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T08:03:09.062Z</news:publication_date>
+      <news:title>মধুমতি ব্যাংক এজেন্ট ব্যাংকিংয়ে ২০০ কোটি টাকার মাইলফলক উদযাপন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/modhumoti-bank-celebrates-tk-200-crore-milestone-in-agent-banking</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T08:03:09.062Z</news:publication_date>
+      <news:title>Modhumoti Bank celebrates Tk 200 crore milestone in agent banking</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/even-though-the-product-is-finished-the-price-of-kouta-does-not-decrea</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T08:02:12.471Z</news:publication_date>
+      <news:title>পণ্য শেষ তবু কৌটার কদর কমে না, বছরে এক কোটির বেশি নকশার কৌটা বিক্রি করে সিলভার ক্রেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/even-though-the-product-is-finished-the-price-of-kouta-does-not-decrea</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T08:02:12.471Z</news:publication_date>
+      <news:title>Even though the product is finished, the price of Kouta does not decrease, Silver Crane sells more than one crore designs of Kouta in a year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</loc>
     <news:news>
       <news:publication>
@@ -1318,50 +1362,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T08:32:08.900Z</news:publication_date>
       <news:title>Buy Tk 600 per kg, show 45 for export, what is the secret</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/house-passes-bill-to-ban-us-imports-of-chinese-autos</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:03:06.797Z</news:publication_date>
-      <news:title>মার্কিন যুক্তরাষ্ট্রে চীনা গাড়ি আমদানি নিষিদ্ধ করার বিল পাস করেছে হাউস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/house-passes-bill-to-ban-us-imports-of-chinese-autos</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:03:06.797Z</news:publication_date>
-      <news:title>House passes bill to ban US imports of Chinese autos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bandura-s-shanti-confectionery-has-a-tradition-of-130-years-what-s-ava</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:02:07.478Z</news:publication_date>
-      <news:title>১৩০ বছরের ঐতিহ্য ধরে রেখেছে বান্দুরার শান্তি মিষ্টান্ন ভান্ডার, কী পাওয়া যায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bandura-s-shanti-confectionery-has-a-tradition-of-130-years-what-s-ava</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:02:07.478Z</news:publication_date>
-      <news:title>Bandura&#39;s Shanti Confectionery has a tradition of 130 years, what&#39;s available</news:title>
     </news:news>
   </url>
 </urlset>
