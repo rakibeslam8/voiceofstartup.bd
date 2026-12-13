@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shah-cement-wins-best-brand-award-2026-for-eighth-time</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:33:03.038Z</news:publication_date>
+      <news:title>শাহ সিমেন্ট অষ্টমবারের মতো ‘বেস্ট ব্র্যান্ড অ্যাওয়ার্ড ২০২৬’ জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shah-cement-wins-best-brand-award-2026-for-eighth-time</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:33:03.038Z</news:publication_date>
+      <news:title>Shah Cement wins ‘Best Brand Award 2026’ for eighth time</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/mastercard-honours-21-organisations-at-excellence-awards</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:32:04.916Z</news:publication_date>
+      <news:title>মাস্টারকার্ড এক্সিলেন্স অ্যাওয়ার্ডে ২১টি প্রতিষ্ঠানকে সম্মানিত করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/mastercard-honours-21-organisations-at-excellence-awards</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:32:04.916Z</news:publication_date>
+      <news:title>Mastercard honours 21 organisations at Excellence Awards</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/elon-musk-called-bill-gates-a-devil-liar-what-is-the-dispute-about</loc>
     <news:news>
       <news:publication>
