@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investme</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:33:06.762Z</news:publication_date>
+      <news:title>খামার শুল্ক ছাড়, বিনিয়োগের প্রতিশ্রুতি সহ কানাডা ভারতের সাথে বাণিজ্য চুক্তি অর্জন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investme</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:33:06.762Z</news:publication_date>
+      <news:title>Canada clinches India trade deal with farm tariff concessions, investment pledges</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/diversifying-the-export-basket</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:32:08.636Z</news:publication_date>
+      <news:title>রপ্তানি ঝুড়ি বহুমুখীকরণ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/diversifying-the-export-basket</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:32:08.636Z</news:publication_date>
+      <news:title>Diversifying the export basket</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bank-credit-remains-out-of-reach-for-rural-women-entrepreneurs</loc>
     <news:news>
       <news:publication>
