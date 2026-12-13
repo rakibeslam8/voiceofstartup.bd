@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/saving-tk-2-690-crore-per-year-if-household-cooking-is-20-electricity</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:32:06.332Z</news:publication_date>
+      <news:title>বাসাবাড়ির রান্না ২০% বিদ্যুৎনির্ভর হলে সাশ্রয় বছরে ২,৬৯০ কোটি টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/saving-tk-2-690-crore-per-year-if-household-cooking-is-20-electricity</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:32:06.332Z</news:publication_date>
+      <news:title>Saving Tk 2,690 crore per year if household cooking is 20% electricity dependent</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</loc>
     <news:news>
       <news:publication>
