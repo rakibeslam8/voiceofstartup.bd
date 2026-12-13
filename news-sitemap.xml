@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/aci-holds-annual-corporate-supply-chain-conference-in-sylhet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:02:04.850Z</news:publication_date>
+      <news:title>এসিআই সিলেটে বার্ষিক কর্পোরেট সাপ্লাই চেইন সম্মেলন করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/aci-holds-annual-corporate-supply-chain-conference-in-sylhet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:02:04.850Z</news:publication_date>
+      <news:title>ACI holds annual corporate supply chain conference in Sylhet</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/shah-cement-wins-best-brand-award-2026-for-eighth-time</loc>
     <news:news>
       <news:publication>
@@ -1010,28 +1032,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T09:32:00.000Z</news:publication_date>
       <news:title>Envoy Textiles approves 32.5% cash dividend</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-new-export-product-is-soy-cake-starting-again-from-scratch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:02:10.882Z</news:publication_date>
-      <news:title>নতুন রপ্তানি পণ্য সয়া কেক, শূন্য থেকে আবার শুরু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-new-export-product-is-soy-cake-starting-again-from-scratch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:02:10.882Z</news:publication_date>
-      <news:title>The new export product is soy cake, starting again from scratch</news:title>
     </news:news>
   </url>
 </urlset>
