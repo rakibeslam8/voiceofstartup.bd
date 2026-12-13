@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/kazi-farms-kitchen-named-top-frozen-food-brand-for-fifth-consecutive-y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:33:05.261Z</news:publication_date>
+      <news:title>কাজী ফার্মস কিচেন টানা পঞ্চমবারের মতো শীর্ষ হিমায়িত খাদ্য ব্র্যান্ডের নাম পেয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/kazi-farms-kitchen-named-top-frozen-food-brand-for-fifth-consecutive-y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:33:05.261Z</news:publication_date>
+      <news:title>Kazi Farms Kitchen named top frozen food brand for fifth consecutive year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/brandtalk-7-0-explores-how-brand-affinity-drives-business-growth</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:32:11.685Z</news:publication_date>
+      <news:title>BrandTalk ৭.০ এক্সপ্লোর করে কিভাবে ব্র্যান্ড অ্যাফিনিটি ব্যবসার বৃদ্ধি ঘটায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brandtalk-7-0-explores-how-brand-affinity-drives-business-growth</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:32:11.685Z</news:publication_date>
+      <news:title>BrandTalk 7.0 explores how brand affinity drives business growth</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/national-pension-authority-plans-four-shariah-compliant-pension-scheme</loc>
     <news:news>
       <news:publication>
@@ -1230,28 +1274,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T14:32:05.695Z</news:publication_date>
       <news:title>Economic recovery needs time and partnership: Khosru</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/moody-s-report-did-not-reduce-credit-rating-says-finance-ministry</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:32:10.640Z</news:publication_date>
-      <news:title>মুডিসের প্রতিবেদনে ঋণমান কমেনি, বলছে অর্থ মন্ত্রণালয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/moody-s-report-did-not-reduce-credit-rating-says-finance-ministry</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:32:10.640Z</news:publication_date>
-      <news:title>Moody&#39;s report did not reduce credit rating, says Finance Ministry</news:title>
     </news:news>
   </url>
 </urlset>
