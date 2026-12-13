@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 14:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:33:04 GMT</lastBuildDate>
+    <item>
+      <title>Threads users can now share posts with a select group of friends</title>
+      <link>https://www.voiceofstartup.bd/en/read/threads-users-can-now-share-posts-with-a-select-group-of-friends</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/threads-users-can-now-share-posts-with-a-select-group-of-friends</guid>
+      <pubDate>Sun, 13 Dec 2026 14:33:04 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Meta has introduced a Friends feature on Threads, allowing users to share posts with a selected group of up to 50 people rather than making them visible to their wider audience.</description>
+    </item>
+    <item>
+      <title>Five banks hold over half of Bangladesh&#39;s defaulted loans</title>
+      <link>https://www.voiceofstartup.bd/en/read/five-banks-hold-over-half-of-bangladesh-s-defaulted-loans</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/five-banks-hold-over-half-of-bangladesh-s-defaulted-loans</guid>
+      <pubDate>Sun, 13 Dec 2026 14:32:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>More than half of the banking sector&#39;s total non-performing loans (NPLs) were concentrated in just five banks at the end of June 2026, while the top 10 banks accounted for nearly three-quarters of the total, highlighting the concentration of credit risk in a small number of lenders. The five banks h</description>
+    </item>
     <item>
       <title>Google reportedly pauses work with AI data labelling startup Mercor</title>
       <link>https://www.voiceofstartup.bd/en/read/google-reportedly-pauses-work-with-ai-data-labelling-startup-mercor</link>
@@ -230,22 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 18:05:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Investors in Beximco’s Tk 3,000 crore sukuk may have to wait another five years for their money as the company is unable to repay them by the December 22 maturity date.</description>
-    </item>
-    <item>
-      <title>EU business climate worsened for 7th year</title>
-      <link>https://www.voiceofstartup.bd/en/read/eu-business-climate-worsened-for-7th-year</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/eu-business-climate-worsened-for-7th-year</guid>
-      <pubDate>Sat, 12 Dec 2026 18:04:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Chinese companies in the European Union say business conditions in the bloc have deteriorated for a seventh consecutive year, with increased market access challenges pressuring their ‌operations, according to a survey published on Friday.</description>
-    </item>
-    <item>
-      <title>IEA sees smaller oil surplus in 2027</title>
-      <link>https://www.voiceofstartup.bd/en/read/iea-sees-smaller-oil-surplus-in-2027</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/iea-sees-smaller-oil-surplus-in-2027</guid>
-      <pubDate>Sat, 12 Dec 2026 18:03:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International ‌Energy Agency said on Friday, cutting its forecast by more than a third as the Iran war and Ukraine conflict hamper the supply outlook while demand expands.</description>
     </item>
   </channel>
 </rss>
