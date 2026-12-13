@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:32:07.454Z</news:publication_date>
+      <news:title>এলডিসি গ্র্যাজুয়েশনের আগে বাংলাদেশকে অবশ্যই জলবায়ু অর্থায়ন সুরক্ষিত করতে হবে: CPD</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:32:07.454Z</news:publication_date>
+      <news:title>Bangladesh must secure climate finance before LDC graduation: CPD</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/expatriate-shahid-hossain-jahangir-got-stuck-after-investing-7-5-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:31:09.397Z</news:publication_date>
+      <news:title>সাড়ে ৭ কোটি টাকা বন্ডে বিনিয়োগ করে আটকে গেছেন প্রবাসী শহীদ হোসেন জাহাঙ্গীর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/expatriate-shahid-hossain-jahangir-got-stuck-after-investing-7-5-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:31:09.397Z</news:publication_date>
+      <news:title>Expatriate Shahid Hossain Jahangir got stuck after investing 7.5 crores in bonds</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/stella-wins-best-brand-award-2026-for-third-consecutive-year</loc>
     <news:news>
       <news:publication>
@@ -1076,28 +1120,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T13:32:10.640Z</news:publication_date>
       <news:title>Moody&#39;s report did not reduce credit rating, says Finance Ministry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/envoy-textiles-approves-32-5-cash-dividend</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:32:00.000Z</news:publication_date>
-      <news:title>এনভয় টেক্সটাইলসের ৩২.৫% নগদ লভ্যাংশ অনুমোদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/envoy-textiles-approves-32-5-cash-dividend</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:32:00.000Z</news:publication_date>
-      <news:title>Envoy Textiles approves 32.5% cash dividend</news:title>
     </news:news>
   </url>
 </urlset>
