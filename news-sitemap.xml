@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/duke-of-edinburgh-s-award-foundation-bangladesh-holds-11th-gold-award</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:33:04.644Z</news:publication_date>
+      <news:title>ডিউক অফ এডিনবার্গস অ্যাওয়ার্ড ফাউন্ডেশন বাংলাদেশ ১১তম গোল্ড অ্যাওয়ার্ড অনুষ্ঠানের আয়োজন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/duke-of-edinburgh-s-award-foundation-bangladesh-holds-11th-gold-award</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:33:04.644Z</news:publication_date>
+      <news:title>Duke of Edinburgh’s Award Foundation Bangladesh holds 11th Gold Award ceremony</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/shariah-compliant-pension-schemes-planned-alongside-existing-universal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:32:09.145Z</news:publication_date>
+      <news:title>বিদ্যমান সার্বজনীন পেনশন কর্মসূচির পাশাপাশি পরিকল্পিত শরীয়াহ-সম্মত পেনশন স্কিম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shariah-compliant-pension-schemes-planned-alongside-existing-universal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:32:09.145Z</news:publication_date>
+      <news:title>Shariah-compliant pension schemes planned alongside existing universal pension programmes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/saving-tk-2-690-crore-per-year-if-household-cooking-is-20-electricity</loc>
     <news:news>
       <news:publication>
