@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/tecno-showcases-three-concepts-for-future-smartphone-cameras</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:36:04.988Z</news:publication_date>
+      <news:title>টেকনো ভবিষ্যতের স্মার্টফোন ক্যামেরার জন্য তিনটি ধারণা প্রদর্শন করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tecno-showcases-three-concepts-for-future-smartphone-cameras</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:36:04.988Z</news:publication_date>
+      <news:title>Tecno showcases three concepts for future smartphone cameras</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/square-pharmaceuticals-launches-digital-ordering-platform-for-chemist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:35:04.729Z</news:publication_date>
+      <news:title>স্কয়ার ফার্মাসিউটিক্যালস কেমিস্টের দোকানের জন্য ডিজিটাল অর্ডারিং প্ল্যাটফর্ম চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/square-pharmaceuticals-launches-digital-ordering-platform-for-chemist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:35:04.729Z</news:publication_date>
+      <news:title>Square Pharmaceuticals launches digital ordering platform for chemist shops</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/kazi-farms-kitchen-named-top-frozen-food-brand-for-fifth-consecutive-y</loc>
     <news:news>
       <news:publication>
