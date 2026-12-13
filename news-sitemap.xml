@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T18:08:07.413Z</news:publication_date>
+      <news:title>&#39;বিশ্ববাদের যুগ শেষ হয়ে গেছে,&#39; ভ্যান্স সিইওদের বলেছেন যখন তিনি ক্রমবর্ধমান কর্মীদের অসন্তোষ সম্পর্কে সতর্ক করেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T18:08:07.413Z</news:publication_date>
+      <news:title>‘Era of globalism is over,’ Vance tells CEOs as he warns of rising worker discontent</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/haor-farmers-slow-to-adopt-improved-rice-varieties</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T18:07:07.702Z</news:publication_date>
+      <news:title>হাওরের চাষিরা উন্নত ধানের জাত গ্রহণে ধীরগতি করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/haor-farmers-slow-to-adopt-improved-rice-varieties</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T18:07:07.702Z</news:publication_date>
+      <news:title>Haor farmers slow to adopt improved rice varieties</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/12-banks-at-risk-if-top-borrowers-default</loc>
     <news:news>
       <news:publication>
