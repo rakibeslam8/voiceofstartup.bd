@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-footsteps-partner-to-set-up-wash-blocks-on-sonadia-island</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:03:08.339Z</news:publication_date>
+      <news:title>সোনাদিয়া দ্বীপে ওয়াশ ব্লক স্থাপনের জন্য প্রাইম ব্যাংক, ফুটস্টেপস পার্টনার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-footsteps-partner-to-set-up-wash-blocks-on-sonadia-island</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:03:08.339Z</news:publication_date>
+      <news:title>Prime Bank, Footsteps partner to set up WASH blocks on Sonadia Island</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-signals-further-policy-rate-cut-to-boost-business</loc>
     <news:news>
       <news:publication>
