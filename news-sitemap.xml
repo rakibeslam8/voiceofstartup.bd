@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/one-out-of-every-two-americans-is-in-debt-for-christmas-shopping</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:02:08.993Z</news:publication_date>
+      <news:title>বড়দিনের কেনাকাটায় ঋণের ফাঁদে মার্কিনরা, ধার করছেন প্রতি দুজনে একজন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/one-out-of-every-two-americans-is-in-debt-for-christmas-shopping</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:02:08.993Z</news:publication_date>
+      <news:title>One out of every two Americans is in debt for Christmas shopping</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/savings-bonds-or-fdrs-which-investment-gets-tax-deductible</loc>
     <news:news>
       <news:publication>
@@ -988,28 +1010,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T07:02:08.809Z</news:publication_date>
       <news:title>Laxfo has launched a new ceiling fan with a 10-year warranty</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/reserve-money-should-be-used-strategically</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:02:07.656Z</news:publication_date>
-      <news:title>রিজার্ভের অর্থ ব্যবহারে কৌশলী হতে হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/reserve-money-should-be-used-strategically</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:02:07.656Z</news:publication_date>
-      <news:title>Reserve money should be used strategically</news:title>
     </news:news>
   </url>
 </urlset>

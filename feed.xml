@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:02:08 GMT</lastBuildDate>
+    <item>
+      <title>বড়দিনের কেনাকাটায় ঋণের ফাঁদে মার্কিনরা, ধার করছেন প্রতি দুজনে একজন</title>
+      <link>https://www.voiceofstartup.bd/read/one-out-of-every-two-americans-is-in-debt-for-christmas-shopping</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/one-out-of-every-two-americans-is-in-debt-for-christmas-shopping</guid>
+      <pubDate>Sun, 13 Dec 2026 06:02:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বড়দিন ও নববর্ষের কেনাকাটায় যুক্তরাষ্ট্রের ৪৫ শতাংশ মানুষ ঋণ করেছেন বা করার পরিকল্পনা করছেন। তরুণদের মধ্যে ঋণনির্ভর কেনাকাটার প্রবণতা সবচেয়ে বেশি।</description>
+    </item>
     <item>
       <title>সঞ্চয়পত্র নাকি এফডিআর—কোথায় বিনিয়োগ করলে করছাড় পাবেন</title>
       <link>https://www.voiceofstartup.bd/read/savings-bonds-or-fdrs-which-investment-gets-tax-deductible</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 08:02:12 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>বছরে এক কোটির বেশি নকশার টিনের কৌটা সরবরাহ করে যুক্তরাজ্যের সিলভার ক্রেন। পণ্যের মোড়ককে উপহার ও ঘর সাজানোর সামগ্রীতে রূপ দিয়ে বাড়তি বাজার তৈরি করছে প্রতিষ্ঠানটি। আকর্ষণীয় ও পুনর্ব্যবহারযোগ্য প্যাকেজিংয়ের বাজার বাড়ছে।</description>
-    </item>
-    <item>
-      <title>কিভাবে US Fed হার বৃদ্ধি বাংলাদেশের অর্থনৈতিক নীতির কক্ষকে সংকুচিত করতে পারে</title>
-      <link>https://www.voiceofstartup.bd/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/how-us-fed-rate-hike-may-narrow-bangladesh-s-economic-policy-room</guid>
-      <pubDate>Sat, 12 Dec 2026 07:31:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ ৫২ মাসে প্রথমবারের মতো মূল্যস্ফীতি ৮ শতাংশের নিচে নিয়ে এসেছে। ইউএস ফেডারেল রিজার্ভ এটিকে সেখানে রাখা কঠিন করে তুলতে পারে। ফেড ৯ ডিসেম্বর তার বেঞ্চমার্ক হার এক চতুর্থাংশ শতাংশ পয়েন্ট বাড়িয়ে ৪% -৪.২৫% এ উন্নীত করেছে, এই বছর এটি দ্বিতীয় বৃদ্ধি পেয়েছে এবং ২০২৭ সালে আরও দুটি ইঙ্গিত দিয়েছে</description>
     </item>
   </channel>
 </rss>
