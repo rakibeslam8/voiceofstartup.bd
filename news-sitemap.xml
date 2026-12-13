@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-warns-banks-against-buying-dollars-at-inflated-rates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:03:04.794Z</news:publication_date>
+      <news:title>বিবি স্ফীত হারে ডলার কেনার বিরুদ্ধে ব্যাংকগুলিকে সতর্ক করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-warns-banks-against-buying-dollars-at-inflated-rates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:03:04.794Z</news:publication_date>
+      <news:title>BB warns banks against buying dollars at inflated rates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-face-triple-threat-of-bad-loans-capital-erosion-and-deposit-flig</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:02:09.730Z</news:publication_date>
+      <news:title>ব্যাঙ্কগুলি খারাপ ঋণ, মূলধন ক্ষয় এবং আমানত ফ্লাইটের তিনগুণ হুমকির সম্মুখীন: বিবি রিপোর্ট৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-face-triple-threat-of-bad-loans-capital-erosion-and-deposit-flig</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:02:09.730Z</news:publication_date>
+      <news:title>Banks face triple threat of bad loans, capital erosion and deposit flight: BB report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker</loc>
     <news:news>
       <news:publication>
