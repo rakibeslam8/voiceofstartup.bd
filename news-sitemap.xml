@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/is-this-the-right-time-to-cut-policy-rate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:05:09.633Z</news:publication_date>
+      <news:title>পলিসি রেট কমানোর এটাই কি সঠিক সময়?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/is-this-the-right-time-to-cut-policy-rate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:05:09.633Z</news:publication_date>
+      <news:title>Is this the right time to cut policy rate?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-eases-lending-curbs-on-four-state-banks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:04:08.353Z</news:publication_date>
+      <news:title>বিবি চারটি রাষ্ট্রীয় ব্যাঙ্কে ঋণ প্রদানের নিষেধাজ্ঞা সহজ করেছে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-eases-lending-curbs-on-four-state-banks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:04:08.353Z</news:publication_date>
+      <news:title>BB eases lending curbs on four state banks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-to-retain-6-5-growth-target-despite-lower-forecasts-by-intl-agenc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:03:06.752Z</news:publication_date>
+      <news:title>আন্তর্জাতিক সংস্থাগুলির কম পূর্বাভাস সত্ত্বেও সরকার ৬.৫% প্রবৃদ্ধির লক্ষ্য ধরে রাখবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-to-retain-6-5-growth-target-despite-lower-forecasts-by-intl-agenc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:03:06.752Z</news:publication_date>
+      <news:title>Govt to retain 6.5% growth target despite lower forecasts by intl agencies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-development-expenditure-is-decreasing-under-the-pressure-of-subsid</loc>
     <news:news>
       <news:publication>
@@ -1824,94 +1890,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T19:02:05.664Z</news:publication_date>
       <news:title>Path to $1 trillion economy by 2034 challenging but attainable: Titumir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/icb-to-seek-five-year-extension-for-beximco-sukuk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:05:07.840Z</news:publication_date>
-      <news:title>বেক্সিমকো সুকুকের জন্য পাঁচ বছরের মেয়াদ বাড়াতে চাইছে আইসিবি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/icb-to-seek-five-year-extension-for-beximco-sukuk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:05:07.840Z</news:publication_date>
-      <news:title>ICB to seek five-year extension for Beximco sukuk</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/eu-business-climate-worsened-for-7th-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:04:06.558Z</news:publication_date>
-      <news:title>ইইউ ব্যবসার পরিবেশ ৭ তম বছরের জন্য খারাপ হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/eu-business-climate-worsened-for-7th-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:04:06.558Z</news:publication_date>
-      <news:title>EU business climate worsened for 7th year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/iea-sees-smaller-oil-surplus-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:03:04.119Z</news:publication_date>
-      <news:title>IEA ২০২৭ সালে ছোট তেল উদ্বৃত্ত দেখে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/iea-sees-smaller-oil-surplus-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:03:04.119Z</news:publication_date>
-      <news:title>IEA sees smaller oil surplus in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/industrial-licensing-reforms-face-implementation-test</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:02:07.943Z</news:publication_date>
-      <news:title>শিল্প লাইসেন্স সংস্কার বাস্তবায়ন পরীক্ষার সম্মুখীন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/industrial-licensing-reforms-face-implementation-test</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:02:07.943Z</news:publication_date>
-      <news:title>Industrial licensing reforms face implementation test</news:title>
     </news:news>
   </url>
 </urlset>
