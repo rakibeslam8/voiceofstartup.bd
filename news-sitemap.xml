@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/pm-seeks-to-raise-bangladesh-maldives-trade-to-50m-in-five-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:03:06.057Z</news:publication_date>
+      <news:title>পাঁচ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫০ মিলিয়ন ডলারে উন্নীত করতে চান প্রধানমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pm-seeks-to-raise-bangladesh-maldives-trade-to-50m-in-five-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:03:06.057Z</news:publication_date>
+      <news:title>PM seeks to raise Bangladesh-Maldives trade to $50m in five years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/visa-emphasized-mutual-cooperation-in-digital-transactions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:02:07.824Z</news:publication_date>
+      <news:title>ডিজিটাল লেনদেনে পারস্পরিক সহযোগিতায় জোর দিল ভিসা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/visa-emphasized-mutual-cooperation-in-digital-transactions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:02:07.824Z</news:publication_date>
+      <news:title>Visa emphasized mutual cooperation in digital transactions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/asia-s-fuel-imports-remain-soft-is-weak-demand-replacing-supply-concer</loc>
     <news:news>
       <news:publication>
@@ -1648,50 +1692,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T09:02:04.604Z</news:publication_date>
       <news:title>Rancon partners with Yadea to launch electric scooters in Bangladesh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/modhumoti-bank-celebrates-tk-200-crore-milestone-in-agent-banking</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:03:09.062Z</news:publication_date>
-      <news:title>মধুমতি ব্যাংক এজেন্ট ব্যাংকিংয়ে ২০০ কোটি টাকার মাইলফলক উদযাপন করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/modhumoti-bank-celebrates-tk-200-crore-milestone-in-agent-banking</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:03:09.062Z</news:publication_date>
-      <news:title>Modhumoti Bank celebrates Tk 200 crore milestone in agent banking</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/even-though-the-product-is-finished-the-price-of-kouta-does-not-decrea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:02:12.471Z</news:publication_date>
-      <news:title>পণ্য শেষ তবু কৌটার কদর কমে না, বছরে এক কোটির বেশি নকশার কৌটা বিক্রি করে সিলভার ক্রেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/even-though-the-product-is-finished-the-price-of-kouta-does-not-decrea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:02:12.471Z</news:publication_date>
-      <news:title>Even though the product is finished, the price of Kouta does not decrease, Silver Crane sells more than one crore designs of Kouta in a year</news:title>
     </news:news>
   </url>
 </urlset>
