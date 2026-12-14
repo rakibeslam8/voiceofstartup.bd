@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:02:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:32:10 GMT</lastBuildDate>
+    <item>
+      <title>Dhaka stocks surge 11.3% in Q2 rally, though global rebound outpaces local gains</title>
+      <link>https://www.voiceofstartup.bd/en/read/dhaka-stocks-surge-11-3-in-q2-rally-though-global-rebound-outpaces-loc</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/dhaka-stocks-surge-11-3-in-q2-rally-though-global-rebound-outpaces-loc</guid>
+      <pubDate>Mon, 14 Dec 2026 15:32:10 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh Bank report finds stronger trading activity amid market recovery.</description>
+    </item>
     <item>
       <title>The government will buy 200 coaches for the railway, the cost is 3600 crores</title>
       <link>https://www.voiceofstartup.bd/en/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 02:02:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>According to the latest statistics of the Sustainable and Renewable Energy Development Authority (Sreda), the Bangladesh Rural Electrification Board (BREB) dominates the sector, accounting for 407.281MWp, or 70.7% of the total installed capacity.</description>
-    </item>
-    <item>
-      <title>BB warns banks against buying dollars at inflated rates</title>
-      <link>https://www.voiceofstartup.bd/en/read/bb-warns-banks-against-buying-dollars-at-inflated-rates</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bb-warns-banks-against-buying-dollars-at-inflated-rates</guid>
-      <pubDate>Sun, 13 Dec 2026 19:03:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The central bank also discusses supplying more dollars to commercial banks.</description>
     </item>
   </channel>
 </rss>

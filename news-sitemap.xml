@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-stocks-surge-11-3-in-q2-rally-though-global-rebound-outpaces-loc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:32:10.476Z</news:publication_date>
+      <news:title>ঢাকার স্টক Q2 সমাবেশে ১১.৩% বেড়েছে, যদিও বৈশ্বিক রিবাউন্ড স্থানীয় লাভকে ছাড়িয়ে গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-stocks-surge-11-3-in-q2-rally-though-global-rebound-outpaces-loc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:32:10.476Z</news:publication_date>
+      <news:title>Dhaka stocks surge 11.3% in Q2 rally, though global rebound outpaces local gains</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</loc>
     <news:news>
       <news:publication>
