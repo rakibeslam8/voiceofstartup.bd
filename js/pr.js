@@ -108,8 +108,10 @@
     st.hcAt = Date.now();
     const viaForward = st.fwdAt && Date.now() - st.fwdAt < 800, y = st.pos[location.hash];
     st.back = !viaForward && y != null && y > 40 ? y : null;
-    st.done = null; st.payFor = null; st.cancelAsk = null; render(true);
-    if (st.back != null) { const y0 = st.back; st.back = null; settleTo(y0); }
+    st.done = null; st.payFor = null; st.cancelAsk = null;
+    const y0 = st.back; st.back = null;
+    st.backing = y0 != null; render(y0 != null); st.backing = false;                       // Back with a saved place: keep the page as is and restore below; a NEW view (order form, My orders) opens at its own start, not part-way down
+    if (y0 != null) settleTo(y0);
   });
 
   /* ---------- hero buttons ---------- */
@@ -634,7 +636,7 @@
       st.o = st.o && st.o.busy ? st.o : null;
       root.innerHTML = homeHtml();
       if (r.anchor && changed && NAVBACK && !st.anchorSkipped) { st.anchorSkipped = true; }
-      else if (r.anchor && changed && !(st.back != null)) { const el = document.getElementById(r.anchor); if (el) setTimeout(() => { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; el.scrollIntoView({ block: "start" }); d.style.scrollBehavior = p; }, 30); }
+      else if (r.anchor && changed && !st.backing) { const el = document.getElementById(r.anchor); if (el) setTimeout(() => { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; el.scrollIntoView({ block: "start" }); d.style.scrollBehavior = p; }, 30); }
       else if (keepScroll !== true && changed) jumpTo(0);
       return;
     }
