@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/when-borrowing-becomes-a-tax-burden</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:02:11.971Z</news:publication_date>
+      <news:title>যখন ঋণ করা একটি করের বোঝা হয়ে ওঠে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/when-borrowing-becomes-a-tax-burden</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:02:11.971Z</news:publication_date>
+      <news:title>When borrowing becomes a tax burden</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/where-does-bangladesh-maldives-trade-stand-at-present-and-what-are-the</loc>
     <news:news>
       <news:publication>
@@ -1758,28 +1780,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T12:02:08.013Z</news:publication_date>
       <news:title>NRBC Bank holds annual AML &amp; CFT conference</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/postal-department-will-not-renew-contract-with-cash-what-is-the-future</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:02:13.252Z</news:publication_date>
-      <news:title>নগদের সঙ্গে চুক্তি নবায়ন করবে না ডাক বিভাগ, নগদের ভবিষ্যৎ কী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/postal-department-will-not-renew-contract-with-cash-what-is-the-future</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:02:13.252Z</news:publication_date>
-      <news:title>Postal department will not renew contract with cash, what is the future of cash?</news:title>
     </news:news>
   </url>
 </urlset>

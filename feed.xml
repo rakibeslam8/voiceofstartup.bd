@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:35:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:02:11 GMT</lastBuildDate>
+    <item>
+      <title>যখন ঋণ করা একটি করের বোঝা হয়ে ওঠে</title>
+      <link>https://www.voiceofstartup.bd/read/when-borrowing-becomes-a-tax-burden</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/when-borrowing-becomes-a-tax-burden</guid>
+      <pubDate>Mon, 14 Dec 2026 11:02:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অর্থনৈতিক এবং অ্যাকাউন্টিং দৃষ্টিকোণ থেকে, ধার করা অর্থ আয় নয়</description>
+    </item>
     <item>
       <title>বাংলাদেশ-মালদ্বীপের বাণিজ্য বর্তমানে কোথায় দাঁড়িয়েছে এবং এর সম্ভাবনা কী?</title>
       <link>https://www.voiceofstartup.bd/read/where-does-bangladesh-maldives-trade-stand-at-present-and-what-are-the</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 16:32:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>গভর্নর মোস্তাকুরের মাত্র কয়েক সপ্তাহ পরে এই বিকাশ ঘটে যে কেন্দ্রীয় ব্যাংক মুদ্রাস্ফীতি নিয়ন্ত্রণে থাকলে ভবিষ্যতে &quot;একটু বেশি&quot; হার কমাতে পারে।</description>
-    </item>
-    <item>
-      <title>মূল অর্থনৈতিক সূচকগুলো ইতিবাচক দিকে যাচ্ছে: খসরু</title>
-      <link>https://www.voiceofstartup.bd/read/key-economic-indexes-moving-in-positive-direction-khosru</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/key-economic-indexes-moving-in-positive-direction-khosru</guid>
-      <pubDate>Sun, 13 Dec 2026 15:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>যারা দেশের স্থিতিশীলতা নষ্ট করতে বা এর অর্থনীতি ও অগ্রগতির ক্ষতি করতে চায় তাদের বিরুদ্ধে তিনি সবাইকে সতর্ক থাকার আহ্বান জানান।</description>
     </item>
   </channel>
 </rss>
