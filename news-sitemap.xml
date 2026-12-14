@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/started-as-a-hobby-in-seventh-grade-business-of-tk-10-lakh-per-month-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:04:12.797Z</news:publication_date>
+      <news:title>সপ্তম শ্রেণিতে শখে শুরু, স্নাতকে উঠতেই মাসে ১০ লাখ টাকার ব্যবসা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/started-as-a-hobby-in-seventh-grade-business-of-tk-10-lakh-per-month-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:04:12.797Z</news:publication_date>
+      <news:title>Started as a hobby in seventh grade, business of Tk 10 lakh per month after graduation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:03:07.959Z</news:publication_date>
+      <news:title>আরও হুথি হামলার আশঙ্কায় তেল চার মাসের সর্বনিম্ন থেকে ফিরে এসেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:03:07.959Z</news:publication_date>
+      <news:title>Oil rebounds from four-month lows on fear of more Houthi attacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/2-million-jobs-in-70-thousand-companies-177-industrial-clusters-are-dr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:02:09.496Z</news:publication_date>
+      <news:title>৭০ হাজার প্রতিষ্ঠানে ২০ লাখ কর্মসংস্থান, দেশজুড়ে স্বপ্ন দেখাচ্ছে ১৭৭টি শিল্পগুচ্ছ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/2-million-jobs-in-70-thousand-companies-177-industrial-clusters-are-dr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:02:09.496Z</news:publication_date>
+      <news:title>2 million jobs in 70 thousand companies, 177 industrial clusters are dreaming across the country</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/facebook-whatsapp-instagram-hit-by-outage</loc>
     <news:news>
       <news:publication>
