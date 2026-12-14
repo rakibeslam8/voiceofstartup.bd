@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:05:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:10:03 GMT</lastBuildDate>
+    <item>
+      <title>‘We don’t know how’ AI models work</title>
+      <link>https://www.voiceofstartup.bd/en/read/we-don-t-know-how-ai-models-work</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/we-don-t-know-how-ai-models-work</guid>
+      <pubDate>Mon, 14 Dec 2026 18:10:03 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program “60 Minutes” the technology is “unpredictable.”</description>
+    </item>
     <item>
       <title>Is this the right time to cut policy rate?</title>
       <link>https://www.voiceofstartup.bd/en/read/is-this-the-right-time-to-cut-policy-rate</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 09:32:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Customers can buy new savings cards as the server is up and running. Besides, all types of services including cashing of savings certificates on maturity will be available.</description>
-    </item>
-    <item>
-      <title>UK launches TRANSFORM to support financial sector reforms in Bangladesh</title>
-      <link>https://www.voiceofstartup.bd/en/read/uk-launches-transform-to-support-financial-sector-reforms-in-banglades</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/uk-launches-transform-to-support-financial-sector-reforms-in-banglades</guid>
-      <pubDate>Mon, 14 Dec 2026 09:02:19 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Running from 2026 to 2031, the project will support the modernisation of Bangladesh Bank, strengthen financial policies and regulation, and build credit infrastructure.</description>
     </item>
   </channel>
 </rss>
