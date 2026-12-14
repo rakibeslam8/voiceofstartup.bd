@@ -259,6 +259,7 @@
 
   /* ---------------- shell & routing ---------------- */
   const IC = {
+    trash: '<path d="M4 7h16"/><path d="M9 7V4.5h6V7"/><path d="M6 7l1 13h10l1-13"/><path d="M10 11v6M14 11v6"/>',
     dashboard: '<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',
     visitors: '<circle cx="9" cy="8" r="3.4"/><path d="M2.5 20c.6-3.6 3.2-5.6 6.5-5.6s5.9 2 6.5 5.6"/><path d="M16 4.8a3.3 3.3 0 0 1 0 6.2M18 14.8c1.9.7 3.2 2.5 3.5 5.2"/>',
     posts: '<path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M18 9h1.5A1.5 1.5 0 0 1 21 10.500V18a2 2 0 0 1-2 2h-1"/><path d="M8.500 8.500h6M8.500 12h6M8.500 15.500h4"/>',
@@ -299,7 +300,7 @@
   const NAV_EDITOR = [{ r: "posts", t: "Articles", s: "Posts" }, { r: "edit/new", t: "New article", s: "New" }, { r: "inbox", t: "News inbox", s: "Inbox", badge: true }];
   const homeRoute = () => (ROLE === "editor" ? "#/posts" : "#/today");
   /* ---- menu layout (owner can change it: Admin → Customize menu). One shared order; each page is in the phone bar, the desktop bar, both, or only in "More". ---- */
-  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }];
+  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }, { r: "trash", t: "Trash", s: "Trash", ic: "trash" }];   // Trash is always the LAST item of the side menu
   const ALL_OWNER = NAV_OWNER.concat(NAV_EXTRA);
   const iconOf = (n) => svg(n.ic || n.r);
   const NAV_DEF = { order: ALL_OWNER.map((n) => n.r), phone: ["today", "dashboard", "posts", "edit/new", "inbox", "ads", "companies"], desk: ["today", "dashboard", "visitors", "posts", "edit/new", "inbox", "ads", "companies", "comp", "help"] };
@@ -596,7 +597,7 @@
 
   function markNav(r) {
     const base = r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
-      : (r === "companies" || r.startsWith("companies/") || r.startsWith("company-messages/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "company-messages", "valuations", "deals", "trash"].includes(r)) ? "companies"
+      : (r === "companies" || r.startsWith("companies/") || r.startsWith("company-messages/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "company-messages", "valuations", "deals"].includes(r)) ? "companies"
       : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
     { const mo = $("#bnMore"); if (mo) mo.classList.toggle("on", !!$("#bnSheet [data-r].on")); const tmb = $("#tabsMoreBtn"); if (tmb) tmb.classList.toggle("on", !!$("#tabsMenu [data-r].on")); }

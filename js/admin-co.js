@@ -113,7 +113,7 @@ window.VOSB_ADMIN_CO = function (X) {
   }
 
   /* ---------------- shared page furniture ---------------- */
-  const COTABS = [["apps", "Applications", "#/companies"], ["all", "All companies", "#/companies/all"], ["pay", "Payments", "#/payments"], ["rev", "Reviews & comments", "#/reviews"], ["val", "Valuations", "#/valuations"], ["deals", "Investments", "#/deals"], ["int", "Investor interest", "#/interests"], ["cpn", "Coupons", "#/company-coupons"], ["set", "Listing settings", "#/company-settings"], ["cust", "Customers", "#/company-customers"], ["msg", "Messages", "#/company-messages"], ["trash", "Trash", "#/trash"]];
+  const COTABS = [["apps", "Applications", "#/companies"], ["all", "All companies", "#/companies/all"], ["pay", "Payments", "#/payments"], ["rev", "Reviews & comments", "#/reviews"], ["val", "Valuations", "#/valuations"], ["deals", "Investments", "#/deals"], ["int", "Investor interest", "#/interests"], ["cpn", "Coupons", "#/company-coupons"], ["set", "Listing settings", "#/company-settings"], ["cust", "Customers", "#/company-customers"], ["msg", "Messages", "#/company-messages"]];
   function tabs(active, c) {
     const badge = { apps: waiting(c), pay: Number(c && c.payments_pending) || 0, int: Number(c && c.interests_new) || 0 };
     return `<div class="co-tabs" role="tablist" aria-label="Company Directory">${COTABS.map(([k, t, h]) => `<a href="${h}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${badge[k] ? `<i>${badge[k] > 99 ? "99+" : badge[k]}</i>` : ""}</a>`).join("")}</div>`;
@@ -1015,13 +1015,17 @@ window.VOSB_ADMIN_CO = function (X) {
      ====================================================================== */
   async function viewTrash(view) {
     bind(view);
-    view.innerHTML = `<div class="page-h"><h1>Trash</h1></div>${tabs("trash", cc)}${loadingCard()}`;
-    let T;
+    view.innerHTML = `<div class="page-h"><h1>Trash</h1></div>${loadingCard()}`;
+    let T, bt = [];
     try { T = must(await sb.rpc("admin_trash")) || {}; } catch (e) { view.innerHTML = `<div class="page-h"><h1>Trash</h1></div>${errorCard(e)}`; return; }
+    try { bt = must(await sb.from("comp_batches").select("id,name_en,code,stage,entry_fee,deleted_at").not("deleted_at", "is", null).order("deleted_at", { ascending: false })) || []; } catch (e) { bt = []; }
     if (!view.isConnected) return;
     const reqs = arr(T.requests), cos = arr(T.companies), us = arr(T.users);
-    view.innerHTML = `<div class="page-h"><h1>Trash</h1></div>${tabs("trash", cc)}
-      <div class="msg info">Nothing here is ever erased. Removed companies and suspended people can be brought back with one click.</div>
+    view.innerHTML = `<div class="page-h"><h1>Trash</h1></div>
+      <div class="msg info">Nothing here is ever erased. Removed companies, competition batches and suspended people can be brought back with one click.</div>
+      <div class="card"><h2>Competition batches <span class="pill p-draft">${bt.length}</span></h2>
+        ${bt.length ? `<div class="co-trows">${bt.map((b) => `<div class="co-trow"><div class="ti"><h3><a href="#/comp/${esc(b.id)}/overview">${esc(b.name_en || "(batch)")}</a> <small class="muted">· ${esc(b.code || "")}</small></h3><div class="meta"><span>removed ${esc(fmtDT(b.deleted_at))}</span></div><p class="muted co-sub">It stays unpublished after you restore it — tick Published in the batch when you are ready.</p></div>
+          <div class="acts"><button type="button" class="b b-green b-sm" data-a="rbatch" data-id="${esc(b.id)}">↩ Restore</button></div></div>`).join("")}</div>` : `<p class="muted">No competition batch is in the trash.</p>`}</div>
       <div class="card"><h2>Removal requests from owners <span class="pill p-submitted">${reqs.length}</span></h2>
         ${reqs.length ? `<div class="co-trows">${reqs.map((r) => `<div class="co-trow"><div class="ti"><h3><a href="#/companies/${esc(r.company_id)}">${esc(r.company || "(company)")}</a></h3><div class="meta"><span>${esc(r.owner || "")}</span><span>${esc(fmtDT(r.created_at))}</span></div><p class="co-quote">“${esc(r.reason)}”</p></div>
           <div class="acts"><button type="button" class="b b-red b-sm" data-a="dok" data-id="${esc(r.id)}" data-ok="1">Approve &amp; remove</button><button type="button" class="b b-line b-sm" data-a="dok" data-id="${esc(r.id)}" data-ok="0">Decline</button></div></div>`).join("")}</div>` : `<p class="muted">No owner is waiting for a decision.</p>`}</div>
@@ -1038,6 +1042,7 @@ window.VOSB_ADMIN_CO = function (X) {
       must(await sb.rpc("admin_decide_company_deletion", { p_id: b.dataset.id, p_approve: ok, p_note: n || null }));
       toast(ok ? "Company removed" : "Request declined", "ok"); refreshBadges(true); viewTrash(view);
     });
+    view._h.rbatch = (b) => busy(b, async () => { must(await sb.rpc("admin_comp_batch_trash", { p_batch: b.dataset.id, p_trash: false })); try { window.VOSB_ADMIN_COMP_RESET && window.VOSB_ADMIN_COMP_RESET(); } catch (e) {} toast("Batch restored — it is not published yet", "ok"); viewTrash(view); });
     view._h.rco = (b) => busy(b, async () => { must(await sb.rpc("admin_set_company_deleted", { p_company: b.dataset.id, p_deleted: false })); toast("Restored", "ok"); viewTrash(view); });
     view._h.rus = (b) => busy(b, async () => { must(await sb.rpc("admin_set_user_disabled", { p_user: b.dataset.id, p_disabled: false })); toast("Account restored", "ok"); viewTrash(view); });
   }

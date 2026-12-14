@@ -161,12 +161,12 @@ window.VOSB_ADMIN_COMP = function (X) {
       ${sample.length ? `<h2 class="cm-yr">🧪 Sample batch <small class="muted">— for learning, never public</small></h2><div class="rows">${sample.map(rowHtml).join("")}</div>` : ""}
       ${list.length ? Object.keys(yr).sort().map((y) => `<h2 class="cm-yr">${esc(y)}</h2><div class="rows">${yr[y].map(rowHtml).join("")}</div>`).join("")
         : `<div class="card empty"><b>No batches yet</b>Create the first batch with “New batch”.</div>`}
-      ${trash.length ? `<h2 class="cm-yr">🗑 Trash <small class="muted">— hidden from the public. Nothing is erased: press Restore to bring a batch back (it stays unpublished until you tick Published).</small></h2><div class="rows">${trash.map(rowHtml).join("")}</div>` : ""}`;
+      ${trash.length ? `<p class="muted" style="margin-top:22px">🗑 ${fmtN(trash.length)} batch${trash.length === 1 ? "" : "es"} in <a href="#/trash">Trash</a> (last item of the side menu) — nothing is erased; you can restore them there.</p>` : ""}`;
     const all = list.concat(sample, trash);
     view._h.trash = (btn) => busy(btn, async () => {
       const b = all.find((x) => x.id === btn.dataset.id); if (!b) return;
-      if (!(await modal({ title: `Delete “${b.name_en}”?`, body: "The batch moves to Trash and is hidden from the public right away. Nothing is erased for good — you can restore it any time from the Trash list below." + (b.published ? "\n\nIt is published now, so it will disappear from the public site." : ""), ok: "Move to Trash", danger: true }))) return;
-      await rpc("admin_comp_batch_trash", { p_batch: b.id, p_trash: true }); batchCache = null; toast("Moved to Trash ✓ — you can restore it below.", "ok"); await viewBatches(view);
+      if (!(await modal({ title: `Delete “${b.name_en}”?`, body: "The batch moves to Trash and is hidden from the public right away. Nothing is erased for good — you can restore it any time from Trash (last item of the side menu)." + (b.published ? "\n\nIt is published now, so it will disappear from the public site." : ""), ok: "Move to Trash", danger: true }))) return;
+      await rpc("admin_comp_batch_trash", { p_batch: b.id, p_trash: true }); batchCache = null; toast("Moved to Trash ✓ — restore it any time from Trash (last item of the side menu).", "ok"); await viewBatches(view);
     });
     view._h.restore = (btn) => busy(btn, async () => {
       const b = all.find((x) => x.id === btn.dataset.id); if (!b) return;
@@ -1106,5 +1106,6 @@ window.VOSB_ADMIN_COMP = function (X) {
     location.hash = "#/comp/" + id + "/overview";
   }
 
+  window.VOSB_ADMIN_COMP_RESET = () => { batchCache = null; };   // the Trash page restores a batch: forget the cached list
   return { handles, render, refreshBadges, attention };
 };
