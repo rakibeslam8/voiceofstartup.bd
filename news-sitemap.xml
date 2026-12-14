@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/uk-launches-transform-to-support-financial-sector-reforms-in-banglades</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:02:19.587Z</news:publication_date>
+      <news:title>বাংলাদেশে আর্থিক খাতের সংস্কারকে সমর্থন করতে যুক্তরাজ্য ট্রান্সফর্ম চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/uk-launches-transform-to-support-financial-sector-reforms-in-banglades</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:02:19.587Z</news:publication_date>
+      <news:title>UK launches TRANSFORM to support financial sector reforms in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ukraine-s-farmers-face-perfect-storm-for-next-year</loc>
     <news:news>
       <news:publication>

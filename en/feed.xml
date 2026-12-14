@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:02:19 GMT</lastBuildDate>
+    <item>
+      <title>UK launches TRANSFORM to support financial sector reforms in Bangladesh</title>
+      <link>https://www.voiceofstartup.bd/en/read/uk-launches-transform-to-support-financial-sector-reforms-in-banglades</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/uk-launches-transform-to-support-financial-sector-reforms-in-banglades</guid>
+      <pubDate>Mon, 14 Dec 2026 09:02:19 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Running from 2026 to 2031, the project will support the modernisation of Bangladesh Bank, strengthen financial policies and regulation, and build credit infrastructure.</description>
+    </item>
     <item>
       <title>Ukraine&#39;s farmers face &#39;perfect storm&#39; for next year</title>
       <link>https://www.voiceofstartup.bd/en/read/ukraine-s-farmers-face-perfect-storm-for-next-year</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 14:32:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>More than half of the banking sector&#39;s total non-performing loans (NPLs) were concentrated in just five banks at the end of June 2026, while the top 10 banks accounted for nearly three-quarters of the total, highlighting the concentration of credit risk in a small number of lenders. The five banks h</description>
-    </item>
-    <item>
-      <title>Google reportedly pauses work with AI data labelling startup Mercor</title>
-      <link>https://www.voiceofstartup.bd/en/read/google-reportedly-pauses-work-with-ai-data-labelling-startup-mercor</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/google-reportedly-pauses-work-with-ai-data-labelling-startup-mercor</guid>
-      <pubDate>Sun, 13 Dec 2026 14:03:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Google has paused its work with Mercor, a US-based artificial intelligence (AI) data labelling startup, amid a controversy over allegations that the company supplied AI training data to Chinese firms, according to a recent report by Forbes.</description>
     </item>
   </channel>
 </rss>
