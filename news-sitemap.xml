@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/sbac-bank-signs-deal-with-nitsol-for-ai-based-e-surveillance-at-booths</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:34:05.920Z</news:publication_date>
+      <news:title>SBAC ব্যাংক বুথগুলিতে AI-ভিত্তিক ই- নজরদারির জন্য নিটসোলের সাথে চুক্তি স্বাক্ষর করেছে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sbac-bank-signs-deal-with-nitsol-for-ai-based-e-surveillance-at-booths</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:34:05.920Z</news:publication_date>
+      <news:title>SBAC Bank signs deal with Nitsol for AI-based e-surveillance at booths</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/citizens-bank-holds-anti-money-laundering-conference</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:32:08.361Z</news:publication_date>
+      <news:title>সিটিজেন ব্যাংক এন্টি মানি লন্ডারিং সম্মেলন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/citizens-bank-holds-anti-money-laundering-conference</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:32:08.361Z</news:publication_date>
+      <news:title>Citizens Bank holds anti-money laundering conference</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/16-thousand-crore-rupees-project-for-development-of-rural-roads-in-8-d</loc>
     <news:news>
       <news:publication>
@@ -1824,50 +1868,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:36:07.444Z</news:publication_date>
       <news:title>Govt prepares for US tariff hearing on Jan 25</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/food-price-risks-persist-for-bangladesh-amid-hormuz-disruption</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:34:05.619Z</news:publication_date>
-      <news:title>হরমুজ বিপর্যয়ের মধ্যে বাংলাদেশের জন্য খাদ্য মূল্যের ঝুঁকি রয়ে গেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/food-price-risks-persist-for-bangladesh-amid-hormuz-disruption</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:34:05.619Z</news:publication_date>
-      <news:title>Food price risks persist for Bangladesh amid Hormuz disruption</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nvidia-bets-on-chip-rentals-over-sales</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:33:06.725Z</news:publication_date>
-      <news:title>Nvidia বিক্রয়ের চেয়ে চিপ ভাড়ার উপর বাজি ধরেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nvidia-bets-on-chip-rentals-over-sales</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:33:06.725Z</news:publication_date>
-      <news:title>Nvidia bets on chip rentals over sales</news:title>
     </news:news>
   </url>
 </urlset>
