@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/vietnam-unveils-26-bn-in-aviation-deals-ahead-of-us-trade-pact</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:05:06.059Z</news:publication_date>
+      <news:title>মার্কিন বাণিজ্য চুক্তির আগে ভিয়েতনাম $২৬ বিলিয়ন বিমান চলাচল চুক্তি উন্মোচন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/vietnam-unveils-26-bn-in-aviation-deals-ahead-of-us-trade-pact</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:05:06.059Z</news:publication_date>
+      <news:title>Vietnam unveils $26 bn in aviation deals ahead of US trade pact</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/started-as-a-hobby-in-seventh-grade-business-of-tk-10-lakh-per-month-a</loc>
     <news:news>
       <news:publication>
