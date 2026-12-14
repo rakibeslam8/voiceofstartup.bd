@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:05:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:32:06 GMT</lastBuildDate>
+    <item>
+      <title>South Korea to launch free homegrown AI service in challenge to foreign rivals</title>
+      <link>https://www.voiceofstartup.bd/en/read/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreig</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreig</guid>
+      <pubDate>Mon, 14 Dec 2026 06:32:06 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>The science ministry showcased videos of the initial services, dubbed &quot;AI for All&quot;, at an event in Seoul</description>
+    </item>
     <item>
       <title>Vietnam unveils $26 bn in aviation deals ahead of US trade pact</title>
       <link>https://www.voiceofstartup.bd/en/read/vietnam-unveils-26-bn-in-aviation-deals-ahead-of-us-trade-pact</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 13:33:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>According to a press release, Bangladesh Brand Forum organised the award ceremony on December 12 at Le Méridien Dhaka, with corporate leaders and industry representatives in attendance</description>
-    </item>
-    <item>
-      <title>BrandTalk 7.0 explores how brand affinity drives business growth</title>
-      <link>https://www.voiceofstartup.bd/en/read/brandtalk-7-0-explores-how-brand-affinity-drives-business-growth</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/brandtalk-7-0-explores-how-brand-affinity-drives-business-growth</guid>
-      <pubDate>Sun, 13 Dec 2026 13:32:11 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>Centred on the theme “Beyond Visibility, Building Affinity,” the event explored how brands can move beyond awareness, earn consumer trust, build emotional connections, and translate meaningful consumer relationships into sustainable business growth, according to a press release</description>
     </item>
   </channel>
 </rss>
