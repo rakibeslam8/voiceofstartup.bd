@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/sharif-zahir-elected-president-of-american-alumni-association</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T14:32:06.158Z</news:publication_date>
+      <news:title>শরীফ জহির আমেরিকান অ্যালামনাই অ্যাসোসিয়েশনের সভাপতি নির্বাচিত হয়েছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sharif-zahir-elected-president-of-american-alumni-association</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T14:32:06.158Z</news:publication_date>
+      <news:title>Sharif Zahir elected president of American Alumni Association</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/6-european-brands-agree-to-increase-the-purchase-price-of-clothes</loc>
     <news:news>
       <news:publication>
@@ -1868,28 +1890,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:02:06.262Z</news:publication_date>
       <news:title>Digital connectivity can unlock growth potential of small entrepreneurs: Muktadir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brandtalk-7-0-was-held-maestro-award-was-given-to-three-people</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:32:07.386Z</news:publication_date>
-      <news:title>ব্র্যান্ডটক ৭.০ অনুষ্ঠিত, মায়েস্ত্রো অ্যাওয়ার্ড পেলেন তিনজন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brandtalk-7-0-was-held-maestro-award-was-given-to-three-people</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:32:07.386Z</news:publication_date>
-      <news:title>BrandTalk 7.0 was held, Maestro Award was given to three people</news:title>
     </news:news>
   </url>
 </urlset>
