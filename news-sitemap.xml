@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-wants-to-increase-investment-in-aviation-sector-to-build-trillion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:02:08.248Z</news:publication_date>
+      <news:title>ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-wants-to-increase-investment-in-aviation-sector-to-build-trillion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:02:08.248Z</news:publication_date>
+      <news:title>Govt wants to increase investment in aviation sector to build trillion dollar economy: Finance Minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-proves-85-of-meetings-are-useless-says-emaar-founder-alabbar</loc>
     <news:news>
       <news:publication>
@@ -1846,28 +1868,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T12:32:05.459Z</news:publication_date>
       <news:title>Banking, energy, revenue mobilisation top Bangladesh&#39;s challenges: Nobel laureate Kremer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nrbc-bank-holds-annual-aml-cft-conference</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:02:08.013Z</news:publication_date>
-      <news:title>এনআরবিসি ব্যাংক বার্ষিক এএমএল এবং সিএফটি সম্মেলন করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nrbc-bank-holds-annual-aml-cft-conference</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:02:08.013Z</news:publication_date>
-      <news:title>NRBC Bank holds annual AML &amp; CFT conference</news:title>
     </news:news>
   </url>
 </urlset>
