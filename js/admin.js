@@ -937,10 +937,11 @@
         location.hash = "#/edit/" + r.data.id;
       }
       if (a === "del") {
-        if (!(await modal({ title: "Delete article?", body: `“${p.title_bn || p.title_en}” and its view history will be permanently deleted.`, ok: "Delete", danger: true }))) return;
+        const bin = await window.VOSB_BIN_OK();
+        if (!(await modal({ title: "Delete article?", body: bin ? `“${p.title_bn || p.title_en}” moves to the central Trash (last item of the side menu). You can restore the article there any time; its view history and likes are not kept.` : `“${p.title_bn || p.title_en}” and its view history will be permanently deleted.`, ok: "Delete", danger: true }))) return;
         const { error } = await sb.from("posts").delete().eq("id", id);
         if (error) return toast(error.message, "err");
-        toast("Deleted", "ok");
+        toast(bin ? "Moved to Trash — restore it from Trash (last item of the side menu)" : "Deleted", "ok");
         await refreshList();
       }
     });
@@ -1705,6 +1706,11 @@
     footer:        { t: "Footer banner — every page", icon: "🔚", d: "A banner above the footer on every page.", size: "Best size: 970 × 250 px" },
   };
   let ads = [], adsLoaded = false;
+  /* Central Trash: other admin modules call these. binOk() = "the trash bin is set up in the database" (so delete texts can say "moved to Trash");
+     VOSB_ADMIN_RESET() = forget cached lists after something is restored from the Trash, so every page shows it again at once. */
+  let binP = null;
+  window.VOSB_BIN_OK = () => binP || (binP = Promise.resolve(sb.rpc("admin_trash_bin_list", { p_limit: 1 })).then((r) => !r.error, () => false));
+  window.VOSB_ADMIN_RESET = () => { postsLoaded = false; adsLoaded = false; };
   async function loadAds(force) {
     if (adsLoaded && !force) return ads;
     const { data, error } = await fetchAll(() => sb.from("ads").select("*").order("created_at", { ascending: false }).order("id"));
@@ -1769,10 +1775,11 @@
         toast("Duplicated (paused)", "ok"); location.hash = "#/ads/" + r.data.id; return;
       }
       if (btn.dataset.a === "del") {
-        if (!(await modal({ title: "Delete this ad?", body: `“${a.name}” will be removed from the website and its numbers deleted.`, ok: "Delete", danger: true }))) return;
+        const bin = await window.VOSB_BIN_OK();
+        if (!(await modal({ title: "Delete this ad?", body: bin ? `“${a.name}” is removed from the website and moves to the central Trash (last item of the side menu). You can restore it there any time.` : `“${a.name}” will be removed from the website and its numbers deleted.`, ok: "Delete", danger: true }))) return;
         const { error } = await sb.from("ads").delete().eq("id", a.id);
         if (error) return toast(error.message, "err");
-        toast("Deleted", "ok"); adsLoaded = false; router();
+        toast(bin ? "Moved to Trash — restore it from Trash (last item of the side menu)" : "Deleted", "ok"); adsLoaded = false; router();
       }
     });
   }
@@ -2115,10 +2122,11 @@
       const rt = $n("nl-retry"); if (rt) rt.onclick = async () => { lockUi(true); await callSender({ action: "retry", campaign_id: cur.id }); cur.failed = 0; cur.status = "paused"; lockUi(false); draw(); say("Failed addresses will be tried again — press Continue sending.", ""); };
       $$("[data-del]", view).forEach((b) => (b.onclick = async () => {
         const c = hist.find((x) => x.id === b.dataset.del);
-        if (!(await modal({ title: "Delete this newsletter?", body: `"${c.subject}" and its sending history will be removed. Emails already delivered cannot be recalled.`, ok: "Delete", danger: true }))) return;
+        const bin = await window.VOSB_BIN_OK();
+        if (!(await modal({ title: "Delete this newsletter?", body: bin ? `"${c.subject}" moves to the central Trash (last item of the side menu) and you can restore it there. Emails already delivered cannot be recalled.` : `"${c.subject}" and its sending history will be removed. Emails already delivered cannot be recalled.`, ok: "Delete", danger: true }))) return;
         const { error } = await sb.from("campaigns").delete().eq("id", c.id);
         if (error) return toast("Could not delete: " + error.message, "err");
-        hist = hist.filter((x) => x.id !== c.id); toast("Deleted", "ok");
+        hist = hist.filter((x) => x.id !== c.id); toast(bin ? "Moved to Trash — restore it from Trash (last item of the side menu)" : "Deleted", "ok");
         if (cur.id === c.id) location.hash = "#/newsletter"; else draw();
       }));
     }

@@ -214,8 +214,9 @@ window.VOSB_ADMIN_HELP = function (X) {
       bg.addEventListener("click", async (e) => {
         if (e.target === bg || e.target.closest("[data-x='0']")) { done(false); return; }
         if (e.target.closest("[data-del]")) {
-          if (!(await modal({ title: "Delete this answer?", body: "It is removed for good. (To keep it but stop using it, untick “This answer is on” instead.)", ok: "Delete", danger: true }))) return;
-          try { must(await sb.from("help_faq").delete().eq("id", r.id)); toast("Deleted", "ok"); done(true); } catch (x) { err(errMsg(x)); }
+          const bin = window.VOSB_BIN_OK ? await window.VOSB_BIN_OK() : false;
+          if (!(await modal({ title: "Delete this answer?", body: bin ? "It moves to the central Trash (last item of the side menu) and you can restore it there. (To keep it but stop using it, untick “This answer is on” instead.)" : "It is removed for good. (To keep it but stop using it, untick “This answer is on” instead.)", ok: "Delete", danger: true }))) return;
+          try { must(await sb.from("help_faq").delete().eq("id", r.id)); toast(bin ? "Moved to Trash" : "Deleted", "ok"); done(true); } catch (x) { err(errMsg(x)); }
         }
       });
       bg.querySelector("form").addEventListener("submit", async (e) => {

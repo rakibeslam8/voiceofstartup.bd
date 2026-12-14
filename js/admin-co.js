@@ -568,10 +568,11 @@ window.VOSB_ADMIN_CO = function (X) {
     });
     view._h["mod-del"] = (b) => busy(b, async () => {
       const t = b.dataset.t; if (!["company_reviews", "company_comments"].includes(t)) return;
-      if (!(await modal({ title: "Delete permanently?", body: t === "company_reviews" ? "This review is removed and the rating is recalculated. This cannot be undone. (Tip: “Hide” keeps it but removes it from the public page.)" : "This comment (and any replies under it) is removed. This cannot be undone. (Tip: “Hide” keeps it.)", ok: "Delete", danger: true }))) return;
+      const bin = window.VOSB_BIN_OK ? await window.VOSB_BIN_OK() : false;
+      if (!(await modal({ title: bin ? "Delete?" : "Delete permanently?", body: bin ? (t === "company_reviews" ? "This review is removed and the rating is recalculated. It moves to the central Trash (last item of the side menu), so you can restore it there. (Tip: “Hide” keeps it but removes it from the public page.)" : "This comment (and any replies under it) is removed. It moves to the central Trash (last item of the side menu), so you can restore it there. (Tip: “Hide” keeps it.)") : (t === "company_reviews" ? "This review is removed and the rating is recalculated. This cannot be undone. (Tip: “Hide” keeps it but removes it from the public page.)" : "This comment (and any replies under it) is removed. This cannot be undone. (Tip: “Hide” keeps it.)"), ok: "Delete", danger: true }))) return;
       const r = await sb.from(t).delete().eq("id", b.dataset.id).select("id");
       if (r.error) throw new Error(errMsg(r.error));
-      toast("Deleted", "ok"); await reload();
+      toast(bin ? "Moved to Trash" : "Deleted", "ok"); await reload();
     });
     if (!view._cBound) {
       view._cBound = true;
@@ -1013,38 +1014,84 @@ window.VOSB_ADMIN_CO = function (X) {
   /* ======================================================================
      Trash: removal requests from owners, removed companies, suspended users — all restorable
      ====================================================================== */
-  async function viewTrash(view) {
+  /* ================= CENTRAL TRASH =================
+     One page for everything deleted anywhere in the admin. Soft-deleted things (companies, competition batches, PR services/coupons/campaigns, charges,
+     suspended people) are read straight from their own tables, so the other trash spots (Competition → Trash tab, PR → Removed) and this page always agree.
+     Things that used to be erased for good (articles, ads, newsletters, help answers, company reviews/comments) are kept in admin_trash_bin (update-83). */
+  let trashFilter = "all", trashBinItems = [];
+  const BINSRC = { posts: ["Articles", "📰"], ads: ["Ads", "📢"], campaigns: ["Newsletters", "✉️"], help_faq: ["Help answers", "💬"], company_reviews: ["Company reviews", "⭐"], company_comments: ["Company comments", "🗨"] };
+  const SOFTSRC = { pr_services: ["PR service", "🧾"], pr_coupons: ["PR coupon", "🏷"], pr_campaigns: ["PR campaign", "📣"], admin_charges: ["Charge", "💸"] };
+  async function viewTrash(view, more) {
     bind(view);
-    view.innerHTML = `<div class="page-h"><h1>Trash</h1></div>${loadingCard()}`;
-    let T, bt = [];
-    try { T = must(await sb.rpc("admin_trash")) || {}; } catch (e) { view.innerHTML = `<div class="page-h"><h1>Trash</h1></div>${errorCard(e)}`; return; }
-    try { bt = must(await sb.from("comp_batches").select("id,name_en,code,stage,entry_fee,deleted_at").not("deleted_at", "is", null).order("deleted_at", { ascending: false })) || []; } catch (e) { bt = []; }
+    const H = `<div class="page-h"><h1>Trash</h1></div>`;
+    view.innerHTML = H + loadingCard();
+    const soft = async (t, cols) => { try { return must(await sb.from(t).select(cols).not("deleted_at", "is", null).order("deleted_at", { ascending: false })) || []; } catch (e) { return []; } };
+    let T, bt, svc, cpn, cmp, chg, bin = { total: 0, counts: {}, items: [] }, binErr = "";
+    try { T = must(await sb.rpc("admin_trash")) || {}; } catch (e) { view.innerHTML = H + errorCard(e); return; }
+    [bt, svc, cpn, cmp, chg] = await Promise.all([soft("comp_batches", "id,name_en,code,deleted_at"), soft("pr_services", "id,name_en,deleted_at"), soft("pr_coupons", "id,code,deleted_at"), soft("pr_campaigns", "id,title_en,deleted_at"), soft("admin_charges", "id,kind,amount,note,day,deleted_at")]);
+    try {
+      const r = must(await sb.rpc("admin_trash_bin_list", { p_limit: 200, p_offset: more ? trashBinItems.length : 0 })) || bin;
+      trashBinItems = more ? trashBinItems.concat(r.items || []) : (r.items || []);   // "Show more" keeps what is already on screen
+      bin = { total: r.total || 0, counts: r.counts || {}, items: trashBinItems };
+    } catch (e) { binErr = errMsg(e); trashBinItems = []; }
     if (!view.isConnected) return;
     const reqs = arr(T.requests), cos = arr(T.companies), us = arr(T.users);
-    view.innerHTML = `<div class="page-h"><h1>Trash</h1></div>
-      <div class="msg info">Nothing here is ever erased. Removed companies, competition batches and suspended people can be brought back with one click.</div>
-      <div class="card"><h2>Competition batches <span class="pill p-draft">${bt.length}</span></h2>
-        ${bt.length ? `<div class="co-trows">${bt.map((b) => `<div class="co-trow"><div class="ti"><h3><a href="#/comp/${esc(b.id)}/overview">${esc(b.name_en || "(batch)")}</a> <small class="muted">· ${esc(b.code || "")}</small></h3><div class="meta"><span>removed ${esc(fmtDT(b.deleted_at))}</span></div><p class="muted co-sub">It stays unpublished after you restore it — tick Published in the batch when you are ready.</p></div>
-          <div class="acts"><button type="button" class="b b-green b-sm" data-a="rbatch" data-id="${esc(b.id)}">↩ Restore</button></div></div>`).join("")}</div>` : `<p class="muted">No competition batch is in the trash.</p>`}</div>
-      <div class="card"><h2>Removal requests from owners <span class="pill p-submitted">${reqs.length}</span></h2>
-        ${reqs.length ? `<div class="co-trows">${reqs.map((r) => `<div class="co-trow"><div class="ti"><h3><a href="#/companies/${esc(r.company_id)}">${esc(r.company || "(company)")}</a></h3><div class="meta"><span>${esc(r.owner || "")}</span><span>${esc(fmtDT(r.created_at))}</span></div><p class="co-quote">“${esc(r.reason)}”</p></div>
-          <div class="acts"><button type="button" class="b b-red b-sm" data-a="dok" data-id="${esc(r.id)}" data-ok="1">Approve &amp; remove</button><button type="button" class="b b-line b-sm" data-a="dok" data-id="${esc(r.id)}" data-ok="0">Decline</button></div></div>`).join("")}</div>` : `<p class="muted">No owner is waiting for a decision.</p>`}</div>
-      <div class="card"><h2>Removed companies <span class="pill p-draft">${cos.length}</span></h2>
-        ${cos.length ? `<div class="co-trows">${cos.map((c) => `<div class="co-trow"><div class="ti"><h3><a href="#/companies/${esc(c.id)}">${esc(c.name || "(no name)")}</a></h3><div class="meta"><span>was ${esc(ST[c.prev_status] || c.prev_status || "—")}</span><span>removed ${esc(fmtDT(c.deleted_at))}</span></div>${c.reason ? `<p class="muted co-sub">${esc(c.reason)}</p>` : ""}</div>
-          <div class="acts"><button type="button" class="b b-green b-sm" data-a="rco" data-id="${esc(c.id)}">↩ Restore</button></div></div>`).join("")}</div>` : `<p class="muted">The trash is empty.</p>`}</div>
-      <div class="card"><h2>Suspended people <span class="pill p-draft">${us.length}</span></h2>
-        ${us.length ? `<div class="co-trows">${us.map((u) => `<div class="co-trow"><div class="ti"><h3>${esc(u.name || "(no name)")}</h3><div class="meta"><span>${esc(u.email || "")}</span><span>suspended ${esc(fmtDT(u.disabled_at))}</span></div>${u.reason ? `<p class="muted co-sub">${esc(u.reason)}</p>` : ""}</div>
-          <div class="acts"><button type="button" class="b b-green b-sm" data-a="rus" data-id="${esc(u.id)}">↩ Restore account</button></div></div>`).join("")}</div>` : `<p class="muted">Nobody is suspended.</p>`}</div>`;
+    const prItems = [].concat(
+      svc.map((x) => ({ t: "pr_services", id: x.id, label: x.name_en || "(service)", at: x.deleted_at, sub: "Comes back switched off — turn it on in PR → Services." })),
+      cpn.map((x) => ({ t: "pr_coupons", id: x.id, label: x.code || "(coupon)", at: x.deleted_at, sub: "Comes back switched off — turn it on in PR → Coupons." })),
+      cmp.map((x) => ({ t: "pr_campaigns", id: x.id, label: x.title_en || "(campaign)", at: x.deleted_at, sub: "Comes back switched off — turn it on in PR → Campaigns." })),
+      chg.map((x) => ({ t: "admin_charges", id: x.id, label: `${x.kind || "charge"} · ৳${x.amount}`, at: x.deleted_at, sub: x.note || "" }))).sort((p, q) => String(q.at).localeCompare(String(p.at)));
+    const cnt = bin.counts || {}, nBin = (k) => Number(cnt[k] || 0);
+    const groups = [
+      ["batch", "Competition", bt.length], ["co", "Companies", cos.length + reqs.length], ["user", "People", us.length], ["pr", "PR & charges", prItems.length],
+      ["posts", "Articles", nBin("posts")], ["ads", "Ads", nBin("ads")], ["campaigns", "Newsletters", nBin("campaigns")], ["help_faq", "Help answers", nBin("help_faq")], ["rev", "Reviews & comments", nBin("company_reviews") + nBin("company_comments")]];
+    const total = groups.reduce((n, g) => n + g[2], 0);
+    const show = (k) => trashFilter === "all" || trashFilter === k;
+    const card = (title, n, body, empty) => `<div class="card"><h2>${esc(title)} <span class="pill p-draft">${fmtN(n)}</span></h2>${n ? body : `<p class="muted">${esc(empty)}</p>`}</div>`;
+    const binRows = (keys) => (bin.items || []).filter((x) => keys.includes(x.source_table)).map((x) => `<div class="co-trow"><div class="ti"><h3>${(BINSRC[x.source_table] || ["", ""])[1]} ${esc(x.label || "(no title)")}</h3><div class="meta"><span>${esc((BINSRC[x.source_table] || [x.source_table])[0])}</span><span>deleted ${esc(fmtDT(x.deleted_at))}</span></div></div>
+        <div class="acts"><button type="button" class="b b-green b-sm" data-a="rbin" data-id="${esc(x.id)}">↩ Restore</button><button type="button" class="b b-line b-sm" data-a="pbin" data-id="${esc(x.id)}">Delete forever</button></div></div>`).join("");
+    const shownBin = (bin.items || []).length, leftBin = Math.max(0, Number(bin.total || 0) - shownBin);
+    view.innerHTML = H + `
+      <div class="msg info"><b>Central Trash.</b> Everything deleted anywhere in the admin lands here, ${total ? `${fmtN(total)} item${total === 1 ? "" : "s"} now` : "nothing at the moment"}. Restore brings it back, and the other trash spots (Competition → Trash tab, PR → Removed) show the same items — restoring in either place updates both. “Delete forever” is the only button that erases anything.</div>
+      ${binErr ? `<div class="msg warn">Articles, ads, newsletters, help answers and reviews are still erased for good, because the trash-bin database update (update-83) has not been confirmed yet. Once it is, they will show here too.</div>` : ""}
+      <div class="acts" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button type="button" class="b b-sm ${trashFilter === "all" ? "b-orange" : "b-line"}" data-a="flt" data-k="all">All ${fmtN(total)}</button>${groups.map((g) => `<button type="button" class="b b-sm ${trashFilter === g[0] ? "b-orange" : "b-line"}" data-a="flt" data-k="${g[0]}">${esc(g[1])} ${fmtN(g[2])}</button>`).join("")}</div>
+      ${show("batch") ? card("Competition batches", bt.length, `<div class="co-trows">${bt.map((b) => `<div class="co-trow"><div class="ti"><h3><a href="#/comp/${esc(b.id)}/overview">${esc(b.name_en || "(batch)")}</a> <small class="muted">· ${esc(b.code || "")}</small></h3><div class="meta"><span>removed ${esc(fmtDT(b.deleted_at))}</span></div><p class="muted co-sub">It stays unpublished after you restore it — tick Published in the batch when you are ready.</p></div>
+          <div class="acts"><button type="button" class="b b-green b-sm" data-a="rbatch" data-id="${esc(b.id)}">↩ Restore</button></div></div>`).join("")}</div>`, "No competition batch is in the trash.") : ""}
+      ${show("co") ? card("Removal requests from owners", reqs.length, `<div class="co-trows">${reqs.map((r) => `<div class="co-trow"><div class="ti"><h3><a href="#/companies/${esc(r.company_id)}">${esc(r.company || "(company)")}</a></h3><div class="meta"><span>${esc(r.owner || "")}</span><span>${esc(fmtDT(r.created_at))}</span></div><p class="co-quote">“${esc(r.reason)}”</p></div>
+          <div class="acts"><button type="button" class="b b-red b-sm" data-a="dok" data-id="${esc(r.id)}" data-ok="1">Approve &amp; remove</button><button type="button" class="b b-line b-sm" data-a="dok" data-id="${esc(r.id)}" data-ok="0">Decline</button></div></div>`).join("")}</div>`, "No owner is waiting for a decision.") : ""}
+      ${show("co") ? card("Removed companies", cos.length, `<div class="co-trows">${cos.map((c) => `<div class="co-trow"><div class="ti"><h3><a href="#/companies/${esc(c.id)}">${esc(c.name || "(no name)")}</a></h3><div class="meta"><span>was ${esc(ST[c.prev_status] || c.prev_status || "—")}</span><span>removed ${esc(fmtDT(c.deleted_at))}</span></div>${c.reason ? `<p class="muted co-sub">${esc(c.reason)}</p>` : ""}</div>
+          <div class="acts"><button type="button" class="b b-green b-sm" data-a="rco" data-id="${esc(c.id)}">↩ Restore</button></div></div>`).join("")}</div>`, "No company is in the trash.") : ""}
+      ${show("user") ? card("Suspended people", us.length, `<div class="co-trows">${us.map((u) => `<div class="co-trow"><div class="ti"><h3>${esc(u.name || "(no name)")}</h3><div class="meta"><span>${esc(u.email || "")}</span><span>suspended ${esc(fmtDT(u.disabled_at))}</span></div>${u.reason ? `<p class="muted co-sub">${esc(u.reason)}</p>` : ""}</div>
+          <div class="acts"><button type="button" class="b b-green b-sm" data-a="rus" data-id="${esc(u.id)}">↩ Restore account</button></div></div>`).join("")}</div>`, "Nobody is suspended.") : ""}
+      ${show("pr") ? card("PR services, coupons, campaigns & charges", prItems.length, `<div class="co-trows">${prItems.map((x) => `<div class="co-trow"><div class="ti"><h3>${SOFTSRC[x.t][1]} ${esc(x.label)}</h3><div class="meta"><span>${esc(SOFTSRC[x.t][0])}</span><span>removed ${esc(fmtDT(x.at))}</span></div>${x.sub ? `<p class="muted co-sub">${esc(x.sub)}</p>` : ""}</div>
+          <div class="acts"><button type="button" class="b b-green b-sm" data-a="rsoft" data-t="${esc(x.t)}" data-id="${esc(x.id)}">↩ Restore</button></div></div>`).join("")}</div>`, "Nothing removed from PR.") : ""}
+      ${show("posts") ? card("Articles", nBin("posts"), `<div class="co-trows">${binRows(["posts"])}</div>`, "No deleted article.") : ""}
+      ${show("ads") ? card("Ads", nBin("ads"), `<div class="co-trows">${binRows(["ads"])}</div>`, "No deleted ad.") : ""}
+      ${show("campaigns") ? card("Newsletters", nBin("campaigns"), `<div class="co-trows">${binRows(["campaigns"])}</div>`, "No deleted newsletter.") : ""}
+      ${show("help_faq") ? card("Help answers", nBin("help_faq"), `<div class="co-trows">${binRows(["help_faq"])}</div>`, "No deleted help answer.") : ""}
+      ${show("rev") ? card("Company reviews & comments", nBin("company_reviews") + nBin("company_comments"), `<div class="co-trows">${binRows(["company_reviews", "company_comments"])}</div>`, "No deleted review or comment.") : ""}
+      ${leftBin && trashFilter !== "batch" ? `<p style="margin-top:14px"><button type="button" class="b b-line" data-a="more">Show more (${fmtN(leftBin)} more deleted items)</button></p>` : ""}
+      <p class="muted" style="font-size:.85rem;margin-top:14px">Not kept on purpose: subscriber emails and spam help chats (deleted for good, for privacy), and anything a person deletes from their own account.</p>`;
+    const reload = async () => { const y = window.scrollY; await viewTrash(view); window.scrollTo(0, y); };
+    const reset = () => { try { window.VOSB_ADMIN_COMP_RESET && window.VOSB_ADMIN_COMP_RESET(); } catch (e) {} try { window.VOSB_ADMIN_RESET && window.VOSB_ADMIN_RESET(); } catch (e) {} };
+    view._h.flt = (b) => { trashFilter = b.dataset.k || "all"; viewTrash(view); };
+    view._h.more = (b) => busy(b, async () => { const y = window.scrollY; await viewTrash(view, true); window.scrollTo(0, y); });
     view._h.dok = (b) => busy(b, async () => {
       const ok = b.dataset.ok === "1";
       const n = await ask({ title: ok ? "Approve removal" : "Decline removal", body: ok ? "The company is moved to the trash and disappears from the site. You can restore it later." : "The owner sees your note and the company stays as it is.", label: ok ? "Note to owner (optional)" : "Reason", required: !ok, ok: ok ? "Approve & remove" : "Decline", danger: ok });
       if (n === null) return;
       must(await sb.rpc("admin_decide_company_deletion", { p_id: b.dataset.id, p_approve: ok, p_note: n || null }));
-      toast(ok ? "Company removed" : "Request declined", "ok"); refreshBadges(true); viewTrash(view);
+      toast(ok ? "Company removed" : "Request declined", "ok"); refreshBadges(true); reload();
     });
-    view._h.rbatch = (b) => busy(b, async () => { must(await sb.rpc("admin_comp_batch_trash", { p_batch: b.dataset.id, p_trash: false })); try { window.VOSB_ADMIN_COMP_RESET && window.VOSB_ADMIN_COMP_RESET(); } catch (e) {} toast("Batch restored — it is not published yet", "ok"); viewTrash(view); });
-    view._h.rco = (b) => busy(b, async () => { must(await sb.rpc("admin_set_company_deleted", { p_company: b.dataset.id, p_deleted: false })); toast("Restored", "ok"); viewTrash(view); });
-    view._h.rus = (b) => busy(b, async () => { must(await sb.rpc("admin_set_user_disabled", { p_user: b.dataset.id, p_disabled: false })); toast("Account restored", "ok"); viewTrash(view); });
+    view._h.rbatch = (b) => busy(b, async () => { must(await sb.rpc("admin_comp_batch_trash", { p_batch: b.dataset.id, p_trash: false })); reset(); toast("Batch restored — it is not published yet", "ok"); reload(); });
+    view._h.rco = (b) => busy(b, async () => { must(await sb.rpc("admin_set_company_deleted", { p_company: b.dataset.id, p_deleted: false })); toast("Restored", "ok"); reload(); });
+    view._h.rus = (b) => busy(b, async () => { must(await sb.rpc("admin_set_user_disabled", { p_user: b.dataset.id, p_disabled: false })); toast("Account restored", "ok"); reload(); });
+    view._h.rsoft = (b) => busy(b, async () => { const t = b.dataset.t; if (!SOFTSRC[t]) return; must(await sb.from(t).update({ deleted_at: null }).eq("id", b.dataset.id)); toast("Restored", "ok"); reload(); });
+    view._h.rbin = (b) => busy(b, async () => { const r = must(await sb.rpc("admin_trash_bin_restore", { p_id: b.dataset.id })) || {}; reset(); toast("Restored ✓ " + (r.label || ""), "ok"); reload(); });
+    view._h.pbin = (b) => busy(b, async () => {
+      if (!(await modal({ title: "Delete forever?", body: "This item is erased for good and cannot be brought back. Use this only to free space or to remove something you are sure about.", ok: "Delete forever", danger: true }))) return;
+      must(await sb.rpc("admin_trash_bin_purge", { p_id: b.dataset.id })); toast("Erased", "ok"); reload();
+    });
   }
 
   /* ---------------- router entry ---------------- */

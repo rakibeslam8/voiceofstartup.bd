@@ -1090,7 +1090,7 @@ window.VOSB_ADMIN_COMP = function (X) {
     let list;
     try { list = (await loadBatches(true)).filter((b) => b.deleted_at); } catch (e) { view.innerHTML = head("Competition") + topTabs("trash") + errorCard(e); return; }
     if (!view.isConnected) return;
-    view.innerHTML = head("Competition") + topTabs("trash") + `<p class="muted">Deleted batches wait here. Nothing is erased for good — press Restore to bring one back (it comes back unpublished).</p>` +
+    view.innerHTML = head("Competition") + topTabs("trash") + `<p class="muted">Deleted batches wait here. Nothing is erased for good — press Restore to bring one back (it comes back unpublished). Everything deleted anywhere else in the admin is in the central <a href="#/trash">Trash</a> (last item of the side menu); both places show the same batches.</p>` +
       (list.length ? `<div class="rows">${list.map((b) => `<div class="row pr-row cm-trashed"><div class="th co-logo">🗑</div><div class="ti"><h3>${esc(b.name_en)} <small class="muted">· ${esc(b.code)}</small></h3><div class="meta">${pill("draft", "In Trash · " + fmtD(b.deleted_at))}</div><div class="acts"><button type="button" class="b b-orange b-sm" data-a="restore" data-id="${esc(b.id)}">♻️ Restore</button></div></div></div>`).join("")}</div>`
         : `<div class="card empty"><b>Trash is empty</b>Deleted batches will show here.</div>`);
     view._h.restore = (btn) => busy(btn, async () => { await rpc("admin_comp_batch_trash", { p_batch: btn.dataset.id, p_trash: false }); batchCache = null; toast("Restored ✓ — it is not published; tick Published in Edit when ready.", "ok"); await viewCompTrash(view); });

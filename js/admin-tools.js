@@ -118,6 +118,33 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     view.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.matches && e.target.matches("[data-crm=newnote]")) { e.preventDefault(); const b = e.target.closest(".crm").querySelector("[data-crm=addnote]"); if (b) b.click(); } });
   }
 
+  /* ================= FREE-PLAN USAGE METER =================
+     Free Supabase plan: 500 MB database, 1 GB file storage, 50,000 monthly users. Nothing here is paid for or changed automatically — it only tells the owner,
+     in plain words, how full things are and what the right thing to do is. If the plan changes later, change the three numbers below. */
+  const LIM = { db: 500 * 1048576, store: 1024 * 1048576, users: 50000 };
+  const mb = (n) => { n = Number(n) || 0; return n >= 1073741824 ? (n / 1073741824).toFixed(2) + " GB" : (n / 1048576).toFixed(n >= 10485760 ? 0 : 1) + " MB"; };
+  function usageCard(u) {
+    if (!u) return "";
+    const dbp = u.db_bytes / LIM.db, stp = u.storage_bytes / LIM.store, usp = u.users / LIM.users;
+    const lvl = (p) => (p >= 0.9 ? "bad" : p >= 0.7 ? "warn" : "ok");
+    const col = { ok: "#2e7d4f", warn: "#d98a00", bad: "#c0392b" };
+    const bar = (label, used, lim, p) => `<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:.9rem"><b>${esc(label)}</b><span>${esc(used)} of ${esc(lim)} · ${Math.min(100, Math.round(p * 100))}%</span></div><div style="height:10px;border-radius:6px;background:rgba(0,0,0,.08);overflow:hidden;margin-top:4px"><div style="height:100%;width:${Math.max(2, Math.min(100, p * 100))}%;background:${col[lvl(p)]}"></div></div></div>`;
+    const tips = [];
+    if (dbp >= 0.7) {
+      const big = (u.top_tables || [])[0];
+      if (u.cron_log_bytes > u.db_bytes * 0.2) tips.push(`The background-job log takes ${mb(u.cron_log_bytes)} (${fmtN(u.cron_log_rows)} rows) and grows every minute. Right thing to do: ask me to apply the log cleanup (update-82) — it keeps only the last 3 days.`);
+      if (big && big.name !== "posts") tips.push(`The biggest table is “${big.name}” (${mb(big.bytes)}). Old visit records are the usual cause — ask me to add an automatic tidy for it.`);
+      if (u.trash_rows > 200) tips.push(`The Trash holds ${fmtN(u.trash_rows)} deleted items. Use Delete forever on the ones you are sure about.`);
+      tips.push(dbp >= 0.9 ? "The database is almost full. If it fills up, saving and new sign-ups can stop working. After the tips above, the only other way to keep growing is a bigger (paid) Supabase plan — that is your decision, and I will not change any plan without your OK." : "The database is getting full. Do the tips above soon, so it never reaches the limit.");
+    }
+    if (stp >= 0.7) tips.push(stp >= 0.9 ? `File storage is almost full (${mb(u.storage_bytes)}). Right thing to do: delete unused logos, covers and documents, and use smaller images. If that is not enough, a bigger (paid) plan is the only way — your decision.` : `File storage is getting full (${mb(u.storage_bytes)}). Delete unused images and keep new ones small.`);
+    if (usp >= 0.7) tips.push(`Accounts are near the free monthly-users limit (${fmtN(u.users)} of ${fmtN(LIM.users)}). A bigger (paid) plan will be needed to keep adding people — your decision.`);
+    const worst = Math.max(dbp, stp, usp), cls = lvl(worst);
+    return `<div class="card ${cls === "ok" ? "" : "msg " + (cls === "bad" ? "err" : "warn")}" style="margin:14px 0"><h2 style="margin:0 0 6px">Free plan usage <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "all fine" : cls === "bad" ? "act now" : "getting full"}</span></h2>
+      ${bar("Database", mb(u.db_bytes), mb(LIM.db), dbp)}${bar("File storage", mb(u.storage_bytes), mb(LIM.store), stp)}${bar("Accounts", fmtN(u.users), fmtN(LIM.users) + " monthly users", usp)}
+      ${tips.length ? `<ul style="margin:8px 0 0 18px">${tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">Plenty of room. This bar warns you before any limit is hit. Website traffic (bandwidth) and e-mail limits can only be seen on the Supabase usage page.</p>`}</div>`;
+  }
+
   /* ================= TODAY ================= */
   async function viewToday(view) {
     view.innerHTML = head("Today") + loading();
@@ -129,6 +156,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const autoBad = autoOn && autoDays !== null && (autoDays > 9 || !/^ok/.test(bcfg.last_status || ""));
     const lastBk = Number(lget("vosb-last-backup") || 0), bkDays = lastBk ? Math.floor((Date.now() - lastBk) / 864e5) : null;
     let helpWait = 0; try { const hs = must(await sb.rpc("admin_help_stats")) || {}; helpWait = Number(hs.waiting || 0); } catch (e) { /* help desk numbers are optional here */ }
+    let usageHtml = ""; try { usageHtml = usageCard(must(await sb.rpc("admin_usage_status"))); } catch (e) { /* the meter needs update-83; the page works without it */ }
     const cards = [
       ["Help chats waiting for your reply", helpWait, "#/help", "Visitors asked on the Competition / Company / Ads page and the auto-reply could not answer."],
       ["Payments to verify (PR)", t.pr_payments, "#/pr", "Match the TrxID in bKash, then press Verify."],
@@ -154,6 +182,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const card = (c) => `<a class="td-card${Number(c[1]) > 0 ? " hot" : ""}" href="${c[2]}"${c[4] ? ` data-open="${c[4]}"` : ""}><b>${fmtN(c[1] || 0)}</b><span>${esc(c[0])}</span>${c[3] && Number(c[1]) > 0 ? `<small>${esc(c[3])}</small>` : ""}</a>`;
     const fu = Array.isArray(t.followups) ? t.followups : [];
     view.innerHTML = head("Today", `<span class="muted">${esc(t.today || dhaka())}</span>`) + `
+      ${usageHtml}
       ${hot.length ? `<h2 class="td-h">Needs your attention <span class="pill pr-pending">${hot.length}</span></h2><div class="td-grid">${hot.map(card).join("")}</div>` : `<div class="msg ok">🎉 Nothing is waiting for you right now.</div>`}
       <h2 class="td-h">Follow-ups due <span class="pill ${fu.length ? "pr-pending" : "pr-none"}">${fu.length}</span></h2>
       ${fu.length ? `<div class="card td-fu">${fu.map((f) => `<div class="td-fur"><b>${esc(f.name)}</b><span class="pill pr-${stCls[f.status] || "new"}">${esc(ST[f.status] || f.status)}</span><span class="muted">due ${esc(f.next_follow_up)}</span><a class="b b-line b-sm" href="#/pr/customers" data-open="cust" data-q="${esc(f.name)}">Open</a></div>`).join("")}</div>` : `<p class="muted">No follow-up dates are due. Set one on a customer or an unsubmitted form.</p>`}
