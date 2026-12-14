@@ -516,10 +516,14 @@
     catxState = "busy";
     Promise.all(need.map((c) => API.listByCat(c.id, 8).then((rows) => { CATX[c.id] = rows; }).catch(() => {}))).then(() => { catxState = "done"; refresh(); });
   }
+  /* loading placeholders for the topic sections, so the page does not stay blank and then jump when the sections arrive */
+  const skSections = () => [0, 1].map((i) => `<section class="cs cs-${i}" aria-hidden="true"><div class="sec-head"><span class="sk sk-m sk-h"></span></div>
+      <div class="cs-grid cs-4">${Array.from({ length: 4 }, () => `<div class="sc"><div class="sc-img"></div><div class="sc-body"><span class="sk"></span><span class="sk sk-s"></span></div></div>`).join("")}</div></section>`).join("");
   mount("home-cats", () => {
+    if (postsState === "loading") return skSections();
     if (postsState !== "ready") return "";
     loadCatX();
-    if (catxState === "busy") return "";
+    if (catxState === "busy") return skSections();
     const { seen } = homeSets();
     const secs = C.categories.map((c) => {
       const mine = POSTS.filter((p) => p.cat === c.id), have = new Set(mine.map((p) => p.slug));
@@ -556,6 +560,18 @@
       <span class="addr">${T("আমাদের সাথে প্রচার করুন", "Promote with us")}</span>
       <span class="mc-go">${T("সেবা ও দাম দেখুন", "See services & prices")} →</span>
     </a>`);
+
+  /* Topic pages (Funding, Founder Stories ...): POSTS holds only the newest 200 stories of ALL topics and auto-publish adds 100+ a day,
+     so a topic whose stories are a few days old is empty in POSTS. Each topic page therefore loads its own newest 24 right away (in
+     parallel with the main list) and shows loading cards until that answer is in. The "coming soon" message is shown only after a
+     real, finished answer says the topic has no stories. Kept apart from POSTS so the older-stories paging never skips a day. */
+  const CATP = {};                                                  // topic id -> { state: "busy" | "done" | "error", rows: [] }
+  function ensureCatPage(cat) {
+    if (!cat || cat === "all" || CATP[cat] || !API || !API.configured || !API.listByCat) return;
+    const e = CATP[cat] = { state: "busy", rows: [] };
+    API.listByCat(cat, 24).then((rows) => { e.rows = rows; e.state = "done"; }).catch(() => { e.state = "error"; })
+      .then(() => { if (document.getElementById("news-list")) renderNews(); });
+  }
 
   /* News listing with filters */
   let shown = 12;
@@ -614,7 +630,15 @@
       ST.init = true;
     }
     const ready = postsState === "ready";
-    const inCat = POSTS.filter((p) => active === "all" || p.cat === active);
+    ensureCatPage(active);
+    const cp = active !== "all" ? CATP[active] : null;
+    let inCat = POSTS.filter((p) => active === "all" || p.cat === active);
+    if (cp && cp.rows.length) {                                                         // add this topic's own newest stories that are not in the first 200
+      const have = new Set(inCat.map((p) => p.slug));
+      const extra = cp.rows.filter((p) => !have.has(p.slug));
+      if (extra.length) inCat = inCat.concat(extra).sort((a, b) => toDate(b.date) - toDate(a.date));
+    }
+    /* still waiting for a real answer for this topic? -> show loading cards, never the "coming soon" message */
     const norm = (t) => String(t || "").toLowerCase();
     const hay = (p) => norm([p.title.bn, p.title.en, p.excerpt.bn, p.excerpt.en, (catOf(p.cat) || {}).bn, (catOf(p.cat) || {}).en, p.source].join(" "));
     const words = norm(ST.q).split(/\s+/).filter(Boolean);
@@ -686,11 +710,13 @@
       mrGridHtml = mrInGrid ? `<section class="most-read in-grid" aria-label="Most read">${mrHtml}</section>` : "";
     }
 
+    const searchWait = ready && !!ST.q && !!ST.pend && ST.pend === ST.q && !items.length;
+    const waiting = searchWait || (ready && !inCat.length && !!cp && (cp.state === "busy" || (cp.state === "error" && OLD.busy)));   // a finished topic answer is final; only a failed one falls back on the older-stories loader
     const lead = ready && !filtered && ST.sort === "new" && items.length >= 4 && window.matchMedia("(max-width: 760px)").matches;   // phones: newest story gets the big lead card; larger screens show equal cards
-    list.classList.toggle("post-grid", !(ready && !items.length) && postsState !== "error");
+    list.classList.toggle("post-grid", (!(ready && !items.length) || waiting) && postsState !== "error");
     list.innerHTML = ready && items.length
       ? withFeedAds(pageItems.map((p, i) => (lead && i === 0 ? newsLead(p) + mrGridHtml : newsCard(p))))
-      : (ready && filtered ? searchEmpty() : postsBlock(pageItems, true));
+      : (waiting ? skeleton(3) : (ready && !filtered && !items.length && cp && cp.state === "error" && !OLD.busy ? errorState() : (ready && filtered ? searchEmpty() : postsBlock(pageItems, true))));
     const lh = document.querySelector(".list-h");
     if (lh) {
       let bar = lh.parentElement.classList.contains("list-bar") ? lh.parentElement : null;
@@ -725,7 +751,7 @@
   const OLD = { done: false, busy: false };      // older stories beyond the first 200 are fetched on demand
   const PER_PAGE = 12;
   let currentItemsCount = () => 0;
-  const ST = { init: false, q: "", sort: "new", month: "", page: 1, server: [], serverQ: "", panel: false };
+  const ST = { init: false, q: "", sort: "new", month: "", page: 1, server: [], serverQ: "", pend: "", panel: false };
   const searchEmpty = () => `<div class="empty-state"><div class="es-ic" aria-hidden="true">🔍</div>
       <h3>${T("কোনো ফলাফল পাওয়া যায়নি", "No matching stories")}</h3>
       <p>${T("অন্য শব্দ দিয়ে খুঁজুন, অথবা ফিল্টার মুছে সব খবর দেখুন।", "Try different words, or clear the filters to see every story.")}</p>
@@ -739,8 +765,9 @@
   function runServerSearch() {
     // only needed once the site has more stories than the page loads up front
     if (!ST.q || ST.q.length < 2 || POSTS.length < 200 || !API || !API.searchPosts || ST.serverQ === ST.q) return;
-    const q = ST.q; ST.serverQ = q;
-    API.searchPosts(q).then((rows) => { if (ST.q === q) { ST.server = rows; renderNews(); } }).catch(() => {});
+    const q = ST.q; ST.serverQ = q; ST.pend = q;                    // ST.pend: the server answer is still on its way (the list shows loading cards, not "no results")
+    API.searchPosts(q).then((rows) => { if (ST.q === q) ST.server = rows; }).catch(() => {})
+      .then(() => { if (ST.pend === q) ST.pend = ""; if (ST.q === q) renderNews(); });
   }
   function setQuery(v) {
     ST.q = v.slice(0, 80); ST.page = 1; if (!ST.q) { ST.server = []; ST.serverQ = ""; }
@@ -1268,9 +1295,11 @@
   async function loadPosts() {
     if (!API || !API.configured) { postsState = "ready"; refresh(); return; }
     postsState = "loading";
+    { const fixed = document.body.dataset.cat; if (fixed) { if (CATP[fixed] && CATP[fixed].state === "error") delete CATP[fixed]; ensureCatPage(fixed); } }   // topic pages: ask for the topic's own stories in parallel
     try { POSTS = await API.listPosts(); postsState = "ready"; }
     catch (e) { postsState = "error"; }
     refresh();
+    if (postsState === "ready" && ST.q) { runServerSearch(); renderNews(); }   // page opened with ?q=... : look beyond the first 200 stories too
     loadAllOlder();
   }
 
