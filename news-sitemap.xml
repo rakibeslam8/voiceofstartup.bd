@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:02:09.001Z</news:publication_date>
+      <news:title>রেলের জন্য ২০০ কোচ কিনবে সরকার, খরচ ৩৬০০ কোটি টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:02:09.001Z</news:publication_date>
+      <news:title>The government will buy 200 coaches for the railway, the cost is 3600 crores</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/sharif-zahir-elected-president-of-american-alumni-association</loc>
     <news:news>
       <news:publication>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:02:09 GMT</lastBuildDate>
+    <item>
+      <title>রেলের জন্য ২০০ কোচ কিনবে সরকার, খরচ ৩৬০০ কোটি টাকা</title>
+      <link>https://www.voiceofstartup.bd/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</guid>
+      <pubDate>Mon, 14 Dec 2026 15:02:09 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আজ একনেক সভায় এই প্রকল্প ওঠছে। কোচ কিনতে এডিবি ঋণ দেবে ২ হাজার ৫৬৭ কোটি টাকা।</description>
+    </item>
     <item>
       <title>শরীফ জহির আমেরিকান অ্যালামনাই অ্যাসোসিয়েশনের সভাপতি নির্বাচিত হয়েছেন</title>
       <link>https://www.voiceofstartup.bd/read/sharif-zahir-elected-president-of-american-alumni-association</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 19:03:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>কেন্দ্রীয় ব্যাংকও বাণিজ্যিক ব্যাংকে আরও ডলার সরবরাহের বিষয়ে আলোচনা করে।</description>
-    </item>
-    <item>
-      <title>ব্যাঙ্কগুলি খারাপ ঋণ, মূলধন ক্ষয় এবং আমানত ফ্লাইটের তিনগুণ হুমকির সম্মুখীন: বিবি রিপোর্ট৷</title>
-      <link>https://www.voiceofstartup.bd/read/banks-face-triple-threat-of-bad-loans-capital-erosion-and-deposit-flig</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/banks-face-triple-threat-of-bad-loans-capital-erosion-and-deposit-flig</guid>
-      <pubDate>Sun, 13 Dec 2026 19:02:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>জুন মাসে ২১টি ব্যাংক ন্যূনতম মূলধনের প্রয়োজনে কম পড়েছিল, যখন এই খাতটি সম্ভাব্য ঋণ ক্ষতির জন্য প্রয়োজনীয় বিধানগুলির মাত্র ৫৪% বজায় রেখেছিল।</description>
     </item>
   </channel>
 </rss>
