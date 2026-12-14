@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/asia-s-fuel-imports-remain-soft-is-weak-demand-replacing-supply-concer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:32:05.475Z</news:publication_date>
+      <news:title>এশিয়ার জ্বালানি আমদানি নরম থাকে। দুর্বল চাহিদা কি সরবরাহ উদ্বেগ প্রতিস্থাপন করছে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/asia-s-fuel-imports-remain-soft-is-weak-demand-replacing-supply-concer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:32:05.475Z</news:publication_date>
+      <news:title>Asia&#39;s fuel imports remain soft. Is weak demand replacing supply concerns?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreig</loc>
     <news:news>
       <news:publication>
