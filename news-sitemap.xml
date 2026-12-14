@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/16-thousand-crore-rupees-project-for-development-of-rural-roads-in-8-d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:02:12.567Z</news:publication_date>
+      <news:title>৮ বিভাগে গ্রামীণ সড়ক উন্নয়নে ১৬ হাজার কোটি টাকার প্রকল্প, কোন বিভাগে বরাদ্দ কত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/16-thousand-crore-rupees-project-for-development-of-rural-roads-in-8-d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:02:12.567Z</news:publication_date>
+      <news:title>16 thousand crore rupees project for development of rural roads in 8 departments, how much is allocated to which department?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/green-financing-falls-27-sustainable-financing-rises-38-in-jul-sep</loc>
     <news:news>
       <news:publication>
@@ -1846,28 +1868,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:33:06.725Z</news:publication_date>
       <news:title>Nvidia bets on chip rentals over sales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bkash-tops-most-loved-brand-list</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:02:05.172Z</news:publication_date>
-      <news:title>সবচেয়ে প্রিয় ব্র্যান্ডের তালিকায় বিকাশ শীর্ষে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bkash-tops-most-loved-brand-list</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:02:05.172Z</news:publication_date>
-      <news:title>bKash tops most-loved brand list</news:title>
     </news:news>
   </url>
 </urlset>
