@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-proves-85-of-meetings-are-useless-says-emaar-founder-alabbar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:06:05.528Z</news:publication_date>
+      <news:title>AI প্রমাণ করে ৮৫% মিটিং অকেজো, ইমার প্রতিষ্ঠাতা আলব্বার বলেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-proves-85-of-meetings-are-useless-says-emaar-founder-alabbar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:06:05.528Z</news:publication_date>
+      <news:title>AI proves 85% of meetings are useless, says Emaar founder Alabbar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/cuet-team-wins-first-place-in-nasa-affiliated-space-competition</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:05:05.930Z</news:publication_date>
+      <news:title>নাসার অধিভুক্ত মহাকাশ প্রতিযোগিতায় চুয়েট দল প্রথম স্থান অর্জন করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cuet-team-wins-first-place-in-nasa-affiliated-space-competition</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:05:05.930Z</news:publication_date>
+      <news:title>CUET team wins first place in NASA-affiliated space competition</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/national-savings-certificate-server-back-online</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:04:03.814Z</news:publication_date>
+      <news:title>জাতীয় সঞ্চয় শংসাপত্র সার্ভার অনলাইন ফিরে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/national-savings-certificate-server-back-online</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:04:03.814Z</news:publication_date>
+      <news:title>National savings certificate server back online</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-eyes-aviation-aerospace-as-new-growth-drivers-for-1-trillion-econ</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:03:04.662Z</news:publication_date>
+      <news:title>সরকার ১ ট্রিলিয়ন ডলারের অর্থনীতির জন্য নতুন প্রবৃদ্ধির চালক হিসাবে বিমান চলাচল, মহাকাশকে দেখছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-eyes-aviation-aerospace-as-new-growth-drivers-for-1-trillion-econ</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:03:04.662Z</news:publication_date>
+      <news:title>Govt eyes aviation, aerospace as new growth drivers for $1 trillion economy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/when-borrowing-becomes-a-tax-burden</loc>
     <news:news>
       <news:publication>
