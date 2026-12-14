@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ukraine-s-farmers-face-perfect-storm-for-next-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:32:08.598Z</news:publication_date>
+      <news:title>ইউক্রেনের কৃষকরা আগামী বছরের জন্য &#39;নিখুঁত ঝড়ের&#39; মুখোমুখি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ukraine-s-farmers-face-perfect-storm-for-next-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:32:08.598Z</news:publication_date>
+      <news:title>Ukraine&#39;s farmers face &#39;perfect storm&#39; for next year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/pm-seeks-to-raise-bangladesh-maldives-trade-to-50m-in-five-years</loc>
     <news:news>
       <news:publication>

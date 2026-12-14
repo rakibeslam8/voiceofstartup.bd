@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:32:08 GMT</lastBuildDate>
+    <item>
+      <title>Ukraine&#39;s farmers face &#39;perfect storm&#39; for next year</title>
+      <link>https://www.voiceofstartup.bd/en/read/ukraine-s-farmers-face-perfect-storm-for-next-year</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ukraine-s-farmers-face-perfect-storm-for-next-year</guid>
+      <pubDate>Mon, 14 Dec 2026 08:32:08 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Storage facilities in Ukraine — Europe&#39;s biggest corn exporter — are filling up with unsold grain</description>
+    </item>
     <item>
       <title>PM seeks to raise Bangladesh-Maldives trade to $50m in five years</title>
       <link>https://www.voiceofstartup.bd/en/read/pm-seeks-to-raise-bangladesh-maldives-trade-to-50m-in-five-years</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 14:03:04 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Google has paused its work with Mercor, a US-based artificial intelligence (AI) data labelling startup, amid a controversy over allegations that the company supplied AI training data to Chinese firms, according to a recent report by Forbes.</description>
-    </item>
-    <item>
-      <title>The government wants to introduce four pension schemes based on Shariah</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-government-wants-to-introduce-four-pension-schemes-based-on-sharia</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-government-wants-to-introduce-four-pension-schemes-based-on-sharia</guid>
-      <pubDate>Sun, 13 Dec 2026 14:02:11 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The National Pension Authority made this announcement in a workshop held with experts at Officers Club in Dhaka on Sunday.</description>
     </item>
   </channel>
 </rss>
