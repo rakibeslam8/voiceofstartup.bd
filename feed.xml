@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:02:07 GMT</lastBuildDate>
+    <item>
+      <title>ছাদের সৌর ক্ষমতা 576MWp-এ পৌঁছেছে, যা লক্ষ্যমাত্রার ৪,০০০ মেগাওয়াটের অনেক কম</title>
+      <link>https://www.voiceofstartup.bd/read/rooftop-solar-capacity-reaches-576mwp-far-below-4-000mw-target</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/rooftop-solar-capacity-reaches-576mwp-far-below-4-000mw-target</guid>
+      <pubDate>Mon, 14 Dec 2026 02:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>টেকসই এবং পুনর্নবীকরণযোগ্য শক্তি উন্নয়ন কর্তৃপক্ষের (Sreda) সর্বশেষ পরিসংখ্যান অনুসারে, বাংলাদেশ গ্রামীণ বিদ্যুতায়ন বোর্ড (BREB) এই সেক্টরে আধিপত্য বিস্তার করে, যার জন্য 407.281MWp বা মোট ইনস্টল ক্ষমতার ৭০.৭%।</description>
+    </item>
     <item>
       <title>বিবি স্ফীত হারে ডলার কেনার বিরুদ্ধে ব্যাংকগুলিকে সতর্ক করে</title>
       <link>https://www.voiceofstartup.bd/read/bb-warns-banks-against-buying-dollars-at-inflated-rates</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 10:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>নলেজ হাবের গবেষণা</description>
-    </item>
-    <item>
-      <title>এলডিসি গ্র্যাজুয়েশনের আগে বাংলাদেশকে অবশ্যই জলবায়ু অর্থায়ন সুরক্ষিত করতে হবে: CPD</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</guid>
-      <pubDate>Sun, 13 Dec 2026 09:32:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বর্তমান অভিযোজন অর্থ প্রবাহের ৮৮% জন্য সরকারী বাজেটের সংস্থান রয়েছে, যেখানে আন্তর্জাতিক উত্সগুলি প্রায় ১০% অবদান রাখে।</description>
     </item>
   </channel>
 </rss>

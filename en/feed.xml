@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:02:07 GMT</lastBuildDate>
+    <item>
+      <title>Rooftop solar capacity reaches 576MWp, far below 4,000MW target</title>
+      <link>https://www.voiceofstartup.bd/en/read/rooftop-solar-capacity-reaches-576mwp-far-below-4-000mw-target</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/rooftop-solar-capacity-reaches-576mwp-far-below-4-000mw-target</guid>
+      <pubDate>Mon, 14 Dec 2026 02:02:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>According to the latest statistics of the Sustainable and Renewable Energy Development Authority (Sreda), the Bangladesh Rural Electrification Board (BREB) dominates the sector, accounting for 407.281MWp, or 70.7% of the total installed capacity.</description>
+    </item>
     <item>
       <title>BB warns banks against buying dollars at inflated rates</title>
       <link>https://www.voiceofstartup.bd/en/read/bb-warns-banks-against-buying-dollars-at-inflated-rates</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 10:32:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Knowledge Hub Research</description>
-    </item>
-    <item>
-      <title>Bangladesh must secure climate finance before LDC graduation: CPD</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</guid>
-      <pubDate>Sun, 13 Dec 2026 09:32:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Government budgetary resources account for 88% of current adaptation finance flows, while international sources contribute only around 10%.</description>
     </item>
   </channel>
 </rss>
