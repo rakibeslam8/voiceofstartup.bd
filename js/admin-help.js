@@ -44,8 +44,9 @@ window.VOSB_ADMIN_HELP = function (X) {
       view._h[b.dataset.a](b, e);
     });
   }
+  const support = () => !!(window.VOSB_ROLE && window.VOSB_ROLE() === "support");   // Support agents: conversations only (no automatic answers, settings or deleting)
   const TABS = [["inbox", "#/help", "Conversations"], ["answers", "#/help/answers", "Automatic answers"], ["settings", "#/help/settings", "Settings"]];
-  const tabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Help desk">${TABS.map(([k, h, t]) => `<a href="${h}" role="tab" class="${active === k ? "on" : ""}" ${active === k ? 'aria-selected="true"' : ""}>${esc(t)}</a>`).join("")}</div>`;
+  const tabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Help desk">${TABS.filter((x) => !support() || x[0] === "inbox").map(([k, h, t]) => `<a href="${h}" role="tab" class="${active === k ? "on" : ""}" ${active === k ? 'aria-selected="true"' : ""}>${esc(t)}</a>`).join("")}</div>`;
 
   /* ---------------- badge: conversations waiting for a reply + new unread ---------------- */
   let stat = null, statAt = 0;
@@ -66,7 +67,7 @@ window.VOSB_ADMIN_HELP = function (X) {
   const PAGE_N = 30;
   async function viewInbox(view) {
     bind(view);
-    view.innerHTML = head("Help desk", `<span class="acts"><a class="b b-line" href="#/help/answers">✏️ Edit automatic answers</a></span>`) + tabs("inbox") + loadingCard();
+    view.innerHTML = head("Help desk", support() ? "" : `<span class="acts"><a class="b b-line" href="#/help/answers">✏️ Edit automatic answers</a></span>`) + tabs("inbox") + loadingCard();
     let rows, st;
     try { [rows, st] = await Promise.all([rpc("admin_help_inbox", { p_filter: S.filter, p_q: S.q || null, p_limit: PAGE_N, p_offset: S.off }), stats(true)]); }
     catch (e) { view.innerHTML = head("Help desk") + tabs("inbox") + errorCard(e); return; }
@@ -77,7 +78,7 @@ window.VOSB_ADMIN_HELP = function (X) {
     const topicBits = Object.entries(st.by_topic || {}).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, n]) => `${esc(topicName(k))} <b>${fmtN(n)}</b>`).join(" · ");
     const pageBits = Object.entries(st.by_page || {}).map(([k, n]) => `${esc((PAGES[k] || [k])[0])} <b>${fmtN(n)}</b>`).join(" · ");
     const solved = Number(st.auto_solved || 0), month = Number(st.month || 0);
-    view.innerHTML = head("Help desk", `<span class="acts"><a class="b b-line" href="#/help/answers">✏️ Edit automatic answers</a></span>`) + tabs("inbox") + `
+    view.innerHTML = head("Help desk", support() ? "" : `<span class="acts"><a class="b b-line" href="#/help/answers">✏️ Edit automatic answers</a></span>`) + tabs("inbox") + `
       <div class="tiles">
         <div class="tile r"><small>Waiting for your reply</small><b>${fmtN(st.waiting || 0)}</b></div>
         <div class="tile"><small>New (unread)</small><b>${fmtN(st.unread || 0)}</b></div>
@@ -153,7 +154,7 @@ window.VOSB_ADMIN_HELP = function (X) {
           <div class="card"><h3 style="margin:0 0 8px">Status</h3><div class="acts hd-st">
             ${t.status !== "resolved" ? `<button type="button" class="b b-line b-sm" data-a="st" data-v="resolved">✓ Mark resolved</button>` : ""}
             ${t.status === "resolved" || t.status === "spam" || t.status === "bot" ? `<button type="button" class="b b-line b-sm" data-a="st" data-v="needs_admin">↺ Needs reply</button>` : ""}
-            ${t.status !== "spam" ? `<button type="button" class="b b-line b-sm" data-a="st" data-v="spam">🚫 Spam</button>` : `<button type="button" class="b b-line b-sm" data-a="st" data-v="bot">Not spam</button><button type="button" class="b b-red b-sm" data-a="del">Delete</button>`}
+            ${t.status !== "spam" ? `<button type="button" class="b b-line b-sm" data-a="st" data-v="spam">🚫 Spam</button>` : `<button type="button" class="b b-line b-sm" data-a="st" data-v="bot">Not spam</button>${support() ? "" : `<button type="button" class="b b-red b-sm" data-a="del">Delete</button>`}`}
           </div></div>
         </div>
       </div>`;
@@ -271,6 +272,7 @@ window.VOSB_ADMIN_HELP = function (X) {
   async function render(h, view) {
     const p = h.split("/").filter(Boolean);
     if (p.length === 1) return viewInbox(view);
+    if (support() && p[1] !== "t") { location.hash = "#/help"; return; }
     if (p[1] === "answers") return viewAnswers(view);
     if (p[1] === "settings") return viewSettings(view);
     if (p[1] === "t" && /^[0-9a-f-]{36}$/i.test(p[2] || "")) return viewThread(view, p[2]);

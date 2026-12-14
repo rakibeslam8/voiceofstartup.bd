@@ -315,18 +315,63 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   }
 
   /* ================= TEAM (editors) ================= */
+  /* ================= TEAM =================
+     Owner + team members. Two roles: Editor (articles + news inbox) and Support agent (Help desk conversations only). Everything is enforced by the
+     database (is_editor / is_support), not just by hiding buttons here. Team changes and everything an editor edits land in the Activity log. */
+  const TEAM_ROLES = {
+    editor: { label: "Editor", can: "Write, edit and publish articles, upload article pictures, and read the News inbox.", cannot: "Payments, customers, members, companies, PR orders, settings, the Activity log, the Help desk — and they cannot delete articles." },
+    support: { label: "Support agent", can: "Open the Help desk, read visitor questions and reply to them, mark them resolved or spam.", cannot: "Articles, payments, customers, companies, PR, settings — and they cannot delete chats or change the automatic answers." }
+  };
+  const relTime = (iso) => {
+    if (!iso) return "";
+    const m = Math.floor((Date.now() - new Date(iso).getTime()) / 60000);
+    if (m < 1) return "just now"; if (m < 60) return m + " min ago"; const h = Math.floor(m / 60); if (h < 24) return h + " hour" + (h === 1 ? "" : "s") + " ago";
+    const d = Math.floor(h / 24); return d + " day" + (d === 1 ? "" : "s") + " ago";
+  };
   async function viewTeam(view) {
     view.innerHTML = head("Team") + loading();
-    let rows;
-    try { rows = must(await sb.from("admin_team").select("*").order("added_at", { ascending: false })) || []; } catch (e) { view.innerHTML = head("Team") + errCard(e); return; }
+    let rows, me = "";
+    try { rows = must(await sb.rpc("admin_team_list")) || []; const g = await sb.auth.getSession(); me = (g && g.data && g.data.session && g.data.session.user && g.data.session.user.email) || ""; } catch (e) { view.innerHTML = head("Team") + errCard(e); return; }
+    if (!view.isConnected) return;
+    let pick = "editor", lastNoAccount = "";
+    const invite = (email, role) => `Hi! I added you to the Voice of Startup Bangladesh team as ${TEAM_ROLES[role].label}.\n\n1) Create a free account on https://www.voiceofstartup.bd/account using this e-mail${email ? " (" + email + ")" : ""}.\n2) Then sign in to the team area at https://www.voiceofstartup.bd/admin with the same e-mail and password.\n\nWhat you can do: ${TEAM_ROLES[role].can}`;
+    const reload = async () => { rows = must(await sb.rpc("admin_team_list")) || []; draw(); };
+    const roleOpts = (cur) => Object.keys(TEAM_ROLES).map((k) => `<option value="${k}"${k === cur ? " selected" : ""}>${esc(TEAM_ROLES[k].label)}</option>`).join("");
     const draw = () => {
-      view.innerHTML = head("Team") + `<div class="msg info"><b>Editors</b> can sign in to the admin with their own e-mail and password, then write, edit and publish articles and upload article pictures. They <b>cannot</b> see payments, customers, members, companies, PR orders, settings or the activity log, and they cannot delete articles. Everything they change is recorded in the Activity log. (They cannot use “Import from a link” yet.)</div>
-        <div class="card"><h2>Add an editor</h2><form id="tm-f" class="tm-f"><input class="inp" type="email" id="tm-e" placeholder="Their e-mail address" required autocomplete="off" aria-label="E-mail"><button class="b b-orange" type="submit">Add editor</button></form><p class="muted">The person must first create a free account on the website with that e-mail.</p></div>
-        <h2 class="td-h">Current team <span class="pill pr-none">${rows.filter((r) => r.active).length}</span></h2>
-        <div class="rows">${rows.length ? rows.map((r) => `<div class="row ac-row"><div class="ti"><h3>${esc(r.email)} <span class="pill pr-${r.active ? "verified" : "cancelled"}">${r.active ? "Editor" : "Removed"}</span></h3><div class="meta"><span>Added ${esc(fmtDT(r.added_at))}</span>${r.added_by ? `<span>by ${esc(r.added_by)}</span>` : ""}</div></div><div class="acts">${r.active ? `<button type="button" class="b b-red b-sm" data-rm="${esc(r.user_id)}">Remove access</button>` : `<button type="button" class="b b-line b-sm" data-back="${esc(r.email)}">Add again</button>`}</div></div>`).join("") : `<div class="empty"><b>No editors yet</b>You are the only person with admin access.</div>`}</div>`;
-      $("#tm-f", view).addEventListener("submit", (e) => { e.preventDefault(); const b = e.target.querySelector("button"); busy(b, async () => { must(await sb.rpc("admin_team_add", { p_email: $("#tm-e", view).value.trim() })); toast("Editor added ✓", "ok"); rows = must(await sb.from("admin_team").select("*").order("added_at", { ascending: false })) || []; draw(); }); });
-      $$("[data-rm]", view).forEach((b) => b.addEventListener("click", () => busy(b, async () => { if (!confirm("Remove this editor's access? They will no longer be able to open the admin.")) return; must(await sb.rpc("admin_team_remove", { p_uid: b.dataset.rm })); toast("Access removed", "ok"); rows = must(await sb.from("admin_team").select("*").order("added_at", { ascending: false })) || []; draw(); })));
-      $$("[data-back]", view).forEach((b) => b.addEventListener("click", () => busy(b, async () => { must(await sb.rpc("admin_team_add", { p_email: b.dataset.back })); toast("Editor added ✓", "ok"); rows = must(await sb.from("admin_team").select("*").order("added_at", { ascending: false })) || []; draw(); })));
+      const act = rows.filter((r) => r.active), gone = rows.filter((r) => !r.active);
+      const stale = (r) => r.active && (!r.last_sign_in_at || Date.now() - new Date(r.last_sign_in_at).getTime() > 30 * 864e5);
+      const row = (r) => `<div class="row ac-row"><div class="ti"><h3>${esc(r.name || r.email)} <span class="pill pr-${r.active ? "verified" : "cancelled"}">${r.active ? esc((TEAM_ROLES[r.role] || {}).label || r.role) : "Removed"}</span>${stale(r) ? ` <span class="pill pr-pending" title="Not signed in for 30+ days">Inactive</span>` : ""}</h3>
+          <div class="meta">${r.name ? `<span>${esc(r.email)}</span>` : ""}<span>Added ${esc(fmtDT(r.added_at))}</span>${r.added_by ? `<span>by ${esc(r.added_by)}</span>` : ""}</div>
+          <div class="meta"><span>Last sign-in: <b>${r.last_sign_in_at ? esc(relTime(r.last_sign_in_at)) : "never"}</b></span><span>Last action: <b>${r.last_action_at ? esc(relTime(r.last_action_at)) : "none yet"}</b></span><span><b>${fmtN(r.actions_30d || 0)}</b> action${Number(r.actions_30d) === 1 ? "" : "s"} in 30 days</span></div>
+          ${stale(r) ? `<p class="muted" style="margin:4px 0 0">Has not signed in for a month — remove their access if they no longer need it.</p>` : ""}</div>
+        <div class="acts">${r.active ? `<select class="inp" data-role="${esc(r.user_id)}" aria-label="Role of ${esc(r.email)}" style="width:auto">${roleOpts(r.role)}</select><button type="button" class="b b-line b-sm" data-rm="${esc(r.user_id)}" data-em="${esc(r.email)}">Remove access</button>` : `<button type="button" class="b b-line b-sm" data-back="${esc(r.email)}" data-brole="${esc(r.role)}">Add back</button>`}</div></div>`;
+      view.innerHTML = head("Team") + `
+        <div class="msg info"><b>Who can do what.</b> Everything below is checked by the database itself, so a team member can never open more than their role allows. Access stops the moment you press Remove, and everything team members change is written to the <a href="#/activity">Activity log</a>.</div>
+        <div class="card"><h2>Add a team member</h2>
+          <form id="tm-f" class="tm-f"><input class="inp" type="email" id="tm-e" placeholder="Their e-mail address" required autocomplete="off" aria-label="E-mail"><select class="inp" id="tm-r" aria-label="Role" style="width:auto">${roleOpts(pick)}</select><button class="b b-orange" type="submit">Add</button></form>
+          <p class="muted" id="tm-what" style="margin-top:8px"><b>${esc(TEAM_ROLES[pick].label)}</b> can: ${esc(TEAM_ROLES[pick].can)}<br><b>Cannot:</b> ${esc(TEAM_ROLES[pick].cannot)}</p>
+          <p class="muted">The person must first create a free account on the website with that e-mail. ${lastNoAccount ? `<span style="color:var(--red)"><b>${esc(lastNoAccount)}</b> has no account yet.</span>` : ""}</p>
+          <p><button type="button" class="b b-line b-sm" id="tm-inv">Copy an invite message to send them</button></p></div>
+        <h2 class="td-h">Team <span class="pill pr-none">${act.length + 1}</span></h2>
+        <div class="rows"><div class="row ac-row"><div class="ti"><h3>${esc(me || "You")} <span class="pill pr-live">Owner</span></h3><div class="meta"><span>You — full access to everything</span></div></div><div class="acts"></div></div>
+        ${act.map(row).join("")}</div>
+        ${gone.length ? `<h2 class="td-h">Removed <span class="pill pr-none">${gone.length}</span></h2><div class="rows">${gone.map(row).join("")}</div>` : ""}
+        ${!act.length ? `<p class="muted">No team members yet. Add an editor to help write articles, or a support agent to answer visitors.</p>` : ""}`;
+      const sel = $("#tm-r", view); sel.addEventListener("change", () => { pick = sel.value; const w = $("#tm-what", view); w.innerHTML = `<b>${esc(TEAM_ROLES[pick].label)}</b> can: ${esc(TEAM_ROLES[pick].can)}<br><b>Cannot:</b> ${esc(TEAM_ROLES[pick].cannot)}`; });
+      $("#tm-inv", view).addEventListener("click", () => { copyText(invite($("#tm-e", view).value.trim(), $("#tm-r", view).value)); toast("Invite message copied — paste it into WhatsApp or e-mail", "ok"); });
+      $("#tm-f", view).addEventListener("submit", (e) => {
+        e.preventDefault(); const b = e.target.querySelector("button"), em = $("#tm-e", view).value.trim(), role = $("#tm-r", view).value; pick = role;
+        busy(b, async () => {
+          try { must(await sb.rpc("admin_team_add_role", { p_email: em, p_role: role })); lastNoAccount = ""; toast(TEAM_ROLES[role].label + " added ✓", "ok"); await reload(); }
+          catch (x) { if (/No account/i.test(errMsg(x))) { lastNoAccount = em; draw(); toast("No account with that e-mail yet — copy the invite message and send it to them", "err"); } else throw x; }
+        });
+      });
+      $$("[data-role]", view).forEach((el) => el.addEventListener("change", () => busy(el, async () => { must(await sb.rpc("admin_team_set_role", { p_uid: el.dataset.role, p_role: el.value })); toast("Role changed ✓", "ok"); await reload(); })));
+      $$("[data-rm]", view).forEach((b) => b.addEventListener("click", () => busy(b, async () => {
+        if (!(await modal({ title: "Remove access?", body: `${b.dataset.em} will no longer be able to open the admin. You can add them back any time.`, ok: "Remove access", danger: true }))) return;
+        must(await sb.rpc("admin_team_remove", { p_uid: b.dataset.rm })); toast("Access removed", "ok"); await reload();
+      })));
+      $$("[data-back]", view).forEach((b) => b.addEventListener("click", () => busy(b, async () => { must(await sb.rpc("admin_team_add_role", { p_email: b.dataset.back, p_role: b.dataset.brole || "editor" })); toast("Added back ✓", "ok"); await reload(); })));
     };
     draw();
   }
