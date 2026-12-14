@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-finance-cto-receives-cto-of-the-year-award</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:02:03.946Z</news:publication_date>
+      <news:title>বাংলাদেশ ফাইন্যান্স সিটিও ‘সিটিও অব দ্য ইয়ার’ পুরস্কার পেয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-finance-cto-receives-cto-of-the-year-award</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:02:03.946Z</news:publication_date>
+      <news:title>Bangladesh Finance CTO receives ‘CTO of the Year’ award</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-wants-to-increase-investment-in-aviation-sector-to-build-trillion</loc>
     <news:news>
       <news:publication>
@@ -1824,28 +1846,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T14:02:06.447Z</news:publication_date>
       <news:title>Nobel laureate Kremer flags three key challenges to Bangladesh’s growth</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/capital-mobilisation-fdi-industry-diversification-key-to-job-creation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:01:10.101Z</news:publication_date>
-      <news:title>পুঁজি সংহতি, এফডিআই, শিল্প বৈচিত্র্যকরণ চাকরি সৃষ্টির চাবিকাঠি: তানভীর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/capital-mobilisation-fdi-industry-diversification-key-to-job-creation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:01:10.101Z</news:publication_date>
-      <news:title>Capital mobilisation, FDI, industry diversification key to job creation: Tanvir</news:title>
     </news:news>
   </url>
 </urlset>

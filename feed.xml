@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:02:03 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশ ফাইন্যান্স সিটিও ‘সিটিও অব দ্য ইয়ার’ পুরস্কার পেয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/bangladesh-finance-cto-receives-cto-of-the-year-award</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-finance-cto-receives-cto-of-the-year-award</guid>
+      <pubDate>Mon, 14 Dec 2026 13:02:03 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>বাংলাদেশ ফাইন্যান্স পিএলসি-এর গ্রুপ চিফ টেকনোলজি অফিসার মোঃ ফয়সাল হোসেন বিসিএস আইসিটি ফেস্ট ২০২৬-এ ‘সিটিও অফ দ্য ইয়ার’ পুরস্কার পেয়েছেন।</description>
+    </item>
     <item>
       <title>ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী</title>
       <link>https://www.voiceofstartup.bd/read/govt-wants-to-increase-investment-in-aviation-sector-to-build-trillion</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 18:03:08 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ঢাকা স্টক এক্সচেঞ্জ তিনটি প্রাথমিক পাবলিক অফারিং (আইপিও) সুপারিশ করার সিদ্ধান্ত নেওয়ায় বিনিয়োগকারীরা প্রায় আড়াই বছরের মধ্যে তাদের নতুন কোম্পানিতে অর্থ দেওয়ার প্রথম সুযোগ পেতে চলেছে।</description>
-    </item>
-    <item>
-      <title>খামার শুল্ক ছাড়, বিনিয়োগের প্রতিশ্রুতি সহ কানাডা ভারতের সাথে বাণিজ্য চুক্তি অর্জন করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investme</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investme</guid>
-      <pubDate>Sun, 13 Dec 2026 17:33:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ভারত শুল্ক আরোপ না করে একটি নির্দিষ্ট পরিমাণে মসুর এবং হলুদ মটরের মতো কানাডিয়ান ফসল কিনতে সম্মত হয়েছে, কানাডার আন্তর্জাতিক বাণিজ্য মন্ত্রী শনিবার বলেছেন, দেশগুলি একটি বড় বাণিজ্য চুক্তির বিষয়ে আলোচনা শেষ করেছে যা অটোয়াকে মার্কিন যুক্তরাষ্ট্র থেকে বহুমুখী করার অনুমতি দেবে।</description>
     </item>
   </channel>
 </rss>
