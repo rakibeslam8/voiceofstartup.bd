@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/green-financing-falls-27-sustainable-financing-rises-38-in-jul-sep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:34:05.867Z</news:publication_date>
+      <news:title>জুলাই-সেপ্টেম্বরে সবুজ অর্থায়ন কমেছে ২৭%, টেকসই অর্থায়ন বেড়েছে ৩৮%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/green-financing-falls-27-sustainable-financing-rises-38-in-jul-sep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:34:05.867Z</news:publication_date>
+      <news:title>Green financing falls 27%, sustainable financing rises 38% in Jul-Sep</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/tourist-rush-fails-to-lift-cox-s-bazar-businesses</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:32:07.336Z</news:publication_date>
+      <news:title>পর্যটকদের ভিড় তুলতে ব্যর্থ হয়েছে কক্সবাজারের ব্যবসা প্রতিষ্ঠান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tourist-rush-fails-to-lift-cox-s-bazar-businesses</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:32:07.336Z</news:publication_date>
+      <news:title>Tourist rush fails to lift Cox’s Bazar businesses</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dhaka-stocks-surge-11-3-in-q2-rally-though-global-rebound-outpaces-loc</loc>
     <news:news>
       <news:publication>
@@ -1824,28 +1868,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:02:05.172Z</news:publication_date>
       <news:title>bKash tops most-loved brand list</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-wages-of-garment-workers-cannot-be-increased-by-less-than-tk-2-tho</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:32:10.192Z</news:publication_date>
-      <news:title>পোশাকশ্রমিকের মজুরি ২ হাজার টাকার কম বাড়তে পারবে না, হিসাব হবে যেভাবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-wages-of-garment-workers-cannot-be-increased-by-less-than-tk-2-tho</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:32:10.192Z</news:publication_date>
-      <news:title>The wages of garment workers cannot be increased by less than Tk 2 thousand, the calculation will be as follows</news:title>
     </news:news>
   </url>
 </urlset>
