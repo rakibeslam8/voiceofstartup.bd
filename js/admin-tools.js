@@ -10,7 +10,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   const bdt = (n) => "৳" + Number(n || 0).toLocaleString("en-IN", { maximumFractionDigits: 0 });
   const ORIGIN = "https://www.voiceofstartup.bd";
   async function busy(b, fn) { if (b) b.disabled = true; try { await fn(); } catch (e) { toast(errMsg(e), "err"); } finally { if (b && b.isConnected) b.disabled = false; } }
-  const handles = (h) => h === "today" || h === "search" || h.indexOf("search/") === 0 || h === "activity" || h === "team" || h === "backup" || h === "inbox";
+  const handles = (h) => h === "today" || h === "search" || h.indexOf("search/") === 0 || h === "activity" || h === "team" || h === "backup" || h === "inbox" || h === "limits";
   const head = (title, extra) => `<div class="page-h"><h1>${esc(title)}</h1>${extra || ""}</div>`;
   const loading = () => `<div class="card"><p class="muted">Loading…</p></div>`;
   const errCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
@@ -142,7 +142,47 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const worst = Math.max(dbp, stp, usp), cls = lvl(worst);
     return `<div class="card ${cls === "ok" ? "" : "msg " + (cls === "bad" ? "err" : "warn")}" style="margin:14px 0"><h2 style="margin:0 0 6px">Free plan usage <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "all fine" : cls === "bad" ? "act now" : "getting full"}</span></h2>
       ${bar("Database", mb(u.db_bytes), mb(LIM.db), dbp)}${bar("File storage", mb(u.storage_bytes), mb(LIM.store), stp)}${bar("Accounts", fmtN(u.users), fmtN(LIM.users) + " monthly users", usp)}
-      ${tips.length ? `<ul style="margin:8px 0 0 18px">${tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">Plenty of room. This bar warns you before any limit is hit. Website traffic (bandwidth) and e-mail limits can only be seen on the Supabase usage page.</p>`}</div>`;
+      ${tips.length ? `<ul style="margin:8px 0 0 18px">${tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">Plenty of room. This bar warns you before any limit is hit. Website traffic (bandwidth) and e-mail limits can only be seen on the Supabase usage page.</p>`}
+      <p style="margin:10px 0 0"><a href="#/limits"><b>What to do when a free limit is full →</b></a></p></div>`;
+  }
+
+  /* ================= FREE PLAN GUIDE (what to do when a limit is full) ================= */
+  async function viewLimits(view) {
+    view.innerHTML = head("Free plan guide") + loading();
+    let u = null; try { u = must(await sb.rpc("admin_usage_status")); } catch (e) { /* guide still works without live numbers */ }
+    if (!view.isConnected) return;
+    const li = (arr) => `<ul style="margin:6px 0 0 18px">${arr.map((x) => `<li>${x}</li>`).join("")}</ul>`;
+    const sec = (title, body) => `<div class="card" style="margin:12px 0"><h2 style="margin:0 0 6px">${title}</h2>${body}</div>`;
+    const SB = "https://supabase.com/dashboard/project/hpanuojuazdqolgkafqg";
+    const msg = "Free plan check: please look at my usage and tell me what to clean up first. (Paste what the Today page says.)";
+    view.innerHTML = head("Free plan guide") + `
+      <div class="msg info"><b>Your site runs on free plans.</b> This page says, in plain words, what each limit is, what happens when it is full, and the right thing to do. Nothing here is paid for or switched on automatically. Any change that costs money is always your decision.</div>
+      ${u ? usageCard(u) : `<div class="card"><p class="muted">Live numbers are not available right now (open Today to try again).</p></div>`}
+      ${sec("1. Database — 500 MB free", `<p>Everything the site stores: articles, companies, votes, visits, comments, logs.</p>
+        <p><b>If it fills up:</b> saving new things can stop working (the database may become read-only) until space is freed.</p>
+        <p><b>The right thing to do, in this order:</b></p>${li([
+          "Open <a href=\"#/trash\">Trash</a> and press <b>Delete forever</b> on old items you are sure about (Trash keeps deleted articles, ads and reviews, so it slowly grows).",
+          "The background-job log is now tidied automatically every night (only 3 days are kept). You do not need to do anything for that.",
+          "Old visit records (the “site_visits” table) are the next biggest thing. Ask me to add an automatic tidy that keeps the totals but removes very old single visits — free, and I can do it in one step.",
+          "If it is still full after that, the only way to keep growing is a bigger (paid) Supabase plan. That is your decision; compare the price on supabase.com/pricing first."])}`)}
+      ${sec("2. File storage — 1 GB free", `<p>Logos, covers, article images and company documents.</p>
+        <p><b>If it fills up:</b> new uploads fail (logo, cover or document upload shows an error).</p>${li([
+          "Delete logos, covers and documents that are no longer used (for example from removed companies).",
+          "Upload smaller images. The site already shrinks new images; very large originals should be resized first.",
+          "Ask me to list the biggest files so you can remove the ones you do not need — free.",
+          "If still full: a bigger (paid) plan is the only other way — your decision."])}`)}
+      ${sec("3. Accounts — 50,000 monthly active users free", `<p>People who sign in during a month.</p><p><b>If it is passed:</b> new sign-ins can be blocked until the plan is upgraded. Nothing to clean up here — it only needs a bigger (paid) plan, and that is a good problem: it means the site has grown. Check “Accounts” in the meter above.</p>`)}
+      ${sec("4. Traffic (bandwidth) — about 5 GB a month on Supabase, about 100 GB a month on GitHub Pages", `<p>How much data visitors download. The meter above cannot show this; look at <b>Settings → Usage</b> on the <a href="${SB}" target="_blank" rel="noopener noreferrer">Supabase dashboard</a> once a month.</p>${li([
+          "<b>Supabase traffic full:</b> pages that load data can slow down or fail. Fix for free: ask me to make pages load less data (smaller lists, smaller images). If that is not enough, a bigger (paid) plan.",
+          "<b>GitHub Pages traffic full:</b> the site can be paused for a while. Free fix: move the site files to Cloudflare Pages (also free, no bandwidth cap). Ask me and I will prepare it; it needs a few clicks from you on the domain settings."])}`)}
+      ${sec("5. Background functions and e-mail", `<p>Supabase free allows about 500,000 background-function calls a month (news collection, translation, sending). The e-mail service you use for newsletters and notifications also has a daily sending limit. If news stops updating or e-mails stop going out, this is the first thing to check on the Supabase dashboard (Edge Functions) and in your e-mail service.</p>`)}
+      ${sec("6. When something stops working — what to do", li([
+          "Open <b>Today</b>: if the meter is amber or red, follow the matching section above.",
+          "Open the <a href=\"" + SB + "\" target=\"_blank\" rel=\"noopener noreferrer\">Supabase dashboard</a> → Settings → Usage to see traffic and function numbers.",
+          "Do a <a href=\"#/backup\">Backup</a> before any big cleanup.",
+          "Message me: <i>" + esc(msg) + "</i>"]) + `<p style="margin-top:10px"><button type="button" class="b b-line b-sm" id="lm-copy">Copy this message</button></p>`)}
+      <p class="muted" style="font-size:.85rem">The numbers above (500 MB, 1 GB, 50,000 users) are Supabase’s free-plan limits when this page was written. If Supabase changes them or you change plan, tell me and I will update the meter.</p>`;
+    const cp = view.querySelector("#lm-copy"); if (cp) cp.addEventListener("click", () => { copyText(msg); toast("Copied", "ok"); });
   }
 
   /* ================= TODAY ================= */
@@ -634,6 +674,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     if (h === "team") return viewTeam(view);
     if (h === "backup") return viewBackup(view);
     if (h === "inbox") return viewInbox(view);
+    if (h === "limits") return viewLimits(view);
   }
   async function todayCount() { try { const t = must(await sb.rpc("admin_today")) || {}; return ["pr_payments", "listing_payments", "quotes", "new_orders", "applications", "valuations", "delete_requests", "investor_new", "deals", "followups_due", "comp_review", "comp_payments", "comp_changes", "comp_held", "comp_mail_failed"].reduce((n, k) => n + Number(t[k] || 0), 0); } catch (e) { return 0; } }
   return { handles, render, crmLoad, crmPanel: panel, crmBadge: badge, bindCrm, todayCount, inboxCount };
