@@ -87,8 +87,30 @@
   }
   /* the site CSS has "scroll-behavior: smooth"; a new step/page must open in place, so jump instantly */
   function jumpTo(y) { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; window.scrollTo(0, y); d.style.scrollBehavior = p; }
-  function go(h) { if (location.hash === h) render(); else location.hash = h; }
-  window.addEventListener("hashchange", () => { st.done = null; st.payFor = null; st.cancelAsk = null; render(true); });
+  function go(h) { if (location.hash === h) render(); else { st.fwdAt = Date.now(); location.hash = h; } }
+  /* Back / Forward inside this page (home <-> order form <-> My orders): put the reader back where they were on that view.
+     The view is drawn again (and My orders loads late), so wait until the page is tall enough, then jump; stop at once if the reader touches the page. */
+  const NAVBACK = (() => { try { return (performance.getEntriesByType("navigation")[0] || {}).type === "back_forward"; } catch (e) { return false; } })();   // returning from ANOTHER page: main.js restores the position, so do not jump to the #anchor
+  st.pos = {};
+  window.addEventListener("scroll", () => { if (!(st.hcAt && Date.now() - st.hcAt < 1800)) st.pos[location.hash] = window.scrollY; }, { passive: true });
+  document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href^='#']")) st.fwdAt = Date.now(); }, true);
+  function settleTo(y) {
+    const t0 = Date.now(); let ok = 0;
+    const stop = () => { clearInterval(iv); ["wheel", "touchstart", "keydown", "mousedown"].forEach((e) => window.removeEventListener(e, stop, true)); };
+    const iv = setInterval(() => {
+      const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      if (max >= y - 2) { if (Math.abs(window.scrollY - y) > 2) jumpTo(y); if (!ok) ok = Date.now(); if (Date.now() - ok > 1200) stop(); }
+      else if (Date.now() - t0 > 5000) { jumpTo(max); stop(); }
+    }, 80);
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach((e) => window.addEventListener(e, stop, { capture: true, passive: true }));
+  }
+  window.addEventListener("hashchange", () => {
+    st.hcAt = Date.now();
+    const viaForward = st.fwdAt && Date.now() - st.fwdAt < 800, y = st.pos[location.hash];
+    st.back = !viaForward && y != null && y > 40 ? y : null;
+    st.done = null; st.payFor = null; st.cancelAsk = null; render(true);
+    if (st.back != null) { const y0 = st.back; st.back = null; settleTo(y0); }
+  });
 
   /* ---------- hero buttons ---------- */
   function cta() {
@@ -611,7 +633,8 @@
     } else {
       st.o = st.o && st.o.busy ? st.o : null;
       root.innerHTML = homeHtml();
-      if (r.anchor && changed) { const el = document.getElementById(r.anchor); if (el) setTimeout(() => { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; el.scrollIntoView({ block: "start" }); d.style.scrollBehavior = p; }, 30); }
+      if (r.anchor && changed && NAVBACK && !st.anchorSkipped) { st.anchorSkipped = true; }
+      else if (r.anchor && changed && !(st.back != null)) { const el = document.getElementById(r.anchor); if (el) setTimeout(() => { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; el.scrollIntoView({ block: "start" }); d.style.scrollBehavior = p; }, 30); }
       else if (keepScroll !== true && changed) jumpTo(0);
       return;
     }
