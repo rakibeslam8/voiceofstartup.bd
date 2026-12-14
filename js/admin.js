@@ -1707,7 +1707,7 @@
   let ads = [], adsLoaded = false;
   async function loadAds(force) {
     if (adsLoaded && !force) return ads;
-    const { data, error } = await sb.from("ads").select("*").order("created_at", { ascending: false }).limit(500);
+    const { data, error } = await fetchAll(() => sb.from("ads").select("*").order("created_at", { ascending: false }).order("id"));
     if (error) throw error;
     ads = data || []; adsLoaded = true; return ads;
   }

@@ -687,7 +687,7 @@ window.VOSB_ADMIN_COMP = function (X) {
   async function voters(appId, name, batchId) {
     let vs, prof = {};
     try {
-      vs = must(await sb.from("comp_votes").select("id,user_id,voided,void_reason,created_at").eq("application_id", appId).order("created_at", { ascending: false }).limit(500)) || [];
+      vs = await fetchAll(() => sb.from("comp_votes").select("id,user_id,voided,void_reason,created_at").eq("application_id", appId).order("created_at", { ascending: false }).order("id"));
       const ids = [...new Set(vs.map((v) => v.user_id))];
       for (let i = 0; i < ids.length; i += 100) { const r = must(await sb.from("profiles").select("id,full_name").in("id", ids.slice(i, i + 100))) || []; r.forEach((p) => (prof[p.id] = p.full_name)); }
     } catch (e) { toast(errMsg(e), "err"); return; }
@@ -708,7 +708,7 @@ window.VOSB_ADMIN_COMP = function (X) {
         await busy(t, async () => {
           await rpc("admin_comp_void_votes", { p_batch: batchId, p_app: all ? null : appId, p_user: t.dataset.u, p_void: doVoid, p_reason: reason || null });
           changed = true; toast(doVoid ? "Vote removed ✓" : "Vote restored ✓", "ok");
-          vs = must(await sb.from("comp_votes").select("id,user_id,voided,void_reason,created_at").eq("application_id", appId).order("created_at", { ascending: false }).limit(500)) || []; $("#vb", bg).innerHTML = body();
+          vs = await fetchAll(() => sb.from("comp_votes").select("id,user_id,voided,void_reason,created_at").eq("application_id", appId).order("created_at", { ascending: false }).order("id")); $("#vb", bg).innerHTML = body();
         });
       });
       document.addEventListener("keydown", key); document.body.appendChild(bg);
