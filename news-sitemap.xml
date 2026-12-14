@@ -1848,26 +1848,4 @@
       <news:title>Agrivoltaics in tea gardens offer 1GW solar, $1b investment potential</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-aims-to-raise-sme-contribution-to-gdp-to-60-muktadir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:02:08.206Z</news:publication_date>
-      <news:title>জিডিপিতে এসএমই অবদান ৬০ শতাংশে উন্নীত করার লক্ষ্য সরকারের: মুক্তাদির</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-aims-to-raise-sme-contribution-to-gdp-to-60-muktadir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:02:08.206Z</news:publication_date>
-      <news:title>Govt aims to raise SME contribution to GDP to 60%: Muktadir</news:title>
-    </news:news>
-  </url>
 </urlset>
