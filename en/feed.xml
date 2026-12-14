@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:32:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:32:03 GMT</lastBuildDate>
+    <item>
+      <title>Facebook, WhatsApp, Instagram hit by outage</title>
+      <link>https://www.voiceofstartup.bd/en/read/facebook-whatsapp-instagram-hit-by-outage</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/facebook-whatsapp-instagram-hit-by-outage</guid>
+      <pubDate>Mon, 14 Dec 2026 05:32:03 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Meta has yet to issue an official statement on the cause of the outage or provide an estimated timeline for the restoration of full services.</description>
+    </item>
     <item>
       <title>The government does not collect income tax from the citizens, how are those countries doing?</title>
       <link>https://www.voiceofstartup.bd/en/read/the-government-does-not-collect-income-tax-from-the-citizens-how-are-t</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 12:33:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The ceremony took place at the International Convention City Bashundhara (ICCB) in Dhaka, according to a press release</description>
-    </item>
-    <item>
-      <title>Shariah-compliant pension schemes planned alongside existing universal pension programmes</title>
-      <link>https://www.voiceofstartup.bd/en/read/shariah-compliant-pension-schemes-planned-alongside-existing-universal</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/shariah-compliant-pension-schemes-planned-alongside-existing-universal</guid>
-      <pubDate>Sun, 13 Dec 2026 12:32:09 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Under the proposal, participants will have the option to choose from four existing conventional schemes or four proposed Shariah-compliant schemes according to their religious beliefs, financial capacity and preferences</description>
     </item>
   </channel>
 </rss>
