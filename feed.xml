@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:03:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:04:09 GMT</lastBuildDate>
+    <item>
+      <title>পোশাকের ক্রয়মূল্য বাড়াতে রাজি ইউরোপের ৬ ব্র্যান্ড</title>
+      <link>https://www.voiceofstartup.bd/read/6-european-brands-agree-to-increase-the-purchase-price-of-clothes</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/6-european-brands-agree-to-increase-the-purchase-price-of-clothes</guid>
+      <pubDate>Mon, 14 Dec 2026 14:04:09 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>নতুন মজুরি</description>
+    </item>
     <item>
       <title>নতুন অন্তর্বর্তী চুক্তি RMG সেক্টরে নিরাপত্তা পর্যবেক্ষণ প্রসারিত করেছে</title>
       <link>https://www.voiceofstartup.bd/read/new-interim-accord-deal-extends-safety-monitoring-in-rmg-sector</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 18:08:07 GMT</pubDate>
       <category>আন্তর্জাতিক স্টার্টআপ</category>
       <description>মার্কিন সহ-সভাপতি জেডি ভ্যান্স আগামী সপ্তাহের G20 নেতাদের শীর্ষ সম্মেলনের আগে শনিবার ফ্লোরিডায় মার্কিন শিল্প নির্বাহীদের উদ্দেশ্যে একটি ভাষণে বিশ্ববাদের সমাপ্তি ঘোষণা করেছিলেন এবং বলেছিলেন যে সংস্থাগুলিকে কর্মীদের পুরস্কৃত করা বা বিদ্রোহের মুখোমুখি হতে হবে।</description>
-    </item>
-    <item>
-      <title>হাওরের চাষিরা উন্নত ধানের জাত গ্রহণে ধীরগতি করছে</title>
-      <link>https://www.voiceofstartup.bd/read/haor-farmers-slow-to-adopt-improved-rice-varieties</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/haor-farmers-slow-to-adopt-improved-rice-varieties</guid>
-      <pubDate>Sun, 13 Dec 2026 18:07:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>স্থানীয় ও আন্তর্জাতিক কৃষি গবেষণা প্রতিষ্ঠান এবং বিশ্ববিদ্যালয় দ্বারা প্রায় ১৫০টি ধানের জাত উদ্ভাবন করা সত্ত্বেও হাওর অঞ্চলের অল্প কিছু কৃষকই জলাভূমির অনন্য অবস্থার উপযোগী উন্নত জাত গ্রহণ করছে।</description>
     </item>
   </channel>
 </rss>
