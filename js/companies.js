@@ -191,7 +191,8 @@
   }
 
   async function companyPage(slug, host, onMissing) {
-    let c = null, rev = { items: [], count: 0, avg: 0, dist: {} }, com = [], editRev = false, replyTo = null;
+    let c = null, rev = { items: [], count: 0, avg: 0, dist: {} }, com = [], editRev = false, replyTo = null, revReady = false, comReady = false;   // *Ready: the request has finished (until then show loading lines, never "No comments yet" / an empty review box)
+    const lines = () => `<div aria-hidden="true" aria-busy="true"><span class="sk sk-s"></span><span class="sk" style="margin-top:10px"></span><span class="sk sk-m" style="margin-top:10px"></span></div>`;
     host.innerHTML = `<div class="co-prof-sk" aria-hidden="true"><i></i><i></i><i></i></div>`;
     try { const r = await rest(`companies?select=${FULL}&slug=eq.${encodeURIComponent(slug)}&status=eq.published&limit=1`); c = r.rows[0] || null; }
     catch (e) { host.innerHTML = errHtml().replace("data-co-retry", "data-co-reload"); return; }
@@ -222,6 +223,7 @@
 
     function drawRev() {
       const el = $("#co-rev"); if (!el) return;
+      if (!revReady) { el.innerHTML = lines(); return; }
       const mine = rev.items.find((r) => r.mine), n = rev.count || 0;
       const dist = [5, 4, 3, 2, 1].map((s) => { const k = Number((rev.dist || {})[s] || 0); return `<div class="co-dist"><span>${nd(s)}★</span><i><b style="width:${n ? Math.round((k / n) * 100) : 0}%"></b></i><em>${nd(k)}</em></div>`; }).join("");
       const form = (!mine || editRev) ? `<form class="co-rform" id="co-rform" novalidate><h3>${mine ? T("আপনার রিভিউ বদলান", "Edit your review") : T("রিভিউ লিখুন", "Write a review")}</h3>
@@ -240,10 +242,11 @@
           const u = await A().requireLogin("রিভিউ দিতে লগইন করুন।", "Log in to write a review."); if (!u) return;
           try { await rpc("post_review", { p_company: c.id, p_rating: val, p_title: f.title.value, p_body: f.body.value }); toast(T("রিভিউ জমা হয়েছে। ধন্যবাদ!", "Review saved. Thank you!"), "ok"); editRev = false; await loadRev(true); } catch (er) { msg.textContent = errText(er); } }); }
     }
-    async function loadRev(upd) { try { const r = await rpc("list_company_reviews", { p_company: c.id, p_limit: 30, p_offset: 0 }); rev = { items: r.items || [], count: r.count || 0, avg: r.avg || 0, dist: r.dist || {} }; if (upd) { c.rating_avg = rev.avg; c.rating_count = rev.count; const h = $("#co-hrate"); if (h) h.innerHTML = rating(c); } } catch (e) {} drawRev(); }
+    async function loadRev(upd) { try { const r = await rpc("list_company_reviews", { p_company: c.id, p_limit: 30, p_offset: 0 }); rev = { items: r.items || [], count: r.count || 0, avg: r.avg || 0, dist: r.dist || {} }; if (upd) { c.rating_avg = rev.avg; c.rating_count = rev.count; const h = $("#co-hrate"); if (h) h.innerHTML = rating(c); } } catch (e) {} revReady = true; drawRev(); }
 
     function drawCom() {
       const el = $("#co-com"); if (!el) return;
+      if (!comReady) { el.innerHTML = lines(); return; }
       const top = com.filter((x) => !x.parent_id), kids = (id) => com.filter((x) => x.parent_id === id);
       const item = (x, reply) => `<li class="co-hasav ${reply ? "re" : ""}">${avImg(x.author_name, x.avatar_url)}<div class="co-avb"><div class="co-rh"><b>${esc(x.author_name)}</b>${x.by_owner ? `<span class="co-owner">${T("মালিক", "Owner")}</span>` : ""}<time>${esc(U().formatDate(x.created_at))}</time></div><p>${esc(x.body)}</p>
         <div class="co-acts">${reply ? "" : `<button class="co-link" type="button" data-reply="${esc(x.id)}">${T("উত্তর দিন", "Reply")}</button>`}${x.mine ? `<button class="co-link bad" type="button" data-cdel="${esc(x.id)}">${T("মুছুন", "Delete")}</button>` : ""}</div>
@@ -251,7 +254,7 @@
       const cform = (pid) => `<form class="co-cform" data-parent="${pid || ""}"><textarea name="body" rows="${pid ? 2 : 3}" maxlength="800" placeholder="${pid ? T("উত্তর লিখুন…", "Write a reply…") : T("কমেন্ট লিখুন…", "Write a comment…")}"></textarea><div class="co-msg" role="alert"></div><div class="co-acts"><button class="btn btn-orange ac-sm" type="submit">${T("পোস্ট", "Post")}</button></div></form>`;
       el.innerHTML = `${cform("")}<ul class="co-clist">${top.map((x) => item(x, false)).join("") || `<li class="muted">${T("এখনও কোনো কমেন্ট নেই।", "No comments yet.")}</li>`}</ul>`;
     }
-    async function loadCom() { try { com = (await rpc("list_company_comments", { p_company: c.id })) || []; } catch (e) {} drawCom(); }
+    async function loadCom() { try { com = (await rpc("list_company_comments", { p_company: c.id })) || []; } catch (e) {} comReady = true; drawCom(); }
 
     function draw() {
       const v = loc(c); setHead(c);

@@ -124,7 +124,7 @@
     try {
       const r = await rpc("comp_public_apps", { p_batch: b.id, p_sort: L.sort, p_q: L.q || null, p_limit: 24, p_offset: more ? L.items.length : 0 });
       L.total = r.total || 0; L.visible = r.visible !== false; L.votingOpen = !!r.voting_open;
-      L.items = more ? L.items.concat(r.items || []) : r.items || []; L.err = "";
+      L.items = more ? L.items.concat(r.items || []) : r.items || []; L.err = ""; L.t = Date.now();
     } catch (e) { L.err = err(e); }
     L.busy = false;
     if (route().v === "batch") render(true);
@@ -314,7 +314,7 @@
     st.tab = tab;
     if (tab === "startups" || tab === "leaderboard") {
       const want = tab === "leaderboard" ? (b.scores_public && rk >= 5 ? "rank" : "votes") : (st.list && st.list.id === b.id && st.list.tab === "startups" ? st.list.sort : "votes");
-      if (!st.list || st.list.id !== b.id || st.list.tab !== tab) { st.list = { id: b.id, tab, sort: want, q: "", items: [], total: 0, busy: true, votingOpen: votingOpen(b) }; loadList(b, false); loadMyVotes(b).then(() => { if (route().v === "batch") render(true); }); }
+      if (!st.list || st.list.id !== b.id || st.list.tab !== tab || (st.list.t && Date.now() - st.list.t > 600000)) { st.list = { id: b.id, tab, sort: want, q: "", items: [], total: 0, busy: true, votingOpen: votingOpen(b) }; loadList(b, false); loadMyVotes(b).then(() => { if (route().v === "batch") render(true); }); }
     }
     if (tab === "updates" && !st.upd[b.id]) { rpc("comp_batch_updates", { p_batch: b.id }).then((d) => { st.upd[b.id] = d || []; if (route().v === "batch") render(true); }).catch(() => { st.upd[b.id] = []; if (route().v === "batch") render(true); }); }
     const body = tab === "overview" ? overviewTab(b) : tab === "startups" ? startupsTab(b) : tab === "leaderboard" ? lbTab(b) : tab === "updates" ? updatesTab(b) : rulesTab(b);
@@ -702,7 +702,7 @@
   st.pos = {};
   window.addEventListener("scroll", () => { if (!(st.hcAt && Date.now() - st.hcAt < 1800)) st.pos[location.hash] = window.scrollY; }, { passive: true });   // remember where the reader is on each page (not while a page change is settling)
   document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href^='#']")) st.fwdAt = Date.now(); }, true);
-  window.addEventListener("hashchange", () => { st.hcAt = Date.now(); const viaForward = st.fwdAt && Date.now() - st.fwdAt < 800; st.back = !viaForward && st.pos[location.hash] != null && st.pos[location.hash] > 40 ? st.pos[location.hash] : null; const r = route(); if (r.v !== "startup") st.detail = null; if (r.v !== "apply" && r.v !== "edit" && st.form && !st.form.done) st.form = null; if (st.form && st.form.done && r.v !== "apply" && r.v !== "edit") st.form = null; if (r.v !== "batch") st.list = null; if (r.v === "my") st.my = null; if (r.v === "verify") { st.verify.res = null; st.verify.auto = null; } render(); });
+  window.addEventListener("hashchange", () => { st.hcAt = Date.now(); const viaForward = st.fwdAt && Date.now() - st.fwdAt < 800; st.back = !viaForward && st.pos[location.hash] != null && st.pos[location.hash] > 40 ? st.pos[location.hash] : null; const r = route(); if (r.v !== "startup") st.detail = null; if (r.v !== "apply" && r.v !== "edit" && st.form && !st.form.done) st.form = null; if (st.form && st.form.done && r.v !== "apply" && r.v !== "edit") st.form = null; if (r.v !== "batch" && r.v !== "startup") st.list = null;   /* keep the loaded startups while one startup page is open, so Back shows the same list (also after "Show more") at once */ if (r.v === "my") st.my = null; if (r.v === "verify") { st.verify.res = null; st.verify.auto = null; } render(); });
 
   async function boot() { await Promise.all([loadBatches(), loadInfo()]); render(); }
   whenReady(() => {
