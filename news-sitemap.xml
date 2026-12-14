@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-government-does-not-collect-income-tax-from-the-citizens-how-are-t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T02:32:15.141Z</news:publication_date>
+      <news:title>নাগরিকদের কাছ থেকে আয়কর নেয় না সরকার, কীভাবে চলে ওই সব দেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-government-does-not-collect-income-tax-from-the-citizens-how-are-t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T02:32:15.141Z</news:publication_date>
+      <news:title>The government does not collect income tax from the citizens, how are those countries doing?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/rooftop-solar-capacity-reaches-576mwp-far-below-4-000mw-target</loc>
     <news:news>
       <news:publication>
@@ -1626,28 +1648,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T04:32:04.954Z</news:publication_date>
       <news:title>Anthropic to join tech heavyweights in Nasdaq 100 on December 21</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/in-a-decade-300-exporters-of-the-country-have-gone-out-of-business</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:32:08.326Z</news:publication_date>
-      <news:title>এক দশকে দেশের ৩০০ রপ্তানিকারক ব্যবসা থেকে হারিয়ে গেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/in-a-decade-300-exporters-of-the-country-have-gone-out-of-business</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:32:08.326Z</news:publication_date>
-      <news:title>In a decade, 300 exporters of the country have gone out of business</news:title>
     </news:news>
   </url>
 </urlset>
