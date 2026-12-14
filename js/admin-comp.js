@@ -117,7 +117,7 @@ window.VOSB_ADMIN_COMP = function (X) {
   const BTABS = [["overview", "Overview"], ["updates", "Updates"], ["form", "Application form"], ["apps", "Applications"], ["voting", "Voting"], ["judging", "Judging"], ["results", "Results"], ["certs", "Certificates"]];
   const tabsBar = (id, active, counts) => `<div class="co-tabs" role="tablist" aria-label="Competition">
     <a href="#/comp" role="tab">← All batches</a>${BTABS.map(([k, t]) => `<a href="#/comp/${esc(id)}/${k}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${counts && counts[k] ? `<i>${esc(counts[k])}</i>` : ""}</a>`).join("")}</div>`;
-  const TOPT = [["batches", "#/comp", "Batches"], ["customers", "#/comp/customers", "Customers"], ["payments", "#/comp/payments", "Payments & revenue"], ["coupons", "#/comp/coupons", "Coupons"], ["settings", "#/comp/settings", "Settings & defaults"]];
+  const TOPT = [["batches", "#/comp", "Batches"], ["customers", "#/comp/customers", "Customers"], ["payments", "#/comp/payments", "Payments & revenue"], ["coupons", "#/comp/coupons", "Coupons"], ["settings", "#/comp/settings", "Settings & defaults"], ["trash", "#/comp/trash", "Trash"]];   // Trash is always the LAST tab
   const topTabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Competition">${TOPT.map(([k, h, t]) => `<a href="${h}" role="tab" class="${active === k ? "on" : ""}" ${active === k ? 'aria-selected="true"' : ""}>${esc(t)}</a>`).join("")}</div>`;
 
   /* ---------------- attention badge (applications waiting + payments to check) ---------------- */
@@ -161,12 +161,12 @@ window.VOSB_ADMIN_COMP = function (X) {
       ${sample.length ? `<h2 class="cm-yr">🧪 Sample batch <small class="muted">— for learning, never public</small></h2><div class="rows">${sample.map(rowHtml).join("")}</div>` : ""}
       ${list.length ? Object.keys(yr).sort().map((y) => `<h2 class="cm-yr">${esc(y)}</h2><div class="rows">${yr[y].map(rowHtml).join("")}</div>`).join("")
         : `<div class="card empty"><b>No batches yet</b>Create the first batch with “New batch”.</div>`}
-      ${trash.length ? `<p class="muted" style="margin-top:22px">🗑 ${fmtN(trash.length)} batch${trash.length === 1 ? "" : "es"} in <a href="#/trash">Trash</a> (last item of the side menu) — nothing is erased; you can restore them there.</p>` : ""}`;
+      ${trash.length ? `<p class="muted" style="margin-top:22px">🗑 ${fmtN(trash.length)} batch${trash.length === 1 ? "" : "es"} in the <a href="#/comp/trash">Trash</a> tab (last tab above) — nothing is erased; you can restore them there.</p>` : ""}`;
     const all = list.concat(sample, trash);
     view._h.trash = (btn) => busy(btn, async () => {
       const b = all.find((x) => x.id === btn.dataset.id); if (!b) return;
-      if (!(await modal({ title: `Delete “${b.name_en}”?`, body: "The batch moves to Trash and is hidden from the public right away. Nothing is erased for good — you can restore it any time from Trash (last item of the side menu)." + (b.published ? "\n\nIt is published now, so it will disappear from the public site." : ""), ok: "Move to Trash", danger: true }))) return;
-      await rpc("admin_comp_batch_trash", { p_batch: b.id, p_trash: true }); batchCache = null; toast("Moved to Trash ✓ — restore it any time from Trash (last item of the side menu).", "ok"); await viewBatches(view);
+      if (!(await modal({ title: `Delete “${b.name_en}”?`, body: "The batch moves to Trash and is hidden from the public right away. Nothing is erased for good — you can restore it any time from Trash (last tab of Competition)." + (b.published ? "\n\nIt is published now, so it will disappear from the public site." : ""), ok: "Move to Trash", danger: true }))) return;
+      await rpc("admin_comp_batch_trash", { p_batch: b.id, p_trash: true }); batchCache = null; toast("Moved to Trash ✓ — restore it any time from Trash (last tab of Competition).", "ok"); await viewBatches(view);
     });
     view._h.restore = (btn) => busy(btn, async () => {
       const b = all.find((x) => x.id === btn.dataset.id); if (!b) return;
@@ -1083,6 +1083,19 @@ window.VOSB_ADMIN_COMP = function (X) {
   }
 
 
+  /* ================================================================= TRASH TAB (last tab) ================================================================= */
+  async function viewCompTrash(view) {
+    bind(view);
+    view.innerHTML = head("Competition") + topTabs("trash") + loadingCard();
+    let list;
+    try { list = (await loadBatches(true)).filter((b) => b.deleted_at); } catch (e) { view.innerHTML = head("Competition") + topTabs("trash") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    view.innerHTML = head("Competition") + topTabs("trash") + `<p class="muted">Deleted batches wait here. Nothing is erased for good — press Restore to bring one back (it comes back unpublished).</p>` +
+      (list.length ? `<div class="rows">${list.map((b) => `<div class="row pr-row cm-trashed"><div class="th co-logo">🗑</div><div class="ti"><h3>${esc(b.name_en)} <small class="muted">· ${esc(b.code)}</small></h3><div class="meta">${pill("draft", "In Trash · " + fmtD(b.deleted_at))}</div><div class="acts"><button type="button" class="b b-orange b-sm" data-a="restore" data-id="${esc(b.id)}">♻️ Restore</button></div></div></div>`).join("")}</div>`
+        : `<div class="card empty"><b>Trash is empty</b>Deleted batches will show here.</div>`);
+    view._h.restore = (btn) => busy(btn, async () => { await rpc("admin_comp_batch_trash", { p_batch: btn.dataset.id, p_trash: false }); batchCache = null; toast("Restored ✓ — it is not published; tick Published in Edit when ready.", "ok"); await viewCompTrash(view); });
+  }
+
   /* ================================================================= ROUTER ================================================================= */
   const handles = (h) => h === "comp" || h.indexOf("comp/") === 0;
   async function render(h, view) {
@@ -1092,6 +1105,7 @@ window.VOSB_ADMIN_COMP = function (X) {
     if (p[1] === "customers") return viewCustomers(view);
     if (p[1] === "payments") return viewPayments(view);
     if (p[1] === "coupons") return viewCoupons(view);
+    if (p[1] === "trash") return viewCompTrash(view);
     const id = p[1], tab = p[2] || "overview";
     if (!/^[0-9a-f-]{36}$/i.test(id)) { location.hash = "#/comp"; return; }
     view.innerHTML = loadingCard();
