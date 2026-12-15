@@ -121,10 +121,15 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   /* ================= FREE-PLAN USAGE METER =================
      Free Supabase plan: 500 MB database, 1 GB file storage, 50,000 monthly users. Nothing here is paid for or changed automatically — it only tells the owner,
      in plain words, how full things are and what the right thing to do is. If the plan changes later, change the three numbers below. */
-  const LIM = { db: 500 * 1048576, store: 1024 * 1048576, users: 50000 };
+  /* Plan limits (checked 15 Dec 2026 on supabase.com/pricing). The owner picks the current plan on the Plan & limits page; it is saved in site_settings (key supabase_plan). */
+  const MB = 1048576, GB = 1024 * MB;
+  const PLANS = { free: { name: "Free", db: 500 * MB, store: 1 * GB, users: 50000 }, pro: { name: "Pro", db: 8 * GB, store: 100 * GB, users: 100000 }, team: { name: "Team", db: 8 * GB, store: 100 * GB, users: 100000 } };
+  let PLAN = "free";
+  async function loadPlan() { try { const r = await sb.from("site_settings").select("value").eq("key", "supabase_plan").maybeSingle(); const v = r && r.data && r.data.value; if (typeof v === "string" && PLANS[v]) PLAN = v; } catch (e) { /* keep the last known plan */ } return PLAN; }
   const mb = (n) => { n = Number(n) || 0; return n >= 1073741824 ? (n / 1073741824).toFixed(2) + " GB" : (n / 1048576).toFixed(n >= 10485760 ? 0 : 1) + " MB"; };
   function usageCard(u) {
     if (!u) return "";
+    const LIM = PLANS[PLAN] || PLANS.free, paid = PLAN !== "free";
     const dbp = u.db_bytes / LIM.db, stp = u.storage_bytes / LIM.store, usp = u.users / LIM.users;
     const lvl = (p) => (p >= 0.9 ? "bad" : p >= 0.7 ? "warn" : "ok");
     const col = { ok: "#2e7d4f", warn: "#d98a00", bad: "#c0392b" };
@@ -135,26 +140,70 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       if (u.cron_log_bytes > u.db_bytes * 0.2) tips.push(`The background-job log takes ${mb(u.cron_log_bytes)} (${fmtN(u.cron_log_rows)} rows) and grows every minute. Right thing to do: ask me to apply the log cleanup (update-82) — it keeps only the last 3 days.`);
       if (big && big.name !== "posts") tips.push(`The biggest table is “${big.name}” (${mb(big.bytes)}). Old visit records are the usual cause — ask me to add an automatic tidy for it.`);
       if (u.trash_rows > 200) tips.push(`The Trash holds ${fmtN(u.trash_rows)} deleted items. Use Delete forever on the ones you are sure about.`);
-      tips.push(dbp >= 0.9 ? "The database is almost full. If it fills up, saving and new sign-ups can stop working. After the tips above, the only other way to keep growing is a bigger (paid) Supabase plan — that is your decision, and I will not change any plan without your OK." : "The database is getting full. Do the tips above soon, so it never reaches the limit.");
+      tips.push(dbp >= 0.9 ? (paid ? "The database is almost full. Clean up with the tips above, or pay for extra space — prices are in the Free plan guide." : "The database is almost full. If it fills up, saving and new sign-ups can stop working. After the tips above, the next step is the Pro plan — see the prices and steps in the Free plan guide. That is your decision; I will not change any plan without your OK.") : "The database is getting full. Do the tips above soon, so it never reaches the limit.");
     }
-    if (stp >= 0.7) tips.push(stp >= 0.9 ? `File storage is almost full (${mb(u.storage_bytes)}). Right thing to do: delete unused logos, covers and documents, and use smaller images. If that is not enough, a bigger (paid) plan is the only way — your decision.` : `File storage is getting full (${mb(u.storage_bytes)}). Delete unused images and keep new ones small.`);
-    if (usp >= 0.7) tips.push(`Accounts are near the free monthly-users limit (${fmtN(u.users)} of ${fmtN(LIM.users)}). A bigger (paid) plan will be needed to keep adding people — your decision.`);
+    if (stp >= 0.7) tips.push(stp >= 0.9 ? `File storage is almost full (${mb(u.storage_bytes)}). Right thing to do: delete unused logos, covers and documents, and use smaller images. If that is not enough, ${paid ? "pay for extra space (prices are in the Free plan guide)" : "the Pro plan is the next step (prices and steps are in the Free plan guide)"} — your decision.` : `File storage is getting full (${mb(u.storage_bytes)}). Delete unused images and keep new ones small.`);
+    if (usp >= 0.7) tips.push(`Accounts are near the free monthly-users limit (${fmtN(u.users)} of ${fmtN(LIM.users)}). ${paid ? "Check the Free plan guide for the extra-user price." : "The Pro plan raises this to 100,000 — see the Free plan guide for price and steps."} Your decision.`);
     const worst = Math.max(dbp, stp, usp), cls = lvl(worst);
-    return `<div class="card ${cls === "ok" ? "" : "msg " + (cls === "bad" ? "err" : "warn")}" style="margin:14px 0"><h2 style="margin:0 0 6px">Free plan usage <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "all fine" : cls === "bad" ? "act now" : "getting full"}</span></h2>
+    return `<div class="card ${cls === "ok" ? "" : "msg " + (cls === "bad" ? "err" : "warn")}" style="margin:14px 0"><h2 style="margin:0 0 6px">${esc(LIM.name)} plan usage <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "all fine" : cls === "bad" ? "act now" : "getting full"}</span></h2>
       ${bar("Database", mb(u.db_bytes), mb(LIM.db), dbp)}${bar("File storage", mb(u.storage_bytes), mb(LIM.store), stp)}${bar("Accounts", fmtN(u.users), fmtN(LIM.users) + " monthly users", usp)}
       ${tips.length ? `<ul style="margin:8px 0 0 18px">${tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">Plenty of room. This bar warns you before any limit is hit. Website traffic (bandwidth) and e-mail limits can only be seen on the Supabase usage page.</p>`}
-      <p style="margin:10px 0 0"><a href="#/limits"><b>What to do when a free limit is full →</b></a></p></div>`;
+      <p style="margin:10px 0 0"><a href="#/limits"><b>What to do when a limit is full, and the upgrade prices →</b></a></p></div>`;
   }
 
   /* ================= FREE PLAN GUIDE (what to do when a limit is full) ================= */
   async function viewLimits(view) {
     view.innerHTML = head("Free plan guide") + loading();
-    let u = null; try { u = must(await sb.rpc("admin_usage_status")); } catch (e) { /* guide still works without live numbers */ }
+    let u = null; try { await loadPlan(); u = must(await sb.rpc("admin_usage_status")); } catch (e) { /* guide still works without live numbers */ }
     if (!view.isConnected) return;
     const li = (arr) => `<ul style="margin:6px 0 0 18px">${arr.map((x) => `<li>${x}</li>`).join("")}</ul>`;
     const sec = (title, body) => `<div class="card" style="margin:12px 0"><h2 style="margin:0 0 6px">${title}</h2>${body}</div>`;
     const SB = "https://supabase.com/dashboard/project/hpanuojuazdqolgkafqg";
     const msg = "Free plan check: please look at my usage and tell me what to clean up first. (Paste what the Today page says.)";
+    /* Section 7: paid packages. Prices are Supabase's published prices (USD) checked on 15 Dec 2026 — nothing here buys anything. */
+    const upgradeHtml = () => {
+      const pk = (n, price, inc, who) => `<div style="margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:8px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>${n}</b><b>${price}</b></div><div style="margin-top:4px">${inc}</div><div class="muted" style="margin-top:4px">${who}</div></div>`;
+      const row = (a, b, c, d) => `<tr><td><b>${a}</b></td><td>${b}</td><td>${c}</td><td>${d}</td></tr>`;
+      return `<p>This is information only. <b>Nothing is bought or switched on by this site.</b> Only you can upgrade, from your own Supabase account. Prices are in US dollars (USD) and were checked on <b>15 Dec 2026</b> — Supabase can change them, so look at <a href="https://supabase.com/pricing" target="_blank" rel="noopener noreferrer">supabase.com/pricing</a> once more right before you pay.</p>
+      <h3 style="margin:14px 0 6px">A. The packages, one by one</h3>
+      ${pk("Free (now)", "$0", "500 MB database · 1 GB files · 50,000 monthly users · 5 GB traffic · 500,000 function calls · no backups · a project with no activity for 1 week can be paused · community help only", "Fine while the meter above is green.")}
+      ${pk("Pro", "from $25 a month", "8 GB database space · 100 GB files · 100,000 monthly users · 250 GB traffic · 2 million function calls · 7 days of backups · never paused · e-mail support · $10 a month of compute credit included", "<b>The next step for this site.</b> Choose it when any bar above turns red (90%).")}
+      ${pk("Team", "from $599 a month", "Same included amounts as Pro, plus 14 days of backups, priority e-mail support and a service-level promise", "Only for a larger company with a team. Not needed now.")}
+      ${pk("Enterprise", "custom price (ask Supabase)", "24×7 support and custom terms", "Not needed now.")}
+      <h3 style="margin:14px 0 6px">B. Which problem each package solves</h3>
+      <div class="tw"><table class="t"><thead><tr><th>When this is full</th><th>Free limit</th><th>Pro gives</th><th>If you pass Pro</th></tr></thead><tbody>
+        ${row("Database", "500 MB", "8 GB", "$0.125 for each extra GB a month")}
+        ${row("File storage", "1 GB", "100 GB", "$0.0213 for each extra GB a month")}
+        ${row("Monthly users", "50,000", "100,000", "$0.00325 for each extra user")}
+        ${row("Traffic (Supabase)", "5 GB", "250 GB", "$0.09 for each extra GB")}
+        ${row("Function calls", "500,000", "2 million", "$2 for each extra million")}
+        ${row("Backups", "none", "7 days", "—")}
+      </tbody></table></div>
+      <p class="muted" style="font-size:.85rem">“Extra” prices apply only if you turn the spend cap off (see step 4 below). Extra projects cost from $10 a month each — you do not need one.</p>
+      <h3 style="margin:14px 0 6px">C. Steps to upgrade to Pro</h3>${li([
+        "Decide first. Do the free clean-up in sections 1–2 above, and make a <a href=\"#/backup\">Backup</a>.",
+        "Have a <b>credit card</b> ready. Supabase says it accepts credit cards only (Visa, Mastercard, American Express, JCB, China UnionPay, Cartes Bancaires). Invoices are in USD, so the card must allow international USD payments — your bank turns the dollars into Taka at its own rate. Ask your bank if you are not sure.",
+        "Open the <a href=\"https://supabase.com/dashboard\" target=\"_blank\" rel=\"noopener noreferrer\">Supabase dashboard</a> and sign in with the same account that owns this project.",
+        "Open your <b>organization’s Billing page</b>. In the section <b>Subscription Plan</b>, press <b>Change subscription plan</b>.",
+        "Choose <b>Pro</b>. Supabase shows the costs before you confirm. Follow the prompts and enter the card.",
+        "Upgrades take effect at once. Nothing on the site needs to change — the limits grow by themselves.",
+        "Come back here, open the box <b>“Which plan are you on?”</b> below and choose Pro, so the meter shows the new, bigger limits."])}
+      <h3 style="margin:14px 0 6px">D. How the money works</h3>${li([
+        "The plan fee is charged at the <b>start of each monthly billing period</b>. Extra usage (if any) is charged afterwards, at the end.",
+        "<b>Spend cap:</b> on Pro it is <b>ON by default</b>. That means you will not be charged more than the plan fee for usage; if you pass a limit, Supabase warns you and may restrict the project until the next billing month (for example read-only mode). Turn the cap off only if you accept paying the extra prices in table B to keep running. You can change it on the organization Billing page.",
+        "The $10 monthly compute credit pays for one small (Micro) server. If this project runs a bigger server, that part costs extra. I cannot see your future bill, so look at the cost shown on the screen in step C before you confirm.",
+        "If an invoice is not paid, Supabase moves the organization back to Free."])}
+      <h3 style="margin:14px 0 6px">E. Going back to Free</h3>${li([
+        "Organization Billing page → <b>Change subscription plan</b> → choose <b>Free</b>. It is self-service and immediate.",
+        "Unused prepaid time is credited, extra usage already used is still charged, and Supabase does not refund to the card. The screen shows what the downgrade means before you confirm."])}
+      <h3 style="margin:14px 0 6px">F. The website host (GitHub Pages)</h3>
+      <p>GitHub Pages is free and has no paid package that raises its limits: the site should stay under 1 GB (it is about 85 MB now) and about 100 GB of traffic a month (a soft limit). If traffic ever gets near that, the answer is a move to Cloudflare Pages (free, unlimited traffic; see section 4 for the one catch), not a payment to GitHub.</p>
+      <h3 style="margin:14px 0 6px">G. My advice</h3>
+      <p>Stay on Free while all three bars are green. Plan to move to <b>Pro ($25 a month)</b> when the first bar reaches about 80–90% — it also adds 7 days of backups and removes the “paused after a week without activity” rule. Team and Enterprise are not needed. Tell me when you decide and I will update the meter limits and this page.</p>
+      <div style="margin-top:12px;padding:10px;border:1px solid var(--line);border-radius:8px"><b>Which plan are you on?</b> <span class="muted">(only changes the numbers shown on this site; it does not change your Supabase plan)</span><br>
+        <select id="lm-plan" style="margin-top:6px"><option value="free">Free</option><option value="pro">Pro</option><option value="team">Team</option></select>
+        <button type="button" class="b b-sm" id="lm-plan-save">Save</button></div>`;
+    };
     view.innerHTML = head("Free plan guide") + `
       <div class="msg info"><b>Your site runs on free plans.</b> This page says, in plain words, what each limit is, what happens when it is full, and the right thing to do. Nothing here is paid for or switched on automatically. Any change that costs money is always your decision.</div>
       ${u ? usageCard(u) : `<div class="card"><p class="muted">Live numbers are not available right now (open Today to try again).</p></div>`}
@@ -174,15 +223,25 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       ${sec("3. Accounts — 50,000 monthly active users free", `<p>People who sign in during a month.</p><p><b>If it is passed:</b> new sign-ins can be blocked until the plan is upgraded. Nothing to clean up here — it only needs a bigger (paid) plan, and that is a good problem: it means the site has grown. Check “Accounts” in the meter above.</p>`)}
       ${sec("4. Traffic (bandwidth) — about 5 GB a month on Supabase, about 100 GB a month on GitHub Pages", `<p>How much data visitors download. The meter above cannot show this; look at <b>Settings → Usage</b> on the <a href="${SB}" target="_blank" rel="noopener noreferrer">Supabase dashboard</a> once a month.</p>${li([
           "<b>Supabase traffic full:</b> pages that load data can slow down or fail. Fix for free: ask me to make pages load less data (smaller lists, smaller images). If that is not enough, a bigger (paid) plan.",
-          "<b>GitHub Pages traffic full:</b> the site can be paused for a while. Free fix: move the site files to Cloudflare Pages (also free, no bandwidth cap). Ask me and I will prepare it; it needs a few clicks from you on the domain settings."])}`)}
+          "<b>GitHub Pages traffic full:</b> the site can be paused for a while. Free fix: move the site files to Cloudflare Pages (free, unlimited bandwidth). One catch: Cloudflare’s free plan allows only 500 site builds a month, and this site is updated about 80 times a day (about 2,400 a month) by the automatic news publishing. So I would first have to make the site update less often, or you would need Cloudflare Pro ($25 a month, 5,000 builds). Ask me before you decide — it also needs a few clicks from you on the domain settings."])}`)}
       ${sec("5. Background functions and e-mail", `<p>Supabase free allows about 500,000 background-function calls a month (news collection, translation, sending). The e-mail service you use for newsletters and notifications also has a daily sending limit. If news stops updating or e-mails stop going out, this is the first thing to check on the Supabase dashboard (Edge Functions) and in your e-mail service.</p>`)}
       ${sec("6. When something stops working — what to do", li([
           "Open <b>Today</b>: if the meter is amber or red, follow the matching section above.",
           "Open the <a href=\"" + SB + "\" target=\"_blank\" rel=\"noopener noreferrer\">Supabase dashboard</a> → Settings → Usage to see traffic and function numbers.",
           "Do a <a href=\"#/backup\">Backup</a> before any big cleanup.",
           "Message me: <i>" + esc(msg) + "</i>"]) + `<p style="margin-top:10px"><button type="button" class="b b-line b-sm" id="lm-copy">Copy this message</button></p>`)}
+
+      ${sec("7. If you decide to upgrade — paid packages, prices and steps", upgradeHtml())}
       <p class="muted" style="font-size:.85rem">The numbers above (500 MB, 1 GB, 50,000 users) are Supabase’s free-plan limits when this page was written. If Supabase changes them or you change plan, tell me and I will update the meter.</p>`;
     const cp = view.querySelector("#lm-copy"); if (cp) cp.addEventListener("click", () => { copyText(msg); toast("Copied", "ok"); });
+    const ps = view.querySelector("#lm-plan"), pb = view.querySelector("#lm-plan-save");
+    if (ps && pb) {
+      ps.value = PLAN;
+      pb.addEventListener("click", () => busy(pb, async () => {
+        try { must(await sb.from("site_settings").upsert({ key: "supabase_plan", value: ps.value, updated_at: new Date().toISOString() }, { onConflict: "key" })); PLAN = ps.value; toast("Saved: " + PLANS[PLAN].name + " plan", "ok"); viewLimits(view); }
+        catch (e) { toast("Could not save: " + (e && e.message || e), "err"); }
+      }));
+    }
   }
 
   /* ================= TODAY ================= */
@@ -196,7 +255,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const autoBad = autoOn && autoDays !== null && (autoDays > 9 || !/^ok/.test(bcfg.last_status || ""));
     const lastBk = Number(lget("vosb-last-backup") || 0), bkDays = lastBk ? Math.floor((Date.now() - lastBk) / 864e5) : null;
     let helpWait = 0; try { const hs = must(await sb.rpc("admin_help_stats")) || {}; helpWait = Number(hs.waiting || 0); } catch (e) { /* help desk numbers are optional here */ }
-    let usageHtml = ""; try { usageHtml = usageCard(must(await sb.rpc("admin_usage_status"))); } catch (e) { /* the meter needs update-83; the page works without it */ }
+    let usageHtml = ""; try { await loadPlan(); usageHtml = usageCard(must(await sb.rpc("admin_usage_status"))); } catch (e) { /* the meter needs update-83; the page works without it */ }
     const cards = [
       ["Help chats waiting for your reply", helpWait, "#/help", "Visitors asked on the Competition / Company / Ads page and the auto-reply could not answer."],
       ["Payments to verify (PR)", t.pr_payments, "#/pr", "Match the TrxID in bKash, then press Verify."],
