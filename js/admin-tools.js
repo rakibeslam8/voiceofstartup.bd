@@ -257,6 +257,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const lastBk = Number(lget("vosb-last-backup") || 0), bkDays = lastBk ? Math.floor((Date.now() - lastBk) / 864e5) : null;
     let helpWait = 0; try { const hs = must(await sb.rpc("admin_help_stats")) || {}; helpWait = Number(hs.waiting || 0); } catch (e) { /* help desk numbers are optional here */ }
     let ms = {}; try { ms = must(await sb.rpc("admin_mail_status")) || {}; } catch (e) { /* needs update-98; the page works without it */ }
+    let mo = {}; try { mo = must(await sb.rpc("admin_today_more")) || {}; } catch (e) { /* needs update-99; the page works without it */ }
     let usageHtml = ""; try { await loadPlan(); usageHtml = usageCard(must(await sb.rpc("admin_usage_status"))); } catch (e) { /* the meter needs update-83; the page works without it */ }
     const cards = [
       ["Help chats waiting for your reply", helpWait, "#/help", "Visitors asked on the Competition / Company / Ads page and the auto-reply could not answer."],
@@ -264,6 +265,8 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       ["Company listing payments to verify", t.listing_payments, "#/payments", "Listing fees waiting for your check."],
       ["Quotes to price", t.quotes, "#/pr", "Buyers are waiting for a price."],
       ["New PR orders", t.new_orders, "#/pr", "Confirm and schedule them."],
+      ["Subscription payments to verify", mo.sub_pay, "#/pr/subs", "A subscriber paid a month — match the TrxID in bKash, then press Verify."],
+      ["Subscriptions about to end", mo.sub_due, "#/pr/subs", `Their paid month ends within ${mo.remind_days || 5} day(s) and they have not renewed — send a reminder.`],
       ["Unpaid PR orders (over 1 day)", t.unpaid_orders, "#/pr/customers", t.unpaid_amount ? bdt(t.unpaid_amount) + " not paid yet — send a reminder." : "", "due"],
       ["Unsubmitted PR forms", t.drafts, "#/pr", "People who started an order and left — contact them.", "drafts"],
       ["Company applications to review", t.applications, "#/companies", "Submitted and waiting for review."],
@@ -298,7 +301,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         <div class="tile"><small>Visitors</small><b>${fmtN(d.visitors || 0)}</b></div>
         <div class="tile"><small>New members</small><b>${fmtN(d.new_members || 0)}</b></div>
         <div class="tile"><small>New subscribers</small><b>${fmtN(d.new_subscribers || 0)}</b></div>
-        <div class="tile g"><small>PR revenue</small><b>${esc(bdt(d.pr_revenue))}</b></div>
+        <div class="tile g"><small>PR + subscription revenue</small><b>${esc(bdt(d.pr_revenue))}</b></div>
         <div class="tile g"><small>Listing revenue</small><b>${esc(bdt(d.listing_revenue))}</b></div>
         <div class="tile"><small>Articles published</small><b>${fmtN(d.articles_published || 0)}</b></div>
         <div class="tile"><small>New PR orders</small><b>${fmtN(d.pr_orders || 0)}</b></div>
