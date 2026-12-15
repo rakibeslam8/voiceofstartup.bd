@@ -16,12 +16,17 @@ const PAGES: Record<string, string> = { "competition": "/competition", "list-you
 
 function parseFrom(from: string) { const m = /^\s*"?([^"<]*?)"?\s*<([^>]+)>\s*$/.exec(from || ""); return m ? { name: m[1].trim(), email: m[2].trim() } : { name: "", email: String(from || "").trim() }; }
 
-function page(m: { lang: string; page?: string | null; question?: string | null; body: string }) {
+type Ov = { enabled?: boolean; subject_en?: string | null; subject_bn?: string | null; body_en?: string | null; body_bn?: string | null } | null;
+function page(m: { lang: string; page?: string | null; question?: string | null; body: string }, ov: Ov = null) {
   const bn = m.lang !== "en";
   const link = ORIGIN + (PAGES[m.page || ""] || "/contact");
   const T = bn
     ? { h: "VOSB টিম আপনার প্রশ্নের উত্তর দিয়েছে", q: "আপনার প্রশ্ন", btn: "চ্যাট খুলুন", foot: "আপনি voiceofstartup.bd-তে সাহায্য চেয়েছিলেন বলে এই ই-মেইল পাচ্ছেন। আরও কিছু জানতে চাইলে চ্যাটে লিখুন।" }
     : { h: "The VOSB team replied to your question", q: "Your question", btn: "Open the chat", foot: "You are receiving this because you asked for help on voiceofstartup.bd. Write in the chat if you need anything else." };
+  // the owner's own words (Admin → Mail center → Edit e-mails → Help-desk reply): subject + heading, and the footer note
+  const oh = ov ? (bn ? ov.subject_bn : ov.subject_en) : null, ofoot = ov ? (bn ? ov.body_bn : ov.body_en) : null;
+  if (oh) T.h = oh;
+  if (ofoot) T.foot = ofoot;
   return `<div style="font-family:Arial,Helvetica,'Noto Sans Bengali',sans-serif;max-width:580px;margin:auto;padding:22px;color:#111">
   <p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;color:#777;text-transform:uppercase">Voice of Startup Bangladesh · ${bn ? "সাহায্য" : "Help"}</p>
   <h2 style="margin:0 0 12px;font-size:19px;line-height:1.35;color:#111">${esc(T.h)}</h2>
@@ -61,6 +66,12 @@ Deno.serve(async (req) => {
     return json({ ok: false, error: "not_configured" });
   }
 
+  const { data: ov } = await db.from("mail_overrides").select("enabled,subject_en,subject_bn,body_en,body_bn").eq("kind", "help_reply").maybeSingle();
+  if (ov && ov.enabled === false) {   // the owner switched help-desk e-mails off: waiting ones are cancelled, nothing is sent
+    await db.from("help_mail_outbox").update({ status: "cancelled", error: "Help-desk e-mails are switched off" }).eq("status", "queued");
+    return json({ ok: true, sent: 0, paused: "switched_off" });
+  }
+
   let room = Infinity;
   if (DAILY) {
     // shared with the newsletter and the other mail workers: everything sent in the last 24 hours counts against DAILY_LIMIT
@@ -79,8 +90,10 @@ Deno.serve(async (req) => {
     if (!rows || !rows.length) break;
     let fatal = false;
     for (const m of rows) {
-      const subject = (m.lang === "en" ? "The VOSB team replied to your question" : "VOSB টিম আপনার প্রশ্নের উত্তর দিয়েছে");
-      const r = await sendOne(provider, key, from, replyTo, m.to_email, subject, page(m));
+      const bnl = m.lang !== "en";
+      const base = (ov ? (bnl ? ov.subject_bn : ov.subject_en) : null) || (bnl ? "VOSB টিম আপনার প্রশ্নের উত্তর দিয়েছে" : "The VOSB team replied to your question");
+      const subject = (m.thread_id ? "" : "[PREVIEW] ") + base;
+      const r = await sendOne(provider, key, from, replyTo, m.to_email, subject, page(m, ov));
       if (r.ok) { await db.from("help_mail_outbox").update({ status: "sent", sent_at: new Date().toISOString(), error: null, attempts: (m.attempts || 0) + 1 }).eq("id", m.id); sent++; room--; }
       else if (r.status === 401 || r.status === 403) { await db.from("help_mail_outbox").update({ status: "queued", error: r.error }).eq("id", m.id); lastError = r.error; fatal = true; requeued++; }
       else if (r.status === 429 || r.status >= 500) { const at = (m.attempts || 0) + 1; await db.from("help_mail_outbox").update({ status: at >= 6 ? "failed" : "queued", error: r.error, attempts: at }).eq("id", m.id); lastError = r.error; requeued++; await sleep(2000); }

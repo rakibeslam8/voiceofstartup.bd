@@ -82,23 +82,30 @@ window.VOSB_ADMIN_MAIL = function (X) {
   async function openMail(src, id, reload) {
     let m;
     try { m = await rpc("admin_mail_get", { p_src: src, p_id: id }); } catch (e) { toast(errMsg(e), "err"); return; }
-    const editable = src === "member" && EDITABLE.includes(m.status);
+    const isHelp = src === "help", pre = isHelp ? "admin_help_mail_" : "admin_mail_";
+    const editable = EDITABLE.includes(m.status);
     const fld = (k, label, val, area) => `<div class="fld"><label for="mm-${k}">${label}</label>${area ? `<textarea class="txt" id="mm-${k}" rows="5" maxlength="3000">${esc(val || "")}</textarea>` : `<input class="inp" id="mm-${k}" maxlength="200" value="${esc(val || "")}">`}</div>`;
-    const body = editable
+    const body = editable && isHelp
+      ? `<div class="ml-read"><small class="muted">${esc(m.subject_en || "")}</small></div>` + fld("hb", "Reply text", m.body_en, true)
+      : editable
       ? fld("se", "Subject (English)", m.subject_en) + fld("sb", "Subject (বাংলা)", m.subject_bn) + fld("be", "Message (English)", m.body_en, true) + fld("bb", "Message (বাংলা)", m.body_bn, true)
       : `<div class="ml-read"><b>${esc(m.subject_en || m.subject_bn || "")}</b>${m.subject_bn && m.subject_bn !== m.subject_en ? `<b>${esc(m.subject_bn)}</b>` : ""}<p>${esc(m.body_en || "").replace(/\n/g, "<br>")}</p>${m.body_bn ? `<p>${esc(m.body_bn).replace(/\n/g, "<br>")}</p>` : ""}</div>`;
     const sh = sheet(`<h2>E-mail to ${esc(m.to_email)}</h2>
       <p class="muted" style="margin:0 0 10px">${stPill(m.status)} ${esc(KIND[m.kind] || m.kind || "")}${m.full_name ? " · " + esc(m.full_name) : ""} · ${esc(fmtDT(m.sent_at || m.created_at))}${m.attempts ? ` · tried ${m.attempts}×` : ""}</p>
       ${m.error ? `<div class="msg err" style="margin-bottom:10px">${esc(m.error)}</div>` : ""}
       ${body}
-      <div class="acts">${editable ? `<button type="button" class="b b-orange" data-a="save">Save changes</button>` : ""}${src === "member" && (m.status === "queued" || m.status === "waiting") ? `<button type="button" class="b b-line" data-a="cancel">Cancel this e-mail</button>` : ""}${src === "member" && ["failed", "expired", "cancelled"].includes(m.status) ? `<button type="button" class="b b-line" data-a="retry">Send again</button>` : ""}<button type="button" class="b b-line" data-close>Close</button></div>`);
+      <div class="acts">${editable ? `<button type="button" class="b b-orange" data-a="save">Save changes</button>` : ""}${m.status === "queued" || (!isHelp && m.status === "waiting") ? `<button type="button" class="b b-line" data-a="cancel">Cancel this e-mail</button>` : ""}${["failed", "expired", "cancelled"].includes(m.status) ? `<button type="button" class="b b-line" data-a="retry">Send again</button>` : ""}<button type="button" class="b b-line" data-close>Close</button></div>`);
     const done = (msg) => { sh.close(); toast(msg, "ok"); if (reload) reload(); };
     sh.el.addEventListener("click", (e) => {
       const b = e.target.closest("[data-a]"); if (!b) return;
       busy(b, async () => {
-        if (b.dataset.a === "save") { await rpc("admin_mail_edit", { p_id: id, p_se: $("#mm-se", sh.el).value, p_sb: $("#mm-sb", sh.el).value, p_be: $("#mm-be", sh.el).value, p_bb: $("#mm-bb", sh.el).value }); done("Saved ✓"); }
-        else if (b.dataset.a === "cancel") { if (!(await modal({ title: "Cancel this e-mail?", body: "It will not be sent. The member still sees the bell message.", ok: "Cancel e-mail", cancel: "Keep", danger: true }))) return; await rpc("admin_mail_cancel", { p_id: id }); done("Cancelled"); }
-        else if (b.dataset.a === "retry") { await rpc("admin_mail_retry", { p_id: id }); done("Queued again — it goes out within a minute once the sender is set up"); }
+        if (b.dataset.a === "save") {
+          if (isHelp) await rpc("admin_help_mail_edit", { p_id: id, p_body: $("#mm-hb", sh.el).value });
+          else await rpc("admin_mail_edit", { p_id: id, p_se: $("#mm-se", sh.el).value, p_sb: $("#mm-sb", sh.el).value, p_be: $("#mm-be", sh.el).value, p_bb: $("#mm-bb", sh.el).value });
+          done("Saved ✓");
+        }
+        else if (b.dataset.a === "cancel") { if (!(await modal({ title: "Cancel this e-mail?", body: "It will not be sent. The member still sees the bell message.", ok: "Cancel e-mail", cancel: "Keep", danger: true }))) return; await rpc(pre + "cancel", { p_id: id }); done("Cancelled"); }
+        else if (b.dataset.a === "retry") { await rpc(pre + "retry", { p_id: id }); done("Queued again — it goes out within a minute once the sender is set up"); }
       });
     });
   }
@@ -187,7 +194,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
   }
 
   /* ================================================================= 3. EDIT E-MAILS ================================================================= */
-  const GROUPS = [["welcome", "Welcome e-mail", "welcome"], ["orders", "PR orders & payments", "orders"], ["subscription", "Monthly subscriptions", null], ["company", "Company directory & account", "company"]];
+  const GROUPS = [["welcome", "Welcome e-mail", "welcome"], ["orders", "PR orders & payments", "orders"], ["subscription", "Monthly subscriptions", null], ["company", "Company directory & account", "company"], ["help", "Help-desk replies", null]];
 
   async function viewEdit(view) {
     view.innerHTML = head("mail/edit") + loadingCard();
@@ -224,18 +231,21 @@ window.VOSB_ADMIN_MAIL = function (X) {
 
   function openKind(k, redraw) {
     const fill = (t, ti, bo) => String(t || "").replace(/\{name\}/g, "Rina").replace(/\{title\}/g, ti || "").replace(/\{body\}/g, bo || "");
+    const help = k.kind === "help_reply";
     const sh = sheet(`<h2>${esc(k.label)}</h2>
-      <p class="muted" style="margin:0 0 10px">Leave a box empty to keep the original words. You can use <code>{name}</code> (first name), <code>{title}</code> and <code>{body}</code> (the original title and message).</p>
-      <div class="ml-ex"><small class="muted">What members get now</small><b>${esc(k.ex_title_en || "(no example yet)")}</b>${k.ex_body_en ? `<p>${esc(k.ex_body_en)}</p>` : ""}</div>
-      <div class="fld"><label for="mk-se">Subject (English)</label><input class="inp" id="mk-se" maxlength="200" value="${esc(k.subject_en || "")}" placeholder="${esc(k.ex_title_en || "Original subject")}"></div>
-      <div class="fld"><label for="mk-sb">Subject (বাংলা)</label><input class="inp" id="mk-sb" maxlength="200" value="${esc(k.subject_bn || "")}" placeholder="${esc(k.ex_title_bn || "মূল বিষয়")}"></div>
-      <div class="fld"><label for="mk-be">Message (English)</label><textarea class="txt" id="mk-be" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_en || "Original message")}">${esc(k.body_en || "")}</textarea></div>
-      <div class="fld"><label for="mk-bb">Message (বাংলা)</label><textarea class="txt" id="mk-bb" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_bn || "মূল বার্তা")}">${esc(k.body_bn || "")}</textarea></div>
+      ${help ? `<p class="muted" style="margin:0 0 10px">Your chat reply itself is never changed here. You can change the e-mail's <b>subject and heading</b> and the small <b>note at the bottom</b>. Leave a box empty to keep the original words. Every reply is also written in the Help desk; open an e-mail that is still waiting in “Sent &amp; waiting” to fix its reply text.</p>`
+      : `<p class="muted" style="margin:0 0 10px">Leave a box empty to keep the original words. You can use <code>{name}</code> (first name), <code>{title}</code> and <code>{body}</code> (the original title and message).</p>
+      <div class="ml-ex"><small class="muted">What members get now</small><b>${esc(k.ex_title_en || "(no example yet)")}</b>${k.ex_body_en ? `<p>${esc(k.ex_body_en)}</p>` : ""}</div>`}
+      <div class="fld"><label for="mk-se">${help ? "Subject and heading (English)" : "Subject (English)"}</label><input class="inp" id="mk-se" maxlength="200" value="${esc(k.subject_en || "")}" placeholder="${esc(k.ex_title_en || "Original subject")}"></div>
+      <div class="fld"><label for="mk-sb">${help ? "Subject and heading (বাংলা)" : "Subject (বাংলা)"}</label><input class="inp" id="mk-sb" maxlength="200" value="${esc(k.subject_bn || "")}" placeholder="${esc(k.ex_title_bn || "মূল বিষয়")}"></div>
+      <div class="fld"><label for="mk-be">${help ? "Footer note (English)" : "Message (English)"}</label><textarea class="txt" id="mk-be" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_en || "Original message")}">${esc(k.body_en || "")}</textarea></div>
+      <div class="fld"><label for="mk-bb">${help ? "Footer note (বাংলা)" : "Message (বাংলা)"}</label><textarea class="txt" id="mk-bb" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_bn || "মূল বার্তা")}">${esc(k.body_bn || "")}</textarea></div>
       <div class="ml-prev" id="mk-prev" aria-live="polite"></div>
       <div class="acts"><button type="button" class="b b-orange" data-a="save">Save</button><button type="button" class="b b-line" data-a="test">Send a preview to me</button>${k.has_override ? `<button type="button" class="b b-line" data-a="reset">Back to original</button>` : ""}<button type="button" class="b b-line" data-close>Close</button></div>
       <p class="hint muted" style="margin-top:8px">The preview uses the saved words, and goes to your own address within a minute once the e-mail sender is set up.</p>`);
     const v = (id) => $("#" + id, sh.el).value;
     const prev = () => {
+      if (help) { $("#mk-prev", sh.el).innerHTML = ""; return; }
       const t = fill(v("mk-se") || k.ex_title_en || k.label, k.ex_title_en, k.ex_body_en), b = fill(v("mk-be") || k.ex_body_en || "", k.ex_title_en, k.ex_body_en);
       $("#mk-prev", sh.el).innerHTML = `<small class="muted">Preview (English)</small><b>${esc(t)}</b>${b ? `<p>${esc(b).replace(/\n/g, "<br>")}</p>` : ""}`;
     };
