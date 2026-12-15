@@ -1,0 +1,272 @@
+/* Voice of Startup Bangladesh — admin: Mail center (owner only).
+   Loaded before admin.js. admin.js calls window.VOSB_ADMIN_MAIL(context) once and delegates these routes:
+     mail (who got which e-mail, fix / cancel / send again) · mail/send (an update to everyone or chosen people) · mail/edit (wording + switch for every automatic e-mail)
+   Security: this file is only a UI. Everything is read and written through the admin_mail_* database functions, which check is_admin() themselves
+   (tables mail_overrides / mail_broadcasts / comp_mail_outbox have no browser access at all). All text is escaped before it is shown. */
+window.VOSB_ADMIN_MAIL = function (X) {
+  "use strict";
+  const { sb, esc, toast, modal, fmtDT, fmtN, $, $$ } = X;
+
+  const errMsg = (e) => String((e && (e.message || e.details)) || e || "Something went wrong");
+  const must = (res) => { if (res && res.error) throw new Error(errMsg(res.error)); return res ? res.data : null; };
+  const rpc = async (name, args) => must(await sb.rpc(name, args || {}));
+  async function busy(b, fn) {
+    if (b) b.disabled = true;
+    try { await fn(); } catch (e) { toast(errMsg(e), "err"); }
+    finally { if (b && b.isConnected) b.disabled = false; }
+  }
+  const handles = (h) => h === "mail" || h.indexOf("mail/") === 0;
+  const snip = (s, n) => { s = String(s == null ? "" : s).replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1) + "…" : s; };
+  const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+
+  const KIND = { update: "Update from you", welcome: "Welcome", order: "PR order", company: "Company & account", comp: "Competition", sub: "Subscription", help: "Help desk" };
+  const ST = { queued: ["Waiting to send", "sched"], waiting: ["Waiting for confirmation", "sched"], sending: ["Sending…", "sched"], sent: ["Sent", "live"], failed: ["Failed", "top"], expired: ["Expired", "draft"], cancelled: ["Cancelled", "draft"], skipped: ["Skipped", "draft"] };
+  const stPill = (s) => { const t = ST[s] || [s, "draft"]; return `<span class="pill ${t[1]}">${esc(t[0])}</span>`; };
+  const EDITABLE = ["queued", "waiting", "failed", "cancelled", "expired"];
+
+  const head = (cur) => `<div class="page-h"><h1>Mail center</h1><a class="b b-line" href="#/newsletter">✉️ Newsletter</a></div>
+    <div class="cm-chips ml-tabs">${[["mail", "Sent &amp; waiting"], ["mail/send", "Send an update"], ["mail/edit", "Edit e-mails"]].map(([r, t]) => `<a class="chip ${cur === r ? "on" : ""}" href="#/${r}">${t}</a>`).join("")}</div>`;
+  const loadingCard = () => `<div class="card"><p class="muted">Loading…</p></div>`;
+  const errorCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
+
+  /* a simple pop-up that holds a form */
+  function sheet(html) {
+    const bg = document.createElement("div");
+    bg.className = "modal-bg";
+    bg.innerHTML = `<div class="modal ml-modal" role="dialog" aria-modal="true">${html}</div>`;
+    const close = () => { bg.remove(); document.removeEventListener("keydown", key); };
+    const key = (e) => { if (e.key === "Escape") close(); };
+    bg.addEventListener("click", (e) => { if (e.target === bg || e.target.closest("[data-close]")) close(); });
+    document.addEventListener("keydown", key);
+    document.body.appendChild(bg);
+    return { el: bg, close };
+  }
+
+  /* ================================================================= 1. SENT & WAITING ================================================================= */
+  const S = { q: "", status: "", src: "all", off: 0 };   // kept while the owner moves between tabs
+  const PAGE = 30;
+
+  async function viewLog(view) {
+    view.innerHTML = head("mail") + `<div class="card">
+      <p class="muted" style="margin:0 0 10px">Every e-mail the site sends to members and help-desk visitors. Click one to read it. E-mails that have not gone out yet can be edited, cancelled or sent again. The newsletter has its own page.</p>
+      <div class="ml-tools"><input class="inp" id="ml-q" type="search" placeholder="Search by e-mail, name or subject" value="${esc(S.q)}" maxlength="80">
+        <select class="sel" id="ml-st" aria-label="Status"><option value="">Any status</option>${Object.keys(ST).map((k) => `<option value="${k}" ${S.status === k ? "selected" : ""}>${esc(ST[k][0])}</option>`).join("")}</select>
+        <select class="sel" id="ml-src" aria-label="Source"><option value="all">All e-mails</option><option value="member" ${S.src === "member" ? "selected" : ""}>Members</option><option value="help" ${S.src === "help" ? "selected" : ""}>Help desk</option></select></div>
+      <div id="ml-list"><p class="muted">Loading…</p></div></div>`;
+    const list = $("#ml-list", view);
+
+    async function load() {
+      list.innerHTML = `<p class="muted">Loading…</p>`;
+      let res;
+      try { res = await rpc("admin_mail_log", { p_q: S.q || null, p_status: S.status || null, p_src: S.src, p_limit: PAGE, p_offset: S.off }); }
+      catch (e) { if (view.isConnected) list.innerHTML = `<div class="msg err">${esc(errMsg(e))}</div>`; return; }
+      if (!view.isConnected) return;
+      const rows = (res && res.rows) || [], total = (res && res.total) || 0;
+      if (!rows.length) { list.innerHTML = `<div class="empty"><b>${S.q || S.status || S.src !== "all" ? "No e-mails match" : "No e-mails yet"}</b>${S.q || S.status || S.src !== "all" ? "Try another search." : "Welcome, order, company and update e-mails will appear here."}</div>`; return; }
+      list.innerHTML = `<div class="ml-rows">${rows.map((r) => `<button type="button" class="ml-row" data-id="${esc(r.id)}" data-src="${esc(r.src)}">
+        <span class="ml-main"><b>${esc(snip(r.subject, 90) || "(no subject)")}</b><small>${esc(r.to_email)}${r.full_name ? " · " + esc(r.full_name) : ""}</small></span>
+        <span class="ml-side">${stPill(r.status)}<small>${esc(KIND[r.kind] || r.kind || "")} · ${esc(fmtDT(r.sent_at || r.created_at))}</small></span></button>`).join("")}</div>
+        <div class="ml-pager"><span class="muted">${fmtN(S.off + 1)}–${fmtN(Math.min(S.off + PAGE, total))} of ${fmtN(total)}</span>
+          <span><button type="button" class="b b-line b-sm" data-pg="-1" ${S.off <= 0 ? "disabled" : ""}>← Newer</button> <button type="button" class="b b-line b-sm" data-pg="1" ${S.off + PAGE >= total ? "disabled" : ""}>Older →</button></span></div>`;
+    }
+    list.addEventListener("click", (e) => {
+      const pg = e.target.closest("[data-pg]"); if (pg) { S.off = Math.max(0, S.off + PAGE * Number(pg.dataset.pg)); load(); return; }
+      const row = e.target.closest(".ml-row"); if (row) openMail(row.dataset.src, row.dataset.id, load);
+    });
+    $("#ml-q", view).addEventListener("input", debounce((e) => { S.q = e.target.value.trim(); S.off = 0; load(); }, 350));
+    $("#ml-st", view).addEventListener("change", (e) => { S.status = e.target.value; S.off = 0; load(); });
+    $("#ml-src", view).addEventListener("change", (e) => { S.src = e.target.value; S.off = 0; load(); });
+    load();
+  }
+
+  async function openMail(src, id, reload) {
+    let m;
+    try { m = await rpc("admin_mail_get", { p_src: src, p_id: id }); } catch (e) { toast(errMsg(e), "err"); return; }
+    const editable = src === "member" && EDITABLE.includes(m.status);
+    const fld = (k, label, val, area) => `<div class="fld"><label for="mm-${k}">${label}</label>${area ? `<textarea class="txt" id="mm-${k}" rows="5" maxlength="3000">${esc(val || "")}</textarea>` : `<input class="inp" id="mm-${k}" maxlength="200" value="${esc(val || "")}">`}</div>`;
+    const body = editable
+      ? fld("se", "Subject (English)", m.subject_en) + fld("sb", "Subject (বাংলা)", m.subject_bn) + fld("be", "Message (English)", m.body_en, true) + fld("bb", "Message (বাংলা)", m.body_bn, true)
+      : `<div class="ml-read"><b>${esc(m.subject_en || m.subject_bn || "")}</b>${m.subject_bn && m.subject_bn !== m.subject_en ? `<b>${esc(m.subject_bn)}</b>` : ""}<p>${esc(m.body_en || "").replace(/\n/g, "<br>")}</p>${m.body_bn ? `<p>${esc(m.body_bn).replace(/\n/g, "<br>")}</p>` : ""}</div>`;
+    const sh = sheet(`<h2>E-mail to ${esc(m.to_email)}</h2>
+      <p class="muted" style="margin:0 0 10px">${stPill(m.status)} ${esc(KIND[m.kind] || m.kind || "")}${m.full_name ? " · " + esc(m.full_name) : ""} · ${esc(fmtDT(m.sent_at || m.created_at))}${m.attempts ? ` · tried ${m.attempts}×` : ""}</p>
+      ${m.error ? `<div class="msg err" style="margin-bottom:10px">${esc(m.error)}</div>` : ""}
+      ${body}
+      <div class="acts">${editable ? `<button type="button" class="b b-orange" data-a="save">Save changes</button>` : ""}${src === "member" && (m.status === "queued" || m.status === "waiting") ? `<button type="button" class="b b-line" data-a="cancel">Cancel this e-mail</button>` : ""}${src === "member" && ["failed", "expired", "cancelled"].includes(m.status) ? `<button type="button" class="b b-line" data-a="retry">Send again</button>` : ""}<button type="button" class="b b-line" data-close>Close</button></div>`);
+    const done = (msg) => { sh.close(); toast(msg, "ok"); if (reload) reload(); };
+    sh.el.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-a]"); if (!b) return;
+      busy(b, async () => {
+        if (b.dataset.a === "save") { await rpc("admin_mail_edit", { p_id: id, p_se: $("#mm-se", sh.el).value, p_sb: $("#mm-sb", sh.el).value, p_be: $("#mm-be", sh.el).value, p_bb: $("#mm-bb", sh.el).value }); done("Saved ✓"); }
+        else if (b.dataset.a === "cancel") { if (!(await modal({ title: "Cancel this e-mail?", body: "It will not be sent. The member still sees the bell message.", ok: "Cancel e-mail", cancel: "Keep", danger: true }))) return; await rpc("admin_mail_cancel", { p_id: id }); done("Cancelled"); }
+        else if (b.dataset.a === "retry") { await rpc("admin_mail_retry", { p_id: id }); done("Queued again — it goes out within a minute once the sender is set up"); }
+      });
+    });
+  }
+
+  /* ================================================================= 2. SEND AN UPDATE ================================================================= */
+  const AUD = [["all", "Every member"], ["marketing", "Members who agreed to updates"], ["founder", "Founders"], ["investor", "Investors"], ["reader", "Readers"], ["other", "Other members"],
+    ["company_owners", "Company owners"], ["competition", "Competition applicants"], ["buyers", "PR buyers"], ["selected", "Chosen people…"]];
+  const LINKS = [["", "My account (default)"], ["/news", "News"], ["/funding", "Funding"], ["/founder-stories", "Founder stories"], ["/companies", "Company directory"], ["/competition", "Competition"], ["/pr", "Ads & PR"], ["/list-your-company", "List your company"], ["__other", "Another page of this site…"]];
+  const audName = (k) => (AUD.find((a) => a[0] === k) || [k, k])[1];
+
+  async function viewSend(view) {
+    view.innerHTML = head("mail/send") + loadingCard();
+    let counts = {}, hist = [];
+    try { [counts, hist] = await Promise.all([rpc("admin_mail_audiences"), rpc("admin_mail_broadcasts")]); } catch (e) { view.innerHTML = head("mail/send") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    const picked = new Map();
+    view.innerHTML = head("mail/send") + `<div class="card ml-send"><h2>Send an update</h2>
+      <p class="muted" style="margin:0 0 12px">Everyone you choose gets a bell message and a phone alert (if they allowed it). If you tick the box below they also get an e-mail. Only members with a confirmed address and an active account are counted.</p>
+      <div class="fld"><label for="ms-aud">Who gets it</label><select class="sel" id="ms-aud">${AUD.map(([k, t]) => `<option value="${k}">${esc(t)}${k === "selected" ? "" : ` — ${fmtN(counts[k] || 0)}`}</option>`).join("")}</select></div>
+      <div id="ms-pick" hidden><div class="fld"><label for="ms-find">Find a member <span class="hint">— type a name or e-mail, then press Add</span></label><input class="inp" id="ms-find" type="search" maxlength="60" placeholder="e.g. rina or name@example.com"></div>
+        <div id="ms-res" class="ml-res"></div><div id="ms-chips" class="ml-picked"></div></div>
+      <div class="ml-two"><div class="fld"><label for="ms-te">Title (English)</label><input class="inp" id="ms-te" maxlength="160" placeholder="e.g. New: investor matching is live"></div>
+        <div class="fld"><label for="ms-tb">Title (বাংলা)</label><input class="inp" id="ms-tb" maxlength="160" placeholder="যেমন: ইনভেস্টর ম্যাচিং চালু হয়েছে"></div></div>
+      <div class="ml-two"><div class="fld"><label for="ms-be">Message (English)</label><textarea class="txt" id="ms-be" rows="5" maxlength="2000"></textarea></div>
+        <div class="fld"><label for="ms-bb">Message (বাংলা)</label><textarea class="txt" id="ms-bb" rows="5" maxlength="2000"></textarea></div></div>
+      <p class="hint muted" style="margin:-6px 0 12px">Write one language or both. Type <code>{name}</code> to put the member's first name in. A title is needed; the message is optional.</p>
+      <div class="ml-two"><div class="fld"><label for="ms-ln">Button opens</label><select class="sel" id="ms-ln">${LINKS.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}</select></div>
+        <div class="fld" id="ms-lo" hidden><label for="ms-lv">Page path <span class="hint">— like /news</span></label><input class="inp" id="ms-lv" maxlength="150" placeholder="/news"></div></div>
+      <label class="chk" style="margin:4px 0 12px"><input type="checkbox" id="ms-em" checked> <span><b>Also send by e-mail</b> <span class="muted">— uncheck to send only the bell message</span></span></label>
+      <div class="ml-prev" id="ms-prev" aria-live="polite"></div>
+      <div class="acts"><button type="button" class="b b-orange b-lg" id="ms-go">Send update</button></div>
+      <p class="hint muted" style="margin-top:10px">The free e-mail sender allows about 300 e-mails a day for the whole site. If a send is bigger than what is left today, the rest go out by themselves over the next days (a mail waits up to 14 days). Max 500 people in one send.</p></div>
+      <div class="card" style="margin-top:16px"><h2>Updates you sent</h2>${histHtml(hist)}</div>`;
+
+    const val = (id) => $("#" + id, view).value;
+    const audSel = $("#ms-aud", view);
+    const preview = () => {
+      const nm = "Rina";
+      const t = (val("ms-te") || val("ms-tb")).replace(/\{name\}/g, nm), b = (val("ms-be") || val("ms-bb")).replace(/\{name\}/g, nm);
+      $("#ms-prev", view).innerHTML = t ? `<small class="muted">Preview (first name shown as “Rina”)</small><b>${esc(t)}</b>${b ? `<p>${esc(b).replace(/\n/g, "<br>")}</p>` : ""}` : "";
+    };
+    const drawPicked = () => {
+      $("#ms-chips", view).innerHTML = picked.size ? [...picked].map(([id, p]) => `<span class="ml-chip">${esc(p.name || p.email)}<button type="button" data-rm="${esc(id)}" aria-label="Remove">×</button></span>`).join("") : `<span class="muted">Nobody picked yet.</span>`;
+    };
+    drawPicked();
+    audSel.addEventListener("change", () => { $("#ms-pick", view).hidden = audSel.value !== "selected"; });
+    $("#ms-ln", view).addEventListener("change", () => { $("#ms-lo", view).hidden = val("ms-ln") !== "__other"; });
+    ["ms-te", "ms-tb", "ms-be", "ms-bb"].forEach((id) => $("#" + id, view).addEventListener("input", preview));
+    $("#ms-find", view).addEventListener("input", debounce(async (e) => {
+      const q = e.target.value.trim(), box = $("#ms-res", view);
+      if (q.length < 2) { box.innerHTML = ""; return; }
+      try {
+        const rows = await rpc("admin_mail_find_members", { p_q: q });
+        if (!view.isConnected) return;
+        box.innerHTML = rows.length ? rows.map((r) => `<div class="ml-hit"><span><b>${esc(r.full_name || "(no name)")}</b><small>${esc(r.email || "")}${r.user_type ? " · " + esc(r.user_type) : ""}</small></span><button type="button" class="b b-line b-sm" data-add="${esc(r.id)}" data-name="${esc(r.full_name || "")}" data-email="${esc(r.email || "")}" ${picked.has(r.id) ? "disabled" : ""}>Add</button></div>`).join("") : `<p class="muted">Nobody found.</p>`;
+      } catch (err) { box.innerHTML = `<div class="msg err">${esc(errMsg(err))}</div>`; }
+    }, 300));
+    if (view._mlSend) view.removeEventListener("click", view._mlSend);
+    view._mlSend = (e) => {
+      const a = e.target.closest("[data-add]");
+      if (a) { if (picked.size >= 200) { toast("At most 200 people", "err"); return; } picked.set(a.dataset.add, { name: a.dataset.name, email: a.dataset.email }); a.disabled = true; drawPicked(); return; }
+      const rm = e.target.closest("[data-rm]"); if (rm) { picked.delete(rm.dataset.rm); drawPicked(); return; }
+      const lg = e.target.closest("[data-log]"); if (lg) { S.q = lg.dataset.log; S.status = ""; S.src = "member"; S.off = 0; location.hash = "#/mail"; }
+    };
+    view.addEventListener("click", view._mlSend);
+    $("#ms-go", view).addEventListener("click", (e) => busy(e.currentTarget, async () => {
+      const aud = audSel.value, te = val("ms-te").trim(), tb = val("ms-tb").trim();
+      if (!te && !tb) { toast("Write a title first", "err"); return; }
+      if (aud === "selected" && !picked.size) { toast("Pick at least one person", "err"); return; }
+      let link = val("ms-ln"); if (link === "__other") link = val("ms-lv").trim();
+      const n = aud === "selected" ? picked.size : counts[aud] || 0, wantMail = $("#ms-em", view).checked;
+      const ok = await modal({ title: `Send to ${fmtN(n)} ${n === 1 ? "person" : "people"}?`, body: `${audName(aud)} will get “${te || tb}”${wantMail ? " by e-mail and in the bell" : " in the bell only"}. You cannot take it back after it is sent (waiting e-mails can still be cancelled in Sent & waiting).`, ok: "Send now", cancel: "Not yet" });
+      if (!ok) return;
+      const r = await rpc("admin_mail_send", { p_aud: aud, p_ids: aud === "selected" ? [...picked.keys()] : null, p_title_en: te, p_title_bn: tb, p_body_en: val("ms-be"), p_body_bn: val("ms-bb"), p_link: link || null, p_email: wantMail });
+      toast(`Sent to ${fmtN(r.recipients)} ${r.recipients === 1 ? "person" : "people"} ✓`, "ok");
+      viewSend(view);
+    }));
+    preview();
+  }
+
+  function histHtml(h) {
+    if (!h || !h.length) return `<div class="empty"><b>Nothing sent yet</b>Updates you send will be listed here with how many e-mails went out.</div>`;
+    return `<div class="ml-rows">${h.map((b) => `<div class="ml-row ml-hist"><span class="ml-main"><b>${esc(snip(b.title_en || b.title_bn, 90))}</b><small>${esc(audName(b.audience))} · ${fmtN(b.recipients)} people · ${esc(fmtDT(b.created_at))}</small></span>
+      <span class="ml-side">${b.send_email ? `<span class="pill live">${fmtN(b.mails_sent)} e-mailed</span>${b.mails_waiting ? `<span class="pill sched">${fmtN(b.mails_waiting)} waiting</span>` : ""}${b.mails_problem ? `<span class="pill top">${fmtN(b.mails_problem)} problem</span>` : ""}` : `<span class="pill draft">Bell only</span>`}
+      ${b.send_email ? `<button type="button" class="b b-line b-sm" data-log="${esc(snip(b.title_en || b.title_bn, 60))}">See e-mails</button>` : ""}</span></div>`).join("")}</div>`;
+  }
+
+  /* ================================================================= 3. EDIT E-MAILS ================================================================= */
+  const GROUPS = [["welcome", "Welcome e-mail", "welcome"], ["orders", "PR orders & payments", "orders"], ["subscription", "Monthly subscriptions", null], ["company", "Company directory & account", "company"]];
+
+  async function viewEdit(view) {
+    view.innerHTML = head("mail/edit") + loadingCard();
+    let kinds, um = null;
+    try { kinds = await rpc("admin_mail_kinds"); } catch (e) { view.innerHTML = head("mail/edit") + errorCard(e); return; }
+    try { um = await rpc("admin_user_mail_status"); } catch (e) { um = null; }
+    if (!view.isConnected) return;
+    const draw = () => {
+      view.innerHTML = head("mail/edit") + `<div class="card"><p class="muted" style="margin:0">These e-mails go out by themselves when something happens. Change the words, or switch one off (the member still sees the bell message). Competition updates are written by you each time in Competition → Updates; help-desk replies are sent from the Help desk.</p></div>` +
+        GROUPS.map(([cat, title, master]) => {
+          const rows = kinds.filter((k) => k.cat === cat);
+          return `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>${esc(title)}</h2></div>${master && um ? `<label class="chk"><input type="checkbox" data-master="${master}" ${um[master] !== false ? "checked" : ""}> <b>Send these e-mails</b></label>` : ""}</div>
+            <div class="ml-rows">${rows.map((k) => `<div class="ml-row ml-kind"><span class="ml-main"><b>${esc(k.label)}</b><small>${fmtN(k.mails_30d || 0)} e-mails in the last 30 days${k.has_override ? " · wording edited" : ""}</small></span>
+              <span class="ml-side"><label class="chk" title="Send this e-mail"><input type="checkbox" data-k="${esc(k.kind)}" ${k.enabled ? "checked" : ""}> <span>On</span></label><button type="button" class="b b-line b-sm" data-edit="${esc(k.kind)}">Edit words</button></span></div>`).join("")}</div></div>`;
+        }).join("");
+    };
+    draw();
+    view.addEventListener("change", (e) => {
+      const m = e.target.closest("[data-master]");
+      if (m) { busy(m, async () => { await rpc("admin_user_mail_set", { p_cat: m.dataset.master, p_on: m.checked }); um[m.dataset.master] = m.checked; toast(m.checked ? "These e-mails are on" : "These e-mails are off", "ok"); }).catch(() => {}); return; }
+      const c = e.target.closest("[data-k]");
+      if (c) {
+        const k = kinds.find((x) => x.kind === c.dataset.k);
+        busy(c, async () => { try { await saveKind(k, c.checked, k); k.enabled = c.checked; k.has_override = !c.checked || !!(k.subject_en || k.subject_bn || k.body_en || k.body_bn); toast(c.checked ? "On" : "Off — members will not get this e-mail", "ok"); } catch (err) { c.checked = !c.checked; throw err; } });
+      }
+    });
+    view.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-edit]"); if (!b) return;
+      openKind(kinds.find((x) => x.kind === b.dataset.edit), draw);
+    });
+  }
+
+  const saveKind = (k, enabled, t) => rpc("admin_mail_kind_set", { p_kind: k.kind, p_enabled: enabled, p_se: t.subject_en || null, p_sb: t.subject_bn || null, p_be: t.body_en || null, p_bb: t.body_bn || null });
+
+  function openKind(k, redraw) {
+    const fill = (t, ti, bo) => String(t || "").replace(/\{name\}/g, "Rina").replace(/\{title\}/g, ti || "").replace(/\{body\}/g, bo || "");
+    const sh = sheet(`<h2>${esc(k.label)}</h2>
+      <p class="muted" style="margin:0 0 10px">Leave a box empty to keep the original words. You can use <code>{name}</code> (first name), <code>{title}</code> and <code>{body}</code> (the original title and message).</p>
+      <div class="ml-ex"><small class="muted">What members get now</small><b>${esc(k.ex_title_en || "(no example yet)")}</b>${k.ex_body_en ? `<p>${esc(k.ex_body_en)}</p>` : ""}</div>
+      <div class="fld"><label for="mk-se">Subject (English)</label><input class="inp" id="mk-se" maxlength="200" value="${esc(k.subject_en || "")}" placeholder="${esc(k.ex_title_en || "Original subject")}"></div>
+      <div class="fld"><label for="mk-sb">Subject (বাংলা)</label><input class="inp" id="mk-sb" maxlength="200" value="${esc(k.subject_bn || "")}" placeholder="${esc(k.ex_title_bn || "মূল বিষয়")}"></div>
+      <div class="fld"><label for="mk-be">Message (English)</label><textarea class="txt" id="mk-be" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_en || "Original message")}">${esc(k.body_en || "")}</textarea></div>
+      <div class="fld"><label for="mk-bb">Message (বাংলা)</label><textarea class="txt" id="mk-bb" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_bn || "মূল বার্তা")}">${esc(k.body_bn || "")}</textarea></div>
+      <div class="ml-prev" id="mk-prev" aria-live="polite"></div>
+      <div class="acts"><button type="button" class="b b-orange" data-a="save">Save</button><button type="button" class="b b-line" data-a="test">Send a preview to me</button>${k.has_override ? `<button type="button" class="b b-line" data-a="reset">Back to original</button>` : ""}<button type="button" class="b b-line" data-close>Close</button></div>
+      <p class="hint muted" style="margin-top:8px">The preview uses the saved words, and goes to your own address within a minute once the e-mail sender is set up.</p>`);
+    const v = (id) => $("#" + id, sh.el).value;
+    const prev = () => {
+      const t = fill(v("mk-se") || k.ex_title_en || k.label, k.ex_title_en, k.ex_body_en), b = fill(v("mk-be") || k.ex_body_en || "", k.ex_title_en, k.ex_body_en);
+      $("#mk-prev", sh.el).innerHTML = `<small class="muted">Preview (English)</small><b>${esc(t)}</b>${b ? `<p>${esc(b).replace(/\n/g, "<br>")}</p>` : ""}`;
+    };
+    ["mk-se", "mk-sb", "mk-be", "mk-bb"].forEach((id) => $("#" + id, sh.el).addEventListener("input", prev));
+    prev();
+    const collect = () => ({ subject_en: v("mk-se").trim(), subject_bn: v("mk-sb").trim(), body_en: v("mk-be").trim(), body_bn: v("mk-bb").trim() });
+    const store = (t) => { Object.assign(k, { subject_en: t.subject_en || null, subject_bn: t.subject_bn || null, body_en: t.body_en || null, body_bn: t.body_bn || null }); k.has_override = true; };
+    sh.el.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-a]"); if (!b) return;
+      busy(b, async () => {
+        const a = b.dataset.a;
+        if (a === "save" || a === "test") {
+          const t = collect(); await saveKind(k, k.enabled, t); store(t);
+          if (a === "test") { await rpc("admin_mail_test", { p_kind: k.kind }); toast("Preview queued — check your inbox in a minute ✓", "ok"); }
+          else { toast("Saved ✓ — the next e-mail uses these words", "ok"); sh.close(); redraw(); }
+        } else if (a === "reset") {
+          await rpc("admin_mail_kind_reset", { p_kind: k.kind });
+          Object.assign(k, { subject_en: null, subject_bn: null, body_en: null, body_bn: null, has_override: false, enabled: true });
+          toast("Back to the original words ✓", "ok"); sh.close(); redraw();
+        }
+      });
+    });
+  }
+
+  /* ================================================================= ROUTER ================================================================= */
+  async function render(h, view) {
+    const p = h.split("/").filter(Boolean);
+    if (p.length === 1) return viewLog(view);
+    if (p[1] === "send") return viewSend(view);
+    if (p[1] === "edit") return viewEdit(view);
+    location.hash = "#/mail";
+  }
+  return { handles, render };
+};

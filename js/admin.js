@@ -270,6 +270,7 @@
     search: '<circle cx="11" cy="11" r="6.500"/><path d="m20 20-4.200-4.200"/>',
     settings: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.200"/><circle cx="9" cy="17" r="2.200"/>',
     companies: '<path d="M4 20V6.500A1.500 1.500 0 0 1 5.500 5H13a1.500 1.500 0 0 1 1.500 1.500V20"/><path d="M14.500 10H18a2 2 0 0 1 2 2v8"/><path d="M3 20h18M8 9h3M8 12.500h3M8 16h3"/>',
+    mail: '<rect x="3.500" y="5.500" width="17" height="13" rx="2.500"/><path d="m4 7.500 8 6 8-6"/>',
     users: '<circle cx="12" cy="8" r="3.600"/><path d="M4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6"/>',
     out: '<path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M15 8l4 4-4 4M19 12H9"/>',
     dl: '<path d="M12 4v10m0 0 4-4m-4 4-4-4"/><path d="M5 19h14"/>',
@@ -304,7 +305,7 @@
   const NAV_LIMITED = () => (ROLE === "support" ? NAV_SUPPORT : NAV_EDITOR);
   const homeRoute = () => (ROLE === "support" ? "#/help" : ROLE === "editor" ? "#/posts" : "#/today");
   /* ---- menu layout (owner can change it: Admin → Customize menu). One shared order; each page is in the phone bar, the desktop bar, both, or only in "More". ---- */
-  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }, { r: "limits", t: "Free plan guide", s: "Limits", ic: "dashboard" }, { r: "trash", t: "Trash", s: "Trash", ic: "trash" }];   // Trash is always the LAST item of the side menu
+  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "mail", t: "Mail center", s: "Mail", ic: "mail" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }, { r: "limits", t: "Free plan guide", s: "Limits", ic: "dashboard" }, { r: "trash", t: "Trash", s: "Trash", ic: "trash" }];   // Trash is always the LAST item of the side menu
   const ALL_OWNER = NAV_OWNER.concat(NAV_EXTRA);
   const iconOf = (n) => svg(n.ic || n.r);
   const NAV_DEF = { order: ALL_OWNER.map((n) => n.r), phone: ["today", "dashboard", "posts", "edit/new", "inbox", "ads", "companies"], desk: ["today", "dashboard", "visitors", "posts", "edit/new", "inbox", "ads", "companies", "comp", "help"] };
@@ -467,6 +468,8 @@
   const HD = typeof window.VOSB_ADMIN_HELP === "function" ? window.VOSB_ADMIN_HELP({ sb, esc, toast, modal, fmtDT, fmtN, $, $$ }) : null;
   /* Company messages (js/admin-chat.js): every conversation between members and company owners, company by company */
   const CM = typeof window.VOSB_ADMIN_CHAT === "function" ? window.VOSB_ADMIN_CHAT({ sb, esc, toast, modal, fmtDT, fmtN, $, $$, tabsHtml: (a) => (CO ? CO.tabsHtml(a) : "") }) : null;
+  /* Mail center (js/admin-mail.js): who got which e-mail, send an update to everyone or chosen people, edit the automatic e-mails */
+  const ML = typeof window.VOSB_ADMIN_MAIL === "function" ? window.VOSB_ADMIN_MAIL({ sb, esc, toast, modal, fmtDT, fmtN, $, $$ }) : null;
   /* Push notifications (js/admin-push.js): subscribed devices, automatic article alerts, announcements */
   const PU = typeof window.VOSB_ADMIN_PUSH === "function" ? window.VOSB_ADMIN_PUSH({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
 
@@ -600,7 +603,7 @@
   }
 
   function markNav(r) {
-    const base = r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r === "subs" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
+    const base = r.startsWith("mail/") ? "mail" : r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r === "subs" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
       : (r === "companies" || r.startsWith("companies/") || r.startsWith("company-messages/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "company-messages", "valuations", "deals"].includes(r)) ? "companies"
       : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
@@ -632,6 +635,7 @@
       else if (h === "posts") await viewPosts(view);
       else if (h === "settings") viewSettings(view);
       else if (h.startsWith("edit/")) await viewEditor(view, h.slice(5));
+      else if (ML && ROLE === "owner" && ML.handles(h)) await ML.render(h, view);
       else if (PU && PU.handles(h)) await PU.render(h, view);
       else if (COMP && COMP.handles(h)) await COMP.render(h, view);
       else if (HD && HD.handles(h)) await HD.render(h, view);
@@ -2041,7 +2045,7 @@
       if (!um) { box.innerHTML = ""; return; }
       const sw = (k, label, hint, on, fixed) => `<label class="nl-um-r"><input type="checkbox" data-um="${k}" ${on ? "checked" : ""} ${fixed ? "disabled" : ""}> <b>${label}</b> <span class="muted">— ${hint}</span></label>`;
       box.innerHTML = `<div class="card nl-info" style="margin-bottom:16px"><h2 style="margin:0 0 6px">Automatic e-mails to members</h2>
-        <p class="muted" style="margin:0 0 8px">These go out by themselves through the same free sender. Members also always get the in-app bell message.</p>
+        <p class="muted" style="margin:0 0 8px">These go out by themselves through the same free sender. Members also always get the in-app bell message. <a href="#/mail">See who got which e-mail, send an update, or change the words →</a></p>
         ${sw("welcome", "Welcome e-mail", "once, after a new member confirms their address", um.welcome !== false)}
         ${sw("orders", "PR orders &amp; payments", "order received, payment seen, status changes, subscription notices", um.orders !== false)}
         ${sw("company", "Company directory &amp; account", "application, review, payment, publish, investor messages", um.company !== false)}

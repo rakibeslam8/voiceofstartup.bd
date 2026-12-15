@@ -1,6 +1,7 @@
 // Voice of Startup Bangladesh — comp-mail (Supabase Edge Function)
 // Sends the e-mail copy of member notices: National Startup Competition updates (kind comp), monthly-subscription notices (sub),
-// the welcome e-mail (welcome), PR order / payment notices (order) and company-directory / account notices (company).
+// the welcome e-mail (welcome), PR order / payment notices (order), company-directory / account notices (company)
+// and updates the owner sends from Admin → Mail center (update).
 // The database queues one row per person in comp_mail_outbox (trigger on notifications; update-101); this function sends the queue.
 // Callers: pg_cron (every minute, only when something is queued; x-cron-secret checked in the database vault) or the signed-in owner
 // ("Send a test e-mail to me" / "Send now" in Admin → Competition → Updates).
@@ -27,6 +28,8 @@ const LOOK: Record<string, Look> = {
     footEn: "You are receiving this because you joined the National Startup Competition on voiceofstartup.bd. You can also see every update in <b>My competition</b> after you sign in.", footBn: "" },
   sub: { tag: "Monthly subscription", btnEn: "Open My subscription", btnBn: "আমার সাবস্ক্রিপশন খুলুন", link: "/pr#subs", subject: "Subscription notice",
     footEn: "You are receiving this because you have a monthly subscription on voiceofstartup.bd. You can also see every notice in <b>My subscription</b> and in the bell after you sign in.", footBn: "" },
+  update: { tag: "Update", btnEn: "Read more", btnBn: "বিস্তারিত দেখুন", link: "/account", subject: "News from Voice of Startup Bangladesh",
+    footEn: "You are receiving this because you are a member of voiceofstartup.bd.", footBn: "আপনি voiceofstartup.bd-এর সদস্য, তাই এই ই-মেইল পাঠানো হয়েছে।" },
   welcome: { tag: "Welcome", btnEn: "Open my account", btnBn: "আমার অ্যাকাউন্ট খুলুন", link: "/account", subject: "Welcome to Voice of Startup Bangladesh",
     footEn: "You are receiving this once because you created an account on voiceofstartup.bd.", footBn: "আপনি voiceofstartup.bd-তে অ্যাকাউন্ট খুলেছেন, তাই এই ই-মেইল একবার পাঠানো হলো।" },
   order: { tag: "Your order", btnEn: "Open my orders", btnBn: "আমার অর্ডার খুলুন", link: "/pr#orders", subject: "Update on your order",
