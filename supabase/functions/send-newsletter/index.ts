@@ -5,17 +5,20 @@
 // and puts a private one-click unsubscribe link in every email.
 //
 // Secrets (Supabase → Edge Functions → Secrets):
-//   RESEND_API_KEY   (or BREVO_API_KEY)   email provider key
+//   BREVO_API_KEY   (or RESEND_API_KEY)   email provider key (both are free to start; Brevo allows 300 a day)
 //   MAIL_FROM        e.g.  Voice of Startup Bangladesh <newsletter@voiceofstartup.bd>   (domain must be verified at the provider)
 //   MAIL_REPLY_TO    optional, e.g. hello@voiceofstartup.bd
-//   DAILY_LIMIT      optional, max emails per day (Resend free = 100, Brevo free = 300). 0 / empty = no limit
+//   DAILY_LIMIT      optional, max emails per rolling 24 hours for ALL mail together (Resend free = 100, Brevo free = 300). 0 / empty = no limit
+//   MAIL_RESERVE     optional, default 40: room kept free for competition / help e-mails (the newsletter stops this many short of DAILY_LIMIT)
+// If both keys exist, Brevo is used (bigger free daily limit).
+// Called by: the signed-in owner (admin page) OR pg_cron every 15 min with x-cron-secret (action "auto" continues a started newsletter).
 //   ADMIN_EMAIL      optional, default rakib@voiceofstartup.bd
 //   SITE_ORIGIN      optional, default https://www.voiceofstartup.bd
 // SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY are provided automatically.
 
 const CORS = {
   "Access-Control-Allow-Origin": "https://www.voiceofstartup.bd", "Vary": "Origin",
-  "Access-Control-Allow-Headers": "authorization, apikey, content-type, x-client-info",
+  "Access-Control-Allow-Headers": "authorization, apikey, content-type, x-client-info, x-cron-secret",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
 };
 const json = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { ...CORS, "Content-Type": "application/json" } });
@@ -28,13 +31,14 @@ function parseFrom(from) {
 }
 
 function settings(env) {
-  const provider = env.RESEND_API_KEY ? "resend" : env.BREVO_API_KEY ? "brevo" : "";
+  const provider = env.BREVO_API_KEY ? "brevo" : env.RESEND_API_KEY ? "resend" : "";
   return {
     provider,
-    key: env.RESEND_API_KEY || env.BREVO_API_KEY || "",
+    key: env.BREVO_API_KEY || env.RESEND_API_KEY || "",
     from: env.MAIL_FROM || "",
     replyTo: env.MAIL_REPLY_TO || "",
     daily: Math.max(0, parseInt(env.DAILY_LIMIT || "0", 10) || 0),
+    reserve: Math.max(0, parseInt(env.MAIL_RESERVE || "40", 10) || 0),
     admin: (env.ADMIN_EMAIL || "rakib@voiceofstartup.bd").toLowerCase(),
     origin: (env.SITE_ORIGIN || "https://www.voiceofstartup.bd").replace(/\/+$/, ""),
   };
@@ -104,18 +108,26 @@ export async function handle(req, deps) {
   const S = settings(env);
   const db = createClient(env.SUPABASE_URL, env.SUPABASE_SERVICE_ROLE_KEY, { auth: { persistSession: false, autoRefreshToken: false } });
 
-  // only the admin may use this function
-  const token = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
-  const { data: u, error: ue } = await db.auth.getUser(token);
-  if (ue || !u || !u.user || (u.user.email || "").toLowerCase() !== S.admin || u.user.id !== "c9c7d62e-08ee-4b0b-a3d8-572b7ac66d38") return json({ ok: false, error: "Not allowed" }, 403);
+  // allowed callers: the pg_cron worker (secret checked in the database vault) or the owner (token checked against the owner account)
+  let cron = false;
+  const cs = req.headers.get("x-cron-secret") || "";
+  if (cs) { const { data: ok } = await db.rpc("comp_mail_secret_ok", { p: cs }); cron = ok === true; }
+  if (!cron) {
+    const token = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
+    const { data: u, error: ue } = await db.auth.getUser(token);
+    if (ue || !u || !u.user || (u.user.email || "").toLowerCase() !== S.admin || u.user.id !== "c9c7d62e-08ee-4b0b-a3d8-572b7ac66d38") return json({ ok: false, error: "Not allowed" }, 403);
+  }
 
   let body = {};
   try { body = await req.json(); } catch (e) {}
-  const action = body.action;
+  const action = cron ? "auto" : body.action; // the cron worker can only ever continue a started newsletter
 
+  // e-mails sent in the last 24 hours by ALL senders together (newsletter + competition + help desk)
   const sentToday = async () => {
-    const day = new Date(); day.setUTCHours(0, 0, 0, 0);
-    const { count } = await db.from("campaign_sends").select("subscriber_id", { count: "exact", head: true }).eq("status", "sent").gte("sent_at", day.toISOString());
+    const { data, error } = await db.rpc("mail_sent_24h");
+    if (!error && typeof data === "number") return data;
+    const since = new Date(Date.now() - 24 * 3600e3).toISOString();
+    const { count } = await db.from("campaign_sends").select("subscriber_id", { count: "exact", head: true }).eq("status", "sent").gte("sent_at", since);
     return count || 0;
   };
 
@@ -123,7 +135,7 @@ export async function handle(req, deps) {
     const today = S.daily ? await sentToday() : 0;
     return json({ ok: true, configured: !!(S.provider && S.key && S.from), provider: S.provider, from: S.from, daily_limit: S.daily, sent_today: today });
   }
-  if (!S.provider || !S.key || !S.from) return json({ ok: false, error: "not_configured", message: "Email provider is not set up yet (add RESEND_API_KEY and MAIL_FROM in Supabase → Edge Functions → Secrets)." });
+  if (!S.provider || !S.key || !S.from) return json({ ok: false, error: "not_configured", message: "Email provider is not set up yet (add BREVO_API_KEY or RESEND_API_KEY, and MAIL_FROM, in Supabase → Edge Functions → Secrets)." });
 
   if (action === "test") {
     const to = String(body.to || "").trim().toLowerCase();
@@ -143,10 +155,16 @@ export async function handle(req, deps) {
     return json({ ok: true });
   }
 
-  if (action !== "send") return json({ ok: false, error: "unknown_action" }, 400);
+  if (action !== "send" && action !== "auto") return json({ ok: false, error: "unknown_action" }, 400);
 
   /* ----- send: process as many batches as fit in the time budget; the admin page calls again until done ----- */
-  const id = body.campaign_id;
+  let id = body.campaign_id;
+  if (action === "auto") {
+    // the oldest newsletter that was started (owner pressed Send) and is not finished
+    const { data: nx } = await db.from("campaigns").select("id").in("status", ["sending", "paused"]).order("created_at").limit(1).maybeSingle();
+    if (!nx) return json({ ok: true, idle: true });
+    id = nx.id;
+  }
   const { data: c, error: ce } = await db.from("campaigns").select("*").eq("id", id).maybeSingle();
   if (ce || !c) return json({ ok: false, error: "no_campaign", message: "Campaign not found." });
   if (c.status === "sent") return json({ ok: true, done: true, sent: c.sent, failed: c.failed, total: c.total });
@@ -163,7 +181,12 @@ export async function handle(req, deps) {
   }
 
   const started = Date.now(), budget = Math.min(Math.max(Number(body.budget_ms) || 40000, 5000), 100000);
-  let allowed = S.daily ? S.daily - (await sentToday()) : Infinity;
+  // only one sender at a time per newsletter (admin page and the automatic worker never send the same batch twice)
+  const { data: gotLock } = await db.rpc("campaign_lock", { p_id: id, p_secs: Math.ceil(budget / 1000) + 40 });
+  if (gotLock === false) return json({ ok: true, done: false, paused: "busy", sent: c.sent, failed: c.failed, total: c.total });
+  try {
+  // the newsletter keeps MAIL_RESERVE e-mails of the daily limit free for competition / help e-mails
+  let allowed = S.daily ? S.daily - S.reserve - (await sentToday()) : Infinity;
   let pausedReason = "", lastError = "";
 
   const counts = async () => {
@@ -205,6 +228,7 @@ export async function handle(req, deps) {
   else if (pausedReason) patch.status = "paused";
   await db.from("campaigns").update(patch).eq("id", id);
   return json({ ok: true, done: finished, paused: pausedReason || undefined, error: lastError || undefined, sent, failed, total: c.total });
+  } finally { await db.rpc("campaign_unlock", { p_id: id }); }
 }
 
 // Supabase / Deno entry point (skipped when the file is imported by tests)

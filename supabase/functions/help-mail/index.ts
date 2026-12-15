@@ -2,7 +2,7 @@
 // Sends the e-mail copy of every reply the VOSB team writes in the Help desk (Admin → Help desk).
 // The database queues one row per reply in help_mail_outbox (trigger on help_messages); this function sends the queue.
 // Callers: pg_cron (every minute, only when something is queued; x-cron-secret checked in the database vault).
-// Uses the SAME e-mail secrets as the newsletter and comp-mail: RESEND_API_KEY (or BREVO_API_KEY), MAIL_FROM, optional MAIL_REPLY_TO, DAILY_LIMIT, SITE_ORIGIN.
+// Uses the SAME e-mail secrets as the newsletter and comp-mail: BREVO_API_KEY (or RESEND_API_KEY), MAIL_FROM, optional MAIL_REPLY_TO, DAILY_LIMIT, SITE_ORIGIN.
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
 
 const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
@@ -53,8 +53,8 @@ Deno.serve(async (req) => {
   if (cs) { const { data } = await db.rpc("comp_mail_secret_ok", { p: cs }); allowed = data === true; }
   if (!allowed) return json({ ok: false, error: "Not allowed" }, 403);
 
-  const provider = Deno.env.get("RESEND_API_KEY") ? "resend" : Deno.env.get("BREVO_API_KEY") ? "brevo" : "";
-  const key = Deno.env.get("RESEND_API_KEY") || Deno.env.get("BREVO_API_KEY") || "";
+  const provider = Deno.env.get("BREVO_API_KEY") ? "brevo" : Deno.env.get("RESEND_API_KEY") ? "resend" : "";
+  const key = Deno.env.get("BREVO_API_KEY") || Deno.env.get("RESEND_API_KEY") || "";
   const from = Deno.env.get("MAIL_FROM") || "", replyTo = Deno.env.get("MAIL_REPLY_TO") || "";
   if (!(provider && key && from)) {
     await db.from("help_mail_outbox").update({ error: "E-mail is not set up yet (add RESEND_API_KEY and MAIL_FROM in Supabase → Edge Functions → Secrets)." }).eq("status", "queued").is("error", null);
@@ -63,9 +63,11 @@ Deno.serve(async (req) => {
 
   let room = Infinity;
   if (DAILY) {
-    const day = new Date(Date.now() + 6 * 3600e3); day.setUTCHours(0, 0, 0, 0); const since = new Date(day.getTime() - 6 * 3600e3).toISOString();
-    const { count } = await db.from("help_mail_outbox").select("id", { count: "exact", head: true }).eq("status", "sent").gte("sent_at", since);
-    room = Math.max(0, DAILY - (count || 0));
+    // shared with the newsletter and the other mail workers: everything sent in the last 24 hours counts against DAILY_LIMIT
+    const { data: used, error: ue } = await db.rpc("mail_sent_24h");
+    let n = typeof used === "number" ? used : -1;
+    if (ue || n < 0) { const since = new Date(Date.now() - 24 * 3600e3).toISOString(); const { count } = await db.from("help_mail_outbox").select("id", { count: "exact", head: true }).eq("status", "sent").gte("sent_at", since); n = count || 0; }
+    room = Math.max(0, DAILY - n);
     if (room <= 0) return json({ ok: true, sent: 0, paused: "daily_limit" });
   }
 

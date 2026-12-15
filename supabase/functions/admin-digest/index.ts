@@ -43,7 +43,7 @@ Deno.serve(async (req) => {
   }
   if (!allowed) return json({ ok: false, error: "Not allowed" }, 403);
 
-  const provider = Deno.env.get("RESEND_API_KEY") ? "resend" : Deno.env.get("BREVO_API_KEY") ? "brevo" : "";
+  const provider = Deno.env.get("BREVO_API_KEY") ? "brevo" : Deno.env.get("RESEND_API_KEY") ? "resend" : "";
   const from = Deno.env.get("MAIL_FROM") || "";
   if (!provider || !from) return json({ ok: false, error: "E-mail is not set up yet. In Supabase → Edge Functions → Secrets add RESEND_API_KEY (or BREVO_API_KEY) and MAIL_FROM — the same ones the newsletter uses." });
 

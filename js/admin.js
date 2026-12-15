@@ -2035,8 +2035,8 @@
       const why = senderState.error === "not_deployed" ? "The sending function has not been deployed yet."
         : senderState.error === "not_configured" ? "The email service is not connected yet." : esc(senderState.message || "The email service is not available.");
       return `<div class="card nl-info warn"><b>⚙️ One-time setup needed</b> — ${why}
-        <ol><li>Create a free account at <b>resend.com</b> (or brevo.com), add the domain <b>voiceofstartup.bd</b> and add the DNS records they show (this lets your emails reach the inbox, not spam).</li>
-        <li>Create an API key. In <b>Supabase → Edge Functions → Secrets</b> add <code>RESEND_API_KEY</code> and <code>MAIL_FROM</code> = <code>Voice of Startup Bangladesh &lt;newsletter@voiceofstartup.bd&gt;</code> (optional: <code>DAILY_LIMIT</code> = 100 for Resend's free plan).</li>
+        <ol><li>Create a free account at <b>brevo.com</b> (300 e-mails a day free; resend.com also works), add the domain <b>voiceofstartup.bd</b> and add the DNS records they show (this lets your emails reach the inbox, not spam).</li>
+        <li>Create an API key. In <b>Supabase → Edge Functions → Secrets</b> add <code>BREVO_API_KEY</code> (or <code>RESEND_API_KEY</code>) and <code>MAIL_FROM</code> = <code>Voice of Startup Bangladesh &lt;newsletter@voiceofstartup.bd&gt;</code> (also add <code>DAILY_LIMIT</code> = 300 for Brevo's free plan, or 100 for Resend's).</li>
         <li>Reload this page — this box turns green. After that, sending is one click.</li></ol></div>`;
     }
 
@@ -2097,7 +2097,7 @@
         cur = { ...cur, sent: r.sent, failed: r.failed, total: r.total, status: r.done ? "sent" : r.paused ? "paused" : "sending", last_error: r.error || null };
         $n("nl-prog").innerHTML = progHtml();
         if (r.done) { final = { t: `Done ✓ ${fmtN(r.sent)} email${r.sent === 1 ? "" : "s"} sent${r.failed ? `, ${fmtN(r.failed)} failed` : ""}.`, k: "ok" }; toast("Newsletter sent", "ok"); break; }
-        if (r.paused) { final = r.paused === "daily_limit" ? { t: "Daily sending limit reached. The rest will go out when you press Continue tomorrow (people are never emailed twice).", k: "" } : { t: "Stopped: " + (r.error || "the email service refused the request. Check the API key and the verified domain."), k: "err" }; break; }
+        if (r.paused) { final = r.paused === "daily_limit" ? { t: "Daily sending limit reached. You do not need to do anything: the rest goes out by itself, a little at a time, as the 24-hour limit frees up (people are never emailed twice).", k: "" } : r.paused === "busy" ? { t: "The automatic sender is already working on this newsletter. It keeps going by itself, you can close this page.", k: "" } : { t: "Stopped: " + (r.error || "the email service refused the request. Check the API key and the verified domain."), k: "err" }; break; }
       }
       hist = [cur, ...hist.filter((x) => x.id !== cur.id)];
       draw();
