@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:03:07.103Z</news:publication_date>
+      <news:title>বাজারের রমরমা, অনিশ্চয়তা AI তৈরির আওতাভুক্ত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:03:07.103Z</news:publication_date>
+      <news:title>With markets reeling, uncertainty shrouds AI buildout</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-jobs-in-the-ai-line-of-fire</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:02:05.960Z</news:publication_date>
+      <news:title>AI লাইন অফ ফায়ার মধ্যে কাজ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-jobs-in-the-ai-line-of-fire</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:02:05.960Z</news:publication_date>
+      <news:title>The jobs in the AI line of fire</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</loc>
     <news:news>
       <news:publication>

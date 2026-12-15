@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 02:32:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:03:07 GMT</lastBuildDate>
+    <item>
+      <title>With markets reeling, uncertainty shrouds AI buildout</title>
+      <link>https://www.voiceofstartup.bd/en/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</guid>
+      <pubDate>Tue, 15 Dec 2026 04:03:07 GMT</pubDate>
+      <category>Market Insights</category>
+      <description>The AI buildout goes on. Whether the haze hanging over the sector will clear anytime soon is another question.</description>
+    </item>
+    <item>
+      <title>The jobs in the AI line of fire</title>
+      <link>https://www.voiceofstartup.bd/en/read/the-jobs-in-the-ai-line-of-fire</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-jobs-in-the-ai-line-of-fire</guid>
+      <pubDate>Tue, 15 Dec 2026 04:02:05 GMT</pubDate>
+      <category>Opportunities &amp; Resources</category>
+      <description>From legal assistants to logistics officers to web developers, the artificial intelligence revolution is upending a wide range of jobs -- even if few seem at immediate risk of disappearing completely.</description>
+    </item>
     <item>
       <title>&#39;Governor&#39;: A film on how India pledged gold to save its economy</title>
       <link>https://www.voiceofstartup.bd/en/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</link>
@@ -230,22 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 11:02:11 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>From an economic and accounting perspective, borrowed money is not income</description>
-    </item>
-    <item>
-      <title>Where does Bangladesh-Maldives trade stand at present and what are the potentials?</title>
-      <link>https://www.voiceofstartup.bd/en/read/where-does-bangladesh-maldives-trade-stand-at-present-and-what-are-the</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/where-does-bangladesh-maldives-trade-stand-at-present-and-what-are-the</guid>
-      <pubDate>Mon, 14 Dec 2026 09:35:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Pharmaceuticals are Bangladesh&#39;s largest export to the Maldives. According to the World Bank&#39;s World Integrated Trade Solution (WITS), which uses UN Comtrade data, the Maldives imported $2.66 million worth of Bangladeshi pharmaceutical products in 2025.</description>
-    </item>
-    <item>
-      <title>How India&#39;s SIM rule could log users out of WhatsApp, other messaging apps</title>
-      <link>https://www.voiceofstartup.bd/en/read/how-india-s-sim-rule-could-log-users-out-of-whatsapp-other-messaging-a</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/how-india-s-sim-rule-could-log-users-out-of-whatsapp-other-messaging-a</guid>
-      <pubDate>Mon, 14 Dec 2026 09:34:28 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Here&#39;s an explainer on how the rule will work and who it affects.</description>
     </item>
   </channel>
 </rss>
