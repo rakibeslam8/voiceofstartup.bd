@@ -14,7 +14,7 @@
 // SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY are provided automatically.
 
 const CORS = {
-  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Origin": "https://www.voiceofstartup.bd", "Vary": "Origin",
   "Access-Control-Allow-Headers": "authorization, apikey, content-type, x-client-info",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
 };
@@ -107,7 +107,7 @@ export async function handle(req, deps) {
   // only the admin may use this function
   const token = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
   const { data: u, error: ue } = await db.auth.getUser(token);
-  if (ue || !u || !u.user || (u.user.email || "").toLowerCase() !== S.admin) return json({ ok: false, error: "Not allowed" }, 403);
+  if (ue || !u || !u.user || (u.user.email || "").toLowerCase() !== S.admin || u.user.id !== "c9c7d62e-08ee-4b0b-a3d8-572b7ac66d38") return json({ ok: false, error: "Not allowed" }, 403);
 
   let body = {};
   try { body = await req.json(); } catch (e) {}
