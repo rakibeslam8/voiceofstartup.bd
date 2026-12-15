@@ -1804,48 +1804,4 @@
       <news:title>Banks face triple threat of bad loans, capital erosion and deposit flight: BB report</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:08:07.413Z</news:publication_date>
-      <news:title>‘বিশ্বায়নবাদের যুগ শেষ’: কর্মীদের ক্রমবর্ধমান অসন্তোষ নিয়ে সিইওদের সতর্ক করলেন ভ্যান্স</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/era-of-globalism-is-over-vance-tells-ceos-as-he-warns-of-rising-worker</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:08:07.413Z</news:publication_date>
-      <news:title>‘Era of globalism is over,’ Vance tells CEOs as he warns of rising worker discontent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/haor-farmers-slow-to-adopt-improved-rice-varieties</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:07:07.702Z</news:publication_date>
-      <news:title>উন্নত ধানের জাত গ্রহণে পিছিয়ে হাওরের কৃষক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/haor-farmers-slow-to-adopt-improved-rice-varieties</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:07:07.702Z</news:publication_date>
-      <news:title>Haor farmers slow to adopt improved rice varieties</news:title>
-    </news:news>
-  </url>
 </urlset>
