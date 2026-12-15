@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/another-bout-of-untimely-rain-another-wave-of-despair-for-farmers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:03:05.911Z</news:publication_date>
+      <news:title>অসময়ে বৃষ্টির আরেক দম, কৃষকদের মধ্যে আরেক হতাশার ঢেউ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/another-bout-of-untimely-rain-another-wave-of-despair-for-farmers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:03:05.911Z</news:publication_date>
+      <news:title>Another bout of untimely rain, another wave of despair for farmers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-fixed-the-maximum-price-of-dollar-in-open-market-at-12</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:02:08.260Z</news:publication_date>
+      <news:title>খোলাবাজারে ডলারের সর্বোচ্চ দাম ১২৬ টাকা ৫০ পয়সা বেঁধে দিল বাংলাদেশ ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-fixed-the-maximum-price-of-dollar-in-open-market-at-12</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:02:08.260Z</news:publication_date>
+      <news:title>Bangladesh Bank fixed the maximum price of dollar in open market at 126 Tk 50 paisa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-bars-bundling-service-charges-with-import-bills</loc>
     <news:news>
       <news:publication>
@@ -1868,50 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T14:32:06.412Z</news:publication_date>
       <news:title>Five banks hold over half of Bangladesh&#39;s defaulted loans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/google-reportedly-pauses-work-with-ai-data-labelling-startup-mercor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:03:04.766Z</news:publication_date>
-      <news:title>এআই ডেটা লেবেলিং স্টার্টআপ মারকরের সঙ্গে কাজ স্থগিত করল গুগল: প্রতিবেদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/google-reportedly-pauses-work-with-ai-data-labelling-startup-mercor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:03:04.766Z</news:publication_date>
-      <news:title>Google reportedly pauses work with AI data labelling startup Mercor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-government-wants-to-introduce-four-pension-schemes-based-on-sharia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:02:11.104Z</news:publication_date>
-      <news:title>শরিয়াহভিত্তিক চার পেনশন স্কিম চালু করতে চায় সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-government-wants-to-introduce-four-pension-schemes-based-on-sharia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:02:11.104Z</news:publication_date>
-      <news:title>Government moves to launch four Shariah-compliant pension schemes</news:title>
     </news:news>
   </url>
 </urlset>
