@@ -1,5 +1,6 @@
 // Voice of Startup Bangladesh — comp-mail (Supabase Edge Function)
-// Sends the e-mail copy of every National Startup Competition update (results, messages, payment/review changes).
+// Sends the e-mail copy of every National Startup Competition update (results, messages, payment/review changes)
+// and of every monthly-subscription notice (active, payment, renewal reminders; kind = 'sub').
 // The database queues one row per person in comp_mail_outbox (trigger on notifications); this function sends the queue.
 // Callers: pg_cron (every minute, only when something is queued; x-cron-secret checked in the database vault) or the signed-in owner
 // ("Send a test e-mail to me" / "Send now" in Admin → Competition → Updates).
@@ -17,16 +18,17 @@ const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "
 const DAILY = Math.max(0, parseInt(Deno.env.get("DAILY_LIMIT") || "0", 10) || 0);
 
 function parseFrom(from: string) { const m = /^\s*"?([^"<]*?)"?\s*<([^>]+)>\s*$/.exec(from || ""); return m ? { name: m[1].trim(), email: m[2].trim() } : { name: "", email: String(from || "").trim() }; }
-const safeLink = (l: string | null) => { const s = String(l || ""); return /^\/[A-Za-z0-9\/_#?=&.-]{0,200}$/.test(s) ? ORIGIN + s : ORIGIN + "/competition#/my"; };
+const safeLink = (l: string | null, fb = "/competition#/my") => { const s = String(l || ""); return /^\/[A-Za-z0-9\/_#?=&.-]{0,200}$/.test(s) ? ORIGIN + s : ORIGIN + fb; };
 
-function page(m: { subject_en?: string | null; subject_bn?: string | null; body_en?: string | null; body_bn?: string | null; link?: string | null }) {
+function page(m: { subject_en?: string | null; subject_bn?: string | null; body_en?: string | null; body_bn?: string | null; link?: string | null; kind?: string | null }) {
+  const sub = m.kind === "sub";
   const en = m.subject_en || m.subject_bn || "", bn = m.subject_bn || m.subject_en || "";
-  const block = (t: string, b: string | null | undefined, btn: string) => `<h2 style="margin:0 0 8px;font-size:19px;line-height:1.35;color:#111">${esc(t)}</h2>${b ? `<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#333;white-space:pre-line">${esc(b)}</p>` : ""}<p style="margin:0 0 6px"><a href="${esc(safeLink(m.link || null))}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(btn)}</a></p>`;
+  const block = (t: string, b: string | null | undefined, btn: string) => `<h2 style="margin:0 0 8px;font-size:19px;line-height:1.35;color:#111">${esc(t)}</h2>${b ? `<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#333;white-space:pre-line">${esc(b)}</p>` : ""}<p style="margin:0 0 6px"><a href="${esc(safeLink(m.link || null, sub ? "/pr#subs" : "/competition#/my"))}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(btn)}</a></p>`;
   const sameLang = !m.subject_bn || m.subject_bn === m.subject_en;
   return `<div style="font-family:Arial,Helvetica,'Noto Sans Bengali',sans-serif;max-width:580px;margin:auto;padding:22px;color:#111">
-  <p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;color:#777;text-transform:uppercase">Voice of Startup Bangladesh · National Startup Competition</p>
-  ${sameLang ? block(en, m.body_en || m.body_bn, "Open My competition") : block(bn, m.body_bn || m.body_en, "আমার প্রতিযোগিতা খুলুন") + `<hr style="border:0;border-top:1px solid #eee;margin:20px 0">` + block(en, m.body_en || m.body_bn, "Open My competition")}
-  <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">You are receiving this because you joined the National Startup Competition on voiceofstartup.bd. You can also see every update in <b>My competition</b> after you sign in.</p></div>`;
+  <p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;color:#777;text-transform:uppercase">Voice of Startup Bangladesh · ${sub ? "Monthly subscription" : "National Startup Competition"}</p>
+  ${sameLang ? block(en, m.body_en || m.body_bn, sub ? "Open My subscription" : "Open My competition") : block(bn, m.body_bn || m.body_en, sub ? "আমার সাবস্ক্রিপশন খুলুন" : "আমার প্রতিযোগিতা খুলুন") + `<hr style="border:0;border-top:1px solid #eee;margin:20px 0">` + block(en, m.body_en || m.body_bn, sub ? "Open My subscription" : "Open My competition")}
+  <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${sub ? "You are receiving this because you have a monthly subscription on voiceofstartup.bd. You can also see every notice in <b>My subscription</b> and in the bell after you sign in." : "You are receiving this because you joined the National Startup Competition on voiceofstartup.bd. You can also see every update in <b>My competition</b> after you sign in."}</p></div>`;
 }
 
 async function sendOne(provider: string, key: string, from: string, replyTo: string, to: string, subject: string, html: string) {
@@ -92,7 +94,7 @@ Deno.serve(async (req) => {
     if (!rows || !rows.length) break;
     let fatal = false;
     for (const m of rows) {
-      const subject = (m.subject_en && m.subject_bn && m.subject_bn !== m.subject_en ? `${m.subject_en} | ${m.subject_bn}` : (m.subject_en || m.subject_bn || "Competition update")).slice(0, 190);
+      const subject = (m.subject_en && m.subject_bn && m.subject_bn !== m.subject_en ? `${m.subject_en} | ${m.subject_bn}` : (m.subject_en || m.subject_bn || (m.kind === "sub" ? "Subscription notice" : "Competition update"))).slice(0, 190);
       const r = await sendOne(provider, key, from, replyTo, m.to_email, subject, page(m));
       if (r.ok) { await db.from("comp_mail_outbox").update({ status: "sent", sent_at: new Date().toISOString(), error: null, attempts: (m.attempts || 0) + 1 }).eq("id", m.id); sent++; room--; }
       else if (r.status === 401 || r.status === 403) { await db.from("comp_mail_outbox").update({ status: "queued", error: r.error }).eq("id", m.id); lastError = r.error; fatal = true; requeued++; }

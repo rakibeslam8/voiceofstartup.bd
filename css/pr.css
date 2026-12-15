@@ -518,3 +518,17 @@ html[data-theme="dark"] .pr-use { background: #1b1b1f; border-color: var(--line)
 .pr-price.sub s { margin-left: 8px; color: var(--muted); font-size: .9rem; }
 .pr-price.sub span { display: block; width: 100%; }
 .pr-price.sub s { margin-left: 0; }
+
+/* ---- multi-month pay (subscriptions) ---- */
+.pr-plan-bulk { margin: .35rem 0 0; font-size: .82rem; font-weight: 700; color: var(--green); }
+.pr-months { border: 0; padding: 0; margin: 0 0 1rem; min-width: 0; }
+.pr-months legend { font-weight: 800; margin-bottom: .5rem; padding: 0; }
+.pr-mrow { display: grid; grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)); gap: .5rem; }
+.pr-mopt { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: .6rem .4rem; border: 1.5px solid var(--line, #ddd); border-radius: 12px; background: var(--card, var(--bg, #fff)); color: inherit; font: inherit; cursor: pointer; text-align: center; min-height: 64px; }
+.pr-mopt b { font-size: .95rem; }
+.pr-mopt span { font-size: .85rem; color: var(--muted); }
+.pr-mopt em { font-style: normal; font-size: .72rem; font-weight: 800; color: var(--green); background: rgba(11, 138, 75, .13); border-radius: 999px; padding: 1px 8px; }
+.pr-mopt.on { border-color: var(--orange); box-shadow: 0 0 0 2px var(--orange-soft); }
+.pr-mopt:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+.pr-rm select { font: inherit; padding: 4px 8px; border: 1px solid var(--line, #ccc); border-radius: 8px; background: var(--card, var(--bg, #fff)); color: inherit; max-width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

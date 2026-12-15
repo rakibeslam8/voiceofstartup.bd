@@ -17,6 +17,7 @@
   /* wording for the new database error codes (pr.js shows F.ERR[code]) */
   Object.assign((window.VOSB_PRF || {}).ERR || {}, {
     pay_required: ["সাবস্ক্রাইব করতে পেমেন্টের তথ্য (নম্বর ও TrxID) দিন।", "Please enter your payment details (number and TrxID) to subscribe."],
+      months_invalid: ["এই মাসের অপশনটি এখন নেই — পেজ রিফ্রেশ করে আবার বেছে নিন।", "That number of months is not available — refresh the page and choose again."],
       sub_exists: ["এই প্ল্যান আপনার আগেই আছে — “আমার সাবস্ক্রিপশন” থেকে নবায়ন বা ব্যবহার করুন।", "You already have this plan — manage or renew it in “My subscription”."],
     sold_out: ["এই প্ল্যানের সব সিট এখন নেওয়া হয়ে গেছে।", "All seats of this plan are taken right now."],
     plan_unavailable: ["এই প্ল্যান এখন পাওয়া যাচ্ছে না।", "This plan is not available right now."],
@@ -56,6 +57,16 @@
   const myFor = (key) => (S.my || []).find((x) => x.plan_key === key && ALIVE.includes(x.status));
   const svcName = (k) => { const p = P(), s = p.svcByKey(k); return s ? p.T(s.name_bn, s.name_en) : k; };
   const svcIcon = (k) => { const s = P().svcByKey(k); return (s && s.icon) || "📣"; };
+  /* multi-month pay: pl.bulk = [{months, percent}] — the database re-checks every price (sub_quote / sub_subscribe / sub_renew) */
+  const bulkOf = (pl, m) => (pl.bulk || []).find((b) => Number(b.months) === m);
+  const monthsPrice = (pl, m) => { const b = m > 1 ? bulkOf(pl, m) : null, pct = b ? Number(b.percent) || 0 : 0; return Math.round((Number(pl.price) || 0) * m * (100 - pct) / 100); };
+  const mTxt = (m) => { const { T, nd } = P(); return T(`${nd(m)} মাস`, `${m} month${m === 1 ? "" : "s"}`); };
+  const bulkLine = (pl) => { const b = (pl.bulk || []).slice().sort((x, y) => x.months - y.months); if (!b.length || Number(pl.days) !== 30) return ""; const { T, nd } = P(), top = Math.max.apply(null, b.map((x) => Number(x.percent) || 0)); return `<p class="pr-plan-bulk">💰 ${T(`${b.map((x) => nd(x.months)).join(" / ")} মাস একসাথে নিলে ${nd(top)}% পর্যন্ত ছাড়`, `Pay ${b.map((x) => x.months).join(" / ")} months at once — up to ${top}% off`)}</p>`; };
+  function monthsPicker(pl, o) {
+    const { T, esc, money, nd } = P(), list = [1].concat((pl.bulk || []).map((b) => Number(b.months)).sort((x, y) => x - y));
+    if (list.length < 2) return "";
+    return `<fieldset class="pr-months"><legend>${T("কত মাসের জন্য?", "How many months?")}</legend><div class="pr-mrow" role="radiogroup">${list.map((m) => { const b = bulkOf(pl, m), on = (o.months || 1) === m; return `<button type="button" class="pr-mopt${on ? " on" : ""}" role="radio" aria-checked="${on}" data-sub-act="months" data-m="${m}"><b>${mTxt(m)}</b><span>${money(monthsPrice(pl, m))}</span>${b ? `<em>${T(`${nd(b.percent)}% ছাড়`, `${b.percent}% off`)}</em>` : ""}</button>`; }).join("")}</div></fieldset>`;
+  }
   const perLabel = (pl) => { const T = P().T; return Number(pl.days) === 30 ? T("/ মাস", "/ month") : T(`/ ${P().nd(pl.days)} দিন`, `/ ${pl.days} days`); };
 
   /* ---------- hero button + plans section (below the packages) ---------- */
@@ -81,6 +92,7 @@
     return `<article class="pr-card pr-plan${pl.popular ? " pop" : ""}"><div class="pr-card-top"><span class="pr-ic" aria-hidden="true">🗓️</span><span class="pr-badges">${badge ? `<span class="pr-badge">${esc(badge)}</span>` : pl.popular ? `<span class="pr-badge">${T("জনপ্রিয়", "Popular")}</span>` : ""}${seats}</span></div>
       <h3>${esc(T(pl.name_bn, pl.name_en))}</h3>${T(pl.tag_bn, pl.tag_en) ? `<p class="pr-plan-tag">${esc(T(pl.tag_bn, pl.tag_en))}</p>` : ""}
       <div class="pr-price"><b>${money(pl.price)}</b><span>${perLabel(pl)}</span></div>
+      ${bulkLine(pl)}
       ${save ? `<p class="pr-plan-worth">${T("আলাদা কিনলে", "Bought one by one")} <s>${money(w)}</s> · <b>${T(`${nd(save)}% সাশ্রয়`, `Save ${save}%`)}</b></p>` : ""}
       <ul class="pr-plan-items">${items}${perks}</ul>${btn}</article>`;
   }
@@ -172,16 +184,18 @@
     const left = s.cur ? dl(s.today, s.cur.end) : null;
     const plan = (S.plans || []).find((x) => x.key === sub.plan_key);
     const price = plan ? plan.price : sub.price;
+    const rmList = plan ? [1].concat((plan.bulk || []).map((b) => Number(b.months)).sort((x, y) => x - y)) : [1];
+    const rmSel = rmList.length > 1 ? `<label class="pr-rm"><span class="sr-only">${T("কত মাস", "Months")}</span><select id="sub-rm-${esc(sub.id)}" aria-label="${T("কত মাসের জন্য নবায়ন", "Months to renew")}">${rmList.map((m) => { const b = bulkOf(plan, m); return `<option value="${m}">${esc(mTxt(m))} · ${esc(money(monthsPrice(plan, m)))}${b ? " · " + esc(T(`${nd(b.percent)}% ছাড়`, `${b.percent}% off`)) : ""}</option>`; }).join("")}</select></label>` : "";
     const canRenew = ["active", "paused"].includes(sub.status) && !s.due && !s.nxt && (s.expired || (s.cur && left <= remind));
     const orders = sub.orders || [];
     const perks = ((s.cur || s.nxt || {}).perks || []);
     return `<article class="ac-card pr-ord pr-subcard" id="s-${esc(sub.id)}"><header><div><b class="pr-ono">${esc(sub.sub_no)}</b><h3>${esc(T(sub.plan_name_bn, sub.plan_name_en))}</h3><p class="muted">${esc(br.brand || "")}${br.brand ? " · " : ""}${esc(p.U().formatDate(sub.created_at))}</p></div><div class="ac-pills">${pill(statePill(sub, s))}</div></header>
-      ${s.cur ? `<p class="pr-dates">📅 ${T("চলমান মাস", "Current month")}: <b>${esc(fmtD(s.cur.start, false))}</b> → <b>${esc(fmtD(s.cur.end, false))}</b> · ${left === 0 ? T("আজ শেষ", "ends today") : T(`${nd(left)} দিন বাকি`, `${left} day${left === 1 ? "" : "s"} left`)}</p><div class="pr-uses">${useRows(sub, s.cur)}</div>` : ""}
+      ${s.cur ? `<p class="pr-dates">📅 ${T("চলমান মাস", "Current month")}: <b>${esc(fmtD(s.cur.start, false))}</b> → <b>${esc(fmtD(s.cur.end, false))}</b>${Number(s.cur.months) > 1 ? ` · ${esc(mTxt(Number(s.cur.months)))}` : ""} · ${left === 0 ? T("আজ শেষ", "ends today") : T(`${nd(left)} দিন বাকি`, `${left} day${left === 1 ? "" : "s"} left`)}</p><div class="pr-uses">${useRows(sub, s.cur)}</div>` : ""}
       ${perks.length ? `<ul class="pr-plan-items pr-perks">${perks.map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("")}</ul>` : ""}
       ${s.nxt ? `<div class="ac-note">✓ ${T("পরের মাস নবায়ন হয়েছে — শুরু", "Next month is paid — starts")} <b>${esc(fmtD(s.nxt.start, false))}</b></div>` : ""}
       ${s.expired && !s.due && sub.status !== "cancelled" ? `<div class="ac-note bad"><b>${T("মেয়াদ শেষ", "This month has ended")}</b> (${esc(fmtD(s.lastEnd, false))}) — ${T("বাকি আইটেম আর বুক করা যাবে না। নবায়ন করুন।", "unused items can no longer be booked. Renew to continue.")}</div>` : ""}
       ${s.due ? payBlock(s.due, sub) : ""}
-      ${canRenew ? `<div class="ac-note">${s.cur ? T(`মেয়াদ ${nd(left)} দিনে শেষ হবে।`, `Your month ends in ${left} day${left === 1 ? "" : "s"}.`) : ""} ${T("নবায়ন করতে", "To renew")}: <b>${money(price)}</b> <button type="button" class="btn btn-orange ac-sm" data-sub-renew="${esc(sub.id)}">${T("নবায়ন করুন", "Renew")}</button></div>` : ""}
+      ${canRenew ? `<div class="ac-note">${s.cur ? T(`মেয়াদ ${nd(left)} দিনে শেষ হবে।`, `Your month ends in ${left} day${left === 1 ? "" : "s"}.`) : ""} ${T("নবায়ন করতে", "To renew")}: ${rmSel || `<b>${money(price)}</b>`} <button type="button" class="btn btn-orange ac-sm" data-sub-renew="${esc(sub.id)}">${T("নবায়ন করুন", "Renew")}</button></div>` : ""}
       ${sub.admin_note ? `<div class="ac-note"><b>${T("VOSB-এর নোট", "Note from VOSB")}:</b> ${esc(sub.admin_note)}</div>` : ""}
       ${orders.length ? `<details class="pr-sub-orders"><summary>${T("আপনার বুক করা আইটেম", "Your booked items")} (${nd(orders.length)})</summary>${orders.map((o) => `<div class="pr-sub-o"><div><b class="pr-ono">${esc(o.order_no)}</b> · ${esc(T(o.name_bn, o.name_en))}${o.qty > 1 ? ` × ${nd(o.qty)}` : ""}</div>${(o.dates || []).length ? `<div class="pr-dates">📅 ${o.dates.map((d) => `<b>${esc(fmtD(d, true))}</b>`).join(" · ")}</div>` : ""}<div class="ac-pills">${pill(F.ORDER[o.status] || F.ORDER.new)}${/^https?:\/\//i.test(o.delivered_url || "") ? `<a class="btn btn-outline ac-sm" href="${esc(o.delivered_url)}" target="_blank" rel="noopener noreferrer">${T("প্রকাশিত কাজ ↗", "View published work ↗")}</a>` : ""}</div></div>`).join("")}<p class="pr-fine">${T("কোনো বুকিং বাতিল করতে “আমার অর্ডার” দেখুন — বাতিল করলে আইটেমটি ফেরত পাবেন।", "To cancel a booking use “My orders” — a cancelled booking gives the item back.")} <a href="#orders">${T("আমার অর্ডার", "My orders")}</a></p></details>` : ""}</article>`;
   }
@@ -208,7 +222,7 @@
     if (!code) { o.cmsg = T("কুপন কোড লিখুন।", "Enter a coupon code."); return p.render(true); }
     o.cbusy = true; o.cmsg = ""; p.render(true);
     try {
-      const r = await p.rpc("sub_quote", { p: { plan: o.subKey.slice(5), code } });
+      const r = await p.rpc("sub_quote", { p: { plan: o.subKey.slice(5), code, months: o.months || 1 } });
       if (r.coupon_error) { o.applied = ""; o.quote = null; o.cmsg = cpnErr(r.coupon_error); }
       else if (!r.coupon) { o.applied = ""; o.quote = null; o.cmsg = cpnErr("coupon_invalid"); }
       else { o.quote = r; o.applied = r.coupon; o.coupon = r.coupon; o.cmsg = ""; }
@@ -231,7 +245,7 @@
   }
   function newSubForm(pl) {
     const p = P(), u = p.A().user() || {}, pr = p.st.prof || {};
-    return { sub: true, mode: "subscribe", subKey: "plan:" + pl.key, key: "plan", qty: 1, dates: {}, cal: "", extra: {}, agree: false, busy: false, msg: "", coupon: "", applied: "", quote: null, cmsg: "", cbusy: false, vals: { name: pr.full_name || "", phone: pr.phone || "", email: u.email || "", brand: "", website: "" } };
+    return { sub: true, mode: "subscribe", subKey: "plan:" + pl.key, key: "plan", qty: 1, months: 1, dates: {}, cal: "", extra: {}, agree: false, busy: false, msg: "", coupon: "", applied: "", quote: null, cmsg: "", cbusy: false, vals: { name: pr.full_name || "", phone: pr.phone || "", email: u.email || "", brand: "", website: "" } };
   }
   function viewSubscribe(key) {
     const p = P(), { st, T, esc } = p, pl = (S.plans || []).find((x) => x.key === key);
@@ -242,19 +256,20 @@
     if (have) { root().innerHTML = `<div class="pr-back"><a href="#subscription">← ${T("মাসিক প্ল্যান", "Monthly plans")}</a></div><div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">✓</div><h3>${T("এই প্ল্যান আপনার আগেই আছে", "You already have this plan")}</h3><p class="muted">${T("আইটেম বুক করতে বা নবায়ন করতে আমার সাবস্ক্রিপশন দেখুন।", "Open My subscription to book items or renew.")}</p><p><a class="btn btn-orange" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")}</a></p></div>`; return; }
     if (pl.seats != null && pl.seats_left === 0) { root().innerHTML = gone(["এই প্ল্যানের সব সিট এখন নেওয়া হয়ে গেছে।", "All seats of this plan are taken right now."]); return; }
     if (!st.o || !st.o.sub || st.o.subKey !== "plan:" + key) st.o = newSubForm(pl);
-    const o = st.o, price = Number(pl.price) || 0, disc = o.applied && o.quote ? Number(o.quote.discount) || 0 : 0, net = Math.max(0, price - disc);
+    const o = st.o, mo = o.months || 1, list = (Number(pl.price) || 0) * mo, price = monthsPrice(pl, mo), bdisc = Math.max(0, list - price), disc = o.applied && o.quote ? Number(o.quote.discount) || 0 : 0, net = Math.max(0, price - disc);
     const items = (pl.items || []).map((i) => `<li><i aria-hidden="true">${esc(i.icon || "📣")}</i><span><b>${qtxt(i)}</b> ${esc(T(i.name_bn, i.name_en))}</span></li>`).join("") + (pl.perks || []).map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("");
     root().innerHTML = `<div class="pr-back"><a href="#subscription">← ${T("মাসিক প্ল্যান", "Monthly plans")}</a></div>
       <div class="pr-order">
         <form class="pr-form ac-card ac-form" id="pr-form" novalidate autocomplete="on">
           <div class="pr-svc"><span class="pr-ic" aria-hidden="true">🗓️</span><div><h2>${esc(T(pl.name_bn, pl.name_en))} — ${T("মাসিক প্ল্যান", "monthly plan")}</h2><p>${esc(T(pl.tag_bn, pl.tag_en) || "")}</p></div></div>
           <div class="ac-note pr-notice">ℹ️ ${T("এই প্ল্যানে প্রতি মাসে যা পাবেন:", "What you get every month:")}<ul class="pr-plan-items">${items}</ul></div>
+          ${monthsPicker(pl, o)}
           <fieldset><legend>${T("১. আপনার তথ্য", "1. About you")}</legend><div class="ac-grid2">${p.F.CORE.map((k) => p.fieldHtml(k, "plan")).join("")}</div></fieldset>
           <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি কনটেন্টে “Sponsored” লেবেল থাকবে, প্রতি মাসে নিজে নবায়ন করতে হবে এবং মাসের শেষে বাকি আইটেম বাতিল হয়। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand the content will be labelled “Sponsored”, that I renew myself each month, and that unused items expire when the month ends. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
         </form>
         <aside class="pr-sum ac-card" aria-label="${T("প্ল্যান সারাংশ", "Plan summary")}">
           <h3>${T("প্ল্যান সারাংশ", "Plan summary")}</h3>
-          <div class="pr-rows"><div><span>${esc(T(pl.name_bn, pl.name_en))} ${perLabel(pl)}</span><b>${p.money(price)}</b></div>${disc ? `<div class="disc"><span>${T("কুপন", "Coupon")} ${esc(o.applied)}</span><b>− ${p.money(disc)}</b></div>` : ""}</div>
+          <div class="pr-rows"><div><span>${esc(T(pl.name_bn, pl.name_en))} ${mo > 1 ? "× " + mTxt(mo) : perLabel(pl)}</span><b>${p.money(list)}</b></div>${bdisc ? `<div class="disc"><span>${T(`${p.nd(mo)} মাস একসাথে ছাড়`, `${mo}-month discount`)}</span><b>− ${p.money(bdisc)}</b></div>` : ""}${disc ? `<div class="disc"><span>${T("কুপন", "Coupon")} ${esc(o.applied)}</span><b>− ${p.money(disc)}</b></div>` : ""}</div>
           <div class="pr-total ${net === 0 ? "free" : ""}"><span>${T("এখন দিতে হবে", "Pay now")}</span><b>${net === 0 ? T("বিনামূল্যে", "Free") : p.money(net)}</b></div>
           ${price > 0 ? couponBox(o) : ""}
           ${net > 0 ? `<h4 class="pr-payh">${T("পেমেন্ট", "Payment")}</h4>${p.payBox(net)}` : ""}
@@ -275,7 +290,7 @@
     else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test((v.email || "").trim())) m = bad("email", "সঠিক ইমেইল দিন।", "Enter a valid email.");
     else if ((v.brand || "").trim().length < 2) m = bad("brand", "ব্র্যান্ড বা কোম্পানির নাম লিখুন।", "Enter your brand or company name.");
     else if (!o.agree) m = T("এগোতে নিচের শর্তে টিক দিন।", "Please tick the agreement to continue.");
-    const P2 = st.pay, price = Number(pl.price) || 0, net = Math.max(0, price - (o.applied && o.quote ? Number(o.quote.discount) || 0 : 0));
+    const P2 = st.pay, price = monthsPrice(pl, o.months || 1), net = Math.max(0, price - (o.applied && o.quote ? Number(o.quote.discount) || 0 : 0));
     if (!m && payNow && net > 0) {
       P2.sender = en(P2.sender).replace(/[\s-]/g, ""); P2.trx = en(P2.trx).replace(/\s/g, "").toUpperCase();
       if (!/^(\+?88)?01[3-9]\d{8}$/.test(P2.sender)) m = T("যে নম্বর থেকে টাকা পাঠিয়েছেন সেটি লিখুন (01XXXXXXXXX)।", "Enter the number you sent money from (01XXXXXXXXX).");
@@ -286,7 +301,7 @@
     o.msg = ""; o.busy = true; p.render(true);
     const brief = {}; p.F.CORE.forEach((k) => { const x = String(v[k] || "").trim(); if (x) brief[k] = x; });
     if (brief.phone) brief.phone = en(brief.phone).replace(/[\s-]/g, "");
-    const arg = { plan: pl.key, brief };
+    const arg = { plan: pl.key, brief, months: o.months || 1 };
     if (o.applied) arg.coupon = o.applied;
     if (payNow && net > 0) { arg.method = P2.method; arg.sender = P2.sender; arg.trx = P2.trx; }
     try {
@@ -394,7 +409,8 @@
   }
   async function renew(id) {
     const p = P(), { T } = p;
-    try { const r = await p.rpc("sub_renew", { p_sub: id }); S.payFor = r.period_id; S.pmsg = ""; await loadMy(); }
+    try { const sel = document.getElementById("sub-rm-" + id), m = sel ? Number(sel.value) || 1 : 1;
+      const r = await p.rpc("sub_renew", { p_sub: id, p_months: m }); S.payFor = r.period_id; S.pmsg = ""; await loadMy(); }
     catch (e) { p.toast(p.prErr(e), "err"); }
     p.render(true);
   }
@@ -421,6 +437,7 @@
     switch (d.subAct) {
       case "go-pay": doSubscribe(true); break;
       case "go-free": doSubscribe(false); break;
+      case "months": { const o = p.st.o, m = Number(d.m) || 1; if (o && o.sub && !o.busy) { o.months = m; o.msg = ""; if (o.applied) { o.coupon = o.applied; o.applied = ""; o.quote = null; cpnApply(); } else p.render(true); } break; }
       case "cpn-on": cpnApply(); break;
       case "cpn-off": { const o = p.st.o; if (o) { o.applied = ""; o.quote = null; o.coupon = ""; o.cmsg = ""; p.render(true); } break; }
       case "pcpn-on": periodCoupon(d.id); break;
