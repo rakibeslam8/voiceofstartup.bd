@@ -470,6 +470,7 @@ window.VOSB_ADMIN_PR = function (X) {
     if (!view.isConnected) return;
     attention(); refreshBadges();
     const act = groups.filter((g) => g.active);
+    const maxCap = (g) => Math.max(Number(g.daily_cap) || 1, Number(g.sub_cap) || 0);   // most seats a day can hold (subscribers may have more than normal buyers)
     const bookedOn = (iso, g) => bks.filter((b) => b.day === iso && b.slot_group === g.key);
     const blockedOn = (iso, g) => blk.filter((x) => x.day === iso && (!x.slot_group || x.slot_group === g.key));
     const heldOf = (iso, g) => !!g.hold_days && iso >= shiftDay(today, g.lead_days) && iso < shiftDay(today, g.lead_days + g.hold_days);
@@ -478,7 +479,7 @@ window.VOSB_ADMIN_PR = function (X) {
     view.innerHTML = head("Publishing schedule", `<button type="button" class="b b-orange" data-a="blk-add">🚫 Close a day / reserve seats</button>`) + tabs("schedule") + `
       <div class="msg info">Each day has a limited number of seats per group — for example <b>1 Facebook post, 1 reel and 10 paid articles</b>. Buyers can only pick days that still have a seat, so the same date can never be booked twice. Click a day to see who is booked, move a booking, or close the day (holiday, offline booking). Seats are released automatically when an order is cancelled or rejected.</div>
       <div class="card sc-groups"><div class="sc-gh"><h2>Seats per day</h2><button type="button" class="b b-line b-sm" data-a="grp-add">➕ New group</button></div>
-        <div class="sc-glist">${groups.map((g) => `<div class="sc-g-row"><div><b>${esc(g.name_en)}</b> <small class="muted">· ${esc(g.name_bn)} · <code>${esc(g.key)}</code></small>${g.active ? "" : " " + pill("none", "Off")}</div><div class="muted">max <b>${g.daily_cap}</b> per day · earliest = today + ${g.lead_days} day${g.lead_days === 1 ? "" : "s"} · ${g.hold_days ? `next <b>${g.hold_days}</b> day${g.hold_days === 1 ? "" : "s"} always show as booked · ` : ""}up to ${g.horizon_days} days ahead</div><button type="button" class="b b-line b-sm" data-a="grp-edit" data-k="${esc(g.key)}">Edit</button></div>`).join("") || '<p class="muted">No groups.</p>'}</div></div>
+        <div class="sc-glist">${groups.map((g) => `<div class="sc-g-row"><div><b>${esc(g.name_en)}</b> <small class="muted">· ${esc(g.name_bn)} · <code>${esc(g.key)}</code></small>${g.active ? "" : " " + pill("none", "Off")}</div><div class="muted">max <b>${g.daily_cap}</b> per day${g.sub_cap ? ` (subscribers <b>${g.sub_cap}</b>)` : ""} · earliest = today + ${g.lead_days} day${g.lead_days === 1 ? "" : "s"} · ${g.hold_days ? `next <b>${g.hold_days}</b> day${g.hold_days === 1 ? "" : "s"} always show as booked · ` : ""}up to ${g.horizon_days} days ahead</div><button type="button" class="b b-line b-sm" data-a="grp-edit" data-k="${esc(g.key)}">Edit</button></div>`).join("") || '<p class="muted">No groups.</p>'}</div></div>
       <div class="card sc-cal"><div class="sc-top"><button type="button" class="b b-line b-sm" data-a="nav" data-n="-1" aria-label="Previous month">‹</button><h2 id="sc-title"></h2><button type="button" class="b b-line b-sm" data-a="nav" data-n="1" aria-label="Next month">›</button><button type="button" class="b b-line b-sm" data-a="now">Today</button></div>
         <div class="sc-w" aria-hidden="true">${["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((w) => `<span>${w}</span>`).join("")}</div><div class="sc-grid" id="sc-grid"></div>
         <div class="sc-leg"><span><i class="o"></i>Some seats taken</span><span><i class="r"></i>Full / closed</span></div></div>
@@ -489,13 +490,13 @@ window.VOSB_ADMIN_PR = function (X) {
       let c = ""; for (let i = 0; i < dow; i++) c += `<span class="sc-d pad"></span>`;
       for (let d = 1; d <= dim; d++) {
         const iso = `${Y}-${String(M).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
-        c += `<button type="button" class="sc-d${iso === today ? " today" : ""}${iso === keep.sel ? " sel" : ""}${iso < today ? " past" : ""}" data-a="day" data-d="${iso}"><b>${d}</b>${act.map((g) => { const u = usedOf(iso, g); return `<span class="sc-c ${u >= g.daily_cap ? "full" : u ? "part" : ""}" title="${esc(g.name_en)}">${esc(g.key.slice(0, 4))} ${u}/${g.daily_cap}</span>`; }).join("")}</button>`;
+        c += `<button type="button" class="sc-d${iso === today ? " today" : ""}${iso === keep.sel ? " sel" : ""}${iso < today ? " past" : ""}" data-a="day" data-d="${iso}"><b>${d}</b>${act.map((g) => { const u = usedOf(iso, g); return `<span class="sc-c ${u >= maxCap(g) ? "full" : u ? "part" : ""}" title="${esc(g.name_en)}">${esc(g.key.slice(0, 4))} ${u}/${maxCap(g)}</span>`; }).join("")}</button>`;
       }
       $("#sc-grid", view).innerHTML = c;
       const iso = keep.sel;
       $("#sc-day", view).innerHTML = `<div class="sc-gh"><h2>${esc(fmtDay(iso))}</h2><button type="button" class="b b-line b-sm" data-a="blk-add" data-d="${iso}">🚫 Close / reserve on this day</button></div>` + groups.map((g) => {
         const bl = bookedOn(iso, g), cl = blockedOn(iso, g), u = usedOf(iso, g);
-        return `<div class="sc-dg"><h3>${esc(g.name_en)} <small class="${u >= g.daily_cap ? "sc-full" : "muted"}">${u} / ${g.daily_cap} seats${u > g.daily_cap ? " (over limit)" : ""}</small>${g.active ? "" : " " + pill("none", "Off")}</h3>
+        return `<div class="sc-dg"><h3>${esc(g.name_en)} <small class="${u >= maxCap(g) ? "sc-full" : "muted"}">${u} / ${maxCap(g)} seats${g.sub_cap && g.sub_cap !== g.daily_cap ? ` (normal buyers ${g.daily_cap}, subscribers ${g.sub_cap})` : ""}${u > maxCap(g) ? " (over limit)" : ""}</small>${g.active ? "" : " " + pill("none", "Off")}</h3>
           ${bl.map((b) => { const o = b.pr_orders || {}, br = o.brief || {}; return `<div class="sc-bk"><div><b>${esc(o.order_no || "")}</b> · ${esc(o.service_name_en || "")} <span class="muted">· ${esc(br.brand || "")} · ${esc(br.name || o.user_email || "")}</span> ${pill(o.status, ORD_L[o.status] || o.status)}</div><button type="button" class="b b-line b-sm" data-a="move" data-id="${esc(b.id)}">Move</button></div>`; }).join("")}
           ${cl.map((x) => `<div class="sc-bk sc-blk"><div>🚫 ${x.seats == null ? "Closed all day" : x.seats + " seat" + (x.seats > 1 ? "s" : "") + " reserved"}${x.slot_group ? "" : " <span class=\"muted\">(all groups)</span>"}${x.note ? ` <span class="muted">· ${esc(x.note)}</span>` : ""}</div><button type="button" class="b b-ghost b-sm" data-a="blk-rm" data-id="${esc(x.id)}">Reopen</button></div>`).join("")}
           ${heldOf(iso, g) ? `<div class="sc-bk sc-blk"><div>🔒 Always shown as booked <span class="muted">· buyers cannot pick this day (change “Always shown as booked” in Edit)</span></div></div>` : ""}
@@ -528,21 +529,23 @@ window.VOSB_ADMIN_PR = function (X) {
       } });
   }
   function grpForm(g) {
-    const n = !g; g = g || { key: "", name_en: "", name_bn: "", daily_cap: 1, lead_days: 1, hold_days: 0, horizon_days: 60, active: true, sort: 100 };
+    const n = !g; g = g || { key: "", name_en: "", name_bn: "", daily_cap: 1, sub_cap: null, lead_days: 1, hold_days: 0, horizon_days: 60, active: true, sort: 100 };
     return dialog({ title: n ? "New booking group" : "Edit seats — " + g.name_en, html: `<div class="pr-two">${fld("g-ne", "Name (English) *", inp("g-ne", g.name_en, 'maxlength="80"'))}${fld("g-nb", "Name (Bangla) *", inp("g-nb", g.name_bn, 'maxlength="80"'))}</div>
       <div class="pr-three">${fld("g-cap", "Seats per day *", inp("g-cap", g.daily_cap, 'inputmode="numeric"'), "e.g. 1 post, 10 articles")}${fld("g-lead", "Earliest: today + (days)", inp("g-lead", g.lead_days, 'inputmode="numeric"'), "1 = from tomorrow")}${fld("g-hor", "Bookable up to (days ahead)", inp("g-hor", g.horizon_days, 'inputmode="numeric"'))}</div>
+      ${fld("g-subcap", "Seats per day for subscribers", inp("g-subcap", g.sub_cap == null ? "" : g.sub_cap, 'inputmode="numeric" placeholder="same as above"'), "Only for monthly-plan subscribers. Empty = same as “Seats per day”. Normal buyers always use “Seats per day”.")}
       ${fld("g-hold", "Always shown as booked (days)", inp("g-hold", g.hold_days == null ? 0 : g.hold_days, 'inputmode="numeric"'), "The next N days after “earliest” always look booked to buyers, even if nothing is booked. 0 = off. Real bookings stay booked.")}
       ${n ? fld("g-key", "Short key *", inp("g-key", "", 'maxlength="30" autocapitalize="off" placeholder="e.g. newsletter"'), "letters, numbers, - and _; cannot be changed later") : `<p class="muted" style="margin:0 0 10px">Key: <code>${esc(g.key)}</code></p>`}
       ${fld("g-so", "Order (small = first)", inp("g-so", g.sort, 'inputmode="numeric"'))}${chk("g-ac", "Group is open for booking", g.active)}
       <div class="msg info" style="margin:0">Lowering the seats never removes existing bookings — it only stops new ones on days that are already over the new limit. Assign services to a group under <b>Services → Edit → Booking calendar</b>.</div>`,
       onSave: async (bg) => {
-        const hold = num(val(bg, "g-hold")), cap = num(val(bg, "g-cap")), lead = num(val(bg, "g-lead")), hor = num(val(bg, "g-hor")), so = num(val(bg, "g-so"));
+        const hold = num(val(bg, "g-hold")), subcap = num(val(bg, "g-subcap")), cap = num(val(bg, "g-cap")), lead = num(val(bg, "g-lead")), hor = num(val(bg, "g-hor")), so = num(val(bg, "g-so"));
         if (val(bg, "g-ne").length < 2 || val(bg, "g-nb").length < 2) throw new Error("Please give the name in both English and Bangla.");
         if (!cap || cap < 1 || cap > 200) throw new Error("Seats per day must be between 1 and 200.");
+        if (subcap != null && (Number.isNaN(subcap) || subcap < 1 || subcap > 200)) throw new Error("Subscriber seats must be between 1 and 200 (or leave it empty).");
         if (hold == null || Number.isNaN(hold) || hold < 0 || hold > 60) throw new Error("Always-booked days must be between 0 and 60.");
         if (lead == null || Number.isNaN(lead) || lead < 0 || lead > 60) throw new Error("Earliest day must be between 0 and 60.");
         if (!hor || Number.isNaN(hor) || hor < 7 || hor > 365 || hor <= lead) throw new Error("“Up to” must be 7–365 days and more than the earliest day.");
-        const row = { name_en: val(bg, "g-ne"), name_bn: val(bg, "g-nb"), daily_cap: cap, lead_days: lead, hold_days: hold, horizon_days: hor, active: val(bg, "g-ac"), sort: so == null || Number.isNaN(so) ? 100 : so };
+        const row = { name_en: val(bg, "g-ne"), name_bn: val(bg, "g-nb"), daily_cap: cap, sub_cap: subcap == null ? null : subcap, lead_days: lead, hold_days: hold, horizon_days: hor, active: val(bg, "g-ac"), sort: so == null || Number.isNaN(so) ? 100 : so };
         if (n) { const key = val(bg, "g-key").toLowerCase(); if (!/^[a-z0-9_-]{2,30}$/.test(key)) throw new Error("Key: 2–30 letters, numbers, - or _."); must(await sb.from("pr_slot_groups").insert(Object.assign({ key }, row))); }
         else must(await sb.from("pr_slot_groups").update(row).eq("key", g.key));
       } });
@@ -844,7 +847,7 @@ window.VOSB_ADMIN_PR = function (X) {
         fetchAll(() => sb.from("pr_sub_periods").select("*").order("created_at", { ascending: false }).order("id")),
         fetchAll(() => sb.from("pr_orders").select("id,order_no,sub_id,sub_period_id,service_key,service_name_en,qty,status,deleted_at,created_at").not("sub_id", "is", null).order("created_at", { ascending: false }).order("id")),
         sb.from("pr_services").select("key,name_en,icon,price,slot_group,deleted_at").order("sort").order("name_en"),
-        sb.from("pr_slot_groups").select("key,name_en,daily_cap").order("sort"),
+        sb.from("pr_slot_groups").select("key,name_en,daily_cap,sub_cap").order("sort"),
         sb.from("site_settings").select("value").eq("key", "pr_subs").maybeSingle()]);
       plans = must(plans) || []; subs = must(subs) || []; pers = must(pers) || []; ords = must(ords) || []; svcs = must(svcs) || []; groups = must(groups) || []; cfgRow = must(cfgRow);
     } catch (e) { view.innerHTML = head("Subscriptions") + tabs("subs") + errorCard(e); return; }
@@ -904,7 +907,7 @@ window.VOSB_ADMIN_PR = function (X) {
     const capacity = () => {
       const act = plans.filter((p) => p.active && !p.deleted_at), unl = act.some((p) => p.seats == null);
       const gsum = {}, gunl = {}; act.forEach((p) => (p.items || []).forEach((i) => { const sv = svcBy[i.svc]; if (!sv || !sv.slot_group || p.seats == null) return; if (i.qty == null) { gunl[sv.slot_group] = true; return; } gsum[sv.slot_group] = (gsum[sv.slot_group] || 0) + p.seats * Number(i.qty || 0); }));
-      const rows = groups.filter((g) => gsum[g.key] || gunl[g.key]).map((g) => { if (!gsum[g.key]) return `<div class="rv-r"><span>📅 ${esc(g.name_en)}</span><span class="muted">has an unlimited item — cannot be counted</span><b>∞</b></div>`; const cap = Number(g.daily_cap || 1) * 30, u = gsum[g.key], pct = Math.round((u / cap) * 100); return `<div class="rv-r"><span>📅 ${esc(g.name_en)}</span><span class="muted">${u} of ${cap} slots a month if every seat is sold${gunl[g.key] ? " (+ unlimited items)" : ""}</span><b class="${pct > 100 ? "pr-over" : ""}">${pct}%</b></div>`; });
+      const rows = groups.filter((g) => gsum[g.key] || gunl[g.key]).map((g) => { if (!gsum[g.key]) return `<div class="rv-r"><span>📅 ${esc(g.name_en)}</span><span class="muted">has an unlimited item — cannot be counted</span><b>∞</b></div>`; const cap = Number(g.sub_cap || g.daily_cap || 1) * 30, u = gsum[g.key], pct = Math.round((u / cap) * 100); return `<div class="rv-r"><span>📅 ${esc(g.name_en)}</span><span class="muted">${u} of ${cap} slots a month if every seat is sold${gunl[g.key] ? " (+ unlimited items)" : ""}</span><b class="${pct > 100 ? "pr-over" : ""}">${pct}%</b></div>`; });
       return `<div class="card"><h2>Capacity check</h2><p class="muted" style="margin-top:-6px">If every seat of every switched-on plan is sold, how much of your 30-day calendar do subscribers use? Over 100% means you cannot deliver everything.</p><div class="rv-tab">${rows.join("") || `<div class="rv-r"><span class="muted">No plan with seats and scheduled items yet</span><span></span><b>—</b></div>`}</div>${unl ? `<p class="muted">A plan without a seat limit is not counted here.</p>` : ""}</div>`;
     };
     const paintPlans = () => {
