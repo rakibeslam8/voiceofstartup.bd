@@ -129,8 +129,8 @@
   function accountPage() {
     const root = $("#app");
     if (!root) return;
-    const st = { tab: "profile", prof: null, profErr: false, cos: null, cosErr: "", ints: {}, ov: {}, val: {}, inv: null, invErr: "", rendered: "", prs: null, prsErr: "", cmp: null, cmpErr: "", inbox: null, chatUnread: 0 };
-    const TABS = [["profile", "👤", "প্রোফাইল", "Profile"], ["messages", "💬", "বার্তা", "Messages"], ["companies", "🏢", "আমার কোম্পানি", "My companies"], ["invest", "💼", "আমার বিনিয়োগ", "My investments"], ["prorders", "📣", "আমার PR অর্ডার", "My PR orders"], ["competition", "🏆", "আমার প্রতিযোগিতা", "My competition"], ["security", "🔒", "নিরাপত্তা", "Security"]];
+    const st = { tab: "profile", prof: null, profErr: false, cos: null, cosErr: "", ints: {}, ov: {}, val: {}, inv: null, invErr: "", rendered: "", prs: null, prsErr: "", subs: null, subsErr: "", cmp: null, cmpErr: "", inbox: null, chatUnread: 0 };
+    const TABS = [["profile", "👤", "প্রোফাইল", "Profile"], ["messages", "💬", "বার্তা", "Messages"], ["companies", "🏢", "আমার কোম্পানি", "My companies"], ["invest", "💼", "আমার বিনিয়োগ", "My investments"], ["prorders", "📣", "আমার PR অর্ডার", "My PR orders"], ["subs", "✨", "আমার সাবস্ক্রিপশন", "My subscription"], ["competition", "🏆", "আমার প্রতিযোগিতা", "My competition"], ["security", "🔒", "নিরাপত্তা", "Security"]];
     /* each person sees the tabs they need: founders → companies, investors → investments, readers → neither (unless they already have some) */
     const tabsFor = () => {
       const c = (A().ctx && A().ctx()) || null, type = (st.prof && st.prof.user_type) || (c && c.type) || "";
@@ -139,8 +139,9 @@
       const investor = !known || type === "investor" || (c && c.inv) || !!(st.inv && ((st.inv.interests || []).length || (st.inv.investments || []).length));
       const hasPr = !!(c && c.pr) || !!(st.prs && st.prs.length);   // only people who already have a PR order see this tab
       const hasChat = !!(c && c.chat) || st.tab === "messages" || /^#messages/.test(location.hash || "");   // only people who have conversations see this tab
+      const hasSub = !!(c && c.sub) || !!(st.subs && st.subs.length);   // only people who have a subscription see this tab
       const hasCmp = !!(c && c.cmp) || !!(st.cmp && st.cmp.length);   // only people who joined the competition see this tab
-      return TABS.filter((t) => (t[0] === "companies" ? founder : t[0] === "invest" ? investor : t[0] === "prorders" ? hasPr : t[0] === "competition" ? hasCmp : t[0] === "messages" ? hasChat : true));
+      return TABS.filter((t) => (t[0] === "companies" ? founder : t[0] === "invest" ? investor : t[0] === "prorders" ? hasPr : t[0] === "subs" ? hasSub : t[0] === "competition" ? hasCmp : t[0] === "messages" ? hasChat : true));
     };
     const tabsHtml = () => tabsFor().map((t) => `<button type="button" role="tab" data-tab="${t[0]}" aria-selected="${st.tab === t[0]}"><span aria-hidden="true">${t[1]}</span> ${T(t[2], t[3])}${t[0] === "messages" && st.chatUnread > 0 ? `<span class="ch-tab-badge">${st.chatUnread > 9 ? "9+" : U().bnDigits(st.chatUnread)}</span>` : ""}</button>`).join("");
     const refreshTabs = () => { const n = $(".ac-tabs", root); if (n) n.innerHTML = tabsHtml(); };
@@ -191,6 +192,7 @@
       else if (st.tab === "companies") companiesView(el);
       else if (st.tab === "invest") investView(el);
       else if (st.tab === "prorders") prView(el);
+      else if (st.tab === "subs") subView(el);
       else if (st.tab === "competition") cmpView(el);
       else securityView(el);
     }
@@ -301,6 +303,32 @@
         ${st.prs.length ? `<div class="ac-cos">${st.prs.map((o) => { const amt = o.kind === "quote" && o.amount == null ? T("কোটেশন অপেক্ষমাণ", "Quote pending") : o.kind === "free" || !(o.amount > 0) ? T("বিনামূল্যে", "Free") : money(o.amount);
           return `<a class="ac-card ac-co" href="/pr#orders" style="display:block;text-decoration:none;color:inherit"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start"><div><b>${esc(o.order_no)}</b><h4 style="margin:2px 0">${esc(T(o.service_name_bn, o.service_name_en))}${o.qty > 1 ? " × " + U().bnDigits(o.qty) : ""}</h4><p class="muted" style="margin:0">${esc(U().formatDate(o.created_at))} · ${amt}</p></div><div class="ac-pills">${pill(PR_ST[o.status] || PR_ST.new)}${o.amount > 0 ? pill(PR_PAY[o.pay_status] || PR_PAY.none) : ""}</div></div></a>`; }).join("")}</div>`
         : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">📣</div><h3>${T("এখনো কোনো অর্ডার নেই", "No orders yet")}</h3><p><a class="btn btn-orange" href="/pr">${T("সেবা দেখুন", "See services")}</a></p></div>`}`;
+    }
+
+    /* ---- my subscription (short summary; renew, pay and book are on /pr#subs) ---- */
+    async function loadSubs() {
+      st.subsErr = "";
+      try { st.subs = (await rpc("sub_my")) || []; } catch (e) { st.subs = null; st.subsErr = friendly(e); }
+    }
+    function subView(el) {
+      if (st.subsErr) { el.innerHTML = `<div class="ac-card ac-center"><p>${esc(st.subsErr)}</p><button class="btn btn-outline ac-sm" data-act="retry-subs">${T("আবার চেষ্টা করুন", "Try again")}</button></div>`; return; }
+      if (!st.subs) { el.innerHTML = `<div class="ac-skel" aria-hidden="true"></div><div class="ac-skel" aria-hidden="true"></div>`; loadSubs().then(() => { if (st.tab === "subs") { panel(); refreshTabs(); } }); return; }
+      const money = (n) => "৳" + U().bnDigits(Number(n || 0).toLocaleString("en-IN"));
+      const today = new Date(Date.now() + 6 * 3600e3).toISOString().slice(0, 10);
+      const pill = (a) => `<span class="ac-pill ${a[0]}">${esc(T(a[1], a[2]))}</span>`;
+      const state = (x) => {
+        const per = x.periods || [], ver = per.filter((q) => q.pay_status === "verified"), cur = ver.find((q) => q.start <= today && today <= q.end);
+        if (x.status === "cancelled") return [["bad", "বাতিল", "Cancelled"], null];
+        if (x.status === "paused") return [["wait", "পজ করা আছে", "Paused"], cur || null];
+        if (cur) return [["ok", "সক্রিয়", "Active"], cur];
+        if (ver.some((q) => q.start > today)) return [["ok", "পরের মাস প্রস্তুত", "Next month ready"], null];
+        if (ver.length) return [["bad", "মেয়াদ শেষ", "Ended"], null];
+        return per.some((q) => q.pay_status === "pending") ? [["wait", "পেমেন্ট যাচাই চলছে", "Checking payment"], null] : [["draft", "পেমেন্ট বাকি", "Payment due"], null];
+      };
+      el.innerHTML = `<div class="ac-head"><h3>${T("আমার সাবস্ক্রিপশন", "My subscription")} <span class="ac-count">${U().bnDigits(st.subs.length)}</span></h3><a class="btn btn-orange ac-sm" href="/pr#subs">${T("ম্যানেজ করুন", "Manage")}</a></div>
+        ${st.subs.length ? `<div class="ac-cos">${st.subs.map((x) => { const [pl, cur] = state(x);
+          return `<a class="ac-card ac-co" href="/pr#subs" style="display:block;text-decoration:none;color:inherit"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start"><div><b>${esc(x.sub_no)}</b><h4 style="margin:2px 0">${esc(T(x.plan_name_bn, x.plan_name_en))}</h4><p class="muted" style="margin:0">${money(x.price)} / ${T("মাস", "month")}${cur ? " · " + esc(U().formatDate(cur.start)) + " → " + esc(U().formatDate(cur.end)) : ""}</p></div><div class="ac-pills">${pill(pl)}</div></div></a>`; }).join("")}</div>`
+        : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">✨</div><h3>${T("এখনো কোনো সাবস্ক্রিপশন নেই", "No subscription yet")}</h3><p><a class="btn btn-orange" href="/pr#subscription">${T("প্ল্যান দেখুন", "See the plans")}</a></p></div>`}`;
     }
 
     /* ---- my competition (short summary; full details, payment, votes and certificates are on /competition#/my) ---- */
@@ -578,6 +606,7 @@
       const act = t.dataset.act;
       if (act === "login") { A().requireLogin("প্রোফাইল ও কোম্পানি দেখতে লগইন করুন।", "Log in to see your profile and companies."); }
       else if (act === "retry-profile") { st.profErr = false; st.prof = null; panel(); await loadProfile(true); panel(); }
+      else if (act === "retry-subs") { st.subsErr = ""; st.subs = null; panel(); }
       else if (act === "retry-pr") { st.prsErr = ""; st.prs = null; panel(); }
       else if (act === "retry-cmp") { st.cmpErr = ""; st.cmp = null; panel(); }
       else if (act === "retry-cos") { st.cosErr = ""; st.cos = null; panel(); await loadCompanies(); panel(); }
