@@ -165,6 +165,9 @@
   const reduced = () => { try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } };
   function revealHtml(s, anim) {
     const sp = anim ? Array.from({ length: 12 }, (_, i) => `<i class="pr-sp" style="--a:${i * 30}deg;--d:${34 + (i % 3) * 16}px;--t:${(i % 4) * 40}ms" aria-hidden="true"></i>`).join("") : "";
+    const of = window.VOSB_PRSUBS && window.VOSB_PRSUBS.offerFor ? window.VOSB_PRSUBS.offerFor(s.key) : null;   // subscriber with room left: ৳0
+    if (of) return `<div class="pr-rv${anim ? " anim" : ""}"><div class="pr-price sub"><b>${money(0)}</b>${s.price != null ? `<s>${money(s.price)}</s>` : ""}<span>${T("সাবস্ক্রাইবার", "Subscriber")} · ${of.left == null ? T("আনলিমিটেড", "Unlimited") : nd(of.left) + " " + T("বাকি", "left")}</span></div></div>
+      <button type="button" class="btn btn-orange pr-order-b" data-order="${esc(s.key)}">${T("বুক করুন →", "Book now →")}</button>`;
     const pr = s.price == null ? `<div class="pr-price q"><b>${T("কাস্টম কোটেশন", "Custom quote")}</b><span>${T("আপনার প্রয়োজন অনুযায়ী দাম", "Priced to your needs")}</span></div>`
       : `<div class="pr-price"><b data-count="${s.price}">${money(s.price)}</b><span>${esc(T(s.unit_bn, s.unit_en))}</span></div>`;
     return `<div class="pr-rv${anim ? " anim" : ""}">${sp}${pr}</div>
@@ -631,6 +634,8 @@
       if (st.orders == null) { root.innerHTML = `<div class="ac-skel" aria-hidden="true"></div>`; loadOrders().then(() => render(true)); return; }
       root.innerHTML = ordersHtml();
     } else if (r.v === "order") {
+      const of = !st.done && window.VOSB_PRSUBS && window.VOSB_PRSUBS.offerFor ? window.VOSB_PRSUBS.offerFor(r.key) : null;
+      if (of) { try { history.replaceState(null, "", "#subbook/" + of.period + "/" + encodeURIComponent(r.key)); } catch (e) { location.hash = "#subbook/" + of.period + "/" + encodeURIComponent(r.key); } return render(); }   // a subscriber with room left orders through the plan (৳0)
       const s = svcByKey(r.key);
       if (!s) { root.innerHTML = `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🔎</div><p>${T("সেবাটি পাওয়া যায়নি।", "That service was not found.")}</p><p><a class="btn btn-orange" href="#services">${T("সব সেবা", "All services")}</a></p></div>`; return; }
       if (st.done) root.innerHTML = doneHtml();

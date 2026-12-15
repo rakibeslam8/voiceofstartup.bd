@@ -1,7 +1,7 @@
 /* Voice of Startup Bangladesh — /pr monthly subscription plans.
    Loaded BEFORE pr.js; it talks to pr.js through window.VOSB_PR (order-form pieces, calendar, payment box) and pr.js calls window.VOSB_PRSUBS (button, section, views).
    Everything that matters is enforced by the database: get_pr_plans, get_pr_slots_sub, sub_subscribe, sub_pay, sub_renew, sub_cancel_period, sub_my, sub_book_item
-   (plan prices, seats, quotas, ownership, TrxID checks, and the REAL calendar — subscribers are not blocked by the always-booked window that normal buyers see).
+   (plan prices, seats, quotas, ownership, TrxID checks, and the calendar — subscribers see the same always-booked window as normal buyers, with their own seats per day).
    This screen only collects and displays. Nothing is charged automatically: every month is paid by bKash and checked by the VOSB team. */
 (function () {
   "use strict";
@@ -118,6 +118,22 @@
     const due = per.find((x) => x.pay_status !== "verified");
     const lastEnd = ver.map((x) => x.end).sort().pop();
     return { today, cur, nxt, due, lastEnd, expired: !cur && !nxt && !!lastEnd };
+  }
+  /* A subscriber with an active month that still has room for this service orders it for ৳0 through the subscription;
+     once the limit is used up (or the service is not in the plan) the normal price and normal order form show again. */
+  function offerFor(key) {
+    if (!S.on || !S.my || !S.my.length || !P().A().isIn()) return null;
+    let best = null;
+    for (const sub of S.my) {
+      if (sub.status !== "active") continue;
+      const cur = subState(sub).cur; if (!cur) continue;
+      const it = (cur.items || []).find((i) => i.svc === key); if (!it) continue;
+      const left = it.qty == null ? null : Number(it.qty) - (Number((cur.used || {})[key]) || 0);
+      if (left != null && left <= 0) continue;
+      if (!best || left == null || (best.left != null && left > best.left)) best = { period: cur.id, left, plan: sub.plan_key };
+      if (left == null) break;
+    }
+    return best;
   }
   function statePill(sub, s) {
     if (sub.status === "cancelled") return ["bad", "বাতিল", "Cancelled"];
@@ -288,7 +304,7 @@
       <div class="ac-acts"><a class="btn btn-orange" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")}</a><a class="btn btn-outline" href="#subscription">${T("প্ল্যান দেখুন", "See the plans")}</a></div></div>`;
   }
 
-  /* ----- book an item (REAL calendar) ----- */
+  /* ----- book an item (same always-booked window as normal buyers; subscriber seats per day) ----- */
   function newBook(sub, per, s, item, left) {
     const p = P(), br = sub.brief || {}, u = p.A().user() || {}, pr = p.st.prof || {};
     return { sub: true, mode: "book", subKey: "book:" + per.id + "/" + s.key, key: s.key, periodId: per.id, qty: 1, maxq: Math.max(1, Math.min(left, s.max_qty || 1)), left, dates: {}, cal: "", extra: {}, agree: false, busy: false, msg: "",
@@ -326,7 +342,7 @@
           <h3>${T("বুকিং সারাংশ", "Booking summary")}</h3>
           ${qtyOk ? `<div class="pr-qty"><label for="pr-qty">${T("কয়টি বুক করবেন", "How many to book")}</label><div class="pr-qty-c"><button type="button" class="pr-qb" data-qty="-1" aria-label="${T("কমান", "Decrease")}">−</button><input id="pr-qty" type="text" inputmode="numeric" value="${o.qty}" aria-live="polite"><button type="button" class="pr-qb" data-qty="1" aria-label="${T("বাড়ান", "Increase")}">+</button></div></div>` : ""}
           <div class="pr-total free"><span>${T("দাম", "Price")}</span><b>${T("প্ল্যানের অন্তর্ভুক্ত", "Included")}</b></div>
-          <p class="pr-fine">${T(`মেয়াদ: ${p.fmtD(per.end, false)} পর্যন্ত। ক্যালেন্ডারে শুধু আসল বুক করা দিনগুলো “বুকড” দেখায়।`, `Valid until ${p.fmtD(per.end, false)}. The calendar marks only days that are really booked.`)}</p>
+          <p class="pr-fine">${T(`মেয়াদ: ${p.fmtD(per.end, false)} পর্যন্ত। কিছু দিন আগেভাগেই বুকড থাকে; ফাঁকা দিনগুলো থেকে তারিখ বেছে নিন।`, `Valid until ${p.fmtD(per.end, false)}. The next few days are usually already taken — pick one of the free days.`)}</p>
           <div class="ac-msg ${o.msg ? "err" : ""}" id="pr-msg" role="alert">${esc(o.msg)}</div>
           <button type="button" class="btn btn-orange pr-go" data-sub-act="book"${o.busy ? " disabled" : ""}>${o.busy ? T("জমা হচ্ছে…", "Saving…") : T("বুকিং নিশ্চিত করুন", "Confirm booking")}</button>
         </aside></div>`;
@@ -418,5 +434,5 @@
   });
   document.addEventListener("visibilitychange", () => { const p = P(); if (document.visibilityState === "visible" && p && p.A().isIn() && /^#subs$/.test(location.hash) && !S.payFor) loadMy().then(() => p.render(true)); });
 
-  window.VOSB_PRSUBS = { load, ctaHtml, sectionHtml, render, reloadSlots };
+  window.VOSB_PRSUBS = { load, ctaHtml, sectionHtml, render, reloadSlots, offerFor };
 })();

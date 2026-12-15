@@ -512,3 +512,9 @@ html[data-theme="dark"] .pr-use { background: #1b1b1f; border-color: var(--line)
 @media (max-width: 700px) { .pr-cta { max-width: none; gap: 8px; } .pr-cta .btn { flex: none; padding: 12px 10px; font-size: .95rem; } .pr-cta .pr-kit { padding: 4px 0 0; } }
 .pr-cta .pr-kit { border: 0; background: transparent; box-shadow: none; width: auto; justify-self: start; min-height: 0; padding: 2px 0 0; font-size: .88rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; color: var(--muted); }
 @media (max-width: 700px) { .pr-cta .pr-kit { justify-self: center; } }
+
+/* subscriber price on the service cards: ৳0 while the plan still has room */
+.pr-price.sub b { color: var(--green, #0a8f4e); }
+.pr-price.sub s { margin-left: 8px; color: var(--muted); font-size: .9rem; }
+.pr-price.sub span { display: block; width: 100%; }
+.pr-price.sub s { margin-left: 0; }
