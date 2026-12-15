@@ -811,7 +811,10 @@ window.VOSB_ADMIN_PR = function (X) {
   }
   function workForm(w, count) {
     const nw = !w; w = w || { kind: "graphic", title_bn: "", title_en: "", image_url: "", link_url: "", posted_on: dhakaToday(), views: null, reactions: null, comments: null, shares: null, sort: (count + 1) * 10, active: true };
-    const html = `<div class="pr-two">${fld("w-k", "What is it?", sel("w-k", Object.keys(WK).map((k) => [k, WK[k][0] + " " + WK[k][1]]), w.kind))}${fld("w-d", "Date it was published", inp("w-d", w.posted_on || "", 'type="date"'))}</div>
+    const html = `<div class="fld pr-wimp"><label for="w-imp">${nw ? "Paste a link — the form fills itself" : "Paste a new link to refill this form"}</label>
+        <div class="pr-wimp-row"><input class="inp" id="w-imp" maxlength="700" inputmode="url" autocomplete="off" placeholder="https://www.facebook.com/reel/… or a post, Instagram, YouTube, article link"><button type="button" class="b b-orange b-sm" id="w-imp-go">Fetch</button></div>
+        <span class="hint" id="w-imp-st">Reads the cover, title, date and any numbers the page shows publicly. You check everything before saving.</span></div>
+      <div class="pr-two">${fld("w-k", "What is it?", sel("w-k", Object.keys(WK).map((k) => [k, WK[k][0] + " " + WK[k][1]]), w.kind))}${fld("w-d", "Date it was published", inp("w-d", w.posted_on || "", 'type="date"'))}</div>
       <div class="pr-two">${fld("w-te", "Title (English) *", inp("w-te", w.title_en, 'maxlength="200"'))}${fld("w-tb", "Title (Bangla) *", inp("w-tb", w.title_bn, 'maxlength="200"'))}</div>
       <div class="fld"><label for="w-img">Picture</label><div class="pr-wpick"><div class="pr-wprev" id="w-prev">${w.image_url ? `<img src="${esc(w.image_url)}" alt="">` : "<span>No picture</span>"}</div>
         <div class="pr-wctl"><label class="b b-line b-sm" for="w-file">⬆ Upload a picture</label><input type="file" id="w-file" accept="image/*" hidden><button type="button" class="b b-ghost b-sm" id="w-clr">Clear</button>
@@ -826,6 +829,46 @@ window.VOSB_ADMIN_PR = function (X) {
       onOpen: (bg) => {
         const setPrev = (u) => { bg.querySelector("#w-prev").innerHTML = u ? `<img src="${esc(u)}" alt="">` : "<span>No picture</span>"; };
         bg.querySelector("#w-img").addEventListener("change", (e) => setPrev(e.target.value.trim()));
+        /* paste a link → title, kind, date, picture and any public numbers are read by the work-import function; the picture goes through the normal upload */
+        const sniff = (h) => (h[0] === 0xff && h[1] === 0xd8 ? "image/jpeg" : h[0] === 0x89 && h[1] === 0x50 ? "image/png" : h[0] === 0x47 && h[1] === 0x49 ? "image/gif"
+          : h[0] === 0x52 && h[1] === 0x49 && h[8] === 0x57 ? "image/webp" : h[4] === 0x66 && h[5] === 0x74 && h[6] === 0x79 && h[7] === 0x70 ? "image/avif" : "");
+        const impIn = bg.querySelector("#w-imp"), impGo = bg.querySelector("#w-imp-go"), impSt = bg.querySelector("#w-imp-st");
+        const setV = (id, v) => { const el = bg.querySelector("#" + id); if (el) el.value = v == null ? "" : v; };
+        const runImport = async () => {
+          const raw = impIn.value.trim(); if (!raw) { impSt.textContent = "Paste the link of the post, reel or article first."; impIn.focus(); return; }
+          let u; try { u = new URL(/^https?:\/\//i.test(raw) ? raw : "https://" + raw); } catch (e) { impSt.textContent = "That does not look like a web address."; return; }
+          if (!/^https?:$/.test(u.protocol)) { impSt.textContent = "Only http:// or https:// links work."; return; }
+          ["fbclid", "mibextid", "rdid", "share_url", "igshid", "igsh", "si", "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach((k) => u.searchParams.delete(k));
+          impGo.disabled = true; impIn.disabled = true; impSt.classList.remove("err"); impSt.textContent = "Reading the link…";
+          let d;
+          try {
+            const r = await sb.functions.invoke("work-import", { body: { url: u.href } });
+            if (r.error) { let m = ""; try { m = (await r.error.context.json()).error; } catch (e) { /* */ } throw new Error(m || "The link reader did not answer. Try again, or fill the form by hand."); }
+            d = r.data; if (!d || !d.ok || !d.meta) throw new Error((d && d.error) || "Could not read this link.");
+          } catch (e) { impSt.classList.add("err"); impSt.textContent = errMsg(e); impGo.disabled = false; impIn.disabled = false; return; }
+          const m = d.meta, got = [], miss = [];
+          if (WK[m.kind]) setV("w-k", m.kind);
+          if (m.title) { setV(m.lang === "bn" ? "w-tb" : "w-te", m.title); setV(m.lang === "bn" ? "w-te" : "w-tb", ""); got.push("title"); } else miss.push("title");
+          if (m.date) { setV("w-d", m.date); got.push("date"); } else miss.push("date");
+          setV("w-lk", u.href);
+          [["views", "w-v"], ["reactions", "w-r"], ["comments", "w-c"], ["shares", "w-s"]].forEach(([k, id]) => { if (m[k] != null) { setV(id, m[k]); got.push(k); } else miss.push(k); });
+          let picNote = "";
+          if (m.image) {
+            impSt.textContent = "Copying the cover picture…";
+            try {
+              const r = await sb.functions.invoke("import-article", { body: { image: m.image, referer: d.pageUrl } });
+              if (r.error || !(r.data instanceof Blob)) throw new Error((r.data && r.data.error) || "the site refused the picture");
+              const type = sniff(new Uint8Array(await r.data.slice(0, 16).arrayBuffer())); if (!type) throw new Error("not a picture file");
+              if (!X.uploadImage) throw new Error("upload is not available here");
+              const url = await X.uploadImage(new File([r.data], "pic." + type.split("/")[1], { type }), "pr-work");
+              setV("w-img", url); setPrev(url); got.push("picture");
+            } catch (e) { miss.push("picture"); picNote = " The cover could not be copied (" + String((e && e.message) || e).slice(0, 60) + ") — upload one yourself."; }
+          } else miss.push("picture");
+          impSt.textContent = "✓ Filled: " + (got.join(", ") || "nothing") + "." + (miss.length ? " Not on the page: " + miss.join(", ") + " — type them in if you want." : "") + picNote + " Check everything, then press " + (nw ? "Add" : "Save") + ".";
+          impGo.disabled = false; impIn.disabled = false;
+        };
+        impGo.addEventListener("click", runImport);
+        impIn.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); runImport(); } });
         bg.querySelector("#w-clr").addEventListener("click", () => { bg.querySelector("#w-img").value = ""; setPrev(""); });
         bg.querySelector("#w-file").addEventListener("change", async (e) => {
           const f = e.target.files && e.target.files[0], stx = bg.querySelector("#w-st"); if (!f) return;
