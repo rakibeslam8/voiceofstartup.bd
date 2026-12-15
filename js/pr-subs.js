@@ -16,7 +16,8 @@
 
   /* wording for the new database error codes (pr.js shows F.ERR[code]) */
   Object.assign((window.VOSB_PRF || {}).ERR || {}, {
-    sub_exists: ["এই প্ল্যান আপনার আগেই আছে — “আমার সাবস্ক্রিপশন” থেকে নবায়ন বা ব্যবহার করুন।", "You already have this plan — manage or renew it in “My subscription”."],
+    pay_required: ["সাবস্ক্রাইব করতে পেমেন্টের তথ্য (নম্বর ও TrxID) দিন।", "Please enter your payment details (number and TrxID) to subscribe."],
+      sub_exists: ["এই প্ল্যান আপনার আগেই আছে — “আমার সাবস্ক্রিপশন” থেকে নবায়ন বা ব্যবহার করুন।", "You already have this plan — manage or renew it in “My subscription”."],
     sold_out: ["এই প্ল্যানের সব সিট এখন নেওয়া হয়ে গেছে।", "All seats of this plan are taken right now."],
     plan_unavailable: ["এই প্ল্যান এখন পাওয়া যাচ্ছে না।", "This plan is not available right now."],
     subs_off: ["সাবস্ক্রিপশন এখন বন্ধ আছে।", "Subscriptions are switched off right now."],
@@ -134,13 +135,19 @@
       return `<div class="pr-use"><div class="pr-use-top"><span><i aria-hidden="true">${esc(svcIcon(i.svc))}</i> ${esc(svcName(i.svc))}</span><b>${u ? `${nd(used)} ${T("ব্যবহৃত · আনলিমিটেড", "used · Unlimited")}` : `${nd(used)} / ${nd(i.qty)}`}</b></div>${u ? "" : `<div class="pr-meter" role="img" aria-label="${nd(used)} / ${nd(i.qty)}"><span style="width:${pct}%"></span></div>`}<div class="pr-use-act">${act}</div></div>`;
     }).join("");
   }
+  function periodCouponBox(due) {
+    const { T, esc, money } = P(), has = !!due.coupon;
+    return `<div class="pr-coupon"><label for="sub-pcpn">${T("কুপন কোড", "Coupon code")}</label><div class="pr-coupon-row"><input id="sub-pcpn" type="text" maxlength="30" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="${T("যদি থাকে", "If you have one")}" value="${esc(due.coupon || "")}"${has ? " readonly" : ""}>
+      ${has ? `<button type="button" class="btn btn-outline ac-sm" data-sub-act="pcpn-off" data-id="${esc(due.id)}"${S.cbusy ? " disabled" : ""}>${T("সরান", "Remove")}</button>` : `<button type="button" class="btn btn-outline ac-sm" data-sub-act="pcpn-on" data-id="${esc(due.id)}"${S.cbusy ? " disabled" : ""}>${S.cbusy ? "…" : "Apply"}</button>`}</div>
+      <div class="pr-cmsg ${has ? "ok" : S.pcmsg ? "err" : ""}" role="status">${has ? T("✓ কুপন প্রয়োগ হয়েছে", "✓ Coupon applied") + " · − " + money(due.discount) : esc(S.pcmsg || "")}</div></div>`;
+  }
   function payBlock(due, sub) {
     const p = P(), { T, esc, money } = p;
     if (due.pay_status === "pending") return `<div class="ac-note"><b>${T("পেমেন্ট যাচাই চলছে", "Checking your payment")}</b> · TrxID <b>${esc(due.trx_id || "")}</b> — ${T("নিশ্চিত হলে নোটিফিকেশন পাবেন।", "you will be notified once it is confirmed.")}</div>`;
     const rej = due.pay_status === "rejected";
     const open = S.payFor === due.id;
-    return `${rej ? `<div class="ac-note bad"><b>${T("পেমেন্ট গৃহীত হয়নি", "Payment not accepted")}</b>${due.admin_note ? ": " + esc(due.admin_note) : ""} ${T("সঠিক তথ্য দিয়ে আবার দিন।", "Please send the correct details again.")}</div>` : `<div class="ac-note">${sub.status === "pending" ? T("পেমেন্ট করলেই প্ল্যান চালু হবে।", "Your plan starts once you pay.") : T("এই মাসের পেমেন্ট বাকি।", "This month’s payment is due.")} <b>${money(due.price)}</b></div>`}
-      ${open ? `<div class="pr-payin"><h4>${T("পেমেন্ট", "Payment")} · ${money(due.price)}</h4>${p.payBox(due.price)}<div class="ac-msg ${S.pmsg ? "err" : ""}" id="sub-pmsg" role="alert">${esc(S.pmsg)}</div><div class="ac-acts"><button type="button" class="btn btn-orange" data-sub-paysub="${esc(due.id)}"${S.pbusy ? " disabled" : ""}>${S.pbusy ? T("জমা হচ্ছে…", "Saving…") : T("পেমেন্ট নিশ্চিত করুন", "Confirm payment")}</button><button type="button" class="btn btn-outline" data-sub-act="payclose">${T("বন্ধ করুন", "Close")}</button></div></div>`
+    return `${rej ? `<div class="ac-note bad"><b>${T("পেমেন্ট গৃহীত হয়নি", "Payment not accepted")}</b>${due.admin_note ? ": " + esc(due.admin_note) : ""} ${T("সঠিক তথ্য দিয়ে আবার দিন।", "Please send the correct details again.")}</div>` : `<div class="ac-note">${sub.status === "pending" ? T("পেমেন্ট করলেই প্ল্যান চালু হবে।", "Your plan starts once you pay.") : T("এই মাসের পেমেন্ট বাকি।", "This month’s payment is due.")} <b>${money(due.price)}</b>${due.coupon ? ` <small>(${T("কুপন", "coupon")} ${esc(due.coupon)} − ${money(due.discount)})</small>` : ""}</div>`}
+      ${open ? `<div class="pr-payin"><h4>${T("পেমেন্ট", "Payment")} · ${money(due.price)}</h4>${periodCouponBox(due)}${p.payBox(due.price)}<div class="ac-msg ${S.pmsg ? "err" : ""}" id="sub-pmsg" role="alert">${esc(S.pmsg)}</div><div class="ac-acts"><button type="button" class="btn btn-orange" data-sub-paysub="${esc(due.id)}"${S.pbusy ? " disabled" : ""}>${S.pbusy ? T("জমা হচ্ছে…", "Saving…") : T("পেমেন্ট নিশ্চিত করুন", "Confirm payment")}</button><button type="button" class="btn btn-outline" data-sub-act="payclose">${T("বন্ধ করুন", "Close")}</button></div></div>`
         : `<div class="ac-acts"><button type="button" class="btn btn-orange ac-sm" data-sub-payfor="${esc(due.id)}">${T("এখন পেমেন্ট করুন", "Pay now")}</button>${S.cancelAsk === due.id ? `<button type="button" class="btn btn-outline ac-sm ac-danger" data-sub-cancelp="${esc(due.id)}">${T("হ্যাঁ, বাতিল", "Yes, cancel")}</button><button type="button" class="btn btn-outline ac-sm" data-sub-act="cancelno">${T("না", "No")}</button>` : `<button type="button" class="btn btn-outline ac-sm" data-sub-askcancel="${esc(due.id)}">${T("এই অনুরোধ বাতিল", "Cancel this request")}</button>`}</div>`}`;
   }
   function subCard(sub) {
@@ -171,9 +178,44 @@
   }
 
   /* ----- subscribe form ----- */
+  /* coupon box (subscribe form) — price and rules are checked by the database (sub_quote / sub_subscribe) */
+  function couponBox(o) {
+    const { T, esc } = P();
+    return `<div class="pr-coupon"><label for="pr-cpn">${T("কুপন কোড", "Coupon code")}</label><div class="pr-coupon-row"><input id="pr-cpn" type="text" maxlength="30" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="${T("যদি থাকে", "If you have one")}" value="${esc(o.coupon || "")}"${o.applied ? " readonly" : ""}>
+      ${o.applied ? `<button type="button" class="btn btn-outline ac-sm" data-sub-act="cpn-off">${T("সরান", "Remove")}</button>` : `<button type="button" class="btn btn-outline ac-sm" data-sub-act="cpn-on"${o.cbusy ? " disabled" : ""}>${o.cbusy ? "…" : "Apply"}</button>`}</div>
+      <div class="pr-cmsg ${o.applied ? "ok" : o.cmsg ? "err" : ""}" id="pr-cmsg" role="status">${o.applied ? T("✓ কুপন প্রয়োগ হয়েছে", "✓ Coupon applied") : esc(o.cmsg || "")}</div></div>`;
+  }
+  const cpnErr = (code) => { const p = P(), { T } = p, e = p.F.ERR[code]; return e ? T(e[0], e[1]) : T("কুপন প্রয়োগ করা যায়নি।", "Could not apply the coupon."); };
+  async function cpnApply() {
+    const p = P(), { st, T } = p, o = st.o; if (!o || !o.sub || o.cbusy) return;
+    const i = p.$("#pr-cpn"), code = (i ? i.value : o.coupon || "").trim().toUpperCase(); o.coupon = code;
+    if (!code) { o.cmsg = T("কুপন কোড লিখুন।", "Enter a coupon code."); return p.render(true); }
+    o.cbusy = true; o.cmsg = ""; p.render(true);
+    try {
+      const r = await p.rpc("sub_quote", { p: { plan: o.subKey.slice(5), code } });
+      if (r.coupon_error) { o.applied = ""; o.quote = null; o.cmsg = cpnErr(r.coupon_error); }
+      else if (!r.coupon) { o.applied = ""; o.quote = null; o.cmsg = cpnErr("coupon_invalid"); }
+      else { o.quote = r; o.applied = r.coupon; o.coupon = r.coupon; o.cmsg = ""; }
+    } catch (e) { o.applied = ""; o.quote = null; o.cmsg = p.prErr(e); }
+    o.cbusy = false; p.render(true);
+  }
+  /* coupon on a month that is still unpaid (renewal / pay-now) */
+  async function periodCoupon(id, remove) {
+    const p = P(), { T } = p; if (S.cbusy) return;
+    const i = p.$("#sub-pcpn"), code = remove ? "" : (i ? i.value : "").trim().toUpperCase();
+    if (!remove && !code) { S.pcmsg = T("কুপন কোড লিখুন।", "Enter a coupon code."); return p.render(true); }
+    S.cbusy = true; S.pcmsg = ""; p.render(true);
+    try {
+      const r = await p.rpc("sub_apply_coupon", { p_period: id, p_code: code });
+      if (r.coupon_error) S.pcmsg = cpnErr(r.coupon_error);
+      else if (r.free) { S.payFor = null; p.toast(T("কুপনে এই মাস চালু হয়েছে ✓", "This month started with your coupon ✓"), "ok"); }
+      await loadMy();
+    } catch (e) { S.pcmsg = p.prErr(e); }
+    S.cbusy = false; p.render(true);
+  }
   function newSubForm(pl) {
     const p = P(), u = p.A().user() || {}, pr = p.st.prof || {};
-    return { sub: true, mode: "subscribe", subKey: "plan:" + pl.key, key: "plan", qty: 1, dates: {}, cal: "", extra: {}, agree: false, busy: false, msg: "", vals: { name: pr.full_name || "", phone: pr.phone || "", email: u.email || "", brand: "", website: "" } };
+    return { sub: true, mode: "subscribe", subKey: "plan:" + pl.key, key: "plan", qty: 1, dates: {}, cal: "", extra: {}, agree: false, busy: false, msg: "", coupon: "", applied: "", quote: null, cmsg: "", cbusy: false, vals: { name: pr.full_name || "", phone: pr.phone || "", email: u.email || "", brand: "", website: "" } };
   }
   function viewSubscribe(key) {
     const p = P(), { st, T, esc } = p, pl = (S.plans || []).find((x) => x.key === key);
@@ -184,7 +226,7 @@
     if (have) { root().innerHTML = `<div class="pr-back"><a href="#subscription">← ${T("মাসিক প্ল্যান", "Monthly plans")}</a></div><div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">✓</div><h3>${T("এই প্ল্যান আপনার আগেই আছে", "You already have this plan")}</h3><p class="muted">${T("আইটেম বুক করতে বা নবায়ন করতে আমার সাবস্ক্রিপশন দেখুন।", "Open My subscription to book items or renew.")}</p><p><a class="btn btn-orange" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")}</a></p></div>`; return; }
     if (pl.seats != null && pl.seats_left === 0) { root().innerHTML = gone(["এই প্ল্যানের সব সিট এখন নেওয়া হয়ে গেছে।", "All seats of this plan are taken right now."]); return; }
     if (!st.o || !st.o.sub || st.o.subKey !== "plan:" + key) st.o = newSubForm(pl);
-    const o = st.o, price = Number(pl.price) || 0;
+    const o = st.o, price = Number(pl.price) || 0, disc = o.applied && o.quote ? Number(o.quote.discount) || 0 : 0, net = Math.max(0, price - disc);
     const items = (pl.items || []).map((i) => `<li><i aria-hidden="true">${esc(i.icon || "📣")}</i><span><b>${qtxt(i)}</b> ${esc(T(i.name_bn, i.name_en))}</span></li>`).join("") + (pl.perks || []).map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("");
     root().innerHTML = `<div class="pr-back"><a href="#subscription">← ${T("মাসিক প্ল্যান", "Monthly plans")}</a></div>
       <div class="pr-order">
@@ -196,12 +238,13 @@
         </form>
         <aside class="pr-sum ac-card" aria-label="${T("প্ল্যান সারাংশ", "Plan summary")}">
           <h3>${T("প্ল্যান সারাংশ", "Plan summary")}</h3>
-          <div class="pr-rows"><div><span>${esc(T(pl.name_bn, pl.name_en))} ${perLabel(pl)}</span><b>${p.money(price)}</b></div></div>
-          <div class="pr-total ${price === 0 ? "free" : ""}"><span>${T("এখন দিতে হবে", "Pay now")}</span><b>${price === 0 ? T("বিনামূল্যে", "Free") : p.money(price)}</b></div>
-          ${price > 0 ? `<h4 class="pr-payh">${T("পেমেন্ট", "Payment")}</h4>${p.payBox(price)}` : ""}
+          <div class="pr-rows"><div><span>${esc(T(pl.name_bn, pl.name_en))} ${perLabel(pl)}</span><b>${p.money(price)}</b></div>${disc ? `<div class="disc"><span>${T("কুপন", "Coupon")} ${esc(o.applied)}</span><b>− ${p.money(disc)}</b></div>` : ""}</div>
+          <div class="pr-total ${net === 0 ? "free" : ""}"><span>${T("এখন দিতে হবে", "Pay now")}</span><b>${net === 0 ? T("বিনামূল্যে", "Free") : p.money(net)}</b></div>
+          ${price > 0 ? couponBox(o) : ""}
+          ${net > 0 ? `<h4 class="pr-payh">${T("পেমেন্ট", "Payment")}</h4>${p.payBox(net)}` : ""}
           <div class="ac-msg ${o.msg ? "err" : ""}" id="pr-msg" role="alert">${esc(o.msg)}</div>
-          ${price > 0 ? `<button type="button" class="btn btn-orange pr-go" data-sub-act="go-pay"${o.busy ? " disabled" : ""}>${o.busy ? T("জমা হচ্ছে…", "Saving…") : T("সাবস্ক্রাইব ও পেমেন্ট নিশ্চিত করুন", "Subscribe & confirm payment")}</button><button type="button" class="btn btn-outline pr-later" data-sub-act="go-later"${o.busy ? " disabled" : ""}>${T("সাবস্ক্রাইব করে পরে পেমেন্ট দেব", "Subscribe — I will pay later")}</button>`
-            : `<button type="button" class="btn btn-orange pr-go" data-sub-act="go-later"${o.busy ? " disabled" : ""}>${T("সাবস্ক্রাইব করুন", "Subscribe")}</button>`}
+          ${net > 0 ? `<button type="button" class="btn btn-orange pr-go" data-sub-act="go-pay"${o.busy ? " disabled" : ""}>${o.busy ? T("জমা হচ্ছে…", "Saving…") : T("সাবস্ক্রাইব ও পেমেন্ট নিশ্চিত করুন", "Subscribe & confirm payment")}</button>`
+            : `<button type="button" class="btn btn-orange pr-go" data-sub-act="go-free"${o.busy ? " disabled" : ""}>${o.busy ? T("জমা হচ্ছে…", "Saving…") : T("সাবস্ক্রাইব করুন", "Subscribe")}</button>`}
           <p class="pr-fine">${T("কিছু অটো কাটা হয় না — প্রতি মাসে আপনি নিজে নবায়ন করবেন। পেমেন্টের তথ্য শুধু আমাদের টিম দেখতে পায়।", "Nothing is charged automatically — you renew each month yourself. Only our team sees your payment details.")}</p>
         </aside></div>`;
     p.grow();
@@ -216,8 +259,8 @@
     else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test((v.email || "").trim())) m = bad("email", "সঠিক ইমেইল দিন।", "Enter a valid email.");
     else if ((v.brand || "").trim().length < 2) m = bad("brand", "ব্র্যান্ড বা কোম্পানির নাম লিখুন।", "Enter your brand or company name.");
     else if (!o.agree) m = T("এগোতে নিচের শর্তে টিক দিন।", "Please tick the agreement to continue.");
-    const P2 = st.pay, price = Number(pl.price) || 0;
-    if (!m && payNow && price > 0) {
+    const P2 = st.pay, price = Number(pl.price) || 0, net = Math.max(0, price - (o.applied && o.quote ? Number(o.quote.discount) || 0 : 0));
+    if (!m && payNow && net > 0) {
       P2.sender = en(P2.sender).replace(/[\s-]/g, ""); P2.trx = en(P2.trx).replace(/\s/g, "").toUpperCase();
       if (!/^(\+?88)?01[3-9]\d{8}$/.test(P2.sender)) m = T("যে নম্বর থেকে টাকা পাঠিয়েছেন সেটি লিখুন (01XXXXXXXXX)।", "Enter the number you sent money from (01XXXXXXXXX).");
       else if (!/^[A-Z0-9]{8,14}$/.test(P2.trx)) m = T("পেমেন্টের SMS-এ যেমন আছে হুবহু TrxID লিখুন (৮–১৪ অক্ষর, ইংরেজি অক্ষর ও সংখ্যা)।", "Enter the TrxID exactly as in your payment SMS (8–14 letters/numbers).");
@@ -228,7 +271,8 @@
     const brief = {}; p.F.CORE.forEach((k) => { const x = String(v[k] || "").trim(); if (x) brief[k] = x; });
     if (brief.phone) brief.phone = en(brief.phone).replace(/[\s-]/g, "");
     const arg = { plan: pl.key, brief };
-    if (payNow && price > 0) { arg.method = P2.method; arg.sender = P2.sender; arg.trx = P2.trx; }
+    if (o.applied) arg.coupon = o.applied;
+    if (payNow && net > 0) { arg.method = P2.method; arg.sender = P2.sender; arg.trx = P2.trx; }
     try {
       const r = await p.rpc("sub_subscribe", { p: arg });
       S.done = { r, pl }; st.o = null; P2.trx = ""; S.my = null; await load(); p.render(true);
@@ -353,14 +397,18 @@
     const r = root(); if (!t || !r || !r.contains(t)) return;
     const d = t.dataset;
     if (d.subPlan) { const k = d.subPlan; p.A().isIn() ? p.go("#subscribe/" + encodeURIComponent(k)) : p.A().requireLogin("সাবস্ক্রাইব করতে লগইন করুন", "Log in to subscribe").then(() => p.go("#subscribe/" + encodeURIComponent(k))); return; }
-    if (d.subPayfor) { S.payFor = d.subPayfor; S.pmsg = ""; p.render(true); return; }
+    if (d.subPayfor) { S.payFor = d.subPayfor; S.pmsg = ""; S.pcmsg = ""; p.render(true); return; }
     if (d.subPaysub) { paySubmit(d.subPaysub); return; }
     if (d.subRenew) { renew(d.subRenew); return; }
     if (d.subAskcancel) { S.cancelAsk = d.subAskcancel; p.render(true); return; }
     if (d.subCancelp) { cancelPeriod(d.subCancelp); return; }
     switch (d.subAct) {
       case "go-pay": doSubscribe(true); break;
-      case "go-later": doSubscribe(false); break;
+      case "go-free": doSubscribe(false); break;
+      case "cpn-on": cpnApply(); break;
+      case "cpn-off": { const o = p.st.o; if (o) { o.applied = ""; o.quote = null; o.coupon = ""; o.cmsg = ""; p.render(true); } break; }
+      case "pcpn-on": periodCoupon(d.id); break;
+      case "pcpn-off": periodCoupon(d.id, true); break;
       case "book": doBook(); break;
       case "bookmore": S.bdone = null; p.st.o = null; p.st.subSl = null; S.my = null; p.render(true); break;
       case "refresh": S.my = null; p.render(true); break;

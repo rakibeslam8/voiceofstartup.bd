@@ -376,28 +376,29 @@ window.VOSB_ADMIN_PR = function (X) {
   /* ---------------- COUPONS (central: every PR service + company listing) ---------------- */
   /* “Applies to” is stored as scope + service_keys:
        Everything → scope all, no keys · Company listing only → scope listing · All PR services → scope pr, no keys · Selected → scope all + the ticked keys (“listing” = company listing fee) */
-  const appMode = (c) => c.scope === "listing" ? "listing" : !(c.service_keys && c.service_keys.length) ? (c.scope === "pr" ? "pr" : "all") : "sel";
-  const appliesTo = (c, name) => { const m = appMode(c); return m === "all" ? "Everything (PR + company listing)" : m === "pr" ? "All PR services" : m === "listing" ? "Company listing only" : "Only: " + c.service_keys.map((k) => k === "listing" ? "Company listing" : name[k] || k).join(", "); };
+  const appMode = (c) => c.scope === "listing" ? "listing" : c.scope === "sub" ? "sub" : !(c.service_keys && c.service_keys.length) ? (c.scope === "pr" ? "pr" : "all") : "sel";
+  const appliesTo = (c, name) => { const m = appMode(c); return m === "all" ? "Everything (PR + company listing, not subscriptions)" : m === "sub" ? "Subscriptions only (all monthly plans)" : m === "pr" ? "All PR services" : m === "listing" ? "Company listing only" : "Only: " + c.service_keys.map((k) => k === "listing" ? "Company listing" : name[k] || k).join(", "); };
   /* The same coupon manager is used in two places: Ads & PR → Coupons (ctx "pr") and Companies → Coupons (ctx "listing").
      Both read and write the same central list; each one opens inside its own section (its own tab strip), lists the coupons that work
      there, and starts a new coupon with that section pre-selected. “All coupons” in the filter shows every code from either place. */
-  const worksIn = (c, ctx) => { const m = appMode(c); return m === "all" || (ctx === "listing" ? m === "listing" || (m === "sel" && c.service_keys.includes("listing")) : m === "pr" || (m === "sel" && c.service_keys.some((k) => k !== "listing"))); };
+  const worksIn = (c, ctx) => { const m = appMode(c); return m === "all" || (ctx === "listing" ? m === "listing" || (m === "sel" && c.service_keys.includes("listing")) : m === "pr" || m === "sub" || (m === "sel" && c.service_keys.some((k) => k !== "listing"))); };
   async function viewCoupons(view, ctx) {
     ctx = ctx === "listing" ? "listing" : "pr";
     bind(view);
     const L = ctx === "listing", hd = (extra) => head(L ? "Company coupons" : "Coupons", extra);
     const tb = async () => (L && X.coTabs ? await X.coTabs("cpn") : tabs("coupons"));
     view.innerHTML = hd() + (await tb()) + loadingCard();
-    let rows, used, lused, svcs;
+    let rows, used, lused, svcs, sused, plans;
     try {
-      [rows, used, lused, svcs] = await Promise.all([sb.from("pr_coupons").select("*").order("created_at", { ascending: false }), fetchAll(() => sb.from("pr_orders").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), fetchAll(() => sb.from("listing_payments").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), sb.from("pr_services").select("key,name_en").is("deleted_at", null).order("sort")]);
-      rows = must(rows) || []; used = must(used) || []; lused = must(lused) || []; svcs = must(svcs) || [];
+      [rows, used, lused, svcs, sused, plans] = await Promise.all([sb.from("pr_coupons").select("*").order("created_at", { ascending: false }), fetchAll(() => sb.from("pr_orders").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), fetchAll(() => sb.from("listing_payments").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), sb.from("pr_services").select("key,name_en").is("deleted_at", null).order("sort"), fetchAll(() => sb.from("pr_sub_periods").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), sb.from("pr_plans").select("key,name_en").is("deleted_at", null).order("sort")]);
+      rows = must(rows) || []; used = must(used) || []; lused = must(lused) || []; svcs = (must(svcs) || []).concat((must(plans) || []).map((x) => ({ key: "sub:" + x.key, name_en: "✨ Subscription — " + x.name_en }))); sused = must(sused) || [];
     } catch (e) { view.innerHTML = hd() + (await tb()) + errorCard(e); return; }
     if (!view.isConnected) return;
     attention(); refreshBadges();
     const uses = {}, given = {}, usesAll = {}; let totalUses = 0, totalDisc = 0;
     const tally = (o, here) => { const k = o.coupon_code, d = Number(o.discount || 0); usesAll[k] = (usesAll[k] || 0) + 1; if (here) { uses[k] = (uses[k] || 0) + 1; given[k] = (given[k] || 0) + d; totalUses++; totalDisc += d; } };
     used.forEach((o) => { if (!["cancelled", "rejected"].includes(o.status)) tally(o, !L); });
+    sused.forEach((o) => { if (o.status !== "cancelled") tally(o, !L); });
     lused.forEach((o) => { if (["pending", "verified"].includes(o.status)) tally(o, L); });
     const name = {}; svcs.forEach((s) => (name[s.key] = s.name_en));
     const st = { removed: false };
@@ -434,7 +435,7 @@ window.VOSB_ADMIN_PR = function (X) {
     const html = `<div class="pr-three">${fld("c-code", "Code *", inp("c-code", c.code, 'maxlength="24" autocapitalize="characters" placeholder="WELCOME10" style="text-transform:uppercase"' + (n ? "" : " disabled")), "A–Z, 0–9, - _ (3–24)")}${fld("c-kind", "Type", sel("c-kind", [["percent", "Percent (%)"], ["fixed", "Fixed amount (৳)"]], c.kind))}${fld("c-val", "Value *", inp("c-val", c.value, 'inputmode="decimal"'), "10 = 10% or ৳10")}</div>
       <div class="pr-three">${fld("c-min", "Minimum order (৳)", inp("c-min", c.min_amount || 0, 'inputmode="decimal"'))}${fld("c-max", "Max discount (৳)", inp("c-max", c.max_discount == null ? "" : c.max_discount, 'inputmode="decimal" placeholder="optional"'), "for % coupons")}${fld("c-pu", "Uses per person", inp("c-pu", c.per_user, 'inputmode="numeric"'))}</div>
       <div class="pr-three">${fld("c-mu", "Total uses", inp("c-mu", c.max_uses == null ? "" : c.max_uses, 'inputmode="numeric" placeholder="unlimited"'))}${fld("c-st", "Starts (Dhaka time)", inp("c-st", toLocal(c.starts_at), 'type="datetime-local"'))}${fld("c-ex", "Expires (Dhaka time)", inp("c-ex", toLocal(c.expires_at), 'type="datetime-local"'))}</div>
-      <div class="pr-sec-a"><h3>🎯 Where does this coupon work?</h3>${fld("c-ap", "Applies to", sel("c-ap", [["all", "Everything — all PR services and the company-listing fee"], ["pr", "All PR services (not company listing)"], ["listing", "Company listing fee only"], ["sel", "Only the services I tick below…"]], mode))}
+      <div class="pr-sec-a"><h3>🎯 Where does this coupon work?</h3>${fld("c-ap", "Applies to", sel("c-ap", [["all", "Everything — all PR services and the company-listing fee (not subscriptions)"], ["pr", "All PR services (not company listing)"], ["listing", "Company listing fee only"], ["sub", "Subscriptions only — all monthly plans"], ["sel", "Only the services I tick below…"]], mode))}
         <div class="pr-checks" id="c-selbox"${mode === "sel" ? "" : " hidden"}><label class="chk"><input type="checkbox" data-sk="listing"${picked.has("listing") ? " checked" : ""}> 🏢 Company listing fee</label>${svcs.map((s) => `<label class="chk"><input type="checkbox" data-sk="${esc(s.key)}"${picked.has(s.key) ? " checked" : ""}> ${esc(s.name_en)}</label>`).join("")}</div></div>
       ${fld("c-note", "Note (private)", inp("c-note", c.note || "", 'maxlength="200"'))}${chk("c-ac", "Coupon is active", c.active)}`;
     return dialog({ title: n ? "New coupon" : "Edit coupon", html, wide: true,
@@ -447,7 +448,7 @@ window.VOSB_ADMIN_PR = function (X) {
       if ([mu, pu, mn, mxd].some((x) => Number.isNaN(x))) throw new Error("Please check the numbers.");
       const keys = ap === "sel" ? [...bg.querySelectorAll("[data-sk]:checked")].map((x) => x.dataset.sk) : [];
       if (ap === "sel" && !keys.length) throw new Error("Tick at least one service (or pick another option in “Applies to”).");
-      const row = { kind, value, min_amount: mn || 0, max_discount: kind === "percent" ? mxd : null, scope: ap === "listing" ? "listing" : ap === "pr" ? "pr" : "all", per_user: pu || 1, max_uses: mu || null, starts_at: fromLocal(val(bg, "c-st")), expires_at: fromLocal(val(bg, "c-ex")),
+      const row = { kind, value, min_amount: mn || 0, max_discount: kind === "percent" ? mxd : null, scope: ap === "listing" ? "listing" : ap === "pr" ? "pr" : ap === "sub" ? "sub" : "all", per_user: pu || 1, max_uses: mu || null, starts_at: fromLocal(val(bg, "c-st")), expires_at: fromLocal(val(bg, "c-ex")),
         service_keys: keys.length ? keys : null, active: val(bg, "c-ac"), note: val(bg, "c-note") || null };
       if (row.starts_at && row.expires_at && row.expires_at <= row.starts_at) throw new Error("The expiry must be after the start.");
       try { if (n) must(await sb.from("pr_coupons").insert(Object.assign({ code }, row))); else must(await sb.from("pr_coupons").update(row).eq("id", c.id)); }
@@ -566,7 +567,7 @@ window.VOSB_ADMIN_PR = function (X) {
         fetchAll(() => sb.from("pr_bookings").select("order_id,day").order("day").order("id")),
         fetchAll(() => sb.from("companies").select("id,name").order("id"))]);
       ords = must(ords) || []; lps = must(lps) || []; bks = must(bks) || []; cos = must(cos) || [];
-      try { [sps, sbs] = await Promise.all([fetchAll(() => sb.from("pr_sub_periods").select("id,sub_id,cycle,price,pay_status,pay_method,trx_id,status,created_at,start_day,end_day").order("created_at", { ascending: false }).order("id")), fetchAll(() => sb.from("pr_subscriptions").select("id,sub_no,user_id,user_email,plan_name_en,brief,deleted_at").order("id"))]); sps = must(sps) || []; sbs = must(sbs) || []; } catch (e3) { sps = []; sbs = []; }
+      try { [sps, sbs] = await Promise.all([fetchAll(() => sb.from("pr_sub_periods").select("id,sub_id,cycle,price,pay_status,pay_method,trx_id,status,created_at,start_day,end_day,coupon_code,discount,base_price").order("created_at", { ascending: false }).order("id")), fetchAll(() => sb.from("pr_subscriptions").select("id,sub_no,user_id,user_email,plan_name_en,brief,deleted_at").order("id"))]); sps = must(sps) || []; sbs = must(sbs) || []; } catch (e3) { sps = []; sbs = []; }
       const ids = [...new Set(ords.map((o) => o.user_id).concat(lps.map((x) => x.user_id), sbs.map((x) => x.user_id)).filter(Boolean))];
       if (ids.length) { try { profs = must(await sb.from("profiles").select("id,full_name,phone").in("id", ids)) || []; } catch (e) { profs = []; } }
     } catch (e) { view.innerHTML = head("Customers") + tbHtml + errorCard(e); return; }
@@ -589,7 +590,7 @@ window.VOSB_ADMIN_PR = function (X) {
       const s = sbById[q.sub_id]; if (!s || s.deleted_at) return;
       const c = get(s.user_id, s.user_email), br = s.brief || {}, dead = q.status === "cancelled" || q.pay_status === "rejected";
       if (!c.name && br.name) c.name = br.name; if (!c.phone && br.phone) c.phone = br.phone; if (br.brand) c.brands.add(br.brand);
-      c.lines.push({ t: "pr", at: q.created_at, ref: s.sub_no + " · month " + q.cycle, title: "Subscription — " + (s.plan_name_en || "plan"), brand: br.brand || "", unit: q.price, discount: 0, coupon: "", amount: Number(q.price || 0), kind: "paid", pay: q.pay_status, status: q.status, trx: q.trx_id, method: q.pay_method, dates: [], dead });
+      c.lines.push({ t: "pr", at: q.created_at, ref: s.sub_no + " · month " + q.cycle, title: "Subscription — " + (s.plan_name_en || "plan"), brand: br.brand || "", unit: Number(q.base_price == null ? q.price : q.base_price), discount: Number(q.discount || 0), coupon: q.coupon_code || "", amount: Number(q.price || 0), kind: "paid", pay: q.pay_status, status: q.status, trx: q.trx_id, method: q.pay_method, dates: [], dead });
       if (!dead) { if (q.pay_status === "verified") c.paid += Number(q.price || 0); else c.due += Number(q.price || 0); }
     });
     lps.forEach((x) => {
@@ -892,7 +893,7 @@ window.VOSB_ADMIN_PR = function (X) {
     };
     const paintPay = () => {
       body.innerHTML = `<div class="msg info">Match each TrxID in your bKash app, then press <b>Verify</b>. The month starts the day you verify (or right after the current month ends) and the subscriber is notified.</div><div class="rows">${pendingPay.length ? pendingPay.map((q) => { const s = subs.find((x) => x.id === q.sub_id) || {}, b = s.brief || {}; return `<div class="row pr-row"><div class="th co-logo">💳</div><div class="ti"><h3>${esc(bdt(q.price))} <small>· ${esc(b.brand || b.name || s.user_email || "")} · ${esc(planName(s))} · month ${q.cycle}</small></h3>
-          <div class="meta"><span><code>${esc(s.sub_no || "")}</code></span><span>${esc(q.pay_method || "")}</span>${q.sender_msisdn ? `<span>from ${esc(q.sender_msisdn)}</span>` : ""}<span>TrxID <b class="co-trx">${esc(q.trx_id || "—")}</b> ${copyBtn(q.trx_id, "TrxID")}</span><span>${esc(fmtDT(q.updated_at || q.created_at))}</span></div></div>
+          <div class="meta"><span><code>${esc(s.sub_no || "")}</code></span>${q.coupon_code ? `<span>Coupon <b>${esc(q.coupon_code)}</b> − ${esc(bdt(q.discount))}</span>` : ""}<span>${esc(q.pay_method || "")}</span>${q.sender_msisdn ? `<span>from ${esc(q.sender_msisdn)}</span>` : ""}<span>TrxID <b class="co-trx">${esc(q.trx_id || "—")}</b> ${copyBtn(q.trx_id, "TrxID")}</span><span>${esc(fmtDT(q.updated_at || q.created_at))}</span></div></div>
           <div class="acts"><button type="button" class="b b-green b-sm" data-a="pverify" data-id="${esc(q.id)}">Verify</button><button type="button" class="b b-line b-sm" data-a="preject" data-id="${esc(q.id)}">Reject</button></div></div>`; }).join("") : `<div class="empty"><b>Nothing to check</b>New payments show here.</div>`}</div>`;
     };
     const paintDue = () => {
@@ -1003,7 +1004,7 @@ window.VOSB_ADMIN_PR = function (X) {
     view._h.sman = (b) => {
       const s = bySub(b.dataset.id), br = s.brief || {}; let closer = null;
       const perHtml = s._p.map((q) => { const its = (q.items || []).map((i) => { const sv = svcBy[i.svc] || {}, u = (used[q.id] || {})[i.svc] || 0; return `<span>${esc(sv.icon || "📣")} ${u}/${i.qty == null ? "∞" : i.qty} ${esc(sv.name_en || i.svc)}</span>`; }).join(" ");
-        return `<div class="co-trow"><div class="ti"><h3>Month ${q.cycle} · ${esc(bdt(q.price))} ${pill(q.pay_status, PAY_L[q.pay_status] || q.pay_status)}</h3><div class="meta"><span>${esc(subDates(q))}</span>${q.pay_method ? `<span>${esc(q.pay_method)}</span>` : ""}${q.trx_id ? `<span>TrxID <b class="co-trx">${esc(q.trx_id)}</b></span>` : ""}${q.sender_msisdn ? `<span>from ${esc(q.sender_msisdn)}</span>` : ""}</div><div class="meta pr-use-line">${its}</div>${q.admin_note ? `<p class="muted co-sub">${esc(q.admin_note)}</p>` : ""}</div>
+        return `<div class="co-trow"><div class="ti"><h3>Month ${q.cycle} · ${esc(bdt(q.price))} ${pill(q.pay_status, PAY_L[q.pay_status] || q.pay_status)}</h3><div class="meta"><span>${esc(subDates(q))}</span>${q.coupon_code ? `<span>Coupon <b>${esc(q.coupon_code)}</b> − ${esc(bdt(q.discount))}</span>` : ""}${q.pay_method ? `<span>${esc(q.pay_method)}</span>` : ""}${q.trx_id ? `<span>TrxID <b class="co-trx">${esc(q.trx_id)}</b></span>` : ""}${q.sender_msisdn ? `<span>from ${esc(q.sender_msisdn)}</span>` : ""}</div><div class="meta pr-use-line">${its}</div>${q.admin_note ? `<p class="muted co-sub">${esc(q.admin_note)}</p>` : ""}</div>
           <div class="acts pr-sacts">${q.pay_status === "verified" ? "" : `<button type="button" class="b b-green b-sm" data-sx="ok" data-id="${esc(q.id)}">${q.pay_status === "pending" ? "Verify" : "Mark paid"}</button>`}${q.pay_status === "pending" ? `<button type="button" class="b b-line b-sm" data-sx="no" data-id="${esc(q.id)}">Reject</button>` : ""}<button type="button" class="b b-line b-sm" data-sx="edit" data-id="${esc(q.id)}">Edit month</button></div></div>`; }).join("");
       const html = `<p><b>${esc(br.brand || br.name || "")}</b> · ${esc(s.user_email || "")}${br.phone ? " · " + esc(br.phone) : ""}<br><span class="muted"><code>${esc(s.sub_no)}</code> · ${esc(planName(s))} · joined ${esc(fmtDT(s.created_at))}</span></p>
         <div class="co-trows">${perHtml || `<p class="muted">No months yet.</p>`}</div>
