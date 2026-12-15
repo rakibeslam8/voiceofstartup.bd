@@ -62,7 +62,7 @@
     if (!S.on || !(S.plans || []).length) return "";
     const p = P(), { T, money, esc, A, nd } = p;
     const min = Math.min.apply(null, S.plans.map((x) => Number(x.price) || 0));
-    const lbl = T(S.cfg.btn_bn || "সাবস্ক্রিপশন", S.cfg.btn_en || "Subscription") + (S.cfg.btn_price === false ? "" : " · " + T(money(min) + " থেকে", "from " + money(min)));
+    const lbl = T(S.cfg.btn_bn || "অল্প মূল্যে মাসিক সেবা নিন", S.cfg.btn_en || "Get monthly service for less") + (S.cfg.btn_price === false ? "" : " · " + T(money(min) + " থেকে", "from " + money(min)));
     const mine = (S.my || []).filter((x) => ALIVE.includes(x.status)).length;
     return `<a class="btn btn-outline pr-subbtn" href="#subscription">✨ ${esc(lbl)}</a>` + (A().isIn() && mine ? `<a class="btn btn-outline" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")} <span class="ac-count">${nd(mine)}</span></a>` : "");
   }
