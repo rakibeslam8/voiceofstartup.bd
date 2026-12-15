@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:02:03 GMT</lastBuildDate>
+    <item>
+      <title>ক্লাউডফ্লেয়ার প্রধান দুই বছরের AI নিরাপত্তা ব্যাঘাতের পূর্বাভাস দিয়েছেন</title>
+      <link>https://www.voiceofstartup.bd/read/cloudflare-chief-predicts-two-years-of-ai-security-disruption</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cloudflare-chief-predicts-two-years-of-ai-security-disruption</guid>
+      <pubDate>Tue, 15 Dec 2026 11:02:03 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ক্লাউডফ্লেয়ার সিইও সতর্ক করেছেন AI লুকানো ত্রুটিগুলি প্রকাশ করবে, যা দুই বছরের মধ্যে অপ্রস্তুত ব্যাঙ্ক এবং সংস্থাগুলিতে গুরুতর নিরাপত্তার ঘটনা ঘটাবে৷</description>
+    </item>
     <item>
       <title>আমাদের উপরে অদেখা নদীগুলি: কীভাবে আল্ট্রাসাউন্ড জল সংগ্রহকে পুনরায় আকার দিচ্ছে</title>
       <link>https://www.voiceofstartup.bd/read/the-unseen-rivers-above-us-how-ultrasound-is-reshaping-water-harvestin</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 15:32:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বাজার ঘুরে দাঁড়ানোর মধ্যে লেনদেন জোরালো হয়েছে বলে বাংলাদেশ ব্যাংকের প্রতিবেদনে উঠে এসেছে।</description>
-    </item>
-    <item>
-      <title>রেলের জন্য ২০০ কোচ কিনবে সরকার, খরচ ৩৬০০ কোটি টাকা</title>
-      <link>https://www.voiceofstartup.bd/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</guid>
-      <pubDate>Mon, 14 Dec 2026 15:02:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আজ একনেক সভায় এই প্রকল্প ওঠছে। কোচ কিনতে এডিবি ঋণ দেবে ২ হাজার ৫৬৭ কোটি টাকা।</description>
     </item>
   </channel>
 </rss>

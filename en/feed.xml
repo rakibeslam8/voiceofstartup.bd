@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:02:03 GMT</lastBuildDate>
+    <item>
+      <title>Cloudflare chief predicts two years of AI security disruption</title>
+      <link>https://www.voiceofstartup.bd/en/read/cloudflare-chief-predicts-two-years-of-ai-security-disruption</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cloudflare-chief-predicts-two-years-of-ai-security-disruption</guid>
+      <pubDate>Tue, 15 Dec 2026 11:02:03 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Cloudflare CEO warns AI will expose hidden flaws, triggering serious security incidents at unprepared banks and organisations within two years.</description>
+    </item>
     <item>
       <title>The unseen rivers above us: How ultrasound is reshaping water harvesting</title>
       <link>https://www.voiceofstartup.bd/en/read/the-unseen-rivers-above-us-how-ultrasound-is-reshaping-water-harvestin</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 15:32:10 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bangladesh Bank report finds stronger trading activity amid market recovery.</description>
-    </item>
-    <item>
-      <title>Govt to buy 200 railway coaches at a cost of Tk 3,600 crore</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-government-will-buy-200-coaches-for-the-railway-the-cost-is-3600-c</guid>
-      <pubDate>Mon, 14 Dec 2026 15:02:09 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The project goes before the Ecnec meeting today. The ADB will lend Tk 2,567 crore to buy the coaches.</description>
     </item>
   </channel>
 </rss>
