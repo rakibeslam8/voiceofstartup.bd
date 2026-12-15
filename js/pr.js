@@ -93,7 +93,7 @@
   function go(h) { if (location.hash === h) render(); else { st.fwdAt = Date.now(); location.hash = h; } }
   /* Back / Forward inside this page (home <-> order form <-> My orders): put the reader back where they were on that view.
      The view is drawn again (and My orders loads late), so wait until the page is tall enough, then jump; stop at once if the reader touches the page. */
-  const NAVBACK = (() => { try { return (performance.getEntriesByType("navigation")[0] || {}).type === "back_forward"; } catch (e) { return false; } })();   // returning from ANOTHER page: main.js restores the position, so do not jump to the #anchor
+  const NAVBACK = (() => { try { const t = (performance.getEntriesByType("navigation")[0] || {}).type; return t === "back_forward" || t === "reload"; } catch (e) { return false; } })();   // returning from ANOTHER page, or refreshing the page: do not jump to the #anchor again (a refresh with #subscription / #services in the address used to throw the visitor down the page)
   st.pos = {};
   window.addEventListener("scroll", () => { if (!(st.hcAt && Date.now() - st.hcAt < 1800)) st.pos[location.hash] = window.scrollY; }, { passive: true });
   document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href^='#']")) st.fwdAt = Date.now(); }, true);
