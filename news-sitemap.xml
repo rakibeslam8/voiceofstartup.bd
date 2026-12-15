@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-unseen-rivers-above-us-how-ultrasound-is-reshaping-water-harvestin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:32:06.335Z</news:publication_date>
+      <news:title>আমাদের উপরে অদেখা নদীগুলি: কীভাবে আল্ট্রাসাউন্ড জল সংগ্রহকে পুনরায় আকার দিচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-unseen-rivers-above-us-how-ultrasound-is-reshaping-water-harvestin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:32:06.335Z</news:publication_date>
+      <news:title>The unseen rivers above us: How ultrasound is reshaping water harvesting</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/in-rare-move-australia-s-central-bank-pares-gold-reserves-as-others-bu</loc>
     <news:news>
       <news:publication>
@@ -1868,28 +1890,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T12:32:09.145Z</news:publication_date>
       <news:title>Shariah-compliant pension schemes planned alongside existing universal pension programmes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/saving-tk-2-690-crore-per-year-if-household-cooking-is-20-electricity</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:32:06.332Z</news:publication_date>
-      <news:title>বাসাবাড়ির রান্না ২০% বিদ্যুৎনির্ভর হলে সাশ্রয় বছরে ২,৬৯০ কোটি টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/saving-tk-2-690-crore-per-year-if-household-cooking-is-20-electricity</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:32:06.332Z</news:publication_date>
-      <news:title>Electric cooking in 20% of homes could save Tk 2,690 crore a year</news:title>
     </news:news>
   </url>
 </urlset>
