@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/emirates-marks-40-years-of-operations-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:33:04.370Z</news:publication_date>
+      <news:title>এমিরেটস বাংলাদেশে কার্যক্রমের ৪০ বছর পূর্তি করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/emirates-marks-40-years-of-operations-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:33:04.370Z</news:publication_date>
+      <news:title>Emirates marks 40 years of operations in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-india-sign-trade-deal-on-g20-summit-sidelines</loc>
     <news:news>
       <news:publication>

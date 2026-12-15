@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:07:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:33:04 GMT</lastBuildDate>
+    <item>
+      <title>Emirates marks 40 years of operations in Bangladesh</title>
+      <link>https://www.voiceofstartup.bd/en/read/emirates-marks-40-years-of-operations-in-bangladesh</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/emirates-marks-40-years-of-operations-in-bangladesh</guid>
+      <pubDate>Tue, 15 Dec 2026 19:33:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Emirates has celebrated 40 years of operations in Bangladesh, marking four decades of connecting Dhaka to the world.</description>
+    </item>
     <item>
       <title>US, India sign trade deal on G20 summit sidelines</title>
       <link>https://www.voiceofstartup.bd/en/read/us-india-sign-trade-deal-on-g20-summit-sidelines</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 11:02:03 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Cloudflare CEO warns AI will expose hidden flaws, triggering serious security incidents at unprepared banks and organisations within two years.</description>
-    </item>
-    <item>
-      <title>The unseen rivers above us: How ultrasound is reshaping water harvesting</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-unseen-rivers-above-us-how-ultrasound-is-reshaping-water-harvestin</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-unseen-rivers-above-us-how-ultrasound-is-reshaping-water-harvestin</guid>
-      <pubDate>Tue, 15 Dec 2026 10:32:06 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Traditionally, releasing water from these absorbent materials requires heating them under sunlight until thermal energy forces the trapped moisture to evaporate.</description>
     </item>
   </channel>
 </rss>
