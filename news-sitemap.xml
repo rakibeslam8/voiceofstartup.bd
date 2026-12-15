@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-man-made-fibre-shift-held-back-by-technology-raw-material</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:02:06.003Z</news:publication_date>
+      <news:title>বাংলাদেশের মানবসৃষ্ট ফাইবার পরিবর্তন প্রযুক্তি, কাঁচামালের ফাঁক দিয়ে আটকে রেখেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-man-made-fibre-shift-held-back-by-technology-raw-material</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:02:06.003Z</news:publication_date>
+      <news:title>Bangladesh’s man-made fibre shift held back by technology, raw material gaps</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/sbac-bank-signs-deal-with-nitsol-for-ai-based-e-surveillance-at-booths</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:00:00.000Z</news:publication_date>
+      <news:title>বুথে এআই-ভিত্তিক ই-নজরদারি চালুতে নিটসলের সঙ্গে এসবিএসি ব্যাংকের চুক্তি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sbac-bank-signs-deal-with-nitsol-for-ai-based-e-surveillance-at-booths</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:00:00.000Z</news:publication_date>
+      <news:title>SBAC Bank signs deal with Nitsol for AI-based e-surveillance at booths</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/we-don-t-know-how-ai-models-work</loc>
     <news:news>
       <news:publication>
@@ -174,28 +218,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T17:36:04.537Z</news:publication_date>
       <news:title>Dollar nudges higher</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/sbac-bank-signs-deal-with-nitsol-for-ai-based-e-surveillance-at-booths</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:34:05.920Z</news:publication_date>
-      <news:title>বুথে এআই-ভিত্তিক ই-নজরদারি চালুতে নিটসলের সঙ্গে এসবিএসি ব্যাংকের চুক্তি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/sbac-bank-signs-deal-with-nitsol-for-ai-based-e-surveillance-at-booths</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:34:05.920Z</news:publication_date>
-      <news:title>SBAC Bank signs deal with Nitsol for AI-based e-surveillance at booths</news:title>
     </news:news>
   </url>
   <url>
@@ -1824,28 +1846,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T03:02:06.696Z</news:publication_date>
       <news:title>Savings Bonds or FDRs - Which Investment Gets Tax Deductible?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/agrivoltaics-in-tea-gardens-offer-1gw-solar-1b-investment-potential</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T02:02:07.566Z</news:publication_date>
-      <news:title>চা বাগানে এগ্রিভোল্টাইক্স 1GW সৌর, $1b বিনিয়োগ সম্ভাবনা অফার করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/agrivoltaics-in-tea-gardens-offer-1gw-solar-1b-investment-potential</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T02:02:07.566Z</news:publication_date>
-      <news:title>Agrivoltaics in tea gardens offer 1GW solar, $1b investment potential</news:title>
     </news:news>
   </url>
 </urlset>
