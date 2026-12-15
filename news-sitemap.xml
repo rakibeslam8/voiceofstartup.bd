@@ -1848,48 +1848,4 @@
       <news:title>Electric cooking in 20% of homes could save Tk 2,690 crore a year</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:32:07.454Z</news:publication_date>
-      <news:title>এলডিসি উত্তরণের আগেই জলবায়ু অর্থায়ন নিশ্চিত করতে হবে: সিপিডি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:32:07.454Z</news:publication_date>
-      <news:title>Bangladesh must secure climate finance before LDC graduation: CPD</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/expatriate-shahid-hossain-jahangir-got-stuck-after-investing-7-5-crore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:31:09.397Z</news:publication_date>
-      <news:title>সাড়ে ৭ কোটি টাকা বন্ডে বিনিয়োগ করে আটকে গেছেন প্রবাসী শহীদ হোসেন জাহাঙ্গীর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/expatriate-shahid-hossain-jahangir-got-stuck-after-investing-7-5-crore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T09:31:09.397Z</news:publication_date>
-      <news:title>Expatriate&#39;s Tk 7.5 crore bond investment caught in limbo</news:title>
-    </news:news>
-  </url>
 </urlset>
