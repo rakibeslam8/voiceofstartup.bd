@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:32:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia মার্কিন রপ্তানি নিয়ম মেনে চলা এআই চিপসের চীন চালান বন্ধ করে দিয়েছে, সূত্র জানায়</title>
+      <link>https://www.voiceofstartup.bd/read/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-ru</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-ru</guid>
+      <pubDate>Tue, 15 Dec 2026 08:02:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এনভিডিয়া এবং এর সিইও জেনসেন হুয়াং কোম্পানির ব্যবসায়িক অনুশীলনের উপর দ্বিপক্ষীয় মার্কিন তদন্তের মুখোমুখি হওয়ার সময় এই পদক্ষেপটি আসে</description>
+    </item>
     <item>
       <title>ইউরোপীয় ইউনিয়নের সঙ্গে এফটিএ আলোচনা শুরু করছে বাংলাদেশ, কী সুবিধা হবে</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-is-starting-fta-negotiations-with-the-european-union-what-w</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 13:02:03 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>বিসিএস আইসিটি ফেস্ট ২০২৬-এ ‘সিটিও অব দ্য ইয়ার’ পুরস্কার পেয়েছেন বাংলাদেশ ফাইন্যান্স পিএলসির গ্রুপ চিফ টেকনোলজি অফিসার মো. ফয়সাল হোসেন।</description>
-    </item>
-    <item>
-      <title>ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন খাতে বিনিয়োগ বাড়াতে চায় সরকার: অর্থমন্ত্রী</title>
-      <link>https://www.voiceofstartup.bd/read/govt-wants-to-increase-investment-in-aviation-sector-to-build-trillion</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-wants-to-increase-investment-in-aviation-sector-to-build-trillion</guid>
-      <pubDate>Mon, 14 Dec 2026 12:02:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>২০৩৪ সালের মধ্যে ট্রিলিয়ন ডলারের অর্থনীতি গড়তে এভিয়েশন ও অ্যারোস্পেস খাতে বিনিয়োগ, দক্ষতা উন্নয়ন ও গবেষণা বাড়ানোর পরিকল্পনার কথা জানিয়েছেন অর্থমন্ত্রী।</description>
     </item>
   </channel>
 </rss>

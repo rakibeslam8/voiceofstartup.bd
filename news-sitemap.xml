@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-ru</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:02:05.639Z</news:publication_date>
+      <news:title>Nvidia মার্কিন রপ্তানি নিয়ম মেনে চলা এআই চিপসের চীন চালান বন্ধ করে দিয়েছে, সূত্র জানায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-ru</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:02:05.639Z</news:publication_date>
+      <news:title>Nvidia halts China shipments of AI chips that comply with US export rules, sources say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-is-starting-fta-negotiations-with-the-european-union-what-w</loc>
     <news:news>
       <news:publication>
@@ -1890,28 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T08:32:06.656Z</news:publication_date>
       <news:title>AI upends mathematics as machines tackle problems once reserved for humans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/aci-holds-annual-corporate-supply-chain-conference-in-sylhet</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T08:02:04.850Z</news:publication_date>
-      <news:title>সিলেটে এসিআইয়ের বার্ষিক করপোরেট সাপ্লাই চেইন সম্মেলন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/aci-holds-annual-corporate-supply-chain-conference-in-sylhet</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T08:02:04.850Z</news:publication_date>
-      <news:title>ACI holds annual corporate supply chain conference in Sylhet</news:title>
     </news:news>
   </url>
 </urlset>
