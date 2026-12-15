@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-approves-21-projects-worth-tk-53-525-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:04:08.885Z</news:publication_date>
+      <news:title>৫৩,৫২৫ কোটি টাকার ২১টি প্রকল্পের অনুমোদন দিয়েছে সরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-approves-21-projects-worth-tk-53-525-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:04:08.885Z</news:publication_date>
+      <news:title>Govt approves 21 projects worth Tk 53,525 crore</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/omoda-showcases-e5-electric-suv-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:03:04.221Z</news:publication_date>
+      <news:title>Omoda বাংলাদেশে E5 ইলেকট্রিক SUV প্রদর্শন করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/omoda-showcases-e5-electric-suv-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:03:04.221Z</news:publication_date>
+      <news:title>Omoda showcases E5 electric SUV in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/claims-to-extend-income-tax-return-filing-time-by-two-months-without-p</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:02:05.813Z</news:publication_date>
+      <news:title>জরিমানা ছাড়া আয়কর রিটার্ন জমার সময় দুই মাস বাড়ানোর দাবি, আইন কী বলে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/claims-to-extend-income-tax-return-filing-time-by-two-months-without-p</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:02:05.813Z</news:publication_date>
+      <news:title>Claims to extend income tax return filing time by two months without penalty, what the law says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/external-buffers-remain-steady-but-tax-shortfall-and-weak-credit-weigh</loc>
     <news:news>
       <news:publication>
