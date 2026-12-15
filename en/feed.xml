@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 02:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:32:16 GMT</lastBuildDate>
+    <item>
+      <title>The movie &#39;Governor&#39; is about the story of saving India&#39;s economy by pledging gold</title>
+      <link>https://www.voiceofstartup.bd/en/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</guid>
+      <pubDate>Tue, 15 Dec 2026 02:32:16 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>In 1991, India pledged 46.91 tonnes of gold to deal with the foreign exchange crisis. Reserve Bank Governor S Venkitaramanan was behind that decision.</description>
+    </item>
     <item>
       <title>Bangladesh’s man-made fibre shift held back by technology, raw material gaps</title>
       <link>https://www.voiceofstartup.bd/en/read/bangladesh-s-man-made-fibre-shift-held-back-by-technology-raw-material</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 09:34:28 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Here&#39;s an explainer on how the rule will work and who it affects.</description>
-    </item>
-    <item>
-      <title>Global electric car sales hit 2026 high of 2.26 million in November</title>
-      <link>https://www.voiceofstartup.bd/en/read/2-2-million-electric-car-sales-worldwide-in-november-the-highest-this</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/2-2-million-electric-car-sales-worldwide-in-november-the-highest-this</guid>
-      <pubDate>Mon, 14 Dec 2026 09:33:08 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>Global electric car sales reached 2.26 million in November, the highest for any month in 2026. Demand rose in Europe and emerging markets, while sales slipped in China&#39;s domestic market.</description>
     </item>
   </channel>
 </rss>

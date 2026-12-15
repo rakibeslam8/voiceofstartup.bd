@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 02:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:32:16 GMT</lastBuildDate>
+    <item>
+      <title>সোনা বন্ধক রেখে ভারতের অর্থনীতি বাঁচানোর গল্প নিয়ে সিনেমা ‘গভর্নর’</title>
+      <link>https://www.voiceofstartup.bd/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</guid>
+      <pubDate>Tue, 15 Dec 2026 02:32:16 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>১৯৯১ সালে বৈদেশিক মুদ্রার সংকট মোকাবিলায় ৪৬ দশমিক ৯১ টন সোনা বন্ধক রেখেছিল ভারত। সেই সিদ্ধান্তের নেপথ্যে ছিলেন রিজার্ভ ব্যাংকের গভর্নর এস ভেঙ্কিটারামাণন।</description>
+    </item>
     <item>
       <title>বাংলাদেশের মানবসৃষ্ট ফাইবার পরিবর্তন প্রযুক্তি, কাঁচামালের ফাঁক দিয়ে আটকে রেখেছে</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-s-man-made-fibre-shift-held-back-by-technology-raw-material</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 09:34:28 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>বিধিটি কীভাবে কাজ করবে এবং কারা এর প্রভাবে পড়বেন, তা ব্যাখ্যা করা হলো এখানে।</description>
-    </item>
-    <item>
-      <title>নভেম্বরে বিশ্বজুড়ে ২২ লাখ বৈদ্যুতিক গাড়ি বিক্রি, যা এ বছরের সর্বোচ্চ</title>
-      <link>https://www.voiceofstartup.bd/read/2-2-million-electric-car-sales-worldwide-in-november-the-highest-this</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/2-2-million-electric-car-sales-worldwide-in-november-the-highest-this</guid>
-      <pubDate>Mon, 14 Dec 2026 09:33:08 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>নভেম্বরে বিশ্বজুড়ে ২২ লাখ ৬০ হাজার বৈদ্যুতিক গাড়ি বিক্রি হয়েছে, ২০২৬ সালের এক মাসের সর্বোচ্চ। ইউরোপ ও উদীয়মান বাজারে চাহিদা বাড়লেও চীনের অভ্যন্তরীণ বাজারে বিক্রি কমেছে।</description>
     </item>
   </channel>
 </rss>
