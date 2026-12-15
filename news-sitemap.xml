@@ -1870,48 +1870,4 @@
       <news:title>Expatriate&#39;s Tk 7.5 crore bond investment caught in limbo</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/stella-wins-best-brand-award-2026-for-third-consecutive-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T08:34:08.760Z</news:publication_date>
-      <news:title>টানা তৃতীয়বার ‘বেস্ট ব্র্যান্ড অ্যাওয়ার্ড’ পেল স্টেলা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/stella-wins-best-brand-award-2026-for-third-consecutive-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T08:34:08.760Z</news:publication_date>
-      <news:title>Stella wins ‘Best Brand Award 2026’ for third consecutive year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/fed-policymakers-express-concerns-about-inflation-path</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T08:33:05.591Z</news:publication_date>
-      <news:title>মূল্যস্ফীতির গতিপথ নিয়ে উদ্বিগ্ন ফেডের নীতিনির্ধারকেরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/fed-policymakers-express-concerns-about-inflation-path</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T08:33:05.591Z</news:publication_date>
-      <news:title>Fed policymakers express concerns about inflation path</news:title>
-    </news:news>
-  </url>
 </urlset>
