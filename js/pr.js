@@ -225,13 +225,17 @@
     return `<article class="pr-pf">${link ? `<a class="pr-pf-lnk" href="${esc(link)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">${media}</a>` : media}
         <div class="pr-pf-b"><h3>${esc(title)}</h3>${x.posted_on ? `<p class="pr-pf-d">${esc(fmtD(x.posted_on))}</p>` : ""}${m.length ? `<p class="pr-pf-m">${m.join(" · ")}</p>` : ""}${link ? `<a class="pr-pf-go" href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(T(k[3], k[4]))} ↗</a>` : ""}</div></article>`;
   }
+  /* directory logo strip: its own section, shown above "Services & prices" */
+  function logosHtml() {
+    const logos = LOGOS.map((l) => `<li><img src="/img/pr/logos/${l[0]}.png" alt="${esc(l[1])}" loading="lazy" width="90" height="90"><span>${esc(l[1])}</span></li>`).join("");
+    return `<section class="pr-sec" id="directory" aria-labelledby="pr-h-dir"><div class="pr-sec-h"><h2 id="pr-h-dir">${T("যেসব কোম্পানি আমাদের ডিরেক্টরিতে আছে", "Companies featured in our directory")}</h2><p>${T("সম্পাদকীয় তালিকা — এরা আমাদের ক্লায়েন্ট বা পার্টনার নয়।", "Editorial listings — these are not our clients or partners.")}</p></div>
+      <ul class="pr-logos">${logos}</ul></section>`;
+  }
   function proofHtml() {
     const posts = workList().map(workCard).join("");
-    const logos = LOGOS.map((l) => `<li><img src="/img/pr/logos/${l[0]}.png" alt="${esc(l[1])}" loading="lazy" width="90" height="90"><span>${esc(l[1])}</span></li>`).join("");
+    if (!posts) return ""; /* the logo strip now has its own section, so an empty "Our work" heading is not shown */
     return `<section class="pr-sec" id="proof" aria-labelledby="pr-h-proof"><div class="pr-sec-h"><h2 id="pr-h-proof">${T("আমাদের কাজ ও পারফরম্যান্স", "Our work & how it performs")}</h2><p>${T("আমাদের সাম্প্রতিক কাজ — পোস্ট, রিল ও আর্টিকেল। ভিউ ও ইনগেজমেন্ট সংশ্লিষ্ট প্ল্যাটফর্মের (মেটা/ফেসবুক) ইনসাইটস থেকে।", "Our recent work — posts, reels and articles. Views and engagement come from each platform’s own insights (Meta / Facebook).")}</p></div>
-      ${posts ? `<div class="pr-pfs">${posts}</div>` : ""}
-      <div class="pr-sec-h" style="margin-top:28px"><h3 class="pr-h3">${T("যেসব কোম্পানি আমাদের ডিরেক্টরিতে আছে", "Companies featured in our directory")}</h3><p>${T("সম্পাদকীয় তালিকা — এরা আমাদের ক্লায়েন্ট বা পার্টনার নয়।", "Editorial listings — these are not our clients or partners.")}</p></div>
-      <ul class="pr-logos">${logos}</ul></section>`;
+      ${posts ? `<div class="pr-pfs">${posts}</div>` : ""}</section>`;
   }
   function campaignHtml() {
     const c = camp(); if (!c) return "";
@@ -280,6 +284,7 @@
     const mail = pg.contact_email || "editor@voiceofstartup.bd";
     const wa = String(pg.whatsapp || "").replace(/[^\d]/g, "");
     return `${intro ? `<p class="pr-intro">${esc(intro)}</p>` : ""}${statsHtml()}${campaignHtml()}
+      ${logosHtml()}
       <section class="pr-sec" id="services" aria-labelledby="pr-h-svc"><div class="pr-sec-h"><h2 id="pr-h-svc">${T("সেবা ও দাম", "Services & prices")}</h2><p>${T("যেভাবে আমাদের সাথে কাজ করতে পারেন", "Every way you can work with us")}</p></div>
         <div class="pr-bar"><div class="pr-chips" role="tablist" id="pr-chips">${chipsHtml()}</div><span id="pr-revall">${revAllBtn()}</span></div><div class="pr-grid" id="pr-grid">${gridHtml()}</div></section>
       ${window.VOSB_PRSUBS ? window.VOSB_PRSUBS.sectionHtml() : ""}
