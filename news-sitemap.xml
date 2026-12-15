@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-reminds-money-changers-to-stick-to-dollar-rate-caps</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:35:05.523Z</news:publication_date>
+      <news:title>বিবি অর্থ পরিবর্তনকারীদের ডলার রেট ক্যাপগুলিতে লেগে থাকতে স্মরণ করিয়ে দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-reminds-money-changers-to-stick-to-dollar-rate-caps</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:35:05.523Z</news:publication_date>
+      <news:title>BB reminds money changers to stick to dollar rate caps</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-male-cooperation-a-strategic-necessity-muizzu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:34:08.706Z</news:publication_date>
+      <news:title>ঢাকা-পুরুষ সহযোগিতা একটি কৌশলগত প্রয়োজন: মুইজু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-male-cooperation-a-strategic-necessity-muizzu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:34:08.706Z</news:publication_date>
+      <news:title>Dhaka-Male cooperation a strategic necessity: Muizzu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/inflation-likely-to-keep-easing-in-dec</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:33:10.622Z</news:publication_date>
+      <news:title>ডিসেম্বরে মূল্যস্ফীতি কমতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/inflation-likely-to-keep-easing-in-dec</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:33:10.622Z</news:publication_date>
+      <news:title>Inflation likely to keep easing in Dec</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/make-farmer-training-effective-result-driven</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:32:06.099Z</news:publication_date>
+      <news:title>কৃষক প্রশিক্ষণকে ফলপ্রসূ, ফলপ্রসূ করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/make-farmer-training-effective-result-driven</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:32:06.099Z</news:publication_date>
+      <news:title>Make farmer training effective, result-driven</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/metro-chamber-review-exports-expatriate-earnings-comfort-investment-sl</loc>
     <news:news>
       <news:publication>
