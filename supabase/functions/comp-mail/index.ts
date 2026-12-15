@@ -21,7 +21,7 @@ const DAILY = Math.max(0, parseInt(Deno.env.get("DAILY_LIMIT") || "0", 10) || 0)
 function parseFrom(from: string) { const m = /^\s*"?([^"<]*?)"?\s*<([^>]+)>\s*$/.exec(from || ""); return m ? { name: m[1].trim(), email: m[2].trim() } : { name: "", email: String(from || "").trim() }; }
 const safeLink = (l: string | null, fb = "/competition#/my") => { const s = String(l || ""); return /^\/[A-Za-z0-9\/_#?=&.-]{0,200}$/.test(s) ? ORIGIN + s : ORIGIN + fb; };
 
-// One look for every kind of member e-mail. The text itself (title + message, English and Bangla) comes from the in-app notification.
+// One look for every kind of member e-mail. The text itself (title + message) is written in the database (update-105 / update-106); e-mails are English only.
 type Look = { tag: string; btnEn: string; btnBn: string; link: string; footEn: string; footBn: string; subject: string };
 const LOOK: Record<string, Look> = {
   comp: { tag: "National Startup Competition", btnEn: "Open My competition", btnBn: "আমার প্রতিযোগিতা খুলুন", link: "/competition#/my", subject: "Competition update",
@@ -40,14 +40,15 @@ const LOOK: Record<string, Look> = {
 const lookOf = (k?: string | null) => LOOK[String(k || "")] || LOOK.comp;
 
 function page(m: { subject_en?: string | null; subject_bn?: string | null; body_en?: string | null; body_bn?: string | null; link?: string | null; kind?: string | null }) {
+  // English only: every member e-mail is one clean English block (the Bangla text stays on the site and in the bell).
   const L = lookOf(m.kind);
-  const en = m.subject_en || m.subject_bn || "", bn = m.subject_bn || m.subject_en || "";
-  const block = (t: string, b: string | null | undefined, btn: string) => `<h2 style="margin:0 0 8px;font-size:19px;line-height:1.35;color:#111">${esc(t)}</h2>${b ? `<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#333;white-space:pre-line">${esc(b)}</p>` : ""}<p style="margin:0 0 6px"><a href="${esc(safeLink(m.link || null, L.link))}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(btn)}</a></p>`;
-  const sameLang = !m.subject_bn || m.subject_bn === m.subject_en;
-  return `<div style="font-family:Arial,Helvetica,'Noto Sans Bengali',sans-serif;max-width:580px;margin:auto;padding:22px;color:#111">
+  const title = m.subject_en || m.subject_bn || "", body = m.body_en || m.body_bn || "";
+  return `<div style="font-family:Arial,Helvetica,sans-serif;max-width:580px;margin:auto;padding:22px;color:#111">
   <p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;color:#777;text-transform:uppercase">Voice of Startup Bangladesh · ${esc(L.tag)}</p>
-  ${sameLang ? block(en, m.body_en || m.body_bn, L.btnEn) : block(bn, m.body_bn || m.body_en, L.btnBn) + `<hr style="border:0;border-top:1px solid #eee;margin:20px 0">` + block(en, m.body_en || m.body_bn, L.btnEn)}
-  <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${L.footEn}${L.footBn ? `<br>${esc(L.footBn).replace(/&lt;b&gt;|&lt;\/b&gt;/g, "")}` : ""}</p></div>`;
+  <h2 style="margin:0 0 12px;font-size:19px;line-height:1.35;color:#111">${esc(title)}</h2>
+  ${body ? `<p style="margin:0 0 18px;font-size:15px;line-height:1.65;color:#333;white-space:pre-line">${esc(body)}</p>` : ""}
+  <p style="margin:0 0 6px"><a href="${esc(safeLink(m.link || null, L.link))}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(L.btnEn)}</a></p>
+  <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${L.footEn}</p></div>`;
 }
 
 async function sendOne(provider: string, key: string, from: string, replyTo: string, to: string, subject: string, html: string) {
@@ -91,7 +92,7 @@ Deno.serve(async (req) => {
 
   if (body.action === "test") {
     if (!isAdmin) return json({ ok: false, error: "Not allowed" }, 403);
-    const r = await sendOne(provider, key, from, replyTo, ADMIN_EMAIL, "[TEST] Competition e-mail", page({ subject_en: "Test: competition updates by e-mail work", subject_bn: "পরীক্ষা: প্রতিযোগিতার আপডেট ই-মেইলে কাজ করছে", body_en: "This is a test of the e-mail copy that startups receive.", body_bn: "স্টার্টআপগুলো যে ই-মেইল কপি পায়, এটি তারই পরীক্ষা।", link: "/competition#/my" }));
+    const r = await sendOne(provider, key, from, replyTo, ADMIN_EMAIL, "[TEST] Competition e-mail", page({ subject_en: "Test: competition updates by e-mail work", body_en: "Hello,\n\nThis is a test of the e-mail copy that startups receive.\n\nWarm regards,\nVoice of Startup Bangladesh Competition team", link: "/competition#/my" }));
     return json(r.ok ? { ok: true } : { ok: false, error: "send_failed", message: r.error });
   }
 
@@ -115,7 +116,7 @@ Deno.serve(async (req) => {
     if (!rows || !rows.length) break;
     let fatal = false;
     for (const m of rows) {
-      const subject = (m.subject_en && m.subject_bn && m.subject_bn !== m.subject_en ? `${m.subject_en} | ${m.subject_bn}` : (m.subject_en || m.subject_bn || lookOf(m.kind).subject)).slice(0, 190);
+      const subject = (m.subject_en || m.subject_bn || lookOf(m.kind).subject).slice(0, 190);
       const r = await sendOne(provider, key, from, replyTo, m.to_email, subject, page(m));
       if (r.ok) { await db.from("comp_mail_outbox").update({ status: "sent", sent_at: new Date().toISOString(), error: null, attempts: (m.attempts || 0) + 1 }).eq("id", m.id); sent++; room--; }
       else if (r.status === 401 || r.status === 403) { await db.from("comp_mail_outbox").update({ status: "queued", error: r.error }).eq("id", m.id); lastError = r.error; fatal = true; requeued++; }
