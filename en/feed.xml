@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:33:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:36:03 GMT</lastBuildDate>
+    <item>
+      <title>IDRA settles Tk 25.78cr claims in fifth phase</title>
+      <link>https://www.voiceofstartup.bd/en/read/idra-settles-tk-25-78cr-claims-in-fifth-phase</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/idra-settles-tk-25-78cr-claims-in-fifth-phase</guid>
+      <pubDate>Tue, 15 Dec 2026 19:36:03 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The Insurance Development and Regulatory Authority (IDRA) has disbursed Tk 25.78 crore in insurance claims to 6,027 policyholders of five life insurance companies in the fifth phase of its settlement initiative.</description>
+    </item>
+    <item>
+      <title>DSE postpones launch of same-day share trading system</title>
+      <link>https://www.voiceofstartup.bd/en/read/dse-postpones-launch-of-same-day-share-trading-system</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/dse-postpones-launch-of-same-day-share-trading-system</guid>
+      <pubDate>Tue, 15 Dec 2026 19:34:02 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The Dhaka Stock Exchange (DSE) has postponed the launch of its scrip netting system, which allows investors to buy and sell the same stock within a single trading day.</description>
+    </item>
     <item>
       <title>Emirates marks 40 years of operations in Bangladesh</title>
       <link>https://www.voiceofstartup.bd/en/read/emirates-marks-40-years-of-operations-in-bangladesh</link>
@@ -230,22 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 12:02:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Dhaka Taxes Bar Association has written to the National Board of Revenue (NBR) chairman seeking a two-month extension.</description>
-    </item>
-    <item>
-      <title>External buffers remain steady, but tax shortfall and weak credit weigh on economy: MCCI</title>
-      <link>https://www.voiceofstartup.bd/en/read/external-buffers-remain-steady-but-tax-shortfall-and-weak-credit-weigh</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/external-buffers-remain-steady-but-tax-shortfall-and-weak-credit-weigh</guid>
-      <pubDate>Tue, 15 Dec 2026 11:32:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Remittance and export growth supported foreign exchange reserves in July-September, while private-sector credit growth fell to a record low of 4.09% and revenue collection missed its target by 31.16%.</description>
-    </item>
-    <item>
-      <title>Cloudflare chief predicts two years of AI security disruption</title>
-      <link>https://www.voiceofstartup.bd/en/read/cloudflare-chief-predicts-two-years-of-ai-security-disruption</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cloudflare-chief-predicts-two-years-of-ai-security-disruption</guid>
-      <pubDate>Tue, 15 Dec 2026 11:02:03 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Cloudflare CEO warns AI will expose hidden flaws, triggering serious security incidents at unprepared banks and organisations within two years.</description>
     </item>
   </channel>
 </rss>

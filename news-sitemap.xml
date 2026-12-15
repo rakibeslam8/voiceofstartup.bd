@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/idra-settles-tk-25-78cr-claims-in-fifth-phase</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:36:03.327Z</news:publication_date>
+      <news:title>আইডিআরএ পঞ্চম ধাপে ২৫.৭৮ কোটি টাকার দাবি নিষ্পত্তি করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/idra-settles-tk-25-78cr-claims-in-fifth-phase</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:36:03.327Z</news:publication_date>
+      <news:title>IDRA settles Tk 25.78cr claims in fifth phase</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dse-postpones-launch-of-same-day-share-trading-system</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:34:02.913Z</news:publication_date>
+      <news:title>একই দিনের শেয়ার লেনদেন ব্যবস্থা চালু স্থগিত করেছে ডিএসই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dse-postpones-launch-of-same-day-share-trading-system</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:34:02.913Z</news:publication_date>
+      <news:title>DSE postpones launch of same-day share trading system</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/emirates-marks-40-years-of-operations-in-bangladesh</loc>
     <news:news>
       <news:publication>
