@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-tells-money-changers-to-follow-dollar-pricing-cap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:04:07.581Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংক মানি চেঞ্জারদের ডলার প্রাইসিং ক্যাপ মেনে চলতে বলেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-tells-money-changers-to-follow-dollar-pricing-cap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:04:07.581Z</news:publication_date>
+      <news:title>Bangladesh Bank tells money changers to follow dollar pricing cap</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/one-in-eight-skipped-at-least-one-meal-in-a-week-survey</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:03:10.828Z</news:publication_date>
+      <news:title>প্রতি আটজনের মধ্যে একজন সপ্তাহে অন্তত একটি খাবার এড়িয়ে গেছেন: সমীক্ষা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/one-in-eight-skipped-at-least-one-meal-in-a-week-survey</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:03:10.828Z</news:publication_date>
+      <news:title>One in eight skipped at least one meal in a week: survey</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-allowed-to-set-up-centralised-forex-processing-centres</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:02:14.298Z</news:publication_date>
+      <news:title>ব্যাংকগুলিকে কেন্দ্রীভূত ফরেক্স প্রক্রিয়াকরণ কেন্দ্র স্থাপনের অনুমতি দেওয়া হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-allowed-to-set-up-centralised-forex-processing-centres</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:02:14.298Z</news:publication_date>
+      <news:title>Banks allowed to set up centralised forex processing centres</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/anthropic-brings-ai-powered-widget-creation-to-ios-and-android</loc>
     <news:news>
       <news:publication>
@@ -1846,50 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T15:32:06.992Z</news:publication_date>
       <news:title>Key economic indexes moving in positive direction: Khosru</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-moves-to-build-secure-digital-ecosystem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:03:05.515Z</news:publication_date>
-      <news:title>নিরাপদ ডিজিটাল ইকোসিস্টেম গড়তে উদ্যোগ সরকারের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-moves-to-build-secure-digital-ecosystem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:03:05.515Z</news:publication_date>
-      <news:title>Govt moves to build secure digital ecosystem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/70-percent-of-expatriate-workers-are-unskilled</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:02:08.249Z</news:publication_date>
-      <news:title>প্রবাসী কর্মীদের ৭০ শতাংশই অদক্ষ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/70-percent-of-expatriate-workers-are-unskilled</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:02:08.249Z</news:publication_date>
-      <news:title>70% of Bangladesh&#39;s migrant workers are unskilled</news:title>
     </news:news>
   </url>
 </urlset>
