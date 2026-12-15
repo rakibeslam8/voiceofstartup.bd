@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/openai-s-new-ai-tool-skydive-lets-users-operate-computers-by-simply-ta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:33:05.638Z</news:publication_date>
+      <news:title>OpenAI এর নতুন AI টুল Skydive ব্যবহারকারীদের সহজভাবে কথা বলে কম্পিউটার পরিচালনা করতে দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/openai-s-new-ai-tool-skydive-lets-users-operate-computers-by-simply-ta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:33:05.638Z</news:publication_date>
+      <news:title>OpenAI&#39;s new AI tool Skydive lets users operate computers by simply talking</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/finally-india-s-trade-agreement-with-the-us-india-will-buy-boeing-airc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:32:14.522Z</news:publication_date>
+      <news:title>অবশেষে যুক্তরাষ্ট্রের সঙ্গে ভারতের বাণিজ্যচুক্তি, বোয়িংয়ের উড়োজাহাজ কিনবে ভারত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/finally-india-s-trade-agreement-with-the-us-india-will-buy-boeing-airc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:32:14.522Z</news:publication_date>
+      <news:title>Finally, India&#39;s trade agreement with the US, India will buy Boeing aircraft</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</loc>
     <news:news>
       <news:publication>
