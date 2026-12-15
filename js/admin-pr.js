@@ -839,7 +839,7 @@ window.VOSB_ADMIN_PR = function (X) {
         fetchAll(() => sb.from("pr_sub_periods").select("*").order("created_at", { ascending: false }).order("id")),
         fetchAll(() => sb.from("pr_orders").select("id,order_no,sub_id,sub_period_id,service_key,service_name_en,qty,status,deleted_at,created_at").not("sub_id", "is", null).order("created_at", { ascending: false }).order("id")),
         sb.from("pr_services").select("key,name_en,icon,price,slot_group,deleted_at").order("sort").order("name_en"),
-        sb.from("pr_slot_groups").select("key,name_en,cap").order("sort"),
+        sb.from("pr_slot_groups").select("key,name_en,daily_cap").order("sort"),
         sb.from("site_settings").select("value").eq("key", "pr_subs").maybeSingle()]);
       plans = must(plans) || []; subs = must(subs) || []; pers = must(pers) || []; ords = must(ords) || []; svcs = must(svcs) || []; groups = must(groups) || []; cfgRow = must(cfgRow);
     } catch (e) { view.innerHTML = head("Subscriptions") + tabs("subs") + errorCard(e); return; }
@@ -899,7 +899,7 @@ window.VOSB_ADMIN_PR = function (X) {
     const capacity = () => {
       const act = plans.filter((p) => p.active && !p.deleted_at), unl = act.some((p) => p.seats == null);
       const gsum = {}; act.forEach((p) => (p.items || []).forEach((i) => { const sv = svcBy[i.svc]; if (!sv || !sv.slot_group || p.seats == null) return; gsum[sv.slot_group] = (gsum[sv.slot_group] || 0) + p.seats * Number(i.qty || 0); }));
-      const rows = groups.filter((g) => gsum[g.key]).map((g) => { const cap = Number(g.cap || 1) * 30, u = gsum[g.key], pct = Math.round((u / cap) * 100); return `<div class="rv-r"><span>📅 ${esc(g.name_en)}</span><span class="muted">${u} of ${cap} slots a month if every seat is sold</span><b class="${pct > 100 ? "pr-over" : ""}">${pct}%</b></div>`; });
+      const rows = groups.filter((g) => gsum[g.key]).map((g) => { const cap = Number(g.daily_cap || 1) * 30, u = gsum[g.key], pct = Math.round((u / cap) * 100); return `<div class="rv-r"><span>📅 ${esc(g.name_en)}</span><span class="muted">${u} of ${cap} slots a month if every seat is sold</span><b class="${pct > 100 ? "pr-over" : ""}">${pct}%</b></div>`; });
       return `<div class="card"><h2>Capacity check</h2><p class="muted" style="margin-top:-6px">If every seat of every switched-on plan is sold, how much of your 30-day calendar do subscribers use? Over 100% means you cannot deliver everything.</p><div class="rv-tab">${rows.join("") || `<div class="rv-r"><span class="muted">No plan with seats and scheduled items yet</span><span></span><b>—</b></div>`}</div>${unl ? `<p class="muted">A plan without a seat limit is not counted here.</p>` : ""}</div>`;
     };
     const paintPlans = () => {
