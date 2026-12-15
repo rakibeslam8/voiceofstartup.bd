@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/perplexity-reaches-35b-valuation-with-nvidia-backing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:34:04.056Z</news:publication_date>
+      <news:title>বিভ্রান্তি Nvidia সমর্থনের সাথে $35B মূল্যায়নে পৌঁছেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/perplexity-reaches-35b-valuation-with-nvidia-backing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:34:04.056Z</news:publication_date>
+      <news:title>Perplexity reaches $35B valuation with Nvidia backing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/what-was-the-price-of-a-gold-bar-after-independence-how-many-times-has</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:32:09.314Z</news:publication_date>
+      <news:title>স্বাধীনতার পর এক ভরি সোনার দাম কত ছিল, ৫৫ বছরে দাম বাড়ল কত গুণ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/what-was-the-price-of-a-gold-bar-after-independence-how-many-times-has</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:32:09.314Z</news:publication_date>
+      <news:title>What was the price of a gold bar after independence, how many times has the price increased in 55 years?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-approves-21-projects-worth-tk-53-525-crore</loc>
     <news:news>
       <news:publication>
@@ -1956,50 +2000,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T13:02:10.434Z</news:publication_date>
       <news:title>Savings certificate server may be back online tonight</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/duke-of-edinburgh-s-award-foundation-bangladesh-holds-11th-gold-award</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:33:04.644Z</news:publication_date>
-      <news:title>ডিউক অব এডিনবরা’স অ্যাওয়ার্ড ফাউন্ডেশন বাংলাদেশের ১১তম গোল্ড অ্যাওয়ার্ড প্রদান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/duke-of-edinburgh-s-award-foundation-bangladesh-holds-11th-gold-award</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:33:04.644Z</news:publication_date>
-      <news:title>Duke of Edinburgh’s Award Foundation Bangladesh holds 11th Gold Award ceremony</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/shariah-compliant-pension-schemes-planned-alongside-existing-universal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:32:09.145Z</news:publication_date>
-      <news:title>সর্বজনীন পেনশনে যুক্ত হচ্ছে শরিয়াহভিত্তিক চার স্কিমের পরিকল্পনা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/shariah-compliant-pension-schemes-planned-alongside-existing-universal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:32:09.145Z</news:publication_date>
-      <news:title>Shariah-compliant pension schemes planned alongside existing universal pension programmes</news:title>
     </news:news>
   </url>
 </urlset>
