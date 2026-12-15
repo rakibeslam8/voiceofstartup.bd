@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:32:05 GMT</lastBuildDate>
+    <item>
+      <title>Google launches new Gemini agent for everyday tasks</title>
+      <link>https://www.voiceofstartup.bd/en/read/google-launches-new-gemini-agent-for-everyday-tasks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/google-launches-new-gemini-agent-for-everyday-tasks</guid>
+      <pubDate>Tue, 15 Dec 2026 08:32:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Google has introduced a new Gemini AI agent that handles everyday tasks in one continuous conversation, without users starting fresh each time.</description>
+    </item>
     <item>
       <title>Nvidia halts China shipments of AI chips that comply with US export rules, sources say</title>
       <link>https://www.voiceofstartup.bd/en/read/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-ru</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 14:02:11 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The exemption covers permanently imported plant and equipment, as well as temporarily imported construction materials, machinery and spare parts, subject to certain conditions.</description>
-    </item>
-    <item>
-      <title>Bangladesh Finance CTO receives ‘CTO of the Year’ award</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-finance-cto-receives-cto-of-the-year-award</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-finance-cto-receives-cto-of-the-year-award</guid>
-      <pubDate>Mon, 14 Dec 2026 13:02:03 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Md. Faisal Hossain, Group Chief Technology Officer of Bangladesh Finance PLC, has received the ‘CTO of the Year’ award at BCS ICT Fest 2026.</description>
     </item>
   </channel>
 </rss>

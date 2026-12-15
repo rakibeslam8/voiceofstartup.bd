@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/google-launches-new-gemini-agent-for-everyday-tasks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:32:05.121Z</news:publication_date>
+      <news:title>Google দৈনন্দিন কাজের জন্য নতুন মিথুন এজেন্ট চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/google-launches-new-gemini-agent-for-everyday-tasks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:32:05.121Z</news:publication_date>
+      <news:title>Google launches new Gemini agent for everyday tasks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-ru</loc>
     <news:news>
       <news:publication>
@@ -1890,28 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T08:33:05.591Z</news:publication_date>
       <news:title>Fed policymakers express concerns about inflation path</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-hu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T08:32:06.656Z</news:publication_date>
-      <news:title>গণিতে এআইয়ের তোলপাড়: মানুষের একান্ত সমস্যাগুলোও সমাধান করছে যন্ত্র</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-hu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T08:32:06.656Z</news:publication_date>
-      <news:title>AI upends mathematics as machines tackle problems once reserved for humans</news:title>
     </news:news>
   </url>
 </urlset>
