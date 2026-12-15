@@ -1914,26 +1914,4 @@
       <news:title>ACI holds annual corporate supply chain conference in Sylhet</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/shah-cement-wins-best-brand-award-2026-for-eighth-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T07:33:03.038Z</news:publication_date>
-      <news:title>অষ্টমবারের মতো ‘বেস্ট ব্র্যান্ড অ্যাওয়ার্ড ২০২৬’ পেল শাহ সিমেন্ট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/shah-cement-wins-best-brand-award-2026-for-eighth-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T07:33:03.038Z</news:publication_date>
-      <news:title>Shah Cement wins ‘Best Brand Award 2026’ for eighth time</news:title>
-    </news:news>
-  </url>
 </urlset>
