@@ -2031,7 +2031,7 @@
 
     function setupHtml() {
       if (senderState === null) return `<div class="card nl-info"><span class="muted">Checking the email service…</span></div>`;
-      if (senderState.configured) return `<div class="card nl-info ok"><b>✓ Ready to send</b> via ${esc(senderState.provider)} · from <code>${esc(senderState.from)}</code>${senderState.daily_limit ? ` · daily limit <b>${fmtN(senderState.daily_limit)}</b> (sent today: ${fmtN(senderState.sent_today)})` : ""}</div>`;
+      if (senderState.configured) return `<div class="card nl-info ok"><b>✓ Ready to send</b> via ${esc(senderState.provider)} · from <code>${esc(senderState.from)}</code>${senderState.daily_limit ? ` · daily limit <b>${fmtN(senderState.daily_limit)}</b> (sent in the last 24 hours, all mail together: ${fmtN(senderState.sent_today)})` : ""}</div>`;
       const why = senderState.error === "not_deployed" ? "The sending function has not been deployed yet."
         : senderState.error === "not_configured" ? "The email service is not connected yet." : esc(senderState.message || "The email service is not available.");
       return `<div class="card nl-info warn"><b>⚙️ One-time setup needed</b> — ${why}
@@ -2043,7 +2043,7 @@
     function progHtml() {
       const t = cur.total || 0, done = (cur.sent || 0) + (cur.failed || 0), pct = t ? Math.min(100, Math.round((done / t) * 100)) : 0;
       if (!t && cur.status === "draft") return "";
-      return `<div class="nl-bar" aria-hidden="true"><i style="width:${pct}%"></i></div><p class="muted" style="margin:6px 0 0;font-size:.9rem"><b>${fmtN(cur.sent)}</b> sent${cur.failed ? ` · <b style="color:var(--red)">${fmtN(cur.failed)}</b> failed` : ""} of ${fmtN(t)}${cur.status === "paused" ? " — paused (press Continue to carry on)" : ""}${cur.status === "sent" ? " — finished" : ""}${cur.last_error && cur.status !== "sent" ? `<br><span style="color:var(--red)">${esc(cur.last_error)}</span>` : ""}</p>${cur.failed && cur.id ? `<button class="b b-line b-sm" id="nl-retry" style="margin-top:8px">Retry the ${fmtN(cur.failed)} failed</button>` : ""}`;
+      return `<div class="nl-bar" aria-hidden="true"><i style="width:${pct}%"></i></div><p class="muted" style="margin:6px 0 0;font-size:.9rem"><b>${fmtN(cur.sent)}</b> sent${cur.failed ? ` · <b style="color:var(--red)">${fmtN(cur.failed)}</b> failed` : ""} of ${fmtN(t)}${cur.status === "paused" ? " — paused. It carries on by itself within 15 minutes (daily limit permitting); you can also press Continue" : ""}${cur.status === "sent" ? " — finished" : ""}${cur.last_error && cur.status !== "sent" ? `<br><span style="color:var(--red)">${esc(cur.last_error)}</span>` : ""}</p>${cur.failed && cur.id ? `<button class="b b-line b-sm" id="nl-retry" style="margin-top:8px">Retry the ${fmtN(cur.failed)} failed</button>` : ""}`;
     }
 
     function histHtml() {
