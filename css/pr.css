@@ -532,3 +532,13 @@ html[data-theme="dark"] .pr-use { background: #1b1b1f; border-color: var(--line)
 .pr-mopt:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 .pr-rm select { font: inherit; padding: 4px 8px; border: 1px solid var(--line, #ccc); border-radius: 8px; background: var(--card, var(--bg, #fff)); color: inherit; max-width: 100%; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- work samples: kind badge, reel play mark, link ---- */
+.pr-pf-img { position: relative; display: block; }
+.pr-pf-lnk { display: block; color: inherit; text-decoration: none; }
+.pr-pf-lnk:focus-visible { outline: 2px solid var(--orange); outline-offset: -2px; }
+.pr-pf-kind { position: absolute; top: 8px; left: 8px; background: rgba(0, 0, 0, .68); color: #fff; font: 700 .7rem var(--font-body); padding: 3px 9px; border-radius: 999px; backdrop-filter: blur(2px); }
+.pr-pf-play { position: absolute; right: 10px; bottom: 10px; width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, .92); color: var(--orange-dark); display: grid; place-items: center; font-size: 1rem; padding-left: 3px; box-shadow: 0 2px 8px rgba(0, 0, 0, .3); }
+.pr-pf-ph { display: grid; place-items: center; width: 100%; aspect-ratio: 640 / 795; font-size: 3rem; background: var(--orange-soft); }
+.pr-pf-go { justify-self: start; margin-top: 4px; font: 800 .82rem var(--font-body); color: var(--orange-dark); text-decoration: none; }
+.pr-pf-go:hover { text-decoration: underline; }

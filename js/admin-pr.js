@@ -88,7 +88,7 @@ window.VOSB_ADMIN_PR = function (X) {
     const a = await attention(force), n = a ? a.total : 0;
     $$("[data-badge='ads']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); });
   }
-  const TABS = [["ads", "Ads", "#/ads"], ["orders", "PR orders", "#/pr"], ["subs", "Subscriptions", "#/pr/subs"], ["customers", "Customers", "#/pr/customers"], ["revenue", "Revenue & charges", "#/pr/revenue"], ["schedule", "Schedule", "#/pr/schedule"], ["services", "Services", "#/pr/services"], ["coupons", "Coupons", "#/pr/coupons"], ["campaigns", "Free campaigns", "#/pr/campaigns"], ["settings", "Page & stats", "#/pr/settings"]];
+  const TABS = [["ads", "Ads", "#/ads"], ["orders", "PR orders", "#/pr"], ["subs", "Subscriptions", "#/pr/subs"], ["customers", "Customers", "#/pr/customers"], ["revenue", "Revenue & charges", "#/pr/revenue"], ["schedule", "Schedule", "#/pr/schedule"], ["services", "Services", "#/pr/services"], ["coupons", "Coupons", "#/pr/coupons"], ["campaigns", "Free campaigns", "#/pr/campaigns"], ["work", "Our work", "#/pr/work"], ["settings", "Page & stats", "#/pr/settings"]];
   const tabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Ads and PR">${TABS.map(([k, t, h]) => `<a href="${h}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${k === "orders" && attn && attn.total ? `<i>${attn.total > 99 ? "99+" : attn.total}</i>` : ""}${k === "subs" && attn && attn.sub ? `<i>${attn.sub}</i>` : ""}</a>`).join("")}</div>`;
 
   const handles = (h) => h === "pr" || h === "subs" || h.indexOf("pr/") === 0 || h === "company-coupons" || h === "company-customers" || h === "people-customers";
@@ -104,6 +104,7 @@ window.VOSB_ADMIN_PR = function (X) {
     if (h === "pr/coupons") return viewCoupons(view, "pr");
     if (h === "company-coupons") return viewCoupons(view, "listing");
     if (h === "pr/campaigns") return viewCampaigns(view);
+    if (h === "pr/work") return viewWork(view);
     if (h === "pr/settings") return viewSettings(view);
     location.hash = "#/pr";
   }
@@ -761,6 +762,92 @@ window.VOSB_ADMIN_PR = function (X) {
       if (row.starts_at && row.ends_at && row.ends_at <= row.starts_at) throw new Error("The end must be after the start.");
       if (n) must(await sb.from("pr_campaigns").insert(row)); else must(await sb.from("pr_campaigns").update(row).eq("id", c.id));
     } });
+  }
+
+  /* ---------------- OUR WORK (samples shown on /pr under "Our work & how it performs") ---------------- */
+  const WK = { graphic: ["🖼️", "Graphic post"], reel: ["🎬", "Reel / video"], article: ["📰", "Article"], event: ["🎤", "Event"], other: ["✨", "Other"] };
+  async function viewWork(view) {
+    bind(view);
+    view.innerHTML = head("Our work") + tabs("work") + loadingCard();
+    let rows;
+    try { rows = must(await sb.from("pr_work").select("*").order("sort").order("posted_on", { ascending: false, nullsFirst: false }).order("created_at", { ascending: false })) || []; }
+    catch (e) { view.innerHTML = head("Our work") + tabs("work") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    attention(); refreshBadges();
+    const st = { removed: false };
+    const live = () => rows.filter((w) => !w.deleted_at);
+    view.innerHTML = head("Our work", `<button type="button" class="b b-orange" data-a="add">➕ Add work</button>`) + tabs("work") + `
+      <div class="msg info">These samples appear on /pr under <b>“Our work &amp; how it performs”</b> — a picture, the numbers and (if you add one) a link to the real post, reel or article. Add graphic posts, reels, articles or events, edit the numbers any time, and remove what you no longer want. <b>${live().filter((w) => w.active).length}</b> showing now (the page shows up to 24).</div>
+      <label class="chk" style="margin:0 2px 12px"><input type="checkbox" id="rm"> Show removed</label><div class="rows" id="list"></div>`;
+    const n = (v) => (v == null ? "" : Number(v).toLocaleString("en-IN"));
+    const paint = () => {
+      const l = rows.filter((w) => (st.removed ? !!w.deleted_at : !w.deleted_at)), act = live();
+      $("#list", view).innerHTML = l.length ? l.map((w) => {
+        const k = WK[w.kind] || WK.other, i = act.indexOf(w);
+        const mt = [w.views != null ? n(w.views) + " views" : "", w.reactions != null ? n(w.reactions) + " reactions" : "", w.comments != null ? n(w.comments) + " comments" : "", w.shares != null ? n(w.shares) + " shares" : ""].filter(Boolean);
+        return `<div class="row pr-row${w.active || w.deleted_at ? "" : " pr-off"}"><div class="th pr-wth">${w.image_url ? `<img src="${esc(w.image_url)}" alt="" loading="lazy">` : `<span aria-hidden="true">${k[0]}</span>`}</div>
+          <div class="ti"><h3>${esc(w.title_en)} ${pill(w.deleted_at ? "none" : w.active ? "verified" : "pending", w.deleted_at ? "removed" : w.active ? "showing" : "hidden")} <small>· ${k[0]} ${esc(k[1])}</small></h3>
+          <div class="meta"><span>${esc(w.title_bn)}</span>${w.posted_on ? `<span>${esc(fmtDay(w.posted_on))}</span>` : ""}${mt.length ? `<span>${esc(mt.join(" · "))}</span>` : `<span class="muted">no numbers</span>`}${w.link_url ? `<span><a href="${esc(safeHref(w.link_url))}" target="_blank" rel="noopener noreferrer">Open link ↗</a></span>` : `<span class="muted">no link</span>`}</div></div>
+          <div class="acts">${w.deleted_at ? `<button type="button" class="b b-green b-sm" data-a="restore" data-id="${esc(w.id)}">Restore</button>` : `${st.removed ? "" : `<button type="button" class="b b-ghost b-sm" data-a="up" data-id="${esc(w.id)}" aria-label="Move earlier"${i <= 0 ? " disabled" : ""}>▲</button><button type="button" class="b b-ghost b-sm" data-a="down" data-id="${esc(w.id)}" aria-label="Move later"${i < 0 || i >= act.length - 1 ? " disabled" : ""}>▼</button>`}<button type="button" class="b b-line b-sm" data-a="toggle" data-id="${esc(w.id)}">${w.active ? "Hide" : "Show"}</button><button type="button" class="b b-line b-sm" data-a="edit" data-id="${esc(w.id)}">Edit</button><button type="button" class="b b-ghost b-sm pr-danger" data-a="remove" data-id="${esc(w.id)}">Remove</button>`}</div></div>`;
+      }).join("") : `<div class="empty"><b>${st.removed ? "Nothing removed" : "No work added yet"}</b>${st.removed ? "" : "Add your first sample with “Add work”. With none, the section on /pr only shows the directory logos."}</div>`;
+    };
+    paint();
+    $("#rm", view).addEventListener("change", (e) => { st.removed = e.target.checked; paint(); });
+    const reload = async () => { const y = window.scrollY; await viewWork(view); window.scrollTo(0, y); };
+    const byId = (id) => rows.find((w) => w.id === id);
+    const upd = async (id, patch) => must(await sb.from("pr_work").update(Object.assign({ updated_at: new Date().toISOString() }, patch)).eq("id", id));
+    view._h.toggle = (b) => busy(b, async () => { const w = byId(b.dataset.id); await upd(w.id, { active: !w.active }); await reload(); });
+    view._h.remove = (b) => busy(b, async () => { if (!(await modal({ title: "Remove this work?", body: "It disappears from /pr. You can bring it back with “Show removed” → Restore.", ok: "Remove", danger: true }))) return; await upd(b.dataset.id, { deleted_at: new Date().toISOString(), active: false }); await reload(); });
+    view._h.restore = (b) => busy(b, async () => { await upd(b.dataset.id, { deleted_at: null }); await reload(); });
+    const move = (b, dir) => busy(b, async () => {
+      const act = live(), i = act.findIndex((w) => w.id === b.dataset.id), j = i + dir; if (i < 0 || j < 0 || j >= act.length) return;
+      const o = act.slice(); [o[i], o[j]] = [o[j], o[i]];
+      for (let k = 0; k < o.length; k++) { if (o[k].sort !== (k + 1) * 10) await upd(o[k].id, { sort: (k + 1) * 10 }); }
+      await reload();
+    });
+    view._h.up = (b) => move(b, -1); view._h.down = (b) => move(b, 1);
+    view._h.add = () => workForm(null, live().length).then((ok) => ok && reload());
+    view._h.edit = (b) => workForm(byId(b.dataset.id), live().length).then((ok) => ok && reload());
+  }
+  function workForm(w, count) {
+    const nw = !w; w = w || { kind: "graphic", title_bn: "", title_en: "", image_url: "", link_url: "", posted_on: dhakaToday(), views: null, reactions: null, comments: null, shares: null, sort: (count + 1) * 10, active: true };
+    const html = `<div class="pr-two">${fld("w-k", "What is it?", sel("w-k", Object.keys(WK).map((k) => [k, WK[k][0] + " " + WK[k][1]]), w.kind))}${fld("w-d", "Date it was published", inp("w-d", w.posted_on || "", 'type="date"'))}</div>
+      <div class="pr-two">${fld("w-te", "Title (English) *", inp("w-te", w.title_en, 'maxlength="200"'))}${fld("w-tb", "Title (Bangla) *", inp("w-tb", w.title_bn, 'maxlength="200"'))}</div>
+      <div class="fld"><label for="w-img">Picture</label><div class="pr-wpick"><div class="pr-wprev" id="w-prev">${w.image_url ? `<img src="${esc(w.image_url)}" alt="">` : "<span>No picture</span>"}</div>
+        <div class="pr-wctl"><label class="b b-line b-sm" for="w-file">⬆ Upload a picture</label><input type="file" id="w-file" accept="image/*" hidden><button type="button" class="b b-ghost b-sm" id="w-clr">Clear</button>
+        <span class="hint" id="w-st">Portrait (4:5, e.g. 1080×1350) looks best. Big pictures are shrunk automatically.</span></div></div>
+        ${inp("w-img", w.image_url || "", 'maxlength="600" placeholder="…or paste a picture link (https://…)" inputmode="url"')}</div>
+      ${fld("w-lk", "Link to the post / reel / article (optional)", inp("w-lk", w.link_url || "", 'maxlength="600" inputmode="url" placeholder="https://www.facebook.com/…"'), "Visitors tap the picture to open it in a new tab.")}
+      <div class="pr-two">${fld("w-v", "Views", inp("w-v", w.views == null ? "" : w.views, 'inputmode="numeric"'), "leave empty to hide")}${fld("w-r", "Reactions", inp("w-r", w.reactions == null ? "" : w.reactions, 'inputmode="numeric"'))}</div>
+      <div class="pr-two">${fld("w-c", "Comments", inp("w-c", w.comments == null ? "" : w.comments, 'inputmode="numeric"'))}${fld("w-s", "Shares", inp("w-s", w.shares == null ? "" : w.shares, 'inputmode="numeric"'))}</div>
+      <div class="pr-two">${fld("w-o", "Order on the page", inp("w-o", w.sort, 'inputmode="numeric"'), "small number = first")}<div class="fld">${chk("w-on", "Show on /pr", w.active)}</div></div>
+      <p class="muted" style="margin:0">Keep the numbers honest — copy them from the platform’s own insights.</p>`;
+    return dialog({ title: nw ? "Add work" : "Edit work", html, wide: true, ok: nw ? "Add" : "Save",
+      onOpen: (bg) => {
+        const setPrev = (u) => { bg.querySelector("#w-prev").innerHTML = u ? `<img src="${esc(u)}" alt="">` : "<span>No picture</span>"; };
+        bg.querySelector("#w-img").addEventListener("change", (e) => setPrev(e.target.value.trim()));
+        bg.querySelector("#w-clr").addEventListener("click", () => { bg.querySelector("#w-img").value = ""; setPrev(""); });
+        bg.querySelector("#w-file").addEventListener("change", async (e) => {
+          const f = e.target.files && e.target.files[0], stx = bg.querySelector("#w-st"); if (!f) return;
+          if (!X.uploadImage) { stx.textContent = "Upload is not available here — paste a picture link instead."; return; }
+          stx.textContent = "Optimising & uploading…";
+          try { const u = await X.uploadImage(f, "pr-work"); bg.querySelector("#w-img").value = u; setPrev(u); stx.textContent = "Uploaded ✓"; }
+          catch (er) { stx.textContent = "Upload failed: " + errMsg(er); }
+          e.target.value = "";
+        });
+      },
+      onSave: async (bg) => {
+        let te = val(bg, "w-te"), tb = val(bg, "w-tb"); if (!te && !tb) throw new Error("Enter a title (at least in one language).");
+        te = te || tb; tb = tb || te;
+        const img = val(bg, "w-img"), lk = val(bg, "w-lk"), d = val(bg, "w-d"), sort = num(val(bg, "w-o"));
+        if (img && !/^(https:\/\/\S+|\/img\/pr\/[A-Za-z0-9._-]+)$/.test(img)) throw new Error("The picture link must start with https://");
+        if (lk && !/^https?:\/\/\S+$/.test(lk)) throw new Error("The link must start with http:// or https://");
+        if (d && !/^\d{4}-\d{2}-\d{2}$/.test(d)) throw new Error("Pick a valid date.");
+        const m = (id, label) => { const v = num(val(bg, id)); if (v != null && (!Number.isInteger(v) || v < 0 || v > 1e10)) throw new Error(label + " must be a whole number (or empty)."); return v; };
+        if (!Number.isInteger(sort)) throw new Error("Order must be a whole number.");
+        const row = { kind: val(bg, "w-k"), title_en: te, title_bn: tb, image_url: img || null, link_url: lk || null, posted_on: d || null, views: m("w-v", "Views"), reactions: m("w-r", "Reactions"), comments: m("w-c", "Comments"), shares: m("w-s", "Shares"), sort, active: val(bg, "w-on"), updated_at: new Date().toISOString() };
+        if (nw) must(await sb.from("pr_work").insert(row)); else must(await sb.from("pr_work").update(row).eq("id", w.id));
+      } });
   }
 
   /* ---------------- PAGE & STATS ---------------- */

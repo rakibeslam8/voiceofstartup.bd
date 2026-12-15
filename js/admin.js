@@ -462,7 +462,7 @@
   const CO = typeof window.VOSB_ADMIN_CO === "function" ? window.VOSB_ADMIN_CO({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
   /* Paid promotion (PR) control centre (js/admin-pr.js): orders, services, coupons, free campaigns, page stats */
   const COMP = typeof window.VOSB_ADMIN_COMP === "function" ? window.VOSB_ADMIN_COMP({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
-  const PR = typeof window.VOSB_ADMIN_PR === "function" ? window.VOSB_ADMIN_PR({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll, coTabs: (a) => (CO ? CO.tabsHtml(a) : ""), userTabs: (a) => (CO ? CO.userTabsHtml(a) : ""), tools: () => TL }) : null;
+  const PR = typeof window.VOSB_ADMIN_PR === "function" ? window.VOSB_ADMIN_PR({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll, uploadImage, coTabs: (a) => (CO ? CO.tabsHtml(a) : ""), userTabs: (a) => (CO ? CO.userTabsHtml(a) : ""), tools: () => TL }) : null;
   /* Help desk (js/admin-help.js): the pop-up help chat's conversations, automatic answers and settings */
   const HD = typeof window.VOSB_ADMIN_HELP === "function" ? window.VOSB_ADMIN_HELP({ sb, esc, toast, modal, fmtDT, fmtN, $, $$ }) : null;
   /* Company messages (js/admin-chat.js): every conversation between members and company owners, company by company */

@@ -1445,3 +1445,14 @@ html[data-theme="dark"] .pr-it.bad { background: #3a1613; }
 
 .modal .acts.pr-sacts { justify-content: flex-start; margin-top: 10px; gap: 8px; }
 @media (max-width: 560px) { .modal .acts.pr-sacts .b { flex: 1 1 auto; justify-content: center; } }
+
+/* Ads & PR → Our work */
+.pr-wth { width: 56px; height: 70px; border-radius: 8px; overflow: hidden; background: var(--soft, #f3f3f3); display: grid; place-items: center; flex: none; font-size: 1.6rem; }
+.pr-wth img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pr-wpick { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 8px; }
+.pr-wprev { width: 84px; height: 105px; border-radius: 10px; overflow: hidden; background: var(--soft, #f3f3f3); display: grid; place-items: center; flex: none; font-size: .75rem; color: var(--muted, #777); text-align: center; border: 1px dashed var(--line, #ccc); }
+.pr-wprev img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pr-wctl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; min-width: 0; }
+.pr-wctl .hint { flex-basis: 100%; }
+.pr-off { opacity: .6; }
+@media (max-width: 560px) { .pr-wpick { flex-direction: column; } .pr-wprev { width: 100%; height: 160px; } }

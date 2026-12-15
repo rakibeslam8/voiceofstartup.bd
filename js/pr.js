@@ -206,13 +206,30 @@
     { img: "post-nov15.jpg", d: "2026-11-15", v: 79870, r: 432, c: 18, s: 87, bn: "হাতে বানানো সুগন্ধি সাবান, যাচ্ছে নরসিংদী থেকে জাপানে", en: "Handmade scented soap from Narsingdi goes to Japan" },
   ];
   const LOGOS = [["pathao", "Pathao"], ["grameenphone", "Grameenphone"], ["bkash", "bKash"], ["walton", "Walton Group"], ["shikho", "Shikho"], ["nagad", "Nagad"], ["pran-rfl", "PRAN-RFL Group"], ["akij", "Akij Group"], ["aci", "ACI Limited"], ["chaldal", "Chaldal"]];
+  /* work samples come from the database (Admin → Ads & PR → Our work); PROOF is only the fallback if the page data has no "work" list */
+  const WORK_KINDS = { graphic: ["🖼️", "গ্রাফিক পোস্ট", "Graphic post", "পোস্ট দেখুন", "View post"], reel: ["🎬", "রিল / ভিডিও", "Reel / video", "রিল দেখুন", "Watch reel"], article: ["📰", "আর্টিকেল", "Article", "আর্টিকেল পড়ুন", "Read article"], event: ["🎤", "ইভেন্ট", "Event", "বিস্তারিত দেখুন", "See details"], other: ["✨", "কাজ", "Work", "দেখুন", "Open"] };
+  function workList() {
+    const w = st.pub && st.pub.work;
+    if (Array.isArray(w)) return w;
+    return PROOF.map((x) => ({ kind: "graphic", image_url: "/img/pr/" + x.img, title_bn: x.bn, title_en: x.en, posted_on: x.d, views: x.v, reactions: x.r, comments: x.c, shares: x.s }));
+  }
+  function workCard(x) {
+    const k = WORK_KINDS[x.kind] || WORK_KINDS.other, title = T(x.title_bn, x.title_en), link = x.link_url && /^https?:\/\//i.test(x.link_url) ? x.link_url : "";
+    const img = x.image_url ? `<img src="${esc(x.image_url)}" alt="${esc(title)}" loading="lazy" width="640" height="795">` : `<span class="pr-pf-ph" aria-hidden="true">${k[0]}</span>`;
+    const media = `<div class="pr-pf-img">${img}<span class="pr-pf-kind">${k[0]} ${esc(T(k[1], k[2]))}</span>${x.kind === "reel" ? `<span class="pr-pf-play" aria-hidden="true">▶</span>` : ""}</div>`;
+    const m = [];
+    if (x.views != null) m.push(`<b>${esc(compact(x.views))}</b> ${T("ভিউ", "views")}`);
+    if (x.reactions != null) m.push(`${nd(x.reactions)} ${T("রিঅ্যাকশন", "reactions")}`);
+    if (x.comments != null) m.push(`${nd(x.comments)} ${T("কমেন্ট", "comments")}`);
+    if (x.shares != null) m.push(`${nd(x.shares)} ${T("শেয়ার", "shares")}`);
+    return `<article class="pr-pf">${link ? `<a class="pr-pf-lnk" href="${esc(link)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">${media}</a>` : media}
+        <div class="pr-pf-b"><h3>${esc(title)}</h3>${x.posted_on ? `<p class="pr-pf-d">${esc(fmtD(x.posted_on))}</p>` : ""}${m.length ? `<p class="pr-pf-m">${m.join(" · ")}</p>` : ""}${link ? `<a class="pr-pf-go" href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(T(k[3], k[4]))} ↗</a>` : ""}</div></article>`;
+  }
   function proofHtml() {
-    const posts = PROOF.map((x) => `<article class="pr-pf"><img src="/img/pr/${x.img}" alt="${esc(T(x.bn, x.en))}" loading="lazy" width="640" height="795">
-        <div class="pr-pf-b"><h3>${esc(T(x.bn, x.en))}</h3><p class="pr-pf-d">${esc(fmtD(x.d))}</p>
-        <p class="pr-pf-m"><b>${esc(compact(x.v))}</b> ${T("ভিউ", "views")} · ${nd(x.r)} ${T("রিঅ্যাকশন", "reactions")} · ${nd(x.c)} ${T("কমেন্ট", "comments")} · ${nd(x.s)} ${T("শেয়ার", "shares")}</p></div></article>`).join("");
+    const posts = workList().map(workCard).join("");
     const logos = LOGOS.map((l) => `<li><img src="/img/pr/logos/${l[0]}.png" alt="${esc(l[1])}" loading="lazy" width="90" height="90"><span>${esc(l[1])}</span></li>`).join("");
-    return `<section class="pr-sec" id="proof" aria-labelledby="pr-h-proof"><div class="pr-sec-h"><h2 id="pr-h-proof">${T("আমাদের কাজ ও পারফরম্যান্স", "Our work & how it performs")}</h2><p>${T("আমাদের ফেসবুক পেজের সাম্প্রতিক পোস্ট — ভিউ ও ইনগেজমেন্ট মেটা (ফেসবুক) ইনসাইটস থেকে।", "Recent posts from our Facebook page — views and engagement from Meta (Facebook) insights.")}</p></div>
-      <div class="pr-pfs">${posts}</div>
+    return `<section class="pr-sec" id="proof" aria-labelledby="pr-h-proof"><div class="pr-sec-h"><h2 id="pr-h-proof">${T("আমাদের কাজ ও পারফরম্যান্স", "Our work & how it performs")}</h2><p>${T("আমাদের সাম্প্রতিক কাজ — পোস্ট, রিল ও আর্টিকেল। ভিউ ও ইনগেজমেন্ট সংশ্লিষ্ট প্ল্যাটফর্মের (মেটা/ফেসবুক) ইনসাইটস থেকে।", "Our recent work — posts, reels and articles. Views and engagement come from each platform’s own insights (Meta / Facebook).")}</p></div>
+      ${posts ? `<div class="pr-pfs">${posts}</div>` : ""}
       <div class="pr-sec-h" style="margin-top:28px"><h3 class="pr-h3">${T("যেসব কোম্পানি আমাদের ডিরেক্টরিতে আছে", "Companies featured in our directory")}</h3><p>${T("সম্পাদকীয় তালিকা — এরা আমাদের ক্লায়েন্ট বা পার্টনার নয়।", "Editorial listings — these are not our clients or partners.")}</p></div>
       <ul class="pr-logos">${logos}</ul></section>`;
   }
