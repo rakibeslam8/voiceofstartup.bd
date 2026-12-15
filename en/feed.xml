@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:33:10 GMT</lastBuildDate>
+    <item>
+      <title>UK, Norway PM warn of major AI incident within weeks; urge curbs on frontier models</title>
+      <link>https://www.voiceofstartup.bd/en/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</guid>
+      <pubDate>Tue, 15 Dec 2026 15:33:10 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>The British and Norwegian prime ministers use the G20 to press for global controls that their host has little appetite for</description>
+    </item>
     <item>
       <title>Terik, Global Krishi Bazar win &#39;GrowGreen Fund 2026&#39;</title>
       <link>https://www.voiceofstartup.bd/en/read/terik-global-krishi-bazar-win-growgreen-fund-2026</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 04:03:07 GMT</pubDate>
       <category>Market Insights</category>
       <description>The AI buildout goes on. Whether the haze hanging over the sector will clear anytime soon is another question.</description>
-    </item>
-    <item>
-      <title>The jobs in the AI line of fire</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-jobs-in-the-ai-line-of-fire</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-jobs-in-the-ai-line-of-fire</guid>
-      <pubDate>Tue, 15 Dec 2026 04:02:05 GMT</pubDate>
-      <category>Opportunities &amp; Resources</category>
-      <description>From legal assistants to logistics officers to web developers, the artificial intelligence revolution is upending a wide range of jobs -- even if few seem at immediate risk of disappearing completely.</description>
     </item>
   </channel>
 </rss>

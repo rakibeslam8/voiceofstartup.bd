@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:33:10 GMT</lastBuildDate>
+    <item>
+      <title>যুক্তরাজ্য, নরওয়ের প্রধানমন্ত্রী সপ্তাহের মধ্যে বড় এআই ঘটনার বিষয়ে সতর্ক করেছেন; সীমান্ত মডেলের উপর নিষেধাজ্ঞা আরোপ করা</title>
+      <link>https://www.voiceofstartup.bd/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</guid>
+      <pubDate>Tue, 15 Dec 2026 15:33:10 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ব্রিটিশ এবং নরওয়েজিয়ান প্রধানমন্ত্রীরা G20 ব্যবহার করে বৈশ্বিক নিয়ন্ত্রণের জন্য চাপ দেন যার জন্য তাদের আয়োজকদের সামান্য ক্ষুধা নেই</description>
+    </item>
     <item>
       <title>টেরিক, গ্লোবাল কৃষিবাজার &#39;গ্রোগ্রিন ফান্ড ২০২৬&#39; জিতেছে</title>
       <link>https://www.voiceofstartup.bd/read/terik-global-krishi-bazar-win-growgreen-fund-2026</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 04:03:07 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>এআই অবকাঠামো নির্মাণ চলছেই। তবে খাতটিকে ঘিরে থাকা ধোঁয়াশা শিগগির কাটবে কি না, সেটি ভিন্ন প্রশ্ন।</description>
-    </item>
-    <item>
-      <title>এআইয়ের নিশানায় যেসব চাকরি</title>
-      <link>https://www.voiceofstartup.bd/read/the-jobs-in-the-ai-line-of-fire</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-jobs-in-the-ai-line-of-fire</guid>
-      <pubDate>Tue, 15 Dec 2026 04:02:05 GMT</pubDate>
-      <category>সুযোগ ও কাজের তথ্য</category>
-      <description>আইন সহকারী থেকে লজিস্টিকস কর্মকর্তা বা ওয়েব ডেভেলপার—কৃত্রিম বুদ্ধিমত্তার বিপ্লব বহু পেশাকে ওলট-পালট করে দিচ্ছে, যদিও খুব কম চাকরিই এখনই পুরোপুরি হারিয়ে যাওয়ার ঝুঁকিতে আছে।</description>
     </item>
   </channel>
 </rss>

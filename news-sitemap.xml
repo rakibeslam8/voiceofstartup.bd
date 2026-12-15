@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:33:10.362Z</news:publication_date>
+      <news:title>যুক্তরাজ্য, নরওয়ের প্রধানমন্ত্রী সপ্তাহের মধ্যে বড় এআই ঘটনার বিষয়ে সতর্ক করেছেন; সীমান্ত মডেলের উপর নিষেধাজ্ঞা আরোপ করা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:33:10.362Z</news:publication_date>
+      <news:title>UK, Norway PM warn of major AI incident within weeks; urge curbs on frontier models</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/terik-global-krishi-bazar-win-growgreen-fund-2026</loc>
     <news:news>
       <news:publication>
