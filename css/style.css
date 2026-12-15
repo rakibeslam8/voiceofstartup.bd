@@ -2333,3 +2333,15 @@ html[data-theme="dark"] .mp-o small { background: #26272b; }
 /* unread count beside "Messages" in the account menu */
 .au-dd a .au-dot.au-ln, .st-links a .au-dot.au-ln { position: static; display: inline-block; margin-left: 6px; vertical-align: middle; box-shadow: none; }
 .st-links a .au-dot.au-ln { margin-left: auto; }
+
+/* ===== spacing pass (15 Dec 2026): a little more air between cards on phones (image cards, news cards, topic cards, company cards) ===== */
+@media (max-width: 760px) {
+  .lead-grid { gap: 14px; }
+  .post-grid { gap: 16px; }
+  .topics .cat-grid { gap: 12px; }
+  .mr-list { gap: 14px; }
+  .mail-grid, .what-grid { gap: 14px; }
+  body:has(#news-list) #news-list { gap: 14px; }
+  body:has(#latest) #latest { gap: 14px; }
+  #co-grid { gap: 16px; }
+}
