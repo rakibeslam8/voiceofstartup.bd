@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/terik-global-krishi-bazar-win-growgreen-fund-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:32:05.458Z</news:publication_date>
+      <news:title>টেরিক, গ্লোবাল কৃষিবাজার &#39;গ্রোগ্রিন ফান্ড ২০২৬&#39; জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/terik-global-krishi-bazar-win-growgreen-fund-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:32:05.458Z</news:publication_date>
+      <news:title>Terik, Global Krishi Bazar win &#39;GrowGreen Fund 2026&#39;</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-tells-money-changers-to-follow-dollar-pricing-cap</loc>
     <news:news>
       <news:publication>
@@ -1890,28 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T16:32:07.623Z</news:publication_date>
       <news:title>Bangladesh Bank signals further policy rate cut to boost business</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/key-economic-indexes-moving-in-positive-direction-khosru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:32:06.992Z</news:publication_date>
-      <news:title>অর্থনীতির প্রধান সূচকগুলো ইতিবাচক ধারায়: খসরু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/key-economic-indexes-moving-in-positive-direction-khosru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T15:32:06.992Z</news:publication_date>
-      <news:title>Key economic indexes moving in positive direction: Khosru</news:title>
     </news:news>
   </url>
 </urlset>

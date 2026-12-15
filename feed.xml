@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:04:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:32:05 GMT</lastBuildDate>
+    <item>
+      <title>টেরিক, গ্লোবাল কৃষিবাজার &#39;গ্রোগ্রিন ফান্ড ২০২৬&#39; জিতেছে</title>
+      <link>https://www.voiceofstartup.bd/read/terik-global-krishi-bazar-win-growgreen-fund-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/terik-global-krishi-bazar-win-growgreen-fund-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 15:32:05 GMT</pubDate>
+      <category>আন্তর্জাতিক স্টার্টআপ</category>
+      <description>টেরিক এবং গ্লোবাল কৃষি বাজার লিমিটেড পরিবেশগত চ্যালেঞ্জের উদ্ভাবনী সমাধানের জন্য যৌথভাবে &quot;গ্রোগ্রিন ফান্ড ২০২৬&quot; জিতেছে।</description>
+    </item>
     <item>
       <title>বাংলাদেশ ব্যাংক মানি চেঞ্জারদের ডলার প্রাইসিং ক্যাপ মেনে চলতে বলেছে</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-bank-tells-money-changers-to-follow-dollar-pricing-cap</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 04:02:05 GMT</pubDate>
       <category>সুযোগ ও কাজের তথ্য</category>
       <description>আইন সহকারী থেকে লজিস্টিকস কর্মকর্তা বা ওয়েব ডেভেলপার—কৃত্রিম বুদ্ধিমত্তার বিপ্লব বহু পেশাকে ওলট-পালট করে দিচ্ছে, যদিও খুব কম চাকরিই এখনই পুরোপুরি হারিয়ে যাওয়ার ঝুঁকিতে আছে।</description>
-    </item>
-    <item>
-      <title>সোনা বন্ধক রেখে ভারতের অর্থনীতি বাঁচানোর গল্প নিয়ে সিনেমা ‘গভর্নর’</title>
-      <link>https://www.voiceofstartup.bd/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</guid>
-      <pubDate>Tue, 15 Dec 2026 02:32:16 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>১৯৯১ সালে বৈদেশিক মুদ্রার সংকট মোকাবিলায় ৪৬ দশমিক ৯১ টন সোনা বন্ধক রেখেছিল ভারত। সেই সিদ্ধান্তের নেপথ্যে ছিলেন রিজার্ভ ব্যাংকের গভর্নর এস ভেঙ্কিটারামাণন।</description>
     </item>
   </channel>
 </rss>
