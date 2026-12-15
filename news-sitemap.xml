@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/midland-bank-wins-visa-award-for-fourth-consecutive-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:04:03.746Z</news:publication_date>
+      <news:title>মিডল্যান্ড ব্যাংক টানা চতুর্থবারের মতো ভিসা পুরস্কার জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/midland-bank-wins-visa-award-for-fourth-consecutive-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:04:03.746Z</news:publication_date>
+      <news:title>Midland Bank wins Visa award for fourth consecutive year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bkash-named-country-s-best-brand-for-8th-consecutive-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:03:06.869Z</news:publication_date>
+      <news:title>টানা ৮ম বছরে দেশের সেরা ব্র্যান্ডের তকমা পেল বিকাশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bkash-named-country-s-best-brand-for-8th-consecutive-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:03:06.869Z</news:publication_date>
+      <news:title>bKash named country’s best brand for 8th consecutive year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/business-stories-you-may-have-missed-today</loc>
     <news:news>
       <news:publication>
