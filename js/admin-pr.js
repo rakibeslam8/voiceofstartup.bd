@@ -807,7 +807,7 @@ window.VOSB_ADMIN_PR = function (X) {
   const lines = (t) => String(t || "").split(/\n/).map((x) => x.trim()).filter(Boolean);
   const perkLines = (perks) => (Array.isArray(perks) ? perks : []).map((x) => (x.en || "") + (x.bn ? " | " + x.bn : "")).join("\n");
   const readPerks = (t) => lines(t).slice(0, 12).map((l) => { const i = l.indexOf("|"); const en = (i < 0 ? l : l.slice(0, i)).trim(), bn = (i < 0 ? "" : l.slice(i + 1)).trim(); return { en: en || bn, bn: bn || en }; });
-  const itemRow = (it, svcs) => `<div class="pr-it" data-it><select class="sel" data-k="svc" aria-label="Service">${svcs.map((s) => `<option value="${esc(s.key)}"${s.key === it.svc ? " selected" : ""}>${esc(s.icon || "📣")} ${esc(s.name_en)}${s.deleted_at ? " (removed)" : ""}</option>`).join("")}</select><input class="inp" data-k="qty" inputmode="numeric" maxlength="4" value="${esc(it.qty == null ? 1 : it.qty)}" aria-label="How many per month"><button type="button" class="b b-ghost b-sm" data-ir>✕</button></div>`;
+  const itemRow = (it, svcs) => `<div class="pr-it" data-it><select class="sel" data-k="svc" aria-label="Service">${svcs.map((s) => `<option value="${esc(s.key)}"${s.key === it.svc ? " selected" : ""}>${esc(s.icon || "📣")} ${esc(s.name_en)}${s.deleted_at ? " (removed)" : ""}</option>`).join("")}</select><label class="pr-it-q"><span>How many a month</span><input class="inp" data-k="qty" inputmode="numeric" maxlength="4" value="${esc(it.qty == null ? 1 : it.qty)}"></label><button type="button" class="b b-ghost b-sm pr-it-x" data-ir aria-label="Remove this item">✕ <span>Remove</span></button></div>`;
   const itemsHtml = (items, svcs) => `<div class="pr-its" data-its>${(items || []).map((i) => itemRow(i, svcs)).join("")}</div><button type="button" class="b b-line b-sm" data-ia>➕ Add item</button>`;
   const bindItems = (bg, svcs) => bg.addEventListener("click", (e) => {
     const a = e.target.closest("[data-ia]"), r = e.target.closest("[data-ir]");
@@ -818,7 +818,11 @@ window.VOSB_ADMIN_PR = function (X) {
     const out = [], seen = new Set();
     bg.querySelectorAll("[data-it]").forEach((row) => {
       const svc = row.querySelector("[data-k=svc]").value, q = num(row.querySelector("[data-k=qty]").value);
-      if (!Number.isInteger(q) || q < 1 || q > 999) throw new Error("Each item needs a whole number from 1 to 999.");
+      row.classList.remove("bad");
+      if (!Number.isInteger(q) || q < 1 || q > 999) {
+        row.classList.add("bad"); const f = row.querySelector("[data-k=qty]"); f.focus(); row.scrollIntoView({ block: "center", behavior: "smooth" });
+        throw new Error("“" + row.querySelector("[data-k=svc]").selectedOptions[0].textContent.trim() + "”: type how many per month (a whole number, 1 to 999) — or press Remove.");
+      }
       if (seen.has(svc)) throw new Error("The same service is listed twice — combine them into one line.");
       seen.add(svc); out.push({ svc, qty: q });
     });
@@ -950,7 +954,7 @@ window.VOSB_ADMIN_PR = function (X) {
         <div class="pr-two">${fld("pl-te", "One-line tagline (English)", inp("pl-te", p.tag_en || "", 'maxlength="160"'))}${fld("pl-tb", "One-line tagline (Bangla)", inp("pl-tb", p.tag_bn || "", 'maxlength="160"'))}</div>
         ${fld("pl-it", "What the subscriber gets every month *", itemsHtml(p.items, live), "Pick a service and how many. Scheduled services (posts, reels, articles) are booked by the subscriber on real free days.")}
         ${fld("pl-pk", "Extra benefits (not counted, shown as ✓ lines)", txt("pl-pk", perkLines(p.perks), 3, 600), "One per line — English | বাংলা")}
-        <div class="pr-three">${fld("pl-s", "Seats (how many can subscribe)", inp("pl-s", p.seats == null ? "" : p.seats, 'inputmode="numeric" placeholder="empty = unlimited"'), "Protects your calendar")}${fld("pl-be", "Badge (English)", inp("pl-be", p.badge_en || "", 'maxlength="40" placeholder="Best value"'))}${fld("pl-bb", "Badge (Bangla)", inp("pl-bb", p.badge_bn || "", 'maxlength="40"'))}</div>
+        <div class="pr-three">${fld("pl-s", "Seats — empty = unlimited", inp("pl-s", p.seats == null ? "" : p.seats, 'inputmode="numeric" placeholder="unlimited"'), "Leave empty and anyone can subscribe. A number stops new people when all seats are taken (protects your calendar).")}${fld("pl-be", "Badge (English)", inp("pl-be", p.badge_en || "", 'maxlength="40" placeholder="Best value"'))}${fld("pl-bb", "Badge (Bangla)", inp("pl-bb", p.badge_bn || "", 'maxlength="40"'))}</div>
         <div class="pr-three">${fld("pl-o", "Order on the page", inp("pl-o", p.sort, 'inputmode="numeric"'), "Small number = first")}<div class="fld">${chk("pl-pop", "Highlight as “Popular”", p.popular)}</div><div class="fld">${chk("pl-on", "Show on /pr (plan is on)", p.active)}</div></div>`;
       return dialog({ title: n ? "New plan" : "Edit plan", html, wide: true, ok: n ? "Create plan" : "Save plan", onOpen: (bg) => bindItems(bg, live),
         onSave: async (bg) => {
@@ -1000,10 +1004,10 @@ window.VOSB_ADMIN_PR = function (X) {
       const s = bySub(b.dataset.id), br = s.brief || {}; let closer = null;
       const perHtml = s._p.map((q) => { const its = (q.items || []).map((i) => { const sv = svcBy[i.svc] || {}, u = (used[q.id] || {})[i.svc] || 0; return `<span>${esc(sv.icon || "📣")} ${u}/${i.qty} ${esc(sv.name_en || i.svc)}</span>`; }).join(" ");
         return `<div class="co-trow"><div class="ti"><h3>Month ${q.cycle} · ${esc(bdt(q.price))} ${pill(q.pay_status, PAY_L[q.pay_status] || q.pay_status)}</h3><div class="meta"><span>${esc(subDates(q))}</span>${q.pay_method ? `<span>${esc(q.pay_method)}</span>` : ""}${q.trx_id ? `<span>TrxID <b class="co-trx">${esc(q.trx_id)}</b></span>` : ""}${q.sender_msisdn ? `<span>from ${esc(q.sender_msisdn)}</span>` : ""}</div><div class="meta pr-use-line">${its}</div>${q.admin_note ? `<p class="muted co-sub">${esc(q.admin_note)}</p>` : ""}</div>
-          <div class="acts">${q.pay_status === "verified" ? "" : `<button type="button" class="b b-green b-sm" data-sx="ok" data-id="${esc(q.id)}">${q.pay_status === "pending" ? "Verify" : "Mark paid"}</button>`}${q.pay_status === "pending" ? `<button type="button" class="b b-line b-sm" data-sx="no" data-id="${esc(q.id)}">Reject</button>` : ""}<button type="button" class="b b-line b-sm" data-sx="edit" data-id="${esc(q.id)}">Edit month</button></div></div>`; }).join("");
+          <div class="acts pr-sacts">${q.pay_status === "verified" ? "" : `<button type="button" class="b b-green b-sm" data-sx="ok" data-id="${esc(q.id)}">${q.pay_status === "pending" ? "Verify" : "Mark paid"}</button>`}${q.pay_status === "pending" ? `<button type="button" class="b b-line b-sm" data-sx="no" data-id="${esc(q.id)}">Reject</button>` : ""}<button type="button" class="b b-line b-sm" data-sx="edit" data-id="${esc(q.id)}">Edit month</button></div></div>`; }).join("");
       const html = `<p><b>${esc(br.brand || br.name || "")}</b> · ${esc(s.user_email || "")}${br.phone ? " · " + esc(br.phone) : ""}<br><span class="muted"><code>${esc(s.sub_no)}</code> · ${esc(planName(s))} · joined ${esc(fmtDT(s.created_at))}</span></p>
         <div class="co-trows">${perHtml || `<p class="muted">No months yet.</p>`}</div>
-        <div class="acts" style="display:flex;gap:8px;margin:10px 0"><button type="button" class="b b-line b-sm" data-sx="addpaid">➕ Add next month — paid</button><button type="button" class="b b-line b-sm" data-sx="addunpaid">➕ Add next month — unpaid</button></div>
+        <div class="acts pr-sacts"><button type="button" class="b b-line b-sm" data-sx="addpaid">➕ Add next month — paid</button><button type="button" class="b b-line b-sm" data-sx="addunpaid">➕ Add next month — unpaid</button></div>
         <div class="pr-two">${fld("sm-s", "Subscription status", sel("sm-s", Object.entries(SUB_L), s.status), "Paused or cancelled = they cannot book new items.")}${fld("sm-n", "Message / note", txt("sm-n", s.admin_note || "", 2, 400), "Shown to the subscriber")}</div>
         ${chk("sm-d", "Remove this subscription (goes to Trash)", !!s.deleted_at)}`;
       dialog({ title: "Manage subscription", html, wide: true, ok: "Save", cls: "mo",
