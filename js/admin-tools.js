@@ -225,7 +225,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       ${sec("4. Traffic (bandwidth) — about 5 GB a month on Supabase, about 100 GB a month on GitHub Pages", `<p>How much data visitors download. The meter above cannot show this; look at <b>Settings → Usage</b> on the <a href="${SB}" target="_blank" rel="noopener noreferrer">Supabase dashboard</a> once a month.</p>${li([
           "<b>Supabase traffic full:</b> pages that load data can slow down or fail. Fix for free: ask me to make pages load less data (smaller lists, smaller images). If that is not enough, a bigger (paid) plan.",
           "<b>GitHub Pages traffic full:</b> the site can be paused for a while. Free fix: move the site files to Cloudflare Pages (free, unlimited bandwidth). One catch: Cloudflare’s free plan allows only 500 site builds a month, and this site is updated about 80 times a day (about 2,400 a month) by the automatic news publishing. So I would first have to make the site update less often, or you would need Cloudflare Pro ($25 a month, 5,000 builds). Ask me before you decide — it also needs a few clicks from you on the domain settings."])}`)}
-      ${sec("5. Background functions and e-mail", `<p>Supabase free allows about 500,000 background-function calls a month (news collection, translation, sending). The e-mail service you use for newsletters and notifications also has a daily sending limit. If news stops updating or e-mails stop going out, this is the first thing to check on the Supabase dashboard (Edge Functions) and in your e-mail service.</p>`)}
+      ${sec("5. Background functions and e-mail", `<p>Supabase free allows about 500,000 background-function calls a month (news collection, translation, sending). The e-mail service you use for newsletters and notifications also has a daily sending limit (Brevo free = 300 a day, shared by the newsletter, competition e-mails and help replies; the newsletter continues by itself every 15 minutes). If news stops updating or e-mails stop going out, this is the first thing to check on the Supabase dashboard (Edge Functions) and in your e-mail service.</p>`)}
       ${sec("6. When something stops working — what to do", li([
           "Open <b>Today</b>: if the meter is amber or red, follow the matching section above.",
           "Open the <a href=\"" + SB + "\" target=\"_blank\" rel=\"noopener noreferrer\">Supabase dashboard</a> → Settings → Usage to see traffic and function numbers.",
@@ -256,6 +256,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const autoBad = autoOn && autoDays !== null && (autoDays > 9 || !/^ok/.test(bcfg.last_status || ""));
     const lastBk = Number(lget("vosb-last-backup") || 0), bkDays = lastBk ? Math.floor((Date.now() - lastBk) / 864e5) : null;
     let helpWait = 0; try { const hs = must(await sb.rpc("admin_help_stats")) || {}; helpWait = Number(hs.waiting || 0); } catch (e) { /* help desk numbers are optional here */ }
+    let ms = {}; try { ms = must(await sb.rpc("admin_mail_status")) || {}; } catch (e) { /* needs update-98; the page works without it */ }
     let usageHtml = ""; try { await loadPlan(); usageHtml = usageCard(must(await sb.rpc("admin_usage_status"))); } catch (e) { /* the meter needs update-83; the page works without it */ }
     const cards = [
       ["Help chats waiting for your reply", helpWait, "#/help", "Visitors asked on the Competition / Company / Ads page and the auto-reply could not answer."],
@@ -277,6 +278,10 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       ["Competition: decisions saved but not published", t.comp_held, "#/comp", "Open the batch → Updates and press Publish preliminary results."],
       ["Competition e-mails that failed", t.comp_mail_failed, "#/comp", "Open a batch → Updates → Try the failed ones again."],
       ["Competition e-mails waiting to go out", t.comp_mail_queued, "#/comp", "If this stays high, e-mail may not be set up (Updates → E-mail copies)."],
+      ["Newsletter still going out", ms.nl_active, "#/newsletter", `${fmtN(ms.nl_sent || 0)} of ${fmtN(ms.nl_total || 0)} sent. It carries on by itself (daily limit permitting) — nothing to do.`],
+      ["Newsletter e-mails that failed", ms.nl_failed, "#/newsletter", "Open the newsletter and press “Retry the failed”."],
+      ["Help-desk e-mails waiting to go out", ms.help_queued, "#/help", "If this stays high, e-mail may not be set up yet (Newsletter page shows the setup steps)."],
+      ["Help-desk e-mails that failed", ms.help_failed, "#/help", "The address may be wrong; the reply is still in the chat."],
       ["News stories to review", inboxNew, "#/inbox", "New stories collected from your chosen sections — pick the ones to write about."]];
     const hot = cards.filter((c) => Number(c[1]) > 0), calm = cards.filter((c) => !(Number(c[1]) > 0));
     const card = (c) => `<a class="td-card${Number(c[1]) > 0 ? " hot" : ""}" href="${c[2]}"${c[4] ? ` data-open="${c[4]}"` : ""}><b>${fmtN(c[1] || 0)}</b><span>${esc(c[0])}</span>${c[3] && Number(c[1]) > 0 ? `<small>${esc(c[3])}</small>` : ""}</a>`;
@@ -297,6 +302,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         <div class="tile g"><small>Listing revenue</small><b>${esc(bdt(d.listing_revenue))}</b></div>
         <div class="tile"><small>Articles published</small><b>${fmtN(d.articles_published || 0)}</b></div>
         <div class="tile"><small>New PR orders</small><b>${fmtN(d.pr_orders || 0)}</b></div>
+        ${ms.sent_24h !== undefined ? `<div class="tile"><small>E-mails sent, last 24 hours</small><b>${fmtN(ms.sent_24h || 0)}</b></div>` : ""}
       </div>
       <div class="card td-mail"><div><b>Weekly summary e-mail</b><p class="muted">Every Sunday morning the numbers above are e-mailed to you automatically. Press the button to send one right now as a test.</p></div><button type="button" class="b b-line" id="td-mail">✉ Send test now</button></div>
       ${autoOn ? `<div class="card td-mail"><div><b>Automatic weekly backup</b><p class="muted">${autoDays === null ? "It is switched on but has not run yet — finish the GitHub step in Backup." : `Last export ${autoDays === 0 ? "today" : autoDays + " day" + (autoDays === 1 ? "" : "s") + " ago"} · ${fmtN(bcfg.last_rows || 0)} rows.`}${autoBad ? ` <b>${autoDays !== null && autoDays > 9 ? "No new backup for over 9 days — check it." : "The last run reported a problem."}</b>` : ""}</p></div><a class="b ${autoBad ? "b-orange" : "b-line"}" href="#/backup">Open Backup</a></div>`
