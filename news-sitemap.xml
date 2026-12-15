@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-bars-bundling-service-charges-with-import-bills</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:34:04.468Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংক আমদানি বিলের সাথে সার্ভিস চার্জ বান্ডলিং নিষিদ্ধ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-bars-bundling-service-charges-with-import-bills</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:34:04.468Z</news:publication_date>
+      <news:title>Bangladesh Bank bars bundling service charges with import bills</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-lamps-declared-10-percent-cash-dividend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:33:05.377Z</news:publication_date>
+      <news:title>বাংলাদেশ ল্যাম্পসের ১০ শতাংশ নগদ লভ্যাংশ ঘোষণা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-lamps-declared-10-percent-cash-dividend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:33:05.377Z</news:publication_date>
+      <news:title>Bangladesh Lamps declared 10 percent cash dividend</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-finance-ministry-has-asked-india-s-adani-to-pay-its-electricity-bi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:32:09.775Z</news:publication_date>
+      <news:title>ভারতের আদানির বিদ্যুৎ বিল পরিশোধ করতে বলেছে অর্থ মন্ত্রণালয়, আছে নানা শর্ত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-finance-ministry-has-asked-india-s-adani-to-pay-its-electricity-bi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:32:09.775Z</news:publication_date>
+      <news:title>The finance ministry has asked India&#39;s Adani to pay its electricity bill, with various conditions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/perplexity-reaches-35b-valuation-with-nvidia-backing</loc>
     <news:news>
       <news:publication>
@@ -1868,72 +1934,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T13:36:04.988Z</news:publication_date>
       <news:title>Tecno showcases three concepts for future smartphone cameras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/square-pharmaceuticals-launches-digital-ordering-platform-for-chemist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:35:04.729Z</news:publication_date>
-      <news:title>ওষুধের দোকানের জন্য ডিজিটাল অর্ডারিং প্ল্যাটফর্ম চালু করল স্কয়ার ফার্মা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/square-pharmaceuticals-launches-digital-ordering-platform-for-chemist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:35:04.729Z</news:publication_date>
-      <news:title>Square Pharmaceuticals launches digital ordering platform for chemist shops</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/kazi-farms-kitchen-named-top-frozen-food-brand-for-fifth-consecutive-y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:33:05.261Z</news:publication_date>
-      <news:title>টানা পঞ্চমবার দেশের সেরা হিমায়িত খাদ্য ব্র্যান্ড কাজী ফার্মস কিচেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/kazi-farms-kitchen-named-top-frozen-food-brand-for-fifth-consecutive-y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:33:05.261Z</news:publication_date>
-      <news:title>Kazi Farms Kitchen named top frozen food brand for fifth consecutive year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brandtalk-7-0-explores-how-brand-affinity-drives-business-growth</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:32:11.685Z</news:publication_date>
-      <news:title>ব্র্যান্ডের প্রতি টান কীভাবে ব্যবসা বাড়ায়, তা নিয়ে ব্র্যান্ডটক ৭.০</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brandtalk-7-0-explores-how-brand-affinity-drives-business-growth</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:32:11.685Z</news:publication_date>
-      <news:title>BrandTalk 7.0 explores how brand affinity drives business growth</news:title>
     </news:news>
   </url>
 </urlset>
