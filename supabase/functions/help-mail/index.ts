@@ -16,6 +16,16 @@ const PAGES: Record<string, string> = { "competition": "/competition", "list-you
 
 function parseFrom(from: string) { const m = /^\s*"?([^"<]*?)"?\s*<([^>]+)>\s*$/.exec(from || ""); return m ? { name: m[1].trim(), email: m[2].trim() } : { name: "", email: String(from || "").trim() }; }
 
+// Professional signature shown under every member e-mail (text only, no images, so it looks the same in every mail app).
+// Only the public contact address (editor@) is used — see claude/public-contact-emails.md.
+const SIG_HTML = `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:24px 0 0;border-top:2px solid #ff7522;width:100%"><tr><td style="padding-top:14px;font-family:Arial,Helvetica,sans-serif">
+    <div style="font-size:15px;font-weight:700;color:#111;line-height:1.3">Voice of Startup Bangladesh</div>
+    <div style="font-size:13px;color:#555;line-height:1.5;margin-top:2px">Bangladesh Startup &amp; Business News</div>
+    <div style="font-size:12px;color:#888;line-height:1.5">Verified insights · Funding updates · Founder stories</div>
+    <div style="font-size:13px;line-height:1.7;margin-top:8px;color:#333"><a href="https://www.voiceofstartup.bd" style="color:#d9570c;text-decoration:none;font-weight:600">www.voiceofstartup.bd</a> &nbsp;·&nbsp; <a href="mailto:editor@voiceofstartup.bd" style="color:#d9570c;text-decoration:none">editor@voiceofstartup.bd</a></div>
+    <div style="font-size:12px;line-height:1.7;color:#888"><a href="https://www.facebook.com/voiceofstartupbd" style="color:#666;text-decoration:none">Facebook</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/company/voiceofstartupbd/" style="color:#666;text-decoration:none">LinkedIn</a> &nbsp;|&nbsp; <a href="https://www.youtube.com/@voiceofstartup-bd/" style="color:#666;text-decoration:none">YouTube</a> &nbsp;|&nbsp; <a href="https://www.instagram.com/voiceofstartupbd/" style="color:#666;text-decoration:none">Instagram</a></div>
+  </td></tr></table>`;
+
 type Ov = { enabled?: boolean; subject_en?: string | null; subject_bn?: string | null; body_en?: string | null; body_bn?: string | null } | null;
 function page(m: { lang: string; page?: string | null; question?: string | null; body: string }, ov: Ov = null) {
   const bn = m.lang !== "en";
@@ -32,7 +42,8 @@ function page(m: { lang: string; page?: string | null; question?: string | null;
   <h2 style="margin:0 0 12px;font-size:19px;line-height:1.35;color:#111">${esc(T.h)}</h2>
   ${m.question ? `<p style="margin:0 0 4px;font-size:12px;color:#777">${esc(T.q)}</p><blockquote style="margin:0 0 16px;padding:8px 12px;border-left:3px solid #ddd;color:#555;font-size:14px;line-height:1.5;white-space:pre-line">${esc(m.question)}</blockquote>` : ""}
   <p style="margin:0 0 18px;font-size:15px;line-height:1.65;color:#222;white-space:pre-line">${esc(m.body)}</p>
-  <p style="margin:0 0 6px"><a href="${esc(link)}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(T.btn)}</a></p>
+  ${SIG_HTML}
+  <p style="margin:22px 0 6px"><a href="${esc(link)}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(T.btn)}</a></p>
   <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${esc(T.foot)}</p></div>`;
 }
 
