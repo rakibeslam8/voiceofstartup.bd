@@ -600,7 +600,7 @@
   }
 
   function markNav(r) {
-    const base = r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
+    const base = r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r === "subs" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
       : (r === "companies" || r.startsWith("companies/") || r.startsWith("company-messages/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "company-messages", "valuations", "deals"].includes(r)) ? "companies"
       : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));

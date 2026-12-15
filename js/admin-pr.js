@@ -79,7 +79,8 @@ window.VOSB_ADMIN_PR = function (X) {
     try {
       const rows = must(await sb.from("pr_orders").select("pay_status,kind,amount,status").is("deleted_at", null).in("status", ["new", "confirmed", "in_progress"])) || [];
       attn = { pay: rows.filter((o) => o.pay_status === "pending").length, quote: rows.filter((o) => o.kind === "quote" && o.amount == null && o.status === "new").length, fresh: rows.filter((o) => o.status === "new" && o.kind === "free").length };
-      attn.total = attn.pay + attn.quote + attn.fresh; attnAt = Date.now();
+      let sp = 0; try { const r = await sb.from("pr_sub_periods").select("id", { count: "exact", head: true }).eq("pay_status", "pending").eq("status", "open"); sp = (r && r.count) || 0; } catch (e) { /* optional */ }
+      attn.sub = sp; attn.total = attn.pay + attn.quote + attn.fresh + sp; attnAt = Date.now();
     } catch (e) { /* keep the last numbers */ }
     return attn;
   }
@@ -87,12 +88,13 @@ window.VOSB_ADMIN_PR = function (X) {
     const a = await attention(force), n = a ? a.total : 0;
     $$("[data-badge='ads']").forEach((b) => { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); });
   }
-  const TABS = [["ads", "Ads", "#/ads"], ["orders", "PR orders", "#/pr"], ["customers", "Customers", "#/pr/customers"], ["revenue", "Revenue & charges", "#/pr/revenue"], ["schedule", "Schedule", "#/pr/schedule"], ["services", "Services", "#/pr/services"], ["coupons", "Coupons", "#/pr/coupons"], ["campaigns", "Free campaigns", "#/pr/campaigns"], ["settings", "Page & stats", "#/pr/settings"]];
-  const tabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Ads and PR">${TABS.map(([k, t, h]) => `<a href="${h}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${k === "orders" && attn && attn.total ? `<i>${attn.total > 99 ? "99+" : attn.total}</i>` : ""}</a>`).join("")}</div>`;
+  const TABS = [["ads", "Ads", "#/ads"], ["orders", "PR orders", "#/pr"], ["subs", "Subscriptions", "#/pr/subs"], ["customers", "Customers", "#/pr/customers"], ["revenue", "Revenue & charges", "#/pr/revenue"], ["schedule", "Schedule", "#/pr/schedule"], ["services", "Services", "#/pr/services"], ["coupons", "Coupons", "#/pr/coupons"], ["campaigns", "Free campaigns", "#/pr/campaigns"], ["settings", "Page & stats", "#/pr/settings"]];
+  const tabs = (active) => `<div class="co-tabs" role="tablist" aria-label="Ads and PR">${TABS.map(([k, t, h]) => `<a href="${h}" role="tab" class="${k === active ? "on" : ""}" ${k === active ? 'aria-selected="true"' : ""}>${esc(t)}${k === "orders" && attn && attn.total ? `<i>${attn.total > 99 ? "99+" : attn.total}</i>` : ""}${k === "subs" && attn && attn.sub ? `<i>${attn.sub}</i>` : ""}</a>`).join("")}</div>`;
 
-  const handles = (h) => h === "pr" || h.indexOf("pr/") === 0 || h === "company-coupons" || h === "company-customers" || h === "people-customers";
+  const handles = (h) => h === "pr" || h === "subs" || h.indexOf("pr/") === 0 || h === "company-coupons" || h === "company-customers" || h === "people-customers";
   function render(h, view) {
     if (h === "pr") return viewOrders(view);
+    if (h === "pr/subs" || h === "subs") return viewSubs(view);
     if (h === "pr/customers") return viewCustomers(view);
     if (h === "company-customers") return viewCustomers(view, "co");      // same list, shown inside the Companies tabs
     if (h === "people-customers") return viewCustomers(view, "users");   // same list, shown inside the People tabs
@@ -181,7 +183,7 @@ window.VOSB_ADMIN_PR = function (X) {
       $("#cnt", view).textContent = `${l.length} order${l.length === 1 ? "" : "s"}`;
       $("#list", view).innerHTML = l.length ? l.map((o) => {
         const br = o.brief || {}, quote = o.kind === "quote" && o.amount == null;
-        const amt = quote ? `<span class="pill pr-pending">Needs price</span>` : o.kind === "free" ? pill("verified", "Free campaign") : `${esc(bdt(o.amount))}`;
+        const amt = quote ? `<span class="pill pr-pending">Needs price</span>` : o.kind === "free" ? pill("verified", "Free campaign") : o.kind === "subscription" ? pill("verified", "In subscription") : `${esc(bdt(o.amount))}`;
         return `<div class="row pr-row"><div class="th co-logo">${esc(ico[o.service_id] || "📣")}</div><div class="ti"><h3>${esc(o.service_name_en)}${o.qty > 1 ? " × " + o.qty : ""} <small>· ${amt}</small> ${pill(o.status, ORD_L[o.status])}${o.kind !== "free" && !quote ? " " + pill(o.pay_status, PAY_L[o.pay_status]) : ""}</h3>
           <div class="meta"><span><b>${esc(o.order_no)}</b></span><span>${esc(br.brand || "—")}</span><span>${esc(br.name || "")}</span><span>${br.phone ? `<a href="tel:${esc(br.phone)}">${esc(br.phone)}</a>` : ""}</span><span>${br.email ? `<a href="mailto:${esc(br.email)}">${esc(br.email)}</a>` : ""}</span><span>${esc(fmtDT(o.created_at))}</span></div>
           ${(bks[o.id] || []).length ? `<div class="meta"><span>📅 <b>Publish:</b> ${bks[o.id].map((b) => esc(fmtDayS(b.day))).join(" · ")}</span></div>` : ""}
@@ -555,7 +557,7 @@ window.VOSB_ADMIN_PR = function (X) {
     const tb = async () => (host === "co" && X.coTabs ? await X.coTabs("cust") : host === "users" && X.userTabs ? await X.userTabs("cust") : tabs("customers"));
     const tbHtml = await tb();
     view.innerHTML = head("Customers") + tbHtml + loadingCard();
-    let ords, lps, bks, cos, profs = [];
+    let ords, lps, bks, cos, profs = [], sps = [], sbs = [];
     const pre = window.VOSB_PR_OPEN || {}; window.VOSB_PR_OPEN = null;
     try {
       [ords, lps, bks, cos] = await Promise.all([
@@ -564,7 +566,8 @@ window.VOSB_ADMIN_PR = function (X) {
         fetchAll(() => sb.from("pr_bookings").select("order_id,day").order("day").order("id")),
         fetchAll(() => sb.from("companies").select("id,name").order("id"))]);
       ords = must(ords) || []; lps = must(lps) || []; bks = must(bks) || []; cos = must(cos) || [];
-      const ids = [...new Set(ords.map((o) => o.user_id).concat(lps.map((x) => x.user_id)).filter(Boolean))];
+      try { [sps, sbs] = await Promise.all([fetchAll(() => sb.from("pr_sub_periods").select("id,sub_id,cycle,price,pay_status,pay_method,trx_id,status,created_at,start_day,end_day").order("created_at", { ascending: false }).order("id")), fetchAll(() => sb.from("pr_subscriptions").select("id,sub_no,user_id,user_email,plan_name_en,brief,deleted_at").order("id"))]); sps = must(sps) || []; sbs = must(sbs) || []; } catch (e3) { sps = []; sbs = []; }
+      const ids = [...new Set(ords.map((o) => o.user_id).concat(lps.map((x) => x.user_id), sbs.map((x) => x.user_id)).filter(Boolean))];
       if (ids.length) { try { profs = must(await sb.from("profiles").select("id,full_name,phone").in("id", ids)) || []; } catch (e) { profs = []; } }
     } catch (e) { view.innerHTML = head("Customers") + tbHtml + errorCard(e); return; }
     if (!view.isConnected) return;
@@ -580,6 +583,14 @@ window.VOSB_ADMIN_PR = function (X) {
       const amt = o.kind === "free" ? 0 : Number(o.amount || 0);
       c.lines.push({ t: "pr", at: o.created_at, ref: o.order_no, title: o.service_name_en + (o.qty > 1 ? " × " + o.qty : ""), brand: br.brand || "", unit: o.unit_price, discount: Number(o.discount || 0), coupon: o.coupon_code, amount: o.kind === "quote" && o.amount == null ? null : amt, kind: o.kind, pay: o.pay_status, status: o.status, trx: o.trx_id, method: o.pay_method, dates: days[o.id] || [], dead });
       if (!dead) { if (o.pay_status === "verified" && o.kind !== "free") c.paid += amt; else if (o.kind === "paid" && amt > 0) c.due += amt; }
+    });
+    const sbById = {}; sbs.forEach((x) => (sbById[x.id] = x));
+    sps.forEach((q) => {
+      const s = sbById[q.sub_id]; if (!s || s.deleted_at) return;
+      const c = get(s.user_id, s.user_email), br = s.brief || {}, dead = q.status === "cancelled" || q.pay_status === "rejected";
+      if (!c.name && br.name) c.name = br.name; if (!c.phone && br.phone) c.phone = br.phone; if (br.brand) c.brands.add(br.brand);
+      c.lines.push({ t: "pr", at: q.created_at, ref: s.sub_no + " · month " + q.cycle, title: "Subscription — " + (s.plan_name_en || "plan"), brand: br.brand || "", unit: q.price, discount: 0, coupon: "", amount: Number(q.price || 0), kind: "paid", pay: q.pay_status, status: q.status, trx: q.trx_id, method: q.pay_method, dates: [], dead });
+      if (!dead) { if (q.pay_status === "verified") c.paid += Number(q.price || 0); else c.due += Number(q.price || 0); }
     });
     lps.forEach((x) => {
       const c = get(x.user_id, x.user_email); if (!c.phone && x.sender_msisdn) c.phone = x.sender_msisdn;
@@ -606,7 +617,7 @@ window.VOSB_ADMIN_PR = function (X) {
         <select class="sel" id="cf" aria-label="Show"><option value="all">All customers</option><option value="paying">Paying customers only</option><option value="repeat">Bought 2+ services</option><option value="due"${st.f === "due" ? " selected" : ""}>Has unpaid / waiting</option></select></div>
       <p class="muted co-count" id="cnt" aria-live="polite"></p><div class="rows" id="list"></div>`;
     const lineHtml = (l) => `<tr><td>${esc(fmtDT(l.at))}</td><td><b>${esc(l.ref || "")}</b></td><td>${esc(l.title)}${l.brand && l.t === "pr" ? `<br><small class="muted">${esc(l.brand)}</small>` : ""}${(l.dates || []).length ? `<br><small>📅 ${l.dates.map((d) => esc(fmtDayS(d))).join(" · ")}</small>` : ""}</td>
-      <td class="n">${l.amount == null ? `<span class="pill pr-pending">Needs price</span>` : l.kind === "free" ? "Free" : esc(bdt(l.amount))}${l.discount ? `<br><small class="muted">${esc(l.coupon || "coupon")} −${esc(bdt(l.discount))}</small>` : ""}</td>
+      <td class="n">${l.amount == null ? `<span class="pill pr-pending">Needs price</span>` : l.kind === "free" ? "Free" : l.kind === "subscription" ? "In plan" : esc(bdt(l.amount))}${l.discount ? `<br><small class="muted">${esc(l.coupon || "coupon")} −${esc(bdt(l.discount))}</small>` : ""}</td>
       <td>${l.kind === "free" ? pill("verified", "Free campaign") : pill(l.pay === "verified" ? "verified" : l.pay === "pending" ? "pending" : l.pay === "rejected" ? "rejected" : "none", PAY_L[l.pay] || l.pay)}${l.trx ? `<br><small>${esc(String(l.method || "").toUpperCase())} <code class="co-trx">${esc(l.trx)}</code></small>` : ""}</td>
       <td>${l.t === "pr" ? pill(l.status, ORD_L[l.status] || l.status) : "Listing"}</td></tr>`;
     const paint = () => {
@@ -638,12 +649,13 @@ window.VOSB_ADMIN_PR = function (X) {
   async function viewRevenue(view) {
     bind(view);
     view.innerHTML = head("Revenue & charges") + tabs("revenue") + loadingCard();
-    let T, rows;
-    try { [T, rows] = await Promise.all([sb.rpc("admin_overview_totals"), sb.from("admin_charges").select("*").order("day", { ascending: false }).order("created_at", { ascending: false })]); T = must(T); rows = must(rows) || []; } catch (e) { view.innerHTML = head("Revenue & charges") + tabs("revenue") + errorCard(e); return; }
+    let T, rows, sper = [];
+    try { [T, rows, sper] = await Promise.all([sb.rpc("admin_overview_totals"), sb.from("admin_charges").select("*").order("day", { ascending: false }).order("created_at", { ascending: false }), sb.from("pr_sub_periods").select("price,paid_at,pay_status,status")]); T = must(T); rows = must(rows) || []; try { sper = must(sper) || []; } catch (e2) { sper = []; } } catch (e) { view.innerHTML = head("Revenue & charges") + tabs("revenue") + errorCard(e); return; }
     if (!view.isConnected) return;
     attention(); refreshBadges();
     const r = (T && T.revenue) || {}, st = { removed: false };
     const by = Array.isArray(r.by_service) ? r.by_service : [];
+    const sv = sper.filter((q) => q.pay_status === "verified" && q.status === "open"), subRev = sv.reduce((n, q) => n + Number(q.price || 0), 0), sub30 = sv.filter((q) => q.paid_at && Date.now() - new Date(q.paid_at).getTime() < 30 * 864e5).reduce((n, q) => n + Number(q.price || 0), 0), subWait = sper.filter((q) => q.pay_status === "pending" && q.status === "open").reduce((n, q) => n + Number(q.price || 0), 0);
     const prRev = Number(r.pr_verified || 0), pr30 = Number(r.pr_30d || 0), net = Number(r.pr_net != null ? r.pr_net : prRev - Number(r.charges_total || 0)), net30 = Number(r.pr_net_30d != null ? r.pr_net_30d : pr30 - Number(r.charges_30d || 0));
     view.innerHTML = head("Revenue & charges", `<button type="button" class="b b-orange" data-a="add">➕ Add ads / admin charge</button>`) + tabs("revenue") + `
       <div class="tiles">
@@ -657,6 +669,9 @@ window.VOSB_ADMIN_PR = function (X) {
         ${by.map((x) => `<div class="rv-r"><span>📣 ${esc(x.name)}</span><span class="muted">${fmtN(x.n)} order${x.n > 1 ? "s" : ""}</span><b>${esc(bdt(x.amount))}</b></div>`).join("")}
         ${by.length ? "" : `<div class="rv-r"><span class="muted">No paid PR orders yet</span><span></span><b>${esc(bdt(0))}</b></div>`}
         <div class="rv-r rv-sum"><span>PR &amp; ads revenue</span><span></span><b>${esc(bdt(prRev))}</b></div>
+        <div class="rv-r"><span>🗓️ Monthly subscriptions <a href="#/pr/subs">(open)</a></span><span class="muted">verified months · last 30 days ${esc(bdt(sub30))}</span><b>${esc(bdt(subRev))}</b></div>
+        <div class="rv-r rv-sum"><span>Total with subscriptions</span><span></span><b>${esc(bdt(prRev + subRev))}</b></div>
+        ${subWait ? `<div class="rv-r"><span class="muted">Subscription payments waiting to be verified</span><span></span><span class="muted">${esc(bdt(subWait))}</span></div>` : ""}
         <div class="rv-r"><span class="muted">Waiting to be verified (not counted yet)</span><span></span><span class="muted">${esc(bdt(r.pr_pending))}</span></div></div></div>
       <div class="card" style="margin-top:16px"><div class="sc-gh"><h2>Ads &amp; admin charges</h2><label class="chk" style="margin:0"><input type="checkbox" id="rm"> Show removed</label></div>
         <p class="muted" style="margin:0 0 6px">Ads / boost spend: ${esc(bdt(r.charges_ads))} · Admin charges: ${esc(bdt(r.charges_admin))} · Last 30 days: ${esc(bdt(r.charges_30d))}</p><div class="rows" id="list"></div></div>`;
@@ -779,6 +794,250 @@ window.VOSB_ADMIN_PR = function (X) {
         } catch (er) { pm.hidden = false; pm.textContent = errMsg(er); }
       });
     });
+  }
+
+
+  /* ---------------- SUBSCRIPTIONS (monthly plans) ----------------
+     Plans, subscribers, payments to check, renewals due and the on/off settings. Everything is changed through the database:
+     plans = pr_plans (admin-only table), subscribers = admin_sub_* functions (owner-only inside the database), settings = site_settings "pr_subs". */
+  const SUB_L = { pending: "Waiting for payment", active: "Active", paused: "Paused", cancelled: "Cancelled" };
+  const SUB_PILL = { pending: "pending", active: "verified", paused: "in_progress", cancelled: "cancelled" };
+  const subPill = (s) => pill(SUB_PILL[s] || "new", SUB_L[s] || s);
+  const SUB_MODES = [["subs", "Subscribers"], ["pay", "Payments"], ["due", "Renewals"], ["plans", "Plans"], ["set", "Settings"]];
+  const lines = (t) => String(t || "").split(/\n/).map((x) => x.trim()).filter(Boolean);
+  const perkLines = (perks) => (Array.isArray(perks) ? perks : []).map((x) => (x.en || "") + (x.bn ? " | " + x.bn : "")).join("\n");
+  const readPerks = (t) => lines(t).slice(0, 12).map((l) => { const i = l.indexOf("|"); const en = (i < 0 ? l : l.slice(0, i)).trim(), bn = (i < 0 ? "" : l.slice(i + 1)).trim(); return { en: en || bn, bn: bn || en }; });
+  const itemRow = (it, svcs) => `<div class="pr-it" data-it><select class="sel" data-k="svc" aria-label="Service">${svcs.map((s) => `<option value="${esc(s.key)}"${s.key === it.svc ? " selected" : ""}>${esc(s.icon || "📣")} ${esc(s.name_en)}${s.deleted_at ? " (removed)" : ""}</option>`).join("")}</select><input class="inp" data-k="qty" inputmode="numeric" maxlength="4" value="${esc(it.qty == null ? 1 : it.qty)}" aria-label="How many per month"><button type="button" class="b b-ghost b-sm" data-ir>✕</button></div>`;
+  const itemsHtml = (items, svcs) => `<div class="pr-its" data-its>${(items || []).map((i) => itemRow(i, svcs)).join("")}</div><button type="button" class="b b-line b-sm" data-ia>➕ Add item</button>`;
+  const bindItems = (bg, svcs) => bg.addEventListener("click", (e) => {
+    const a = e.target.closest("[data-ia]"), r = e.target.closest("[data-ir]");
+    if (a) { e.preventDefault(); const h = bg.querySelector("[data-its]"); const t = document.createElement("div"); t.innerHTML = itemRow({ svc: (svcs[0] || {}).key, qty: 1 }, svcs); h.appendChild(t.firstElementChild); }
+    else if (r) { e.preventDefault(); const row = r.closest("[data-it]"); if (row) row.remove(); }
+  });
+  const readItems = (bg) => {
+    const out = [], seen = new Set();
+    bg.querySelectorAll("[data-it]").forEach((row) => {
+      const svc = row.querySelector("[data-k=svc]").value, q = num(row.querySelector("[data-k=qty]").value);
+      if (!Number.isInteger(q) || q < 1 || q > 999) throw new Error("Each item needs a whole number from 1 to 999.");
+      if (seen.has(svc)) throw new Error("The same service is listed twice — combine them into one line.");
+      seen.add(svc); out.push({ svc, qty: q });
+    });
+    if (!out.length) throw new Error("Add at least one item.");
+    return out;
+  };
+  const subDates = (q) => (q.start_day ? `${fmtDayS(q.start_day)} → ${fmtDayS(q.end_day)} ${String(q.end_day).slice(0, 4)}` : "not started");
+  const daysBetween = (a, b) => Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 864e5);
+
+  async function viewSubs(view) {
+    bind(view);
+    view.innerHTML = head("Subscriptions") + tabs("subs") + loadingCard();
+    let plans, subs, pers, ords, svcs, groups, cfgRow;
+    try {
+      [plans, subs, pers, ords, svcs, groups, cfgRow] = await Promise.all([
+        sb.from("pr_plans").select("*").order("sort").order("created_at"),
+        fetchAll(() => sb.from("pr_subscriptions").select("*").order("created_at", { ascending: false }).order("id")),
+        fetchAll(() => sb.from("pr_sub_periods").select("*").order("created_at", { ascending: false }).order("id")),
+        fetchAll(() => sb.from("pr_orders").select("id,order_no,sub_id,sub_period_id,service_key,service_name_en,qty,status,deleted_at,created_at").not("sub_id", "is", null).order("created_at", { ascending: false }).order("id")),
+        sb.from("pr_services").select("key,name_en,icon,price,slot_group,deleted_at").order("sort").order("name_en"),
+        sb.from("pr_slot_groups").select("key,name_en,cap").order("sort"),
+        sb.from("site_settings").select("value").eq("key", "pr_subs").maybeSingle()]);
+      plans = must(plans) || []; subs = must(subs) || []; pers = must(pers) || []; ords = must(ords) || []; svcs = must(svcs) || []; groups = must(groups) || []; cfgRow = must(cfgRow);
+    } catch (e) { view.innerHTML = head("Subscriptions") + tabs("subs") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    attention(true).then(refreshBadges);
+    const cfg = (cfgRow && cfgRow.value) || {}, on = cfg.enabled === true;
+    const today = dhakaToday(), svcBy = {}; svcs.forEach((s) => (svcBy[s.key] = s));
+    const used = {}; ords.filter((o) => liveOrder(o) && o.sub_period_id).forEach((o) => { const k = o.sub_period_id; (used[k] = used[k] || {})[o.service_key] = (used[k][o.service_key] || 0) + Number(o.qty || 0); });
+    const perBySub = {}; pers.filter((q) => q.status === "open").forEach((q) => (perBySub[q.sub_id] = perBySub[q.sub_id] || []).push(q));
+    subs.forEach((s) => {
+      s._p = (perBySub[s.id] || []).sort((a, b) => b.cycle - a.cycle);
+      const ver = s._p.filter((q) => q.pay_status === "verified" && q.start_day);
+      s._cur = ver.find((q) => q.start_day <= today && today <= q.end_day) || null;
+      s._nxt = ver.filter((q) => q.start_day > today).sort((a, b) => (a.start_day < b.start_day ? -1 : 1))[0] || null;
+      s._due = s._p.find((q) => q.pay_status !== "verified") || null;
+      s._end = ver.map((q) => q.end_day).sort().pop() || null;
+    });
+    const planBy = {}; plans.forEach((p) => (planBy[p.id] = p));
+    const remindDays = Number(cfg.remind_days) || 5;
+    const st = { m: view._sm || "subs", q: "", s: "all", rm: false };
+    const pendingPay = pers.filter((q) => q.pay_status === "pending" && q.status === "open");
+    const dueRows = subs.filter((s) => !s.deleted_at && ["active", "paused"].includes(s.status) && !s._due && !s._nxt && s._end && daysBetween(today, s._end) <= remindDays).sort((a, b) => (a._end < b._end ? -1 : 1));
+    const modeCount = { pay: pendingPay.length, due: dueRows.length };
+    view.innerHTML = head("Subscriptions", `<span class="exp-row"><button type="button" class="b b-orange" data-a="sadd">➕ Add a subscriber</button><a class="b b-line" href="/pr#subscription" target="_blank" rel="noopener">Open on /pr ↗</a></span>`) + tabs("subs") + `
+      ${on ? "" : `<div class="msg warn"><b>Subscriptions are OFF.</b> Nobody sees the plans on /pr yet. Check your plans and prices first, then switch them on. <button type="button" class="b b-orange b-sm" data-a="turnon" style="margin-left:8px">Turn on now</button></div>`}
+      <div class="acts" style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px">${SUB_MODES.map(([k, t]) => `<button type="button" class="b b-sm ${st.m === k ? "b-orange" : "b-line"}" data-a="mode" data-k="${k}">${t}${modeCount[k] ? ` <i class="pr-n">${modeCount[k]}</i>` : ""}</button>`).join("")}</div>
+      <div id="body"></div>`;
+    const body = $("#body", view);
+    const reload = async () => { const y = window.scrollY; await viewSubs(view); window.scrollTo(0, y); };
+    const planName = (s) => s.plan_name_en || (planBy[s.plan_id] || {}).name_en || s.plan_key;
+    const usageHtml = (q) => (q ? (q.items || []).map((i) => { const u = (used[q.id] || {})[i.svc] || 0, sv = svcBy[i.svc] || {}; return `<span title="${esc(sv.name_en || i.svc)}">${esc(sv.icon || "📣")} ${u}/${i.qty}</span>`; }).join(" ") : "");
+    const waMsg = (s, q) => { const b = s.brief || {}; const nm = b.name || "there"; return `Hello ${nm}, your ${planName(s)} plan with Voice of Startup Bangladesh ${q ? "ends on " + fmtDayS(q.end_day) + "." : "has ended."} To keep your monthly items, please renew (${bdt(planBy[s.plan_id] ? planBy[s.plan_id].price : s.price)}): https://www.voiceofstartup.bd/pr#subs\nআসসালামু আলাইকুম ${nm}, আপনার ${s.plan_name_bn || planName(s)} প্ল্যান ${q ? fmtDayS(q.end_day) + " তারিখে শেষ হচ্ছে" : "শেষ হয়ে গেছে"}। নবায়ন করতে: https://www.voiceofstartup.bd/pr#subs`; };
+
+    const paintSubs = () => {
+      const q = st.q.toLowerCase();
+      const l = subs.filter((s) => (st.rm ? !!s.deleted_at : !s.deleted_at) && (st.s === "all" || s.status === st.s || (st.s === "ended" && !s._cur && s._end && !s._nxt)) && (!q || [s.sub_no, s.user_email, planName(s), (s.brief || {}).brand, (s.brief || {}).name, (s.brief || {}).phone].join(" ").toLowerCase().includes(q)));
+      const active = subs.filter((s) => !s.deleted_at && s._cur).length, mrr = subs.filter((s) => !s.deleted_at && s._cur && s.status === "active").reduce((n, s) => n + Number(s._cur.price || 0), 0);
+      body.innerHTML = `<div class="tiles"><div class="tile g"><small>Running now</small><b>${fmtN(active)}</b></div><div class="tile"><small>Monthly income now</small><b>${esc(bdt(mrr))}</b></div><div class="tile r"><small>Payments to check</small><b>${fmtN(pendingPay.length)}</b></div><div class="tile k"><small>Renewals due</small><b>${fmtN(dueRows.length)}</b></div></div>
+        <div class="co-filters pr-filters"><input class="inp" id="sq" type="search" placeholder="Search name, brand, e-mail, SUB number…" value="${esc(st.q)}" aria-label="Search subscribers"><select class="sel" id="ss" aria-label="Status">${[["all", "All"], ["active", "Active"], ["pending", "Waiting for payment"], ["paused", "Paused"], ["cancelled", "Cancelled"], ["ended", "Month ended"]].map(([v, t]) => `<option value="${v}"${st.s === v ? " selected" : ""}>${t}</option>`).join("")}</select><label class="chk" style="margin:0"><input type="checkbox" id="rm"${st.rm ? " checked" : ""}> Show removed</label></div>
+        <div class="rows">${l.length ? l.map((s) => { const b = s.brief || {}, c = s._cur; return `<div class="row pr-row"><div class="th co-logo">🗓️</div><div class="ti"><h3>${esc(b.brand || b.name || s.user_email || "Subscriber")} <small>· ${esc(planName(s))}</small> ${subPill(s.status)}${s._due ? ` ${pill(s._due.pay_status, "Month " + s._due.cycle + ": " + (PAY_L[s._due.pay_status] || s._due.pay_status))}` : ""}</h3>
+          <div class="meta"><span><code>${esc(s.sub_no)}</code></span><span>${esc(s.user_email || "")}</span>${b.phone ? `<span>${esc(b.phone)}</span>` : ""}<span>${c ? `Month ${c.cycle}: ${esc(subDates(c))} · ${daysBetween(today, c.end_day)} day(s) left` : s._nxt ? "Starts " + esc(fmtDayS(s._nxt.start_day)) : s._end ? "Ended " + esc(fmtDayS(s._end)) : "Not paid yet"}</span></div>${c ? `<div class="meta pr-use-line">${usageHtml(c)}</div>` : ""}</div>
+          <div class="acts"><button type="button" class="b b-line b-sm" data-a="sman" data-id="${esc(s.id)}">Manage</button></div></div>`; }).join("") : `<div class="empty"><b>${subs.length ? "No match" : "No subscribers yet"}</b>${subs.length ? "" : "People appear here when they subscribe on /pr. You can also add one yourself."}</div>`}</div>`;
+      $("#sq", view).addEventListener("input", (e) => { st.q = e.target.value; clearTimeout(view._sqt); view._sqt = setTimeout(() => { paintSubs(); const i = $("#sq", view); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }, 250); });
+      $("#ss", view).addEventListener("change", (e) => { st.s = e.target.value; paintSubs(); });
+      $("#rm", view).addEventListener("change", (e) => { st.rm = e.target.checked; paintSubs(); });
+    };
+    const paintPay = () => {
+      body.innerHTML = `<div class="msg info">Match each TrxID in your bKash app, then press <b>Verify</b>. The month starts the day you verify (or right after the current month ends) and the subscriber is notified.</div><div class="rows">${pendingPay.length ? pendingPay.map((q) => { const s = subs.find((x) => x.id === q.sub_id) || {}, b = s.brief || {}; return `<div class="row pr-row"><div class="th co-logo">💳</div><div class="ti"><h3>${esc(bdt(q.price))} <small>· ${esc(b.brand || b.name || s.user_email || "")} · ${esc(planName(s))} · month ${q.cycle}</small></h3>
+          <div class="meta"><span><code>${esc(s.sub_no || "")}</code></span><span>${esc(q.pay_method || "")}</span>${q.sender_msisdn ? `<span>from ${esc(q.sender_msisdn)}</span>` : ""}<span>TrxID <b class="co-trx">${esc(q.trx_id || "—")}</b> ${copyBtn(q.trx_id, "TrxID")}</span><span>${esc(fmtDT(q.updated_at || q.created_at))}</span></div></div>
+          <div class="acts"><button type="button" class="b b-green b-sm" data-a="pverify" data-id="${esc(q.id)}">Verify</button><button type="button" class="b b-line b-sm" data-a="preject" data-id="${esc(q.id)}">Reject</button></div></div>`; }).join("") : `<div class="empty"><b>Nothing to check</b>New payments show here.</div>`}</div>`;
+    };
+    const paintDue = () => {
+      body.innerHTML = `<div class="msg info">Subscribers whose month ends within <b>${remindDays}</b> day(s) (or has ended) and who have not renewed. They also get an automatic bell reminder every morning. Change the days in <b>Settings</b>.</div><div class="rows">${dueRows.length ? dueRows.map((s) => { const b = s.brief || {}, q = s._p.find((x) => x.end_day === s._end && x.pay_status === "verified"), dl = daysBetween(today, s._end); return `<div class="row pr-row"><div class="th co-logo">⏰</div><div class="ti"><h3>${esc(b.brand || b.name || s.user_email || "")} <small>· ${esc(planName(s))}</small> ${pill(dl < 0 ? "rejected" : "pending", dl < 0 ? "Ended " + Math.abs(dl) + " day(s) ago" : dl === 0 ? "Ends today" : dl + " day(s) left")}</h3>
+          <div class="meta"><span><code>${esc(s.sub_no)}</code></span><span>${esc(s.user_email || "")}</span>${b.phone ? `<span><a href="https://wa.me/${esc(String(b.phone).replace(/[^\d]/g, "").replace(/^0/, "880"))}" target="_blank" rel="noopener">WhatsApp ${esc(b.phone)}</a></span>` : ""}<span>Ends ${esc(fmtDayS(s._end))} ${esc(String(s._end).slice(0, 4))}</span></div></div>
+          <div class="acts"><button type="button" class="b b-line b-sm" data-a="rcopy" data-id="${esc(s.id)}" data-q="${esc(q ? q.id : "")}">Copy reminder</button><button type="button" class="b b-green b-sm" data-a="rpaid" data-id="${esc(s.id)}">Renewed &amp; paid</button></div></div>`; }).join("") : `<div class="empty"><b>No renewals due</b>Nobody needs a reminder right now.</div>`}</div>`;
+    };
+    const capacity = () => {
+      const act = plans.filter((p) => p.active && !p.deleted_at), unl = act.some((p) => p.seats == null);
+      const gsum = {}; act.forEach((p) => (p.items || []).forEach((i) => { const sv = svcBy[i.svc]; if (!sv || !sv.slot_group || p.seats == null) return; gsum[sv.slot_group] = (gsum[sv.slot_group] || 0) + p.seats * Number(i.qty || 0); }));
+      const rows = groups.filter((g) => gsum[g.key]).map((g) => { const cap = Number(g.cap || 1) * 30, u = gsum[g.key], pct = Math.round((u / cap) * 100); return `<div class="rv-r"><span>📅 ${esc(g.name_en)}</span><span class="muted">${u} of ${cap} slots a month if every seat is sold</span><b class="${pct > 100 ? "pr-over" : ""}">${pct}%</b></div>`; });
+      return `<div class="card"><h2>Capacity check</h2><p class="muted" style="margin-top:-6px">If every seat of every switched-on plan is sold, how much of your 30-day calendar do subscribers use? Over 100% means you cannot deliver everything.</p><div class="rv-tab">${rows.join("") || `<div class="rv-r"><span class="muted">No plan with seats and scheduled items yet</span><span></span><b>—</b></div>`}</div>${unl ? `<p class="muted">A plan without a seat limit is not counted here.</p>` : ""}</div>`;
+    };
+    const paintPlans = () => {
+      const l = plans.filter((p) => (st.rm ? !!p.deleted_at : !p.deleted_at));
+      body.innerHTML = `<div class="msg info"><b>Plans are templates.</b> Changing a plan changes <b>new subscribers and the next renewals</b> only — the month a person already paid keeps what they bought. To change someone’s current month, open them in Subscribers → Manage → Edit month. Plans are saved switched <b>off</b>; turn one on to show it on /pr.</div>
+        <div class="acts" style="display:flex;gap:10px;align-items:center;margin:0 0 12px"><button type="button" class="b b-orange" data-a="padd">➕ New plan</button><label class="chk" style="margin:0"><input type="checkbox" id="rm"${st.rm ? " checked" : ""}> Show removed plans</label></div>
+        <div class="rows">${l.length ? l.map((p) => { const taken = subs.filter((s) => s.plan_id === p.id && !s.deleted_at && ["pending", "active", "paused"].includes(s.status)).length; return `<div class="row pr-row"><div class="th co-logo">🗓️</div><div class="ti"><h3>${esc(p.name_en)} <small>· ${esc(bdt(p.price))} / ${p.period_days} days</small> ${p.active ? pill("verified", "On") : pill("none", "Off")}${p.popular ? ` ${pill("new", "Popular")}` : ""}</h3>
+          <div class="meta"><span>${esc(p.name_bn)}</span><span>key: <code>${esc(p.key)}</code></span><span>${p.seats == null ? "unlimited seats" : taken + " of " + p.seats + " seats taken"}</span><span>order ${p.sort}</span></div>
+          <div class="meta pr-use-line">${(p.items || []).map((i) => { const sv = svcBy[i.svc] || {}; return `<span>${esc(sv.icon || "📣")} ${i.qty} × ${esc(sv.name_en || i.svc)}</span>`; }).join(" ")}${(p.perks || []).map((x) => `<span>✓ ${esc(x.en)}</span>`).join(" ")}</div></div>
+          <div class="acts">${p.deleted_at ? `<button type="button" class="b b-green b-sm" data-a="pres" data-id="${esc(p.id)}">Restore</button>` : `<button type="button" class="b b-line b-sm" data-a="ptoggle" data-id="${esc(p.id)}">${p.active ? "Turn off" : "Turn on"}</button><button type="button" class="b b-line b-sm" data-a="pedit" data-id="${esc(p.id)}">Edit</button><button type="button" class="b b-ghost b-sm" data-a="prem" data-id="${esc(p.id)}">Remove</button>`}</div></div>`; }).join("") : `<div class="empty"><b>${st.rm ? "Nothing removed" : "No plans yet"}</b></div>`}</div>${st.rm ? "" : capacity()}`;
+      $("#rm", view).addEventListener("change", (e) => { st.rm = e.target.checked; paintPlans(); });
+    };
+    const paintSet = () => {
+      body.innerHTML = `<form class="card" id="cf" novalidate><h2>Subscription page settings</h2>
+        ${chk("c-on", "Subscriptions are open (plans, the Subscription button and the section show on /pr)", on)}
+        <div class="pr-two">${fld("c-te", "Section title (English)", inp("c-te", cfg.title_en || "", 'maxlength="80"'))}${fld("c-tb", "Section title (Bangla)", inp("c-tb", cfg.title_bn || "", 'maxlength="80"'))}</div>
+        <div class="pr-two">${fld("c-ie", "Intro line (English)", txt("c-ie", cfg.intro_en || "", 2, 300))}${fld("c-ib", "Intro line (Bangla)", txt("c-ib", cfg.intro_bn || "", 2, 300))}</div>
+        <div class="pr-two">${fld("c-be", "Top button text (English)", inp("c-be", cfg.btn_en || "", 'maxlength="30"'))}${fld("c-bb", "Top button text (Bangla)", inp("c-bb", cfg.btn_bn || "", 'maxlength="30"'))}</div>
+        ${chk("c-bp", "Show the lowest price on the button (“from ৳1,500”)", cfg.btn_price !== false)}
+        <div class="pr-three">${fld("c-md", "Subscribers book at least … days ahead", inp("c-md", cfg.min_days_ahead == null ? 1 : cfg.min_days_ahead, 'inputmode="numeric"'), "0 = same day. Never earlier than the service’s own lead time.")}${fld("c-rd", "Renewal reminder: days before the end", inp("c-rd", cfg.remind_days == null ? 5 : cfg.remind_days, 'inputmode="numeric"'))}${fld("c-gd", "Seat grace after a month ends (days)", inp("c-gd", cfg.grace_days == null ? 7 : cfg.grace_days, 'inputmode="numeric"'), "A seat is held this long so they can renew.")}</div>
+        <div class="pr-two">${fld("c-re", "Rules under the plans (English)", txt("c-re", (cfg.rules_en || []).join("\n"), 5, 900), "One line each")}${fld("c-rb", "Rules under the plans (Bangla)", txt("c-rb", (cfg.rules_bn || []).join("\n"), 5, 900), "One line each")}</div>
+        <div class="msg err" hidden id="cm"></div><div class="acts"><button type="submit" class="b b-orange">Save</button></div></form>`;
+      $("#cf", view).addEventListener("submit", (e) => {
+        e.preventDefault(); const b = e.submitter || $("button[type=submit]", view), cm = $("#cm", view); cm.hidden = true;
+        busy(b, async () => {
+          const g = (id) => { const el = $("#" + id, view); return el.type === "checkbox" ? el.checked : el.value.trim(); };
+          try {
+            const iv = (id, lo, hi, label) => { const n = num(g(id)); if (!Number.isInteger(n) || n < lo || n > hi) throw new Error(label + " must be a whole number from " + lo + " to " + hi + "."); return n; };
+            const value = Object.assign({}, cfg, { enabled: g("c-on"), title_en: g("c-te"), title_bn: g("c-tb"), intro_en: g("c-ie"), intro_bn: g("c-ib"), btn_en: g("c-be"), btn_bn: g("c-bb"), btn_price: g("c-bp"), min_days_ahead: iv("c-md", 0, 60, "Days ahead"), remind_days: iv("c-rd", 0, 30, "Reminder days"), grace_days: iv("c-gd", 0, 60, "Grace days"), rules_en: lines(g("c-re")).slice(0, 8), rules_bn: lines(g("c-rb")).slice(0, 8) });
+            must(await sb.from("site_settings").upsert({ key: "pr_subs", value, updated_at: new Date().toISOString() }, { onConflict: "key" }));
+            toast(value.enabled ? "Saved — subscriptions are live on /pr" : "Saved — subscriptions are hidden on /pr", "ok"); await reload();
+          } catch (er) { cm.hidden = false; cm.textContent = errMsg(er); }
+        });
+      });
+    };
+    const paint = () => { view._sm = st.m; ({ subs: paintSubs, pay: paintPay, due: paintDue, plans: paintPlans, set: paintSet })[st.m](); };
+    paint();
+    const byPlan = (id) => plans.find((p) => p.id === id), bySub = (id) => subs.find((s) => s.id === id);
+    const rpc = async (name, args) => must(await sb.rpc(name, args));
+    view._h.mode = (b) => { st.m = b.dataset.k; st.rm = false; $$("[data-a=mode]", view).forEach((x) => { x.classList.toggle("b-orange", x === b); x.classList.toggle("b-line", x !== b); }); paint(); };
+    view._h.turnon = (b) => busy(b, async () => { must(await sb.from("site_settings").upsert({ key: "pr_subs", value: Object.assign({}, cfg, { enabled: true }), updated_at: new Date().toISOString() }, { onConflict: "key" })); toast("Subscriptions are live on /pr", "ok"); await reload(); });
+    /* plans */
+    const planForm = (p) => {
+      const n = !p; p = p || { key: "", name_en: "", name_bn: "", tag_en: "", tag_bn: "", price: "", period_days: 30, items: [], perks: [], seats: null, badge_en: "", badge_bn: "", popular: false, active: false, sort: 100 };
+      const live = svcs.filter((s) => !s.deleted_at || (p.items || []).some((i) => i.svc === s.key));
+      const html = `<div class="pr-two">${fld("pl-ne", "Name (English) *", inp("pl-ne", p.name_en, 'maxlength="80"'))}${fld("pl-nb", "Name (Bangla) *", inp("pl-nb", p.name_bn, 'maxlength="80"'))}</div>
+        <div class="pr-three">${fld("pl-k", "Key *", inp("pl-k", p.key, 'maxlength="30" placeholder="basic"' + (n ? "" : " disabled")), "a–z, 0–9, - _ (cannot change later)")}${fld("pl-p", "Price (৳) *", inp("pl-p", p.price, 'inputmode="decimal"'))}${fld("pl-d", "Days in a month", inp("pl-d", p.period_days, 'inputmode="numeric"'), "30 = one month")}</div>
+        <div class="pr-two">${fld("pl-te", "One-line tagline (English)", inp("pl-te", p.tag_en || "", 'maxlength="160"'))}${fld("pl-tb", "One-line tagline (Bangla)", inp("pl-tb", p.tag_bn || "", 'maxlength="160"'))}</div>
+        ${fld("pl-it", "What the subscriber gets every month *", itemsHtml(p.items, live), "Pick a service and how many. Scheduled services (posts, reels, articles) are booked by the subscriber on real free days.")}
+        ${fld("pl-pk", "Extra benefits (not counted, shown as ✓ lines)", txt("pl-pk", perkLines(p.perks), 3, 600), "One per line — English | বাংলা")}
+        <div class="pr-three">${fld("pl-s", "Seats (how many can subscribe)", inp("pl-s", p.seats == null ? "" : p.seats, 'inputmode="numeric" placeholder="empty = unlimited"'), "Protects your calendar")}${fld("pl-be", "Badge (English)", inp("pl-be", p.badge_en || "", 'maxlength="40" placeholder="Best value"'))}${fld("pl-bb", "Badge (Bangla)", inp("pl-bb", p.badge_bn || "", 'maxlength="40"'))}</div>
+        <div class="pr-three">${fld("pl-o", "Order on the page", inp("pl-o", p.sort, 'inputmode="numeric"'), "Small number = first")}<div class="fld">${chk("pl-pop", "Highlight as “Popular”", p.popular)}</div><div class="fld">${chk("pl-on", "Show on /pr (plan is on)", p.active)}</div></div>`;
+      return dialog({ title: n ? "New plan" : "Edit plan", html, wide: true, ok: n ? "Create plan" : "Save plan", onOpen: (bg) => bindItems(bg, live),
+        onSave: async (bg) => {
+          const ne = val(bg, "pl-ne"), nb = val(bg, "pl-nb"), key = n ? val(bg, "pl-k").toLowerCase() : p.key, price = num(val(bg, "pl-p")), days = num(val(bg, "pl-d")), sraw = val(bg, "pl-s"), seats = sraw === "" ? null : num(sraw), sort = num(val(bg, "pl-o"));
+          if (!ne || !nb) throw new Error("Enter the plan name in both languages.");
+          if (!/^[a-z0-9_-]{2,30}$/.test(key)) throw new Error("Key: 2–30 letters (a–z), numbers, - or _.");
+          if (n && plans.some((x) => x.key === key)) throw new Error("That key is already used by another plan (maybe a removed one).");
+          if (price == null || Number.isNaN(price) || price < 0 || price > 1e7) throw new Error("Enter the price as a number.");
+          if (!Number.isInteger(days) || days < 1 || days > 400) throw new Error("Days must be 1–400.");
+          if (seats !== null && (!Number.isInteger(seats) || seats < 0)) throw new Error("Seats must be a whole number (or empty).");
+          if (!Number.isInteger(sort)) throw new Error("Order must be a whole number.");
+          const row = { name_en: ne, name_bn: nb, tag_en: val(bg, "pl-te") || null, tag_bn: val(bg, "pl-tb") || null, price, period_days: days, items: readItems(bg), perks: readPerks(val(bg, "pl-pk")), seats, badge_en: val(bg, "pl-be") || null, badge_bn: val(bg, "pl-bb") || null, popular: val(bg, "pl-pop"), active: val(bg, "pl-on"), sort, updated_at: new Date().toISOString() };
+          if (n) must(await sb.from("pr_plans").insert(Object.assign({ key }, row))); else must(await sb.from("pr_plans").update(row).eq("id", p.id));
+        } });
+    };
+    view._h.padd = () => planForm(null).then((ok) => ok && reload());
+    view._h.pedit = (b) => planForm(byPlan(b.dataset.id)).then((ok) => ok && reload());
+    view._h.ptoggle = (b) => busy(b, async () => { const p = byPlan(b.dataset.id); must(await sb.from("pr_plans").update({ active: !p.active, updated_at: new Date().toISOString() }).eq("id", p.id)); toast(p.active ? "Plan turned off" : "Plan turned on", "ok"); await reload(); });
+    view._h.prem = (b) => busy(b, async () => { const p = byPlan(b.dataset.id); const n = subs.filter((s) => s.plan_id === p.id && !s.deleted_at && ["pending", "active", "paused"].includes(s.status)).length; if (!(await modal({ title: "Remove this plan?", body: (n ? n + " subscriber(s) keep their plan and their current month. " : "") + "It disappears from /pr and cannot get new subscribers. You can restore it from here or from Trash.", ok: "Remove", danger: true }))) return; must(await sb.from("pr_plans").update({ active: false, deleted_at: new Date().toISOString() }).eq("id", p.id)); await reload(); });
+    view._h.pres = (b) => busy(b, async () => { must(await sb.from("pr_plans").update({ deleted_at: null }).eq("id", b.dataset.id)); toast("Restored — it is switched off, turn it on when ready", "ok"); await reload(); });
+    /* payments */
+    view._h.pverify = (b) => busy(b, async () => { const q = pers.find((x) => x.id === b.dataset.id); if (!(await modal({ title: "Verify this payment?", body: `${bdt(q.price)} · TrxID ${q.trx_id || "—"}. The month starts now and the subscriber is notified.`, ok: "Verify" }))) return; await rpc("admin_sub_verify", { p_period: q.id, p_ok: true, p_note: null }); toast("Verified — subscription is active", "ok"); await reload(); });
+    view._h.preject = (b) => { const q = pers.find((x) => x.id === b.dataset.id); dialog({ title: "Reject this payment", ok: "Reject", html: `<p class="muted">${esc(bdt(q.price))} · TrxID ${esc(q.trx_id || "—")}</p>${fld("rj-n", "Reason shown to the subscriber", txt("rj-n", "", 3, 300), "e.g. TrxID not found in bKash — please send it again")}`, onSave: async (bg) => { await rpc("admin_sub_verify", { p_period: q.id, p_ok: false, p_note: val(bg, "rj-n") || null }); } }).then((ok) => ok && (toast("Rejected — the subscriber is told", "ok"), reload())); };
+    /* renewals */
+    view._h.rcopy = (b) => { const s = bySub(b.dataset.id), q = pers.find((x) => x.id === b.dataset.q); copyText(waMsg(s, q)).then(() => toast("Reminder copied — paste it in WhatsApp", "ok")); };
+    view._h.rpaid = (b) => busy(b, async () => { const s = bySub(b.dataset.id); if (!(await modal({ title: "Mark the next month as paid?", body: `${planName(s)} · ${(s.brief || {}).brand || s.user_email}. A new month of ${bdt(planBy[s.plan_id] ? planBy[s.plan_id].price : s.price)} starts right after the current one. Use this when they paid you outside the site.`, ok: "Mark paid" }))) return; await rpc("admin_sub_add_period", { p_sub: s.id, p: { paid: true, method: "manual" } }); toast("Renewed", "ok"); await reload(); });
+    /* add a subscriber */
+    view._h.sadd = () => {
+      const act = plans.filter((p) => !p.deleted_at);
+      if (!act.length) { toast("Create a plan first (Plans tab)", "err"); return; }
+      const html = `<p class="muted">For people who paid you directly. They must already have an account on the site (same e-mail). The first month starts as paid and active.</p>
+        ${fld("sa-e", "Their account e-mail *", inp("sa-e", "", 'type="email" inputmode="email"'))}
+        <div class="pr-two">${fld("sa-pl", "Plan *", sel("sa-pl", act.map((p) => [p.key, p.name_en + " — " + bdt(p.price)]), act[0].key))}${fld("sa-st", "First month starts", inp("sa-st", today, 'type="date"'))}</div>
+        <div class="pr-three">${fld("sa-n", "Contact name", inp("sa-n", "", 'maxlength="80"'))}${fld("sa-b", "Brand / company", inp("sa-b", "", 'maxlength="120"'))}${fld("sa-ph", "Phone", inp("sa-ph", "", 'maxlength="20" inputmode="tel"'))}</div>
+        <div class="pr-three">${fld("sa-pr", "Price (৳)", inp("sa-pr", "", 'inputmode="decimal" placeholder="plan price"'), "Empty = plan price")}${fld("sa-d", "Days", inp("sa-d", "", 'inputmode="numeric" placeholder="plan days"'))}${fld("sa-m", "Paid by", sel("sa-m", [["bkash", "bKash"], ["nagad", "Nagad"], ["cash", "Cash / bank"], ["other", "Other"]], "bkash"))}</div>
+        ${fld("sa-nt", "Internal note", txt("sa-nt", "", 2, 300))}`;
+      dialog({ title: "Add a subscriber", html, ok: "Add & activate", onSave: async (bg) => {
+        const email = val(bg, "sa-e").toLowerCase(); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new Error("Enter a valid e-mail.");
+        const p = { email, plan: val(bg, "sa-pl"), start: val(bg, "sa-st"), name: val(bg, "sa-n"), brand: val(bg, "sa-b"), phone: val(bg, "sa-ph"), method: val(bg, "sa-m"), note: val(bg, "sa-nt") };
+        const pr = num(val(bg, "sa-pr")), dy = num(val(bg, "sa-d")); if (Number.isNaN(pr) || Number.isNaN(dy)) throw new Error("Price and days must be numbers.");
+        if (pr != null) p.price = String(pr); if (dy != null) p.days = String(dy);
+        try { await rpc("admin_sub_create", { p }); } catch (e) { throw new Error(/user_not_found/.test(errMsg(e)) ? "No account with that e-mail yet. Ask them to sign up on the site first." : errMsg(e)); }
+      } }).then((ok) => ok && (toast("Subscriber added — they are notified", "ok"), reload()));
+    };
+    /* manage one subscriber */
+    view._h.sman = (b) => {
+      const s = bySub(b.dataset.id), br = s.brief || {}; let closer = null;
+      const perHtml = s._p.map((q) => { const its = (q.items || []).map((i) => { const sv = svcBy[i.svc] || {}, u = (used[q.id] || {})[i.svc] || 0; return `<span>${esc(sv.icon || "📣")} ${u}/${i.qty} ${esc(sv.name_en || i.svc)}</span>`; }).join(" ");
+        return `<div class="co-trow"><div class="ti"><h3>Month ${q.cycle} · ${esc(bdt(q.price))} ${pill(q.pay_status, PAY_L[q.pay_status] || q.pay_status)}</h3><div class="meta"><span>${esc(subDates(q))}</span>${q.pay_method ? `<span>${esc(q.pay_method)}</span>` : ""}${q.trx_id ? `<span>TrxID <b class="co-trx">${esc(q.trx_id)}</b></span>` : ""}${q.sender_msisdn ? `<span>from ${esc(q.sender_msisdn)}</span>` : ""}</div><div class="meta pr-use-line">${its}</div>${q.admin_note ? `<p class="muted co-sub">${esc(q.admin_note)}</p>` : ""}</div>
+          <div class="acts">${q.pay_status === "verified" ? "" : `<button type="button" class="b b-green b-sm" data-sx="ok" data-id="${esc(q.id)}">${q.pay_status === "pending" ? "Verify" : "Mark paid"}</button>`}${q.pay_status === "pending" ? `<button type="button" class="b b-line b-sm" data-sx="no" data-id="${esc(q.id)}">Reject</button>` : ""}<button type="button" class="b b-line b-sm" data-sx="edit" data-id="${esc(q.id)}">Edit month</button></div></div>`; }).join("");
+      const html = `<p><b>${esc(br.brand || br.name || "")}</b> · ${esc(s.user_email || "")}${br.phone ? " · " + esc(br.phone) : ""}<br><span class="muted"><code>${esc(s.sub_no)}</code> · ${esc(planName(s))} · joined ${esc(fmtDT(s.created_at))}</span></p>
+        <div class="co-trows">${perHtml || `<p class="muted">No months yet.</p>`}</div>
+        <div class="acts" style="display:flex;gap:8px;margin:10px 0"><button type="button" class="b b-line b-sm" data-sx="addpaid">➕ Add next month — paid</button><button type="button" class="b b-line b-sm" data-sx="addunpaid">➕ Add next month — unpaid</button></div>
+        <div class="pr-two">${fld("sm-s", "Subscription status", sel("sm-s", Object.entries(SUB_L), s.status), "Paused or cancelled = they cannot book new items.")}${fld("sm-n", "Message / note", txt("sm-n", s.admin_note || "", 2, 400), "Shown to the subscriber")}</div>
+        ${chk("sm-d", "Remove this subscription (goes to Trash)", !!s.deleted_at)}`;
+      dialog({ title: "Manage subscription", html, wide: true, ok: "Save", cls: "mo",
+        onOpen: (bg) => {
+          closer = () => { const x = bg.querySelector("[data-x='0']"); if (x) x.click(); };
+          bg.addEventListener("click", async (e) => {
+            const x = e.target.closest("[data-sx]"); if (!x) return; e.preventDefault();
+            const q = pers.find((z) => z.id === x.dataset.id), a = x.dataset.sx;
+            const done = async (msg) => { toast(msg, "ok"); closer(); await reload(); };
+            try {
+              if (a === "ok") { if (await modal({ title: "Mark this month as paid?", body: `${bdt(q.price)}${q.trx_id ? " · TrxID " + q.trx_id : ""}. It starts now (or right after the current month) and the subscriber is notified.`, ok: "Confirm" })) { await rpc("admin_sub_verify", { p_period: q.id, p_ok: true, p_note: null }); await done("Paid — month started"); } }
+              else if (a === "no") { if (await modal({ title: "Reject this payment?", body: "The subscriber is told to send the right details again.", ok: "Reject", danger: true })) { await rpc("admin_sub_verify", { p_period: q.id, p_ok: false, p_note: null }); await done("Rejected"); } }
+              else if (a === "addpaid" || a === "addunpaid") { await rpc("admin_sub_add_period", { p_sub: s.id, p: { paid: a === "addpaid", method: "manual" } }); await done(a === "addpaid" ? "Next month added and paid" : "Next month added — waiting for payment"); }
+              else if (a === "edit") { const bgp = bg; bgp.style.display = "none"; const ok = await periodForm(q); bgp.style.display = ""; if (ok) { toast("Month updated", "ok"); closer(); await reload(); } }
+            } catch (er) { toast(errMsg(er), "err"); }
+          });
+        },
+        onSave: async (bg) => {
+          const p = { status: val(bg, "sm-s"), note: val(bg, "sm-n"), deleted: val(bg, "sm-d") };
+          await rpc("admin_sub_set", { p_sub: s.id, p });
+        } }).then((ok) => ok && reload());
+    };
+    const periodForm = (q) => {
+      const live = svcs.filter((s) => !s.deleted_at || (q.items || []).some((i) => i.svc === s.key));
+      const html = `<p class="muted">Changes only this month of this subscriber. Items already booked stay booked even if you lower a number.</p>
+        <div class="pr-three">${fld("pe-p", "Price (৳)", inp("pe-p", q.price, 'inputmode="decimal"'))}${fld("pe-s", "Starts", inp("pe-s", q.start_day || "", 'type="date"'))}${fld("pe-e", "Ends", inp("pe-e", q.end_day || "", 'type="date"'))}</div>
+        ${fld("pe-it", "Items this month", itemsHtml(q.items, live))}${fld("pe-n", "Note (internal)", txt("pe-n", q.admin_note || "", 2, 300))}`;
+      return dialog({ title: "Edit month " + q.cycle, html, ok: "Save month", onOpen: (bg) => bindItems(bg, live), onSave: async (bg) => {
+        const pr = num(val(bg, "pe-p")); if (pr == null || Number.isNaN(pr) || pr < 0) throw new Error("Enter the price as a number.");
+        const p = { price: String(pr), items: readItems(bg), note: val(bg, "pe-n") }, s0 = val(bg, "pe-s"), e0 = val(bg, "pe-e");
+        if (s0 || e0) { if (!s0 || !e0) throw new Error("Fill both dates or leave both empty."); if (e0 < s0) throw new Error("The end date is before the start date."); p.start = s0; p.end = e0; }
+        await rpc("admin_sub_period_edit", { p_period: q.id, p });
+      } });
+    };
   }
 
   return { handles, render, refreshBadges, tabs, attention };

@@ -1020,15 +1020,15 @@ window.VOSB_ADMIN_CO = function (X) {
      Things that used to be erased for good (articles, ads, newsletters, help answers, company reviews/comments) are kept in admin_trash_bin (update-83). */
   let trashFilter = "all", trashBinItems = [];
   const BINSRC = { posts: ["Articles", "📰"], ads: ["Ads", "📢"], campaigns: ["Newsletters", "✉️"], help_faq: ["Help answers", "💬"], company_reviews: ["Company reviews", "⭐"], company_comments: ["Company comments", "🗨"] };
-  const SOFTSRC = { pr_services: ["PR service", "🧾"], pr_coupons: ["PR coupon", "🏷"], pr_campaigns: ["PR campaign", "📣"], admin_charges: ["Charge", "💸"] };
+  const SOFTSRC = { pr_plans: ["Subscription plan", "🗓️"], pr_subscriptions: ["Subscription", "🗓️"], pr_services: ["PR service", "🧾"], pr_coupons: ["PR coupon", "🏷"], pr_campaigns: ["PR campaign", "📣"], admin_charges: ["Charge", "💸"] };
   async function viewTrash(view, more) {
     bind(view);
     const H = `<div class="page-h"><h1>Trash</h1></div>`;
     view.innerHTML = H + loadingCard();
     const soft = async (t, cols) => { try { return must(await sb.from(t).select(cols).not("deleted_at", "is", null).order("deleted_at", { ascending: false })) || []; } catch (e) { return []; } };
-    let T, bt, svc, cpn, cmp, chg, bin = { total: 0, counts: {}, items: [] }, binErr = "";
+    let T, bt, svc, cpn, cmp, chg, pln, sbs, bin = { total: 0, counts: {}, items: [] }, binErr = "";
     try { T = must(await sb.rpc("admin_trash")) || {}; } catch (e) { view.innerHTML = H + errorCard(e); return; }
-    [bt, svc, cpn, cmp, chg] = await Promise.all([soft("comp_batches", "id,name_en,code,deleted_at"), soft("pr_services", "id,name_en,deleted_at"), soft("pr_coupons", "id,code,deleted_at"), soft("pr_campaigns", "id,title_en,deleted_at"), soft("admin_charges", "id,kind,amount,note,day,deleted_at")]);
+    [bt, svc, cpn, cmp, chg, pln, sbs] = await Promise.all([soft("comp_batches", "id,name_en,code,deleted_at"), soft("pr_services", "id,name_en,deleted_at"), soft("pr_coupons", "id,code,deleted_at"), soft("pr_campaigns", "id,title_en,deleted_at"), soft("admin_charges", "id,kind,amount,note,day,deleted_at"), soft("pr_plans", "id,name_en,deleted_at"), soft("pr_subscriptions", "id,sub_no,plan_name_en,user_email,brief,deleted_at")]);
     try {
       const r = must(await sb.rpc("admin_trash_bin_list", { p_limit: 200, p_offset: more ? trashBinItems.length : 0 })) || bin;
       trashBinItems = more ? trashBinItems.concat(r.items || []) : (r.items || []);   // "Show more" keeps what is already on screen
@@ -1040,6 +1040,8 @@ window.VOSB_ADMIN_CO = function (X) {
       svc.map((x) => ({ t: "pr_services", id: x.id, label: x.name_en || "(service)", at: x.deleted_at, sub: "Comes back switched off — turn it on in PR → Services." })),
       cpn.map((x) => ({ t: "pr_coupons", id: x.id, label: x.code || "(coupon)", at: x.deleted_at, sub: "Comes back switched off — turn it on in PR → Coupons." })),
       cmp.map((x) => ({ t: "pr_campaigns", id: x.id, label: x.title_en || "(campaign)", at: x.deleted_at, sub: "Comes back switched off — turn it on in PR → Campaigns." })),
+      pln.map((x) => ({ t: "pr_plans", id: x.id, label: x.name_en || "(plan)", at: x.deleted_at, sub: "Comes back switched off — turn it on in PR → Subscriptions → Plans." })),
+      sbs.map((x) => ({ t: "pr_subscriptions", id: x.id, label: (x.sub_no || "") + " · " + ((x.brief && x.brief.brand) || x.user_email || ""), at: x.deleted_at, sub: x.plan_name_en || "" })),
       chg.map((x) => ({ t: "admin_charges", id: x.id, label: `${x.kind || "charge"} · ৳${x.amount}`, at: x.deleted_at, sub: x.note || "" }))).sort((p, q) => String(q.at).localeCompare(String(p.at)));
     const cnt = bin.counts || {}, nBin = (k) => Number(cnt[k] || 0);
     const groups = [
@@ -1086,7 +1088,7 @@ window.VOSB_ADMIN_CO = function (X) {
     view._h.rbatch = (b) => busy(b, async () => { must(await sb.rpc("admin_comp_batch_trash", { p_batch: b.dataset.id, p_trash: false })); reset(); toast("Batch restored — it is not published yet", "ok"); reload(); });
     view._h.rco = (b) => busy(b, async () => { must(await sb.rpc("admin_set_company_deleted", { p_company: b.dataset.id, p_deleted: false })); toast("Restored", "ok"); reload(); });
     view._h.rus = (b) => busy(b, async () => { must(await sb.rpc("admin_set_user_disabled", { p_user: b.dataset.id, p_disabled: false })); toast("Account restored", "ok"); reload(); });
-    view._h.rsoft = (b) => busy(b, async () => { const t = b.dataset.t; if (!SOFTSRC[t]) return; must(await sb.from(t).update({ deleted_at: null }).eq("id", b.dataset.id)); toast("Restored", "ok"); reload(); });
+    view._h.rsoft = (b) => busy(b, async () => { const t = b.dataset.t; if (!SOFTSRC[t]) return; if (t === "pr_subscriptions") must(await sb.rpc("admin_sub_set", { p_sub: b.dataset.id, p: { deleted: false } })); else must(await sb.from(t).update({ deleted_at: null }).eq("id", b.dataset.id)); toast("Restored", "ok"); reload(); });
     view._h.rbin = (b) => busy(b, async () => { const r = must(await sb.rpc("admin_trash_bin_restore", { p_id: b.dataset.id })) || {}; reset(); toast("Restored ✓ " + (r.label || ""), "ok"); reload(); });
     view._h.pbin = (b) => busy(b, async () => {
       if (!(await modal({ title: "Delete forever?", body: "This item is erased for good and cannot be brought back. Use this only to free space or to remove something you are sure about.", ok: "Delete forever", danger: true }))) return;

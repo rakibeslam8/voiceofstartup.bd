@@ -1422,3 +1422,13 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
 .co-thumb.wide { width: 120px; height: 56px; object-fit: cover; }
 .co-upb { cursor: pointer; display: inline-flex; align-items: center; }
 .co-xfer { margin: 14px 0 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+/* ===== PR subscriptions (admin) ===== */
+.pr-its { display: grid; gap: 8px; margin-bottom: 8px; }
+.pr-it { display: grid; grid-template-columns: minmax(0, 1fr) 90px auto; gap: 8px; align-items: center; }
+.pr-it .inp, .pr-it .sel { min-height: 40px; }
+.pr-n { display: inline-block; min-width: 18px; padding: 0 6px; border-radius: 9px; background: var(--orange); color: #fff; font: 800 .72rem/18px var(--font-body, inherit); font-style: normal; text-align: center; margin-left: 4px; }
+.pr-use-line { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 4px; }
+.pr-use-line span { background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+.pr-over { color: #b3261e; }
+@media (max-width: 560px) { .pr-it { grid-template-columns: minmax(0, 1fr) 72px auto; } }

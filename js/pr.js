@@ -83,6 +83,9 @@
     const h = location.hash || "";
     if (h.indexOf("#order/") === 0) return { v: "order", key: decodeURIComponent(h.slice(7)) };
     if (h === "#orders") return { v: "orders" };
+    if (h === "#subs") return { v: "subs" };
+    if (h.indexOf("#subscribe/") === 0) return { v: "subscribe", key: decodeURIComponent(h.slice(11)) };
+    if (h.indexOf("#subbook/") === 0) return { v: "subbook", key: decodeURIComponent(h.slice(9)) };   // #subbook/<period id>/<service key>
     return { v: "home", anchor: h.slice(1) };
   }
   /* the site CSS has "scroll-behavior: smooth"; a new step/page must open in place, so jump instantly */
@@ -118,7 +121,7 @@
   function cta() {
     const el = $("#pr-cta"); if (!el) return;
     const n = (st.orders || []).length;
-    el.innerHTML = `<a class="btn btn-orange" href="#services">${T("সেবা দেখুন", "Browse services")}</a>` +
+    el.innerHTML = `<a class="btn btn-orange" href="#services">${T("সেবা দেখুন", "Browse services")}</a>` + (window.VOSB_PRSUBS ? window.VOSB_PRSUBS.ctaHtml() : "") +
       (A().isIn() ? `<a class="btn btn-outline" href="#orders">${T("আমার অর্ডার", "My orders")}${n ? ` <span class="ac-count">${nd(n)}</span>` : ""}</a>` : `<button type="button" class="btn btn-outline" data-act="login">${T("লগইন / সাইন আপ", "Log in / Sign up")}</button>`) +
       `<a class="btn btn-outline pr-kit" href="/media-kit-${U().lang === "bn" ? "bn" : "en"}.pdf" target="_blank" rel="noopener" download>📄 ${T("মিডিয়া কিট (PDF)", "Media kit (PDF)")}</a>`;
   }
@@ -256,6 +259,7 @@
     return `${intro ? `<p class="pr-intro">${esc(intro)}</p>` : ""}${statsHtml()}${campaignHtml()}
       <section class="pr-sec" id="services" aria-labelledby="pr-h-svc"><div class="pr-sec-h"><h2 id="pr-h-svc">${T("সেবা ও দাম", "Services & prices")}</h2><p>${T("যেভাবে আমাদের সাথে কাজ করতে পারেন", "Every way you can work with us")}</p></div>
         <div class="pr-bar"><div class="pr-chips" role="tablist" id="pr-chips">${chipsHtml()}</div><span id="pr-revall">${revAllBtn()}</span></div><div class="pr-grid" id="pr-grid">${gridHtml()}</div></section>
+      ${window.VOSB_PRSUBS ? window.VOSB_PRSUBS.sectionHtml() : ""}
       ${proofHtml()}
       <section class="pr-sec" aria-labelledby="pr-h-how"><div class="pr-sec-h"><h2 id="pr-h-how">${T("কীভাবে কাজ করে", "How it works")}</h2></div>
         <ol class="pr-steps">${STEPS.map((x) => `<li><span class="pr-sn" aria-hidden="true">${U().lang === "bn" ? x[0] : x[1]}</span><div><h3>${T(x[2], x[3])}</h3><p>${T(x[4], x[5])}</p></div></li>`).join("")}</ol></section>
@@ -286,7 +290,7 @@
     return `<div class="ac-fld${type === "textarea" || k === "what" ? " ac-span" : ""}">${lab}${ctl}<span class="ac-err" data-err="${k}" role="alert"></span></div>`;
   }
   /* publish dates — a calendar of free dates for the service's slot group (post/reel: 1 per day, article: 10 per day) */
-  const grp = (s) => s.slot_group && st.slots && st.slots.groups && st.slots.groups[s.slot_group];
+  const grp = (s) => { const sl = st.o && st.o.sub && st.subSl ? st.subSl : st.slots; return s.slot_group && sl && sl.groups && sl.groups[s.slot_group]; };   // a subscriber booking uses its own calendar (st.subSl): real booked days only
   const need = (s) => (st.o.free ? 1 : st.o.qty || 1);
   const picked = () => Object.keys(st.o.dates).reduce((a, k) => a + (st.o.dates[k] || 0), 0);
   const pad2 = (n) => String(n).padStart(2, "0");
@@ -459,7 +463,7 @@
   let qT = null;
   function setQty(n) {
     const s = svcByKey(st.o.key), o = st.o;
-    n = Math.max(s.min_qty || 1, Math.min(s.max_qty || 1, Math.round(Number(n) || 1)));
+    n = Math.max(s.min_qty || 1, Math.min(st.o.maxq || s.max_qty || 1, s.max_qty || 1, Math.round(Number(n) || 1)));
     o.qty = n; const i = $("#pr-qty"); if (i) i.value = n;
     if (s.slot_group) { trimDates(s); refreshCal(); }
     if (o.applied) { clearTimeout(qT); qT = setTimeout(quote, 250); } else refreshSummary();
@@ -496,7 +500,7 @@
   function queueDraft() { clearTimeout(dT); dT = setTimeout(saveDraft, 2500); }
   async function saveDraft() {
     clearTimeout(dT);
-    const o = st.o; if (!o || o.busy || st.done || !A().isIn()) return;
+    const o = st.o; if (!o || o.sub || o.busy || st.done || !A().isIn()) return;
     const s = svcByKey(o.key); if (!s) return;
     const b = briefOf(s, o); if (!b.brief.brand && !b.brief.what) return;
     try { await rpc("pr_save_draft", { p: { service: s.id, qty: o.qty, coupon: o.coupon || "", brief: b.brief, extra: b.extra, dates: s.slot_group ? datesList() : [] } }); } catch (e) { /* a draft is a convenience — never bother the buyer */ }
@@ -570,8 +574,9 @@
     if (waitingQuote) pills.push(pill(["wait", "কোটেশন তৈরি হচ্ছে", "Quote being prepared"]));
     else if (amount > 0) pills.push(pill(F.PAY[o.pay_status] || F.PAY.none));
     else if (o.kind === "free") pills.push(pill(["ok", "ফ্রি ক্যাম্পেইন", "Free campaign"]));
+    else if (o.kind === "subscription") pills.push(pill(["ok", "সাবস্ক্রিপশন", "Subscription"]));
     const when = U().formatDate(o.created_at);
-    const price = waitingQuote ? T("কোটেশন অপেক্ষমাণ", "Quote pending") : o.kind === "free" ? T("বিনামূল্যে", "Free") : `${money(amount)}${o.discount > 0 ? ` <small>(${T("কুপন", "coupon")} ${esc(o.coupon_code || "")} −${money(o.discount)})</small>` : ""}`;
+    const price = waitingQuote ? T("কোটেশন অপেক্ষমাণ", "Quote pending") : o.kind === "free" ? T("বিনামূল্যে", "Free") : o.kind === "subscription" ? T("সাবস্ক্রিপশনের অন্তর্ভুক্ত", "Included in your plan") : `${money(amount)}${o.discount > 0 ? ` <small>(${T("কুপন", "coupon")} ${esc(o.coupon_code || "")} −${money(o.discount)})</small>` : ""}`;
     const quoteReady = o.kind === "quote" && amount > 0 && canPay && o.pay_status === "none";
     return `<article class="ac-card pr-ord" id="o-${esc(o.id)}"><header><div><b class="pr-ono">${esc(o.order_no)}</b><h3>${esc(sname)}${o.qty > 1 ? ` × ${nd(o.qty)}` : ""}</h3><p class="muted">${esc(br.brand || "")}${br.brand ? " · " : ""}${esc(when)}</p></div><div class="ac-pills">${pills.join("")}</div></header>
       <div class="pr-ord-price">${price}</div>
@@ -611,7 +616,7 @@
   function grow(t) { (t ? [t] : $$(".pr-form textarea")).forEach((x) => { x.style.height = "auto"; x.style.height = Math.min(x.scrollHeight + 2, 420) + "px"; }); }
   function render(keepScroll) {
     const inn = A().isIn(), r = route();
-    const needLogin = !inn && (r.v === "orders" || r.v === "order");   // only ordering and "My orders" need an account; viewing is open to everyone
+    const needLogin = !inn && (r.v === "orders" || r.v === "order" || r.v === "subs" || r.v === "subscribe" || r.v === "subbook");   // only ordering and "My orders" need an account; viewing is open to everyone
     document.body.classList.toggle("pr-gate", needLogin);
     document.body.classList.toggle("pr-sub", r.v !== "home");   // phone: no big hero above the order form / My orders
     if (needLogin) { st.orders = null; st.o = null; cta(); return gateCard(); }
@@ -632,6 +637,9 @@
         root.innerHTML = orderHtml(s); grow();
         if (changed && s.slot_group) loadSlots().then(() => { refreshCal(); heroCard(); });   // always show the freshest free dates
       }
+    } else if (r.v === "subs" || r.v === "subscribe" || r.v === "subbook") {
+      if (window.VOSB_PRSUBS) window.VOSB_PRSUBS.render(r, changed);
+      else root.innerHTML = `<div class="ac-skel" aria-hidden="true"></div>`;
     } else {
       st.o = st.o && st.o.busy ? st.o : null;
       root.innerHTML = homeHtml();
@@ -667,7 +675,7 @@
       case "rev-all": revealAll(); { const rb = $("#pr-revall"); if (rb) rb.innerHTML = ""; } break;
       case "autopick": autoPick(); break;
       case "clearpick": st.o.dates = {}; refreshCal(); break;
-      case "slotsretry": loadSlots().then(() => { refreshCal(); heroCard(); }); break;
+      case "slotsretry": if (st.o && st.o.sub && window.VOSB_PRSUBS) window.VOSB_PRSUBS.reloadSlots(); else loadSlots().then(() => { refreshCal(); heroCard(); }); break;
       case "retry": st.err = ""; render(); loadPub().then(() => render()); break;
       case "refresh": st.orders = null; render(true); break;
       case "home": e.preventDefault(); go("#services"); break;
@@ -705,10 +713,12 @@
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && A().isIn() && route().v === "orders" && !st.payFor) loadOrders().then(() => render(true)); });
 
   async function boot() {
-    await Promise.all([loadPub(), loadSlots()]);
+    await Promise.all([loadPub(), loadSlots(), window.VOSB_PRSUBS ? window.VOSB_PRSUBS.load() : null]);
     if (A().isIn()) await loadOrders();
     render(true);
   }
+  /* the monthly-plans module (pr-subs.js) reuses the order form pieces, the calendar and the payment box from here */
+  window.VOSB_PR = { st, AC, F, T, esc, nd, money, en, fmtD, pill, $, $$, rpc, sb, A, U, CFG, toast, friendly, go, render, jumpTo, prErr, svcs, svcByKey, payBox, liveMethods, fieldHtml, xfHtml, calBlock, refreshCal, validate, datesList, trimDates, grow, leftOf, grp, pad2, loadSlots, heroCard };
   whenReady(() => {
     A().onChange(async () => { st.orders = null; st.prof = null; st.o = null; st.done = null; await boot(); if (A().isIn() && st.want) { const k = st.want; st.want = null; go("#order/" + k); } });
     U().onRender(() => { render(true); });

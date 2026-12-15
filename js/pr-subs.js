@@ -1,0 +1,372 @@
+/* Voice of Startup Bangladesh — /pr monthly subscription plans.
+   Loaded BEFORE pr.js; it talks to pr.js through window.VOSB_PR (order-form pieces, calendar, payment box) and pr.js calls window.VOSB_PRSUBS (button, section, views).
+   Everything that matters is enforced by the database: get_pr_plans, get_pr_slots_sub, sub_subscribe, sub_pay, sub_renew, sub_cancel_period, sub_my, sub_book_item
+   (plan prices, seats, quotas, ownership, TrxID checks, and the REAL calendar — subscribers are not blocked by the always-booked window that normal buyers see).
+   This screen only collects and displays. Nothing is charged automatically: every month is paid by bKash and checked by the VOSB team. */
+(function () {
+  "use strict";
+  if (!document.body || document.body.dataset.page !== "pr") return;
+  const P = () => window.VOSB_PR;
+  const S = { plans: null, on: false, cfg: {}, my: null, myErr: "", myP: null, payFor: null, pmsg: "", pbusy: false, done: null, bdone: null, cancelAsk: null };
+  const root = () => document.getElementById("app");
+  const todayD = () => new Date(Date.now() + 6 * 3600 * 1000).toISOString().slice(0, 10);   // Dhaka date (UTC+6)
+  const dl = (a, b) => Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 864e5);
+  const ALIVE = ["pending", "active", "paused"];
+  const SKEL = `<div class="ac-skel" aria-hidden="true"></div><div class="ac-skel" aria-hidden="true"></div>`;
+
+  /* wording for the new database error codes (pr.js shows F.ERR[code]) */
+  Object.assign((window.VOSB_PRF || {}).ERR || {}, {
+    sub_exists: ["এই প্ল্যান আপনার আগেই আছে — “আমার সাবস্ক্রিপশন” থেকে নবায়ন বা ব্যবহার করুন।", "You already have this plan — manage or renew it in “My subscription”."],
+    sold_out: ["এই প্ল্যানের সব সিট এখন নেওয়া হয়ে গেছে।", "All seats of this plan are taken right now."],
+    plan_unavailable: ["এই প্ল্যান এখন পাওয়া যাচ্ছে না।", "This plan is not available right now."],
+    subs_off: ["সাবস্ক্রিপশন এখন বন্ধ আছে।", "Subscriptions are switched off right now."],
+    sub_not_active: ["সাবস্ক্রিপশন এখন সক্রিয় নয়।", "Your subscription is not active."],
+    period_over: ["এই মাসের মেয়াদ শেষ বা এখনো শুরু হয়নি — নবায়ন করুন বা মেয়াদ দেখুন।", "This month has ended or not started yet — renew or check your dates."],
+    not_in_plan: ["এই আইটেম আপনার প্ল্যানে নেই।", "This item is not part of your plan."],
+    quota_left: ["এই আইটেমের জন্য এতগুলো বাকি নেই — সংখ্যা কমান।", "Not that many of this item are left — reduce the number."],
+    qty_invalid: ["সংখ্যা সঠিক নয়।", "That number is not valid."],
+  });
+
+  /* ---------- data ---------- */
+  function loadMy() {   // one request at a time: a second caller waits for the first (never returns early, or the view would redraw in a loop)
+    if (S.myP) return S.myP;
+    const p = P();
+    S.myP = (async () => {
+      try { S.my = await p.rpc("sub_my"); S.myErr = ""; } catch (e) { S.myErr = p.friendly(e); if (!S.my) S.my = []; }
+      S.myP = null;
+    })();
+    return S.myP;
+  }
+  async function load() {
+    const p = P();
+    try { const r = await p.rpc("get_pr_plans"); S.on = !!(r && r.enabled); S.cfg = (r && r.settings) || {}; S.plans = (r && r.plans) || []; } catch (e) { S.on = false; S.plans = S.plans || []; }
+    if (p.A().isIn()) await loadMy(); else S.my = null;
+  }
+  async function reloadSlots() {
+    const p = P();
+    try { p.st.subSl = await p.rpc("get_pr_slots_sub"); } catch (e) { p.st.subSl = { groups: {} }; }
+    if (p.st.o && p.st.o.sub) { if (p.$("#pr-cal")) p.refreshCal(); else p.render(true); }
+  }
+
+  /* ---------- helpers ---------- */
+  const worth = (pl) => (pl.items || []).reduce((a, i) => a + (Number(i.price) > 0 ? Number(i.price) * i.qty : 0), 0);
+  const myFor = (key) => (S.my || []).find((x) => x.plan_key === key && ALIVE.includes(x.status));
+  const svcName = (k) => { const p = P(), s = p.svcByKey(k); return s ? p.T(s.name_bn, s.name_en) : k; };
+  const svcIcon = (k) => { const s = P().svcByKey(k); return (s && s.icon) || "📣"; };
+  const perLabel = (pl) => { const T = P().T; return Number(pl.days) === 30 ? T("/ মাস", "/ month") : T(`/ ${P().nd(pl.days)} দিন`, `/ ${pl.days} days`); };
+
+  /* ---------- hero button + plans section (below the packages) ---------- */
+  function ctaHtml() {
+    if (!S.on || !(S.plans || []).length) return "";
+    const p = P(), { T, money, esc, A, nd } = p;
+    const min = Math.min.apply(null, S.plans.map((x) => Number(x.price) || 0));
+    const lbl = T(S.cfg.btn_bn || "সাবস্ক্রিপশন", S.cfg.btn_en || "Subscription") + (S.cfg.btn_price === false ? "" : " · " + T(money(min) + " থেকে", "from " + money(min)));
+    const mine = (S.my || []).filter((x) => ALIVE.includes(x.status)).length;
+    return `<a class="btn btn-outline pr-subbtn" href="#subscription">✨ ${esc(lbl)}</a>` + (A().isIn() && mine ? `<a class="btn btn-outline" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")} <span class="ac-count">${nd(mine)}</span></a>` : "");
+  }
+  function planCard(pl) {
+    const { T, esc, money, nd } = P();
+    const w = worth(pl), save = w > pl.price && w > 0 ? Math.round((1 - pl.price / w) * 100) : 0;
+    const mine = myFor(pl.key), out = pl.seats != null && pl.seats_left === 0 && !mine;
+    const items = (pl.items || []).map((i) => `<li><i aria-hidden="true">${esc(i.icon || "📣")}</i><span><b>${nd(i.qty)}</b> ${esc(T(i.name_bn, i.name_en))}</span></li>`).join("");
+    const perks = (pl.perks || []).map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("");
+    const badge = T(pl.badge_bn, pl.badge_en);
+    const seats = pl.seats == null ? "" : out ? `<span class="pr-badge out">${T("সব সিট শেষ", "Sold out")}</span>` : `<span class="pr-badge ${pl.seats_left <= 3 ? "hot" : "cal"}">${pl.seats_left <= 3 ? "🔥 " : ""}${T(`${nd(pl.seats_left)}টি সিট বাকি`, `${pl.seats_left} seat${pl.seats_left === 1 ? "" : "s"} left`)}</span>`;
+    const btn = mine ? `<a class="btn btn-outline" href="#subs">✓ ${T("চালু আছে — দেখুন", "You have this — manage")}</a>`
+      : out ? `<button type="button" class="btn btn-outline" disabled>${T("সিট নেই", "No seats left")}</button>`
+      : `<button type="button" class="btn btn-orange" data-sub-plan="${esc(pl.key)}">${T("সাবস্ক্রাইব করুন", "Subscribe")}</button>`;
+    return `<article class="pr-card pr-plan${pl.popular ? " pop" : ""}"><div class="pr-card-top"><span class="pr-ic" aria-hidden="true">🗓️</span><span class="pr-badges">${badge ? `<span class="pr-badge">${esc(badge)}</span>` : pl.popular ? `<span class="pr-badge">${T("জনপ্রিয়", "Popular")}</span>` : ""}${seats}</span></div>
+      <h3>${esc(T(pl.name_bn, pl.name_en))}</h3>${T(pl.tag_bn, pl.tag_en) ? `<p class="pr-plan-tag">${esc(T(pl.tag_bn, pl.tag_en))}</p>` : ""}
+      <div class="pr-price"><b>${money(pl.price)}</b><span>${perLabel(pl)}</span></div>
+      ${save ? `<p class="pr-plan-worth">${T("আলাদা কিনলে", "Bought one by one")} <s>${money(w)}</s> · <b>${T(`${nd(save)}% সাশ্রয়`, `Save ${save}%`)}</b></p>` : ""}
+      <ul class="pr-plan-items">${items}${perks}</ul>${btn}</article>`;
+  }
+  function sectionHtml() {
+    if (!S.on || !(S.plans || []).length) return "";
+    const { T, esc } = P(), c = S.cfg || {};
+    const rules = (LG() === "bn" ? c.rules_bn : c.rules_en) || [];
+    return `<section class="pr-sec" id="subscription" aria-labelledby="pr-h-sub"><div class="pr-sec-h"><h2 id="pr-h-sub">${esc(T(c.title_bn || "মাসিক সাবস্ক্রিপশন", c.title_en || "Monthly plans"))}</h2>${T(c.intro_bn, c.intro_en) ? `<p>${esc(T(c.intro_bn, c.intro_en))}</p>` : ""}</div>
+      <div class="pr-plans">${S.plans.map(planCard).join("")}</div>
+      ${rules.length ? `<ul class="pr-plan-rules">${rules.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</section>`;
+  }
+  const LG = () => (P().U().lang === "bn" ? "bn" : "en");
+
+  /* ---------- views ---------- */
+  function render(r, changed) {
+    const p = P();
+    if (changed) { S.done = null; S.bdone = null; S.pmsg = ""; S.payFor = null; S.cancelAsk = null; if (r.v === "subs") S.my = null; }
+    if (r.v !== "subbook") p.st.subSl = null;
+    if (S.plans == null) { root().innerHTML = SKEL; return; }
+    if (r.v === "subs") return viewSubs();
+    if (r.v === "subscribe") return viewSubscribe(r.key);
+    return viewBook(r.key);
+  }
+  const gone = (msg) => { const { T } = P(); return `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🔎</div><p>${T(msg[0], msg[1])}</p><p><a class="btn btn-orange" href="#subscription">${T("প্ল্যান দেখুন", "See the plans")}</a></p></div>`; };
+
+  /* ----- My subscription ----- */
+  function viewSubs() {
+    if (S.my == null) { root().innerHTML = SKEL; loadMy().then(() => P().render(true)); return; }
+    root().innerHTML = subsHtml();
+  }
+  function subState(sub) {
+    const today = todayD(), per = sub.periods || [], ver = per.filter((x) => x.pay_status === "verified");
+    const cur = ver.find((x) => x.start <= today && today <= x.end);
+    const nxt = ver.filter((x) => x.start > today).sort((a, b) => (a.start < b.start ? -1 : 1))[0];
+    const due = per.find((x) => x.pay_status !== "verified");
+    const lastEnd = ver.map((x) => x.end).sort().pop();
+    return { today, cur, nxt, due, lastEnd, expired: !cur && !nxt && !!lastEnd };
+  }
+  function statePill(sub, s) {
+    if (sub.status === "cancelled") return ["bad", "বাতিল", "Cancelled"];
+    if (sub.status === "paused") return ["wait", "পজ করা আছে", "Paused"];
+    if (!s.lastEnd) return s.due && s.due.pay_status === "pending" ? ["wait", "পেমেন্ট যাচাই চলছে", "Checking payment"] : ["draft", "পেমেন্ট বাকি", "Payment due"];
+    if (s.cur) return ["ok", "সক্রিয়", "Active"];
+    if (s.nxt) return ["ok", "শিগগিরই শুরু", "Starts soon"];
+    return ["warn", "মেয়াদ শেষ", "Expired"];
+  }
+  function useRows(sub, cur) {
+    const { T, esc, nd } = P();
+    return (cur.items || []).map((i) => {
+      const used = (cur.used || {})[i.svc] || 0, left = Math.max(i.qty - used, 0), pct = Math.min(100, Math.round((used / i.qty) * 100));
+      const act = sub.status !== "active" ? "" : left > 0 ? `<a class="btn btn-orange ac-sm" href="#subbook/${encodeURIComponent(cur.id)}/${encodeURIComponent(i.svc)}">${T("বুক করুন", "Book")} · ${nd(left)} ${T("বাকি", "left")}</a>` : `<small class="muted">${T("সব ব্যবহার হয়েছে", "All used")}</small>`;
+      return `<div class="pr-use"><div class="pr-use-top"><span><i aria-hidden="true">${esc(svcIcon(i.svc))}</i> ${esc(svcName(i.svc))}</span><b>${nd(used)} / ${nd(i.qty)}</b></div><div class="pr-meter" role="img" aria-label="${nd(used)} / ${nd(i.qty)}"><span style="width:${pct}%"></span></div><div class="pr-use-act">${act}</div></div>`;
+    }).join("");
+  }
+  function payBlock(due, sub) {
+    const p = P(), { T, esc, money } = p;
+    if (due.pay_status === "pending") return `<div class="ac-note"><b>${T("পেমেন্ট যাচাই চলছে", "Checking your payment")}</b> · TrxID <b>${esc(due.trx_id || "")}</b> — ${T("নিশ্চিত হলে নোটিফিকেশন পাবেন।", "you will be notified once it is confirmed.")}</div>`;
+    const rej = due.pay_status === "rejected";
+    const open = S.payFor === due.id;
+    return `${rej ? `<div class="ac-note bad"><b>${T("পেমেন্ট গৃহীত হয়নি", "Payment not accepted")}</b>${due.admin_note ? ": " + esc(due.admin_note) : ""} ${T("সঠিক তথ্য দিয়ে আবার দিন।", "Please send the correct details again.")}</div>` : `<div class="ac-note">${sub.status === "pending" ? T("পেমেন্ট করলেই প্ল্যান চালু হবে।", "Your plan starts once you pay.") : T("এই মাসের পেমেন্ট বাকি।", "This month’s payment is due.")} <b>${money(due.price)}</b></div>`}
+      ${open ? `<div class="pr-payin"><h4>${T("পেমেন্ট", "Payment")} · ${money(due.price)}</h4>${p.payBox(due.price)}<div class="ac-msg ${S.pmsg ? "err" : ""}" id="sub-pmsg" role="alert">${esc(S.pmsg)}</div><div class="ac-acts"><button type="button" class="btn btn-orange" data-sub-paysub="${esc(due.id)}"${S.pbusy ? " disabled" : ""}>${S.pbusy ? T("জমা হচ্ছে…", "Saving…") : T("পেমেন্ট নিশ্চিত করুন", "Confirm payment")}</button><button type="button" class="btn btn-outline" data-sub-act="payclose">${T("বন্ধ করুন", "Close")}</button></div></div>`
+        : `<div class="ac-acts"><button type="button" class="btn btn-orange ac-sm" data-sub-payfor="${esc(due.id)}">${T("এখন পেমেন্ট করুন", "Pay now")}</button>${S.cancelAsk === due.id ? `<button type="button" class="btn btn-outline ac-sm ac-danger" data-sub-cancelp="${esc(due.id)}">${T("হ্যাঁ, বাতিল", "Yes, cancel")}</button><button type="button" class="btn btn-outline ac-sm" data-sub-act="cancelno">${T("না", "No")}</button>` : `<button type="button" class="btn btn-outline ac-sm" data-sub-askcancel="${esc(due.id)}">${T("এই অনুরোধ বাতিল", "Cancel this request")}</button>`}</div>`}`;
+  }
+  function subCard(sub) {
+    const p = P(), { T, esc, money, nd, fmtD, pill, F } = p, s = subState(sub), br = sub.brief || {};
+    const remind = Number((S.cfg || {}).remind_days) || 5;
+    const left = s.cur ? dl(s.today, s.cur.end) : null;
+    const plan = (S.plans || []).find((x) => x.key === sub.plan_key);
+    const price = plan ? plan.price : sub.price;
+    const canRenew = ["active", "paused"].includes(sub.status) && !s.due && !s.nxt && (s.expired || (s.cur && left <= remind));
+    const orders = sub.orders || [];
+    const perks = ((s.cur || s.nxt || {}).perks || []);
+    return `<article class="ac-card pr-ord pr-subcard" id="s-${esc(sub.id)}"><header><div><b class="pr-ono">${esc(sub.sub_no)}</b><h3>${esc(T(sub.plan_name_bn, sub.plan_name_en))}</h3><p class="muted">${esc(br.brand || "")}${br.brand ? " · " : ""}${esc(p.U().formatDate(sub.created_at))}</p></div><div class="ac-pills">${pill(statePill(sub, s))}</div></header>
+      ${s.cur ? `<p class="pr-dates">📅 ${T("চলমান মাস", "Current month")}: <b>${esc(fmtD(s.cur.start, false))}</b> → <b>${esc(fmtD(s.cur.end, false))}</b> · ${left === 0 ? T("আজ শেষ", "ends today") : T(`${nd(left)} দিন বাকি`, `${left} day${left === 1 ? "" : "s"} left`)}</p><div class="pr-uses">${useRows(sub, s.cur)}</div>` : ""}
+      ${perks.length ? `<ul class="pr-plan-items pr-perks">${perks.map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("")}</ul>` : ""}
+      ${s.nxt ? `<div class="ac-note">✓ ${T("পরের মাস নবায়ন হয়েছে — শুরু", "Next month is paid — starts")} <b>${esc(fmtD(s.nxt.start, false))}</b></div>` : ""}
+      ${s.expired && !s.due && sub.status !== "cancelled" ? `<div class="ac-note bad"><b>${T("মেয়াদ শেষ", "This month has ended")}</b> (${esc(fmtD(s.lastEnd, false))}) — ${T("বাকি আইটেম আর বুক করা যাবে না। নবায়ন করুন।", "unused items can no longer be booked. Renew to continue.")}</div>` : ""}
+      ${s.due ? payBlock(s.due, sub) : ""}
+      ${canRenew ? `<div class="ac-note">${s.cur ? T(`মেয়াদ ${nd(left)} দিনে শেষ হবে।`, `Your month ends in ${left} day${left === 1 ? "" : "s"}.`) : ""} ${T("নবায়ন করতে", "To renew")}: <b>${money(price)}</b> <button type="button" class="btn btn-orange ac-sm" data-sub-renew="${esc(sub.id)}">${T("নবায়ন করুন", "Renew")}</button></div>` : ""}
+      ${sub.admin_note ? `<div class="ac-note"><b>${T("VOSB-এর নোট", "Note from VOSB")}:</b> ${esc(sub.admin_note)}</div>` : ""}
+      ${orders.length ? `<details class="pr-sub-orders"><summary>${T("আপনার বুক করা আইটেম", "Your booked items")} (${nd(orders.length)})</summary>${orders.map((o) => `<div class="pr-sub-o"><div><b class="pr-ono">${esc(o.order_no)}</b> · ${esc(T(o.name_bn, o.name_en))}${o.qty > 1 ? ` × ${nd(o.qty)}` : ""}</div>${(o.dates || []).length ? `<div class="pr-dates">📅 ${o.dates.map((d) => `<b>${esc(fmtD(d, true))}</b>`).join(" · ")}</div>` : ""}<div class="ac-pills">${pill(F.ORDER[o.status] || F.ORDER.new)}${/^https?:\/\//i.test(o.delivered_url || "") ? `<a class="btn btn-outline ac-sm" href="${esc(o.delivered_url)}" target="_blank" rel="noopener noreferrer">${T("প্রকাশিত কাজ ↗", "View published work ↗")}</a>` : ""}</div></div>`).join("")}<p class="pr-fine">${T("কোনো বুকিং বাতিল করতে “আমার অর্ডার” দেখুন — বাতিল করলে আইটেমটি ফেরত পাবেন।", "To cancel a booking use “My orders” — a cancelled booking gives the item back.")} <a href="#orders">${T("আমার অর্ডার", "My orders")}</a></p></details>` : ""}</article>`;
+  }
+  function subsHtml() {
+    const { T, esc, nd } = P(), list = S.my || [];
+    const head = `<div class="ac-head"><h2>${T("আমার সাবস্ক্রিপশন", "My subscription")} <span class="ac-count">${nd(list.length)}</span></h2><div class="ac-acts"><button type="button" class="btn btn-outline ac-sm" data-sub-act="refresh">↻ ${T("রিফ্রেশ", "Refresh")}</button><a class="btn btn-orange ac-sm" href="#subscription">${T("প্ল্যান দেখুন", "See plans")}</a></div></div>`;
+    if (S.myErr) return head + `<div class="ac-note bad">${esc(S.myErr)}</div>`;
+    if (!list.length) return head + `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🗓️</div><h3>${T("এখনো কোনো সাবস্ক্রিপশন নেই", "No subscription yet")}</h3><p class="muted">${T("ছোট বাজেটে নিয়মিত প্রচার — একটি মাসিক প্ল্যান বেছে নিন।", "Regular promotion on a small budget — pick a monthly plan.")}</p><p><a class="btn btn-orange" href="#subscription">${T("প্ল্যান দেখুন", "See plans")}</a></p></div>`;
+    return head + `<div class="pr-ords">${list.map(subCard).join("")}</div>`;
+  }
+
+  /* ----- subscribe form ----- */
+  function newSubForm(pl) {
+    const p = P(), u = p.A().user() || {}, pr = p.st.prof || {};
+    return { sub: true, mode: "subscribe", subKey: "plan:" + pl.key, key: "plan", qty: 1, dates: {}, cal: "", extra: {}, agree: false, busy: false, msg: "", vals: { name: pr.full_name || "", phone: pr.phone || "", email: u.email || "", brand: "", website: "" } };
+  }
+  function viewSubscribe(key) {
+    const p = P(), { st, T, esc } = p, pl = (S.plans || []).find((x) => x.key === key);
+    if (!S.on || !pl) { root().innerHTML = gone(["এই প্ল্যানটি পাওয়া যায়নি।", "That plan was not found."]); return; }
+    if (S.done) { root().innerHTML = subDoneHtml(); return; }
+    if (S.my == null) { root().innerHTML = SKEL; loadMy().then(() => p.render(true)); return; }
+    const have = myFor(key);
+    if (have) { root().innerHTML = `<div class="pr-back"><a href="#subscription">← ${T("মাসিক প্ল্যান", "Monthly plans")}</a></div><div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">✓</div><h3>${T("এই প্ল্যান আপনার আগেই আছে", "You already have this plan")}</h3><p class="muted">${T("আইটেম বুক করতে বা নবায়ন করতে আমার সাবস্ক্রিপশন দেখুন।", "Open My subscription to book items or renew.")}</p><p><a class="btn btn-orange" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")}</a></p></div>`; return; }
+    if (pl.seats != null && pl.seats_left === 0) { root().innerHTML = gone(["এই প্ল্যানের সব সিট এখন নেওয়া হয়ে গেছে।", "All seats of this plan are taken right now."]); return; }
+    if (!st.o || !st.o.sub || st.o.subKey !== "plan:" + key) st.o = newSubForm(pl);
+    const o = st.o, price = Number(pl.price) || 0;
+    const items = (pl.items || []).map((i) => `<li><i aria-hidden="true">${esc(i.icon || "📣")}</i><span><b>${p.nd(i.qty)}</b> ${esc(T(i.name_bn, i.name_en))}</span></li>`).join("") + (pl.perks || []).map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("");
+    root().innerHTML = `<div class="pr-back"><a href="#subscription">← ${T("মাসিক প্ল্যান", "Monthly plans")}</a></div>
+      <div class="pr-order">
+        <form class="pr-form ac-card ac-form" id="pr-form" novalidate autocomplete="on">
+          <div class="pr-svc"><span class="pr-ic" aria-hidden="true">🗓️</span><div><h2>${esc(T(pl.name_bn, pl.name_en))} — ${T("মাসিক প্ল্যান", "monthly plan")}</h2><p>${esc(T(pl.tag_bn, pl.tag_en) || "")}</p></div></div>
+          <div class="ac-note pr-notice">ℹ️ ${T("এই প্ল্যানে প্রতি মাসে যা পাবেন:", "What you get every month:")}<ul class="pr-plan-items">${items}</ul></div>
+          <fieldset><legend>${T("১. আপনার তথ্য", "1. About you")}</legend><div class="ac-grid2">${p.F.CORE.map((k) => p.fieldHtml(k, "plan")).join("")}</div></fieldset>
+          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি কনটেন্টে “Sponsored” লেবেল থাকবে, প্রতি মাসে নিজে নবায়ন করতে হবে এবং মাসের শেষে বাকি আইটেম বাতিল হয়। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand the content will be labelled “Sponsored”, that I renew myself each month, and that unused items expire when the month ends. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
+        </form>
+        <aside class="pr-sum ac-card" aria-label="${T("প্ল্যান সারাংশ", "Plan summary")}">
+          <h3>${T("প্ল্যান সারাংশ", "Plan summary")}</h3>
+          <div class="pr-rows"><div><span>${esc(T(pl.name_bn, pl.name_en))} ${perLabel(pl)}</span><b>${p.money(price)}</b></div></div>
+          <div class="pr-total ${price === 0 ? "free" : ""}"><span>${T("এখন দিতে হবে", "Pay now")}</span><b>${price === 0 ? T("বিনামূল্যে", "Free") : p.money(price)}</b></div>
+          ${price > 0 ? `<h4 class="pr-payh">${T("পেমেন্ট", "Payment")}</h4>${p.payBox(price)}` : ""}
+          <div class="ac-msg ${o.msg ? "err" : ""}" id="pr-msg" role="alert">${esc(o.msg)}</div>
+          ${price > 0 ? `<button type="button" class="btn btn-orange pr-go" data-sub-act="go-pay"${o.busy ? " disabled" : ""}>${o.busy ? T("জমা হচ্ছে…", "Saving…") : T("সাবস্ক্রাইব ও পেমেন্ট নিশ্চিত করুন", "Subscribe & confirm payment")}</button><button type="button" class="btn btn-outline pr-later" data-sub-act="go-later"${o.busy ? " disabled" : ""}>${T("সাবস্ক্রাইব করে পরে পেমেন্ট দেব", "Subscribe — I will pay later")}</button>`
+            : `<button type="button" class="btn btn-orange pr-go" data-sub-act="go-later"${o.busy ? " disabled" : ""}>${T("সাবস্ক্রাইব করুন", "Subscribe")}</button>`}
+          <p class="pr-fine">${T("কিছু অটো কাটা হয় না — প্রতি মাসে আপনি নিজে নবায়ন করবেন। পেমেন্টের তথ্য শুধু আমাদের টিম দেখতে পায়।", "Nothing is charged automatically — you renew each month yourself. Only our team sees your payment details.")}</p>
+        </aside></div>`;
+    p.grow();
+  }
+  async function doSubscribe(payNow) {
+    const p = P(), { st, T } = p, o = st.o, pl = (S.plans || []).find((x) => "plan:" + x.key === (o || {}).subKey); if (!o || !pl || o.busy) return;
+    const v = o.vals, en = p.en, bad = (k, bn, e) => { const el = p.$(`[data-err="${k}"]`); if (el) el.textContent = T(bn, e); const f = p.$("#bf-" + k); if (f) f.focus(); return T(bn, e); };
+    p.$$(".ac-err").forEach((e) => (e.textContent = ""));
+    let m = "";
+    if ((v.name || "").trim().length < 2) m = bad("name", "আপনার নাম লিখুন।", "Please enter your name.");
+    else if (!/^(\+?88)?01[3-9]\d{8}$/.test(en(v.phone || "").replace(/[\s-]/g, ""))) m = bad("phone", "সঠিক মোবাইল নম্বর দিন (01XXXXXXXXX)।", "Enter a valid mobile number (01XXXXXXXXX).");
+    else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test((v.email || "").trim())) m = bad("email", "সঠিক ইমেইল দিন।", "Enter a valid email.");
+    else if ((v.brand || "").trim().length < 2) m = bad("brand", "ব্র্যান্ড বা কোম্পানির নাম লিখুন।", "Enter your brand or company name.");
+    else if (!o.agree) m = T("এগোতে নিচের শর্তে টিক দিন।", "Please tick the agreement to continue.");
+    const P2 = st.pay, price = Number(pl.price) || 0;
+    if (!m && payNow && price > 0) {
+      P2.sender = en(P2.sender).replace(/[\s-]/g, ""); P2.trx = en(P2.trx).replace(/\s/g, "").toUpperCase();
+      if (!/^(\+?88)?01[3-9]\d{8}$/.test(P2.sender)) m = T("যে নম্বর থেকে টাকা পাঠিয়েছেন সেটি লিখুন (01XXXXXXXXX)।", "Enter the number you sent money from (01XXXXXXXXX).");
+      else if (!/^[A-Z0-9]{8,14}$/.test(P2.trx)) m = T("পেমেন্টের SMS-এ যেমন আছে হুবহু TrxID লিখুন (৮–১৪ অক্ষর, ইংরেজি অক্ষর ও সংখ্যা)।", "Enter the TrxID exactly as in your payment SMS (8–14 letters/numbers).");
+    }
+    const msgEl = () => p.$("#pr-msg");
+    if (m) { o.msg = m; const e = msgEl(); if (e) { e.className = "ac-msg err"; e.textContent = m; } return; }
+    o.msg = ""; o.busy = true; p.render(true);
+    const brief = {}; p.F.CORE.forEach((k) => { const x = String(v[k] || "").trim(); if (x) brief[k] = x; });
+    if (brief.phone) brief.phone = en(brief.phone).replace(/[\s-]/g, "");
+    const arg = { plan: pl.key, brief };
+    if (payNow && price > 0) { arg.method = P2.method; arg.sender = P2.sender; arg.trx = P2.trx; }
+    try {
+      const r = await p.rpc("sub_subscribe", { p: arg });
+      S.done = { r, pl }; st.o = null; P2.trx = ""; S.my = null; await load(); p.render(true);
+    } catch (e) { o.busy = false; o.msg = p.prErr(e); p.render(true); }
+  }
+  function subDoneHtml() {
+    const { T, esc, money } = P(), { r, pl } = S.done, due = Number(r.amount) > 0 && r.pay_status === "none";
+    const ttl = Number(r.amount) === 0 ? T("সাবস্ক্রিপশন চালু হয়েছে", "Subscription started") : due ? T("সাবস্ক্রিপশন নেওয়া হয়েছে — পেমেন্ট বাকি", "Subscribed — payment due") : T("সাবস্ক্রিপশন ও পেমেন্টের তথ্য পেয়েছি", "Subscription and payment details received");
+    const txt = Number(r.amount) === 0 ? T("এখনই “আমার সাবস্ক্রিপশন” থেকে আইটেম বুক করতে পারবেন।", "You can book your items right now from “My subscription”.")
+      : due ? T("পেমেন্ট করলেই প্ল্যান চালু হবে। “আমার সাবস্ক্রিপশন” থেকে যেকোনো সময় পেমেন্ট করুন।", "Your plan starts once you pay. You can pay any time from “My subscription”.")
+      : T("আমাদের টিম আপনার TrxID মিলিয়ে নিচ্ছে। নিশ্চিত হলে নোটিফিকেশন পাবেন এবং প্ল্যান চালু হবে।", "Our team is matching your TrxID. You will be notified and the plan will start once it is confirmed.");
+    return `<div class="ac-card pay-state pr-done"><div class="pay-tick" aria-hidden="true">✓</div><h2>${ttl}</h2><p>${txt}</p><p class="pay-inv">${esc(r.sub_no)} · ${esc(T(pl.name_bn, pl.name_en))} · ${money(r.amount)}</p>
+      <div class="ac-acts"><a class="btn btn-orange" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")}</a><a class="btn btn-outline" href="#subscription">${T("প্ল্যান দেখুন", "See the plans")}</a></div></div>`;
+  }
+
+  /* ----- book an item (REAL calendar) ----- */
+  function newBook(sub, per, s, item, left) {
+    const p = P(), br = sub.brief || {}, u = p.A().user() || {}, pr = p.st.prof || {};
+    return { sub: true, mode: "book", subKey: "book:" + per.id + "/" + s.key, key: s.key, periodId: per.id, qty: 1, maxq: Math.max(1, Math.min(left, s.max_qty || 1)), left, dates: {}, cal: "", extra: {}, agree: false, busy: false, msg: "",
+      vals: { name: br.name || pr.full_name || "", phone: br.phone || pr.phone || "", email: br.email || u.email || "", brand: br.brand || "", website: br.website || "" } };
+  }
+  function viewBook(key) {
+    const p = P(), { st, T, esc, F } = p, i = key.indexOf("/"), pid = key.slice(0, i), svc = key.slice(i + 1);
+    if (S.bdone) { root().innerHTML = bookDoneHtml(); return; }
+    if (S.my == null) { root().innerHTML = SKEL; loadMy().then(() => p.render(true)); return; }
+    const sub = (S.my || []).find((x) => (x.periods || []).some((q) => q.id === pid)), per = sub && sub.periods.find((q) => q.id === pid), s = p.svcByKey(svc);
+    const today = todayD(), item = per && (per.items || []).find((x) => x.svc === svc);
+    const ok = sub && per && s && item && sub.status === "active" && per.pay_status === "verified" && per.start <= today && today <= per.end;
+    const back = `<div class="pr-back"><a href="#subs">← ${T("আমার সাবস্ক্রিপশন", "My subscription")}</a></div>`;
+    if (!ok) { root().innerHTML = back + `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">⏳</div><p>${T("এই আইটেমটি এখন বুক করা যাচ্ছে না — মাসের মেয়াদ বা প্ল্যান দেখুন।", "This item cannot be booked right now — check your month and plan.")}</p><p><a class="btn btn-orange" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")}</a></p></div>`; return; }
+    const left = Math.max(item.qty - ((per.used || {})[svc] || 0), 0);
+    if (left <= 0) { root().innerHTML = back + `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">✓</div><p>${T("এই মাসের এই আইটেম সব ব্যবহার হয়ে গেছে।", "You have used all of this item this month.")}</p><p><a class="btn btn-orange" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")}</a></p></div>`; return; }
+    if (!st.o || !st.o.sub || st.o.subKey !== "book:" + key) { st.o = newBook(sub, per, s, item, left); st.subSl = null; }
+    if (s.slot_group && !st.subSl) { root().innerHTML = SKEL; reloadSlots(); return; }
+    const o = st.o, sched = !!s.slot_group, xf = Array.isArray(s.extra_fields) ? s.extra_fields : [], note = T(s.notice_bn, s.notice_en);
+    const set = (F.SETS[F.SET_OF[s.key] || "other"] || F.SETS.other).filter((k) => !(sched && k === "date"));
+    let sn = 2; const num = () => p.nd(++sn) + ". ";
+    const qtyOk = o.maxq > 1;
+    root().innerHTML = back + `<div class="pr-order">
+        <form class="pr-form ac-card ac-form" id="pr-form" novalidate autocomplete="on">
+          <div class="pr-svc"><span class="pr-ic" aria-hidden="true">${esc(s.icon || "📣")}</span><div><h2>${esc(T(s.name_bn, s.name_en))}</h2><p>${esc(T(s.desc_bn, s.desc_en))}</p></div></div>
+          <div class="ac-note pr-notice">🗓️ ${T("আপনার প্ল্যান", "Your plan")}: <b>${esc(T(sub.plan_name_bn, sub.plan_name_en))}</b> — ${T("এই মাসে বাকি", "left this month")}: <b>${p.nd(left)}</b> / ${p.nd(item.qty)}</div>
+          ${note ? `<div class="ac-note pr-notice">ℹ️ ${esc(note)}</div>` : ""}
+          <fieldset><legend>${T("১. আপনার তথ্য", "1. About you")}</legend><div class="ac-grid2">${F.CORE.map((k) => p.fieldHtml(k, s.key)).join("")}</div></fieldset>
+          <fieldset><legend>${T("২. কী প্রচার করবেন", "2. What to promote")}</legend><div class="ac-grid2">${p.fieldHtml("what", s.key)}${set.map((k) => p.fieldHtml(k, s.key)).join("")}${p.fieldHtml("notes", s.key)}</div></fieldset>
+          ${xf.length ? `<fieldset><legend>${num()}${T("এই সেবার জন্য আরও তথ্য", "More details for this service")}</legend><div class="ac-grid2">${xf.map(p.xfHtml).join("")}</div></fieldset>` : ""}
+          ${sched ? `<fieldset class="pr-datefs" id="pr-datefs"><legend>${num()}${T("প্রকাশের তারিখ বেছে নিন", "Choose your publish date")}</legend><div class="pr-cal" id="pr-cal">${p.calBlock(s)}</div><span class="ac-err" data-err="dates" role="alert"></span></fieldset>` : ""}
+          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি কনটেন্টে “Sponsored” লেবেল থাকবে এবং বিভ্রান্তিকর বা বেআইনি কনটেন্ট VOSB প্রকাশ নাও করতে পারে। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand the content will be labelled “Sponsored” and that VOSB may decline misleading or unlawful content. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
+        </form>
+        <aside class="pr-sum ac-card" aria-label="${T("বুকিং সারাংশ", "Booking summary")}">
+          <h3>${T("বুকিং সারাংশ", "Booking summary")}</h3>
+          ${qtyOk ? `<div class="pr-qty"><label for="pr-qty">${T("কয়টি বুক করবেন", "How many to book")}</label><div class="pr-qty-c"><button type="button" class="pr-qb" data-qty="-1" aria-label="${T("কমান", "Decrease")}">−</button><input id="pr-qty" type="text" inputmode="numeric" value="${o.qty}" aria-live="polite"><button type="button" class="pr-qb" data-qty="1" aria-label="${T("বাড়ান", "Increase")}">+</button></div></div>` : ""}
+          <div class="pr-total free"><span>${T("দাম", "Price")}</span><b>${T("প্ল্যানের অন্তর্ভুক্ত", "Included")}</b></div>
+          <p class="pr-fine">${T(`মেয়াদ: ${p.fmtD(per.end, false)} পর্যন্ত। ক্যালেন্ডারে শুধু আসল বুক করা দিনগুলো “বুকড” দেখায়।`, `Valid until ${p.fmtD(per.end, false)}. The calendar marks only days that are really booked.`)}</p>
+          <div class="ac-msg ${o.msg ? "err" : ""}" id="pr-msg" role="alert">${esc(o.msg)}</div>
+          <button type="button" class="btn btn-orange pr-go" data-sub-act="book"${o.busy ? " disabled" : ""}>${o.busy ? T("জমা হচ্ছে…", "Saving…") : T("বুকিং নিশ্চিত করুন", "Confirm booking")}</button>
+        </aside></div>`;
+    p.grow();
+  }
+  async function doBook() {
+    const p = P(), { st, T, F } = p, o = st.o; if (!o || !o.sub || o.mode !== "book" || o.busy) return;
+    const s = p.svcByKey(o.key); if (!s) return;
+    const m = p.validate(s);
+    if (m) { o.msg = m; const e = p.$("#pr-msg"); if (e) { e.className = "ac-msg err"; e.textContent = m; } return; }
+    o.msg = ""; o.busy = true;
+    const b = p.$('[data-sub-act="book"]'); if (b) { b.disabled = true; b.textContent = T("জমা হচ্ছে…", "Saving…"); }
+    const brief = {}, keys = F.CORE.concat(["what"], (F.SETS[F.SET_OF[s.key] || "other"] || []).filter((k) => !(s.slot_group && k === "date")), ["notes"]);
+    keys.forEach((k) => { const x = String(o.vals[k] || "").trim(); if (x) brief[k] = x; });
+    const ex = {}; (Array.isArray(s.extra_fields) ? s.extra_fields : []).forEach((f) => { const x = String(o.extra[f.id] || "").trim(); if (x) ex[f.id] = x; });
+    if (Object.keys(ex).length) brief.extra = ex;
+    if (brief.phone) brief.phone = p.en(brief.phone).replace(/[\s-]/g, "");
+    const arg = { period: o.periodId, service: s.key, qty: o.qty, brief }; if (s.slot_group) arg.dates = p.datesList();
+    try {
+      const r = await p.rpc("sub_book_item", { p: arg });
+      S.bdone = { r, s }; st.o = null; st.subSl = null; S.my = null; await loadMy();
+      if (p.loadSlots) p.loadSlots().then(() => { if (p.heroCard) p.heroCard(); });   // the normal calendar now shows the booked day
+      p.render(true);
+    } catch (e) {
+      o.busy = false; o.msg = p.prErr(e);
+      if (/PR:\s*date_(full|invalid)/i.test(String((e && e.message) || e))) { try { st.subSl = await p.rpc("get_pr_slots_sub"); } catch (x) { /* keep the old list */ } const g = p.grp(s); if (g) Object.keys(o.dates).forEach((k) => { if (p.leftOf(g, k) < (o.dates[k] || 0)) delete o.dates[k]; }); }
+      p.render(true);
+    }
+  }
+  function bookDoneHtml() {
+    const { T, esc, fmtD } = P(), { r, s } = S.bdone;
+    return `<div class="ac-card pay-state pr-done"><div class="pay-tick" aria-hidden="true">✓</div><h2>${T("বুকিং নিশ্চিত", "Booking confirmed")}</h2><p>${T("আমাদের টিম শীঘ্রই কাজ শুরু করবে এবং আপনাকে জানাবে।", "Our team will start soon and keep you posted.")}</p>
+      <p class="pay-inv">${esc(r.order_no)} · ${esc(T(s.name_bn, s.name_en))}</p>
+      ${(r.dates || []).length ? `<p class="pr-dates">📅 ${T("প্রকাশের তারিখ", "Publish dates")}: ${r.dates.map((d) => `<b>${esc(fmtD(d, true))}</b>`).join(" · ")}</p>` : ""}
+      <p class="pr-fine">${T("এই মাসে এই আইটেম বাকি", "Left of this item this month")}: <b>${P().nd(r.left)}</b></p>
+      <div class="ac-acts">${r.left > 0 ? `<button type="button" class="btn btn-orange" data-sub-act="bookmore">${T("আরও বুক করুন", "Book another")}</button>` : ""}<a class="btn ${r.left > 0 ? "btn-outline" : "btn-orange"}" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")}</a><a class="btn btn-outline" href="#orders">${T("আমার অর্ডার", "My orders")}</a></div></div>`;
+  }
+
+  /* ---------- pay / renew / cancel ---------- */
+  async function paySubmit(id) {
+    const p = P(), { st, T, en } = p, P2 = st.pay; if (S.pbusy) return;
+    P2.sender = en(P2.sender).replace(/[\s-]/g, ""); P2.trx = en(P2.trx).replace(/\s/g, "").toUpperCase();
+    if (!/^(\+?88)?01[3-9]\d{8}$/.test(P2.sender)) { S.pmsg = T("যে নম্বর থেকে টাকা পাঠিয়েছেন সেটি লিখুন (01XXXXXXXXX)।", "Enter the number you sent money from (01XXXXXXXXX)."); return p.render(true); }
+    if (!/^[A-Z0-9]{8,14}$/.test(P2.trx)) { S.pmsg = T("পেমেন্টের SMS-এ যেমন আছে হুবহু TrxID লিখুন (৮–১৪ অক্ষর, ইংরেজি অক্ষর ও সংখ্যা)।", "Enter the TrxID exactly as in your payment SMS (8–14 letters/numbers)."); return p.render(true); }
+    S.pbusy = true; S.pmsg = ""; p.render(true);
+    try { await p.rpc("sub_pay", { p_period: id, p_method: P2.method, p_sender: P2.sender, p_trx: P2.trx }); S.pbusy = false; P2.trx = ""; S.payFor = null; await loadMy(); p.toast(T("পেমেন্টের তথ্য জমা হয়েছে ✓", "Payment details saved ✓"), "ok"); }
+    catch (e) { S.pbusy = false; S.pmsg = p.prErr(e); }
+    p.render(true);
+  }
+  async function renew(id) {
+    const p = P(), { T } = p;
+    try { const r = await p.rpc("sub_renew", { p_sub: id }); S.payFor = r.period_id; S.pmsg = ""; await loadMy(); }
+    catch (e) { p.toast(p.prErr(e), "err"); }
+    p.render(true);
+  }
+  async function cancelPeriod(id) {
+    const p = P(), { T } = p;
+    try { await p.rpc("sub_cancel_period", { p_period: id }); S.cancelAsk = null; S.payFor = null; await loadMy(); p.toast(T("অনুরোধ বাতিল হয়েছে", "Request cancelled"), "ok"); }
+    catch (e) { p.toast(p.prErr(e), "err"); S.cancelAsk = null; }
+    p.render(true);
+  }
+
+  /* ---------- events ---------- */
+  window.addEventListener("hashchange", () => { S.done = null; S.bdone = null; });
+  document.addEventListener("click", (e) => {
+    const p = P(); if (!p) return;
+    const t = e.target.closest("[data-sub-plan],[data-sub-act],[data-sub-payfor],[data-sub-paysub],[data-sub-renew],[data-sub-askcancel],[data-sub-cancelp]");
+    const r = root(); if (!t || !r || !r.contains(t)) return;
+    const d = t.dataset;
+    if (d.subPlan) { const k = d.subPlan; p.A().isIn() ? p.go("#subscribe/" + encodeURIComponent(k)) : p.A().requireLogin("সাবস্ক্রাইব করতে লগইন করুন", "Log in to subscribe").then(() => p.go("#subscribe/" + encodeURIComponent(k))); return; }
+    if (d.subPayfor) { S.payFor = d.subPayfor; S.pmsg = ""; p.render(true); return; }
+    if (d.subPaysub) { paySubmit(d.subPaysub); return; }
+    if (d.subRenew) { renew(d.subRenew); return; }
+    if (d.subAskcancel) { S.cancelAsk = d.subAskcancel; p.render(true); return; }
+    if (d.subCancelp) { cancelPeriod(d.subCancelp); return; }
+    switch (d.subAct) {
+      case "go-pay": doSubscribe(true); break;
+      case "go-later": doSubscribe(false); break;
+      case "book": doBook(); break;
+      case "bookmore": S.bdone = null; p.st.o = null; p.st.subSl = null; S.my = null; p.render(true); break;
+      case "refresh": S.my = null; p.render(true); break;
+      case "payclose": S.payFor = null; S.pmsg = ""; p.render(true); break;
+      case "cancelno": S.cancelAsk = null; p.render(true); break;
+    }
+  });
+  document.addEventListener("visibilitychange", () => { const p = P(); if (document.visibilityState === "visible" && p && p.A().isIn() && /^#subs$/.test(location.hash) && !S.payFor) loadMy().then(() => p.render(true)); });
+
+  window.VOSB_PRSUBS = { load, ctaHtml, sectionHtml, render, reloadSlots };
+})();
