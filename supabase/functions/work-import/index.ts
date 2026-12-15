@@ -4,6 +4,7 @@
 // The picture itself is copied by the admin's browser through the existing import-article picture relay + the normal upload, so image storage is unchanged.
 // Safety: owner only; http/https only; private & internal addresses are refused (also after redirects); size and time limits; nothing is saved here.
 import { parseWork } from "./parse.ts";
+import { graphNumbers } from "./graph.ts";
 
 const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const ADMIN_EMAIL = "rakib@voiceofstartup.bd", ADMIN_ID = "c9c7d62e-08ee-4b0b-a3d8-572b7ac66d38";
@@ -99,7 +100,21 @@ Deno.serve(async (req) => {
     const html = new TextDecoder("utf-8", { fatal: false }).decode(bytes);
     const meta = parseWork(html, fin);
     if (!meta.title && !meta.image && !meta.found.length) return json(req, { ok: false, error: "Nothing readable was found on this page (it may be private, or it loads its content with JavaScript). Fill the form by hand." });
-    return json(req, { ok: true, meta, pageUrl: page.href, finalUrl: fin });
+    // optional exact numbers from the owner's own Page (only when the secret FB_PAGE_TOKEN exists)
+    let graph = "off";
+    const tok2 = Deno.env.get("FB_PAGE_TOKEN") || "";
+    if (tok2 && /(^|\.)(facebook\.com|fb\.com)$/.test(fu.hostname.toLowerCase())) {
+      try {
+        const g = await graphNumbers(fu, tok2);
+        if (g.note) graph = "skipped: " + g.note;
+        else {
+          for (const k of ["views", "reactions", "comments", "shares"] as const) { if (g[k] != null) { meta[k] = g[k]; if (!meta.found.includes(k)) meta.found.push(k); } }
+          if (g.date) { meta.date = g.date; if (!meta.found.includes("date")) meta.found.push("date"); }
+          graph = "used";
+        }
+      } catch (e) { graph = "failed: " + String((e as Error).message || "error").replace(/[^\w .:-]/g, "").slice(0, 40); }
+    }
+    return json(req, { ok: true, meta, pageUrl: page.href, finalUrl: fin, graph });
   } catch (e) {
     const m = (e as Error).message || "";
     if (m === "bad-url") return json(req, { ok: false, error: "That address cannot be opened (only public websites are allowed)." });

@@ -809,6 +809,11 @@ window.VOSB_ADMIN_PR = function (X) {
     view._h.add = () => workForm(null, live().length).then((ok) => ok && reload());
     view._h.edit = (b) => workForm(byId(b.dataset.id), live().length).then((ok) => ok && reload());
   }
+  /* the other-language title, made with the same free translator the article editor uses (Google web, then MyMemory). "" = it could not be done: the caller copies the title instead. */
+  async function translateTitle(text, from) {
+    const TR = window.VOSB_TR; if (!TR || !String(text || "").trim()) return "";
+    try { return String((await TR.headline(String(text).trim(), from, from === "en" ? "bn" : "en")) || "").trim().slice(0, 200); } catch (e) { return ""; }
+  }
   function workForm(w, count) {
     const nw = !w; w = w || { kind: "graphic", title_bn: "", title_en: "", image_url: "", link_url: "", posted_on: dhakaToday(), views: null, reactions: null, comments: null, shares: null, sort: (count + 1) * 10, active: true };
     const html = `<div class="fld pr-wimp"><label for="w-imp">${nw ? "Paste a link — the form fills itself" : "Paste a new link to refill this form"}</label>
@@ -816,6 +821,7 @@ window.VOSB_ADMIN_PR = function (X) {
         <span class="hint" id="w-imp-st">Reads the cover, title, date and any numbers the page shows publicly. You check everything before saving.</span></div>
       <div class="pr-two">${fld("w-k", "What is it?", sel("w-k", Object.keys(WK).map((k) => [k, WK[k][0] + " " + WK[k][1]]), w.kind))}${fld("w-d", "Date it was published", inp("w-d", w.posted_on || "", 'type="date"'))}</div>
       <div class="pr-two">${fld("w-te", "Title (English) *", inp("w-te", w.title_en, 'maxlength="200"'))}${fld("w-tb", "Title (Bangla) *", inp("w-tb", w.title_bn, 'maxlength="200"'))}</div>
+      <p class="muted" style="margin:-6px 0 12px">Fill one language — the other is translated automatically (you can edit it).</p>
       <div class="fld"><label for="w-img">Picture</label><div class="pr-wpick"><div class="pr-wprev" id="w-prev">${w.image_url ? `<img src="${esc(w.image_url)}" alt="">` : "<span>No picture</span>"}</div>
         <div class="pr-wctl"><label class="b b-line b-sm" for="w-file">⬆ Upload a picture</label><input type="file" id="w-file" accept="image/*" hidden><button type="button" class="b b-ghost b-sm" id="w-clr">Clear</button>
         <span class="hint" id="w-st">Portrait (4:5, e.g. 1080×1350) looks best. Big pictures are shrunk automatically.</span></div></div>
@@ -848,7 +854,11 @@ window.VOSB_ADMIN_PR = function (X) {
           } catch (e) { impSt.classList.add("err"); impSt.textContent = errMsg(e); impGo.disabled = false; impIn.disabled = false; return; }
           const m = d.meta, got = [], miss = [];
           if (WK[m.kind]) setV("w-k", m.kind);
-          if (m.title) { setV(m.lang === "bn" ? "w-tb" : "w-te", m.title); setV(m.lang === "bn" ? "w-te" : "w-tb", ""); got.push("title"); } else miss.push("title");
+          if (m.title) {
+            setV(m.lang === "bn" ? "w-tb" : "w-te", m.title); setV(m.lang === "bn" ? "w-te" : "w-tb", ""); impSt.textContent = "Translating the title…";
+            const o = await translateTitle(m.title, m.lang === "bn" ? "bn" : "en");
+            if (o) { setV(m.lang === "bn" ? "w-te" : "w-tb", o); got.push("title (both languages)"); } else got.push("title (translation failed — it will be copied on save)");
+          } else miss.push("title");
           if (m.date) { setV("w-d", m.date); got.push("date"); } else miss.push("date");
           setV("w-lk", u.href);
           [["views", "w-v"], ["reactions", "w-r"], ["comments", "w-c"], ["shares", "w-s"]].forEach(([k, id]) => { if (m[k] != null) { setV(id, m[k]); got.push(k); } else miss.push(k); });
@@ -864,7 +874,8 @@ window.VOSB_ADMIN_PR = function (X) {
               setV("w-img", url); setPrev(url); got.push("picture");
             } catch (e) { miss.push("picture"); picNote = " The cover could not be copied (" + String((e && e.message) || e).slice(0, 60) + ") — upload one yourself."; }
           } else miss.push("picture");
-          impSt.textContent = "✓ Filled: " + (got.join(", ") || "nothing") + "." + (miss.length ? " Not on the page: " + miss.join(", ") + " — type them in if you want." : "") + picNote + " Check everything, then press " + (nw ? "Add" : "Save") + ".";
+          const gNote = d.graph === "used" ? " Numbers read from your Facebook Page." : /^(failed|skipped)/.test(d.graph || "") ? " (Facebook Page numbers not used — " + String(d.graph).replace(/^\w+:\s*/, "") + ".)" : "";
+          impSt.textContent = "✓ Filled: " + (got.join(", ") || "nothing") + "." + gNote + (miss.length ? " Not on the page: " + miss.join(", ") + " — type them in if you want." : "") + picNote + " Check everything, then press " + (nw ? "Add" : "Save") + ".";
           impGo.disabled = false; impIn.disabled = false;
         };
         impGo.addEventListener("click", runImport);
@@ -881,6 +892,7 @@ window.VOSB_ADMIN_PR = function (X) {
       },
       onSave: async (bg) => {
         let te = val(bg, "w-te"), tb = val(bg, "w-tb"); if (!te && !tb) throw new Error("Enter a title (at least in one language).");
+        if (!te || !tb) { const o = await translateTitle(te || tb, te ? "en" : "bn"); if (o) { if (!te) te = o; else tb = o; } }   // one language typed: translate the other
         te = te || tb; tb = tb || te;
         const img = val(bg, "w-img"), lk = val(bg, "w-lk"), d = val(bg, "w-d"), sort = num(val(bg, "w-o"));
         if (img && !/^(https:\/\/\S+|\/img\/pr\/[A-Za-z0-9._-]+)$/.test(img)) throw new Error("The picture link must start with https://");
