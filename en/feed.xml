@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:32:04 GMT</lastBuildDate>
+    <item>
+      <title>Anthropic brings AI-powered widget creation to iOS and Android</title>
+      <link>https://www.voiceofstartup.bd/en/read/anthropic-brings-ai-powered-widget-creation-to-ios-and-android</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/anthropic-brings-ai-powered-widget-creation-to-ios-and-android</guid>
+      <pubDate>Tue, 15 Dec 2026 14:32:04 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Anthropic has introduced a feature that allows users of its artificial intelligence assistant Claude to create custom widgets for iOS and Android devices by describing what they want in a prompt.</description>
+    </item>
     <item>
       <title>Another bout of untimely rain, another wave of despair for farmers</title>
       <link>https://www.voiceofstartup.bd/en/read/another-bout-of-untimely-rain-another-wave-of-despair-for-farmers</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 18:10:03 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program “60 Minutes” the technology is “unpredictable.”</description>
-    </item>
-    <item>
-      <title>Is this the right time to cut policy rate?</title>
-      <link>https://www.voiceofstartup.bd/en/read/is-this-the-right-time-to-cut-policy-rate</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/is-this-the-right-time-to-cut-policy-rate</guid>
-      <pubDate>Mon, 14 Dec 2026 18:05:09 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The Bangladesh Bank on Sunday signalled another cut in its policy rate, even though inflation is still far from a tolerable level and other central banks, including the US Federal Reserve, have recently tightened monetary policy.</description>
     </item>
   </channel>
 </rss>

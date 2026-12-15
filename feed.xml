@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:32:04 GMT</lastBuildDate>
+    <item>
+      <title>অ্যানথ্রপিক আইওএস এবং অ্যান্ড্রয়েডে এআই-চালিত উইজেট তৈরি করে</title>
+      <link>https://www.voiceofstartup.bd/read/anthropic-brings-ai-powered-widget-creation-to-ios-and-android</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/anthropic-brings-ai-powered-widget-creation-to-ios-and-android</guid>
+      <pubDate>Tue, 15 Dec 2026 14:32:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>Anthropic একটি বৈশিষ্ট্য চালু করেছে যা এর কৃত্রিম বুদ্ধিমত্তা সহকারী ক্লাউডের ব্যবহারকারীদের একটি প্রম্পটে তারা কী চায় তা বর্ণনা করে iOS এবং Android ডিভাইসের জন্য কাস্টম উইজেট তৈরি করতে দেয়।</description>
+    </item>
     <item>
       <title>অসময়ে বৃষ্টির আরেক দম, কৃষকদের মধ্যে আরেক হতাশার ঢেউ</title>
       <link>https://www.voiceofstartup.bd/read/another-bout-of-untimely-rain-another-wave-of-despair-for-farmers</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 18:10:03 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>অ্যানথ্রপিকের সিইও দারিও আমোদেই বলেছেন, এআই মডেলের ভেতরে কী ঘটে তা তাঁর প্রতিষ্ঠান জানে না। সিবিএস নিউজের ‘৬০ মিনিটস’ অনুষ্ঠানে তিনি এই প্রযুক্তিকে ‘অনিশ্চিত আচরণের’ বলে উল্লেখ করেন।</description>
-    </item>
-    <item>
-      <title>নীতি সুদহার কমানোর এটাই কি সঠিক সময়?</title>
-      <link>https://www.voiceofstartup.bd/read/is-this-the-right-time-to-cut-policy-rate</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/is-this-the-right-time-to-cut-policy-rate</guid>
-      <pubDate>Mon, 14 Dec 2026 18:05:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>মূল্যস্ফীতি এখনো সহনীয় মাত্রার অনেক ওপরে, মার্কিন ফেডারেল রিজার্ভসহ অন্য কেন্দ্রীয় ব্যাংকগুলোও সম্প্রতি মুদ্রানীতি কঠোর করেছে। এর মধ্যেই রোববার নীতি সুদহার আরেক দফা কমানোর ইঙ্গিত দিল বাংলাদেশ ব্যাংক।</description>
     </item>
   </channel>
 </rss>
