@@ -26,6 +26,50 @@ const SIG_HTML = `<table role="presentation" cellpadding="0" cellspacing="0" bor
     <div style="font-size:12px;line-height:1.7;color:#888"><a href="https://www.facebook.com/voiceofstartupbd" style="color:#666;text-decoration:none">Facebook</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/company/voiceofstartupbd/" style="color:#666;text-decoration:none">LinkedIn</a> &nbsp;|&nbsp; <a href="https://www.youtube.com/@voiceofstartup-bd/" style="color:#666;text-decoration:none">YouTube</a> &nbsp;|&nbsp; <a href="https://www.instagram.com/voiceofstartupbd/" style="color:#666;text-decoration:none">Instagram</a></div>
   </td></tr></table>`;
 
+// Plain text -> real HTML paragraphs / lists. Some mail apps (Zoho) ignore the CSS "white-space: pre-line", so line breaks must be real tags.
+function textHtml(text: string, color: string, size = 15): string {
+  const P = `margin:0 0 14px;font-size:${size}px;line-height:1.65;color:${color}`;
+  const out: string[] = []; let para: string[] = [], list: string[] = [], ord = false;
+  const flushP = () => { if (para.length) { out.push(`<p style="${P}">${para.map(esc).join("<br>")}</p>`); para = []; } };
+  const flushL = () => { if (list.length) { const t = ord ? "ol" : "ul"; out.push(`<${t} style="margin:0 0 14px;padding-left:22px;font-size:${size}px;line-height:1.65;color:${color}">${list.map((x) => `<li style="margin:0 0 5px">${esc(x)}</li>`).join("")}</${t}>`); list = []; } };
+  for (const raw of String(text || "").replace(/\r/g, "").split("\n")) {
+    const ln = raw.trim();
+    if (!ln) { flushP(); flushL(); continue; }
+    const b = /^[•*-]\s+(.*)$/.exec(ln), n = /^[0-9]+[.)]\s+(.*)$/.exec(ln), m = b || n;
+    if (m) { flushP(); const isO = !!n; if (list.length && isO !== ord) flushL(); ord = isO; list.push(m[1]); }
+    else { flushL(); para.push(ln); }
+  }
+  flushP(); flushL();
+  return out.join("");
+}
+
+// "Related links" under every e-mail: topic pages of the site (full links, text only). [English label, Bangla label, site path]
+type Rel = [string, string, string];
+const REL: Record<string, Rel[]> = {
+  comp: [["National Startup Competition", "জাতীয় স্টার্টআপ প্রতিযোগিতা", "/competition"], ["Funding and startup news", "ফান্ডিং ও স্টার্টআপ সংবাদ", "/funding"], ["Talk to our team", "আমাদের টিমের সাথে কথা বলুন", "/contact"]],
+  pr: [["PR and promotion services", "PR ও প্রচার সেবা", "/pr"], ["Latest startup news", "সর্বশেষ স্টার্টআপ সংবাদ", "/news"], ["Talk to our team", "আমাদের টিমের সাথে কথা বলুন", "/contact"]],
+  company: [["Startup directory", "স্টার্টআপ ডিরেক্টরি", "/companies"], ["List your company", "আপনার কোম্পানি লিস্ট করুন", "/list-your-company"], ["Funding and startup news", "ফান্ডিং ও স্টার্টআপ সংবাদ", "/funding"], ["Talk to our team", "আমাদের টিমের সাথে কথা বলুন", "/contact"]],
+  welcome: [["Latest startup news", "সর্বশেষ স্টার্টআপ সংবাদ", "/news"], ["Funding updates", "ফান্ডিং আপডেট", "/funding"], ["Founder stories", "ফাউন্ডার স্টোরি", "/founder-stories"], ["List your company", "আপনার কোম্পানি লিস্ট করুন", "/list-your-company"], ["National Startup Competition", "জাতীয় স্টার্টআপ প্রতিযোগিতা", "/competition"]],
+  general: [["Latest startup news", "সর্বশেষ স্টার্টআপ সংবাদ", "/news"], ["Startup directory", "স্টার্টআপ ডিরেক্টরি", "/companies"], ["Promote with us", "আমাদের সাথে প্রচার করুন", "/pr"]],
+};
+function relatedFor(kind: string | null | undefined, path: string | null | undefined): string {
+  const p = String(path || "").split("#")[0].split("?")[0];
+  const k = String(kind || "");
+  let set = "general";
+  if (k === "comp") set = "comp"; else if (k === "sub" || k === "order") set = "pr"; else if (k === "company") set = "company"; else if (k === "welcome") set = "welcome";
+  else if (p.startsWith("/pr")) set = "pr"; else if (p.startsWith("/competition")) set = "comp"; else if (p === "/account" || p.startsWith("/list-your-company") || p.startsWith("/companies")) set = "company";
+  return set;
+}
+function relatedHtml(set: string, skipPath: string | null | undefined, bn = false): string {
+  const skip = String(skipPath || "").split("#")[0].split("?")[0];
+  const items = (REL[set] || REL.general).filter((r) => r[2] !== skip);
+  if (!items.length) return "";
+  return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:20px 0 0;width:100%"><tr><td style="padding-top:12px;border-top:1px solid #e5e5e5;font-family:Arial,Helvetica,'Noto Sans Bengali',sans-serif">
+    <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:0 0 6px">${bn ? "সম্পর্কিত লিংক" : "Related links"}</div>
+    <div style="font-size:14px;line-height:1.9">${items.map((r) => `<a href="${esc(ORIGIN + r[2])}" style="color:#d9570c;text-decoration:none">&rarr; ${esc(bn ? r[1] : r[0])}</a>`).join("<br>")}</div>
+  </td></tr></table>`;
+}
+
 type Ov = { enabled?: boolean; subject_en?: string | null; subject_bn?: string | null; body_en?: string | null; body_bn?: string | null } | null;
 function page(m: { lang: string; page?: string | null; question?: string | null; body: string }, ov: Ov = null) {
   const bn = m.lang !== "en";
@@ -40,10 +84,11 @@ function page(m: { lang: string; page?: string | null; question?: string | null;
   return `<div style="font-family:Arial,Helvetica,'Noto Sans Bengali',sans-serif;max-width:580px;margin:auto;padding:22px;color:#111">
   <p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;color:#777;text-transform:uppercase">Voice of Startup Bangladesh · ${bn ? "সাহায্য" : "Help"}</p>
   <h2 style="margin:0 0 12px;font-size:19px;line-height:1.35;color:#111">${esc(T.h)}</h2>
-  ${m.question ? `<p style="margin:0 0 4px;font-size:12px;color:#777">${esc(T.q)}</p><blockquote style="margin:0 0 16px;padding:8px 12px;border-left:3px solid #ddd;color:#555;font-size:14px;line-height:1.5;white-space:pre-line">${esc(m.question)}</blockquote>` : ""}
-  <p style="margin:0 0 18px;font-size:15px;line-height:1.65;color:#222;white-space:pre-line">${esc(m.body)}</p>
+  ${m.question ? `<p style="margin:0 0 4px;font-size:12px;color:#777">${esc(T.q)}</p><blockquote style="margin:0 0 16px;padding:8px 12px;border-left:3px solid #ddd;color:#555;font-size:14px;line-height:1.5">${esc(m.question).replace(/\r?\n/g, "<br>")}</blockquote>` : ""}
+  ${textHtml(m.body, "#222")}
   ${SIG_HTML}
   <p style="margin:22px 0 6px"><a href="${esc(link)}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(T.btn)}</a></p>
+  ${relatedHtml(m.page === "competition" ? "comp" : m.page === "pr" ? "pr" : m.page === "list-your-company" ? "company" : "general", PAGES[m.page || ""] || "/contact", bn)}
   <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${esc(T.foot)}</p></div>`;
 }
 
