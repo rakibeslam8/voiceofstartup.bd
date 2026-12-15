@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:02:05 GMT</lastBuildDate>
+    <item>
+      <title>Trump signs trade agreement with Vietnam</title>
+      <link>https://www.voiceofstartup.bd/en/read/trump-signs-trade-agreement-with-vietnam</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/trump-signs-trade-agreement-with-vietnam</guid>
+      <pubDate>Tue, 15 Dec 2026 06:02:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Vietnam will also accept vehicles built to US safety and emissions standards and strengthen intellectual property protections, among other measures, according to a White House fact sheet</description>
+    </item>
     <item>
       <title>OpenAI&#39;s new AI tool Skydive lets users operate computers by simply talking</title>
       <link>https://www.voiceofstartup.bd/en/read/openai-s-new-ai-tool-skydive-lets-users-operate-computers-by-simply-ta</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 11:05:05 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>A CUET student team has won first place in the Escape from Phobos 2026 Space Teams University Competition, run by NASA Texas Space Grant Consortium.</description>
-    </item>
-    <item>
-      <title>National savings certificate server back online</title>
-      <link>https://www.voiceofstartup.bd/en/read/national-savings-certificate-server-back-online</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/national-savings-certificate-server-back-online</guid>
-      <pubDate>Mon, 14 Dec 2026 11:04:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>During the outage, thousands of savings certificate holders had been unable to buy or encash certificates or receive their profits</description>
     </item>
   </channel>
 </rss>
