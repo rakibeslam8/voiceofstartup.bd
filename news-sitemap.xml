@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:32:06.457Z</news:publication_date>
+      <news:title>সেনব্যাঙ্ক ব্যাঙ্কগুলিকে প্রক্রিয়াকরণ কেন্দ্রের মাধ্যমে ফরেক্স লেনদেন কেন্দ্রীভূত করার অনুমতি দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:32:06.457Z</news:publication_date>
+      <news:title>Cenbank allows banks to centralise forex transactions via processing centres</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</loc>
     <news:news>
       <news:publication>
@@ -1912,28 +1934,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T17:03:08.339Z</news:publication_date>
       <news:title>Prime Bank, Footsteps partner to set up WASH blocks on Sonadia Island</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-signals-further-policy-rate-cut-to-boost-business</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T16:32:07.623Z</news:publication_date>
-      <news:title>ব্যবসা চাঙা করতে নীতি সুদহার আরও কমানোর ইঙ্গিত বাংলাদেশ ব্যাংকের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-signals-further-policy-rate-cut-to-boost-business</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T16:32:07.623Z</news:publication_date>
-      <news:title>Bangladesh Bank signals further policy rate cut to boost business</news:title>
     </news:news>
   </url>
 </urlset>

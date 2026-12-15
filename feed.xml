@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:33:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:32:06 GMT</lastBuildDate>
+    <item>
+      <title>সেনব্যাঙ্ক ব্যাঙ্কগুলিকে প্রক্রিয়াকরণ কেন্দ্রের মাধ্যমে ফরেক্স লেনদেন কেন্দ্রীভূত করার অনুমতি দেয়</title>
+      <link>https://www.voiceofstartup.bd/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>নতুন নির্দেশিকাগুলির জন্য প্রক্রিয়াকরণ কেন্দ্রগুলি প্রতিষ্ঠা করতে এবং বিদ্যমান ব্যবস্থাগুলিকে নিয়ন্ত্রক তত্ত্বাবধানে আনতে পূর্বে কেন্দ্রীয় ব্যাঙ্কের অনুমোদন প্রয়োজন৷</description>
+    </item>
     <item>
       <title>কয়েক সপ্তাহের মধ্যেই বড় এআই দুর্ঘটনার শঙ্কা: জি২০তে সতর্ক করলেন যুক্তরাজ্য ও নরওয়ের প্রধানমন্ত্রী</title>
       <link>https://www.voiceofstartup.bd/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 04:32:14 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>প্রায় দুই বছরের আলোচনা ও টানাপোড়েন শেষে যুক্তরাষ্ট্রের সঙ্গে বাণিজ্যচুক্তি করেছে ভারত। পাঁচ বছরে যুক্তরাষ্ট্র থেকে ৫০ হাজার কোটি ডলারের পণ্য কেনার পরিকল্পনা দেশটির।</description>
-    </item>
-    <item>
-      <title>বাজারে টালমাটাল অবস্থা, এআই অবকাঠামো নির্মাণ ঘিরে অনিশ্চয়তা</title>
-      <link>https://www.voiceofstartup.bd/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</guid>
-      <pubDate>Tue, 15 Dec 2026 04:03:07 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>এআই অবকাঠামো নির্মাণ চলছেই। তবে খাতটিকে ঘিরে থাকা ধোঁয়াশা শিগগির কাটবে কি না, সেটি ভিন্ন প্রশ্ন।</description>
     </item>
   </channel>
 </rss>

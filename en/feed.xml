@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:33:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:32:06 GMT</lastBuildDate>
+    <item>
+      <title>Cenbank allows banks to centralise forex transactions via processing centres</title>
+      <link>https://www.voiceofstartup.bd/en/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>New guidelines require prior central bank approval to establish processing centres and bring existing arrangements under regulatory oversight.</description>
+    </item>
     <item>
       <title>UK, Norway PM warn of major AI incident within weeks; urge curbs on frontier models</title>
       <link>https://www.voiceofstartup.bd/en/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 04:32:14 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>After nearly two years of friction, India and the United States have signed a trade agreement. New Delhi plans to buy $500 billion worth of US goods over five years.</description>
-    </item>
-    <item>
-      <title>With markets reeling, uncertainty shrouds AI buildout</title>
-      <link>https://www.voiceofstartup.bd/en/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/with-markets-reeling-uncertainty-shrouds-ai-buildout</guid>
-      <pubDate>Tue, 15 Dec 2026 04:03:07 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>The AI buildout goes on. Whether the haze hanging over the sector will clear anytime soon is another question.</description>
     </item>
   </channel>
 </rss>
