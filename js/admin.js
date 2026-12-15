@@ -2005,6 +2005,7 @@
       view.innerHTML = `
       <div class="page-h"><h1>Send newsletter</h1><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="b b-line" href="#/subscribers">← Subscribers</a>${cur.id ? `<a class="b b-line" href="#/newsletter">＋ New message</a>` : ""}</div></div>
       <div id="nl-setup">${setupHtml()}</div>
+      <div id="nl-um"></div>
       <div class="nl-grid">
         <div class="card nl-edit">
           <h2>${locked ? "Sent message" : cur.id ? "Edit message" : "Write your message"} ${cur.id ? campPill(cur) : ""}</h2>
@@ -2026,7 +2027,33 @@
         <div class="card nl-prev"><h2>Email preview <span class="muted" style="font-weight:500;font-size:.85rem">(exactly what subscribers get)</span></h2><iframe id="nl-frame" title="Email preview" sandbox="" class="nl-frame"></iframe></div>
       </div>
       <div class="card" style="margin-top:16px"><h2>Past newsletters</h2>${histHtml()}</div>`;
-      wire(); preview();
+      wire(); preview(); drawUM();
+    }
+
+    // Automatic e-mails to members (welcome, orders, company/account) — switches + counts. Needs update-101; the page works without it.
+    let um = null;
+    async function loadUM() {
+      try { const { data, error } = await sb.rpc("admin_user_mail_status"); if (error) throw error; um = data || null; } catch (e) { um = null; }
+      if (view.isConnected) drawUM();
+    }
+    function drawUM() {
+      const box = $n("nl-um"); if (!box) return;
+      if (!um) { box.innerHTML = ""; return; }
+      const sw = (k, label, hint, on, fixed) => `<label class="nl-um-r"><input type="checkbox" data-um="${k}" ${on ? "checked" : ""} ${fixed ? "disabled" : ""}> <b>${label}</b> <span class="muted">— ${hint}</span></label>`;
+      box.innerHTML = `<div class="card nl-info" style="margin-bottom:16px"><h2 style="margin:0 0 6px">Automatic e-mails to members</h2>
+        <p class="muted" style="margin:0 0 8px">These go out by themselves through the same free sender. Members also always get the in-app bell message.</p>
+        ${sw("welcome", "Welcome e-mail", "once, after a new member confirms their address", um.welcome !== false)}
+        ${sw("orders", "PR orders &amp; payments", "order received, payment seen, status changes, subscription notices", um.orders !== false)}
+        ${sw("company", "Company directory &amp; account", "application, review, payment, publish, investor messages", um.company !== false)}
+        ${sw("comp", "Competition updates", "switch is in Competition → Updates", um.comp !== false, true)}
+        <p class="muted" style="margin:10px 0 0">Waiting for address confirmation: <b>${fmtN(um.waiting || 0)}</b> · Failed: <b>${fmtN(um.failed || 0)}</b> · Sent in the last 7 days: <b>${fmtN(um.sent_7d || 0)}</b>. Mails not sent within 14 days are dropped, so nobody gets very old news.</p>
+        <div id="nl-um-msg" class="msg" hidden></div></div>`;
+      $$("[data-um]", box).forEach((el) => el.addEventListener("change", async () => {
+        const msg = $n("nl-um-msg"); el.disabled = true;
+        try { const { error } = await sb.rpc("admin_user_mail_set", { p_cat: el.dataset.um, p_on: el.checked }); if (error) throw error; um[el.dataset.um] = el.checked; if (msg) { msg.hidden = false; msg.className = "msg ok"; msg.textContent = "Saved."; } }
+        catch (e) { el.checked = !el.checked; if (msg) { msg.hidden = false; msg.className = "msg err"; msg.textContent = "Could not save. Please try again."; } }
+        el.disabled = false;
+      }));
     }
 
     function setupHtml() {
@@ -2154,7 +2181,7 @@
 
     // "Duplicate as new" hand-over
     if (!cur.id) { try { const d = JSON.parse(sessionStorage.getItem("vosb-nl-dup") || "null"); if (d) { cur = { ...cur, ...d }; sessionStorage.removeItem("vosb-nl-dup"); } } catch (e) {} }
-    draw();
+    draw(); loadUM();
     callSender({ action: "status" }).then((r) => {
       if (!view.isConnected) return;
       senderState = r.ok ? r : { configured: false, error: r.error, message: r.message };
