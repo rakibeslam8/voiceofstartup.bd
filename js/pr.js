@@ -97,6 +97,8 @@
   st.pos = {};
   window.addEventListener("scroll", () => { if (!(st.hcAt && Date.now() - st.hcAt < 1800)) st.pos[location.hash] = window.scrollY; }, { passive: true });
   document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href^='#']")) st.fwdAt = Date.now(); }, true);
+  /* a directory logo that fails to load is hidden (no broken box); image errors do not bubble, so listen in the capture phase */
+  document.addEventListener("error", (e) => { const t = e.target; if (t && t.tagName === "IMG" && t.closest && t.closest(".pr-logos")) { const li = t.closest("li"); if (li) li.style.display = "none"; } }, true);
   function settleTo(y) {
     const t0 = Date.now(); let ok = 0;
     const stop = () => { clearInterval(iv); ["wheel", "touchstart", "keydown", "mousedown"].forEach((e) => window.removeEventListener(e, stop, true)); };
@@ -205,7 +207,9 @@
     { img: "post-nov12.jpg", d: "2026-11-12", v: 87771, r: 419, c: 12, s: 97, bn: "১০ হাজার টাকায় শুরু, এখন মাসে আয় ২০ লাখ টাকা", en: "Started with ৳10,000 — now earning ৳20 lakh a month" },
     { img: "post-nov15.jpg", d: "2026-11-15", v: 79870, r: 432, c: 18, s: 87, bn: "হাতে বানানো সুগন্ধি সাবান, যাচ্ছে নরসিংদী থেকে জাপানে", en: "Handmade scented soap from Narsingdi goes to Japan" },
   ];
-  const LOGOS = [["pathao", "Pathao"], ["grameenphone", "Grameenphone"], ["bkash", "bKash"], ["walton", "Walton Group"], ["shikho", "Shikho"], ["nagad", "Nagad"], ["pran-rfl", "PRAN-RFL Group"], ["akij", "Akij Group"], ["aci", "ACI Limited"], ["chaldal", "Chaldal"]];
+  const LOGOS = [["pathao", "Pathao"], ["grameenphone", "Grameenphone"], ["bkash", "bKash"], ["walton", "Walton Group"], ["shikho", "Shikho"], ["nagad", "Nagad"], ["pran-rfl", "PRAN-RFL Group"], ["akij", "Akij Group"], ["aci", "ACI Limited"], ["chaldal", "Chaldal"],
+    /* 10 more from the directory (15 Dec 2026): shown straight from the logos already stored for their directory profiles, no copies made */
+    ["daraz", "Daraz Bangladesh", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/c9c7d62e-08ee-4b0b-a3d8-572b7ac66d38/458b1369-4023-431a-b9b6-77d19e6306f4/logo-it7v1b0l.jpg"], ["shohoz", "Shohoz", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/shohoz-logo.png"], ["sheba", "Sheba.xyz", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/sheba-xyz-logo.png"], ["10ms", "10 Minute School", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/10-minute-school-logo.webp"], ["square", "Square Group", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/square-group-logo.png"], ["shopup", "ShopUp", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/shopup-logo-faf2e261.png"], ["foodpanda", "Foodpanda Bangladesh", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/foodpanda-bangladesh-logo.png"], ["sslcommerz", "SSLCOMMERZ", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/sslcommerz-logo-40c8c6f2.png"], ["banglalink", "Banglalink", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/banglalink-logo.webp"], ["bashundhara", "Bashundhara Group", "https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/company-logos/curated/bashundhara-group-logo.webp"]];
   /* work samples come from the database (Admin → Ads & PR → Our work); PROOF is only the fallback if the page data has no "work" list */
   const WORK_KINDS = { graphic: ["🖼️", "গ্রাফিক পোস্ট", "Graphic post", "পোস্ট দেখুন", "View post"], reel: ["🎬", "রিল / ভিডিও", "Reel / video", "রিল দেখুন", "Watch reel"], article: ["📰", "আর্টিকেল", "Article", "আর্টিকেল পড়ুন", "Read article"], event: ["🎤", "ইভেন্ট", "Event", "বিস্তারিত দেখুন", "See details"], other: ["✨", "কাজ", "Work", "দেখুন", "Open"] };
   function workList() {
@@ -227,7 +231,7 @@
   }
   /* directory logo strip: its own section, shown above "Services & prices" */
   function logosHtml() {
-    const logos = LOGOS.map((l) => `<li><img src="/img/pr/logos/${l[0]}.png" alt="${esc(l[1])}" loading="lazy" width="90" height="90"><span>${esc(l[1])}</span></li>`).join("");
+    const logos = LOGOS.map((l) => `<li><img src="${l[2] ? esc(l[2]) : "/img/pr/logos/" + l[0] + ".png"}" alt="${esc(l[1])}" loading="lazy" decoding="async" width="90" height="90"><span>${esc(l[1])}</span></li>`).join("");
     return `<section class="pr-sec" id="directory" aria-labelledby="pr-h-dir"><div class="pr-sec-h"><h2 id="pr-h-dir">${T("যেসব কোম্পানি আমাদের ডিরেক্টরিতে আছে", "Companies featured in our directory")}</h2><p>${T("সম্পাদকীয় তালিকা — এরা আমাদের ক্লায়েন্ট বা পার্টনার নয়।", "Editorial listings — these are not our clients or partners.")}</p></div>
       <ul class="pr-logos">${logos}</ul></section>`;
   }
