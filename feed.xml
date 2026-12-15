@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:02:06 GMT</lastBuildDate>
+    <item>
+      <title>বাণিজ্য ঝুঁকি বেড়ে যাওয়ায় চীনের অর্থনীতি বছরের শেষের দিকে স্থবির হয়ে পড়ে</title>
+      <link>https://www.voiceofstartup.bd/read/china-s-economy-limps-towards-year-end-as-trade-risks-mount</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/china-s-economy-limps-towards-year-end-as-trade-risks-mount</guid>
+      <pubDate>Tue, 15 Dec 2026 09:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অফিসিয়াল নভেম্বরের তথ্য দেখিয়েছে যে বিশ্বের দ্বিতীয় বৃহত্তম অর্থনীতিতে রপ্তানি শক্তি এখনও শক্তিশালী পরিবারের ব্যবহারে অনুবাদ করতে পারেনি</description>
+    </item>
     <item>
       <title>দৈনন্দিন কাজ সামলাতে নতুন জেমিনি এজেন্ট আনল গুগল</title>
       <link>https://www.voiceofstartup.bd/read/google-launches-new-gemini-agent-for-everyday-tasks</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 14:03:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>দেশের তৈরি পোশাক খাতে কর্মক্ষেত্রের নিরাপত্তা তদারকি বজায় রাখতে নতুন অন্তর্বর্তী চুক্তি সই করেছে বৈশ্বিক পোশাক ব্র্যান্ড ও আন্তর্জাতিক ট্রেড ইউনিয়নগুলো। এতে বর্তমান চুক্তির মেয়াদ শেষ হলেও কোনো নিয়ন্ত্রণমূলক শূন্যতা তৈরি হবে না।</description>
-    </item>
-    <item>
-      <title>বর্জ্য থেকে বিদ্যুৎকেন্দ্রের আমদানিতে তিন বছরের শুল্ক-কর ছাড়</title>
-      <link>https://www.voiceofstartup.bd/read/three-year-duty-tax-break-for-waste-to-energy-plant-imports</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/three-year-duty-tax-break-for-waste-to-energy-plant-imports</guid>
-      <pubDate>Mon, 14 Dec 2026 14:02:11 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>কিছু শর্তসাপেক্ষে স্থায়ীভাবে আমদানি করা প্ল্যান্ট ও যন্ত্রপাতির পাশাপাশি অস্থায়ীভাবে আনা নির্মাণসামগ্রী, মেশিনারি ও খুচরা যন্ত্রাংশও এই অব্যাহতির আওতায় পড়বে।</description>
     </item>
   </channel>
 </rss>
