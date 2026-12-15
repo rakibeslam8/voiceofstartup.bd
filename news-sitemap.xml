@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-india-sign-trade-deal-on-g20-summit-sidelines</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:07:06.304Z</news:publication_date>
+      <news:title>G20 সম্মেলনের ফাঁকে ভারত ও যুক্তরাষ্ট্র বাণিজ্য চুক্তি স্বাক্ষর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-india-sign-trade-deal-on-g20-summit-sidelines</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:07:06.304Z</news:publication_date>
+      <news:title>US, India sign trade deal on G20 summit sidelines</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-okays-tk-17-800cr-rail-projects-for-faster-dhaka-ctg-travel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:05:06.942Z</news:publication_date>
+      <news:title>দ্রুত ঢাকা-চট্টগ্রাম যাতায়াতের জন্য ১৭,৮০০ কোটি টাকার রেল প্রকল্প অনুমোদন করেছে সরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-okays-tk-17-800cr-rail-projects-for-faster-dhaka-ctg-travel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:05:06.942Z</news:publication_date>
+      <news:title>Govt okays Tk 17,800cr rail projects for faster Dhaka-Ctg travel</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/machinery-import-orders-drop-7-as-firms-delay-expansion</loc>
     <news:news>
       <news:publication>
@@ -1868,28 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T02:02:07.861Z</news:publication_date>
       <news:title>Rooftop solar capacity reaches 576MWp, far below 4,000MW target</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-warns-banks-against-buying-dollars-at-inflated-rates</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T19:03:04.794Z</news:publication_date>
-      <news:title>বেশি দামে ডলার কেনার বিরুদ্ধে ব্যাংকগুলোকে সতর্ক করল বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-warns-banks-against-buying-dollars-at-inflated-rates</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T19:03:04.794Z</news:publication_date>
-      <news:title>BB warns banks against buying dollars at inflated rates</news:title>
     </news:news>
   </url>
 </urlset>
