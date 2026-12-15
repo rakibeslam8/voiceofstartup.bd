@@ -1892,26 +1892,4 @@
       <news:title>Diversifying the export basket</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-credit-remains-out-of-reach-for-rural-women-entrepreneurs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:06:06.731Z</news:publication_date>
-      <news:title>গ্রামীণ নারী উদ্যোক্তাদের নাগালের বাইরেই থাকছে ব্যাংকঋণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-credit-remains-out-of-reach-for-rural-women-entrepreneurs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:06:06.731Z</news:publication_date>
-      <news:title>Bank credit remains out of reach for rural women entrepreneurs</news:title>
-    </news:news>
-  </url>
 </urlset>
