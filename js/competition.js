@@ -97,6 +97,7 @@
     if (p[0] === "edit" && p[1]) return { v: "edit", id: p[1] };
     if (p[0] === "s" && p[1]) return { v: "startup", id: p[1] };
     if (p[0] === "my") return { v: "my" };
+    if (p[0] === "certs") return { v: "certs" };
     if (p[0] === "verify") return { v: "verify", code: p[1] || "" };
     return { v: "home" };
   };
@@ -179,7 +180,16 @@
   /* ---------- HOME ---------- */
   function heroTop() {
     const hero = $("#cp-hero-cta"); if (!hero) return;
-    hero.innerHTML = `<a class="btn btn-orange" href="#/" data-go="batches">${T("ব্যাচ দেখুন", "See batches")}</a><a class="btn btn-outline cp-ghost" href="#/my">${T("আমার প্রতিযোগিতা", "My competition")}</a><a class="btn btn-outline cp-ghost" href="#/verify">${T("সনদ যাচাই", "Verify a certificate")}</a>`;
+    hero.innerHTML = `<a class="btn btn-orange" href="#/" data-go="batches">${T("ব্যাচ দেখুন", "See batches")}</a><a class="btn btn-outline cp-ghost" href="#/my">${T("আমার প্রতিযোগিতা", "My competition")}</a>${hasCerts() ? `<a class="btn btn-outline cp-ghost" href="#/certs">🎓 ${T("আমার সনদ", "My certificate")}</a>` : ""}`;
+    ensureMy();
+  }
+  /* "My certificate" shows only for a signed-in person who really holds a valid certificate; nobody else sees anything there */
+  function certList() { const out = []; (st.my || []).forEach((a) => (a.certs || []).forEach((c, i) => out.push({ a, c, i }))); return out; }
+  function hasCerts() { return !!(A().isIn() && Array.isArray(st.my) && certList().length); }
+  function ensureMy() {
+    if (!A().isIn() || st.my != null || st.myBusy) return;
+    st.myBusy = true;
+    loadMy().then(() => { st.myBusy = false; if (hasCerts()) heroTop(); }, () => { st.myBusy = false; });
   }
   function heroSide() {
     const el = $("#cp-hero-side"); if (!el) return;
@@ -568,6 +578,15 @@
       ${(a.events || []).length ? `<details class="cp-evd" ${rk >= 3 ? "open" : ""}><summary>${T("সব আপডেট", "All updates")} (${num(a.events.length)})</summary><ol class="cp-tl">${a.events.map((e) => `<li><time>${esc(fmtDT(e.created_at))}</time><h4>${esc(T(e.title_bn, e.title_en))}</h4>${e.body_en || e.body_bn ? `<p>${esc(T(e.body_bn || e.body_en, e.body_en || e.body_bn))}</p>` : ""}</li>`).join("")}</ol></details>` : ""}
       <div class="ac-btns">${canEdit ? `<a class="btn btn-orange ac-sm" href="#/edit/${esc(a.id)}">${a.status === "draft" ? T("শেষ করুন →", "Finish →") : T("সংশোধন", "Edit")}</a>` : ""}${fin && rk >= 4 ? `<a class="btn btn-outline ac-sm" href="#/s/${esc(a.id)}">${T("পাবলিক পেজ", "Public page")}</a><button type="button" class="btn btn-outline ac-sm" data-copy="${esc(shareUrl(a.id))}">🔗 ${T("লিংক কপি", "Copy link")}</button>` : ""}<a class="btn btn-outline ac-sm" href="#/b/${esc(b.slug)}">${T("ব্যাচ পেজ", "Batch page")}</a>${canWd ? `<button type="button" class="btn btn-outline ac-sm cp-wd" data-wd="${esc(a.id)}">${T("প্রত্যাহার", "Withdraw")}</button>` : ""}</div></article>`;
   }
+  function certsView() {
+    if (!A().isIn()) return gate("আপনার সনদ দেখতে লগইন করুন।", "Sign in to see your certificates.");
+    if (st.my == null) { loading(); loadMy().then(() => { if (route().v === "certs") render(true); }); return; }
+    const L = certList();
+    root.innerHTML = `<div class="cp-myh"><h1>🎓 ${T("আমার সনদ", "My certificate")}</h1><p class="muted">${T("আপনার সব সনদ এখানে — দেখুন বা ডাউনলোড করুন।", "All your certificates are here — view or download them.")}</p></div>${st.myErr ? `<div class="ac-msg err">${esc(st.myErr)}</div>` : ""}
+      ${L.length ? `<div class="cp-certs">${L.map((x) => `<div class="cp-cert"><span class="cp-cert-i">${x.c.kind === "winner" ? "🏆" : "🎓"}</span><div><b>${esc(x.c.holder_name)}</b><small>${esc(x.c.holder_role || "")} · <code>${esc(x.c.code)}</code></small></div><button type="button" class="btn btn-orange ac-sm" data-cert="${esc(x.a.id)}:${x.i}">${T("দেখুন / ডাউনলোড", "View / download")}</button></div>`).join("")}</div>`
+        : `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🎓</div><h2>${T("এখনও কোনো সনদ নেই", "No certificates yet")}</h2><p class="muted">${T("সনদ তৈরি হলে এখানে দেখা যাবে।", "Your certificate will show here once it is issued.")}</p><p><a class="btn btn-outline" href="#/my">${T("আমার প্রতিযোগিতা", "My competition")}</a></p></div>`}
+      <p><a class="cp-back" href="#/">${T("← প্রতিযোগিতা", "← Competition")}</a></p>`;
+  }
   function myView() {
     if (!A().isIn()) return gate("আপনার আবেদন, নম্বর ও সনদ দেখতে লগইন করুন।", "Sign in to see your applications, marks and certificates.");
     if (st.my == null) { loading(); loadMy().then(() => { if (route().v === "my") render(true); }); return; }
@@ -577,7 +596,7 @@
 
   /* ---------- shell ---------- */
   function setMeta(r) {
-    const t = r.v === "batch" || r.v === "apply" ? (batchBySlug(r.slug) ? bname(batchBySlug(r.slug)) + " | " : "") : r.v === "my" ? T("আমার প্রতিযোগিতা | ", "My competition | ") : r.v === "verify" ? T("সনদ যাচাই | ", "Verify certificate | ") : "";
+    const t = r.v === "batch" || r.v === "apply" ? (batchBySlug(r.slug) ? bname(batchBySlug(r.slug)) + " | " : "") : r.v === "my" ? T("আমার প্রতিযোগিতা | ", "My competition | ") : r.v === "certs" ? T("আমার সনদ | ", "My certificate | ") : r.v === "verify" ? T("সনদ যাচাই | ", "Verify certificate | ") : "";
     document.title = t + T("জাতীয় স্টার্টআপ প্রতিযোগিতা | Voice of Startup Bangladesh", "National Startup Competition | Voice of Startup Bangladesh");
   }
   /* new page: land on the top of the content (just under the header), never on the big hero, never below it */
@@ -611,6 +630,7 @@
     else if (r.v === "startup") startupView(r);
     else if (r.v === "verify") { root.innerHTML = verifyHtml(); if (r.code && !st.verify.res && !st.verify.busy && st.verify.auto !== r.code) { st.verify.auto = r.code; doVerify(r.code); } }
     else if (r.v === "my") myView();
+    else if (r.v === "certs") certsView();
     else if (r.v === "apply" || r.v === "edit") { if (!A().isIn()) gate("আবেদন করতে লগইন করুন।", "Sign in to apply."); else if (st.form && st.form.key === (r.v === "edit" ? "e" + r.id : "n" + r.slug)) root.innerHTML = formHtml(); else openForm(r); }
     if (keep) { if (!(st.scrolling && Date.now() - st.scrolling < 1500)) jump(y); } else if (st.lastHash !== location.hash) { if (st.back != null) { const y0 = st.back; st.back = null; settleTo(y0); } else toContent(r); }
     if (st.goBatches && r.v === "home" && !keep) { st.goBatches = false; scrollToBatches(true); }
