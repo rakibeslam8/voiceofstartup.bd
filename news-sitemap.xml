@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-maldives-sign-deal-to-start-direct-cargo-shipping</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:32:04.740Z</news:publication_date>
+      <news:title>বাংলাদেশ ও মালদ্বীপ সরাসরি কার্গো শিপিং শুরু করতে চুক্তি স্বাক্ষর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-maldives-sign-deal-to-start-direct-cargo-shipping</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:32:04.740Z</news:publication_date>
+      <news:title>Bangladesh, Maldives sign deal to start direct cargo shipping</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/trump-signs-trade-agreement-with-vietnam</loc>
     <news:news>
       <news:publication>

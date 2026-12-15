@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:32:04 GMT</lastBuildDate>
+    <item>
+      <title>Bangladesh, Maldives sign deal to start direct cargo shipping</title>
+      <link>https://www.voiceofstartup.bd/en/read/bangladesh-maldives-sign-deal-to-start-direct-cargo-shipping</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-maldives-sign-deal-to-start-direct-cargo-shipping</guid>
+      <pubDate>Tue, 15 Dec 2026 06:32:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>This is expected to cut transit time and costs significantly, create greater opportunities for Bangladeshi products in the Maldivian market</description>
+    </item>
     <item>
       <title>Trump signs trade agreement with Vietnam</title>
       <link>https://www.voiceofstartup.bd/en/read/trump-signs-trade-agreement-with-vietnam</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 11:06:05 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Emaar founder Mohamed Alabbar says AI has made most corporate meetings obsolete, estimating 85% add little value, Gulf News reports.</description>
-    </item>
-    <item>
-      <title>CUET team wins first place in NASA-affiliated space competition</title>
-      <link>https://www.voiceofstartup.bd/en/read/cuet-team-wins-first-place-in-nasa-affiliated-space-competition</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cuet-team-wins-first-place-in-nasa-affiliated-space-competition</guid>
-      <pubDate>Mon, 14 Dec 2026 11:05:05 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>A CUET student team has won first place in the Escape from Phobos 2026 Space Teams University Competition, run by NASA Texas Space Grant Consortium.</description>
     </item>
   </channel>
 </rss>
