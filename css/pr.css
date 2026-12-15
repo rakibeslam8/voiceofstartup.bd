@@ -583,3 +583,43 @@ html[data-theme="dark"] .pr-use { background: #1b1b1f; border-color: var(--line)
 }
 .pr-plan-rules { margin-top: 24px; padding: 16px 18px; gap: 10px; }
 @media (max-width: 700px) { .pr-plan-rules { margin-top: 20px; padding: 14px 16px; } }
+
+/* ===== spacing pass 2 (15 Dec 2026, 19:40): still too tight on a real phone — hero chips/buttons, number cards and every gap get another step ===== */
+.pr-sec { margin-top: 56px; }
+.pr-grid, .pr-plans { gap: 28px; }
+.pr-card { padding: 24px; }
+.pr-card.pr-plan { padding: 26px; }
+.pr-stats { gap: 20px; }
+.pr-pfs { gap: 26px; }
+.pr-logos { gap: 18px; }
+.pr-steps { gap: 24px; }
+.pr-faq { gap: 14px; }
+@media (max-width: 1000px) {
+  .pr-grid, .pr-plans { gap: 22px; }
+  .pr-stats { gap: 18px; }
+  .pr-pfs { gap: 20px; }
+}
+@media (max-width: 700px) {
+  .pr-hero { padding: 22px 0 24px; }
+  .pr-facts { gap: 10px; margin-top: 16px; }
+  .pr-fact { padding: 9px 13px; }
+  .pr-cta { gap: 12px; margin-top: 18px; }
+  .pr-cta .btn { padding: 13px 12px; }
+  .pr-cta .pr-kit { padding-top: 6px; }
+  .pr-sec { margin-top: 44px; }
+  .pr-sec-h { margin-bottom: 18px; }
+  .pr-stats { gap: 14px; }
+  .pr-stat { padding: 14px 13px; column-gap: 11px; }
+  .pr-fine { margin-top: 12px; }
+  .pr-grid, .pr-plans { gap: 18px; }
+  .pr-card { padding: 18px; row-gap: 10px; }
+  .pr-card.pr-plan { padding: 20px; gap: 12px; }
+  .pr-chips { gap: 10px; }
+  .pr-pfs { gap: 16px; padding: 4px 16px 14px; }
+  .pr-pf-b { padding: 14px 14px 16px; }
+  .pr-logos { gap: 14px; }
+  .pr-steps { gap: 16px; }
+  .pr-steps li { padding: 16px; }
+  .pr-faq { gap: 14px; }
+  .pr-end { margin-top: 44px; }
+}
