@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:02:06 GMT</lastBuildDate>
+    <item>
+      <title>আমদানির ক্ষেত্রে পণ্য ও সেবার মূল্য আলাদা দেখাতে হবে</title>
+      <link>https://www.voiceofstartup.bd/read/in-case-of-import-the-price-of-goods-and-services-should-be-shown-sepa</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/in-case-of-import-the-price-of-goods-and-services-should-be-shown-sepa</guid>
+      <pubDate>Tue, 15 Dec 2026 17:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশ ব্যাংকের নির্দেশনা</description>
+    </item>
     <item>
       <title>প্রসেসিং সেন্টারের মাধ্যমে বৈদেশিক মুদ্রার লেনদেন কেন্দ্রীভূত করার অনুমতি দিল কেন্দ্রীয় ব্যাংক</title>
       <link>https://www.voiceofstartup.bd/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 04:33:05 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>কণ্ঠ বা লিখিত নির্দেশে কম্পিউটার চালানোর নতুন এআই ফিচার স্কাইডাইভ চালু করেছে ওপেনএআই। আপাতত ম্যাকওএসের চ্যাটজিপিটি ডেস্কটপ অ্যাপে এটি ব্যবহার করা যাচ্ছে।</description>
-    </item>
-    <item>
-      <title>অবশেষে যুক্তরাষ্ট্রের সঙ্গে ভারতের বাণিজ্যচুক্তি, বোয়িংয়ের উড়োজাহাজ কিনবে ভারত</title>
-      <link>https://www.voiceofstartup.bd/read/finally-india-s-trade-agreement-with-the-us-india-will-buy-boeing-airc</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/finally-india-s-trade-agreement-with-the-us-india-will-buy-boeing-airc</guid>
-      <pubDate>Tue, 15 Dec 2026 04:32:14 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>প্রায় দুই বছরের আলোচনা ও টানাপোড়েন শেষে যুক্তরাষ্ট্রের সঙ্গে বাণিজ্যচুক্তি করেছে ভারত। পাঁচ বছরে যুক্তরাষ্ট্র থেকে ৫০ হাজার কোটি ডলারের পণ্য কেনার পরিকল্পনা দেশটির।</description>
     </item>
   </channel>
 </rss>

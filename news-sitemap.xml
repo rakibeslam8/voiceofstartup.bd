@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/in-case-of-import-the-price-of-goods-and-services-should-be-shown-sepa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:02:06.740Z</news:publication_date>
+      <news:title>আমদানির ক্ষেত্রে পণ্য ও সেবার মূল্য আলাদা দেখাতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/in-case-of-import-the-price-of-goods-and-services-should-be-shown-sepa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:02:06.740Z</news:publication_date>
+      <news:title>In case of import, the price of goods and services should be shown separately</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</loc>
     <news:news>
       <news:publication>
@@ -1890,50 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T17:06:06.731Z</news:publication_date>
       <news:title>Bank credit remains out of reach for rural women entrepreneurs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brac-bank-berger-tie-up-to-offer-home-makeover-discounts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:05:05.324Z</news:publication_date>
-      <news:title>ঘর সাজাতে ছাড় দেবে ব্র্যাক ব্যাংক ও বার্জার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brac-bank-berger-tie-up-to-offer-home-makeover-discounts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:05:05.324Z</news:publication_date>
-      <news:title>BRAC Bank, Berger tie up to offer home makeover discounts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/prime-bank-footsteps-partner-to-set-up-wash-blocks-on-sonadia-island</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:03:08.339Z</news:publication_date>
-      <news:title>সোনাদিয়া দ্বীপে ওয়াশ ব্লক করবে প্রাইম ব্যাংক ও ফুটস্টেপস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-footsteps-partner-to-set-up-wash-blocks-on-sonadia-island</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:03:08.339Z</news:publication_date>
-      <news:title>Prime Bank, Footsteps partner to set up WASH blocks on Sonadia Island</news:title>
     </news:news>
   </url>
 </urlset>
