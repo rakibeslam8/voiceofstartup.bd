@@ -203,7 +203,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
     try { um = await rpc("admin_user_mail_status"); } catch (e) { um = null; }
     if (!view.isConnected) return;
     const draw = () => {
-      view.innerHTML = head("mail/edit") + `<div class="card"><p class="muted" style="margin:0">These e-mails go out by themselves when something happens. Change the words, or switch one off (the member still sees the bell message). Competition updates are written by you each time in Competition → Updates; help-desk replies are sent from the Help desk.</p></div>` +
+      view.innerHTML = head("mail/edit") + `<div class="card"><p class="muted" style="margin:0">These e-mails go out by themselves when something happens, and each service already has its own written English and Bangla text. Open one to read or change the words, or switch it off (the member still sees the bell message). Competition updates are written by you each time in Competition → Updates; the help-desk e-mail repeats the reply you write in the Help desk.</p></div>` +
         GROUPS.map(([cat, title, master]) => {
           const rows = kinds.filter((k) => k.cat === cat);
           return `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>${esc(title)}</h2></div>${master && um ? `<label class="chk"><input type="checkbox" data-master="${master}" ${um[master] !== false ? "checked" : ""}> <b>Send these e-mails</b></label>` : ""}</div>
@@ -234,24 +234,31 @@ window.VOSB_ADMIN_MAIL = function (X) {
     const help = k.kind === "help_reply";
     const sh = sheet(`<h2>${esc(k.label)}</h2>
       ${help ? `<p class="muted" style="margin:0 0 10px">Your chat reply itself is never changed here. You can change the e-mail's <b>subject and heading</b> and the small <b>note at the bottom</b>. Leave a box empty to keep the original words. Every reply is also written in the Help desk; open an e-mail that is still waiting in “Sent &amp; waiting” to fix its reply text.</p>`
-      : `<p class="muted" style="margin:0 0 10px">Leave a box empty to keep the original words. You can use <code>{name}</code> (first name), <code>{title}</code> and <code>{body}</code> (the original title and message).</p>
-      <div class="ml-ex"><small class="muted">What members get now</small><b>${esc(k.ex_title_en || "(no example yet)")}</b>${k.ex_body_en ? `<p>${esc(k.ex_body_en)}</p>` : ""}</div>`}
-      <div class="fld"><label for="mk-se">${help ? "Subject and heading (English)" : "Subject (English)"}</label><input class="inp" id="mk-se" maxlength="200" value="${esc(k.subject_en || "")}" placeholder="${esc(k.ex_title_en || "Original subject")}"></div>
-      <div class="fld"><label for="mk-sb">${help ? "Subject and heading (বাংলা)" : "Subject (বাংলা)"}</label><input class="inp" id="mk-sb" maxlength="200" value="${esc(k.subject_bn || "")}" placeholder="${esc(k.ex_title_bn || "মূল বিষয়")}"></div>
-      <div class="fld"><label for="mk-be">${help ? "Footer note (English)" : "Message (English)"}</label><textarea class="txt" id="mk-be" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_en || "Original message")}">${esc(k.body_en || "")}</textarea></div>
-      <div class="fld"><label for="mk-bb">${help ? "Footer note (বাংলা)" : "Message (বাংলা)"}</label><textarea class="txt" id="mk-bb" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_bn || "মূল বার্তা")}">${esc(k.body_bn || "")}</textarea></div>
+      : `<p class="muted" style="margin:0 0 10px">This is the e-mail text members get for this service. It is already written for you; change any words you like. <code>{name}</code> = first name, <code>{title}</code> = the notice title (for example the order number), <code>{body}</code> = the detail from the service (a reason, a message). To go back to the written text, press “Back to original”.</p>
+      <div class="ml-ex"><small class="muted">What members get now (English)</small><b>${esc(k.now_se || k.ex_title_en || "(no example yet)")}</b>${k.now_be || k.ex_body_en ? `<p style="white-space:pre-line">${esc(k.now_be || k.ex_body_en)}</p>` : ""}</div>`}
+      <div class="fld"><label for="mk-se">${help ? "Subject and heading (English)" : "Subject (English)"}</label><input class="inp" id="mk-se" maxlength="200" value="${esc(k.subject_en || k.tpl_se || "")}" placeholder="${esc(k.ex_title_en || "Original subject")}"></div>
+      <div class="fld"><label for="mk-sb">${help ? "Subject and heading (বাংলা)" : "Subject (বাংলা)"}</label><input class="inp" id="mk-sb" maxlength="200" value="${esc(k.subject_bn || k.tpl_sb || "")}" placeholder="${esc(k.ex_title_bn || "মূল বিষয়")}"></div>
+      <div class="fld"><label for="mk-be">${help ? "Footer note (English)" : "Message (English)"}</label><textarea class="txt" id="mk-be" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_en || "Original message")}">${esc(k.body_en || k.tpl_be || "")}</textarea></div>
+      <div class="fld"><label for="mk-bb">${help ? "Footer note (বাংলা)" : "Message (বাংলা)"}</label><textarea class="txt" id="mk-bb" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_bn || "মূল বার্তা")}">${esc(k.body_bn || k.tpl_bb || "")}</textarea></div>
       <div class="ml-prev" id="mk-prev" aria-live="polite"></div>
       <div class="acts"><button type="button" class="b b-orange" data-a="save">Save</button><button type="button" class="b b-line" data-a="test">Send a preview to me</button>${k.has_override ? `<button type="button" class="b b-line" data-a="reset">Back to original</button>` : ""}<button type="button" class="b b-line" data-close>Close</button></div>
       <p class="hint muted" style="margin-top:8px">The preview uses the saved words, and goes to your own address within a minute once the e-mail sender is set up.</p>`);
     const v = (id) => $("#" + id, sh.el).value;
     const prev = () => {
       if (help) { $("#mk-prev", sh.el).innerHTML = ""; return; }
-      const t = fill(v("mk-se") || k.ex_title_en || k.label, k.ex_title_en, k.ex_body_en), b = fill(v("mk-be") || k.ex_body_en || "", k.ex_title_en, k.ex_body_en);
-      $("#mk-prev", sh.el).innerHTML = `<small class="muted">Preview (English)</small><b>${esc(t)}</b>${b ? `<p>${esc(b).replace(/\n/g, "<br>")}</p>` : ""}`;
+      const t = fill(v("mk-se") || k.ex_title_en || k.label, k.ex_title_en, k.ex_body_en), b = fill(v("mk-be") || k.ex_body_en || "", k.ex_title_en, k.ex_body_en || "(the detail from the service)");
+      $("#mk-prev", sh.el).innerHTML = `<small class="muted">Preview (English)</small><b>${esc(t)}</b>${b ? `<p style="white-space:pre-line">${esc(b)}</p>` : ""}`;
     };
     ["mk-se", "mk-sb", "mk-be", "mk-bb"].forEach((id) => $("#" + id, sh.el).addEventListener("input", prev));
     prev();
-    const collect = () => ({ subject_en: v("mk-se").trim(), subject_bn: v("mk-sb").trim(), body_en: v("mk-be").trim(), body_bn: v("mk-bb").trim() });
+    const same = (x, t) => !t || String(x || "").trim() === String(t || "").trim();   // untouched written text is not saved as an owner text
+    const collect = () => {
+      const c = { subject_en: v("mk-se").trim(), subject_bn: v("mk-sb").trim(), body_en: v("mk-be").trim(), body_bn: v("mk-bb").trim() };
+      if (help) return c;
+      if (same(c.subject_en, k.tpl_se)) c.subject_en = ""; if (same(c.subject_bn, k.tpl_sb)) c.subject_bn = "";
+      if (same(c.body_en, k.tpl_be)) c.body_en = ""; if (same(c.body_bn, k.tpl_bb)) c.body_bn = "";
+      return c;
+    };
     const store = (t) => { Object.assign(k, { subject_en: t.subject_en || null, subject_bn: t.subject_bn || null, body_en: t.body_en || null, body_bn: t.body_bn || null }); k.has_override = true; };
     sh.el.addEventListener("click", (e) => {
       const b = e.target.closest("[data-a]"); if (!b) return;
