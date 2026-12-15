@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:36:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:41:07 GMT</lastBuildDate>
+    <item>
+      <title>ব্যবসার গল্প আপনি আজ মিস করতে পারেন</title>
+      <link>https://www.voiceofstartup.bd/read/business-stories-you-may-have-missed-today</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/business-stories-you-may-have-missed-today</guid>
+      <pubDate>Tue, 15 Dec 2026 19:41:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এখানে মূল ব্যবসার গল্পগুলি রয়েছে যা আপনি আজ মিস করেছেন</description>
+    </item>
+    <item>
+      <title>এলডিসি গ্র্যাজুয়েশনের আগে নিরাপদ জলবায়ু তহবিল: CPD</title>
+      <link>https://www.voiceofstartup.bd/read/secure-climate-funds-before-ldc-graduation-cpd</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/secure-climate-funds-before-ldc-graduation-cpd</guid>
+      <pubDate>Tue, 15 Dec 2026 19:40:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশের উচিত স্বল্পোন্নত দেশগুলোর (এলডিসি) জন্য সংরক্ষিত জলবায়ু অর্থ সুরক্ষিত করার আগে ওই গোষ্ঠীটি ত্যাগ করা এবং আরও কয়েক বছরের সহায়তার জন্য লিখিত প্রতিশ্রুতি চাওয়া, সেন্টার ফর পলিসি ডায়ালগ (সিপিডি) গতকাল তাগিদ দিয়েছে।</description>
+    </item>
     <item>
       <title>আইডিআরএ পঞ্চম ধাপে ২৫.৭৮ কোটি টাকার দাবি নিষ্পত্তি করে</title>
       <link>https://www.voiceofstartup.bd/read/idra-settles-tk-25-78cr-claims-in-fifth-phase</link>
@@ -230,22 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 12:04:08 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>এর মধ্যে ১৯টি নতুন ও দুটি সংশোধিত প্রকল্প।</description>
-    </item>
-    <item>
-      <title>বাংলাদেশে Omoda E5 ইলেকট্রিক এসইউভি উন্মোচন</title>
-      <link>https://www.voiceofstartup.bd/read/omoda-showcases-e5-electric-suv-in-bangladesh</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/omoda-showcases-e5-electric-suv-in-bangladesh</guid>
-      <pubDate>Tue, 15 Dec 2026 12:03:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>বাংলাদেশে Omoda ও Jaecoo গাড়ির পরিবেশক এশিয়ান ডিস্ট্রিবিউশন লিমিটেড ১২ ডিসেম্বর অনুষ্ঠিত ‘OJ Connect ২০২৬’-এ সম্পূর্ণ বৈদ্যুতিক Omoda E5 উন্মোচন করেছে।</description>
-    </item>
-    <item>
-      <title>জরিমানা ছাড়া আয়কর রিটার্ন জমার সময় দুই মাস বাড়ানোর দাবি, আইন কী বলে</title>
-      <link>https://www.voiceofstartup.bd/read/claims-to-extend-income-tax-return-filing-time-by-two-months-without-p</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/claims-to-extend-income-tax-return-filing-time-by-two-months-without-p</guid>
-      <pubDate>Tue, 15 Dec 2026 12:02:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>দুই মাস সময় বাড়ানোর দাবি জানিয়ে জাতীয় রাজস্ব বোর্ডের (এনবিআর) চেয়ারম্যানকে চিঠি দিয়েছে ঢাকা ট্যাক্সেস বার অ্যাসোসিয়েশন।</description>
     </item>
   </channel>
 </rss>
