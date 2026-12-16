@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/islamic-banks-losing-ground-in-remittance-market</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:33:06.783Z</news:publication_date>
+      <news:title>রেমিট্যান্স বাজারে ইসলামী ব্যাংকগুলো হারাচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/islamic-banks-losing-ground-in-remittance-market</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:33:06.783Z</news:publication_date>
+      <news:title>Islamic banks losing ground in remittance market</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/almost-half-of-apparel-exports-are-cheap-trousers-and-t-shirts-the-sha</loc>
     <news:news>
       <news:publication>
