@@ -3,10 +3,13 @@
 // the welcome e-mail (welcome), PR order / payment notices (order), company-directory / account notices (company),
 // updates the owner sends from Admin → Mail center (update) and invoices after a verified payment (invoice, update-110).
 // The database queues one row per person in comp_mail_outbox (trigger on notifications; update-101); this function sends the queue.
+// PDF copies (update-113): an invoice mail carries the invoice as a PDF, a certificate mail carries each certificate as a PDF (see pdf.ts).
+// The PDF libraries are loaded only when a PDF is needed, so a problem there can never stop the other e-mails; the mail then goes out without the PDF and says so in its note.
 // Callers: pg_cron (every minute, only when something is queued; x-cron-secret checked in the database vault) or the signed-in owner
 // ("Send a test e-mail to me" / "Send now" in Admin → Competition → Updates).
 // Uses the SAME e-mail secrets as the newsletter: BREVO_API_KEY (or RESEND_API_KEY), MAIL_FROM, optional MAIL_REPLY_TO, DAILY_LIMIT (one shared 24-hour limit for all mail), ADMIN_EMAIL, SITE_ORIGIN.
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
+import { certificatePdf, invoicePdf, type Deps, type InvoiceData } from "./pdf.ts";
 
 const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const ADMIN_EMAIL = (Deno.env.get("ADMIN_EMAIL") || "rakib@voiceofstartup.bd").toLowerCase();
@@ -39,6 +42,8 @@ const LOOK: Record<string, Look> = {
 };
 LOOK.invoice = { tag: "Invoice", btnEn: "Open my account", btnBn: "আমার অ্যাকাউন্ট খুলুন", link: "/account", subject: "Your invoice",
   footEn: "You are receiving this invoice because of a payment on voiceofstartup.bd. Please keep it as your record of payment.", footBn: "" };
+LOOK.admin = { tag: "Admin alert", btnEn: "Open the admin panel", btnBn: "অ্যাডমিন প্যানেল খুলুন", link: "/admin#/today", subject: "Admin alert",
+  footEn: "This is an automatic message for the site owner. You can switch admin e-mails off in Admin → Mail center → Edit e-mails.", footBn: "" };
 const lookOf = (k?: string | null) => LOOK[String(k || "")] || LOOK.comp;
 
 // Professional signature shown under every member e-mail (text only, no images, so it looks the same in every mail app).
@@ -103,9 +108,9 @@ function page(m: { subject_en?: string | null; subject_bn?: string | null; body_
   <p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;color:#777;text-transform:uppercase">Voice of Startup Bangladesh · ${esc(L.tag)}</p>
   <h2 style="margin:0 0 12px;font-size:19px;line-height:1.35;color:#111">${esc(title)}</h2>
   ${body ? textHtml(body, "#333") : ""}
-  ${SIG_HTML}
+  ${m.kind === "admin" ? "" : SIG_HTML}
   <p style="margin:22px 0 6px"><a href="${esc(safeLink(m.link || null, L.link))}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(L.btnEn)}</a></p>
-  ${relatedHtml(relatedFor(m.kind, m.link), m.link || L.link)}
+  ${m.kind === "admin" ? "" : relatedHtml(relatedFor(m.kind, m.link), m.link || L.link)}
   <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${L.footEn}</p></div>`;
 }
 
@@ -164,13 +169,53 @@ function invoicePage(m: { subject_en?: string | null; body_en?: string | null; l
   <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${L.footEn}</p></div>`;
 }
 
-async function sendOne(provider: string, key: string, from: string, replyTo: string, to: string, subject: string, html: string) {
+// ---- PDF support (loaded on first use; never blocks the other e-mails) ----
+const FONTS: Record<string, string> = {
+  sans: "https://cdn.jsdelivr.net/npm/@fontsource/noto-sans@5/files/noto-sans-latin-400-normal.woff",
+  sansb: "https://cdn.jsdelivr.net/npm/@fontsource/noto-sans@5/files/noto-sans-latin-700-normal.woff",
+  bn: "https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-bengali@5/files/noto-sans-bengali-bengali-400-normal.woff",
+  bnb: "https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-bengali@5/files/noto-sans-bengali-bengali-700-normal.woff",
+  serifb: "https://cdn.jsdelivr.net/npm/@fontsource/noto-serif@5/files/noto-serif-latin-700-normal.woff",
+  serifi: "https://cdn.jsdelivr.net/npm/@fontsource/noto-serif@5/files/noto-serif-latin-400-italic.woff",
+};
+const bytesCache = new Map<string, Promise<Uint8Array | null>>();
+function getBytes(url: string): Promise<Uint8Array | null> {
+  let p = bytesCache.get(url);
+  if (!p) {
+    p = fetch(url, { signal: AbortSignal.timeout(9000) }).then(async (r) => (r.ok ? new Uint8Array(await r.arrayBuffer()) : null)).catch(() => null);
+    bytesCache.set(url, p);
+    p.then((v) => { if (!v) bytesCache.delete(url); });          // a failed download is tried again next time
+  }
+  return p;
+}
+let depsP: Promise<Deps> | null = null;
+function pdfDeps(): Promise<Deps> {
+  if (!depsP) {
+    depsP = (async () => {
+      const reg = await import("https://esm.sh/regenerator-runtime@0.13.11");       // fontkit needs it to shape Bangla letters
+      (globalThis as unknown as Record<string, unknown>).regeneratorRuntime = (reg as { default?: unknown }).default ?? reg;
+      const [lib, fk, qr] = await Promise.all([import("https://esm.sh/pdf-lib@1.17.1"), import("https://esm.sh/@pdf-lib/fontkit@1.1.1"), import("https://esm.sh/qrcode-generator@1.4.4")]);
+      return {
+        PDFDocument: lib.PDFDocument, rgb: lib.rgb, StandardFonts: lib.StandardFonts,
+        fontkit: (fk as { default?: unknown }).default ?? fk, qrcode: (qr as { default?: unknown }).default ?? qr,
+        font: (n: string) => getBytes(FONTS[n]), image: () => getBytes(ORIGIN + "/assets/icon-192.png"),
+      } as Deps;
+    })();
+    depsP.catch(() => { depsP = null; });                          // try again on the next mail
+  }
+  return depsP;
+}
+function b64(u: Uint8Array): string { let s = ""; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode(...u.subarray(i, i + 0x8000)); return btoa(s); }
+const fileSafe = (s: string) => String(s || "file").replace(/[^A-Za-z0-9._-]+/g, "_").slice(0, 80);
+type Attach = { name: string; content: string };
+
+async function sendOne(provider: string, key: string, from: string, replyTo: string, to: string, subject: string, html: string, files: Attach[] = []) {
   let r: Response;
   if (provider === "resend") {
-    r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" }, body: JSON.stringify({ from, to: [to], subject, html, reply_to: replyTo || undefined }) });
+    r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" }, body: JSON.stringify({ from, to: [to], subject, html, reply_to: replyTo || undefined, attachments: files.length ? files.map((f) => ({ filename: f.name, content: f.content })) : undefined }) });
   } else {
     const f = parseFrom(from);
-    r = await fetch("https://api.brevo.com/v3/smtp/email", { method: "POST", headers: { "api-key": key, "Content-Type": "application/json", accept: "application/json" }, body: JSON.stringify({ sender: { name: f.name || undefined, email: f.email }, to: [{ email: to }], subject, htmlContent: html, replyTo: replyTo ? { email: replyTo } : undefined }) });
+    r = await fetch("https://api.brevo.com/v3/smtp/email", { method: "POST", headers: { "api-key": key, "Content-Type": "application/json", accept: "application/json" }, body: JSON.stringify({ sender: { name: f.name || undefined, email: f.email }, to: [{ email: to }], subject, htmlContent: html, replyTo: replyTo ? { email: replyTo } : undefined, attachment: files.length ? files.map((f) => ({ name: f.name, content: f.content })) : undefined }) });
   }
   if (r.ok) return { ok: true, status: 200, error: "" };
   const t = await r.text().catch(() => "");
@@ -230,13 +275,32 @@ Deno.serve(async (req) => {
     let fatal = false;
     for (const m of rows) {
       const subject = (m.subject_en || m.subject_bn || lookOf(m.kind).subject).slice(0, 190);
-      let html = "";
+      let html = "", files: Attach[] = [], note = "";
       if (m.kind === "invoice" && m.invoice_id) {
         const { data: inv } = await db.from("invoices").select("invoice_no,bill_name,bill_email,bill_org,ref_no,lines,subtotal,discount,discount_note,total,method,trx_id,paid_at").eq("id", m.invoice_id).maybeSingle();
         html = inv ? invoicePage(m, inv as Inv) : page(m);
-      } else html = page(m);
-      const r = await sendOne(provider, key, from, replyTo, m.to_email, subject, html);
-      if (r.ok) { await db.from("comp_mail_outbox").update({ status: "sent", sent_at: new Date().toISOString(), error: null, attempts: (m.attempts || 0) + 1 }).eq("id", m.id); sent++; room--; }
+        if (inv) { try { const pdf = await invoicePdf(await pdfDeps(), inv as unknown as InvoiceData); files.push({ name: `Invoice-${fileSafe((inv as Inv).invoice_no)}.pdf`, content: b64(pdf) }); } catch (e) { note = ("Sent without the PDF: " + ((e as Error).message || e)).slice(0, 200); } }
+      } else {
+        html = page(m);
+        if (m.kind === "comp" && Array.isArray(m.cert_ids) && m.cert_ids.length) {
+          try {
+            const { data: cs } = await db.from("comp_certificates").select("code,kind,holder_name,holder_role,startup_name,award_en,rank,issued_at,batch_id").in("id", m.cert_ids).eq("status", "valid").limit(4);
+            const { data: st } = await db.from("site_settings").select("value").eq("key", "comp_cert").maybeSingle();
+            const info = ((st as { value?: Record<string, string> } | null)?.value || {}) as Record<string, string>;
+            const bids = [...new Set((cs || []).map((c: { batch_id: string }) => c.batch_id))];
+            const { data: bs } = bids.length ? await db.from("comp_batches").select("id,name_en").in("id", bids) : { data: [] as { id: string; name_en: string }[] };
+            const bname = new Map((bs || []).map((b: { id: string; name_en: string }) => [b.id, b.name_en]));
+            const D = await pdfDeps();
+            for (const c of (cs || []) as { code: string; kind: string; holder_name: string; holder_role: string | null; startup_name: string | null; award_en: string | null; rank: number | null; issued_at: string; batch_id: string }[]) {
+              const pdf = await certificatePdf(D, { ...c, batch_en: String(bname.get(c.batch_id) || "National Startup Competition") }, info, ORIGIN);
+              files.push({ name: `Certificate-${fileSafe(c.code)}.pdf`, content: b64(pdf) });
+            }
+          } catch (e) { files = []; note = ("Sent without the PDF: " + ((e as Error).message || e)).slice(0, 200); }
+        }
+      }
+      const r = await sendOne(provider, key, from, replyTo, m.to_email, subject, html, files);
+      if (!r.ok && files.length && r.status >= 400 && r.status < 500 && r.status !== 401 && r.status !== 403 && r.status !== 429) { /* the provider refused the attachment: send the mail itself */ const r2 = await sendOne(provider, key, from, replyTo, m.to_email, subject, html); if (r2.ok) { files = []; note = ("Sent without the PDF: " + r.error).slice(0, 200); Object.assign(r, r2); } }
+      if (r.ok) { await db.from("comp_mail_outbox").update({ status: "sent", sent_at: new Date().toISOString(), error: note || null, attempts: (m.attempts || 0) + 1 }).eq("id", m.id); sent++; room--; }
       else if (r.status === 401 || r.status === 403) { await db.from("comp_mail_outbox").update({ status: "queued", error: r.error }).eq("id", m.id); lastError = r.error; fatal = true; requeued++; }
       else if (r.status === 429 || r.status >= 500) { const at = (m.attempts || 0) + 1; await db.from("comp_mail_outbox").update({ status: at >= 6 ? "failed" : "queued", error: r.error, attempts: at }).eq("id", m.id); lastError = r.error; requeued++; await sleep(2000); }
       else { await db.from("comp_mail_outbox").update({ status: "failed", error: r.error, attempts: (m.attempts || 0) + 1 }).eq("id", m.id); failed++; lastError = r.error; }

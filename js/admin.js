@@ -2050,7 +2050,7 @@
         ${sw("orders", "PR orders &amp; payments", "order received, payment seen, status changes, subscription notices", um.orders !== false)}
         ${sw("company", "Company directory &amp; account", "application, review, payment, publish, investor messages", um.company !== false)}
         ${sw("comp", "Competition updates", "switch is in Competition → Updates", um.comp !== false, true)}
-        <p class="muted" style="margin:10px 0 0">Waiting for address confirmation: <b>${fmtN(um.waiting || 0)}</b> · Failed: <b>${fmtN(um.failed || 0)}</b> · Sent in the last 7 days: <b>${fmtN(um.sent_7d || 0)}</b>. Mails not sent within 14 days are dropped, so nobody gets very old news.</p>
+        <p class="muted" style="margin:10px 0 0">Member e-mails only (all e-mail numbers are in <a href="#/mail/who">Mail center → Who got what</a>). Waiting for address confirmation: <b>${fmtN(um.waiting || 0)}</b> · Failed: <b>${fmtN(um.failed || 0)}</b> · Sent in the last 7 days: <b>${fmtN(um.sent_7d || 0)}</b>. Mails not sent within 14 days are dropped, so nobody gets very old news.</p>
         <div id="nl-um-msg" class="msg" hidden></div></div>`;
       $$("[data-um]", box).forEach((el) => el.addEventListener("change", async () => {
         const msg = $n("nl-um-msg"); el.disabled = true;

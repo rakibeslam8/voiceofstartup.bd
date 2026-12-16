@@ -19,13 +19,14 @@ window.VOSB_ADMIN_MAIL = function (X) {
   const snip = (s, n) => { s = String(s == null ? "" : s).replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1) + "…" : s; };
   const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
 
-  const KIND = { update: "Update from you", welcome: "Welcome", order: "PR order", company: "Company & account", comp: "Competition", sub: "Subscription", help: "Help desk" };
+  const KIND = { update: "Update from you", welcome: "Welcome", order: "PR order", company: "Company & account", comp: "Competition", sub: "Subscription", help: "Help desk", invoice: "Invoice", admin: "Admin alert (to you)" };
+  const KIND_NOTE = { welcome: "Sent once to each new member", order: "PR order and payment notices", company: "Company directory and account notices", comp: "National Startup Competition updates and certificates", sub: "Monthly plan notices", update: "Updates you sent from Send an update", invoice: "Invoice after a verified payment", help: "Replies from the help chat", admin: "Alerts and the daily reminder sent to you" };
   const ST = { queued: ["Waiting to send", "sched"], waiting: ["Waiting for confirmation", "sched"], sending: ["Sending…", "sched"], sent: ["Sent", "live"], failed: ["Failed", "top"], expired: ["Expired", "draft"], cancelled: ["Cancelled", "draft"], skipped: ["Skipped", "draft"] };
   const stPill = (s) => { const t = ST[s] || [s, "draft"]; return `<span class="pill ${t[1]}">${esc(t[0])}</span>`; };
   const EDITABLE = ["queued", "waiting", "failed", "cancelled", "expired"];
 
   const head = (cur) => `<div class="page-h"><h1>Mail center</h1><a class="b b-line" href="#/newsletter">✉️ Newsletter</a></div>
-    <div class="cm-chips ml-tabs">${[["mail", "Sent &amp; waiting"], ["mail/send", "Send an update"], ["mail/edit", "Edit e-mails"]].map(([r, t]) => `<a class="chip ${cur === r ? "on" : ""}" href="#/${r}">${t}</a>`).join("")}</div>`;
+    <div class="cm-chips ml-tabs">${[["mail", "Sent &amp; waiting"], ["mail/who", "Who got what"], ["mail/send", "Send an update"], ["mail/edit", "Edit e-mails"]].map(([r, t]) => `<a class="chip ${cur === r ? "on" : ""}" href="#/${r}">${t}</a>`).join("")}</div>`;
   const loadingCard = () => `<div class="card"><p class="muted">Loading…</p></div>`;
   const errorCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
 
@@ -43,7 +44,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
   }
 
   /* ================================================================= 1. SENT & WAITING ================================================================= */
-  const S = { q: "", status: "", src: "all", off: 0 };   // kept while the owner moves between tabs
+  const S = { q: "", status: "", src: "all", kind: "", off: 0 };   // kept while the owner moves between tabs
   const PAGE = 30;
 
   async function viewLog(view) {
@@ -51,18 +52,19 @@ window.VOSB_ADMIN_MAIL = function (X) {
       <p class="muted" style="margin:0 0 10px">Every e-mail the site sends to members and help-desk visitors. Click one to read it. E-mails that have not gone out yet can be edited, cancelled or sent again. The newsletter has its own page.</p>
       <div class="ml-tools"><input class="inp" id="ml-q" type="search" placeholder="Search by e-mail, name or subject" value="${esc(S.q)}" maxlength="80">
         <select class="sel" id="ml-st" aria-label="Status"><option value="">Any status</option>${Object.keys(ST).map((k) => `<option value="${k}" ${S.status === k ? "selected" : ""}>${esc(ST[k][0])}</option>`).join("")}</select>
-        <select class="sel" id="ml-src" aria-label="Source"><option value="all">All e-mails</option><option value="member" ${S.src === "member" ? "selected" : ""}>Members</option><option value="help" ${S.src === "help" ? "selected" : ""}>Help desk</option></select></div>
+        <select class="sel" id="ml-src" aria-label="Source"><option value="all">All e-mails</option><option value="member" ${S.src === "member" ? "selected" : ""}>Members</option><option value="help" ${S.src === "help" ? "selected" : ""}>Help desk</option></select>
+        <select class="sel" id="ml-kind" aria-label="Type"><option value="">Every type</option>${Object.keys(KIND).map((k) => `<option value="${k}" ${S.kind === k ? "selected" : ""}>${esc(KIND[k])}</option>`).join("")}</select></div>
       <div id="ml-list"><p class="muted">Loading…</p></div></div>`;
     const list = $("#ml-list", view);
 
     async function load() {
       list.innerHTML = `<p class="muted">Loading…</p>`;
       let res;
-      try { res = await rpc("admin_mail_log", { p_q: S.q || null, p_status: S.status || null, p_src: S.src, p_limit: PAGE, p_offset: S.off }); }
+      try { res = await rpc("admin_mail_log", { p_q: S.q || null, p_status: S.status || null, p_src: S.src, p_limit: PAGE, p_offset: S.off, p_kind: S.kind || null }); }
       catch (e) { if (view.isConnected) list.innerHTML = `<div class="msg err">${esc(errMsg(e))}</div>`; return; }
       if (!view.isConnected) return;
       const rows = (res && res.rows) || [], total = (res && res.total) || 0;
-      if (!rows.length) { list.innerHTML = `<div class="empty"><b>${S.q || S.status || S.src !== "all" ? "No e-mails match" : "No e-mails yet"}</b>${S.q || S.status || S.src !== "all" ? "Try another search." : "Welcome, order, company and update e-mails will appear here."}</div>`; return; }
+      if (!rows.length) { list.innerHTML = `<div class="empty"><b>${S.q || S.status || S.kind || S.src !== "all" ? "No e-mails match" : "No e-mails yet"}</b>${S.q || S.status || S.kind || S.src !== "all" ? "Try another search." : "Welcome, order, company and update e-mails will appear here."}</div>`; return; }
       list.innerHTML = `<div class="ml-rows">${rows.map((r) => `<button type="button" class="ml-row" data-id="${esc(r.id)}" data-src="${esc(r.src)}">
         <span class="ml-main"><b>${esc(snip(r.subject, 90) || "(no subject)")}</b><small>${esc(r.to_email)}${r.full_name ? " · " + esc(r.full_name) : ""}</small></span>
         <span class="ml-side">${stPill(r.status)}<small>${esc(KIND[r.kind] || r.kind || "")} · ${esc(fmtDT(r.sent_at || r.created_at))}</small></span></button>`).join("")}</div>
@@ -76,7 +78,31 @@ window.VOSB_ADMIN_MAIL = function (X) {
     $("#ml-q", view).addEventListener("input", debounce((e) => { S.q = e.target.value.trim(); S.off = 0; load(); }, 350));
     $("#ml-st", view).addEventListener("change", (e) => { S.status = e.target.value; S.off = 0; load(); });
     $("#ml-src", view).addEventListener("change", (e) => { S.src = e.target.value; S.off = 0; load(); });
+    $("#ml-kind", view).addEventListener("change", (e) => { S.kind = e.target.value; S.off = 0; load(); });
     load();
+  }
+
+  /* ================================================================= 1b. WHO GOT WHAT ================================================================= */
+  async function viewWho(view) {
+    view.innerHTML = head("mail/who") + loadingCard();
+    let o;
+    try { o = await rpc("admin_mail_overview"); } catch (e) { view.innerHTML = head("mail/who") + errorCard(e); return; }
+    if (!view.isConnected) return;
+    const rows = (o.by_kind || []);
+    const go = (kind, src) => { Object.assign(S, { q: "", status: "", src: src === "help" ? "help" : "member", kind, off: 0 }); location.hash = "#/mail"; };
+    view.innerHTML = head("mail/who") + `<div class="card"><h2 style="margin:0 0 6px">E-mails sent in the last 24 hours: ${fmtN(o.sent_24h || 0)}</h2>
+      <p class="muted" style="margin:0 0 10px">Members ${fmtN(o.member_24h || 0)} · Help desk ${fmtN(o.help_24h || 0)} · Newsletter ${fmtN(o.newsletter_24h || 0)}. The free sender allows 300 a day in total; all three are counted together. Last 7 days (members and help desk): ${fmtN(o.sent_7d || 0)} · Waiting now: ${fmtN(o.waiting || 0)} · Failed: ${fmtN(o.failed || 0)}.</p>
+      <div class="ml-tools"><input class="inp" id="mw-q" type="search" maxlength="80" placeholder="Find one person: e-mail or name"><button type="button" class="b b-orange" id="mw-go">See everything sent to them</button></div></div>
+      <div class="card" style="margin-top:16px"><h2 style="margin:0 0 6px">By type — open one to see every person</h2>
+      ${rows.length ? `<div class="ml-rows">${rows.map((r) => `<button type="button" class="ml-row" data-kind="${esc(r.kind)}" data-src="${esc(r.src)}">
+        <span class="ml-main"><b>${esc(KIND[r.kind] || r.kind)}</b><small>${esc(KIND_NOTE[r.kind] || "")} · ${fmtN(r.people_7d || 0)} ${Number(r.people_7d) === 1 ? "person" : "people"} in the last 7 days${r.last_at ? " · last " + esc(fmtDT(r.last_at)) : ""}</small></span>
+        <span class="ml-side"><span class="pill live">${fmtN(r.sent_24h)} today</span><span class="pill draft">${fmtN(r.sent_7d)} in 7 days</span><span class="pill draft">${fmtN(r.sent_total)} in all</span>${r.waiting ? `<span class="pill sched">${fmtN(r.waiting)} waiting</span>` : ""}${r.failed ? `<span class="pill top">${fmtN(r.failed)} failed</span>` : ""}</span></button>`).join("")}</div>`
+      : `<div class="empty"><b>No e-mails yet</b></div>`}
+      <p class="muted" style="margin:10px 0 0">The newsletter has its own page with its own list. “Today” means the last 24 hours.</p></div>`;
+    const lst = $(".ml-rows", view); if (lst) lst.addEventListener("click", (e) => { const r = e.target.closest("[data-kind]"); if (r) go(r.dataset.kind, r.dataset.src); });
+    const find = () => { const v = $("#mw-q", view).value.trim(); if (!v) { toast("Type an e-mail or a name first", "err"); return; } Object.assign(S, { q: v, status: "", src: "all", kind: "", off: 0 }); location.hash = "#/mail"; };
+    $("#mw-go", view).addEventListener("click", find);
+    $("#mw-q", view).addEventListener("keydown", (e) => { if (e.key === "Enter") find(); });
   }
 
   async function openMail(src, id, reload) {
@@ -94,10 +120,11 @@ window.VOSB_ADMIN_MAIL = function (X) {
       <p class="muted" style="margin:0 0 10px">${stPill(m.status)} ${esc(KIND[m.kind] || m.kind || "")}${m.full_name ? " · " + esc(m.full_name) : ""} · ${esc(fmtDT(m.sent_at || m.created_at))}${m.attempts ? ` · tried ${m.attempts}×` : ""}</p>
       ${m.error ? `<div class="msg err" style="margin-bottom:10px">${esc(m.error)}</div>` : ""}
       ${body}
-      <div class="acts">${editable ? `<button type="button" class="b b-orange" data-a="save">Save changes</button>` : ""}${m.status === "queued" || (!isHelp && m.status === "waiting") ? `<button type="button" class="b b-line" data-a="cancel">Cancel this e-mail</button>` : ""}${["failed", "expired", "cancelled"].includes(m.status) ? `<button type="button" class="b b-line" data-a="retry">Send again</button>` : ""}<button type="button" class="b b-line" data-close>Close</button></div>`);
+      <div class="acts">${editable ? `<button type="button" class="b b-orange" data-a="save">Save changes</button>` : ""}${m.status === "queued" || (!isHelp && m.status === "waiting") ? `<button type="button" class="b b-line" data-a="cancel">Cancel this e-mail</button>` : ""}${["failed", "expired", "cancelled"].includes(m.status) ? `<button type="button" class="b b-line" data-a="retry">Send again</button>` : ""}<button type="button" class="b b-line" data-a="person">Everything sent to this person</button><button type="button" class="b b-line" data-close>Close</button></div>`);
     const done = (msg) => { sh.close(); toast(msg, "ok"); if (reload) reload(); };
     sh.el.addEventListener("click", (e) => {
       const b = e.target.closest("[data-a]"); if (!b) return;
+      if (b.dataset.a === "person") { Object.assign(S, { q: m.to_email, status: "", src: "all", kind: "", off: 0 }); sh.close(); if (location.hash === "#/mail" && reload) { const v = $("#ml-q"); if (v) v.value = m.to_email; reload(); } else location.hash = "#/mail"; return; }
       busy(b, async () => {
         if (b.dataset.a === "save") {
           if (isHelp) await rpc("admin_help_mail_edit", { p_id: id, p_body: $("#mm-hb", sh.el).value });
@@ -204,6 +231,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
     if (!view.isConnected) return;
     const draw = () => {
       view.innerHTML = head("mail/edit") + `<div class="card"><p class="muted" style="margin:0">These e-mails go out by themselves when something happens, and each service already has its own written English and Bangla text. Open one to read or change the words, or switch it off (the member still sees the bell message). Competition updates are written by you each time in Competition → Updates; the help-desk e-mail repeats the reply you write in the Help desk.</p></div>` +
+        (um ? `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>Admin e-mails to you</h2><p class="muted" style="margin:4px 0 0">An e-mail to rakib@ for each payment, order, application, delete or help request, plus one daily reminder at 08:30 about payments waiting and PR items to publish (every day until done). The bell and phone alerts are separate.</p></div><label class="chk"><input type="checkbox" data-master="admin" ${um.admin !== false ? "checked" : ""}> <b>Send these e-mails</b></label></div></div>` : "") +
         GROUPS.map(([cat, title, master]) => {
           const rows = kinds.filter((k) => k.cat === cat);
           return `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>${esc(title)}</h2></div>${master && um ? `<label class="chk"><input type="checkbox" data-master="${master}" ${um[master] !== false ? "checked" : ""}> <b>Send these e-mails</b></label>` : ""}</div>
@@ -281,6 +309,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
   async function render(h, view) {
     const p = h.split("/").filter(Boolean);
     if (p.length === 1) return viewLog(view);
+    if (p[1] === "who") return viewWho(view);
     if (p[1] === "send") return viewSend(view);
     if (p[1] === "edit") return viewEdit(view);
     location.hash = "#/mail";
