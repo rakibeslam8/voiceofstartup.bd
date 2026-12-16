@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/when-cyberattacks-halt-cargo-why-bangladesh-must-secure-its-digital-su</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:03:09.425Z</news:publication_date>
+      <news:title>সাইবার অ্যাটাক যখন কার্গো বন্ধ করে: কেন বাংলাদেশকে অবশ্যই তার ডিজিটাল সাপ্লাই চেইন সুরক্ষিত করতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/when-cyberattacks-halt-cargo-why-bangladesh-must-secure-its-digital-su</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:03:09.425Z</news:publication_date>
+      <news:title>When cyberattacks halt cargo: Why Bangladesh must secure its digital supply chains</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bjmc-will-lease-4-jute-mills-of-133-acres-of-land</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:02:11.760Z</news:publication_date>
+      <news:title>১৩৩ একর জমির ৪ পাটকল ইজারা দেবে বিজেএমসি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bjmc-will-lease-4-jute-mills-of-133-acres-of-land</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:02:11.760Z</news:publication_date>
+      <news:title>BJMC will lease 4 jute mills of 133 acres of land</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nz-fears-massive-cyber-attack-asks-citizens-to-prepare</loc>
     <news:news>
       <news:publication>
