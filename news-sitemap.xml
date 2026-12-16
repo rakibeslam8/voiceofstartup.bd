@@ -2090,26 +2090,4 @@
       <news:title>No income tax for citizens: how do these countries run?</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/rooftop-solar-capacity-reaches-576mwp-far-below-4-000mw-target</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:02:07.861Z</news:publication_date>
-      <news:title>ছাদে সৌরবিদ্যুতের সক্ষমতা ৫৭৬ মেগাওয়াট-পিক, ৪ হাজার মেগাওয়াটের লক্ষ্য এখনো বহু দূরে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/rooftop-solar-capacity-reaches-576mwp-far-below-4-000mw-target</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:02:07.861Z</news:publication_date>
-      <news:title>Rooftop solar capacity reaches 576MWp, far below 4,000MW target</news:title>
-    </news:news>
-  </url>
 </urlset>
