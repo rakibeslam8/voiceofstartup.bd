@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-airport-s-third-terminal-takes-off-as-president-opens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:04:07.108Z</news:publication_date>
+      <news:title>ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধনের পর রাষ্ট্রপতি মো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-airport-s-third-terminal-takes-off-as-president-opens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:04:07.108Z</news:publication_date>
+      <news:title>Dhaka airport&#39;s third terminal takes off as president opens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/guardian-s-life-fund-investment-revenue-top-tk-1-000-crore-each</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:03:06.044Z</news:publication_date>
+      <news:title>গার্ডিয়ানের লাইফ ফান্ড, বিনিয়োগ, রাজস্ব শীর্ষে ১,০০০ কোটি টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/guardian-s-life-fund-investment-revenue-top-tk-1-000-crore-each</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:03:06.044Z</news:publication_date>
+      <news:title>Guardian’s life fund, investment, revenue top Tk 1,000 crore each</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/al-arafah-islami-bank-board-chairman-khalilur-rahman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:02:08.732Z</news:publication_date>
+      <news:title>আল-আরাফাহ্ ইসলামী ব্যাংকের পর্ষদ চেয়ারম্যান খলিলুর রহমান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/al-arafah-islami-bank-board-chairman-khalilur-rahman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:02:08.732Z</news:publication_date>
+      <news:title>Al-Arafah Islami Bank Board Chairman Khalilur Rahman</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/after-two-centuries-the-design-of-the-euro-notes-is-changing-what-will</loc>
     <news:news>
       <news:publication>
