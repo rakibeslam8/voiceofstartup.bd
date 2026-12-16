@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:03:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:32:07 GMT</lastBuildDate>
+    <item>
+      <title>দুই যুগ পর বদলে যাচ্ছে ইউরোর নোটের নকশা, নতুন নোটে কী থাকছে</title>
+      <link>https://www.voiceofstartup.bd/read/after-two-centuries-the-design-of-the-euro-notes-is-changing-what-will</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/after-two-centuries-the-design-of-the-euro-notes-is-changing-what-will</guid>
+      <pubDate>Wed, 16 Dec 2026 14:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ইউরোর নতুন নোটগুলোর নকশা নিয়ে দুটি জরিপ পরিচালনা করা হয়। তাতে প্রায় এক কোটি সাধারণ মানুষ তাঁদের মতামত দেন।</description>
+    </item>
     <item>
       <title>তৃতীয় টার্মিনালে প্রথম বাণিজ্যিক ফ্লাইটের চেক-ইন শুরু</title>
       <link>https://www.voiceofstartup.bd/read/check-in-for-first-commercial-flight-begins-at-3rd-terminal</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 19:05:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>রাজধানী ঢাকা ও বাণিজ্যিক রাজধানী চট্টগ্রামের মধ্যে ট্রেনযাত্রা দ্রুততর করতে ১৭ হাজার ৮০০ কোটি টাকার বেশি ব্যয়ের দুটি প্রকল্প অনুমোদন দিয়েছে সরকার। প্রকল্প দুটির বেশির ভাগ অর্থই আসবে বিদেশি ঋণে।</description>
-    </item>
-    <item>
-      <title>সম্প্রসারণে ধীরগতি: যন্ত্রপাতি আমদানির এলসি ৭ শতাংশ কমেছে</title>
-      <link>https://www.voiceofstartup.bd/read/machinery-import-orders-drop-7-as-firms-delay-expansion</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/machinery-import-orders-drop-7-as-firms-delay-expansion</guid>
-      <pubDate>Tue, 15 Dec 2026 18:37:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>চলতি অর্থবছরের প্রথম চার মাসে মূলধনি যন্ত্রপাতির আমদানি কমেছে। ব্যবসায়ীরা যে বিনিয়োগ থেকে হাত গুটিয়ে রাখছেন, এটি তারই লক্ষণ।</description>
     </item>
   </channel>
 </rss>
