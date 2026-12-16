@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:32:07.591Z</news:publication_date>
+      <news:title>HSIA টার্মিনাল ৩ বাংলাদেশের ভবিষ্যতের জন্য একটি বিনিয়োগ: রাষ্ট্রপতি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:32:07.591Z</news:publication_date>
+      <news:title>HSIA Terminal 3 is an investment in Bangladesh&#39;s future: President</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dhaka-airport-s-third-terminal-takes-off-as-president-opens</loc>
     <news:news>
       <news:publication>
@@ -1890,50 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T17:02:12.567Z</news:publication_date>
       <news:title>Tk 16,000-crore plan for rural roads in 8 divisions: who gets what</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/green-financing-falls-27-sustainable-financing-rises-38-in-jul-sep</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:34:05.867Z</news:publication_date>
-      <news:title>জুলাই-সেপ্টেম্বরে সবুজ অর্থায়ন কমেছে ২৭%, টেকসই অর্থায়ন বেড়েছে ৩৮%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/green-financing-falls-27-sustainable-financing-rises-38-in-jul-sep</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:34:05.867Z</news:publication_date>
-      <news:title>Green financing falls 27%, sustainable financing rises 38% in Jul-Sep</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tourist-rush-fails-to-lift-cox-s-bazar-businesses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:32:07.336Z</news:publication_date>
-      <news:title>পর্যটকের ভিড়েও চাঙা হলো না কক্সবাজারের ব্যবসা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tourist-rush-fails-to-lift-cox-s-bazar-businesses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:32:07.336Z</news:publication_date>
-      <news:title>Tourist rush fails to lift Cox’s Bazar businesses</news:title>
     </news:news>
   </url>
 </urlset>

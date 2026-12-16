@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:04:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:32:07 GMT</lastBuildDate>
+    <item>
+      <title>HSIA টার্মিনাল ৩ বাংলাদেশের ভবিষ্যতের জন্য একটি বিনিয়োগ: রাষ্ট্রপতি</title>
+      <link>https://www.voiceofstartup.bd/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</guid>
+      <pubDate>Wed, 16 Dec 2026 16:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বলে যে এটি বাণিজ্য, পর্যটন, বিনিয়োগ এবং চাকরিকে বাড়িয়ে তুলবে</description>
+    </item>
     <item>
       <title>ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধনের পর রাষ্ট্রপতি মো</title>
       <link>https://www.voiceofstartup.bd/read/dhaka-airport-s-third-terminal-takes-off-as-president-opens</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 19:36:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বীমা দাবি নিষ্পত্তি কার্যক্রমের পঞ্চম ধাপে পাঁচটি জীবন বীমা কোম্পানির ৬ হাজার ২৭ জন পলিসিধারীকে ২৫.৭৮ কোটি টাকা পরিশোধ করেছে বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (আইডিআরএ)।</description>
-    </item>
-    <item>
-      <title>একই দিনে শেয়ার কেনাবেচার ব্যবস্থা চালু স্থগিত করেছে ডিএসই</title>
-      <link>https://www.voiceofstartup.bd/read/dse-postpones-launch-of-same-day-share-trading-system</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dse-postpones-launch-of-same-day-share-trading-system</guid>
-      <pubDate>Tue, 15 Dec 2026 19:34:02 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বিনিয়োগকারীদের একই লেনদেন দিবসের মধ্যে একই শেয়ার কেনাবেচার সুযোগ দেওয়া স্ক্রিপ নেটিং ব্যবস্থা চালু স্থগিত করেছে ঢাকা স্টক এক্সচেঞ্জ (ডিএসই)।</description>
     </item>
   </channel>
 </rss>

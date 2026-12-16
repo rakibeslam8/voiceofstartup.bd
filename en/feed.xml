@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:04:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:32:07 GMT</lastBuildDate>
+    <item>
+      <title>HSIA Terminal 3 is an investment in Bangladesh&#39;s future: President</title>
+      <link>https://www.voiceofstartup.bd/en/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</guid>
+      <pubDate>Wed, 16 Dec 2026 16:32:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Says it will boost trade, tourism, investment, and jobs</description>
+    </item>
     <item>
       <title>Dhaka airport&#39;s third terminal takes off as president opens</title>
       <link>https://www.voiceofstartup.bd/en/read/dhaka-airport-s-third-terminal-takes-off-as-president-opens</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 19:36:03 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The Insurance Development and Regulatory Authority (IDRA) has disbursed Tk 25.78 crore in insurance claims to 6,027 policyholders of five life insurance companies in the fifth phase of its settlement initiative.</description>
-    </item>
-    <item>
-      <title>DSE postpones launch of same-day share trading system</title>
-      <link>https://www.voiceofstartup.bd/en/read/dse-postpones-launch-of-same-day-share-trading-system</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/dse-postpones-launch-of-same-day-share-trading-system</guid>
-      <pubDate>Tue, 15 Dec 2026 19:34:02 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The Dhaka Stock Exchange (DSE) has postponed the launch of its scrip netting system, which allows investors to buy and sell the same stock within a single trading day.</description>
     </item>
   </channel>
 </rss>
