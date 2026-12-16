@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/gold-prices-hit-record-highs-this-year-then-36-fall-what-will-happen-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:02:07.113Z</news:publication_date>
+      <news:title>সোনার দাম এ বছর ইতিহাসে সর্বোচ্চ, তারপর ৩৬% দরপতন, ২০২৭ সালে কী হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/gold-prices-hit-record-highs-this-year-then-36-fall-what-will-happen-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:02:07.113Z</news:publication_date>
+      <news:title>Gold prices hit record highs this year, then 36% fall, what will happen in 2027?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/from-a-war-torn-country-to-an-economy-of-501-billion-dollars-how-much</loc>
     <news:news>
       <news:publication>
@@ -2022,50 +2044,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T06:04:12.797Z</news:publication_date>
       <news:title>Seventh-grade hobby grows into Tk 10-lakh-a-month fish business</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:03:07.959Z</news:publication_date>
-      <news:title>হুতিদের আরও হামলার শঙ্কায় চার মাসের সর্বনিম্ন থেকে ঘুরে দাঁড়াল তেলের দাম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:03:07.959Z</news:publication_date>
-      <news:title>Oil rebounds from four-month lows on fear of more Houthi attacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/2-million-jobs-in-70-thousand-companies-177-industrial-clusters-are-dr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:02:09.496Z</news:publication_date>
-      <news:title>৭০ হাজার প্রতিষ্ঠানে ২০ লাখ কর্মসংস্থান, দেশজুড়ে স্বপ্ন দেখাচ্ছে ১৭৭টি শিল্পগুচ্ছ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/2-million-jobs-in-70-thousand-companies-177-industrial-clusters-are-dr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:02:09.496Z</news:publication_date>
-      <news:title>177 industrial clusters provide 2 million jobs, hold out promise across Bangladesh</news:title>
     </news:news>
   </url>
 </urlset>
