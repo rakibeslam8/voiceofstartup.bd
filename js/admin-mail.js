@@ -67,6 +67,8 @@ window.VOSB_ADMIN_MAIL = function (X) {
   const KIND_NOTE = { welcome: "Sent once to each new member", order: "PR order and payment notices", company: "Company directory and account notices", comp: "National Startup Competition updates and certificates", sub: "Monthly plan notices", update: "Updates you sent from Send an update", invoice: "Invoice after a verified payment", help: "Replies from the help chat", admin: "Alerts and the daily reminder sent to you" };
   const ST = { queued: ["Waiting to send", "sched"], later: ["Waiting for room (lower priority)", "sched"], waiting: ["Waiting for confirmation", "sched"], sending: ["Sending…", "sched"], sent: ["Sent", "live"], failed: ["Failed", "top"], expired: ["Expired", "draft"], cancelled: ["Cancelled", "draft"], skipped: ["Skipped", "draft"] };
   const stPill = (s) => { const t = ST[s] || [s, "draft"]; return `<span class="pill ${t[1]}">${esc(t[0])}</span>`; };
+  const DEL = { hard_bounce: ["Bounced", "top"], blocked: ["Blocked", "top"], spam: ["Marked spam", "top"], invalid_email: ["Bad address", "top"], soft_bounce: ["Delayed", "draft"], unsubscribed: ["Unsubscribed", "draft"], delivered: ["Delivered", "live"] };
+  const delPill = (d) => { const t = DEL[d]; return t ? ` <span class="pill ${t[1]}">${esc(t[0])}</span>` : ""; };
   const EDITABLE = ["queued", "later", "waiting", "failed", "cancelled", "expired"];
 
   let MS = null;   // last mail status (for the meter)
@@ -98,6 +100,36 @@ window.VOSB_ADMIN_MAIL = function (X) {
   const S = { q: "", status: "", src: "all", kind: "", off: 0 };   // kept while the owner moves between tabs
   const PAGE = 30;
 
+  const SUPR = { hard_bounce: "Address does not exist", blocked: "Blocked by the mailbox", spam: "Marked as spam", invalid_email: "Not a valid address", unsubscribed: "Unsubscribed" };
+  async function drawSupp(box, view) {
+    let rows = [];
+    try { rows = (await rpc("admin_mail_suppressions")) || []; } catch (e) { box.innerHTML = `<h2>Addresses we stopped sending to</h2><div class="msg err">${esc(errMsg(e))}</div>`; return; }
+    if (!view.isConnected) return;
+    box.innerHTML = `<h2>Addresses we stopped sending to</h2>
+      <p class="muted" style="margin:4px 0 10px">When Brevo tells us an address bounced, was blocked, was marked as spam or unsubscribed, we stop sending to it so the sender name stays healthy. Unsubscribed people still get invoices and payment mail. Use "Allow again" if the address was fixed.</p>
+      ${rows.length ? `<div class="ml-rows">${rows.map((r) => `<div class="ml-row"><span class="ml-main"><b>${esc(r.email)}</b><small>${esc(SUPR[r.reason] || r.reason)}${r.reason_text ? " · " + esc(snip(r.reason_text, 80)) : ""} · ${esc(fmtDT(r.last_at))}${r.hits > 1 ? " · " + fmtN(r.hits) + " times" : ""}</small></span><span class="ml-side"><button type="button" class="b b-line b-sm" data-allow="${esc(r.email)}">Allow again</button></span></div>`).join("")}</div>` : `<div class="empty"><b>None yet</b>Bounces show here once the Brevo link is switched on.</div>`}`;
+    box.onclick = (e) => {
+      const b = e.target.closest("[data-allow]"); if (!b) return;
+      if (!window.confirm("Allow e-mails to " + b.dataset.allow + " again?")) return;
+      busy(b, async () => { await rpc("admin_mail_suppression_clear", { p_email: b.dataset.allow }); toast("This address is allowed again ✓", "ok"); drawSupp(box, view); }).catch(() => {});
+    };
+  }
+  async function drawLimit(box, view) {
+    let ms = null;
+    try { ms = await rpc("admin_mail_status"); } catch (e) { box.innerHTML = ""; return; }
+    if (!view.isConnected) return;
+    const cur = Number(ms && ms.limit) || 300;
+    box.innerHTML = `<h2>Daily e-mail limit</h2>
+      <p class="muted" style="margin:4px 0 10px">The site holds back lower-priority mail when it gets close to this number. It must be the same as your Brevo plan (free plan: 300) and the <code>DAILY_LIMIT</code> secret in Supabase → Edge Functions → Secrets. If you change one, change all three.</p>
+      <div class="ml-tools"><input class="inp" id="ml-limv" type="number" min="20" max="20000" step="10" value="${cur}" style="max-width:140px" aria-label="Daily limit"><button type="button" class="b b-orange" data-limsave="1">Save</button></div>`;
+    box.onclick = (e) => {
+      const b = e.target.closest("[data-limsave]"); if (!b) return;
+      const v = parseInt($("#ml-limv", box).value, 10);
+      if (!(v >= 20 && v <= 20000)) { toast("Enter a number from 20 to 20000", "err"); return; }
+      busy(b, async () => { await rpc("admin_mail_limit_set", { p_limit: v }); window.VOSB_MAIL_LIMIT = v; toast("Saved. Remember to keep the Supabase secret DAILY_LIMIT the same ✓", "ok"); }).catch(() => {});
+    };
+  }
+
   async function viewLog(view) {
     view.innerHTML = head("mail") + `<div class="card">
       <p class="muted" style="margin:0 0 10px">Every e-mail the site sends to members and help-desk visitors. Click one to read it. E-mails that have not gone out yet can be edited, cancelled or sent again. The newsletter has its own page.</p>
@@ -105,8 +137,12 @@ window.VOSB_ADMIN_MAIL = function (X) {
         <select class="sel" id="ml-st" aria-label="Status"><option value="">Any status</option>${Object.keys(ST).map((k) => `<option value="${k}" ${S.status === k ? "selected" : ""}>${esc(ST[k][0])}</option>`).join("")}</select>
         <select class="sel" id="ml-src" aria-label="Source"><option value="all">All e-mails</option><option value="member" ${S.src === "member" ? "selected" : ""}>Members</option><option value="help" ${S.src === "help" ? "selected" : ""}>Help desk</option></select>
         <select class="sel" id="ml-kind" aria-label="Type"><option value="">Every type</option>${Object.keys(KIND).map((k) => `<option value="${k}" ${S.kind === k ? "selected" : ""}>${esc(KIND[k])}</option>`).join("")}</select></div>
-      <div id="ml-list"><p class="muted">Loading…</p></div></div>`;
+      <div id="ml-list"><p class="muted">Loading…</p></div></div>
+      <div class="card" style="margin-top:16px" id="ml-sup"></div>
+      <div class="card" style="margin-top:16px" id="ml-lim"></div>`;
     const list = $("#ml-list", view);
+    drawLimit($("#ml-lim", view), view);
+    drawSupp($("#ml-sup", view), view);
 
     async function load() {
       list.innerHTML = `<p class="muted">Loading…</p>`;
@@ -118,7 +154,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
       if (!rows.length) { list.innerHTML = `<div class="empty"><b>${S.q || S.status || S.kind || S.src !== "all" ? "No e-mails match" : "No e-mails yet"}</b>${S.q || S.status || S.kind || S.src !== "all" ? "Try another search." : "Welcome, order, company and update e-mails will appear here."}</div>`; return; }
       list.innerHTML = `<div class="ml-rows">${rows.map((r) => `<button type="button" class="ml-row" data-id="${esc(r.id)}" data-src="${esc(r.src)}">
         <span class="ml-main"><b>${esc(snip(r.subject, 90) || "(no subject)")}</b><small>${esc(r.to_email)}${r.full_name ? " · " + esc(r.full_name) : ""}</small></span>
-        <span class="ml-side">${stPill(r.status)}<small>${esc(KIND[r.kind] || r.kind || "")} · ${esc(fmtDT(r.sent_at || r.created_at))}</small></span></button>`).join("")}</div>
+        <span class="ml-side">${stPill(r.status)}${delPill(r.delivery)}<small>${esc(KIND[r.kind] || r.kind || "")} · ${esc(fmtDT(r.sent_at || r.created_at))}</small></span></button>`).join("")}</div>
         <div class="ml-pager"><span class="muted">${fmtN(S.off + 1)}–${fmtN(Math.min(S.off + PAGE, total))} of ${fmtN(total)}</span>
           <span><button type="button" class="b b-line b-sm" data-pg="-1" ${S.off <= 0 ? "disabled" : ""}>← Newer</button> <button type="button" class="b b-line b-sm" data-pg="1" ${S.off + PAGE >= total ? "disabled" : ""}>Older →</button></span></div>`;
     }
@@ -168,7 +204,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
       ? fld("se", "Subject (English)", m.subject_en) + fld("sb", "Subject (বাংলা)", m.subject_bn) + fld("be", "Message (English)", m.body_en, true) + fld("bb", "Message (বাংলা)", m.body_bn, true)
       : `<div class="ml-read"><b>${esc(m.subject_en || m.subject_bn || "")}</b>${m.subject_bn && m.subject_bn !== m.subject_en ? `<b>${esc(m.subject_bn)}</b>` : ""}<p>${esc(m.body_en || "").replace(/\n/g, "<br>")}</p>${m.body_bn ? `<p>${esc(m.body_bn).replace(/\n/g, "<br>")}</p>` : ""}</div>`;
     const sh = sheet(`<h2>E-mail to ${esc(m.to_email)}</h2>
-      <p class="muted" style="margin:0 0 10px">${stPill(m.status)} ${esc(KIND[m.kind] || m.kind || "")}${m.full_name ? " · " + esc(m.full_name) : ""} · ${esc(fmtDT(m.sent_at || m.created_at))}${m.attempts ? ` · tried ${m.attempts}×` : ""}</p>
+      <p class="muted" style="margin:0 0 10px">${stPill(m.status)}${delPill(m.delivery)} ${esc(KIND[m.kind] || m.kind || "")}${m.full_name ? " · " + esc(m.full_name) : ""} · ${esc(fmtDT(m.sent_at || m.created_at))}${m.attempts ? ` · tried ${m.attempts}×` : ""}</p>
       ${m.error ? `<div class="msg err" style="margin-bottom:10px">${esc(m.error)}</div>` : ""}
       ${body}
       <div class="acts">${editable ? `<button type="button" class="b b-orange" data-a="save">Save changes</button>` : ""}${m.status === "queued" || (!isHelp && (m.status === "waiting" || m.status === "later")) ? `<button type="button" class="b b-line" data-a="cancel">Cancel this e-mail</button>` : ""}${["failed", "expired", "cancelled"].includes(m.status) ? `<button type="button" class="b b-line" data-a="retry">Send again</button>` : ""}${!isHelp && m.status === "later" ? `<button type="button" class="b b-line" data-a="retry">Send now</button>` : ""}<button type="button" class="b b-line" data-a="person">Everything sent to this person</button><button type="button" class="b b-line" data-close>Close</button></div>`);
@@ -279,7 +315,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
   }
 
   /* ================================================================= 3. EDIT E-MAILS ================================================================= */
-  const GROUPS = [["welcome", "Welcome e-mail", "welcome", "Includes a friendly getting-started follow-up for members who joined 7 days ago and have not started anything (sent once)."], ["orders", "PR orders & payments", "orders", "Includes the reminder for a PR order form that was started but not sent, and for a PR order still waiting for payment."], ["subscription", "Monthly subscriptions", null, ""], ["company", "Company directory & account", "company", "Includes the reminders: finish a saved company listing (3 days), changes needed on a listing (5 days), finish a competition application (3 days), payment could not be verified (3 days), an investor waiting for a reply (3 days) and an investment waiting for confirmation (3 days). Each is sent once more after 7 more days, then stops."], ["admin", "Admin alerts to you", "admin", "An e-mail to rakib@ for each payment, order, application, delete, investment or help event, plus one daily reminder at 08:30 about payments waiting and PR items to publish, plus three alerts about the e-mail system itself (daily limit almost reached, e-mails not going out or failing, sender key about to expire). Wording is English only. The bell and phone alerts are separate."], ["help", "Help-desk replies", null, ""]];
+  const GROUPS = [["welcome", "Welcome e-mail", "welcome", "Includes a friendly getting-started follow-up for members who joined 7 days ago and have not started anything (sent once)."], ["orders", "PR orders & payments", "orders", "Includes the reminder for a PR order form that was started but not sent, and for a PR order still waiting for payment."], ["subscription", "Monthly subscriptions", null, ""], ["community", "Replies to comments", "community", "A member gets an e-mail when someone replies to their comment on a company page or an article. At most 3 e-mails a day per person; more replies only show in the bell."], ["company", "Company directory & account", "company", "Includes the reminders: finish a saved company listing (3 days), changes needed on a listing (5 days), finish a competition application (3 days), payment could not be verified (3 days), an investor waiting for a reply (3 days) and an investment waiting for confirmation (3 days). Each is sent once more after 7 more days, then stops."], ["admin", "Admin alerts to you", "admin", "An e-mail to rakib@ for each payment, order, application, delete, investment or help event, plus one daily reminder at 08:30 about payments waiting and PR items to publish, plus three alerts about the e-mail system itself (daily limit almost reached, e-mails not going out or failing, sender key about to expire). Wording is English only. The bell and phone alerts are separate."], ["help", "Help-desk replies", null, ""]];
 
   async function viewEdit(view) {
     view.innerHTML = head("mail/edit") + loadingCard();
