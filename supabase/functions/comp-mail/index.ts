@@ -1,7 +1,7 @@
 // Voice of Startup Bangladesh — comp-mail (Supabase Edge Function)
 // Sends the e-mail copy of member notices: National Startup Competition updates (kind comp), monthly-subscription notices (sub),
-// the welcome e-mail (welcome), PR order / payment notices (order), company-directory / account notices (company)
-// and updates the owner sends from Admin → Mail center (update).
+// the welcome e-mail (welcome), PR order / payment notices (order), company-directory / account notices (company),
+// updates the owner sends from Admin → Mail center (update) and invoices after a verified payment (invoice, update-110).
 // The database queues one row per person in comp_mail_outbox (trigger on notifications; update-101); this function sends the queue.
 // Callers: pg_cron (every minute, only when something is queued; x-cron-secret checked in the database vault) or the signed-in owner
 // ("Send a test e-mail to me" / "Send now" in Admin → Competition → Updates).
@@ -37,6 +37,8 @@ const LOOK: Record<string, Look> = {
   company: { tag: "Company directory & account", btnEn: "Open my account", btnBn: "আমার অ্যাকাউন্ট খুলুন", link: "/account", subject: "Update on your account",
     footEn: "You are receiving this because of your company or account activity on voiceofstartup.bd. Every update is also in <b>My account</b> and in the bell after you sign in.", footBn: "voiceofstartup.bd-তে আপনার কোম্পানি বা অ্যাকাউন্টের কারণে এই ই-মেইল পাঠানো হয়েছে। সব আপডেট সাইন ইন করে “আমার অ্যাকাউন্ট”-এও দেখা যাবে।" },
 };
+LOOK.invoice = { tag: "Invoice", btnEn: "Open my account", btnBn: "আমার অ্যাকাউন্ট খুলুন", link: "/account", subject: "Your invoice",
+  footEn: "You are receiving this invoice because of a payment on voiceofstartup.bd. Please keep it as your record of payment.", footBn: "" };
 const lookOf = (k?: string | null) => LOOK[String(k || "")] || LOOK.comp;
 
 // Professional signature shown under every member e-mail (text only, no images, so it looks the same in every mail app).
@@ -107,6 +109,61 @@ function page(m: { subject_en?: string | null; subject_bn?: string | null; body_
   <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${L.footEn}</p></div>`;
 }
 
+// ---- Invoice e-mail (update-110): the written text comes from the outbox row, the table from the invoices row ----
+type InvLine = { d?: string; s?: string; q?: number; u?: number; a?: number };
+type Inv = { invoice_no: string; bill_name: string | null; bill_email: string | null; bill_org: string | null; ref_no: string | null; lines: InvLine[] | null;
+  subtotal: number | string; discount: number | string; discount_note: string | null; total: number | string; method: string | null; trx_id: string | null; paid_at: string };
+const bdt = (n: unknown) => { const v = Math.round(Number(n || 0) * 100) / 100; return "BDT " + v.toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(v) ? 0 : 2, maximumFractionDigits: 2 }); };
+const fdate = (d: string) => { const t = new Date(d); return isNaN(t.getTime()) ? "" : t.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Dhaka" }); };
+const METHODS: Record<string, string> = { bkash: "bKash", nagad: "Nagad", rocket: "Rocket", bank: "Bank transfer", coupon: "Coupon" };
+const invBtn = (link: string | null) => { const p = String(link || ""); return p.startsWith("/pr#orders") ? "Open my orders" : p.startsWith("/pr#subs") ? "Open my subscription" : p.startsWith("/competition") ? "Open My competition" : "Open my account"; };
+
+function invoiceHtml(inv: Inv): string {
+  const F = "font-family:Arial,Helvetica,sans-serif";
+  const td = (extra: string) => `style="padding:11px 10px;border-bottom:1px solid #eee;${F};font-size:14px;color:#111;line-height:1.45;vertical-align:top;${extra}"`;
+  const lines = (Array.isArray(inv.lines) ? inv.lines : []).slice(0, 12);
+  const rows = lines.map((l) => {
+    const q = Number(l.q || 1), sub = [l.s || "", q > 1 ? `${bdt(l.u)} each` : ""].filter(Boolean).join(" · ");
+    return `<tr><td ${td("")}>${esc(l.d || "")}${sub ? `<div style="font-size:12px;color:#777;margin-top:3px;line-height:1.5">${esc(sub)}</div>` : ""}</td><td align="center" ${td("white-space:nowrap")}>${esc(q)}</td><td align="right" ${td("white-space:nowrap;font-weight:700")}>${bdt(l.a)}</td></tr>`;
+  }).join("");
+  const tot = (label: string, val: string, strong = false) => `<tr><td colspan="2" align="right" style="padding:${strong ? "12px" : "6px"} 10px;${F};font-size:${strong ? 15 : 13}px;color:${strong ? "#111" : "#555"};${strong ? "font-weight:700;background:#fff5ee;border-top:2px solid #ff7522;" : ""}">${label}</td><td align="right" style="padding:${strong ? "12px" : "6px"} 10px;${F};font-size:${strong ? 16 : 13}px;white-space:nowrap;color:#111;font-weight:${strong ? 800 : 600};${strong ? "background:#fff5ee;border-top:2px solid #ff7522;" : ""}">${val}</td></tr>`;
+  const disc = Number(inv.discount || 0);
+  const pay = [["Payment method", inv.method ? (METHODS[String(inv.method).toLowerCase()] || inv.method) : ""], ["Transaction ID", inv.trx_id || ""], ["Paid on", fdate(inv.paid_at)], ["Reference", inv.ref_no || ""]].filter((x) => x[1]);
+  const kv = (k: string, v: string) => `<tr><td style="padding:3px 0;${F};font-size:13px;color:#777;width:42%;vertical-align:top">${esc(k)}</td><td style="padding:3px 0;${F};font-size:13px;color:#111;font-weight:600;vertical-align:top;word-break:break-word">${esc(v)}</td></tr>`;
+  return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;border:1px solid #e3e3e3;border-radius:10px;border-collapse:separate;margin:6px 0 18px">
+  <tr><td style="padding:16px 16px 12px;border-bottom:1px solid #eee"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
+    <td style="${F}"><div style="font-size:11px;letter-spacing:.14em;color:#d9570c;font-weight:700">INVOICE</div><div style="font-size:18px;font-weight:800;color:#111;margin-top:2px">${esc(inv.invoice_no)}</div><div style="font-size:12px;color:#777;margin-top:2px">${esc(fdate(inv.paid_at))}</div></td>
+    <td align="right" valign="top"><span style="display:inline-block;${F};font-size:12px;font-weight:800;letter-spacing:.08em;color:#137a3a;border:2px solid #137a3a;border-radius:6px;padding:4px 10px">PAID</span></td>
+  </tr></table></td></tr>
+  <tr><td style="padding:14px 16px 6px"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
+    <td width="50%" valign="top" style="${F};padding-right:10px"><div style="font-size:11px;letter-spacing:.1em;color:#777;text-transform:uppercase;margin-bottom:4px">Billed to</div><div style="font-size:14px;color:#111;font-weight:700;line-height:1.4">${esc(inv.bill_name || "")}</div>${inv.bill_org ? `<div style="font-size:13px;color:#333;line-height:1.4">${esc(inv.bill_org)}</div>` : ""}<div style="font-size:13px;color:#555;line-height:1.4;word-break:break-all">${esc(inv.bill_email || "")}</div></td>
+    <td width="50%" valign="top" style="${F}"><div style="font-size:11px;letter-spacing:.1em;color:#777;text-transform:uppercase;margin-bottom:4px">Issued by</div><div style="font-size:14px;color:#111;font-weight:700;line-height:1.4">Voice of Startup Bangladesh</div><div style="font-size:13px;color:#555;line-height:1.4">www.voiceofstartup.bd</div><div style="font-size:13px;color:#555;line-height:1.4">editor@voiceofstartup.bd</div></td>
+  </tr></table></td></tr>
+  <tr><td style="padding:8px 6px 0"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse">
+    <tr><td style="padding:8px 10px;border-bottom:2px solid #111;${F};font-size:11px;letter-spacing:.08em;color:#555;text-transform:uppercase">Description</td><td align="center" style="padding:8px 10px;border-bottom:2px solid #111;${F};font-size:11px;letter-spacing:.08em;color:#555;text-transform:uppercase">Qty</td><td align="right" style="padding:8px 10px;border-bottom:2px solid #111;${F};font-size:11px;letter-spacing:.08em;color:#555;text-transform:uppercase">Amount</td></tr>
+    ${rows}
+    ${tot("Subtotal", bdt(inv.subtotal))}
+    ${disc > 0 ? tot(esc(inv.discount_note ? `Discount (${inv.discount_note})` : "Discount"), "− " + bdt(disc)) : ""}
+    ${tot("Total paid", bdt(inv.total), true)}
+  </table></td></tr>
+  ${pay.length ? `<tr><td style="padding:14px 16px 14px"><div style="font-size:11px;letter-spacing:.1em;color:#777;text-transform:uppercase;margin-bottom:4px;${F}">Payment details</div><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">${pay.map((x) => kv(x[0], x[1])).join("")}</table></td></tr>` : ""}
+</table>`;
+}
+
+function invoicePage(m: { subject_en?: string | null; body_en?: string | null; link?: string | null; kind?: string | null }, inv: Inv) {
+  const L = LOOK.invoice;
+  return `<div style="font-family:Arial,Helvetica,sans-serif;max-width:580px;margin:auto;padding:22px;color:#111">
+  <p style="margin:0 0 14px;font-size:12px;letter-spacing:.08em;color:#777;text-transform:uppercase">Voice of Startup Bangladesh · ${esc(L.tag)}</p>
+  <h2 style="margin:0 0 12px;font-size:19px;line-height:1.35;color:#111">${esc(m.subject_en || "Your invoice")}</h2>
+  ${m.body_en ? textHtml(m.body_en, "#333") : ""}
+  ${invoiceHtml(inv)}
+  ${textHtml("This invoice was generated automatically and is valid without a signature. All amounts are in Bangladeshi Taka (BDT). If you notice a mistake in the details above, write to editor@voiceofstartup.bd or use the help chat on our site, and we will correct it.", "#666", 13)}
+  ${SIG_HTML}
+  <p style="margin:22px 0 6px"><a href="${esc(safeLink(m.link || null, L.link))}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(invBtn(m.link || null))}</a></p>
+  ${relatedHtml(relatedFor(m.kind, m.link), m.link || L.link)}
+  <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${L.footEn}</p></div>`;
+}
+
 async function sendOne(provider: string, key: string, from: string, replyTo: string, to: string, subject: string, html: string) {
   let r: Response;
   if (provider === "resend") {
@@ -173,7 +230,12 @@ Deno.serve(async (req) => {
     let fatal = false;
     for (const m of rows) {
       const subject = (m.subject_en || m.subject_bn || lookOf(m.kind).subject).slice(0, 190);
-      const r = await sendOne(provider, key, from, replyTo, m.to_email, subject, page(m));
+      let html = "";
+      if (m.kind === "invoice" && m.invoice_id) {
+        const { data: inv } = await db.from("invoices").select("invoice_no,bill_name,bill_email,bill_org,ref_no,lines,subtotal,discount,discount_note,total,method,trx_id,paid_at").eq("id", m.invoice_id).maybeSingle();
+        html = inv ? invoicePage(m, inv as Inv) : page(m);
+      } else html = page(m);
+      const r = await sendOne(provider, key, from, replyTo, m.to_email, subject, html);
       if (r.ok) { await db.from("comp_mail_outbox").update({ status: "sent", sent_at: new Date().toISOString(), error: null, attempts: (m.attempts || 0) + 1 }).eq("id", m.id); sent++; room--; }
       else if (r.status === 401 || r.status === 403) { await db.from("comp_mail_outbox").update({ status: "queued", error: r.error }).eq("id", m.id); lastError = r.error; fatal = true; requeued++; }
       else if (r.status === 429 || r.status >= 500) { const at = (m.attempts || 0) + 1; await db.from("comp_mail_outbox").update({ status: at >= 6 ? "failed" : "queued", error: r.error, attempts: at }).eq("id", m.id); lastError = r.error; requeued++; await sleep(2000); }
