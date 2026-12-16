@@ -2068,26 +2068,4 @@
       <news:title>177 industrial clusters provide 2 million jobs, hold out promise across Bangladesh</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/facebook-whatsapp-instagram-hit-by-outage</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T05:32:03.941Z</news:publication_date>
-      <news:title>বিভ্রাটের কবলে ফেসবুক, হোয়াটসঅ্যাপ ও ইনস্টাগ্রাম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/facebook-whatsapp-instagram-hit-by-outage</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T05:32:03.941Z</news:publication_date>
-      <news:title>Facebook, WhatsApp, Instagram hit by outage</news:title>
-    </news:news>
-  </url>
 </urlset>
