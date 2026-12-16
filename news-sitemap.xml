@@ -1870,26 +1870,4 @@
       <news:title>Tourist rush fails to lift Cox’s Bazar businesses</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dhaka-stocks-surge-11-3-in-q2-rally-though-global-rebound-outpaces-loc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:32:10.476Z</news:publication_date>
-      <news:title>দ্বিতীয় প্রান্তিকে ঢাকার শেয়ারবাজারের সূচক বাড়ল ১১.৩%, তবে পিছিয়ে বৈশ্বিক উত্থানের চেয়ে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dhaka-stocks-surge-11-3-in-q2-rally-though-global-rebound-outpaces-loc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:32:10.476Z</news:publication_date>
-      <news:title>Dhaka stocks surge 11.3% in Q2 rally, though global rebound outpaces local gains</news:title>
-    </news:news>
-  </url>
 </urlset>
