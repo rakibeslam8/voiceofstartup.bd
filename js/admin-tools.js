@@ -133,7 +133,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   const mb = (n) => { n = Number(n) || 0; return n >= 1073741824 ? (n / 1073741824).toFixed(2) + " GB" : (n / 1048576).toFixed(n >= 10485760 ? 0 : 1) + " MB"; };
 
   /* Traffic bars (Free plan limits checked 16 Dec 2026 on the owner's Supabase Usage page: egress 5 GB, cached egress 5 GB, edge function calls 500,000, log ingestion 1 GB per billing month). */
-  const TRAFFIC = [["egress", "Data sent out (egress)", 5, "GB"], ["cached", "Cached data sent out (cached egress)", 5, "GB"], ["edge", "Edge function calls", 500000, ""], ["logs", "Log ingestion", 1, "GB"]];
+  const TRAFFIC = [["egress", "Egress (data sent out)", 5, "GB"], ["cached", "Cached egress (sent from cache)", 5, "GB"], ["edge", "Edge function calls", 500000, ""], ["logs", "Log ingestion", 1, "GB"]];
   function trafficBlock(paid, bar, lvl) {
     const out = { html: "", worst: 0, tips: [] };
     const num = (v) => (isFinite(Number(v)) && v !== null && v !== "" ? Number(v) : null);
@@ -174,11 +174,11 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         if ((k === "egress" || k === "cached") && elapsed && pc < 1) { const proj = (v / elapsed) * 30; if (proj > lim) out.tips.push(`${label}: at this speed about ${fm(proj, unit)} will be used by the end of the month (limit ${fm(lim, unit)}).`); }
       });
       const stale = age !== null && age > 3;
-      body += `<p class="muted" style="margin:4px 0 0;font-size:.85rem">Real numbers last copied from the Supabase Usage page ${age === null ? "" : age === 0 ? "today" : age + " day(s) ago"}${daysLeft !== null && !newMonth ? ` · this month ends ${esc(UM.cycle_end)} (${daysLeft} day(s) left)` : ""}.${guess && !newMonth ? ` The “≈” bars are an <b>estimate</b>: the last real number plus the daily pace since then.${esc(rateNote)} Press “Update the numbers” any time to put in the real ones.` : ""}${stale ? ` <b>These real numbers are ${age} days old, so the estimate may be far off — please update them.</b>` : ""}</p>`;
+      body += `<p class="muted" style="margin:4px 0 0;font-size:.84rem;line-height:1.5;background:rgba(0,0,0,.04);border-radius:10px;padding:9px 11px">Real numbers last copied from the Supabase Usage page ${age === null ? "" : age === 0 ? "today" : age + " day(s) ago"}${daysLeft !== null && !newMonth ? ` · this month ends ${esc(UM.cycle_end)} (${daysLeft} day(s) left)` : ""}.${guess && !newMonth ? ` The “≈” bars are an <b>estimate</b>: the last real number plus the daily pace since then.${esc(rateNote)} Press “Update the numbers” any time to put in the real ones.` : ""}${stale ? ` <b>These real numbers are ${age} days old, so the estimate may be far off — please update them.</b>` : ""}</p>`;
       if (stale) out.worst = Math.max(out.worst, 0.7);
     }
     const v = (k) => (UM && num(UM[k]) !== null ? esc(UM[k]) : "");
-    out.html = `<div style="margin:14px 0 0;padding-top:10px;border-top:1px solid rgba(0,0,0,.08)"><b>Website traffic and activity <span class="muted" style="font-weight:400">— from the Supabase Usage page, estimated between updates</span></b>${body}
+    out.html = `<div style="margin:14px 0 0;padding-top:10px;border-top:1px solid rgba(0,0,0,.08)"><b style="font-size:1.02rem">Website traffic and activity</b><div class="muted" style="font-size:.84rem;margin-top:2px">From the Supabase Usage page, estimated between your updates</div>${body}
       <p style="margin:8px 0 0"><button type="button" class="b b-line b-sm" data-um-toggle="1">Update the numbers</button></p>
       <div id="um-form" hidden style="margin-top:8px"><p class="muted" style="margin:0 0 8px;font-size:.85rem">Supabase → your organization → Usage. Type the “used” number of each line. GB for egress and logs, a plain number for function calls.</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px">
@@ -214,7 +214,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const dbp = u.db_bytes / LIM.db, stp = u.storage_bytes / LIM.store, usp = u.users / LIM.users;
     const lvl = (p) => (p >= 0.9 ? "bad" : p >= 0.7 ? "warn" : "ok");
     const col = { ok: "#2e7d4f", warn: "#d98a00", bad: "#c0392b" };
-    const bar = (label, used, lim, p, tag) => `<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:.9rem"><span><b>${esc(label)}</b>${tag ? ` <span class="muted" style="font-size:.78rem;white-space:nowrap">· ${esc(tag)}</span>` : ""}</span><span>${esc(used)} of ${esc(lim)} · ${Math.min(9999, Math.round(p * 100))}%</span></div><div style="height:10px;border-radius:6px;background:rgba(0,0,0,.08);overflow:hidden;margin-top:4px"><div style="height:100%;width:${Math.max(2, Math.min(100, p * 100))}%;background:${col[lvl(p)]}"></div></div></div>`;
+    const bar = (label, used, lim, p, tag) => `<div style="margin:16px 0"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><b style="font-size:.98rem;line-height:1.3">${esc(label)}</b><b style="font-size:1rem;white-space:nowrap">${Math.min(9999, Math.round(p * 100))}%</b></div><div style="height:12px;border-radius:7px;background:rgba(0,0,0,.09);overflow:hidden;margin:7px 0 6px"><div style="height:100%;width:${Math.max(2, Math.min(100, p * 100))}%;background:${col[lvl(p)]}"></div></div><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:.84rem;line-height:1.4"><span style="white-space:nowrap">${esc(used)} of ${esc(lim)}</span>${tag ? `<span class="muted">${esc(tag)}</span>` : ""}</div></div>`;
     const tips = [];
     if (dbp >= 0.7) {
       const big = (u.top_tables || [])[0];
@@ -229,9 +229,9 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const worst = Math.max(dbp, stp, usp, tr.worst), cls = lvl(worst);
     LASTU = u;
     tips.push(...tr.tips);
-    return `<div id="usage-card" class="card" style="margin:14px 0${cls === "ok" ? "" : ";border-left:4px solid " + col[cls]}"><h2 style="margin:0 0 6px">${esc(LIM.name)} plan usage <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "all fine" : cls === "bad" ? "act now" : "getting full"}</span></h2>
-      ${bar("Database", mb(u.db_bytes), mb(LIM.db), dbp, "total size now")}${bar("File storage", mb(u.storage_bytes), mb(LIM.store), stp, "total size now")}${bar("Accounts", fmtN(u.users), fmtN(LIM.users) + " monthly users", usp, "monthly limit, we count all accounts")}${tr.html}
-      ${tips.length ? `<ul style="margin:8px 0 0 18px">${tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">Plenty of room. These bars warn you before any limit is hit. The traffic bars use the numbers you copy from the Supabase Usage page, so update them now and then.</p>`}
+    return `<div id="usage-card" class="card" style="margin:14px 0${cls === "ok" ? "" : ";border-left:4px solid " + col[cls]}"><h2 style="margin:0 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px">${esc(LIM.name)} plan usage <span class="pill ${cls === "ok" ? "live" : cls === "bad" ? "p-rejected" : "pay-pending"}">${cls === "ok" ? "all fine" : cls === "bad" ? "act now" : "getting full"}</span></h2>
+      ${bar("Database", mb(u.db_bytes), mb(LIM.db), dbp, "total size now")}${bar("File storage", mb(u.storage_bytes), mb(LIM.store), stp, "total size now")}${bar("Accounts", fmtN(u.users), fmtN(LIM.users), usp, "monthly users limit · we count all accounts")}${tr.html}
+      ${tips.length ? `<ul style="margin:10px 0 0 18px;font-size:.88rem;line-height:1.5">${tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">Plenty of room. These bars warn you before any limit is hit. The traffic bars use the numbers you copy from the Supabase Usage page, so update them now and then.</p>`}
       <p style="margin:10px 0 0"><a href="#/limits"><b>What to do when a limit is full, and the upgrade prices →</b></a></p></div>`;
   }
 
