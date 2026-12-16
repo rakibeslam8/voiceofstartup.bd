@@ -6,20 +6,40 @@
 /* Mail meter: two bars in the same style as the "Free plan usage" card.
    Bar 1 = e-mails sent in the last 24 hours against the free sending limit (300). Bar 2 = how much of what is queued has gone out.
    Used by Mail center and by Admin → Today. Input is the result of admin_mail_status; all text is escaped. */
-window.VOSB_MAIL_LIMIT = 300;
+window.VOSB_MAIL_LIMIT = 300;   // fallback only; the real number comes from admin_mail_status.limit
+/* "about 3 days 4 hours" style text for a number of minutes */
+window.VOSB_MAIL_WAIT = function (min) {
+  min = Math.max(0, Math.round(Number(min) || 0));
+  if (min <= 2) return "a few minutes";
+  if (min < 60) return "about " + min + " minutes";
+  if (min < 1440) { const h = Math.round(min / 60); return "about " + h + (h === 1 ? " hour" : " hours"); }
+  const d = Math.floor(min / 1440), h = Math.round((min % 1440) / 60);
+  return "about " + d + (d === 1 ? " day" : " days") + (h && d < 3 ? " " + h + (h === 1 ? " hour" : " hours") : "");
+};
+/* What a send of n e-mails will do. Group updates and reminders are the lowest lane: they use only what is left after the last 100 slots
+   of the daily limit are kept free for important mail (invoices, payments, help replies, alerts). */
+window.VOSB_MAIL_FORECAST = function (ms, n, fmtN) {
+  if (!ms || ms.limit == null || !(n > 0)) return "";
+  const lim = Number(ms.limit) || window.VOSB_MAIL_LIMIT, room = Math.max(0, Number(ms.room) || 0), waiting = Math.max(0, Number(ms.waiting_total) || 0);
+  const free = Math.max(0, room - 100 - waiting);
+  if (n <= free) return `Good: all ${fmtN(n)} e-mails can go out ${waiting ? "after the " + fmtN(waiting) + " already waiting, " : ""}within about ${Math.max(2, Math.ceil(n / 20))} minutes.`;
+  const rest = n - free, days = Math.max(1, Math.ceil(rest / Math.max(1, lim - 100)));
+  return `${free < 1 ? "None of the " + fmtN(n) + " e-mails can go out right now" : "Only about " + fmtN(free) + " of the " + fmtN(n) + " e-mails can go out now"} (${fmtN(waiting)} are already waiting and ${fmtN(lim - room)} of ${fmtN(lim)} are used today). ${free < 1 ? "They" : "The other " + fmtN(rest)} follow over about ${days} ${days === 1 ? "day" : "days"}, because group updates only use the room that important mail does not need. Everyone still gets the bell message at once. To avoid the wait, untick “Also send by e-mail” or choose a smaller group.`;
+};
+/* Mail meter: two bars in the same style as the "Free plan usage" card. Used by Mail center and Admin → Today. Input = admin_mail_status. All text is escaped. */
 window.VOSB_MAIL_METER = function (ms, esc, fmtN) {
   if (!ms || typeof ms !== "object" || ms.sent_24h == null) return "";
-  const LIM = window.VOSB_MAIL_LIMIT, n = (v) => Math.max(0, Number(v) || 0);
+  const n = (v) => Math.max(0, Number(v) || 0), LIM = n(ms.limit) || window.VOSB_MAIL_LIMIT;
   const sent = n(ms.sent_24h), room = Math.max(0, LIM - sent);
-  const waiting = n(ms.comp_queued) + n(ms.help_queued) + (ms.nl_active ? Math.max(0, n(ms.nl_total) - n(ms.nl_sent)) : 0);
-  const failed = n(ms.comp_failed) + n(ms.help_failed) + n(ms.nl_failed);
+  const waiting = ms.waiting_total != null ? n(ms.waiting_total) : n(ms.comp_queued) + n(ms.help_queued) + (ms.nl_active ? Math.max(0, n(ms.nl_total) - n(ms.nl_sent)) : 0);
+  const held = n(ms.comp_later), failed = n(ms.comp_failed) + n(ms.help_failed) + n(ms.nl_failed);
   const p1 = sent / LIM, total = sent + waiting, p2 = total ? sent / total : 1;
   const col = (p) => (p >= 0.9 ? "#c0392b" : p >= 0.7 ? "#d98a00" : "#2e7d4f");
   const bar = (label, right, p, c) => `<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:.9rem;flex-wrap:wrap"><b>${esc(label)}</b><span>${esc(right)}</span></div><div style="height:10px;border-radius:6px;background:rgba(0,0,0,.08);overflow:hidden;margin-top:4px" role="progressbar" aria-label="${esc(label)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(Math.min(1, p) * 100)}"><div style="height:100%;width:${Math.max(p > 0 ? 2 : 0, Math.min(100, Math.round(p * 100)))}%;background:${c}"></div></div></div>`;
   const cls = p1 >= 0.9 ? "bad" : p1 >= 0.7 ? "warn" : "ok";
   const notes = [];
-  if (waiting > room) notes.push(`${fmtN(waiting)} e-mails are waiting but only ${fmtN(room)} more can go out right now. The rest wait and go out by themselves as the 24-hour count frees up. Nothing is lost.`);
-  else if (waiting > 0) notes.push(`${fmtN(waiting)} e-mail${waiting === 1 ? " is" : "s are"} waiting. They go out by themselves, about one minute apart.`);
+  if (waiting > 0) notes.push(`${fmtN(waiting)} e-mail${waiting === 1 ? " is" : "s are"} waiting. Everything should be sent in ${window.VOSB_MAIL_WAIT(ms.eta_minutes)}${waiting > room ? " (the daily limit is the reason)" : ""}. They go out by themselves, oldest first.`);
+  if (held > 0) notes.push(`${fmtN(held)} of them are lower priority (competition updates, group updates, reminders). They wait so invoices, payment notices, help replies and your alerts always go first.`);
   if (failed > 0) notes.push(`${fmtN(failed)} e-mail${failed === 1 ? "" : "s"} failed. Open Mail center → Sent & waiting and use “Send again”.`);
   return `<div class="card ${cls === "ok" ? "" : "msg " + (cls === "bad" ? "err" : "warn")}" style="margin:14px 0"><h2 style="margin:0 0 6px">E-mail sending today <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "plenty of room" : cls === "bad" ? "almost at the limit" : "getting busy"}</span></h2>
     ${bar("Sent in the last 24 hours", `${fmtN(sent)} of ${fmtN(LIM)} · ${Math.min(100, Math.round(p1 * 100))}%`, p1, col(p1))}
@@ -45,9 +65,9 @@ window.VOSB_ADMIN_MAIL = function (X) {
 
   const KIND = { update: "Update from you", welcome: "Welcome", order: "PR order", company: "Company & account", comp: "Competition", sub: "Subscription", help: "Help desk", invoice: "Invoice", admin: "Admin alert (to you)" };
   const KIND_NOTE = { welcome: "Sent once to each new member", order: "PR order and payment notices", company: "Company directory and account notices", comp: "National Startup Competition updates and certificates", sub: "Monthly plan notices", update: "Updates you sent from Send an update", invoice: "Invoice after a verified payment", help: "Replies from the help chat", admin: "Alerts and the daily reminder sent to you" };
-  const ST = { queued: ["Waiting to send", "sched"], waiting: ["Waiting for confirmation", "sched"], sending: ["Sending…", "sched"], sent: ["Sent", "live"], failed: ["Failed", "top"], expired: ["Expired", "draft"], cancelled: ["Cancelled", "draft"], skipped: ["Skipped", "draft"] };
+  const ST = { queued: ["Waiting to send", "sched"], later: ["Waiting for room (lower priority)", "sched"], waiting: ["Waiting for confirmation", "sched"], sending: ["Sending…", "sched"], sent: ["Sent", "live"], failed: ["Failed", "top"], expired: ["Expired", "draft"], cancelled: ["Cancelled", "draft"], skipped: ["Skipped", "draft"] };
   const stPill = (s) => { const t = ST[s] || [s, "draft"]; return `<span class="pill ${t[1]}">${esc(t[0])}</span>`; };
-  const EDITABLE = ["queued", "waiting", "failed", "cancelled", "expired"];
+  const EDITABLE = ["queued", "later", "waiting", "failed", "cancelled", "expired"];
 
   let MS = null;   // last mail status (for the meter)
   const meterHtml = () => `<div class="ml-meter">${MS ? window.VOSB_MAIL_METER(MS, esc, fmtN) : ""}</div>`;
@@ -151,7 +171,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
       <p class="muted" style="margin:0 0 10px">${stPill(m.status)} ${esc(KIND[m.kind] || m.kind || "")}${m.full_name ? " · " + esc(m.full_name) : ""} · ${esc(fmtDT(m.sent_at || m.created_at))}${m.attempts ? ` · tried ${m.attempts}×` : ""}</p>
       ${m.error ? `<div class="msg err" style="margin-bottom:10px">${esc(m.error)}</div>` : ""}
       ${body}
-      <div class="acts">${editable ? `<button type="button" class="b b-orange" data-a="save">Save changes</button>` : ""}${m.status === "queued" || (!isHelp && m.status === "waiting") ? `<button type="button" class="b b-line" data-a="cancel">Cancel this e-mail</button>` : ""}${["failed", "expired", "cancelled"].includes(m.status) ? `<button type="button" class="b b-line" data-a="retry">Send again</button>` : ""}<button type="button" class="b b-line" data-a="person">Everything sent to this person</button><button type="button" class="b b-line" data-close>Close</button></div>`);
+      <div class="acts">${editable ? `<button type="button" class="b b-orange" data-a="save">Save changes</button>` : ""}${m.status === "queued" || (!isHelp && (m.status === "waiting" || m.status === "later")) ? `<button type="button" class="b b-line" data-a="cancel">Cancel this e-mail</button>` : ""}${["failed", "expired", "cancelled"].includes(m.status) ? `<button type="button" class="b b-line" data-a="retry">Send again</button>` : ""}${!isHelp && m.status === "later" ? `<button type="button" class="b b-line" data-a="retry">Send now</button>` : ""}<button type="button" class="b b-line" data-a="person">Everything sent to this person</button><button type="button" class="b b-line" data-close>Close</button></div>`);
     const done = (msg) => { sh.close(); toast(msg, "ok"); if (reload) reload(); };
     sh.el.addEventListener("click", (e) => {
       const b = e.target.closest("[data-a]"); if (!b) return;
@@ -193,9 +213,10 @@ window.VOSB_ADMIN_MAIL = function (X) {
       <div class="ml-two"><div class="fld"><label for="ms-ln">Button opens</label><select class="sel" id="ms-ln">${LINKS.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}</select></div>
         <div class="fld" id="ms-lo" hidden><label for="ms-lv">Page path <span class="hint">— like /news</span></label><input class="inp" id="ms-lv" maxlength="150" placeholder="/news"></div></div>
       <label class="chk" style="margin:4px 0 12px"><input type="checkbox" id="ms-em" checked> <span><b>Also send by e-mail</b> <span class="muted">— uncheck to send only the bell message</span></span></label>
+      <div class="msg" id="ms-fc" aria-live="polite" hidden></div>
       <div class="ml-prev" id="ms-prev" aria-live="polite"></div>
       <div class="acts"><button type="button" class="b b-orange b-lg" id="ms-go">Send update</button></div>
-      <p class="hint muted" style="margin-top:10px">The free e-mail sender allows about 300 e-mails a day for the whole site. If a send is bigger than what is left today, the rest go out by themselves over the next days (a mail waits up to 14 days). Max 500 people in one send.</p></div>
+      <p class="hint muted" style="margin-top:10px">The free e-mail sender allows about 300 e-mails a day for the whole site, and the last 100 slots are kept for important mail. If a send is bigger than the room that is left, the rest go out by themselves over the next days (a mail waits up to 14 days). Max 500 people in one send.</p></div>
       <div class="card" style="margin-top:16px"><h2>Updates you sent</h2>${histHtml(hist)}</div>`;
 
     const val = (id) => $("#" + id, view).value;
@@ -209,7 +230,13 @@ window.VOSB_ADMIN_MAIL = function (X) {
       $("#ms-chips", view).innerHTML = picked.size ? [...picked].map(([id, p]) => `<span class="ml-chip">${esc(p.name || p.email)}<button type="button" data-rm="${esc(id)}" aria-label="Remove">×</button></span>`).join("") : `<span class="muted">Nobody picked yet.</span>`;
     };
     drawPicked();
-    audSel.addEventListener("change", () => { $("#ms-pick", view).hidden = audSel.value !== "selected"; });
+    const forecast = () => {
+      const box = $("#ms-fc", view), n = audSel.value === "selected" ? picked.size : counts[audSel.value] || 0, txt = $("#ms-em", view).checked ? window.VOSB_MAIL_FORECAST(MS, n, fmtN) : "";
+      box.hidden = !txt; box.textContent = txt;
+    };
+    audSel.addEventListener("change", () => { $("#ms-pick", view).hidden = audSel.value !== "selected"; forecast(); });
+    $("#ms-em", view).addEventListener("change", forecast);
+    setTimeout(forecast, 400); setTimeout(forecast, 2500);
     $("#ms-ln", view).addEventListener("change", () => { $("#ms-lo", view).hidden = val("ms-ln") !== "__other"; });
     ["ms-te", "ms-tb", "ms-be", "ms-bb"].forEach((id) => $("#" + id, view).addEventListener("input", preview));
     $("#ms-find", view).addEventListener("input", debounce(async (e) => {
@@ -224,8 +251,8 @@ window.VOSB_ADMIN_MAIL = function (X) {
     if (view._mlSend) view.removeEventListener("click", view._mlSend);
     view._mlSend = (e) => {
       const a = e.target.closest("[data-add]");
-      if (a) { if (picked.size >= 200) { toast("At most 200 people", "err"); return; } picked.set(a.dataset.add, { name: a.dataset.name, email: a.dataset.email }); a.disabled = true; drawPicked(); return; }
-      const rm = e.target.closest("[data-rm]"); if (rm) { picked.delete(rm.dataset.rm); drawPicked(); return; }
+      if (a) { if (picked.size >= 200) { toast("At most 200 people", "err"); return; } picked.set(a.dataset.add, { name: a.dataset.name, email: a.dataset.email }); a.disabled = true; drawPicked(); forecast(); return; }
+      const rm = e.target.closest("[data-rm]"); if (rm) { picked.delete(rm.dataset.rm); drawPicked(); forecast(); return; }
       const lg = e.target.closest("[data-log]"); if (lg) { S.q = lg.dataset.log; S.status = ""; S.src = "member"; S.off = 0; location.hash = "#/mail"; }
     };
     view.addEventListener("click", view._mlSend);
@@ -235,7 +262,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
       if (aud === "selected" && !picked.size) { toast("Pick at least one person", "err"); return; }
       let link = val("ms-ln"); if (link === "__other") link = val("ms-lv").trim();
       const n = aud === "selected" ? picked.size : counts[aud] || 0, wantMail = $("#ms-em", view).checked;
-      const ok = await modal({ title: `Send to ${fmtN(n)} ${n === 1 ? "person" : "people"}?`, body: `${audName(aud)} will get “${te || tb}”${wantMail ? " by e-mail and in the bell" : " in the bell only"}. You cannot take it back after it is sent (waiting e-mails can still be cancelled in Sent & waiting).`, ok: "Send now", cancel: "Not yet" });
+      const ok = await modal({ title: `Send to ${fmtN(n)} ${n === 1 ? "person" : "people"}?`, body: `${audName(aud)} will get “${te || tb}”${wantMail ? " by e-mail and in the bell" : " in the bell only"}.${wantMail ? " " + window.VOSB_MAIL_FORECAST(MS, n, fmtN) : ""} You cannot take it back after it is sent (waiting e-mails can still be cancelled in Sent & waiting).`, ok: "Send now", cancel: "Not yet" });
       if (!ok) return;
       const r = await rpc("admin_mail_send", { p_aud: aud, p_ids: aud === "selected" ? [...picked.keys()] : null, p_title_en: te, p_title_bn: tb, p_body_en: val("ms-be"), p_body_bn: val("ms-bb"), p_link: link || null, p_email: wantMail });
       toast(`Sent to ${fmtN(r.recipients)} ${r.recipients === 1 ? "person" : "people"} ✓`, "ok");
