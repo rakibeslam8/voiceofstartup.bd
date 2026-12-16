@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/check-in-for-first-commercial-flight-begins-at-3rd-terminal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:03:03.073Z</news:publication_date>
+      <news:title>প্রথম বাণিজ্যিক ফ্লাইটের জন্য চেক-ইন ৩য় টার্মিনালে শুরু হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/check-in-for-first-commercial-flight-begins-at-3rd-terminal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:03:03.073Z</news:publication_date>
+      <news:title>Check-in for first commercial flight begins at 3rd Terminal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/biman-check-in-begins-at-dhaka-airport-s-third-terminal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:02:06.300Z</news:publication_date>
+      <news:title>ঢাকা বিমানবন্দরের তৃতীয় টার্মিনালে বিমানের চেক-ইন শুরু হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/biman-check-in-begins-at-dhaka-airport-s-third-terminal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:02:06.300Z</news:publication_date>
+      <news:title>Biman check-in begins at Dhaka airport&#39;s third terminal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/arriving-bangladeshi-e-passport-holders-to-get-automated-immigration-a</loc>
     <news:news>
       <news:publication>
@@ -1934,28 +1978,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T14:02:11.221Z</news:publication_date>
       <news:title>Three-year duty, tax break for waste-to-energy plant imports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-finance-cto-receives-cto-of-the-year-award</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:02:03.946Z</news:publication_date>
-      <news:title>‘সিটিও অব দ্য ইয়ার’ পুরস্কার পেলেন বাংলাদেশ ফাইন্যান্সের সিটিও</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-finance-cto-receives-cto-of-the-year-award</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:02:03.946Z</news:publication_date>
-      <news:title>Bangladesh Finance CTO receives ‘CTO of the Year’ award</news:title>
     </news:news>
   </url>
 </urlset>
