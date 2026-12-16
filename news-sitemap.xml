@@ -1980,48 +1980,4 @@
       <news:title>When borrowing becomes a tax burden</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/where-does-bangladesh-maldives-trade-stand-at-present-and-what-are-the</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:35:07.364Z</news:publication_date>
-      <news:title>বাংলাদেশ-মালদ্বীপ বাণিজ্য এখন কোথায়, সম্ভাবনা কতটা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/where-does-bangladesh-maldives-trade-stand-at-present-and-what-are-the</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:35:07.364Z</news:publication_date>
-      <news:title>Where does Bangladesh-Maldives trade stand at present and what are the potentials?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-india-s-sim-rule-could-log-users-out-of-whatsapp-other-messaging-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:34:28.782Z</news:publication_date>
-      <news:title>ভারতের সিম কার্ড বিধিতে যেভাবে হোয়াটসঅ্যাপ ও অন্য মেসেজিং অ্যাপ থেকে লগ আউট হতে পারেন ব্যবহারকারীরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-india-s-sim-rule-could-log-users-out-of-whatsapp-other-messaging-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:34:28.782Z</news:publication_date>
-      <news:title>How India&#39;s SIM rule could log users out of WhatsApp, other messaging apps</news:title>
-    </news:news>
-  </url>
 </urlset>
