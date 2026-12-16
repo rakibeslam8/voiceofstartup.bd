@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:07:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:32:13 GMT</lastBuildDate>
+    <item>
+      <title>যুদ্ধবিধ্বস্ত দেশ থেকে ৫০১ বিলিয়ন ডলারের অর্থনীতি, কোন খাতে কত এগোল বাংলাদেশ</title>
+      <link>https://www.voiceofstartup.bd/read/from-a-war-torn-country-to-an-economy-of-501-billion-dollars-how-much</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/from-a-war-torn-country-to-an-economy-of-501-billion-dollars-how-much</guid>
+      <pubDate>Wed, 16 Dec 2026 02:32:13 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>গত ৫৫ বছরে দেশের অর্থনীতির আকার বেড়েছে ৮০ গুণ। মাথাপিছু গড় আয় ৩২ গুণ বেড়ে তিন হাজার ডলার পেরিয়েছে।</description>
+    </item>
     <item>
       <title>আফ্রিকায় বাংলাদেশি রপ্তানিকারকদের সামনে অপার সম্ভাবনা</title>
       <link>https://www.voiceofstartup.bd/read/africa-offers-untapped-opportunities-for-bangladesh-s-exporters</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 13:34:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>পরামর্শ, কারিগরি সহায়তাসহ অন্যান্য সেবার ফি আলাদাভাবে ঘোষণা ও পৃথক দলিলের মাধ্যমে পরিশোধ নিশ্চিত করতে ব্যাংকগুলোকে নির্দেশ দেওয়া হয়েছে। কর ফাঁকি ঠেকাতেই এ উদ্যোগ।</description>
-    </item>
-    <item>
-      <title>বাংলাদেশ ল্যাম্পসের ১০ শতাংশ নগদ লভ্যাংশ ঘোষণা</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-lamps-declared-10-percent-cash-dividend</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-lamps-declared-10-percent-cash-dividend</guid>
-      <pubDate>Tue, 15 Dec 2026 13:33:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ ল্যাম্পস পিএলসির ৬৫তম বার্ষিক সাধারণ সভায় শেয়ারধারীদের জন্য ১০ শতাংশ নগদ লভ্যাংশ ঘোষণা করা হয়েছে।</description>
     </item>
   </channel>
 </rss>

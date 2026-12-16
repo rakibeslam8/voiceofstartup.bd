@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/from-a-war-torn-country-to-an-economy-of-501-billion-dollars-how-much</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T02:32:13.272Z</news:publication_date>
+      <news:title>যুদ্ধবিধ্বস্ত দেশ থেকে ৫০১ বিলিয়ন ডলারের অর্থনীতি, কোন খাতে কত এগোল বাংলাদেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/from-a-war-torn-country-to-an-economy-of-501-billion-dollars-how-much</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T02:32:13.272Z</news:publication_date>
+      <news:title>From a war-torn country to an economy of 501 billion dollars, how much has Bangladesh progressed in any sector?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/africa-offers-untapped-opportunities-for-bangladesh-s-exporters</loc>
     <news:news>
       <news:publication>
@@ -2066,28 +2088,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T05:32:03.941Z</news:publication_date>
       <news:title>Facebook, WhatsApp, Instagram hit by outage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-government-does-not-collect-income-tax-from-the-citizens-how-are-t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:32:15.141Z</news:publication_date>
-      <news:title>নাগরিকদের কাছ থেকে আয়কর নেয় না সরকার, কীভাবে চলে ওই সব দেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-government-does-not-collect-income-tax-from-the-citizens-how-are-t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:32:15.141Z</news:publication_date>
-      <news:title>No income tax for citizens: how do these countries run?</news:title>
     </news:news>
   </url>
 </urlset>
