@@ -1848,48 +1848,4 @@
       <news:title>Visa conclave explores ways to expand digital payments</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/pm-led-council-to-oversee-five-year-strategic-plan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:37:04.409Z</news:publication_date>
-      <news:title>পাঁচ বছরের কৌশলগত পরিকল্পনা তদারকিতে প্রধানমন্ত্রীর নেতৃত্বে পরিষদ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/pm-led-council-to-oversee-five-year-strategic-plan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:37:04.409Z</news:publication_date>
-      <news:title>PM-led council to oversee five-year strategic plan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dollar-nudges-higher</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:36:04.537Z</news:publication_date>
-      <news:title>আরও চড়ল ডলার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dollar-nudges-higher</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:36:04.537Z</news:publication_date>
-      <news:title>Dollar nudges higher</news:title>
-    </news:news>
-  </url>
 </urlset>
