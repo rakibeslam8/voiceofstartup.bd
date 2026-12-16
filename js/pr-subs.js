@@ -286,7 +286,7 @@
     p.$$(".ac-err").forEach((e) => (e.textContent = ""));
     let m = "";
     if ((v.name || "").trim().length < 2) m = bad("name", "আপনার নাম লিখুন।", "Please enter your name.");
-    else if (!/^(\+?88)?01[3-9]\d{8}$/.test(en(v.phone || "").replace(/[\s-]/g, ""))) m = bad("phone", "সঠিক মোবাইল নম্বর দিন (01XXXXXXXXX)।", "Enter a valid mobile number (01XXXXXXXXX).");
+    else if (!window.VOSB_PRF.phoneOk(en(v.phone || ""))) m = bad("phone", window.VOSB_PRF.PHONE_MSG[0], window.VOSB_PRF.PHONE_MSG[1]);
     else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test((v.email || "").trim())) m = bad("email", "সঠিক ইমেইল দিন।", "Enter a valid email.");
     else if ((v.brand || "").trim().length < 2) m = bad("brand", "ব্র্যান্ড বা কোম্পানির নাম লিখুন।", "Enter your brand or company name.");
     else if (!o.agree) m = T("এগোতে নিচের শর্তে টিক দিন।", "Please tick the agreement to continue.");
@@ -300,7 +300,7 @@
     if (m) { o.msg = m; const e = msgEl(); if (e) { e.className = "ac-msg err"; e.textContent = m; } return; }
     o.msg = ""; o.busy = true; p.render(true);
     const brief = {}; p.F.CORE.forEach((k) => { const x = String(v[k] || "").trim(); if (x) brief[k] = x; });
-    if (brief.phone) brief.phone = en(brief.phone).replace(/[\s-]/g, "");
+    if (brief.phone) brief.phone = window.VOSB_PRF.phoneFix(en(brief.phone));
     const arg = { plan: pl.key, brief, months: o.months || 1 };
     if (o.applied) arg.coupon = o.applied;
     if (payNow && net > 0) { arg.method = P2.method; arg.sender = P2.sender; arg.trx = P2.trx; }
@@ -374,7 +374,7 @@
     keys.forEach((k) => { const x = String(o.vals[k] || "").trim(); if (x) brief[k] = x; });
     const ex = {}; (Array.isArray(s.extra_fields) ? s.extra_fields : []).forEach((f) => { const x = String(o.extra[f.id] || "").trim(); if (x) ex[f.id] = x; });
     if (Object.keys(ex).length) brief.extra = ex;
-    if (brief.phone) brief.phone = p.en(brief.phone).replace(/[\s-]/g, "");
+    if (brief.phone) brief.phone = window.VOSB_PRF.phoneFix(p.en(brief.phone));
     const arg = { period: o.periodId, service: s.key, qty: o.qty, brief }; if (s.slot_group) arg.dates = p.datesList();
     try {
       const r = await p.rpc("sub_book_item", { p: arg });

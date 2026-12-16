@@ -505,7 +505,7 @@
     $$(".ac-err").forEach((e) => (e.textContent = ""));
     const bad = (k, bn, en2, fid) => { const e = $(`[data-err="${k}"]`); if (e) e.textContent = T(bn, en2); const f = $("#" + (fid || "bf-" + k)); if (f) f.focus(); return T(bn, en2); };
     if ((v.name || "").trim().length < 2) return bad("name", "আপনার নাম লিখুন।", "Please enter your name.");
-    if (!/^(\+?88)?01[3-9]\d{8}$/.test(en(v.phone || "").replace(/[\s-]/g, ""))) return bad("phone", "সঠিক মোবাইল নম্বর দিন (01XXXXXXXXX)।", "Enter a valid mobile number (01XXXXXXXXX).");
+    if (!F.phoneOk(en(v.phone || ""))) return bad("phone", F.PHONE_MSG[0], F.PHONE_MSG[1]);
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test((v.email || "").trim())) return bad("email", "সঠিক ইমেইল দিন।", "Enter a valid email.");
     if ((v.brand || "").trim().length < 2) return bad("brand", "ব্র্যান্ড বা কোম্পানির নাম লিখুন।", "Enter your brand or company name.");
     if ((v.what || "").trim().length < 20) return bad("what", "কী প্রচার করতে চান তা অন্তত ২০ অক্ষরে লিখুন।", "Describe what you want to promote (at least 20 characters).");
@@ -524,7 +524,7 @@
   function briefOf(s, o) {
     const brief = {}, keys = F.CORE.concat(["what"], (F.SETS[F.SET_OF[s.key] || "other"] || []).filter((k) => !(s.slot_group && k === "date")), ["notes"]);
     keys.forEach((k) => { const x = String(o.vals[k] || "").trim(); if (x) brief[k] = x; });
-    if (brief.phone) brief.phone = en(brief.phone).replace(/[\s-]/g, "");
+    if (brief.phone) brief.phone = F.phoneFix(en(brief.phone));
     const ex = {}; (Array.isArray(s.extra_fields) ? s.extra_fields : []).forEach((f) => { const x = String(o.extra[f.id] || "").trim(); if (x) ex[f.id] = x; });
     return { brief, extra: ex };
   }
@@ -563,7 +563,7 @@
     keys.forEach((k) => { const x = String(o.vals[k] || "").trim(); if (x) brief[k] = x; });
     const ex = {}; (Array.isArray(s.extra_fields) ? s.extra_fields : []).forEach((f) => { const x = String(o.extra[f.id] || "").trim(); if (x) ex[f.id] = x; });
     if (Object.keys(ex).length) brief.extra = ex;
-    if (brief.phone) brief.phone = en(brief.phone).replace(/[\s-]/g, "");
+    if (brief.phone) brief.phone = F.phoneFix(en(brief.phone));
     const p = { service: s.id, qty: t.kind === "free" ? 1 : o.qty, free: t.kind === "free", coupon: t.kind === "paid" ? (o.coupon || "").trim().toUpperCase() : "", brief };
     if (s.slot_group) p.dates = datesList();
     if (payNow && t.kind === "paid" && t.amount > 0) { p.method = P.method; p.sender = P.sender; p.trx = P.trx; }
