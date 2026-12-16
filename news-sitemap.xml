@@ -1716,26 +1716,4 @@
       <news:title>SBAC Bank signs deal with Nitsol for AI-based e-surveillance at booths</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/we-don-t-know-how-ai-models-work</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:10:03.908Z</news:publication_date>
-      <news:title>এআই মডেল কীভাবে কাজ করে, ‘আমরা জানি না’: অ্যানথ্রপিক প্রধান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/we-don-t-know-how-ai-models-work</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:10:03.908Z</news:publication_date>
-      <news:title>‘We don’t know how’ AI models work</news:title>
-    </news:news>
-  </url>
 </urlset>
