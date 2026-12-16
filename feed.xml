@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:02:09 GMT</lastBuildDate>
+    <item>
+      <title>পোশাক রপ্তানির প্রায় অর্ধেকই সস্তা ট্রাউজার ও টি–শার্ট, উচ্চমূল্যের পণ্যের হিস্যা কমেছে</title>
+      <link>https://www.voiceofstartup.bd/read/almost-half-of-apparel-exports-are-cheap-trousers-and-t-shirts-the-sha</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/almost-half-of-apparel-exports-are-cheap-trousers-and-t-shirts-the-sha</guid>
+      <pubDate>Wed, 16 Dec 2026 17:02:09 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>চলতি ২০২৬–২৭ অর্থবছরের প্রথম পাঁচ মাস জুলাই–নভেম্বরে বাংলাদেশ থেকে সস্তা পোশাকের রপ্তানি ৫ দশমিক ৩৯ শতাংশ বেড়েছে। তবে উচ্চ মূল্যের পোশাক রপ্তানিতে প্রবৃদ্ধি কমে ২ দশমিক ২৭ শতাংশে নেমেছে।</description>
+    </item>
     <item>
       <title>শাহজালালের তৃতীয় টার্মিনাল বাংলাদেশের ভবিষ্যতের জন্য বিনিয়োগ: রাষ্ট্রপতি</title>
       <link>https://www.voiceofstartup.bd/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 19:40:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>স্বল্পোন্নত দেশগুলোর (এলডিসি) জন্য সংরক্ষিত জলবায়ু তহবিল নিশ্চিত করেই বাংলাদেশের ওই তালিকা ছাড়া উচিত এবং আরও কয়েক বছরের সহায়তার লিখিত প্রতিশ্রুতি আদায় করা দরকার বলে গতকাল তাগিদ দিয়েছে সেন্টার ফর পলিসি ডায়ালগ (সিপিডি)।</description>
-    </item>
-    <item>
-      <title>পঞ্চম ধাপে ২৫.৭৮ কোটি টাকার বীমা দাবি নিষ্পত্তি করেছে আইডিআরএ</title>
-      <link>https://www.voiceofstartup.bd/read/idra-settles-tk-25-78cr-claims-in-fifth-phase</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/idra-settles-tk-25-78cr-claims-in-fifth-phase</guid>
-      <pubDate>Tue, 15 Dec 2026 19:36:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বীমা দাবি নিষ্পত্তি কার্যক্রমের পঞ্চম ধাপে পাঁচটি জীবন বীমা কোম্পানির ৬ হাজার ২৭ জন পলিসিধারীকে ২৫.৭৮ কোটি টাকা পরিশোধ করেছে বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (আইডিআরএ)।</description>
     </item>
   </channel>
 </rss>

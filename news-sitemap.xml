@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/almost-half-of-apparel-exports-are-cheap-trousers-and-t-shirts-the-sha</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:02:09.846Z</news:publication_date>
+      <news:title>পোশাক রপ্তানির প্রায় অর্ধেকই সস্তা ট্রাউজার ও টি–শার্ট, উচ্চমূল্যের পণ্যের হিস্যা কমেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/almost-half-of-apparel-exports-are-cheap-trousers-and-t-shirts-the-sha</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:02:09.846Z</news:publication_date>
+      <news:title>Almost half of apparel exports are cheap trousers and T-shirts, the share of high-priced goods has declined</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</loc>
     <news:news>
       <news:publication>
@@ -1890,28 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T17:32:08.361Z</news:publication_date>
       <news:title>Citizens Bank holds anti-money laundering conference</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/16-thousand-crore-rupees-project-for-development-of-rural-roads-in-8-d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:02:12.567Z</news:publication_date>
-      <news:title>৮ বিভাগে গ্রামীণ সড়ক উন্নয়নে ১৬ হাজার কোটি টাকার প্রকল্প, কোন বিভাগে বরাদ্দ কত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/16-thousand-crore-rupees-project-for-development-of-rural-roads-in-8-d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:02:12.567Z</news:publication_date>
-      <news:title>Tk 16,000-crore plan for rural roads in 8 divisions: who gets what</news:title>
     </news:news>
   </url>
 </urlset>
