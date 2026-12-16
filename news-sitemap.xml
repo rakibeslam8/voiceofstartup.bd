@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/basic-garments-lead-bangladesh-s-rmg-exports-in-jul-nov</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:08:24.972Z</news:publication_date>
+      <news:title>জুলাই-নভেম্বর মাসে বাংলাদেশের আরএমজি রপ্তানিতে মৌলিক পোশাকের অবদান সবচেয়ে বেশি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/basic-garments-lead-bangladesh-s-rmg-exports-in-jul-nov</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:08:24.972Z</news:publication_date>
+      <news:title>Basic garments lead Bangladesh’s RMG exports in Jul-Nov</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/meta-launches-muse-ai-agent-in-india</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:07:14.133Z</news:publication_date>
+      <news:title>মেটা ভারতে Muse AI এজেন্ট চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/meta-launches-muse-ai-agent-in-india</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:07:14.133Z</news:publication_date>
+      <news:title>Meta launches Muse AI agent in India</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nrbc-bank-earns-silver-rank-in-asia-sustainability-reporting-rating</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:06:15.693Z</news:publication_date>
+      <news:title>এশিয়া সাসটেইনেবিলিটি রিপোর্টিং রেটিং-এ এনআরবিসি ব্যাংক সিলভার পদমর্যাদা অর্জন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nrbc-bank-earns-silver-rank-in-asia-sustainability-reporting-rating</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:06:15.693Z</news:publication_date>
+      <news:title>NRBC Bank earns silver rank in Asia sustainability reporting rating</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/mercantile-bank-celebrates-500th-board-meeting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:04:18.044Z</news:publication_date>
+      <news:title>মারকান্টাইল ব্যাংক ৫০০তম পরিচালনা পর্ষদ সভা উদযাপন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/mercantile-bank-celebrates-500th-board-meeting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:04:18.044Z</news:publication_date>
+      <news:title>Mercantile Bank celebrates 500th board meeting</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/brac-bank-partners-with-electro-mart-to-provide-distributor-financing</loc>
     <news:news>
       <news:publication>
