@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/g20-leaders-press-for-ai-rules-as-trump-backs-industry-self-policing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:03:09.636Z</news:publication_date>
+      <news:title>G20 নেতারা এআই নিয়মের জন্য চাপ দেন কারণ ট্রাম্প শিল্প স্ব-পুলিশিংকে সমর্থন করেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/g20-leaders-press-for-ai-rules-as-trump-backs-industry-self-policing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:03:09.636Z</news:publication_date>
+      <news:title>G20 leaders press for AI rules as Trump backs industry self-policing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/anthropic-raises-its-estimate-of-catastrophic-ai-risk-citing-unrelease</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:02:06.091Z</news:publication_date>
+      <news:title>নৃতাত্ত্বিক অপ্রকাশিত মডেলের উদ্ধৃতি দিয়ে বিপর্যয়কর AI ঝুঁকির অনুমান উত্থাপন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/anthropic-raises-its-estimate-of-catastrophic-ai-risk-citing-unrelease</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:02:06.091Z</news:publication_date>
+      <news:title>Anthropic raises its estimate of catastrophic AI risk, citing unreleased model</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/china-enters-2027-with-upper-hand-as-us-trade-tensions-rumble-on</loc>
     <news:news>
       <news:publication>
@@ -2022,50 +2066,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:32:08.598Z</news:publication_date>
       <news:title>Ukraine&#39;s farmers face &#39;perfect storm&#39; for next year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/pm-seeks-to-raise-bangladesh-maldives-trade-to-50m-in-five-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:03:06.057Z</news:publication_date>
-      <news:title>পাঁচ বছরে বাংলাদেশ-মালদ্বীপ বাণিজ্য ৫ কোটি ডলারে নিতে চান প্রধানমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/pm-seeks-to-raise-bangladesh-maldives-trade-to-50m-in-five-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:03:06.057Z</news:publication_date>
-      <news:title>PM seeks to raise Bangladesh-Maldives trade to $50m in five years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/visa-emphasized-mutual-cooperation-in-digital-transactions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:02:07.824Z</news:publication_date>
-      <news:title>ডিজিটাল লেনদেনে পারস্পরিক সহযোগিতায় জোর দিল ভিসা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/visa-emphasized-mutual-cooperation-in-digital-transactions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:02:07.824Z</news:publication_date>
-      <news:title>Visa stresses cooperation to advance digital payments</news:title>
     </news:news>
   </url>
 </urlset>
