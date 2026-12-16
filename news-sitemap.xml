@@ -1804,48 +1804,4 @@
       <news:title>Govt to retain 6.5% growth target despite lower forecasts by intl agencies</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-development-expenditure-is-decreasing-under-the-pressure-of-subsid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:39:10.512Z</news:publication_date>
-      <news:title>ভর্তুকির চাপে কমছে উন্নয়ন ব্যয়, আগামী অর্থবছর হবে ৯ মাসের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-development-expenditure-is-decreasing-under-the-pressure-of-subsid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:39:10.512Z</news:publication_date>
-      <news:title>Subsidy pressure squeezes development spending; next fiscal year to run nine months</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/visa-conclave-explores-ways-to-expand-digital-payments</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:38:07.200Z</news:publication_date>
-      <news:title>ডিজিটাল পেমেন্ট সম্প্রসারণের উপায় খুঁজতে ভিসার কনক্লেভ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/visa-conclave-explores-ways-to-expand-digital-payments</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:38:07.200Z</news:publication_date>
-      <news:title>Visa conclave explores ways to expand digital payments</news:title>
-    </news:news>
-  </url>
 </urlset>
