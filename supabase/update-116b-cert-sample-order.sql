@@ -1,0 +1,3 @@
+-- update-116b: admin_mail_test_all picked certificates by a column that does not exist (comp_certificates has issued_at, not created_at).
+-- Applied live as migration update_116b_cert_sample_order. The only change in the function is:  order by kind, issued_at desc
+-- (the full current definition is the one in update-116 with that single ordering fix).

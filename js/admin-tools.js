@@ -291,6 +291,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const fu = Array.isArray(t.followups) ? t.followups : [];
     view.innerHTML = head("Today", `<span class="muted">${esc(t.today || dhaka())}</span>`) + `
       ${usageHtml}
+      ${window.VOSB_MAIL_METER ? window.VOSB_MAIL_METER(ms, esc, fmtN) : ""}
       ${hot.length ? `<h2 class="td-h">Needs your attention <span class="pill pr-pending">${hot.length}</span></h2><div class="td-grid">${hot.map(card).join("")}</div>` : `<div class="msg ok">🎉 Nothing is waiting for you right now.</div>`}
       <h2 class="td-h">Follow-ups due <span class="pill ${fu.length ? "pr-pending" : "pr-none"}">${fu.length}</span></h2>
       ${fu.length ? `<div class="card td-fu">${fu.map((f) => `<div class="td-fur"><b>${esc(f.name)}</b><span class="pill pr-${stCls[f.status] || "new"}">${esc(ST[f.status] || f.status)}</span><span class="muted">due ${esc(f.next_follow_up)}</span><a class="b b-line b-sm" href="#/pr/customers" data-open="cust" data-q="${esc(f.name)}">Open</a></div>`).join("")}</div>` : `<p class="muted">No follow-up dates are due. Set one on a customer or an unsubmitted form.</p>`}

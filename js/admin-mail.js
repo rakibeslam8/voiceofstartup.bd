@@ -3,6 +3,30 @@
      mail (who got which e-mail, fix / cancel / send again) · mail/send (an update to everyone or chosen people) · mail/edit (wording + switch for every automatic e-mail)
    Security: this file is only a UI. Everything is read and written through the admin_mail_* database functions, which check is_admin() themselves
    (tables mail_overrides / mail_broadcasts / comp_mail_outbox have no browser access at all). All text is escaped before it is shown. */
+/* Mail meter: two bars in the same style as the "Free plan usage" card.
+   Bar 1 = e-mails sent in the last 24 hours against the free sending limit (300). Bar 2 = how much of what is queued has gone out.
+   Used by Mail center and by Admin → Today. Input is the result of admin_mail_status; all text is escaped. */
+window.VOSB_MAIL_LIMIT = 300;
+window.VOSB_MAIL_METER = function (ms, esc, fmtN) {
+  if (!ms || typeof ms !== "object" || ms.sent_24h == null) return "";
+  const LIM = window.VOSB_MAIL_LIMIT, n = (v) => Math.max(0, Number(v) || 0);
+  const sent = n(ms.sent_24h), room = Math.max(0, LIM - sent);
+  const waiting = n(ms.comp_queued) + n(ms.help_queued) + (ms.nl_active ? Math.max(0, n(ms.nl_total) - n(ms.nl_sent)) : 0);
+  const failed = n(ms.comp_failed) + n(ms.help_failed) + n(ms.nl_failed);
+  const p1 = sent / LIM, total = sent + waiting, p2 = total ? sent / total : 1;
+  const col = (p) => (p >= 0.9 ? "#c0392b" : p >= 0.7 ? "#d98a00" : "#2e7d4f");
+  const bar = (label, right, p, c) => `<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:.9rem;flex-wrap:wrap"><b>${esc(label)}</b><span>${esc(right)}</span></div><div style="height:10px;border-radius:6px;background:rgba(0,0,0,.08);overflow:hidden;margin-top:4px" role="progressbar" aria-label="${esc(label)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(Math.min(1, p) * 100)}"><div style="height:100%;width:${Math.max(p > 0 ? 2 : 0, Math.min(100, Math.round(p * 100)))}%;background:${c}"></div></div></div>`;
+  const cls = p1 >= 0.9 ? "bad" : p1 >= 0.7 ? "warn" : "ok";
+  const notes = [];
+  if (waiting > room) notes.push(`${fmtN(waiting)} e-mails are waiting but only ${fmtN(room)} more can go out right now. The rest wait and go out by themselves as the 24-hour count frees up. Nothing is lost.`);
+  else if (waiting > 0) notes.push(`${fmtN(waiting)} e-mail${waiting === 1 ? " is" : "s are"} waiting. They go out by themselves, about one minute apart.`);
+  if (failed > 0) notes.push(`${fmtN(failed)} e-mail${failed === 1 ? "" : "s"} failed. Open Mail center → Sent & waiting and use “Send again”.`);
+  return `<div class="card ${cls === "ok" ? "" : "msg " + (cls === "bad" ? "err" : "warn")}" style="margin:14px 0"><h2 style="margin:0 0 6px">E-mail sending today <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "plenty of room" : cls === "bad" ? "almost at the limit" : "getting busy"}</span></h2>
+    ${bar("Sent in the last 24 hours", `${fmtN(sent)} of ${fmtN(LIM)} · ${Math.min(100, Math.round(p1 * 100))}%`, p1, col(p1))}
+    ${bar("Waiting e-mails", waiting ? `${fmtN(sent)} sent · ${fmtN(waiting)} still to send` : "All sent ✓", p2, "#2e7d4f")}
+    ${notes.length ? `<ul style="margin:8px 0 0 18px">${notes.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">The free e-mail plan allows ${fmtN(LIM)} e-mails a day, shared by member, help-desk and newsletter mail.</p>`}</div>`;
+};
+
 window.VOSB_ADMIN_MAIL = function (X) {
   "use strict";
   const { sb, esc, toast, modal, fmtDT, fmtN, $, $$ } = X;
@@ -25,8 +49,15 @@ window.VOSB_ADMIN_MAIL = function (X) {
   const stPill = (s) => { const t = ST[s] || [s, "draft"]; return `<span class="pill ${t[1]}">${esc(t[0])}</span>`; };
   const EDITABLE = ["queued", "waiting", "failed", "cancelled", "expired"];
 
+  let MS = null;   // last mail status (for the meter)
+  const meterHtml = () => `<div class="ml-meter">${MS ? window.VOSB_MAIL_METER(MS, esc, fmtN) : ""}</div>`;
+  async function refreshMeter(view) {
+    try { MS = await rpc("admin_mail_status"); } catch (e) { return; }
+    const el = view && view.isConnected ? view.querySelector(".ml-meter") : null;
+    if (el) el.innerHTML = MS ? window.VOSB_MAIL_METER(MS, esc, fmtN) : "";
+  }
   const head = (cur) => `<div class="page-h"><h1>Mail center</h1><a class="b b-line" href="#/newsletter">✉️ Newsletter</a></div>
-    <div class="cm-chips ml-tabs">${[["mail", "Sent &amp; waiting"], ["mail/who", "Who got what"], ["mail/send", "Send an update"], ["mail/edit", "Edit e-mails"]].map(([r, t]) => `<a class="chip ${cur === r ? "on" : ""}" href="#/${r}">${t}</a>`).join("")}</div>`;
+    <div class="cm-chips ml-tabs">${[["mail", "Sent &amp; waiting"], ["mail/who", "Who got what"], ["mail/send", "Send an update"], ["mail/edit", "Edit e-mails"]].map(([r, t]) => `<a class="chip ${cur === r ? "on" : ""}" href="#/${r}">${t}</a>`).join("")}</div>${meterHtml()}`;
   const loadingCard = () => `<div class="card"><p class="muted">Loading…</p></div>`;
   const errorCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
 
@@ -221,7 +252,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
   }
 
   /* ================================================================= 3. EDIT E-MAILS ================================================================= */
-  const GROUPS = [["welcome", "Welcome e-mail", "welcome"], ["orders", "PR orders & payments", "orders"], ["subscription", "Monthly subscriptions", null], ["company", "Company directory & account", "company"], ["help", "Help-desk replies", null]];
+  const GROUPS = [["welcome", "Welcome e-mail", "welcome", ""], ["orders", "PR orders & payments", "orders", "Includes the reminder for a PR order form that was started but not sent, and for a PR order still waiting for payment."], ["subscription", "Monthly subscriptions", null, ""], ["company", "Company directory & account", "company", "Includes the reminder to finish a saved company listing (after 3 days, once more after 7 more days) and the reminder for an investment waiting for confirmation."], ["admin", "Admin alerts to you", "admin", "An e-mail to rakib@ for each payment, order, application, delete, investment or help event, plus one daily reminder at 08:30 about payments waiting and PR items to publish. Wording is English only. The bell and phone alerts are separate."], ["help", "Help-desk replies", null, ""]];
 
   async function viewEdit(view) {
     view.innerHTML = head("mail/edit") + loadingCard();
@@ -231,10 +262,11 @@ window.VOSB_ADMIN_MAIL = function (X) {
     if (!view.isConnected) return;
     const draw = () => {
       view.innerHTML = head("mail/edit") + `<div class="card"><p class="muted" style="margin:0">These e-mails go out by themselves when something happens, and each service already has its own written English and Bangla text. Open one to read or change the words, or switch it off (the member still sees the bell message). Competition updates are written by you each time in Competition → Updates; the help-desk e-mail repeats the reply you write in the Help desk.</p></div>` +
-        (um ? `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>Admin e-mails to you</h2><p class="muted" style="margin:4px 0 0">An e-mail to rakib@ for each payment, order, application, delete or help request, plus one daily reminder at 08:30 about payments waiting and PR items to publish (every day until done). The bell and phone alerts are separate.</p></div><label class="chk"><input type="checkbox" data-master="admin" ${um.admin !== false ? "checked" : ""}> <b>Send these e-mails</b></label></div></div>` : "") +
-        GROUPS.map(([cat, title, master]) => {
+        `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>Check every e-mail</h2><p class="muted" style="margin:4px 0 0">Send yourself one realistic copy of every automatic e-mail (member side and admin side, about 90). Each is marked [PREVIEW] and goes only to rakib@. They use the same free daily limit, so they go out one by one over about an hour.</p></div><button type="button" class="b b-orange" data-a-all="1">Send me one of every e-mail</button></div></div>` +
+        GROUPS.map(([cat, title, master, desc]) => {
           const rows = kinds.filter((k) => k.cat === cat);
-          return `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>${esc(title)}</h2></div>${master && um ? `<label class="chk"><input type="checkbox" data-master="${master}" ${um[master] !== false ? "checked" : ""}> <b>Send these e-mails</b></label>` : ""}</div>
+          if (!rows.length) return "";
+          return `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>${esc(title)}</h2>${desc ? `<p class="muted" style="margin:4px 0 0">${esc(desc)}</p>` : ""}</div>${master && um ? `<label class="chk"><input type="checkbox" data-master="${master}" ${um[master] !== false ? "checked" : ""}> <b>Send these e-mails</b></label>` : ""}</div>
             <div class="ml-rows">${rows.map((k) => `<div class="ml-row ml-kind"><span class="ml-main"><b>${esc(k.label)}</b><small>${fmtN(k.mails_30d || 0)} e-mails in the last 30 days${k.has_override ? " · wording edited" : ""}</small></span>
               <span class="ml-side"><label class="chk" title="Send this e-mail"><input type="checkbox" data-k="${esc(k.kind)}" ${k.enabled ? "checked" : ""}> <span>On</span></label><button type="button" class="b b-line b-sm" data-edit="${esc(k.kind)}">Edit words</button></span></div>`).join("")}</div></div>`;
         }).join("");
@@ -246,10 +278,16 @@ window.VOSB_ADMIN_MAIL = function (X) {
       const c = e.target.closest("[data-k]");
       if (c) {
         const k = kinds.find((x) => x.kind === c.dataset.k);
-        busy(c, async () => { try { await saveKind(k, c.checked, k); k.enabled = c.checked; k.has_override = !c.checked || !!(k.subject_en || k.subject_bn || k.body_en || k.body_bn); toast(c.checked ? "On" : "Off — members will not get this e-mail", "ok"); } catch (err) { c.checked = !c.checked; throw err; } });
+        busy(c, async () => { try { await saveKind(k, c.checked, k); k.enabled = c.checked; k.has_override = !c.checked || !!(k.subject_en || k.subject_bn || k.body_en || k.body_bn); toast(c.checked ? "On" : (k.cat === "admin" ? "Off — you will not get this alert e-mail" : "Off — members will not get this e-mail"), "ok"); } catch (err) { c.checked = !c.checked; throw err; } });
       }
     });
     view.addEventListener("click", (e) => {
+      const all = e.target.closest("[data-a-all]");
+      if (all) {
+        if (!window.confirm("Send yourself about 90 preview e-mails (one of every automatic e-mail)? They count toward today's free limit of 300 and go out one by one.")) return;
+        busy(all, async () => { const r = await rpc("admin_mail_test_all"); toast(`Queued ${fmtN(Number(r) || 0)} preview e-mails to your address. They arrive over the next hour ✓`, "ok"); refreshMeter(view); });
+        return;
+      }
       const b = e.target.closest("[data-edit]"); if (!b) return;
       openKind(kinds.find((x) => x.kind === b.dataset.edit), draw);
     });
@@ -259,15 +297,15 @@ window.VOSB_ADMIN_MAIL = function (X) {
 
   function openKind(k, redraw) {
     const fill = (t, ti, bo) => String(t || "").replace(/\{name\}/g, "Rina").replace(/\{title\}/g, ti || "").replace(/\{body\}/g, bo || "");
-    const help = k.kind === "help_reply";
+    const help = k.kind === "help_reply", adm = k.cat === "admin";
     const sh = sheet(`<h2>${esc(k.label)}</h2>
       ${help ? `<p class="muted" style="margin:0 0 10px">Your chat reply itself is never changed here. You can change the e-mail's <b>subject and heading</b> and the small <b>note at the bottom</b>. Leave a box empty to keep the original words. Every reply is also written in the Help desk; open an e-mail that is still waiting in “Sent &amp; waiting” to fix its reply text.</p>`
-      : `<p class="muted" style="margin:0 0 10px">This is the e-mail text members get for this service. It is already written for you; change any words you like. <code>{name}</code> = first name, <code>{title}</code> = the notice title (for example the order number), <code>{body}</code> = the detail from the service (a reason, a message). To go back to the written text, press “Back to original”.</p>
+      : `<p class="muted" style="margin:0 0 10px">${adm ? "This is the alert e-mail you get at rakib@ for this event (English only, no greeting)." : "This is the e-mail text members get for this service."} It is already written for you; change any words you like. <code>{name}</code> = first name, <code>{title}</code> = the notice title (for example the order number), <code>{body}</code> = the detail from the service (a reason, a message). To go back to the written text, press “Back to original”.</p>
       <div class="ml-ex"><small class="muted">What members get now (English)</small><b>${esc(k.now_se || k.ex_title_en || "(no example yet)")}</b>${k.now_be || k.ex_body_en ? `<p style="white-space:pre-line">${esc(k.now_be || k.ex_body_en)}</p>` : ""}</div>`}
       <div class="fld"><label for="mk-se">${help ? "Subject and heading (English)" : "Subject (English)"}</label><input class="inp" id="mk-se" maxlength="200" value="${esc(k.subject_en || k.tpl_se || "")}" placeholder="${esc(k.ex_title_en || "Original subject")}"></div>
-      <div class="fld"><label for="mk-sb">${help ? "Subject and heading (বাংলা)" : "Subject (বাংলা)"}</label><input class="inp" id="mk-sb" maxlength="200" value="${esc(k.subject_bn || k.tpl_sb || "")}" placeholder="${esc(k.ex_title_bn || "মূল বিষয়")}"></div>
+      <div class="fld"${adm ? " hidden" : ""}><label for="mk-sb">${help ? "Subject and heading (বাংলা)" : "Subject (বাংলা)"}</label><input class="inp" id="mk-sb" maxlength="200" value="${esc(k.subject_bn || k.tpl_sb || "")}" placeholder="${esc(k.ex_title_bn || "মূল বিষয়")}"></div>
       <div class="fld"><label for="mk-be">${help ? "Footer note (English)" : "Message (English)"}</label><textarea class="txt" id="mk-be" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_en || "Original message")}">${esc(k.body_en || k.tpl_be || "")}</textarea></div>
-      <div class="fld"><label for="mk-bb">${help ? "Footer note (বাংলা)" : "Message (বাংলা)"}</label><textarea class="txt" id="mk-bb" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_bn || "মূল বার্তা")}">${esc(k.body_bn || k.tpl_bb || "")}</textarea></div>
+      <div class="fld"${adm ? " hidden" : ""}><label for="mk-bb">${help ? "Footer note (বাংলা)" : "Message (বাংলা)"}</label><textarea class="txt" id="mk-bb" rows="5" maxlength="3000" placeholder="${esc(k.ex_body_bn || "মূল বার্তা")}">${esc(k.body_bn || k.tpl_bb || "")}</textarea></div>
       <div class="ml-prev" id="mk-prev" aria-live="polite"></div>
       <div class="acts"><button type="button" class="b b-orange" data-a="save">Save</button><button type="button" class="b b-line" data-a="test">Send a preview to me</button>${k.has_override ? `<button type="button" class="b b-line" data-a="reset">Back to original</button>` : ""}<button type="button" class="b b-line" data-close>Close</button></div>
       <p class="hint muted" style="margin-top:8px">The preview uses the saved words, and goes to your own address within a minute once the e-mail sender is set up.</p>`);
@@ -306,12 +344,14 @@ window.VOSB_ADMIN_MAIL = function (X) {
   }
 
   /* ================================================================= ROUTER ================================================================= */
+  let tick = 0;
   async function render(h, view) {
     const p = h.split("/").filter(Boolean);
-    if (p.length === 1) return viewLog(view);
-    if (p[1] === "who") return viewWho(view);
-    if (p[1] === "send") return viewSend(view);
-    if (p[1] === "edit") return viewEdit(view);
+    const run = (fn) => { const r = fn(view); refreshMeter(view); clearInterval(tick); tick = setInterval(() => { if (view.isConnected && !document.hidden) refreshMeter(view); else if (!view.isConnected) clearInterval(tick); }, 60000); return r; };
+    if (p.length === 1) return run(viewLog);
+    if (p[1] === "who") return run(viewWho);
+    if (p[1] === "send") return run(viewSend);
+    if (p[1] === "edit") return run(viewEdit);
     location.hash = "#/mail";
   }
   return { handles, render };
