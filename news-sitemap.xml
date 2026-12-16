@@ -2046,26 +2046,4 @@
       <news:title>UK launches TRANSFORM to support financial sector reforms in Bangladesh</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ukraine-s-farmers-face-perfect-storm-for-next-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:32:08.598Z</news:publication_date>
-      <news:title>আগামী বছর ‘মহাসংকটে’ পড়তে যাচ্ছেন ইউক্রেনের কৃষকেরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ukraine-s-farmers-face-perfect-storm-for-next-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:32:08.598Z</news:publication_date>
-      <news:title>Ukraine&#39;s farmers face &#39;perfect storm&#39; for next year</news:title>
-    </news:news>
-  </url>
 </urlset>
