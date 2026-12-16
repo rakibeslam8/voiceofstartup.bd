@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/arriving-bangladeshi-e-passport-holders-to-get-automated-immigration-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:32:06.328Z</news:publication_date>
+      <news:title>বাংলাদেশী ই-পাসপোর্টধারীরা ঢাকা বিমানবন্দরের তৃতীয় টার্মিনালে স্বয়ংক্রিয় অভিবাসন পেতে আগত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/arriving-bangladeshi-e-passport-holders-to-get-automated-immigration-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:32:06.328Z</news:publication_date>
+      <news:title>Arriving Bangladeshi e-passport holders to get automated immigration at Dhaka airport’s third terminal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-businessmen-write-to-the-prime-minister-to-release-the-workers-deta</loc>
     <news:news>
       <news:publication>
