@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:32:07 GMT</lastBuildDate>
+    <item>
+      <title>মজুরি আন্দোলনে আটক শ্রমিকদের মুক্তি দিতে প্রধানমন্ত্রীকে চিঠি যুক্তরাষ্ট্রের ব্যবসায়ীদের</title>
+      <link>https://www.voiceofstartup.bd/read/us-businessmen-write-to-the-prime-minister-to-release-the-workers-deta</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/us-businessmen-write-to-the-prime-minister-to-release-the-workers-deta</guid>
+      <pubDate>Wed, 16 Dec 2026 11:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এএএফএ ও এফএলএ দাবি করেছে, মজুরি আন্দোলনে কয়েকজন ট্রেড ইউনিয়ন নেতা এবং ৪০০ জনের বেশি বিক্ষোভকারীকে আটক রাখা হয়েছে। এ তথ্য সঠিক নয় বলে জানান শ্রমিকনেতা বাবুল আখতার</description>
+    </item>
     <item>
       <title>চিপ খাতে সহযোগিতায় রাজি চীন ও যুক্তরাষ্ট্র</title>
       <link>https://www.voiceofstartup.bd/read/china-us-agree-to-cooperate-in-chip-sector</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 18:33:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>চলতি অর্থবছরের দ্বিতীয় প্রান্তিকজুড়ে ধীরে ধীরে কমার ধারাবাহিকতায় ডিসেম্বরে মূল্যস্ফীতি আরও কমতে পারে বলে জানিয়েছে মেট্রোপলিটন চেম্বার অব কমার্স অ্যান্ড ইন্ডাস্ট্রি (এমসিসিআই)।</description>
-    </item>
-    <item>
-      <title>কৃষক প্রশিক্ষণ হোক কার্যকর ও ফলভিত্তিক</title>
-      <link>https://www.voiceofstartup.bd/read/make-farmer-training-effective-result-driven</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/make-farmer-training-effective-result-driven</guid>
-      <pubDate>Tue, 15 Dec 2026 18:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>উৎপাদনশীলতা বাড়াতে, সহনশীলতা জোরদার করতে এবং গ্রামীণ আয় বৃদ্ধিতে কৃষক প্রশিক্ষণ একটি গুরুত্বপূর্ণ হাতিয়ার।</description>
     </item>
   </channel>
 </rss>

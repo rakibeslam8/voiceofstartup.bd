@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-businessmen-write-to-the-prime-minister-to-release-the-workers-deta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:32:07.024Z</news:publication_date>
+      <news:title>মজুরি আন্দোলনে আটক শ্রমিকদের মুক্তি দিতে প্রধানমন্ত্রীকে চিঠি যুক্তরাষ্ট্রের ব্যবসায়ীদের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-businessmen-write-to-the-prime-minister-to-release-the-workers-deta</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:32:07.024Z</news:publication_date>
+      <news:title>US businessmen write to the Prime Minister to release the workers detained in the wage movement</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/china-us-agree-to-cooperate-in-chip-sector</loc>
     <news:news>
       <news:publication>
