@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nz-fears-massive-cyber-attack-asks-citizens-to-prepare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:03:04.143Z</news:publication_date>
+      <news:title>নিউজিল্যান্ডে ব্যাপক সাইবার হামলার আশঙ্কা; নাগরিকদের প্রস্তুত হতে বলেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nz-fears-massive-cyber-attack-asks-citizens-to-prepare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:03:04.143Z</news:publication_date>
+      <news:title>NZ fears massive cyber attack; asks citizens to prepare</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/uk-inflation-steady-ahead-of-bank-of-england-decision</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:02:04.878Z</news:publication_date>
+      <news:title>ব্যাংক অফ ইংল্যান্ডের সিদ্ধান্তের আগে যুক্তরাজ্যের মুদ্রাস্ফীতি স্থিতিশীল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/uk-inflation-steady-ahead-of-bank-of-england-decision</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:02:04.878Z</news:publication_date>
+      <news:title>UK inflation steady ahead of Bank of England decision</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/g20-leaders-press-for-ai-rules-as-trump-backs-industry-self-policing</loc>
     <news:news>
       <news:publication>
@@ -2022,28 +2066,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T09:32:07.424Z</news:publication_date>
       <news:title>National savings certificate server back online after two weeks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/uk-launches-transform-to-support-financial-sector-reforms-in-banglades</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:02:19.587Z</news:publication_date>
-      <news:title>বাংলাদেশের আর্থিক খাত সংস্কারে সহায়তায় ‘ট্রান্সফর্ম’ প্রকল্প চালু করল যুক্তরাজ্য</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/uk-launches-transform-to-support-financial-sector-reforms-in-banglades</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:02:19.587Z</news:publication_date>
-      <news:title>UK launches TRANSFORM to support financial sector reforms in Bangladesh</news:title>
     </news:news>
   </url>
 </urlset>
