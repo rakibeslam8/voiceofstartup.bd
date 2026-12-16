@@ -125,15 +125,70 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   const MB = 1048576, GB = 1024 * MB;
   const PLANS = { free: { name: "Free", db: 500 * MB, store: 1 * GB, users: 50000 }, pro: { name: "Pro", db: 8 * GB, store: 100 * GB, users: 100000 }, team: { name: "Team", db: 8 * GB, store: 100 * GB, users: 100000 } };
   let PLAN = "free";
-  async function loadPlan() { try { const r = await sb.from("site_settings").select("value").eq("key", "supabase_plan").maybeSingle(); const v = r && r.data && r.data.value; if (typeof v === "string" && PLANS[v]) PLAN = v; } catch (e) { /* keep the last known plan */ } return PLAN; }
+  /* Numbers copied by the owner from the Supabase Usage page (egress / cached egress / function calls / logs). Supabase gives no way to read these from inside the site without a powerful account key,
+     so the owner types them in (saved in site_settings, key supabase_usage_manual, admin-only by the existing RLS). */
+  const UMKEY = "supabase_usage_manual";
+  let UM = null, LASTU = null;
+  async function loadPlan() { try { const r = await sb.from("site_settings").select("key,value").in("key", ["supabase_plan", UMKEY]); const rows = (r && r.data) || []; rows.forEach((x) => { if (x.key === "supabase_plan" && typeof x.value === "string" && PLANS[x.value]) PLAN = x.value; if (x.key === UMKEY && x.value && typeof x.value === "object") UM = x.value; }); } catch (e) { /* keep the last known values */ } return PLAN; }
   const mb = (n) => { n = Number(n) || 0; return n >= 1073741824 ? (n / 1073741824).toFixed(2) + " GB" : (n / 1048576).toFixed(n >= 10485760 ? 0 : 1) + " MB"; };
+
+  /* Traffic bars (Free plan limits checked 16 Dec 2026 on the owner's Supabase Usage page: egress 5 GB, cached egress 5 GB, edge function calls 500,000, log ingestion 1 GB per billing month). */
+  const TRAFFIC = [["egress", "Data sent out (egress)", 5, "GB"], ["cached", "Cached data sent out (cached egress)", 5, "GB"], ["edge", "Edge function calls", 500000, ""], ["logs", "Log ingestion", 1, "GB"]];
+  function trafficBlock(paid, bar, lvl) {
+    const out = { html: "", worst: 0, tips: [] };
+    const num = (v) => (isFinite(Number(v)) && v !== null && v !== "" ? Number(v) : null);
+    const fm = (v, unit) => (unit ? Number(v).toFixed(v >= 100 ? 0 : 2) + " " + unit : fmtN(Math.round(v)));
+    let body = "";
+    if (paid) body = `<p class="muted" style="margin:6px 0">This plan has bigger limits. Check them on the Supabase Usage page (organization → Usage); the free-plan bars are hidden here.</p>`;
+    else if (!UM) body = `<p class="muted" style="margin:6px 0">No traffic numbers saved yet. Open Supabase → your organization → Usage, then press the button below and copy the numbers in.</p>`;
+    else {
+      const age = UM.saved_at ? Math.floor((Date.now() - new Date(UM.saved_at).getTime()) / 864e5) : null;
+      let endMs = /^\d{4}-\d{2}-\d{2}$/.test(String(UM.cycle_end || "")) ? Date.parse(UM.cycle_end + "T23:59:00+06:00") : null;
+      const daysLeft = endMs ? Math.max(0, Math.ceil((endMs - Date.now()) / 864e5)) : null;
+      const elapsed = endMs ? Math.min(30, Math.max(1, 30 - daysLeft)) : null;
+      TRAFFIC.forEach(([k, label, lim, unit]) => {
+        const v = num(UM[k]); if (v === null) return;
+        const pc = v / lim; out.worst = Math.max(out.worst, pc);
+        body += bar(label, fm(v, unit), fm(lim, unit), pc);
+        if (pc >= 1) out.tips.push(`${label}: ${fm(v, unit)} is above the free limit of ${fm(lim, unit)}.${k === "egress" || k === "cached" ? " Supabase may restrict the project after its grace date unless usage drops or the plan changes — see the Free plan guide. I can look for what is using it." : ""}`);
+        if ((k === "egress" || k === "cached") && elapsed && pc < 1) { const proj = (v / elapsed) * 30; if (proj > lim) out.tips.push(`${label}: at this speed about ${fm(proj, unit)} will be used by the end of the month (limit ${fm(lim, unit)}).`); }
+      });
+      const stale = age !== null && age > 3;
+      body += `<p class="muted" style="margin:4px 0 0;font-size:.85rem">Copied from the Supabase Usage page ${age === null ? "" : age === 0 ? "today" : age + " day(s) ago"}${daysLeft !== null ? ` · this month ends ${esc(UM.cycle_end)} (${daysLeft} day(s) left)` : ""}.${stale ? ` <b style="color:#d98a00">These numbers are ${age} days old — update them.</b>` : ""}</p>`;
+      if (stale) out.worst = Math.max(out.worst, 0.7);
+    }
+    const v = (k) => (UM && num(UM[k]) !== null ? esc(UM[k]) : "");
+    out.html = `<div style="margin:14px 0 0;padding-top:10px;border-top:1px solid rgba(0,0,0,.08)"><b>Website traffic and activity <span class="muted" style="font-weight:400">— from the Supabase Usage page</span></b>${body}
+      <p style="margin:8px 0 0"><button type="button" class="b b-line b-sm" data-um-toggle="1">Update the numbers</button></p>
+      <div id="um-form" hidden style="margin-top:8px"><p class="muted" style="margin:0 0 8px;font-size:.85rem">Supabase → your organization → Usage. Type the “used” number of each line. GB for egress and logs, a plain number for function calls.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px">
+          <label class="fld">Egress (GB)<input class="inp" id="um-egress" inputmode="decimal" maxlength="9" value="${v("egress")}"></label>
+          <label class="fld">Cached egress (GB)<input class="inp" id="um-cached" inputmode="decimal" maxlength="9" value="${v("cached")}"></label>
+          <label class="fld">Edge function calls<input class="inp" id="um-edge" inputmode="numeric" maxlength="9" value="${v("edge")}"></label>
+          <label class="fld">Log ingestion (GB)<input class="inp" id="um-logs" inputmode="decimal" maxlength="9" value="${v("logs")}"></label>
+          <label class="fld">This month ends<input class="inp" id="um-end" type="date" value="${UM && /^\d{4}-\d{2}-\d{2}$/.test(String(UM.cycle_end || "")) ? esc(UM.cycle_end) : ""}"></label></div>
+        <p style="margin:8px 0 0"><button type="button" class="b b-orange b-sm" data-um-save="1">Save the numbers</button></p></div></div>`;
+    return out;
+  }
+  if (!window.__vosbUmBound) {
+    window.__vosbUmBound = true;
+    document.addEventListener("click", (e) => {
+      const t = e.target.closest("[data-um-toggle]"); if (t) { const f = document.getElementById("um-form"); if (f) f.hidden = !f.hidden; return; }
+      const sv = e.target.closest("[data-um-save]"); if (!sv) return;
+      const rd = (id, max) => { const el = document.getElementById(id); const x = el ? parseFloat(String(el.value).replace(",", ".")) : NaN; return isFinite(x) && x >= 0 && x <= max ? x : null; };
+      const endEl = document.getElementById("um-end"), end = endEl ? String(endEl.value) : "";
+      const val = { egress: rd("um-egress", 100000), cached: rd("um-cached", 100000), edge: rd("um-edge", 1e9), logs: rd("um-logs", 100000), cycle_end: /^\d{4}-\d{2}-\d{2}$/.test(end) ? end : null, saved_at: new Date().toISOString() };
+      if (val.egress === null || val.cached === null || val.edge === null || val.logs === null || !val.cycle_end) { toast("Fill in all five boxes with numbers (and the date the month ends)", "err"); return; }
+      busy(sv, async () => { must(await sb.from("site_settings").upsert({ key: UMKEY, value: val, updated_at: new Date().toISOString() }, { onConflict: "key" })); UM = val; const old = document.getElementById("usage-card"); if (old && LASTU) old.outerHTML = usageCard(LASTU); toast("Saved ✓", "ok"); });
+    });
+  }
   function usageCard(u) {
     if (!u) return "";
     const LIM = PLANS[PLAN] || PLANS.free, paid = PLAN !== "free";
     const dbp = u.db_bytes / LIM.db, stp = u.storage_bytes / LIM.store, usp = u.users / LIM.users;
     const lvl = (p) => (p >= 0.9 ? "bad" : p >= 0.7 ? "warn" : "ok");
     const col = { ok: "#2e7d4f", warn: "#d98a00", bad: "#c0392b" };
-    const bar = (label, used, lim, p) => `<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:.9rem"><b>${esc(label)}</b><span>${esc(used)} of ${esc(lim)} · ${Math.min(100, Math.round(p * 100))}%</span></div><div style="height:10px;border-radius:6px;background:rgba(0,0,0,.08);overflow:hidden;margin-top:4px"><div style="height:100%;width:${Math.max(2, Math.min(100, p * 100))}%;background:${col[lvl(p)]}"></div></div></div>`;
+    const bar = (label, used, lim, p) => `<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:.9rem"><b>${esc(label)}</b><span>${esc(used)} of ${esc(lim)} · ${Math.min(9999, Math.round(p * 100))}%</span></div><div style="height:10px;border-radius:6px;background:rgba(0,0,0,.08);overflow:hidden;margin-top:4px"><div style="height:100%;width:${Math.max(2, Math.min(100, p * 100))}%;background:${col[lvl(p)]}"></div></div></div>`;
     const tips = [];
     if (dbp >= 0.7) {
       const big = (u.top_tables || [])[0];
@@ -144,10 +199,13 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     }
     if (stp >= 0.7) tips.push(stp >= 0.9 ? `File storage is almost full (${mb(u.storage_bytes)}). Right thing to do: delete unused logos, covers and documents, and use smaller images. If that is not enough, ${paid ? "pay for extra space (prices are in the Free plan guide)" : "the Pro plan is the next step (prices and steps are in the Free plan guide)"} — your decision.` : `File storage is getting full (${mb(u.storage_bytes)}). Delete unused images and keep new ones small.`);
     if (usp >= 0.7) tips.push(`Accounts are near the free monthly-users limit (${fmtN(u.users)} of ${fmtN(LIM.users)}). ${paid ? "Check the Free plan guide for the extra-user price." : "The Pro plan raises this to 100,000 — see the Free plan guide for price and steps."} Your decision.`);
-    const worst = Math.max(dbp, stp, usp), cls = lvl(worst);
-    return `<div class="card ${cls === "ok" ? "" : "msg " + (cls === "bad" ? "err" : "warn")}" style="margin:14px 0"><h2 style="margin:0 0 6px">${esc(LIM.name)} plan usage <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "all fine" : cls === "bad" ? "act now" : "getting full"}</span></h2>
-      ${bar("Database", mb(u.db_bytes), mb(LIM.db), dbp)}${bar("File storage", mb(u.storage_bytes), mb(LIM.store), stp)}${bar("Accounts", fmtN(u.users), fmtN(LIM.users) + " monthly users", usp)}
-      ${tips.length ? `<ul style="margin:8px 0 0 18px">${tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">Plenty of room. This bar warns you before any limit is hit. Website traffic (bandwidth) and e-mail limits can only be seen on the Supabase usage page.</p>`}
+    const tr = trafficBlock(paid, bar, lvl);
+    const worst = Math.max(dbp, stp, usp, tr.worst), cls = lvl(worst);
+    LASTU = u;
+    tips.push(...tr.tips);
+    return `<div id="usage-card" class="card ${cls === "ok" ? "" : "msg " + (cls === "bad" ? "err" : "warn")}" style="margin:14px 0"><h2 style="margin:0 0 6px">${esc(LIM.name)} plan usage <span class="pill ${cls === "ok" ? "p-live" : "pr-pending"}">${cls === "ok" ? "all fine" : cls === "bad" ? "act now" : "getting full"}</span></h2>
+      ${bar("Database", mb(u.db_bytes), mb(LIM.db), dbp)}${bar("File storage", mb(u.storage_bytes), mb(LIM.store), stp)}${bar("Accounts", fmtN(u.users), fmtN(LIM.users) + " monthly users", usp)}${tr.html}
+      ${tips.length ? `<ul style="margin:8px 0 0 18px">${tips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">Plenty of room. These bars warn you before any limit is hit. The traffic bars use the numbers you copy from the Supabase Usage page, so update them now and then.</p>`}
       <p style="margin:10px 0 0"><a href="#/limits"><b>What to do when a limit is full, and the upgrade prices →</b></a></p></div>`;
   }
 
