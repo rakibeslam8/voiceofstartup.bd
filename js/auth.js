@@ -9,6 +9,17 @@
      profile(force) -> Promise<row|null>         paint()  (re-draw the header / phone-sheet login area) */
 (function () {
   "use strict";
+  /* phone numbers: every country (Bangladesh first). js/phone.js is loaded only when a phone box shows up on the page; it upgrades <input data-phone>. */
+  const phoneNorm = (v) => { if (window.VOSB_PHONE) return window.VOSB_PHONE.norm(v); const t = String(v || "").replace(/[\s-]/g, ""); return /^(\+?88)?01[3-9]\d{8}$/.test(t) ? t.replace(/^\+?88/, "") : null; };
+  (function phoneBoot() {
+    let loading = false;
+    const go = () => {
+      if (window.VOSB_PHONE) return;
+      if (loading || !document.querySelector("input[data-phone]")) return;
+      loading = true; const sc = document.createElement("script"); sc.src = "/js/phone.js?v=20261216q"; sc.onerror = () => { loading = false; }; document.head.appendChild(sc);
+    };
+    new MutationObserver(go).observe(document.documentElement, { childList: true, subtree: true }); go();
+  })();
   const C = window.VOSB || {}, S = C.supabase || {};
   const KEY = "vosb-user-auth";
   const ON_RESET = /^\/(reset-password|auth-confirm)\/?$/.test(location.pathname);   // those pages (js/reset.js) read the e-mail link themselves
@@ -225,7 +236,7 @@
         ${mode === "signup" ? `<label>${T("আপনার নাম", "Your name")}<input name="name" autocomplete="name" maxlength="120" required></label>` : ""}
         ${mode === "signup" ? `<fieldset class="au-role"><legend>${T("আপনি কে?", "I am a…")}</legend><div class="au-chips">${[["reader", "পাঠক", "Reader"], ["founder", "প্রতিষ্ঠাতা", "Founder"], ["investor", "বিনিয়োগকারী", "Investor"], ["other", "অন্যান্য", "Other"]].map((r, i) => `<label class="au-chip"><input type="radio" name="role" value="${r[0]}" ${i === 0 ? "checked" : ""}><span>${T(r[1], r[2])}</span></label>`).join("")}</div></fieldset>
         <div class="au-photo"><span class="au-pv" id="au-pv" aria-hidden="true">📷</span><label class="au-pbtn"><span id="au-pt">${T("প্রোফাইল ছবি দিন (ঐচ্ছিক)", "Add a profile photo (optional)")}</span><input type="file" name="photo" accept="image/*" hidden></label></div>
-        <label>${T("মোবাইল নম্বর (ঐচ্ছিক)", "Mobile number (optional)")}<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="01XXXXXXXXX"></label>
+        <label>${T("ফোন নম্বর (ঐচ্ছিক)", "Phone number (optional)")}<input name="phone" type="tel" data-phone inputmode="tel" autocomplete="tel" maxlength="20" placeholder="01XXXXXXXXX"></label>
         <label>${T("আমাদের খোঁজ কীভাবে পেলেন? (ঐচ্ছিক)", "How did you find us? (optional)")}<select name="heard_from"><option value="">${T("বেছে নিন", "Choose")}</option>${[["google","Google","Google"],["facebook","ফেসবুক","Facebook"],["linkedin","লিংকডইন","LinkedIn"],["youtube","ইউটিউব","YouTube"],["x","এক্স (টুইটার)","X (Twitter)"],["instagram","ইনস্টাগ্রাম","Instagram"],["whatsapp","হোয়াটসঅ্যাপ","WhatsApp"],["friend","বন্ধু/পরিচিতজন","Friend / colleague"],["news","সংবাদ/আর্টিকেল","News / article"],["event","ইভেন্ট","Event"],["other","অন্যান্য","Other"]].map((h) => `<option value="${h[0]}">${T(h[1], h[2])}</option>`).join("")}</select></label>
         <label class="au-chk"><input type="checkbox" name="marketing_ok"><span>${T("আমি VOSB-এর নতুন সুযোগ ও আপডেট ইমেইলে পেতে চাই (ঐচ্ছিক)", "I'd like to get VOSB opportunities and updates by e-mail (optional)")}</span></label>` : ""}
         ${mode !== "reset" ? `<label>${T("ইমেইল", "Email")}<input name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required></label>` : ""}
@@ -297,7 +308,7 @@
         toast(T("স্বাগতম!", "Welcome back!"), "ok");
       } else if (mode === "signup") {
         const role = ["reader", "founder", "investor", "other"].includes(f.get("role")) ? f.get("role") : "reader", photoFile = f.get("photo");
-        const ph = String(f.get("phone") || "").replace(/[\s-]/g, ""); if (ph && !/^(\+?88)?01[3-9]\d{8}$/.test(ph)) throw new Error(T("সঠিক মোবাইল নম্বর দিন (01XXXXXXXXX)।", "Enter a valid mobile number (01XXXXXXXXX)."));
+        const phRaw = String(f.get("phone") || "").trim(), ph = phRaw ? phoneNorm(phRaw) : ""; if (phRaw && !ph) throw new Error(T("সঠিক ফোন নম্বর দিন — আগে দেশ বেছে নিন, তারপর নম্বর লিখুন।", "Enter a valid phone number — choose the country first, then type the number."));
         let small = null; if (photoFile && photoFile.size) { try { small = await shrink(photoFile, 384); } catch (e) { throw e; } }
         const { data, error } = await c.auth.signUp({ email, password: pw, options: { data: { full_name: name, user_type: role, phone: ph || undefined, heard_from: String(f.get("heard_from") || "") || undefined, marketing_ok: f.get("marketing_ok") ? "true" : "false" }, emailRedirectTo: CANON() + "/account" } });
         if (error) throw error;

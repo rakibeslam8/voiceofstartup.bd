@@ -5,7 +5,7 @@
   /* key: [bn label, en label, type, placeholder bn, placeholder en, options [[value, bn, en]]] */
   const F = {
     name: ["আপনার নাম", "Your name", "text"],
-    phone: ["মোবাইল / হোয়াটসঅ্যাপ নম্বর", "Mobile / WhatsApp number", "tel", "01XXXXXXXXX বা +90 5XX XXX XX XX", "01XXXXXXXXX or +90 5XX XXX XX XX"],
+    phone: ["ফোন / হোয়াটসঅ্যাপ নম্বর", "Phone / WhatsApp number", "tel", "01XXXXXXXXX", "01XXXXXXXXX"],
     email: ["ইমেইল", "Email", "email", "name@company.com", "name@company.com"],
     brand: ["ব্র্যান্ড / কোম্পানির নাম", "Brand or company name", "text"],
     website: ["ওয়েবসাইট (ঐচ্ছিক)", "Website (optional)", "url", "https://", "https://"],
@@ -75,12 +75,12 @@
     field_required: ["একটি প্রয়োজনীয় তথ্য বাকি আছে।", "A required detail is missing."],
     field_invalid: ["একটি তথ্য সঠিক নয় — আবার দেখুন।", "One of the details is not valid — please check it."],
   };
-  /* Contact mobile numbers: Bangladesh (01XXXXXXXXX, +880…) or Turkey (+90 5XX XXX XX XX, 05XX…, 5XX…). Turkish numbers are saved as +90XXXXXXXXXX.
-     (Payment sender numbers stay Bangladesh-only: they are bKash/Nagad wallets.) The database repeats the same check. */
+  /* Contact phone numbers: any country (js/phone.js decides; Bangladesh 01XXXXXXXXX, others +<code><number>).
+     Fallback when that file is not loaded yet: Bangladesh and Turkey only. The database repeats the check. */
   const BD_RE = /^(\+?88)?01[3-9]\d{8}$/, TR_RE = /^(\+?90|0090)?0?5\d{9}$/;
   const phoneClean = (s) => String(s || "").replace(/[\s()-]/g, "");
-  const phoneOk = (s) => { s = phoneClean(s); return BD_RE.test(s) || TR_RE.test(s); };
-  const phoneFix = (s) => { s = phoneClean(s); return BD_RE.test(s) ? s : TR_RE.test(s) ? "+90" + s.slice(-10) : s; };
-  const PHONE_MSG = ["সঠিক মোবাইল নম্বর দিন (বাংলাদেশ 01XXXXXXXXX বা তুরস্ক +90 5XX XXX XX XX)।", "Enter a valid mobile number (Bangladesh 01XXXXXXXXX or Turkey +90 5XX XXX XX XX)."];
+  const phoneOk = (s) => { if (window.VOSB_PHONE) return window.VOSB_PHONE.ok(s); s = phoneClean(s); return BD_RE.test(s) || TR_RE.test(s); };
+  const phoneFix = (s) => { if (window.VOSB_PHONE) return window.VOSB_PHONE.norm(s) || phoneClean(s); s = phoneClean(s); return BD_RE.test(s) ? s : TR_RE.test(s) ? "+90" + s.slice(-10) : s; };
+  const PHONE_MSG = ["সঠিক ফোন নম্বর দিন — আগে দেশ বেছে নিন, তারপর নম্বর লিখুন।", "Enter a valid phone number — choose the country first, then type the number."];
   window.VOSB_PRF = { F, CORE, SETS, SET_OF, OVR, CATS, ORDER, PAY, ERR, phoneOk, phoneFix, PHONE_MSG };
 })();

@@ -53,7 +53,7 @@
   function niceErr(e) {
     var m = String((e && e.message) || e || "");
     if (/Too many/i.test(m)) return T("অনেকবার চেষ্টা হয়েছে — কয়েক মিনিট পরে আবার লিখুন।", "Too many tries — please wait a few minutes and write again.");
-    if (/valid email or mobile/i.test(m)) return T("সঠিক ইমেইল বা মোবাইল নম্বর (01XXXXXXXXX) লিখুন।", "Please enter a valid email or mobile number (01XXXXXXXXX).");
+    if (/valid email or (mobile|phone)/i.test(m)) return T("সঠিক ইমেইল বা ফোন নম্বর লিখুন (ফোনের ক্ষেত্রে +দেশের কোড দিয়ে শুরু করুন, বাংলাদেশের জন্য 01XXXXXXXXX)।", "Please enter a valid email or phone number (for a phone, start with +country code; Bangladesh: 01XXXXXXXXX).");
     if (/Please write/i.test(m)) return T("আগে আপনার বার্তা লিখুন।", "Please write your message first.");
     if (/no longer available/i.test(m)) return T("এই প্রশ্নটি আর নেই — নিজের কথা লিখুন।", "That question is no longer there — please write your own.");
     if (/Failed to fetch|NetworkError|Load failed/i.test(m)) return T("ইন্টারনেট সংযোগ দেখুন, তারপর আবার চেষ্টা করুন।", "Please check your internet and try again.");
@@ -228,7 +228,7 @@
     ctEl.hidden = false;
     ctEl.innerHTML = '<p>' + esc(T("পেজ ছেড়ে গেলেও যেন উত্তর পান — আপনার ইমেইল দিন, টিমের উত্তর ইমেইলেও পৌঁছে যাবে। মোবাইল নম্বরও দিতে পারেন (ঐচ্ছিক)।", "So you do not miss the reply — add your e-mail and the team's answer will be sent there too. A mobile number works as well (optional).")) + '</p>' +
       '<input id="vh-cn" type="text" maxlength="80" autocomplete="name" placeholder="' + esc(T("আপনার নাম", "Your name")) + '">' +
-      '<input id="vh-cc" type="text" maxlength="60" inputmode="email" autocomplete="email" placeholder="' + esc(T("ইমেইল বা 01XXXXXXXXX", "Email or 01XXXXXXXXX")) + '">' +
+      '<input id="vh-cc" type="text" maxlength="60" inputmode="email" autocomplete="email" placeholder="' + esc(T("ইমেইল বা ফোন (01XXXXXXXXX / +দেশের কোড)", "Email or phone (01XXXXXXXXX / +country code)")) + '">' +
       '<div class="row"><button type="button" class="pri" data-act="ctsave">' + esc(T("সংরক্ষণ", "Save")) + '</button><button type="button" data-act="ctskip">' + esc(T("এখন না", "Not now")) + '</button></div>';
   }
   function saveContact() {

@@ -16,6 +16,8 @@
   const STEPS = [["info", "🏢", "কোম্পানির তথ্য", "Company info"], ["fin", "📊", "আর্থিক তথ্য", "Financials"], ["docs", "📄", "ডকুমেন্ট", "Documents"], ["pay", "💳", "লিস্টিং ফি", "Listing fee"], ["submit", "✅", "জমা দিন", "Review & submit"]];
   const MISS = { name: ["info", "কোম্পানির নাম", "Company name"], tagline: ["info", "এক লাইনের পরিচিতি", "Tagline"], description: ["info", "বিস্তারিত বিবরণ (কমপক্ষে ৮০ অক্ষর)", "Description (at least 80 characters)"], category: ["info", "ইন্ডাস্ট্রি", "Industry"], stage: ["info", "ধাপ", "Stage"], division: ["info", "বিভাগ", "Division"], legal_name: ["info", "আইনি নাম", "Legal name"], reg_type: ["info", "নিবন্ধনের অবস্থা", "Registration status"], financials: ["fin", "আর্থিক তথ্য (সংরক্ষণ করুন)", "Financial details (save them)"], doc_founder_id: ["docs", "প্রতিষ্ঠাতার NID / পাসপোর্ট", "Founder NID / passport"], contact_email: ["info", "যোগাযোগের ইমেইল", "Contact email"], contact_phone: ["info", "যোগাযোগের মোবাইল", "Contact mobile"], terms: ["info", "শর্তে সম্মতি", "Accept the terms"], payment: ["pay", "লিস্টিং ফি পরিশোধ", "Listing fee payment"], doc_trade_license: ["docs", "ট্রেড লাইসেন্স", "Trade licence"], doc_tin: ["docs", "টিআইএন সনদ", "TIN certificate"] };
   const FIELDS = ["name", "tagline", "category", "stage", "founded_year", "website", "division", "district", "team_size", "description", "business_model", "highlights", "revenue_range", "seeking_amount", "equity_offered", "expected_valuation", "use_of_funds", "legal_name", "reg_type", "reg_no", "tin", "bin", "contact_email", "contact_phone", "address"];
+  /* contact phone: any country (js/phone.js); saved as 01XXXXXXXXX for Bangladesh, +<code><number> for others */
+  const phSave = (x, check) => { const t = en(x).trim(), n = window.VOSB_PHONE ? window.VOSB_PHONE.norm(t) : (/^(\+?88)?01[3-9]\d{8}$/.test(t.replace(/[\s-]/g, "")) ? t.replace(/[\s-]/g, "").replace(/^\+?88/, "") : null); return check ? n : (n || t.replace(/[\s-]/g, "")); };
   const SOC = [["facebook", "Facebook"], ["linkedin", "LinkedIn"], ["x", "X (Twitter)"], ["instagram", "Instagram"], ["youtube", "YouTube"]];
   const nd = (n) => U().bnDigits(String(n));
   const money = (n) => "৳" + (U().lang === "bn" ? nd(Number(n).toLocaleString("en-IN")) : Number(n).toLocaleString("en-IN"));
@@ -85,7 +87,7 @@
     const v = st.vals, num = (x) => { const n = pn(x); return isFinite(n) ? n : null; };
     const p = { name: v.name, tagline: v.tagline, category: v.category, stage: v.stage, founded_year: num(v.founded_year), website: v.website, division: v.division, district: v.district, team_size: v.team_size, description: v.description, business_model: v.business_model, highlights: v.highlights,
       revenue_range: v.revenue_range, seeking_amount: num(v.seeking_amount), equity_offered: num(v.equity_offered), expected_valuation: num(v.expected_valuation), use_of_funds: v.use_of_funds, social: st.social, team: st.team.filter((m) => m.name.trim()) };
-    if (editable()) Object.assign(p, { legal_name: v.legal_name, reg_type: v.reg_type, reg_no: v.reg_no, tin: v.tin, bin: v.bin, contact_email: v.contact_email, contact_phone: en(v.contact_phone).replace(/[\s-]/g, ""), address: v.address, accepted_terms: !!v.accepted_terms });
+    if (editable()) Object.assign(p, { legal_name: v.legal_name, reg_type: v.reg_type, reg_no: v.reg_no, tin: v.tin, bin: v.bin, contact_email: v.contact_email, contact_phone: phSave(v.contact_phone), address: v.address, accepted_terms: !!v.accepted_terms });
     return p;
   }
   function saveNow(quiet) {
@@ -119,7 +121,7 @@
     if (!v.reg_type) m.push("reg_type");
     if (!String(v.legal_name).trim() && v.reg_type !== "not_registered") m.push("legal_name");
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(v.contact_email).trim())) m.push("contact_email");
-    if (!/^(\+?88)?01[3-9]\d{8}$/.test(en(v.contact_phone).replace(/[\s-]/g, ""))) m.push("contact_phone");
+    if (!phSave(v.contact_phone, true)) m.push("contact_phone");
     if (!v.accepted_terms) m.push("terms");
     return m;
   }
@@ -200,7 +202,7 @@
     let ctl;
     if (opt.sel) ctl = `<select id="${id}" name="${k}"${dis}><option value="">${T("বেছে নিন", "Choose")}</option>${opt.sel.map((o) => `<option value="${esc(o[0])}"${String(v) === String(o[0]) ? " selected" : ""}>${esc(o[1])}</option>`).join("")}</select>`;
     else if (opt.area) ctl = `<textarea id="${id}" name="${k}" rows="${opt.area}" maxlength="${opt.max || 1500}"${dis} placeholder="${esc(opt.ph || "")}">${esc(v)}</textarea>`;
-    else ctl = `<input id="${id}" name="${k}" type="${opt.type === "number" ? "text" : opt.type || "text"}" ${opt.type === "number" ? `data-num data-label="${esc(String(lbl).replace(/<[^>]*>/g, ""))}"` : ""} ${opt.min != null ? `data-min="${opt.min}"` : ""} ${opt.maxn != null ? `data-max="${opt.maxn}"` : ""} maxlength="${opt.max || 160}" value="${esc(v)}"${dis} placeholder="${esc(opt.ph || "")}" ${opt.inm ? `inputmode="${opt.inm}"` : ""} ${opt.ac ? `autocomplete="${opt.ac}"` : ""}>`;
+    else ctl = `<input id="${id}" name="${k}" type="${opt.type === "number" ? "text" : opt.type || "text"}" ${opt.type === "number" ? `data-num data-label="${esc(String(lbl).replace(/<[^>]*>/g, ""))}"` : ""} ${opt.min != null ? `data-min="${opt.min}"` : ""} ${opt.maxn != null ? `data-max="${opt.maxn}"` : ""} maxlength="${opt.max || 160}" value="${esc(v)}"${dis} placeholder="${esc(opt.ph || "")}" ${opt.inm ? `inputmode="${opt.inm}"` : ""} ${opt.ac ? `autocomplete="${opt.ac}"` : ""}${opt.type === "tel" ? " data-phone" : ""}>`;
     return `<div class="ac-fld${opt.span ? " ac-span" : ""}"><label for="${id}">${lbl}${opt.req ? ' <i class="req">*</i>' : ""}</label>${ctl}${opt.help ? `<small class="ac-help">${opt.help}</small>` : ""}<small class="ac-err" data-err="${k}"></small></div>`; };
   function imgField(kind, lbl, url, help) {
     const has = !!url;

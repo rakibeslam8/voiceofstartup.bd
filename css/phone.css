@@ -1,0 +1,31 @@
+/* Phone number box with country picker (js/phone.js). One bordered box: country button | number. Works on the site and in the admin. */
+.ph-w { display: flex; align-items: stretch; width: 100%; min-width: 0; border: 1.5px solid var(--line, #ddd); border-radius: 12px; background: var(--card, #fff); }
+.ph-w:focus-within { border-color: var(--orange, #ff7522); box-shadow: 0 0 0 3px rgba(255, 117, 34, .18); }
+.ph-w.ph-bad { border-color: #c0392b; }
+.ph-c { flex: none; display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 9px 0 12px; border-right: 1.5px solid var(--line, #ddd); border-radius: 11px 0 0 11px; color: var(--text, #1b1b1b); font-weight: 600; white-space: nowrap; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+.ph-c:hover { background: rgba(0, 0, 0, .04); }
+.ph-c:focus-visible { outline: 2px solid var(--orange, #ff7522); outline-offset: -2px; }
+.ph-c i { font-style: normal; font-size: .7rem; opacity: .6; }
+.ph-f { font-size: 1.2rem; line-height: 1; }
+.ph-dc { color: var(--muted, #666); font-weight: 600; }
+.ph-w .ph-n:focus { outline: 0 !important; }
+.ph-w .ph-n, .ac-fld .ph-w .ph-n, .fld .ph-w .ph-n { flex: 1 1 auto; min-width: 0; width: auto !important; border: 0 !important; box-shadow: none !important; background: transparent !important; border-radius: 0 11px 11px 0 !important; }
+
+.ph-pop { position: absolute; z-index: 10001; display: flex; flex-direction: column; background: var(--card, #fff); color: var(--text, #1b1b1b); border: 1.5px solid var(--line, #ddd); border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .22); overflow: hidden; }
+.ph-pop[hidden], .ph-bd[hidden] { display: none !important; }
+.ph-bd { position: fixed; inset: 0; z-index: 10000; background: transparent; }
+.ph-q { flex: none; width: 100%; margin: 0; padding: 12px 14px; border: 0; border-bottom: 1.5px solid var(--line, #ddd); border-radius: 0; background: transparent; color: inherit; font: inherit; font-size: 1rem; outline: 0; box-shadow: none; }
+.ph-l { list-style: none; margin: 0; padding: 4px 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.ph-l li { margin: 0; padding: 0; }
+.ph-l button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 14px; border: 0; background: transparent; color: inherit; font: inherit; font-size: .97rem; text-align: left; cursor: pointer; }
+.ph-l button:hover, .ph-l button:focus-visible { background: rgba(255, 117, 34, .12); outline: 0; }
+.ph-l button[aria-selected="true"] { background: rgba(255, 117, 34, .18); font-weight: 700; }
+.ph-nm { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ph-l .ph-dc { flex: none; margin-left: auto; font-weight: 600; }
+.ph-none { padding: 16px 14px; color: var(--muted, #666); }
+
+/* phone: the list slides up from the bottom like a sheet */
+.ph-bd.ph-sheet { background: rgba(0, 0, 0, .38); }
+.ph-pop.ph-sheet { position: fixed; left: 0; right: 0; bottom: 0; top: auto; width: auto; max-height: 72vh; border-radius: 18px 18px 0 0; border-width: 1.5px 0 0; padding-bottom: env(safe-area-inset-bottom, 0); }
+.ph-pop.ph-sheet .ph-l { max-height: calc(72vh - 56px); }
+.ph-pop.ph-sheet .ph-l button { padding: 13px 16px; }

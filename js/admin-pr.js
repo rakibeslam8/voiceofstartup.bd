@@ -1156,7 +1156,7 @@ window.VOSB_ADMIN_PR = function (X) {
       const html = `<p class="muted">For people who paid you directly. They must already have an account on the site (same e-mail). The first month starts as paid and active.</p>
         ${fld("sa-e", "Their account e-mail *", inp("sa-e", "", 'type="email" inputmode="email"'))}
         <div class="pr-two">${fld("sa-pl", "Plan *", sel("sa-pl", act.map((p) => [p.key, p.name_en + " — " + bdt(p.price)]), act[0].key))}${fld("sa-st", "First month starts", inp("sa-st", today, 'type="date"'))}</div>
-        <div class="pr-three">${fld("sa-n", "Contact name", inp("sa-n", "", 'maxlength="80"'))}${fld("sa-b", "Brand / company", inp("sa-b", "", 'maxlength="120"'))}${fld("sa-ph", "Phone", inp("sa-ph", "", 'maxlength="20" inputmode="tel"'))}</div>
+        <div class="pr-three">${fld("sa-n", "Contact name", inp("sa-n", "", 'maxlength="80"'))}${fld("sa-b", "Brand / company", inp("sa-b", "", 'maxlength="120"'))}${fld("sa-ph", "Phone", inp("sa-ph", "", 'maxlength="20" inputmode="tel" data-phone'))}</div>
         <div class="pr-three">${fld("sa-pr", "Price (৳)", inp("sa-pr", "", 'inputmode="decimal" placeholder="plan price"'), "Empty = plan price")}${fld("sa-d", "Days", inp("sa-d", "", 'inputmode="numeric" placeholder="plan days"'))}${fld("sa-m", "Paid by", sel("sa-m", [["bkash", "bKash"], ["nagad", "Nagad"], ["cash", "Cash / bank"], ["other", "Other"]], "bkash"))}</div>
         ${fld("sa-nt", "Internal note", txt("sa-nt", "", 2, 300))}`;
       dialog({ title: "Add a subscriber", html, ok: "Add & activate", onSave: async (bg) => {

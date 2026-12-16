@@ -27,6 +27,7 @@
   const ERR = [
     [/already been used/i, "এই ট্রানজেকশন আইডি আগেই ব্যবহার করা হয়েছে।", "This Transaction ID has already been used."],
     [/Enter the Transaction ID/i, "পেমেন্টের SMS-এ যেমন আছে হুবহু ট্রানজেকশন আইডি লিখুন (শুধু ইংরেজি অক্ষর ও সংখ্যা)।", "Enter the Transaction ID exactly as in your payment SMS (letters and numbers only)."],
+    [/valid phone number|enter a valid mobile number/i, "সঠিক ফোন নম্বর দিন — আগে দেশ বেছে নিন, তারপর নম্বর লিখুন।", "Enter a valid phone number — choose the country first, then type the number."],
     [/mobile number/i, "সঠিক মোবাইল নম্বর দিন (01XXXXXXXXX)।", "Enter a valid mobile number (01XXXXXXXXX)."],
     [/already recorded/i, "এই আবেদনের পেমেন্ট ইতিমধ্যে জমা দেওয়া আছে।", "A payment for this application is already recorded."],
     [/not available yet/i, "এই পেমেন্ট পদ্ধতি এখনও চালু হয়নি।", "This payment method is not available yet."],
@@ -219,7 +220,7 @@
         <div class="ac-grid2">
           <div class="ac-fld"><label for="p-email">${T("ইমেইল", "Email")}</label><input id="p-email" value="${esc(p.email || "")}" readonly><small class="ac-help">${T("লগইন পদ্ধতি", "Signed in with")}: ${esc(prov)}</small></div>
           <div class="ac-fld"><label for="p-name">${T("পুরো নাম", "Full name")} <i class="req">*</i></label><input id="p-name" name="full_name" maxlength="120" autocomplete="name" value="${esc(p.full_name || "")}" required></div>
-          <div class="ac-fld"><label for="p-phone">${T("মোবাইল নম্বর", "Mobile number")}</label><input id="p-phone" name="phone" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="01XXXXXXXXX" value="${esc(p.phone || "")}"><small class="ac-help">${T("ঐচ্ছিক — শুধু আপনার অ্যাকাউন্টের জন্য।", "Optional — only for your account.")}</small></div>
+          <div class="ac-fld"><label for="p-phone">${T("ফোন নম্বর", "Phone number")}</label><input id="p-phone" name="phone" data-phone inputmode="tel" maxlength="20" autocomplete="tel" placeholder="01XXXXXXXXX" value="${esc(p.phone || "")}"><small class="ac-help">${T("ঐচ্ছিক — শুধু আপনার অ্যাকাউন্টের জন্য।", "Optional — only for your account.")}</small></div>
           <div class="ac-fld"><label for="p-loc">${T("এলাকা / শহর", "Location")}</label><input id="p-loc" name="location" maxlength="80" placeholder="${T("যেমন: ঢাকা", "e.g. Dhaka")}" value="${esc(p.location || "")}"></div>
           <div class="ac-fld ac-span"><label for="p-head">${T("পরিচিতি (এক লাইন)", "Headline")}</label><input id="p-head" name="headline" maxlength="120" placeholder="${T("যেমন: ফাউন্ডার, ABC টেক", "e.g. Founder at ABC Tech")}" value="${esc(p.headline || "")}"></div>
           <div class="ac-fld ac-span"><label for="p-bio">${T("আপনার সম্পর্কে", "About you")}</label><textarea id="p-bio" name="bio" rows="3" maxlength="600">${esc(p.bio || "")}</textarea><small class="ac-cnt" data-cnt="bio">${(p.bio || "").length}/600</small></div>
@@ -245,10 +246,11 @@
     }
     async function saveProfile(form) {
       const f = new FormData(form), msg = $(".ac-msg", form), btn = $("button[type=submit]", form);
-      const name = String(f.get("full_name") || "").trim(), phone = String(f.get("phone") || "").trim().replace(/[\s-]/g, "");
+      const name = String(f.get("full_name") || "").trim(), phoneRaw = String(f.get("phone") || "").trim();
+      const PHN = window.VOSB_PHONE, phone = phoneRaw ? ((PHN ? PHN.norm(phoneRaw) : (/^(\+?88)?01[3-9]\d{8}$/.test(phoneRaw.replace(/[\s-]/g, "")) ? phoneRaw.replace(/[\s-]/g, "").replace(/^\+?88/, "") : null)) || "") : "";
       const say = (t, k) => { msg.className = "ac-msg " + (k || ""); msg.textContent = t; };
       if (name.length < 2) return say(T("আপনার নাম লিখুন।", "Please enter your name."), "err");
-      if (phone && !/^(\+?88)?01[3-9]\d{8}$/.test(phone)) return say(T("সঠিক মোবাইল নম্বর দিন (01XXXXXXXXX)।", "Enter a valid mobile number (01XXXXXXXXX)."), "err");
+      if (phoneRaw && !phone) return say(T("সঠিক ফোন নম্বর দিন — আগে দেশ বেছে নিন, তারপর নম্বর লিখুন।", "Enter a valid phone number — choose the country first, then type the number."), "err");
       btn.disabled = true; say("…");
       try {
         st.prof = await rpc("update_my_profile", { p: { full_name: name, phone: phone || null, headline: f.get("headline") || null, bio: f.get("bio") || null, location: f.get("location") || null, user_type: f.get("user_type") || "reader",

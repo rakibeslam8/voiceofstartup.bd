@@ -318,7 +318,7 @@
     if (type === "textarea") ctl = `<textarea id="${id}" data-bf="${k}" rows="${k === "what" ? 9 : 5}" maxlength="${MAX[k] || 1200}" placeholder="${ph}">${esc(v)}</textarea>`;
     else if (type === "select") ctl = `<select id="${id}" data-bf="${k}"><option value="">${T("— বেছে নিন —", "— Select —")}</option>${(d[5] || []).map((o) => `<option value="${esc(o[0])}"${v === o[0] ? " selected" : ""}>${esc(T(o[1], o[2]))}</option>`).join("")}</select>`;
     else if (type === "date") ctl = `<input id="${id}" data-bf="${k}" type="date" min="${todayIso()}" value="${esc(v)}">`;
-    else ctl = `<input id="${id}" data-bf="${k}" type="${type === "tel" ? "tel" : type === "email" ? "email" : type === "url" ? "url" : "text"}"${type === "tel" ? ' inputmode="tel"' : ""}${type === "url" ? ' inputmode="url" autocapitalize="off"' : ""} maxlength="${MAX[k] || 200}" placeholder="${ph}" value="${esc(v)}" autocomplete="${k === "name" ? "name" : k === "phone" ? "tel" : k === "email" ? "email" : "off"}">`;
+    else ctl = `<input id="${id}" data-bf="${k}" type="${type === "tel" ? "tel" : type === "email" ? "email" : type === "url" ? "url" : "text"}"${type === "tel" ? ' inputmode="tel" data-phone' : ""}${type === "url" ? ' inputmode="url" autocapitalize="off"' : ""} maxlength="${MAX[k] || 200}" placeholder="${ph}" value="${esc(v)}" autocomplete="${k === "name" ? "name" : k === "phone" ? "tel" : k === "email" ? "email" : "off"}">`;
     return `<div class="ac-fld${type === "textarea" || k === "what" ? " ac-span" : ""}">${lab}${ctl}<span class="ac-err" data-err="${k}" role="alert"></span></div>`;
   }
   /* publish dates — a calendar of free dates for the service's slot group (post/reel: 1 per day, article: 10 per day) */
