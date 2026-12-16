@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:32:05 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia shares down 50%, or almost $2.9 tn, from peak</title>
+      <link>https://www.voiceofstartup.bd/en/read/nvidia-shares-down-50-or-almost-2-9-tn-from-peak</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/nvidia-shares-down-50-or-almost-2-9-tn-from-peak</guid>
+      <pubDate>Wed, 16 Dec 2026 06:32:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Shares of the chip company fell 3.6 percent to $119.18, or less than half the level it reached at its peak period in early October</description>
+    </item>
     <item>
       <title>Gold prices hit record highs this year, then 36% fall, what will happen in 2027?</title>
       <link>https://www.voiceofstartup.bd/en/read/gold-prices-hit-record-highs-this-year-then-36-fall-what-will-happen-i</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 14:03:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Rainfall triggered by a low-pressure system under the influence of Cyclone Akvan between November 19 and 23 had damaged croplands in 27 districts across the country.</description>
-    </item>
-    <item>
-      <title>Bangladesh Bank caps open-market dollar selling rate at Tk 126.50</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-fixed-the-maximum-price-of-dollar-in-open-market-at-12</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-bank-fixed-the-maximum-price-of-dollar-in-open-market-at-12</guid>
-      <pubDate>Tue, 15 Dec 2026 14:02:08 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh Bank&#39;s Foreign Exchange Policy Department issued the directive in a letter to the Money Changers Association of Bangladesh. The dollar is currently trading above Tk 130 in the open market.</description>
     </item>
   </channel>
 </rss>

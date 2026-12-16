@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-shares-down-50-or-almost-2-9-tn-from-peak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:32:05.031Z</news:publication_date>
+      <news:title>এনভিডিয়ার শেয়ার সর্বোচ্চ থেকে ৫০%, বা প্রায় $২.৯ Tn কমছে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-shares-down-50-or-almost-2-9-tn-from-peak</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:32:05.031Z</news:publication_date>
+      <news:title>Nvidia shares down 50%, or almost $2.9 tn, from peak</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/gold-prices-hit-record-highs-this-year-then-36-fall-what-will-happen-i</loc>
     <news:news>
       <news:publication>
@@ -1978,28 +2000,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T07:32:05.475Z</news:publication_date>
       <news:title>Asia&#39;s fuel imports remain soft. Is weak demand replacing supply concerns?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreig</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:32:06.315Z</news:publication_date>
-      <news:title>বিদেশি সেবার সঙ্গে পাল্লা দিতে বিনামূল্যের দেশীয় এআই সেবা চালু করছে দক্ষিণ কোরিয়া</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreig</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T06:32:06.315Z</news:publication_date>
-      <news:title>South Korea to launch free homegrown AI service in challenge to foreign rivals</news:title>
     </news:news>
   </url>
 </urlset>
