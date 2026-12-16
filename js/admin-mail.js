@@ -252,7 +252,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
   }
 
   /* ================================================================= 3. EDIT E-MAILS ================================================================= */
-  const GROUPS = [["welcome", "Welcome e-mail", "welcome", ""], ["orders", "PR orders & payments", "orders", "Includes the reminder for a PR order form that was started but not sent, and for a PR order still waiting for payment."], ["subscription", "Monthly subscriptions", null, ""], ["company", "Company directory & account", "company", "Includes the reminder to finish a saved company listing (after 3 days, once more after 7 more days) and the reminder for an investment waiting for confirmation."], ["admin", "Admin alerts to you", "admin", "An e-mail to rakib@ for each payment, order, application, delete, investment or help event, plus one daily reminder at 08:30 about payments waiting and PR items to publish. Wording is English only. The bell and phone alerts are separate."], ["help", "Help-desk replies", null, ""]];
+  const GROUPS = [["welcome", "Welcome e-mail", "welcome", "Includes a friendly getting-started follow-up for members who joined 7 days ago and have not started anything (sent once)."], ["orders", "PR orders & payments", "orders", "Includes the reminder for a PR order form that was started but not sent, and for a PR order still waiting for payment."], ["subscription", "Monthly subscriptions", null, ""], ["company", "Company directory & account", "company", "Includes the reminders: finish a saved company listing (3 days), changes needed on a listing (5 days), finish a competition application (3 days), payment could not be verified (3 days), an investor waiting for a reply (3 days) and an investment waiting for confirmation (3 days). Each is sent once more after 7 more days, then stops."], ["admin", "Admin alerts to you", "admin", "An e-mail to rakib@ for each payment, order, application, delete, investment or help event, plus one daily reminder at 08:30 about payments waiting and PR items to publish. Wording is English only. The bell and phone alerts are separate."], ["help", "Help-desk replies", null, ""]];
 
   async function viewEdit(view) {
     view.innerHTML = head("mail/edit") + loadingCard();
@@ -262,7 +262,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
     if (!view.isConnected) return;
     const draw = () => {
       view.innerHTML = head("mail/edit") + `<div class="card"><p class="muted" style="margin:0">These e-mails go out by themselves when something happens, and each service already has its own written English and Bangla text. Open one to read or change the words, or switch it off (the member still sees the bell message). Competition updates are written by you each time in Competition → Updates; the help-desk e-mail repeats the reply you write in the Help desk.</p></div>` +
-        `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>Check every e-mail</h2><p class="muted" style="margin:4px 0 0">Send yourself one realistic copy of every automatic e-mail (member side and admin side, about 90). Each is marked [PREVIEW] and goes only to rakib@. They use the same free daily limit, so they go out one by one over about an hour.</p></div><button type="button" class="b b-orange" data-a-all="1">Send me one of every e-mail</button></div></div>` +
+        `<div class="card" style="margin-top:16px"><div class="cm-bar"><div><h2>Check every e-mail</h2><p class="muted" style="margin:4px 0 0">Send yourself one realistic copy of every automatic e-mail (member side and admin side, about 95). Each is marked [PREVIEW] and goes only to rakib@. They use the same free daily limit, so they go out one by one over about an hour.</p></div><button type="button" class="b b-orange" data-a-all="1">Send me one of every e-mail</button></div></div>` +
         GROUPS.map(([cat, title, master, desc]) => {
           const rows = kinds.filter((k) => k.cat === cat);
           if (!rows.length) return "";
@@ -284,7 +284,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
     view.addEventListener("click", (e) => {
       const all = e.target.closest("[data-a-all]");
       if (all) {
-        if (!window.confirm("Send yourself about 90 preview e-mails (one of every automatic e-mail)? They count toward today's free limit of 300 and go out one by one.")) return;
+        if (!window.confirm("Send yourself about 95 preview e-mails (one of every automatic e-mail)? They count toward today's free limit of 300 and go out one by one.")) return;
         busy(all, async () => { const r = await rpc("admin_mail_test_all"); toast(`Queued ${fmtN(Number(r) || 0)} preview e-mails to your address. They arrive over the next hour ✓`, "ok"); refreshMeter(view); });
         return;
       }
