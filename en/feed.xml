@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:02:11 GMT</lastBuildDate>
+    <item>
+      <title>How Pakistani currency was abolished after independence</title>
+      <link>https://www.voiceofstartup.bd/en/read/how-pakistani-currency-was-abolished-after-independence</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/how-pakistani-currency-was-abolished-after-independence</guid>
+      <pubDate>Wed, 16 Dec 2026 07:02:11 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>55 years of Victory</description>
+    </item>
     <item>
       <title>Nvidia shares down 50%, or almost $2.9 tn, from peak</title>
       <link>https://www.voiceofstartup.bd/en/read/nvidia-shares-down-50-or-almost-2-9-tn-from-peak</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 14:32:04 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Anthropic has introduced a feature that allows users of its artificial intelligence assistant Claude to create custom widgets for iOS and Android devices by describing what they want in a prompt.</description>
-    </item>
-    <item>
-      <title>Another bout of untimely rain, another wave of despair for farmers</title>
-      <link>https://www.voiceofstartup.bd/en/read/another-bout-of-untimely-rain-another-wave-of-despair-for-farmers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/another-bout-of-untimely-rain-another-wave-of-despair-for-farmers</guid>
-      <pubDate>Tue, 15 Dec 2026 14:03:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Rainfall triggered by a low-pressure system under the influence of Cyclone Akvan between November 19 and 23 had damaged croplands in 27 districts across the country.</description>
     </item>
   </channel>
 </rss>

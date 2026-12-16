@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:02:11 GMT</lastBuildDate>
+    <item>
+      <title>স্বাধীনতার পর পাকিস্তানি মুদ্রা যেভাবে বাতিল হয়</title>
+      <link>https://www.voiceofstartup.bd/read/how-pakistani-currency-was-abolished-after-independence</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/how-pakistani-currency-was-abolished-after-independence</guid>
+      <pubDate>Wed, 16 Dec 2026 07:02:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিজয়ের ৫৫ বছর</description>
+    </item>
     <item>
       <title>সর্বোচ্চ অবস্থান থেকে ৫০% দর হারাল এনভিডিয়া, উধাও প্রায় ২.৯ ট্রিলিয়ন ডলার</title>
       <link>https://www.voiceofstartup.bd/read/nvidia-shares-down-50-or-almost-2-9-tn-from-peak</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 14:32:04 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>অ্যানথ্রপিক তাদের কৃত্রিম বুদ্ধিমত্তা সহকারী ক্লডে নতুন একটি সুবিধা যুক্ত করেছে। এতে ব্যবহারকারীরা শুধু প্রম্পটে চাহিদা বর্ণনা করেই আইওএস ও অ্যান্ড্রয়েড ডিভাইসের জন্য নিজের মতো উইজেট তৈরি করতে পারবেন।</description>
-    </item>
-    <item>
-      <title>আবার অসময়ের বৃষ্টি, কৃষকের মাথায় নতুন করে হাত</title>
-      <link>https://www.voiceofstartup.bd/read/another-bout-of-untimely-rain-another-wave-of-despair-for-farmers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/another-bout-of-untimely-rain-another-wave-of-despair-for-farmers</guid>
-      <pubDate>Tue, 15 Dec 2026 14:03:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>১৯ থেকে ২৩ নভেম্বর ঘূর্ণিঝড় আকভানের প্রভাবে সৃষ্ট লঘুচাপের বৃষ্টিতে দেশের ২৭ জেলায় ফসলের ক্ষতি হয়েছিল। এর রেশ কাটতে না কাটতেই ডিসেম্বরে ফের বৃষ্টিতে ক্ষতির মুখে কৃষক।</description>
     </item>
   </channel>
 </rss>
