@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/local-manufacturers-make-their-mark-on-dhaka-airport-s-third-terminal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:38:06.246Z</news:publication_date>
+      <news:title>স্থানীয় নির্মাতারা ঢাকা বিমানবন্দরের তৃতীয় টার্মিনালে তাদের চিহ্ন তৈরি করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/local-manufacturers-make-their-mark-on-dhaka-airport-s-third-terminal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:38:06.246Z</news:publication_date>
+      <news:title>Local manufacturers make their mark on Dhaka airport’s third terminal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/is-ai-stifling-future-leaders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:37:06.350Z</news:publication_date>
+      <news:title>এআই কি ভবিষ্যত নেতাদের দমিয়ে দিচ্ছে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/is-ai-stifling-future-leaders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:37:06.350Z</news:publication_date>
+      <news:title>Is AI stifling future leaders?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/rooftop-solar-dominates-bb-s-green-refinance-scheme</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:34:07.236Z</news:publication_date>
+      <news:title>BB এর সবুজ পুনঃঅর্থায়ন প্রকল্পে ছাদের সৌর প্রাধান্য পায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rooftop-solar-dominates-bb-s-green-refinance-scheme</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:34:07.236Z</news:publication_date>
+      <news:title>Rooftop solar dominates BB’s green refinance scheme</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/islamic-banks-losing-ground-in-remittance-market</loc>
     <news:news>
       <news:publication>
