@@ -175,7 +175,7 @@ a.cp-rb.on:hover { box-shadow: 0 0 0 3px color-mix(in srgb, var(--cps) 22%, tran
 .cp-total { display: flex; justify-content: space-between; align-items: center; border-top: 2px solid var(--line); margin-top: 14px; padding-top: 10px; font-weight: 700; } .cp-total b { font: 800 1.6rem var(--font-head); color: var(--green); } .cp-total.f b { color: var(--orange-dark); } .cp-total.f { border-top: 1px dashed var(--line); margin-top: 8px; }
 
 /* timeline */
-.cp-tl { display: grid; gap: 14px; border-left: 3px solid var(--line); margin-left: 8px; padding-left: 18px; }
+.cp-tl { list-style: none; display: grid; gap: 14px; border-left: 3px solid var(--line); margin-left: 8px; padding-left: 18px; }
 .cp-tl li { position: relative; } .cp-tl li::before { content: ""; position: absolute; left: -26px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--orange); border: 2px solid var(--card); }
 .cp-tl time { color: var(--muted); font-size: .8rem; } .cp-tl h4 { font-size: 1rem; margin: 2px 0; } .cp-tl p { margin: 0; color: var(--muted); font-size: .92rem; overflow-wrap: anywhere; }
 
@@ -450,3 +450,6 @@ html[data-theme="dark"] .cp-idea { border-color: #5a3a22; }
   .cp-hero-cta .btn { flex: 0 1 auto; min-height: 0; padding: 9px 16px; font-size: .86rem; box-shadow: none; }
   .cp-hero-cta .btn:first-child { flex-basis: auto; }
 }
+
+/* phone: buttons under an application card share the row evenly instead of leaving one alone */
+@media (max-width: 560px) { .ac-btns .btn.ac-sm { flex: 1 1 auto; justify-content: center; text-align: center; } }
