@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:33:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:01:09 GMT</lastBuildDate>
+    <item>
+      <title>Smartphone production drops 19.9% as memory prices surge</title>
+      <link>https://www.voiceofstartup.bd/en/read/smartphone-production-drops-19-9-as-memory-prices-surge</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/smartphone-production-drops-19-9-as-memory-prices-surge</guid>
+      <pubDate>Thu, 17 Dec 2026 15:01:09 GMT</pubDate>
+      <category>Market Insights</category>
+      <description>Global smartphone production fell 19.9 per cent year-on-year (YoY) in the third quarter of 2026 as rising memory prices and depleted inventories of lower-cost components put pressure on manufacturers, according to industry research firm TrendForce.</description>
+    </item>
     <item>
       <title>Square Pharma declares 130% cash dividend for 2026</title>
       <link>https://www.voiceofstartup.bd/en/read/square-pharma-declares-130-cash-dividend-for-2026</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 04:02:05 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Tencent and Alibaba did not immediately respond to requests for comment.</description>
-    </item>
-    <item>
-      <title>Why does a Tk 25 crore wall stand in the way of mutual fund growth?</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-mxr06n60xra</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxr06n60xra</guid>
-      <pubDate>Thu, 17 Dec 2026 03:32:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Opinion: A higher minimum initial size for open-end funds protects no one and shuts out new asset managers</description>
     </item>
   </channel>
 </rss>
