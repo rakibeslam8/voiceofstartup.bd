@@ -1,6 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/adb-bangladesh-sign-795m-loans-for-agri-education</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:11:03.463Z</news:publication_date>
+      <news:title>ADB, Bangladesh sign $795m loans for agri, education</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adb-bangladesh-sign-795m-loans-for-agri-education</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:11:03.463Z</news:publication_date>
+      <news:title>ADB, Bangladesh sign $795m loans for agri, education</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/no-second-sim-without-a-seven-day-wait</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:10:06.552Z</news:publication_date>
+      <news:title>No second SIM without a seven-day wait</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/no-second-sim-without-a-seven-day-wait</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:10:06.552Z</news:publication_date>
+      <news:title>No second SIM without a seven-day wait</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dollar-steady-near-21-month-peak-ahead-of-ecb-boe-decisions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:08:01.779Z</news:publication_date>
+      <news:title>ECB, BoE সিদ্ধান্তের আগে ডলার ২১ মাসের শীর্ষের কাছাকাছি স্থিতিশীল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dollar-steady-near-21-month-peak-ahead-of-ecb-boe-decisions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:08:01.779Z</news:publication_date>
+      <news:title>Dollar steady near 21-month peak ahead of ECB, BoE decisions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/oil-prices-extend-gains</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:07:03.296Z</news:publication_date>
+      <news:title>তেলের দাম বৃদ্ধি প্রসারিত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oil-prices-extend-gains</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:07:03.296Z</news:publication_date>
+      <news:title>Oil prices extend gains</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/aci-brands-win-four-best-brand-awards</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:06:12.114Z</news:publication_date>
+      <news:title>এসিআই ব্র্যান্ড চারটি সেরা ব্র্যান্ড পুরস্কার জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/aci-brands-win-four-best-brand-awards</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:06:12.114Z</news:publication_date>
+      <news:title>ACI brands win four best brand awards</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/green-delta-wins-gold-at-safa-awards</loc>
     <news:news>
       <news:publication>
@@ -2110,28 +2220,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:33:04.370Z</news:publication_date>
       <news:title>Emirates marks 40 years of operations in Bangladesh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-india-sign-trade-deal-on-g20-summit-sidelines</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:07:06.304Z</news:publication_date>
-      <news:title>জি-২০ সম্মেলনের ফাঁকে বাণিজ্য চুক্তি সই করল যুক্তরাষ্ট্র ও ভারত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-india-sign-trade-deal-on-g20-summit-sidelines</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:07:06.304Z</news:publication_date>
-      <news:title>US, India sign trade deal on G20 summit sidelines</news:title>
     </news:news>
   </url>
 </urlset>
