@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxrhbxd2vtd</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:32:03.956Z</news:publication_date>
+      <news:title>সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxrhbxd2vtd</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:32:03.956Z</news:publication_date>
+      <news:title>A fee of Tk 100 will be charged if you buy a savings card, notification will be issued soon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/vivo-v80-a-fine-camera-and-a-huge-battery-held-back-by-last-year-s-chi</loc>
     <news:news>
       <news:publication>
@@ -1956,28 +1978,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T12:02:05.813Z</news:publication_date>
       <news:title>Tax lawyers seek two-month extension of return deadline without penalty</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/external-buffers-remain-steady-but-tax-shortfall-and-weak-credit-weigh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:32:05.381Z</news:publication_date>
-      <news:title>বাহ্যিক খাত স্থিতিশীল, তবে রাজস্ব ঘাটতি ও দুর্বল ঋণপ্রবাহে চাপে অর্থনীতি: এমসিসিআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/external-buffers-remain-steady-but-tax-shortfall-and-weak-credit-weigh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:32:05.381Z</news:publication_date>
-      <news:title>External buffers remain steady, but tax shortfall and weak credit weigh on economy: MCCI</news:title>
     </news:news>
   </url>
 </urlset>
