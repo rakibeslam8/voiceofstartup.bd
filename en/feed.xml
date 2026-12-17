@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:32:04 GMT</lastBuildDate>
+    <item>
+      <title>Anwar Group brought new electric cars in the country, what is the price?</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mxrf6ryucmr</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxrf6ryucmr</guid>
+      <pubDate>Thu, 17 Dec 2026 10:32:04 GMT</pubDate>
+      <category>Market Insights</category>
+      <description>Anwar Group has brought two models of Chinese electric car brand Leapmotor to the Bangladesh market. Know the price, technology and other benefits of both cars.</description>
+    </item>
     <item>
       <title>ADB, Bangladesh sign $795m loan deal to improve education, agriculture, water, rail services</title>
       <link>https://www.voiceofstartup.bd/en/read/adb-bangladesh-sign-795m-loan-deal-to-improve-education-agriculture-wa</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 16:04:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Selected international flights begin using the facility, with services to expand gradually as the government targets a full transition within 14 months.</description>
-    </item>
-    <item>
-      <title>Guardian’s life fund, investment, revenue top Tk 1,000 crore each</title>
-      <link>https://www.voiceofstartup.bd/en/read/guardian-s-life-fund-investment-revenue-top-tk-1-000-crore-each</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/guardian-s-life-fund-investment-revenue-top-tk-1-000-crore-each</guid>
-      <pubDate>Wed, 16 Dec 2026 16:03:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Guardian Life Insurance Limited has crossed Tk 1,000 crore each in life fund, investment and revenue, marking a major milestone in its growth journey.</description>
     </item>
   </channel>
 </rss>
