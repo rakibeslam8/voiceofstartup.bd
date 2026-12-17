@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:01:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:02:09 GMT</lastBuildDate>
+    <item>
+      <title>সরকার টেক্সটাইল মিলগুলির জন্য কর সুবিধা পুনরুদ্ধার করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/govt-restores-tax-benefits-for-textile-mills</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-restores-tax-benefits-for-textile-mills</guid>
+      <pubDate>Thu, 17 Dec 2026 16:02:09 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আজ অর্থ মন্ত্রণালয়ের অভ্যন্তরীণ সম্পদ বিভাগ (আইআরডি) দ্বারা জারি করা পৃথক বিজ্ঞপ্তি অনুসারে সরকার টেক্সটাইল মিল এবং পোল্ট্রি, গবাদি পশু এবং মৎস্যের জন্য হ্রাসকৃত কর সুবিধাগুলি পুনরুদ্ধার করেছে।</description>
+    </item>
     <item>
       <title>মেমরির দাম বেড়ে যাওয়ায় স্মার্টফোনের উৎপাদন ১৯.৯% ​​কমে গেছে</title>
       <link>https://www.voiceofstartup.bd/read/smartphone-production-drops-19-9-as-memory-prices-surge</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 05:32:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ইউরোপীয় ইউনিয়নের সঙ্গে মুক্তবাণিজ্য চুক্তির ফলে ২০৩৭ সালের মধ্যে ইউরোপে ভারতের পণ্য রপ্তানি ১৭ শতাংশ বাড়তে পারে। তৈরি পোশাক, বস্ত্র, চামড়া ও ওষুধশিল্পে বাড়বে শুল্কসুবিধা।</description>
-    </item>
-    <item>
-      <title>যুক্তরাষ্ট্রের সঙ্গে লুকোচুরির লড়াই, এআই চিপের নাগাল পেতে মরিয়া চীনা কোম্পানিগুলো</title>
-      <link>https://www.voiceofstartup.bd/read/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-wi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-wi</guid>
-      <pubDate>Thu, 17 Dec 2026 04:02:05 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>বৈধ-অবৈধ নানা পথে কম্পিউটিং সক্ষমতা জোগাড়ের চেষ্টা করছে চীনা প্রতিষ্ঠানগুলো। মন্তব্য চাওয়া হলে টেনসেন্ট ও আলিবাবা তাৎক্ষণিকভাবে সাড়া দেয়নি।</description>
     </item>
   </channel>
 </rss>

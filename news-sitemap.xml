@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-restores-tax-benefits-for-textile-mills</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:02:09.169Z</news:publication_date>
+      <news:title>সরকার টেক্সটাইল মিলগুলির জন্য কর সুবিধা পুনরুদ্ধার করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-restores-tax-benefits-for-textile-mills</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:02:09.169Z</news:publication_date>
+      <news:title>Govt restores tax benefits for textile mills</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/smartphone-production-drops-19-9-as-memory-prices-surge</loc>
     <news:news>
       <news:publication>

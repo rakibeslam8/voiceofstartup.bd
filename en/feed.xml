@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:01:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:02:09 GMT</lastBuildDate>
+    <item>
+      <title>Govt restores tax benefits for textile mills</title>
+      <link>https://www.voiceofstartup.bd/en/read/govt-restores-tax-benefits-for-textile-mills</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/govt-restores-tax-benefits-for-textile-mills</guid>
+      <pubDate>Thu, 17 Dec 2026 16:02:09 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The government has restored reduced tax benefits for textile mills and poultry, livestock and fisheries, according to separate notifications issued by the finance ministry’s Internal Resources Division (IRD) today.</description>
+    </item>
     <item>
       <title>Smartphone production drops 19.9% as memory prices surge</title>
       <link>https://www.voiceofstartup.bd/en/read/smartphone-production-drops-19-9-as-memory-prices-surge</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 05:32:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>India&#39;s exports to Europe could rise 17 percent by 2037 under the free trade agreement with the European Union, with tariff benefits for garments, textiles, leather and pharmaceuticals.</description>
-    </item>
-    <item>
-      <title>Chinese companies hunt for access to AI chips in cat-and-mouse game with US</title>
-      <link>https://www.voiceofstartup.bd/en/read/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-wi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-wi</guid>
-      <pubDate>Thu, 17 Dec 2026 04:02:05 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Tencent and Alibaba did not immediately respond to requests for comment.</description>
     </item>
   </channel>
 </rss>
