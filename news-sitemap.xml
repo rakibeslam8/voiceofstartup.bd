@@ -1980,26 +1980,4 @@
       <news:title>&#39;Governor&#39;: A film on how India pledged gold to save its economy</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-man-made-fibre-shift-held-back-by-technology-raw-material</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:02:06.003Z</news:publication_date>
-      <news:title>প্রযুক্তি ও কাঁচামালের ঘাটতিতে কৃত্রিম তন্তুতে পিছিয়ে বাংলাদেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-man-made-fibre-shift-held-back-by-technology-raw-material</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:02:06.003Z</news:publication_date>
-      <news:title>Bangladesh’s man-made fibre shift held back by technology, raw material gaps</news:title>
-    </news:news>
-  </url>
 </urlset>
