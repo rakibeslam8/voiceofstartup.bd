@@ -1932,14 +1932,14 @@
     const font = `'Hind Siliguri','Noto Sans Bengali','Segoe UI',Arial,sans-serif`;
     const ORIGIN = SITE_ORIGIN();
     const date = (() => { try { return new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Dhaka" }); } catch (e) { return ""; } })();
-    const pill = (a) => `<p style="margin:26px 0 8px;text-align:center">${a.replace("<a ", `<a style="display:inline-block;background:${O};color:#ffffff;text-decoration:none;font-weight:700;padding:15px 34px;border-radius:999px;font-size:17px;border-bottom:3px solid ${OD}" `)}</p>`;
-    const tlink = (a) => `<p style="margin:14px 0 0">${a.replace("<a ", `<a style="color:${OD};text-decoration:none;font-weight:700;font-size:15.5px" `)}</p>`;
+    const pill = (a) => `<p style="margin:26px 0 8px;text-align:center">${a.replace("<a ", `<a style="display:inline-block;background:${O};color:#ffffff;text-decoration:none;font-weight:700;padding:13px 30px;border-radius:999px;font-size:16px;border-bottom:3px solid ${OD}" `)}</p>`;
+    const tlink = (a) => `<p style="margin:14px 0 0">${a.replace("<a ", `<a style="color:${OD};text-decoration:none;font-weight:700;font-size:14.5px" `)}</p>`;
     const ARROW = /<p>(<a [^>]*>[^<]*[→»][^<]*<\/a>)<\/p>/g;
     /* shared text styles (used inside the hero, the story cards and the plain parts) */
     const base = (x) => x
-      .replace(/<p>/g, `<p style="margin:0 0 14px;font-size:16px;line-height:1.75;color:#333333">`)
+      .replace(/<p>/g, `<p style="margin:0 0 14px;font-size:15px;line-height:1.7;color:#333333">`)
       .replace(/<a (?![^>]*style=)/g, `<a style="color:${OD};text-decoration:underline;font-weight:600" `)
-      .replace(/<ul>/g, `<ul style="margin:0 0 14px;padding-left:22px;font-size:16px;line-height:1.7;color:#333333">`).replace(/<ol>/g, `<ol style="margin:0 0 14px;padding-left:22px;font-size:16px;line-height:1.7;color:#333333">`)
+      .replace(/<ul>/g, `<ul style="margin:0 0 14px;padding-left:20px;font-size:15px;line-height:1.65;color:#333333">`).replace(/<ol>/g, `<ol style="margin:0 0 14px;padding-left:20px;font-size:15px;line-height:1.65;color:#333333">`)
       .replace(/<li>/g, `<li style="margin:0 0 7px">`)
       .replace(/<img /g, `<img style="max-width:100%;height:auto;border-radius:12px;display:block;margin:16px auto" `)
       .replace(/<blockquote>/g, `<blockquote style="margin:18px 0;padding:10px 18px;border-left:4px solid ${O};border-radius:0 10px 10px 0;color:#444444;background:#fff4ea">`)
@@ -1954,7 +1954,7 @@
     if (intro.trim()) {
       let x = intro.replace(ARROW, (m, a) => pill(a));
       x = x.replace(/<h2>/, `<h2 data-hero>`);
-      x = base(x).replace(/<h2 data-hero>/, `<h2 style="font-family:${font};font-size:29px;line-height:1.3;margin:0 0 14px;padding:0;border:0;color:${K}">`);
+      x = base(x).replace(/<h2 data-hero>/, `<h2 style="font-family:${font};font-size:25px;line-height:1.3;margin:0 0 12px;padding:0;border:0;color:${K}">`);
       heroHtml = `<tr><td class="px" style="background:#fff7f0;padding:30px 30px 14px"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="width:56px;height:5px;line-height:5px;font-size:0;background:${O};border-radius:3px">&nbsp;</td></tr></table><div style="height:16px;line-height:16px;font-size:0">&nbsp;</div>${x}</td></tr>`;
     }
     /* story cards: every "###" block is one card; a divider or a new "##" heading ends the card */
@@ -1969,22 +1969,22 @@
       let card = chunk.slice(0, cut), after = chunk.slice(cut);
       let btns = "";
       card = card.replace(ARROW, (m, l) => { if (l.indexOf("»") >= 0) { btns += pill(l); return ""; } return tlink(l); });
-      card = base(card).replace(/<h3>([\s\S]*?)<\/h3>/, (m, t) => `<h3 style="font-family:${font};font-size:19px;line-height:1.45;margin:0 0 10px;color:${K}">${badge(t)}</h3>`);
-      if (top) card = `<div style="margin:0 0 12px"><span style="display:inline-block;background:${K};color:#ffffff;font-size:11.5px;letter-spacing:.12em;font-weight:700;padding:4px 11px;border-radius:999px">শীর্ষ খবর · TOP STORY</span></div>` + card.replace("font-size:19px", "font-size:21px");
-      cardsHtml += `<tr><td class="px" style="padding:0 30px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${top ? "#fffaf4" : "#faf8f4"};border:1px solid ${top ? "#f5d9bf" : "#eee8dc"};border-left:4px solid ${O};border-radius:14px"><tr><td style="padding:20px 22px 18px">${card}</td></tr></table></td></tr>${btns ? `<tr><td class="px" style="padding:2px 30px 18px">${btns}</td></tr>` : ""}`;
+      card = base(card).replace(/<h3>([\s\S]*?)<\/h3>/, (m, t) => `<h3 style="font-family:${font};font-size:17.5px;line-height:1.45;margin:0 0 8px;color:${K}">${badge(t)}</h3>`);
+      if (top) card = `<div style="margin:0 0 12px"><span style="display:inline-block;background:${K};color:#ffffff;font-size:11.5px;letter-spacing:.12em;font-weight:700;padding:4px 11px;border-radius:999px">শীর্ষ খবর · TOP STORY</span></div>` + card.replace("font-size:17.5px", "font-size:19.5px");
+      cardsHtml += `<tr><td class="px" style="padding:0 30px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${top ? "#fffaf4" : "#faf8f4"};border:1px solid ${top ? "#f5d9bf" : "#eee8dc"};border-left:4px solid ${O};border-radius:14px"><tr><td class="cd" style="padding:20px 22px 18px">${card}</td></tr></table></td></tr>${btns ? `<tr><td class="px" style="padding:2px 30px 18px">${btns}</td></tr>` : ""}`;
       if (after.trim()) cardsHtml += `<tr><td class="px" style="padding:4px 30px 6px">${base(after.replace(ARROW, (m, l) => pill(l)))}</td></tr>`;
     });
     const social = [["Facebook", "https://www.facebook.com/voiceofstartupbd"], ["Instagram", "https://www.instagram.com/voiceofstartupbd/"], ["LinkedIn", "https://www.linkedin.com/company/voiceofstartupbd/"], ["YouTube", "https://www.youtube.com/@voiceofstartup-bd/"], ["X", "https://x.com/vostartupbd"]]
       .map(([n, u]) => `<a href="${u}" style="display:inline-block;color:${K};text-decoration:none;font-weight:700;font-size:12px;margin:3px 1px;padding:6px 9px;border:1px solid #d9d7cf;border-radius:999px;white-space:nowrap">${n}</a>`).join("");
     const pre = esc(preview || "");
-    return `<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${esc(subject || "Voice of Startup Bangladesh")}</title><style>@media only screen and (max-width:480px){.px{padding-left:16px!important;padding-right:16px!important}.hd{padding-left:16px!important;padding-right:16px!important}}</style></head>
+    return `<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${esc(subject || "Voice of Startup Bangladesh")}</title><style>@media only screen and (max-width:480px){.px{padding-left:16px!important;padding-right:16px!important}.hd{padding-left:16px!important;padding-right:16px!important}.cd{padding:16px 16px 14px!important}h2{font-size:22px!important}h3{font-size:16.5px!important}}</style></head>
 <body style="margin:0;padding:0;background:#eeeeea;font-family:${font};color:#1b1b1b">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:#eeeeea">${pre}${"&nbsp;&zwnj;".repeat(40)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eeeeea"><tr><td align="center" style="padding:20px 10px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:20px;overflow:hidden">
 <tr><td style="height:6px;line-height:6px;font-size:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td width="50%" style="background:${O};height:6px;font-size:0">&nbsp;</td><td width="30%" style="background:${G};height:6px;font-size:0">&nbsp;</td><td width="20%" style="background:${R};height:6px;font-size:0">&nbsp;</td></tr></table></td></tr>
 <tr><td class="hd" align="center" style="background:${K};padding:26px 24px 20px"><a href="${ORIGIN}/"><img src="${ORIGIN}/assets/email-logo.png" alt="Voice of Startup Bangladesh" width="150" height="auto" style="width:150px;height:auto;border:0;display:block;background:#ffffff;border-radius:12px;margin:0 auto"></a>
-<div style="margin:14px 0 0;font-size:12px;letter-spacing:.16em;color:${O};font-weight:700;text-transform:uppercase">Bangladesh Startup &amp; Business News</div>${date ? `<div style="margin:6px 0 0;font-size:13px;color:#b9b9b4">${esc(date)}</div>` : ""}</td></tr>
+<div style="margin:14px 0 0;font-size:11px;letter-spacing:.1em;color:${O};font-weight:700;text-transform:uppercase">Bangladesh Startup &amp; Business News</div>${date ? `<div style="margin:6px 0 0;font-size:13px;color:#b9b9b4">${esc(date)}</div>` : ""}</td></tr>
 ${heroHtml}
 <tr><td style="height:${heroHtml ? 16 : 22}px;line-height:${heroHtml ? 16 : 22}px;font-size:0">&nbsp;</td></tr>
 ${cardsHtml}

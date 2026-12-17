@@ -121,7 +121,7 @@ export async function handle(req, deps) {
 
   let body = {};
   try { body = await req.json(); } catch (e) {}
-  // the cron worker can only ever continue a started newsletter, or send a PREVIEW to the owner's own address (never to subscribers)
+  // the cron worker can only ever continue a started newsletter, or send a PREVIEW to the owner's own addresses (never to subscribers)
   const action = cron ? (body.action === "preview" ? "preview" : "auto") : body.action;
 
   // e-mails sent in the last 24 hours by ALL senders together (newsletter + competition + help desk)
@@ -152,8 +152,12 @@ export async function handle(req, deps) {
   }
 
   if (action === "preview") {
-    // a sample newsletter e-mail to the owner only: the address is fixed (ADMIN_EMAIL), nothing can be sent to anyone else from here
-    const to = S.admin;
+    // a sample newsletter e-mail to the owner only: the admin address, or one of the owner's own extra test addresses that he saved himself
+    // in the database (site_settings 'newsletter_preview_emails', a list of at most 5; only the owner can edit it). Any other address is ignored.
+    const { data: ex } = await db.from("site_settings").select("value").eq("key", "newsletter_preview_emails").maybeSingle();
+    const extra = ex && Array.isArray(ex.value) ? ex.value.map((x) => String(x).trim().toLowerCase()).filter((x) => EMAIL_RE.test(x)).slice(0, 5) : [];
+    const want = String(body.to || "").trim().toLowerCase();
+    const to = want && (want === S.admin || extra.includes(want)) ? want : S.admin;
     const subject = "[PREVIEW] " + String(body.subject || "").slice(0, 180);
     const unsub = `${S.origin}/unsubscribe`;
     const html = fill(String(body.html || "").slice(0, 200000), { UNSUB_URL: unsub, EMAIL: to });
