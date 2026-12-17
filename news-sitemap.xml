@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/tiktok-fined-1-91-billion-by-eu-over-harmful-addictive-designs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:34:05.684Z</news:publication_date>
+      <news:title>TikTok fined €1.91 billion by EU over harmful addictive designs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tiktok-fined-1-91-billion-by-eu-over-harmful-addictive-designs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:34:05.684Z</news:publication_date>
+      <news:title>TikTok fined €1.91 billion by EU over harmful addictive designs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxrjh59zs0t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:32:06.708Z</news:publication_date>
+      <news:title>ফ্যামিলি কার্ড, কৃষক কার্ডসহ নির্বাচনী প্রতিশ্রুতির অগ্রগতি দেখাতে ড্যাশবোর্ড করছে সরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxrjh59zs0t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:32:06.708Z</news:publication_date>
+      <news:title>The government is making a dashboard to show the progress of election promises including family card, farmer card</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/top-business-news-stories-of-dec-17</loc>
     <news:news>
       <news:publication>
@@ -1956,50 +2000,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T13:32:09.775Z</news:publication_date>
       <news:title>Finance Division orders Tk 5,776 crore release to pay Adani and other power producers, with conditions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/perplexity-reaches-35b-valuation-with-nvidia-backing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:34:04.056Z</news:publication_date>
-      <news:title>এনভিডিয়ার সমর্থনে পারপ্লেক্সিটির মূল্যমান ৩৫ বিলিয়ন ডলার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/perplexity-reaches-35b-valuation-with-nvidia-backing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:34:04.056Z</news:publication_date>
-      <news:title>Perplexity reaches $35B valuation with Nvidia backing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-was-the-price-of-a-gold-bar-after-independence-how-many-times-has</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:32:09.314Z</news:publication_date>
-      <news:title>স্বাধীনতার পর এক ভরি সোনার দাম কত ছিল, ৫৫ বছরে দাম বাড়ল কত গুণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-was-the-price-of-a-gold-bar-after-independence-how-many-times-has</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:32:09.314Z</news:publication_date>
-      <news:title>From Tk 154 to over Tk 2 lakh: gold prices up more than 1,200-fold in 55 years</news:title>
     </news:news>
   </url>
 </urlset>
