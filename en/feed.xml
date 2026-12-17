@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:04:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:33:02 GMT</lastBuildDate>
+    <item>
+      <title>Former OpenAI and Anthropic researchers say safety was bent to keep pace with rivals</title>
+      <link>https://www.voiceofstartup.bd/en/read/former-openai-and-anthropic-researchers-say-safety-was-bent-to-keep-pa</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/former-openai-and-anthropic-researchers-say-safety-was-bent-to-keep-pa</guid>
+      <pubDate>Thu, 17 Dec 2026 13:33:02 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Four former researchers at OpenAI and Anthropic have alleged in sworn statements that the two companies weakened their own safety standards to keep up with competitors, at times pressing staff to play down troubling findings about their models.</description>
+    </item>
+    <item>
+      <title>Google launches Titanium, its first dedicated cyber model, but only for vetted defenders</title>
+      <link>https://www.voiceofstartup.bd/en/read/google-launches-titanium-its-first-dedicated-cyber-model-but-only-for</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/google-launches-titanium-its-first-dedicated-cyber-model-but-only-for</guid>
+      <pubDate>Thu, 17 Dec 2026 13:32:03 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Google has released Gemini Titanium, its first artificial intelligence (AI) model built specifically for cybersecurity work, and is keeping it on a short leash.</description>
+    </item>
     <item>
       <title>Third terminal opens new chapter in Bangladesh-Japan aviation cooperation: Minister</title>
       <link>https://www.voiceofstartup.bd/en/read/third-terminal-opens-new-chapter-in-bangladesh-japan-aviation-cooperat</link>
@@ -230,22 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 19:08:24 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Basic apparel items led Bangladesh’s readymade garment (RMG) export expansion during the July-November period of FY2026-27, pushing total garment shipments up 4.61 percent year on year to $16.87 billion, while the share of high-value-added products slipped to 13.12 percent.</description>
-    </item>
-    <item>
-      <title>Meta launches Muse AI agent in India</title>
-      <link>https://www.voiceofstartup.bd/en/read/meta-launches-muse-ai-agent-in-india</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/meta-launches-muse-ai-agent-in-india</guid>
-      <pubDate>Wed, 16 Dec 2026 19:07:14 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Meta launched its Muse AI agent in India on Wednesday, bringing a tool that can shop, book travel and send emails for users through an app and WhatsApp in its biggest market, days after shutting rival AI agents out of the messaging platform.</description>
-    </item>
-    <item>
-      <title>NRBC Bank earns silver rank in Asia sustainability reporting rating</title>
-      <link>https://www.voiceofstartup.bd/en/read/nrbc-bank-earns-silver-rank-in-asia-sustainability-reporting-rating</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/nrbc-bank-earns-silver-rank-in-asia-sustainability-reporting-rating</guid>
-      <pubDate>Wed, 16 Dec 2026 19:06:15 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>NRBC Bank PLC has received the ‘Silver Rank’ at the “Asia Sustainability Reporting Rating 2026” ceremony in Indonesia.</description>
     </item>
   </channel>
 </rss>
