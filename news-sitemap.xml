@@ -1936,48 +1936,4 @@
       <news:title>Trump signs trade agreement with Vietnam</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/openai-s-new-ai-tool-skydive-lets-users-operate-computers-by-simply-ta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:33:05.638Z</news:publication_date>
-      <news:title>মুখে বললেই চলবে কম্পিউটার, ওপেনএআই আনল নতুন টুল ‘স্কাইডাইভ’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/openai-s-new-ai-tool-skydive-lets-users-operate-computers-by-simply-ta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:33:05.638Z</news:publication_date>
-      <news:title>OpenAI&#39;s new AI tool Skydive lets users operate computers by simply talking</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/finally-india-s-trade-agreement-with-the-us-india-will-buy-boeing-airc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:32:14.522Z</news:publication_date>
-      <news:title>অবশেষে যুক্তরাষ্ট্রের সঙ্গে ভারতের বাণিজ্যচুক্তি, বোয়িংয়ের উড়োজাহাজ কিনবে ভারত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/finally-india-s-trade-agreement-with-the-us-india-will-buy-boeing-airc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:32:14.522Z</news:publication_date>
-      <news:title>India and US finally sign trade deal; New Delhi to buy Boeing aircraft</news:title>
-    </news:news>
-  </url>
 </urlset>
