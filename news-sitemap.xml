@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/rules-of-origin-tariffs-discussed-in-eu-fta-talks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:38:08.037Z</news:publication_date>
+      <news:title>মূল নিয়ম, শুল্ক EU FTA আলোচনায় আলোচনা করা হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rules-of-origin-tariffs-discussed-in-eu-fta-talks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:38:08.037Z</news:publication_date>
+      <news:title>Rules of origin, tariffs discussed in EU FTA talks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/burnt-by-low-prices-potato-farmers-plant-less</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:37:05.237Z</news:publication_date>
+      <news:title>কম দামে পুড়ে আলু চাষিরা কম আবাদ করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/burnt-by-low-prices-potato-farmers-plant-less</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:37:05.237Z</news:publication_date>
+      <news:title>Burnt by low prices, potato farmers plant less</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/everyone-knows-my-date-of-birth-except-me</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:36:05.473Z</news:publication_date>
+      <news:title>আমি ছাড়া সবাই আমার জন্ম তারিখ জানে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/everyone-knows-my-date-of-birth-except-me</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:36:05.473Z</news:publication_date>
+      <news:title>Everyone knows my date of birth except me</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/smarter-cargo-screening-under-new-customs-rules</loc>
     <news:news>
       <news:publication>
@@ -2000,28 +2066,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:05:06.942Z</news:publication_date>
       <news:title>Govt okays Tk 17,800cr rail projects for faster Dhaka-Ctg travel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/machinery-import-orders-drop-7-as-firms-delay-expansion</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:37:07.195Z</news:publication_date>
-      <news:title>সম্প্রসারণে ধীরগতি: যন্ত্রপাতি আমদানির এলসি ৭ শতাংশ কমেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/machinery-import-orders-drop-7-as-firms-delay-expansion</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:37:07.195Z</news:publication_date>
-      <news:title>Machinery import orders drop 7% as firms delay expansion</news:title>
     </news:news>
   </url>
 </urlset>
