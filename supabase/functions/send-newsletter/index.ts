@@ -9,7 +9,8 @@
 //   MAIL_FROM        e.g.  Voice of Startup Bangladesh <newsletter@voiceofstartup.bd>   (domain must be verified at the provider)
 //   MAIL_REPLY_TO    optional, e.g. hello@voiceofstartup.bd
 //   DAILY_LIMIT      optional, max emails per rolling 24 hours for ALL mail together (Resend free = 100, Brevo free = 300). 0 / empty = no limit
-//   MAIL_RESERVE     optional, default 40: room kept free for competition / help e-mails (the newsletter stops this many short of DAILY_LIMIT)
+//   MAIL_RESERVE     only used if the database function newsletter_room() is missing. Normally the database decides: the newsletter may send at most
+//                    200 e-mails per daily window (site_settings 'newsletter_daily_cap'), and never more than what is left of the 300 for all mail.
 // If both keys exist, Brevo is used (bigger free daily limit).
 // Called by: the signed-in owner (admin page) OR pg_cron every 15 min with x-cron-secret (action "auto" continues a started newsletter).
 //   ADMIN_EMAIL      optional, default rakib@voiceofstartup.bd
@@ -120,7 +121,8 @@ export async function handle(req, deps) {
 
   let body = {};
   try { body = await req.json(); } catch (e) {}
-  const action = cron ? "auto" : body.action; // the cron worker can only ever continue a started newsletter
+  // the cron worker can only ever continue a started newsletter, or send a PREVIEW to the owner's own address (never to subscribers)
+  const action = cron ? (body.action === "preview" ? "preview" : "auto") : body.action;
 
   // e-mails sent in the last 24 hours by ALL senders together (newsletter + competition + help desk)
   const sentToday = async () => {
@@ -147,6 +149,18 @@ export async function handle(req, deps) {
     if (fatal) return json({ ok: false, error: "provider_rejected", message: fatal });
     const r = results[0];
     return r && r.ok ? json({ ok: true }) : json({ ok: false, error: "send_failed", message: (r && r.error) || error || "Could not send" });
+  }
+
+  if (action === "preview") {
+    // a sample newsletter e-mail to the owner only: the address is fixed (ADMIN_EMAIL), nothing can be sent to anyone else from here
+    const to = S.admin;
+    const subject = "[PREVIEW] " + String(body.subject || "").slice(0, 180);
+    const unsub = `${S.origin}/unsubscribe`;
+    const html = fill(String(body.html || "").slice(0, 200000), { UNSUB_URL: unsub, EMAIL: to });
+    const { results, fatal, error } = await sendMany(S, [{ to, subject, html, unsub }], fetchFn);
+    if (fatal) return json({ ok: false, error: "provider_rejected", message: fatal });
+    const r = results[0];
+    return r && r.ok ? json({ ok: true, to }) : json({ ok: false, error: "send_failed", message: (r && r.error) || error || "Could not send" });
   }
 
   if (action === "retry") {
@@ -185,8 +199,10 @@ export async function handle(req, deps) {
   const { data: gotLock } = await db.rpc("campaign_lock", { p_id: id, p_secs: Math.ceil(budget / 1000) + 40 });
   if (gotLock === false) return json({ ok: true, done: false, paused: "busy", sent: c.sent, failed: c.failed, total: c.total });
   try {
-  // the newsletter keeps MAIL_RESERVE e-mails of the daily limit free for competition / help e-mails
-  let allowed = S.daily ? S.daily - S.reserve - (await sentToday()) : Infinity;
+  // how many the newsletter may still send in this daily window: the database knows both limits (newsletter cap 200, and all mail together 300)
+  let allowed;
+  { const { data: room, error: roomErr } = await db.rpc("newsletter_room");
+    allowed = !roomErr && typeof room === "number" ? room : (S.daily ? S.daily - S.reserve - (await sentToday()) : Infinity); }
   let pausedReason = "", lastError = "";
 
   const counts = async () => {

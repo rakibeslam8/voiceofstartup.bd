@@ -55,12 +55,19 @@ window.VOSB_MAIL_METER = function (ms, esc, fmtN) {
       resetTxt = ` · starts again from 0 at ${clock} (Dhaka time), in ${left}`;
     } catch (e) { resetTxt = ""; }
   }
+  /* newsletter limit (update-128): the newsletter may use only part of the daily limit, the rest stays for important mail */
+  let newsBar = "";
+  if (ms.news_cap != null) {
+    const nc = n(ms.news_cap), nt = n(ms.news_today), pn = nc ? nt / nc : 0;
+    newsBar = bar("Newsletter today", Math.min(100, Math.round(pn * 100)) + "%", `${fmtN(nt)} of ${fmtN(nc)} newsletter e-mails · ${fmtN(Math.max(0, LIM - nc))} a day stay free for important mail`, pn, col(pn));
+  }
   const notes = [];
   if (waiting > 0) notes.push(`${fmtN(waiting)} e-mail${waiting === 1 ? " is" : "s are"} waiting. Everything should be sent in ${window.VOSB_MAIL_WAIT(ms.eta_minutes)}${waiting > room ? " (the daily limit is the reason)" : ""}. They go out by themselves, oldest first.`);
   if (held > 0) notes.push(`${fmtN(held)} of them are lower priority (competition updates, group updates, reminders). They wait so invoices, payment notices, help replies and your alerts always go first.`);
   if (failed > 0) notes.push(`${fmtN(failed)} e-mail${failed === 1 ? "" : "s"} failed. Open Mail center → Sent & waiting and use “Send again”.`);
   return `<div class="card" style="margin:14px 0${cls === "ok" ? "" : ";border-left:4px solid " + col(cls === "bad" ? 1 : 0.8)}"><h2 style="margin:0 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px">E-mail sending today <span class="pill ${cls === "ok" ? "live" : cls === "bad" ? "p-rejected" : "pay-pending"}">${cls === "ok" ? "plenty of room" : cls === "bad" ? "almost at the limit" : "getting busy"}</span></h2>
     ${bar("Sent today", Math.min(100, Math.round(p1 * 100)) + "%", `${fmtN(sent)} of ${fmtN(LIM)} e-mails${resetTxt}`, p1, col(p1))}
+    ${newsBar}
     ${bar("Waiting e-mails", waiting ? Math.round(p2 * 100) + "% sent" : "", waiting ? `${fmtN(sent)} sent · ${fmtN(waiting)} still to send` : "All sent ✓", p2, "#2e7d4f")}
     ${totalHtml}
     ${notes.length ? `<ul style="margin:10px 0 0 18px;font-size:.88rem;line-height:1.5">${notes.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">The free e-mail plan allows ${fmtN(LIM)} e-mails a day, shared by member, help-desk and newsletter mail.</p>`}</div>`;
