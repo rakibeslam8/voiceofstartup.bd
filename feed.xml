@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:02:05 GMT</lastBuildDate>
+    <item>
+      <title>City Bank to raise Tk 1,200cr through green zero-coupon bonds</title>
+      <link>https://www.voiceofstartup.bd/read/city-bank-to-raise-tk-1-200cr-through-green-zero-coupon-bonds</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/city-bank-to-raise-tk-1-200cr-through-green-zero-coupon-bonds</guid>
+      <pubDate>Thu, 17 Dec 2026 07:02:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>City Bank has decided to issue green zero-coupon bonds (environment-focused debt that pays no regular interest) worth Tk 1,200 crore to secure long-term funding and diversify its deposit base.</description>
+    </item>
     <item>
       <title>এআই নিয়ে উদ্বেগ: চাকরি হারানোর ভয় ছাড়িয়ে এখন অস্তিত্বের শঙ্কা</title>
       <link>https://www.voiceofstartup.bd/read/ai-anxiety-moves-from-layoff-worries-to-existential-fears</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 13:02:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>২ লাখ ৩০ হাজার বর্গমিটারের এই টার্মিনাল বছরে ১ কোটি ২০ লাখ যাত্রীকে সেবা দিতে পারবে। পুরোপুরি চালু হলে বিমানবন্দরের মোট সক্ষমতা দাঁড়াবে ২ কোটিতে।</description>
-    </item>
-    <item>
-      <title>ঢাকা বিমানবন্দরের থার্ড টার্মিনালে স্বয়ংক্রিয় ইমিগ্রেশন সুবিধা পাবেন আগত বাংলাদেশি ই-পাসপোর্টধারীরা</title>
-      <link>https://www.voiceofstartup.bd/read/arriving-bangladeshi-e-passport-holders-to-get-automated-immigration-a</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/arriving-bangladeshi-e-passport-holders-to-get-automated-immigration-a</guid>
-      <pubDate>Wed, 16 Dec 2026 12:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বিদেশি পাসপোর্টধারীরা আপাতত এ সুবিধার বাইরে; বহির্গামী বাংলাদেশি ই-পাসপোর্টধারীদের জন্য ধীরে ধীরে তা চালু হবে।</description>
     </item>
   </channel>
 </rss>
