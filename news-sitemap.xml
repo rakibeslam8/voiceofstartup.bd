@@ -1980,48 +1980,4 @@
       <news:title>Cenbank allows banks to centralise forex transactions via processing centres</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:33:10.362Z</news:publication_date>
-      <news:title>কয়েক সপ্তাহের মধ্যেই বড় এআই দুর্ঘটনার শঙ্কা: জি২০তে সতর্ক করলেন যুক্তরাজ্য ও নরওয়ের প্রধানমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/uk-norway-pm-warn-of-major-ai-incident-within-weeks-urge-curbs-on-fron</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:33:10.362Z</news:publication_date>
-      <news:title>UK, Norway PM warn of major AI incident within weeks; urge curbs on frontier models</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/terik-global-krishi-bazar-win-growgreen-fund-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:32:05.458Z</news:publication_date>
-      <news:title>গ্রোগ্রিন ফান্ড ২০২৬ জিতল টেরিক ও গ্লোবাল কৃষি বাজার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/terik-global-krishi-bazar-win-growgreen-fund-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:32:05.458Z</news:publication_date>
-      <news:title>Terik, Global Krishi Bazar win &#39;GrowGreen Fund 2026&#39;</news:title>
-    </news:news>
-  </url>
 </urlset>
