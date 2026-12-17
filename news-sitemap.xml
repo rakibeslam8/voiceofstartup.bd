@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/tapan-chowdhury-re-elected-chairman-of-central-depository-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:34:04.718Z</news:publication_date>
+      <news:title>সেন্ট্রাল ডিপোজিটরি বাংলাদেশের চেয়ারম্যান তপন চৌধুরী পুনঃনির্বাচিত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tapan-chowdhury-re-elected-chairman-of-central-depository-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:34:04.718Z</news:publication_date>
+      <news:title>Tapan Chowdhury re-elected chairman of Central Depository Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/motiur-rahman-elected-national-president-of-jci-bangladesh-for-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:33:03.031Z</news:publication_date>
+      <news:title>মতিউর রহমান ২০২৭ সালের জন্য JCI বাংলাদেশের জাতীয় সভাপতি নির্বাচিত হয়েছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/motiur-rahman-elected-national-president-of-jci-bangladesh-for-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:33:03.031Z</news:publication_date>
+      <news:title>Motiur Rahman elected national president of JCI Bangladesh for 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/tib-wants-a-separate-law-to-disclose-information-about-beneficial-owne</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:32:08.633Z</news:publication_date>
+      <news:title>কোম্পানির প্রকৃত মালিকের তথ্য প্রকাশে আলাদা আইন চায় টিআইবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tib-wants-a-separate-law-to-disclose-information-about-beneficial-owne</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:32:08.633Z</news:publication_date>
+      <news:title>TIB wants a separate law to disclose information about beneficial owners of companies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-restores-tax-benefits-for-textile-mills</loc>
     <news:news>
       <news:publication>
@@ -1978,28 +2044,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T17:02:06.740Z</news:publication_date>
       <news:title>Importers must show prices of goods and services separately, Bangladesh Bank directs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:32:06.457Z</news:publication_date>
-      <news:title>প্রসেসিং সেন্টারের মাধ্যমে বৈদেশিক মুদ্রার লেনদেন কেন্দ্রীভূত করার অনুমতি দিল কেন্দ্রীয় ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/cenbank-allows-banks-to-centralise-forex-transactions-via-processing-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:32:06.457Z</news:publication_date>
-      <news:title>Cenbank allows banks to centralise forex transactions via processing centres</news:title>
     </news:news>
   </url>
 </urlset>
