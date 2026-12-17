@@ -1943,7 +1943,7 @@
       .replace(/<blockquote>/g, `<blockquote style="margin:18px 0;padding:6px 18px;border-left:4px solid ${O};color:#444;background:#fff7f1">`)
       .replace(/<hr\s*\/?>/g, `<hr style="border:0;border-top:1px solid #e4e4e0;margin:26px 0">`);
     const pre = esc(preview || "");
-    return `<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(subject || "Voice of Startup Bangladesh")}</title></head>
+    return `<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${esc(subject || "Voice of Startup Bangladesh")}</title></head>
 <body style="margin:0;padding:0;background:#f4f4f2;font-family:${font};color:#1b1b1b">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:#f4f4f2">${pre}${"&nbsp;&zwnj;".repeat(40)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f2"><tr><td align="center" style="padding:22px 12px">
