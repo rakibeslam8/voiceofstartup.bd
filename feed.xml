@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:32:08 GMT</lastBuildDate>
+    <item>
+      <title>ইউরোপে প্রায় ১০ লাখ বাংলাদেশি, কোন দেশে কতজন</title>
+      <link>https://www.voiceofstartup.bd/read/about-1-million-bangladeshis-in-europe-how-many-in-which-country</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/about-1-million-bangladeshis-in-europe-how-many-in-which-country</guid>
+      <pubDate>Thu, 17 Dec 2026 17:32:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আইওএমের তথ্য</description>
+    </item>
     <item>
       <title>বিদেশে বাংলাদেশি মিশনে কর্মরতদের জরুরি দেশে ফেরার সুবিধা নিয়ে নতুন নির্দেশনা</title>
       <link>https://www.voiceofstartup.bd/read/new-instructions-on-emergency-return-facility-for-bangladeshi-mission</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 07:33:04 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>দেশের অন্যতম শীর্ষ মোবাইল আর্থিক সেবা প্রতিষ্ঠান নগদের ব্র্যান্ড অ্যাম্বাসেডর তথা পণ্যদূত হয়েছেন চিত্রনায়ক সিয়াম আহমেদ। এ নিয়ে তাঁর সঙ্গে নগদ একটি চুক্তি করেছে।</description>
-    </item>
-    <item>
-      <title>গ্রিন জিরো-কুপন বন্ডে ১,২০০ কোটি টাকা তুলবে সিটি ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/city-bank-to-raise-tk-1-200cr-through-green-zero-coupon-bonds</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/city-bank-to-raise-tk-1-200cr-through-green-zero-coupon-bonds</guid>
-      <pubDate>Thu, 17 Dec 2026 07:02:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>গত ১৫ ডিসেম্বরের সভায় এ প্রস্তাবে সম্মতি দেয় বেসরকারি খাতের ব্যাংকটির পরিচালনা পর্ষদ।</description>
     </item>
   </channel>
 </rss>
