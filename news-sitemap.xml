@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-to-issue-tk-300cr-subordinated-bond</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:32:05.211Z</news:publication_date>
+      <news:title>Prime Bank to issue Tk 300cr subordinated bond</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-to-issue-tk-300cr-subordinated-bond</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:32:05.211Z</news:publication_date>
+      <news:title>Prime Bank to issue Tk 300cr subordinated bond</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/samsung-hikes-investment-in-us-chipmaking-to-133-bn</loc>
     <news:news>
       <news:publication>
@@ -1978,28 +2000,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T09:02:06.584Z</news:publication_date>
       <news:title>China&#39;s economy limps towards year-end as trade risks mount</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/google-launches-new-gemini-agent-for-everyday-tasks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:32:05.121Z</news:publication_date>
-      <news:title>দৈনন্দিন কাজ সামলাতে নতুন জেমিনি এজেন্ট আনল গুগল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/google-launches-new-gemini-agent-for-everyday-tasks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:32:05.121Z</news:publication_date>
-      <news:title>Google launches new Gemini agent for everyday tasks</news:title>
     </news:news>
   </url>
 </urlset>
