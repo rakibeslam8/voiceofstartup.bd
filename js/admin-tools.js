@@ -390,7 +390,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
         <div class="tile g"><small>Listing revenue</small><b>${esc(bdt(d.listing_revenue))}</b></div>
         <div class="tile"><small>Articles published</small><b>${fmtN(d.articles_published || 0)}</b></div>
         <div class="tile"><small>New PR orders</small><b>${fmtN(d.pr_orders || 0)}</b></div>
-        ${ms.sent_24h !== undefined ? `<div class="tile"><small>E-mails sent, last 24 hours</small><b>${fmtN(ms.sent_24h || 0)}</b></div>` : ""}
+        ${ms.sent_24h !== undefined ? `<div class="tile"><small>E-mails sent today</small><b>${fmtN(ms.sent_24h || 0)}</b></div>` : ""}
       </div>
       <div class="card td-mail"><div><b>Weekly summary e-mail</b><p class="muted">Every Sunday morning the numbers above are e-mailed to you automatically. Press the button to send one right now as a test.</p></div><button type="button" class="b b-line" id="td-mail">✉ Send test now</button></div>
       ${autoOn ? `<div class="card td-mail"><div><b>Automatic weekly backup</b><p class="muted">${autoDays === null ? "It is switched on but has not run yet — finish the GitHub step in Backup." : `Last export ${autoDays === 0 ? "today" : autoDays + " day" + (autoDays === 1 ? "" : "s") + " ago"} · ${fmtN(bcfg.last_rows || 0)} rows.`}${autoBad ? ` <b>${autoDays !== null && autoDays > 9 ? "No new backup for over 9 days — check it." : "The last run reported a problem."}</b>` : ""}</p></div><a class="b ${autoBad ? "b-orange" : "b-line"}" href="#/backup">Open Backup</a></div>`

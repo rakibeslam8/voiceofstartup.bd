@@ -4,7 +4,7 @@
    Security: this file is only a UI. Everything is read and written through the admin_mail_* database functions, which check is_admin() themselves
    (tables mail_overrides / mail_broadcasts / comp_mail_outbox have no browser access at all). All text is escaped before it is shown. */
 /* Mail meter: two bars in the same style as the "Free plan usage" card.
-   Bar 1 = e-mails sent in the last 24 hours against the free sending limit (300). Bar 2 = how much of what is queued has gone out.
+   Bar 1 = e-mails sent today (counted from 0 at the daily reset, not a rolling 24 hours) against the free sending limit (300). Bar 2 = how much of what is queued has gone out.
    Used by Mail center and by Admin → Today. Input is the result of admin_mail_status; all text is escaped. */
 window.VOSB_MAIL_LIMIT = 300;   // fallback only; the real number comes from admin_mail_status.limit
 /* "about 3 days 4 hours" style text for a number of minutes */
@@ -45,12 +45,22 @@ window.VOSB_MAIL_METER = function (ms, esc, fmtN) {
     try { if (ms.sent_first_at) since = " · since " + new Date(ms.sent_first_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Dhaka" }); } catch (e) { since = ""; }
     totalHtml = `<div style="margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(0,0,0,.08)"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><b style="font-size:.98rem;line-height:1.3">Sent overall</b><b style="font-size:1.35rem;white-space:nowrap">${esc(fmtN(all))}</b></div><div class="muted" style="font-size:.86rem;line-height:1.5;margin-top:4px">All e-mails sent so far${esc(since)}<br>Member &amp; alert mail ${esc(fmtN(tc))} · Help desk ${esc(fmtN(th))} · Newsletter ${esc(fmtN(tn))}</div></div>`;
   }
+  /* the count restarts from 0 at the daily reset (update-127) */
+  let resetTxt = "";
+  if (ms.resets_at) {
+    try {
+      const at = new Date(ms.resets_at), mins = Math.max(0, Math.round((at.getTime() - Date.now()) / 60000));
+      const clock = at.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Dhaka" });
+      const left = mins >= 60 ? Math.floor(mins / 60) + " h " + (mins % 60) + " min" : mins + " min";
+      resetTxt = ` · starts again from 0 at ${clock} (Dhaka time), in ${left}`;
+    } catch (e) { resetTxt = ""; }
+  }
   const notes = [];
   if (waiting > 0) notes.push(`${fmtN(waiting)} e-mail${waiting === 1 ? " is" : "s are"} waiting. Everything should be sent in ${window.VOSB_MAIL_WAIT(ms.eta_minutes)}${waiting > room ? " (the daily limit is the reason)" : ""}. They go out by themselves, oldest first.`);
   if (held > 0) notes.push(`${fmtN(held)} of them are lower priority (competition updates, group updates, reminders). They wait so invoices, payment notices, help replies and your alerts always go first.`);
   if (failed > 0) notes.push(`${fmtN(failed)} e-mail${failed === 1 ? "" : "s"} failed. Open Mail center → Sent & waiting and use “Send again”.`);
   return `<div class="card" style="margin:14px 0${cls === "ok" ? "" : ";border-left:4px solid " + col(cls === "bad" ? 1 : 0.8)}"><h2 style="margin:0 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px">E-mail sending today <span class="pill ${cls === "ok" ? "live" : cls === "bad" ? "p-rejected" : "pay-pending"}">${cls === "ok" ? "plenty of room" : cls === "bad" ? "almost at the limit" : "getting busy"}</span></h2>
-    ${bar("Sent in the last 24 hours", Math.min(100, Math.round(p1 * 100)) + "%", `${fmtN(sent)} of ${fmtN(LIM)} e-mails · last 24 hours`, p1, col(p1))}
+    ${bar("Sent today", Math.min(100, Math.round(p1 * 100)) + "%", `${fmtN(sent)} of ${fmtN(LIM)} e-mails${resetTxt}`, p1, col(p1))}
     ${bar("Waiting e-mails", waiting ? Math.round(p2 * 100) + "% sent" : "", waiting ? `${fmtN(sent)} sent · ${fmtN(waiting)} still to send` : "All sent ✓", p2, "#2e7d4f")}
     ${totalHtml}
     ${notes.length ? `<ul style="margin:10px 0 0 18px;font-size:.88rem;line-height:1.5">${notes.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted" style="margin:6px 0 0">The free e-mail plan allows ${fmtN(LIM)} e-mails a day, shared by member, help-desk and newsletter mail.</p>`}</div>`;
@@ -186,7 +196,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
     if (!view.isConnected) return;
     const rows = (o.by_kind || []);
     const go = (kind, src) => { Object.assign(S, { q: "", status: "", src: src === "help" ? "help" : "member", kind, off: 0 }); location.hash = "#/mail"; };
-    view.innerHTML = head("mail/who") + `<div class="card"><h2 style="margin:0 0 6px">E-mails sent in the last 24 hours: ${fmtN(o.sent_24h || 0)}</h2>
+    view.innerHTML = head("mail/who") + `<div class="card"><h2 style="margin:0 0 6px">E-mails sent today: ${fmtN(o.sent_24h || 0)}</h2>
       <p class="muted" style="margin:0 0 10px">Members ${fmtN(o.member_24h || 0)} · Help desk ${fmtN(o.help_24h || 0)} · Newsletter ${fmtN(o.newsletter_24h || 0)}. The free sender allows 300 a day in total; all three are counted together. Last 7 days (members and help desk): ${fmtN(o.sent_7d || 0)} · Waiting now: ${fmtN(o.waiting || 0)} · Failed: ${fmtN(o.failed || 0)}.</p>
       <div class="ml-tools"><input class="inp" id="mw-q" type="search" maxlength="80" placeholder="Find one person: e-mail or name"><button type="button" class="b b-orange" id="mw-go">See everything sent to them</button></div></div>
       <div class="card" style="margin-top:16px"><h2 style="margin:0 0 6px">By type — open one to see every person</h2>
@@ -194,7 +204,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
         <span class="ml-main"><b>${esc(KIND[r.kind] || r.kind)}</b><small>${esc(KIND_NOTE[r.kind] || "")} · ${fmtN(r.people_7d || 0)} ${Number(r.people_7d) === 1 ? "person" : "people"} in the last 7 days${r.last_at ? " · last " + esc(fmtDT(r.last_at)) : ""}</small></span>
         <span class="ml-side"><span class="pill live">${fmtN(r.sent_24h)} today</span><span class="pill draft">${fmtN(r.sent_7d)} in 7 days</span><span class="pill draft">${fmtN(r.sent_total)} in all</span>${r.waiting ? `<span class="pill sched">${fmtN(r.waiting)} waiting</span>` : ""}${r.failed ? `<span class="pill top">${fmtN(r.failed)} failed</span>` : ""}</span></button>`).join("")}</div>`
       : `<div class="empty"><b>No e-mails yet</b></div>`}
-      <p class="muted" style="margin:10px 0 0">The newsletter has its own page with its own list. “Today” means the last 24 hours.</p></div>`;
+      <p class="muted" style="margin:10px 0 0">The newsletter has its own page with its own list. “Today” counts from 0 at the daily reset and starts again from 0 at the next reset.</p></div>`;
     const lst = $(".ml-rows", view); if (lst) lst.addEventListener("click", (e) => { const r = e.target.closest("[data-kind]"); if (r) go(r.dataset.kind, r.dataset.src); });
     const find = () => { const v = $("#mw-q", view).value.trim(); if (!v) { toast("Type an e-mail or a name first", "err"); return; } Object.assign(S, { q: v, status: "", src: "all", kind: "", off: 0 }); location.hash = "#/mail"; };
     $("#mw-go", view).addEventListener("click", find);
