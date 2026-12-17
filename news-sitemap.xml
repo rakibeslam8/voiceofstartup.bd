@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/top-business-news-stories-of-dec-17</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:03:02.019Z</news:publication_date>
+      <news:title>Top business news stories of Dec 17</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/top-business-news-stories-of-dec-17</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:03:02.019Z</news:publication_date>
+      <news:title>Top business news stories of Dec 17</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/281-oracle-flaws-put-bangladeshi-organisations-at-risk-cirt-warns</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:02:06.131Z</news:publication_date>
+      <news:title>২৮১ ওরাকলের ত্রুটিগুলি বাংলাদেশী সংস্থাগুলিকে ঝুঁকির মধ্যে ফেলেছে, CIRT সতর্ক করেছে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/281-oracle-flaws-put-bangladeshi-organisations-at-risk-cirt-warns</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:02:06.131Z</news:publication_date>
+      <news:title>281 Oracle flaws put Bangladeshi organisations at risk, CIRT warns</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/per-capita-bank-credit-at-tk1-04-lakh-nationally-bb-governor</loc>
     <news:news>
       <news:publication>
@@ -1956,72 +2000,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T12:32:09.314Z</news:publication_date>
       <news:title>From Tk 154 to over Tk 2 lakh: gold prices up more than 1,200-fold in 55 years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-approves-21-projects-worth-tk-53-525-crore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:04:08.885Z</news:publication_date>
-      <news:title>৫৩ হাজার ৫২৫ কোটি টাকার ২১ প্রকল্প অনুমোদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-approves-21-projects-worth-tk-53-525-crore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:04:08.885Z</news:publication_date>
-      <news:title>Govt approves 21 projects worth Tk 53,525 crore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/omoda-showcases-e5-electric-suv-in-bangladesh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:03:04.221Z</news:publication_date>
-      <news:title>বাংলাদেশে Omoda E5 ইলেকট্রিক এসইউভি উন্মোচন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/omoda-showcases-e5-electric-suv-in-bangladesh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:03:04.221Z</news:publication_date>
-      <news:title>Omoda showcases E5 electric SUV in Bangladesh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/claims-to-extend-income-tax-return-filing-time-by-two-months-without-p</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:02:05.813Z</news:publication_date>
-      <news:title>জরিমানা ছাড়া আয়কর রিটার্ন জমার সময় দুই মাস বাড়ানোর দাবি, আইন কী বলে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/claims-to-extend-income-tax-return-filing-time-by-two-months-without-p</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:02:05.813Z</news:publication_date>
-      <news:title>Tax lawyers seek two-month extension of return deadline without penalty</news:title>
     </news:news>
   </url>
 </urlset>
