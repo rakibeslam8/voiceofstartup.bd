@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-anxiety-moves-from-layoff-worries-to-existential-fears</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:33:05.037Z</news:publication_date>
+      <news:title>এআই উদ্বেগ ছাঁটাইয়ের উদ্বেগ থেকে অস্তিত্বের ভয়ে চলে যায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-anxiety-moves-from-layoff-worries-to-existential-fears</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:33:05.037Z</news:publication_date>
+      <news:title>AI anxiety moves from layoff worries to existential fears</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/us-senate-passes-chinese-car-ban-through-at-least-2042</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:32:04.387Z</news:publication_date>
+      <news:title>মার্কিন সিনেট কমপক্ষে ২০৪২ সালের মধ্যে চীনা গাড়ি নিষেধাজ্ঞা পাস করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-senate-passes-chinese-car-ban-through-at-least-2042</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:32:04.387Z</news:publication_date>
+      <news:title>US Senate passes Chinese car ban through at least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxr5jjvtrkz</loc>
     <news:news>
       <news:publication>
@@ -1934,28 +1978,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T07:32:10.490Z</news:publication_date>
       <news:title>Bangladesh opens FTA talks with EU: what is at stake</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-maldives-sign-deal-to-start-direct-cargo-shipping</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T06:32:04.740Z</news:publication_date>
-      <news:title>মালদ্বীপে সরাসরি কার্গো জাহাজ চালুর সমঝোতা স্মারক সই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-maldives-sign-deal-to-start-direct-cargo-shipping</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T06:32:04.740Z</news:publication_date>
-      <news:title>Bangladesh, Maldives sign deal to start direct cargo shipping</news:title>
     </news:news>
   </url>
 </urlset>
