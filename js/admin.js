@@ -1930,30 +1930,69 @@
   function buildEmail({ subject, preview, md }) {
     const O = "#ff7522", OD = "#e55f0f", K = "#0b0b0b", G = "#0b8a4b", R = "#e8312f";
     const font = `'Hind Siliguri','Noto Sans Bengali','Segoe UI',Arial,sans-serif`;
-    let h = MD.render(md || "");
-    const btn = `display:inline-block;background:${O};color:#ffffff;text-decoration:none;font-weight:700;padding:13px 28px;border-radius:999px;font-size:16px`;
-    h = h.replace(/<p>(<a [^>]*>[^<]*[→»][^<]*<\/a>)<\/p>/g, (m, a) => `<p style="margin:22px 0;text-align:center">${a.replace("<a ", `<a style="${btn}" `)}</p>`)
-      .replace(/<h2>/g, `<h2 style="font-family:${font};font-size:22px;line-height:1.35;margin:28px 0 10px;color:${K}">`)
-      .replace(/<h3>/g, `<h3 style="font-family:${font};font-size:18px;line-height:1.4;margin:22px 0 8px;color:${K}">`)
-      .replace(/<p>/g, `<p style="margin:0 0 16px">`)
+    const ORIGIN = SITE_ORIGIN();
+    const date = (() => { try { return new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Dhaka" }); } catch (e) { return ""; } })();
+    const pill = (a) => `<p style="margin:26px 0 8px;text-align:center">${a.replace("<a ", `<a style="display:inline-block;background:${O};color:#ffffff;text-decoration:none;font-weight:700;padding:15px 34px;border-radius:999px;font-size:17px;border-bottom:3px solid ${OD}" `)}</p>`;
+    const tlink = (a) => `<p style="margin:14px 0 0">${a.replace("<a ", `<a style="color:${OD};text-decoration:none;font-weight:700;font-size:15.5px" `)}</p>`;
+    const ARROW = /<p>(<a [^>]*>[^<]*[→»][^<]*<\/a>)<\/p>/g;
+    /* shared text styles (used inside the hero, the story cards and the plain parts) */
+    const base = (x) => x
+      .replace(/<p>/g, `<p style="margin:0 0 14px;font-size:16px;line-height:1.75;color:#333333">`)
       .replace(/<a (?![^>]*style=)/g, `<a style="color:${OD};text-decoration:underline;font-weight:600" `)
-      .replace(/<ul>/g, `<ul style="margin:0 0 16px;padding-left:22px">`).replace(/<ol>/g, `<ol style="margin:0 0 16px;padding-left:22px">`)
-      .replace(/<li>/g, `<li style="margin:0 0 8px">`)
-      .replace(/<img /g, `<img style="max-width:100%;height:auto;border-radius:12px;display:block;margin:18px auto" `)
-      .replace(/<blockquote>/g, `<blockquote style="margin:18px 0;padding:6px 18px;border-left:4px solid ${O};color:#444;background:#fff7f1">`)
-      .replace(/<hr\s*\/?>/g, `<hr style="border:0;border-top:1px solid #e4e4e0;margin:26px 0">`);
+      .replace(/<ul>/g, `<ul style="margin:0 0 14px;padding-left:22px;font-size:16px;line-height:1.7;color:#333333">`).replace(/<ol>/g, `<ol style="margin:0 0 14px;padding-left:22px;font-size:16px;line-height:1.7;color:#333333">`)
+      .replace(/<li>/g, `<li style="margin:0 0 7px">`)
+      .replace(/<img /g, `<img style="max-width:100%;height:auto;border-radius:12px;display:block;margin:16px auto" `)
+      .replace(/<blockquote>/g, `<blockquote style="margin:18px 0;padding:10px 18px;border-left:4px solid ${O};border-radius:0 10px 10px 0;color:#444444;background:#fff4ea">`)
+      .replace(/<hr\s*\/?>/g, `<hr style="border:0;border-top:1px solid #e8e6df;margin:24px 0">`)
+      .replace(/<h2>/g, `<h2 style="font-family:${font};font-size:21px;line-height:1.35;margin:26px 0 10px;padding-left:12px;border-left:4px solid ${O};color:${K}">`);
+    const badge = (t) => t.replace(/^(\s*)([০-৯0-9]{1,2})[.।)]\s*/, (m, s, n) => `<span style="display:inline-block;background:${O};color:#ffffff;border-radius:999px;min-width:30px;height:30px;line-height:30px;text-align:center;font-size:15px;margin-right:10px;vertical-align:middle">${n}</span>`);
+    const h = MD.render(md || "");
+    const i3 = h.indexOf("<h3>");
+    const intro = i3 < 0 ? h : h.slice(0, i3), rest = i3 < 0 ? "" : h.slice(i3);
+    /* hero: the first heading and the opening text, on a warm background */
+    let heroHtml = "";
+    if (intro.trim()) {
+      let x = intro.replace(ARROW, (m, a) => pill(a));
+      x = x.replace(/<h2>/, `<h2 data-hero>`);
+      x = base(x).replace(/<h2 data-hero>/, `<h2 style="font-family:${font};font-size:29px;line-height:1.3;margin:0 0 14px;padding:0;border:0;color:${K}">`);
+      heroHtml = `<tr><td class="px" style="background:#fff7f0;padding:30px 30px 14px"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="width:56px;height:5px;line-height:5px;font-size:0;background:${O};border-radius:3px">&nbsp;</td></tr></table><div style="height:16px;line-height:16px;font-size:0">&nbsp;</div>${x}</td></tr>`;
+    }
+    /* story cards: every "###" block is one card; a divider or a new "##" heading ends the card */
+    let cardsHtml = "";
+    const chunks = rest.split(/(?=<h3>)/).filter((c) => c.trim());
+    chunks.forEach((chunk, ci) => {
+      const top = ci === 0 && chunks.length >= 3;
+      let cut = chunk.length;
+      const a = chunk.search(/<hr\s*\/?>/), b = chunk.indexOf("<h2>");
+      if (a >= 0) cut = Math.min(cut, a);
+      if (b >= 0) cut = Math.min(cut, b);
+      let card = chunk.slice(0, cut), after = chunk.slice(cut);
+      let btns = "";
+      card = card.replace(ARROW, (m, l) => { if (l.indexOf("»") >= 0) { btns += pill(l); return ""; } return tlink(l); });
+      card = base(card).replace(/<h3>([\s\S]*?)<\/h3>/, (m, t) => `<h3 style="font-family:${font};font-size:19px;line-height:1.45;margin:0 0 10px;color:${K}">${badge(t)}</h3>`);
+      if (top) card = `<div style="margin:0 0 12px"><span style="display:inline-block;background:${K};color:#ffffff;font-size:11.5px;letter-spacing:.12em;font-weight:700;padding:4px 11px;border-radius:999px">শীর্ষ খবর · TOP STORY</span></div>` + card.replace("font-size:19px", "font-size:21px");
+      cardsHtml += `<tr><td class="px" style="padding:0 30px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${top ? "#fffaf4" : "#faf8f4"};border:1px solid ${top ? "#f5d9bf" : "#eee8dc"};border-left:4px solid ${O};border-radius:14px"><tr><td style="padding:20px 22px 18px">${card}</td></tr></table></td></tr>${btns ? `<tr><td class="px" style="padding:2px 30px 18px">${btns}</td></tr>` : ""}`;
+      if (after.trim()) cardsHtml += `<tr><td class="px" style="padding:4px 30px 6px">${base(after.replace(ARROW, (m, l) => pill(l)))}</td></tr>`;
+    });
+    const social = [["Facebook", "https://www.facebook.com/voiceofstartupbd"], ["Instagram", "https://www.instagram.com/voiceofstartupbd/"], ["LinkedIn", "https://www.linkedin.com/company/voiceofstartupbd/"], ["YouTube", "https://www.youtube.com/@voiceofstartup-bd/"], ["X", "https://x.com/vostartupbd"]]
+      .map(([n, u]) => `<a href="${u}" style="display:inline-block;color:${K};text-decoration:none;font-weight:700;font-size:12px;margin:3px 1px;padding:6px 9px;border:1px solid #d9d7cf;border-radius:999px;white-space:nowrap">${n}</a>`).join("");
     const pre = esc(preview || "");
-    return `<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${esc(subject || "Voice of Startup Bangladesh")}</title></head>
-<body style="margin:0;padding:0;background:#f4f4f2;font-family:${font};color:#1b1b1b">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:#f4f4f2">${pre}${"&nbsp;&zwnj;".repeat(40)}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f2"><tr><td align="center" style="padding:22px 12px">
-<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:18px;overflow:hidden;border:1px solid #e4e4e0">
+    return `<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${esc(subject || "Voice of Startup Bangladesh")}</title><style>@media only screen and (max-width:480px){.px{padding-left:16px!important;padding-right:16px!important}.hd{padding-left:16px!important;padding-right:16px!important}}</style></head>
+<body style="margin:0;padding:0;background:#eeeeea;font-family:${font};color:#1b1b1b">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:#eeeeea">${pre}${"&nbsp;&zwnj;".repeat(40)}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eeeeea"><tr><td align="center" style="padding:20px 10px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:20px;overflow:hidden">
 <tr><td style="height:6px;line-height:6px;font-size:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td width="50%" style="background:${O};height:6px;font-size:0">&nbsp;</td><td width="30%" style="background:${G};height:6px;font-size:0">&nbsp;</td><td width="20%" style="background:${R};height:6px;font-size:0">&nbsp;</td></tr></table></td></tr>
-<tr><td align="center" style="padding:26px 24px 8px"><a href="${SITE_ORIGIN()}/"><img src="${SITE_ORIGIN()}/assets/email-logo.png" alt="Voice of Startup Bangladesh" width="168" height="auto" style="width:168px;height:auto;border:0;display:block;background:#ffffff;border-radius:12px"></a></td></tr>
-<tr><td align="center" style="padding:0 24px 8px;font-size:13px;color:#777;letter-spacing:.04em">Bangladesh Startup &amp; Business News</td></tr>
-<tr><td style="padding:14px 30px 8px;font-size:16.5px;line-height:1.7;font-family:${font};color:#1b1b1b">${h}</td></tr>
-<tr><td style="padding:10px 30px 26px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="border-top:1px solid #e4e4e0;padding-top:16px;font-size:14px;color:#555;line-height:1.6">— Voice of Startup Bangladesh<br><a href="${SITE_ORIGIN()}/" style="color:${OD};text-decoration:none;font-weight:600">www.voiceofstartup.bd</a></td></tr></table></td></tr>
-<tr><td style="background:${K};padding:20px 28px;text-align:center;font-size:12.5px;line-height:1.7;color:#bdbdbd">আপনি Voice of Startup Bangladesh-এর নিউজলেটার সাবস্ক্রাইব করেছেন ({{EMAIL}})।<br>You are receiving this email because you subscribed on voiceofstartup.bd.<br><a href="{{UNSUB_URL}}" style="color:#ffffff;text-decoration:underline;font-weight:600">আনসাবস্ক্রাইব / Unsubscribe</a></td></tr>
+<tr><td class="hd" align="center" style="background:${K};padding:26px 24px 20px"><a href="${ORIGIN}/"><img src="${ORIGIN}/assets/email-logo.png" alt="Voice of Startup Bangladesh" width="150" height="auto" style="width:150px;height:auto;border:0;display:block;background:#ffffff;border-radius:12px;margin:0 auto"></a>
+<div style="margin:14px 0 0;font-size:12px;letter-spacing:.16em;color:${O};font-weight:700;text-transform:uppercase">Bangladesh Startup &amp; Business News</div>${date ? `<div style="margin:6px 0 0;font-size:13px;color:#b9b9b4">${esc(date)}</div>` : ""}</td></tr>
+${heroHtml}
+<tr><td style="height:${heroHtml ? 16 : 22}px;line-height:${heroHtml ? 16 : 22}px;font-size:0">&nbsp;</td></tr>
+${cardsHtml}
+<tr><td style="height:12px;line-height:12px;font-size:0">&nbsp;</td></tr>
+<tr><td class="px" align="center" style="padding:22px 30px 8px;font-family:${font};font-size:15px;line-height:1.7;color:#333333"><b style="color:${K}">Voice of Startup Bangladesh</b><br><span style="color:#666666">স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</span></td></tr>
+<tr><td align="center" style="padding:6px 20px 18px;line-height:2">${social}</td></tr>
+<tr><td align="center" style="background:#f6f5f1;padding:20px 28px 22px;font-size:12.5px;line-height:1.75;color:#77776f">আপনি Voice of Startup Bangladesh-এর নিউজলেটার সাবস্ক্রাইব করেছেন ({{EMAIL}})।<br>You are receiving this email because you subscribed on voiceofstartup.bd.<br>যোগাযোগ / Contact: <a href="mailto:editor@voiceofstartup.bd" style="color:#55554f;text-decoration:underline">editor@voiceofstartup.bd</a> · Dhaka, Bangladesh<br><a href="{{UNSUB_URL}}" style="color:#55554f;text-decoration:underline;font-weight:700">আনসাবস্ক্রাইব / Unsubscribe</a></td></tr>
+<tr><td style="height:6px;line-height:6px;font-size:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td width="50%" style="background:${O};height:6px;font-size:0">&nbsp;</td><td width="30%" style="background:${G};height:6px;font-size:0">&nbsp;</td><td width="20%" style="background:${R};height:6px;font-size:0">&nbsp;</td></tr></table></td></tr>
 </table></td></tr></table></body></html>`;
   }
 
