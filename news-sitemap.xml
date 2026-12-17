@@ -2002,26 +2002,4 @@
       <news:title>Bangladesh’s man-made fibre shift held back by technology, raw material gaps</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/sbac-bank-signs-deal-with-nitsol-for-ai-based-e-surveillance-at-booths</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:00:00.000Z</news:publication_date>
-      <news:title>বুথে এআই-ভিত্তিক ই-নজরদারি চালুতে নিটসলের সঙ্গে এসবিএসি ব্যাংকের চুক্তি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/sbac-bank-signs-deal-with-nitsol-for-ai-based-e-surveillance-at-booths</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:00:00.000Z</news:publication_date>
-      <news:title>SBAC Bank signs deal with Nitsol for AI-based e-surveillance at booths</news:title>
-    </news:news>
-  </url>
 </urlset>
