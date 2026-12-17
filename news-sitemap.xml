@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/square-pharma-declares-130-cash-dividend-for-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:33:03.032Z</news:publication_date>
+      <news:title>স্কয়ার ফার্মা ২০২৬ সালের জন্য ১৩০% নগদ লভ্যাংশ ঘোষণা করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/square-pharma-declares-130-cash-dividend-for-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:33:03.032Z</news:publication_date>
+      <news:title>Square Pharma declares 130% cash dividend for 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxrnrgd9sb8</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:32:06.109Z</news:publication_date>
+      <news:title>শিক্ষা, কৃষি, পানি ও রেলসেবায় প্রায় ৮০ কোটি ডলার দিচ্ছে এডিবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxrnrgd9sb8</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:32:06.109Z</news:publication_date>
+      <news:title>ADB is providing about $800 million in education, agriculture, water and rail services</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/apple-lets-vision-pro-wind-down-as-store-staff-call-it-a-dead-product</loc>
     <news:news>
       <news:publication>
@@ -2022,28 +2066,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T15:02:14.298Z</news:publication_date>
       <news:title>Banks allowed to set up centralised forex processing centres</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-brings-ai-powered-widget-creation-to-ios-and-android</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:32:04.656Z</news:publication_date>
-      <news:title>আইওএস ও অ্যান্ড্রয়েডে এআই দিয়ে উইজেট বানানোর সুবিধা আনল অ্যানথ্রপিক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-brings-ai-powered-widget-creation-to-ios-and-android</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:32:04.656Z</news:publication_date>
-      <news:title>Anthropic brings AI-powered widget creation to iOS and Android</news:title>
     </news:news>
   </url>
 </urlset>
