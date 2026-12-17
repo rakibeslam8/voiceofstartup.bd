@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxr8skn9b85</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T07:33:04.086Z</news:publication_date>
+      <news:title>অভিনেতা সিয়াম আহমেদ নগদের পণ্যদূত</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/city-bank-to-raise-tk-1-200cr-through-green-zero-coupon-bonds</loc>
     <news:news>
       <news:publication>
@@ -1978,28 +1989,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T08:02:05.639Z</news:publication_date>
       <news:title>Nvidia halts China shipments of AI chips that comply with US export rules, sources say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-is-starting-fta-negotiations-with-the-european-union-what-w</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:32:10.490Z</news:publication_date>
-      <news:title>ইউরোপীয় ইউনিয়নের সঙ্গে এফটিএ আলোচনা শুরু করছে বাংলাদেশ, কী সুবিধা হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-is-starting-fta-negotiations-with-the-european-union-what-w</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:32:10.490Z</news:publication_date>
-      <news:title>Bangladesh opens FTA talks with EU: what is at stake</news:title>
     </news:news>
   </url>
 </urlset>

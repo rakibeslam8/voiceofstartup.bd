@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:33:04 GMT</lastBuildDate>
+    <item>
+      <title>অভিনেতা সিয়াম আহমেদ নগদের পণ্যদূত</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mxr8skn9b85</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxr8skn9b85</guid>
+      <pubDate>Thu, 17 Dec 2026 07:33:04 GMT</pubDate>
+      <category>Market Insights</category>
+      <description>দেশের অন্যতম শীর্ষ মোবাইল আর্থিক সেবা প্রতিষ্ঠান নগদের ব্র্যান্ড অ্যাম্বাসেডর তথা পণ্যদূত হয়েছেন চিত্রনায়ক সিয়াম আহমেদ। এ নিয়ে তাঁর সঙ্গে নগদ একটি চুক্তি করেছে।</description>
+    </item>
     <item>
       <title>City Bank to raise Tk 1,200cr through green zero-coupon bonds</title>
       <link>https://www.voiceofstartup.bd/en/read/city-bank-to-raise-tk-1-200cr-through-green-zero-coupon-bonds</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 13:03:03 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Biman flight carrying 268 passengers to depart for Kuala Lumpur at 7:55pm</description>
-    </item>
-    <item>
-      <title>Biman check-in begins at Dhaka airport&#39;s third terminal</title>
-      <link>https://www.voiceofstartup.bd/en/read/biman-check-in-begins-at-dhaka-airport-s-third-terminal</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/biman-check-in-begins-at-dhaka-airport-s-third-terminal</guid>
-      <pubDate>Wed, 16 Dec 2026 13:02:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The 230,000-square-metre facility is designed to handle 12 million passengers annually, raising the airport’s total capacity to 20 million once fully operational.</description>
     </item>
   </channel>
 </rss>
