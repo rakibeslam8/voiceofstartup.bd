@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/per-capita-bank-credit-at-tk1-04-lakh-nationally-bb-governor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:35:04.522Z</news:publication_date>
+      <news:title>জাতীয়ভাবে মাথাপিছু ব্যাংক ঋণ ১.০৪ লাখ টাকা: বিবি গভর্নর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/per-capita-bank-credit-at-tk1-04-lakh-nationally-bb-governor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:35:04.522Z</news:publication_date>
+      <news:title>Per capita bank credit at Tk1.04 lakh nationally: BB governor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/adb-bangladesh-sign-795m-loans-to-improve-education-agriculture</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:34:04.513Z</news:publication_date>
+      <news:title>ADB, বাংলাদেশ শিক্ষা, কৃষির উন্নয়নে $795m ঋণ স্বাক্ষর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adb-bangladesh-sign-795m-loans-to-improve-education-agriculture</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:34:04.513Z</news:publication_date>
+      <news:title>ADB, Bangladesh sign $795m loans to improve education, agriculture</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxrhbxd2vtd</loc>
     <news:news>
       <news:publication>
