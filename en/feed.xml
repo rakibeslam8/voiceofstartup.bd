@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:02:04 GMT</lastBuildDate>
+    <item>
+      <title>An IMF mission is coming in January to discuss new loans, excluding the old loan program</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mxr5jjvtrkz</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxr5jjvtrkz</guid>
+      <pubDate>Thu, 17 Dec 2026 06:02:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The BNP government has moved away from the IMF loan program launched during the Awami League. A new loan program is being discussed.</description>
+    </item>
     <item>
       <title>India to gain tariff benefits for garments, leather and other sectors under EU free trade deal</title>
       <link>https://www.voiceofstartup.bd/en/read/post-mxr4gyzngeb</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 10:32:05 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Xi and Trump also exchanged views on issues related to Japan and the Korean Peninsula</description>
-    </item>
-    <item>
-      <title>When cyberattacks halt cargo: Why Bangladesh must secure its digital supply chains</title>
-      <link>https://www.voiceofstartup.bd/en/read/when-cyberattacks-halt-cargo-why-bangladesh-must-secure-its-digital-su</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/when-cyberattacks-halt-cargo-why-bangladesh-must-secure-its-digital-su</guid>
-      <pubDate>Wed, 16 Dec 2026 10:03:09 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>In an increasingly digital economy, disruption to information systems can quickly become disruption to trade</description>
     </item>
   </channel>
 </rss>

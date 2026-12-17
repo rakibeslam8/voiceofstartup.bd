@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:02:04 GMT</lastBuildDate>
+    <item>
+      <title>পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন</title>
+      <link>https://www.voiceofstartup.bd/read/post-mxr5jjvtrkz</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxr5jjvtrkz</guid>
+      <pubDate>Thu, 17 Dec 2026 06:02:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আওয়ামী লীগের সময় চালু আইএমএফের ঋণ কর্মসূচির মাঝপথ থেকে সরে এসেছে বিএনপি সরকার। নতুন ঋণ কর্মসূচি নিয়ে আলোচনা হচ্ছে।</description>
+    </item>
     <item>
       <title>ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত</title>
       <link>https://www.voiceofstartup.bd/read/post-mxr4gyzngeb</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 10:32:05 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>জাপান ও কোরীয় উপদ্বীপ-সংক্রান্ত বিষয় নিয়েও মতবিনিময় করেছেন সি চিন পিং ও ডোনাল্ড ট্রাম্প।</description>
-    </item>
-    <item>
-      <title>সাইবার হামলায় থমকে যেতে পারে পণ্য পরিবহন: ডিজিটাল সরবরাহব্যবস্থা সুরক্ষিত করতেই হবে বাংলাদেশকে</title>
-      <link>https://www.voiceofstartup.bd/read/when-cyberattacks-halt-cargo-why-bangladesh-must-secure-its-digital-su</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/when-cyberattacks-halt-cargo-why-bangladesh-must-secure-its-digital-su</guid>
-      <pubDate>Wed, 16 Dec 2026 10:03:09 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>ক্রমেই ডিজিটাল হয়ে ওঠা অর্থনীতিতে তথ্যব্যবস্থার বিঘ্ন দ্রুতই বাণিজ্যের বিঘ্নে রূপ নিতে পারে।</description>
     </item>
   </channel>
 </rss>
