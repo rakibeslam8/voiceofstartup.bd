@@ -1958,48 +1958,4 @@
       <news:title>The unseen rivers above us: How ultrasound is reshaping water harvesting</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/in-rare-move-australia-s-central-bank-pares-gold-reserves-as-others-bu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:03:05.025Z</news:publication_date>
-      <news:title>বিরল পদক্ষেপে সোনার রিজার্ভ কমাল অস্ট্রেলিয়ার কেন্দ্রীয় ব্যাংক, অন্যরা কিনছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/in-rare-move-australia-s-central-bank-pares-gold-reserves-as-others-bu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:03:05.025Z</news:publication_date>
-      <news:title>In rare move, Australia&#39;s central bank pares gold reserves as others buy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/meta-secretly-bought-and-destroyed-books-to-train-ai-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:02:04.496Z</news:publication_date>
-      <news:title>এআই প্রশিক্ষণে গোপনে বই কিনে ধ্বংস করেছে মেটা: প্রতিবেদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/meta-secretly-bought-and-destroyed-books-to-train-ai-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:02:04.496Z</news:publication_date>
-      <news:title>Meta secretly bought and destroyed books to train AI: report</news:title>
-    </news:news>
-  </url>
 </urlset>
