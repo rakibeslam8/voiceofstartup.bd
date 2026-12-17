@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-should-have-no-disputes-with-bbs-over-data-finance-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:02:05.737Z</news:publication_date>
+      <news:title>Govt should have no disputes with BBS over data: Finance minister</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-should-have-no-disputes-with-bbs-over-data-finance-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:02:05.737Z</news:publication_date>
+      <news:title>Govt should have no disputes with BBS over data: Finance minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxrf6ryucmr</loc>
     <news:news>
       <news:publication>
@@ -1934,28 +1956,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T11:32:05.381Z</news:publication_date>
       <news:title>External buffers remain steady, but tax shortfall and weak credit weigh on economy: MCCI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/cloudflare-chief-predicts-two-years-of-ai-security-disruption</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:02:03.761Z</news:publication_date>
-      <news:title>আগামী দুই বছর এআই-জনিত নিরাপত্তা বিপর্যয়ের আশঙ্কা ক্লাউডফ্লেয়ার প্রধানের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/cloudflare-chief-predicts-two-years-of-ai-security-disruption</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:02:03.761Z</news:publication_date>
-      <news:title>Cloudflare chief predicts two years of AI security disruption</news:title>
     </news:news>
   </url>
 </urlset>
