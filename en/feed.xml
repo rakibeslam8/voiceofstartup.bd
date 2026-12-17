@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:32:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:02:05 GMT</lastBuildDate>
+    <item>
+      <title>Chinese companies hunt for access to AI chips in cat-and-mouse game with US</title>
+      <link>https://www.voiceofstartup.bd/en/read/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-wi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-wi</guid>
+      <pubDate>Thu, 17 Dec 2026 04:02:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Tencent and Alibaba did not immediately respond to requests for comment.</description>
+    </item>
     <item>
       <title>Why does a Tk 25 crore wall stand in the way of mutual fund growth?</title>
       <link>https://www.voiceofstartup.bd/en/read/post-mxr06n60xra</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 10:02:11 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Unable to bear mounting losses, the government shut down the state-owned jute mills in 2020.</description>
-    </item>
-    <item>
-      <title>NZ fears massive cyber attack; asks citizens to prepare</title>
-      <link>https://www.voiceofstartup.bd/en/read/nz-fears-massive-cyber-attack-asks-citizens-to-prepare</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/nz-fears-massive-cyber-attack-asks-citizens-to-prepare</guid>
-      <pubDate>Wed, 16 Dec 2026 09:03:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>New Zealand has advised households to keep a few days&#39; worth of food, drinking water and other essentials, including cash, as the government steps up preparations for potential disruption from major cyber-attacks.</description>
     </item>
   </channel>
 </rss>

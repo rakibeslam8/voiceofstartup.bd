@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:32:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:02:05 GMT</lastBuildDate>
+    <item>
+      <title>Chinese companies hunt for access to AI chips in cat-and-mouse game with US</title>
+      <link>https://www.voiceofstartup.bd/read/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-wi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-wi</guid>
+      <pubDate>Thu, 17 Dec 2026 04:02:05 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>In the wake of US concerns about chipmaker Nvidia NVDA.O and new restrictions on China&#39;s access to AI chips that followed, Chinese companies have been seeking avenues — legal or…</description>
+    </item>
     <item>
       <title>মিউচুয়াল ফান্ডের বিকাশের পথে ২৫ কোটি টাকার দেয়াল কেন</title>
       <link>https://www.voiceofstartup.bd/read/post-mxr06n60xra</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 10:02:11 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>লোকসানের বোঝা বইতে না পেরে ২০২০ সালে রাষ্ট্রায়ত্ত পাটকল বন্ধ করে সরকার।</description>
-    </item>
-    <item>
-      <title>বড় সাইবার হামলার শঙ্কায় নাগরিকদের প্রস্তুত থাকতে বলল নিউজিল্যান্ড</title>
-      <link>https://www.voiceofstartup.bd/read/nz-fears-massive-cyber-attack-asks-citizens-to-prepare</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nz-fears-massive-cyber-attack-asks-citizens-to-prepare</guid>
-      <pubDate>Wed, 16 Dec 2026 09:03:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>বড় ধরনের সাইবার হামলায় সেবা ব্যাহত হতে পারে, এমন আশঙ্কায় প্রস্তুতি জোরদার করছে নিউজিল্যান্ড সরকার। পরিবারগুলোকে কয়েক দিনের খাবার, পানীয় জল ও নগদ অর্থসহ জরুরি সামগ্রী মজুত রাখার পরামর্শ দেওয়া হয়েছে।</description>
     </item>
   </channel>
 </rss>
