@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:34:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:02:07 GMT</lastBuildDate>
+    <item>
+      <title>বিদেশে বাংলাদেশি মিশনে কর্মরতদের জরুরি দেশে ফেরার সুবিধা নিয়ে নতুন নির্দেশনা</title>
+      <link>https://www.voiceofstartup.bd/read/new-instructions-on-emergency-return-facility-for-bangladeshi-mission</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/new-instructions-on-emergency-return-facility-for-bangladeshi-mission</guid>
+      <pubDate>Thu, 17 Dec 2026 17:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অর্থ বিভাগের নির্দেশনা</description>
+    </item>
     <item>
       <title>সেন্ট্রাল ডিপোজিটরি বাংলাদেশের চেয়ারম্যান তপন চৌধুরী পুনঃনির্বাচিত</title>
       <link>https://www.voiceofstartup.bd/read/tapan-chowdhury-re-elected-chairman-of-central-depository-bangladesh</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 07:02:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>গত ১৫ ডিসেম্বরের সভায় এ প্রস্তাবে সম্মতি দেয় বেসরকারি খাতের ব্যাংকটির পরিচালনা পর্ষদ।</description>
-    </item>
-    <item>
-      <title>এআই নিয়ে উদ্বেগ: চাকরি হারানোর ভয় ছাড়িয়ে এখন অস্তিত্বের শঙ্কা</title>
-      <link>https://www.voiceofstartup.bd/read/ai-anxiety-moves-from-layoff-worries-to-existential-fears</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-anxiety-moves-from-layoff-worries-to-existential-fears</guid>
-      <pubDate>Thu, 17 Dec 2026 06:33:05 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>মনোরোগবিদ ও থেরাপিস্টরা বলছেন, এআইয়ের কারণে পেশায় অপ্রাসঙ্গিক হয়ে পড়া, আর্থিক প্রতারণা এবং সমাজের ভয়াবহ পরিণতি নিয়ে মানুষের উদ্বেগ বাড়ছে। কর্মক্ষেত্রে নতুন এআই টুলের সঙ্গে খাপ খাওয়াতে গিয়ে বাড়ছে মানসিক চাপও।</description>
     </item>
   </channel>
 </rss>
