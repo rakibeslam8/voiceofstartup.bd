@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxqy1hmnqff</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:32:04.275Z</news:publication_date>
+      <news:title>বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxqy1hmnqff</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:32:04.275Z</news:publication_date>
+      <news:title>The number of billionaires has reached 3 thousand, with Elon Musk at the top</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/oil-rebounds-slightly</loc>
     <news:news>
       <news:publication>
@@ -1956,28 +1978,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T04:02:05.960Z</news:publication_date>
       <news:title>The jobs in the AI line of fire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:32:16.881Z</news:publication_date>
-      <news:title>সোনা বন্ধক রেখে ভারতের অর্থনীতি বাঁচানোর গল্প নিয়ে সিনেমা ‘গভর্নর’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-movie-governor-is-about-the-story-of-saving-india-s-economy-by-ple</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:32:16.881Z</news:publication_date>
-      <news:title>&#39;Governor&#39;: A film on how India pledged gold to save its economy</news:title>
     </news:news>
   </url>
 </urlset>
