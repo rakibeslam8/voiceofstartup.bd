@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:32:03 GMT</lastBuildDate>
+    <item>
+      <title>মিউচুয়াল ফান্ডের বিকাশের পথে ২৫ কোটি টাকার দেয়াল কেন</title>
+      <link>https://www.voiceofstartup.bd/read/post-mxr06n60xra</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxr06n60xra</guid>
+      <pubDate>Thu, 17 Dec 2026 03:32:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অভিমত</description>
+    </item>
     <item>
       <title>বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক</title>
       <link>https://www.voiceofstartup.bd/read/post-mxqy1hmnqff</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 09:03:04 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>বড় ধরনের সাইবার হামলায় সেবা ব্যাহত হতে পারে, এমন আশঙ্কায় প্রস্তুতি জোরদার করছে নিউজিল্যান্ড সরকার। পরিবারগুলোকে কয়েক দিনের খাবার, পানীয় জল ও নগদ অর্থসহ জরুরি সামগ্রী মজুত রাখার পরামর্শ দেওয়া হয়েছে।</description>
-    </item>
-    <item>
-      <title>ব্যাংক অব ইংল্যান্ডের সিদ্ধান্তের আগে যুক্তরাজ্যে মূল্যস্ফীতি অপরিবর্তিত</title>
-      <link>https://www.voiceofstartup.bd/read/uk-inflation-steady-ahead-of-bank-of-england-decision</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/uk-inflation-steady-ahead-of-bank-of-england-decision</guid>
-      <pubDate>Wed, 16 Dec 2026 09:02:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>জ্বালানি তেলের দাম কমায় পোশাক ও খাদ্যের বাড়তি ব্যয়ের চাপ অনেকটা সামাল দেওয়া গেছে।</description>
     </item>
   </channel>
 </rss>
