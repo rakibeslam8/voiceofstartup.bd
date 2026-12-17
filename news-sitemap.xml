@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/tk-85cr-pulled-out-suspiciously-mercantile-bank-blames-blankets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:40:43.136Z</news:publication_date>
+      <news:title>সন্দেহজনকভাবে ৮৫ কোটি টাকা উত্তোলন, দোষারোপ করা হচ্ছে কম্বলের ওপর, বলছে মার্কেটাইল ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tk-85cr-pulled-out-suspiciously-mercantile-bank-blames-blankets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:40:43.136Z</news:publication_date>
+      <news:title>Tk 85cr pulled out suspiciously, Mercantile Bank blames blankets</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/rules-of-origin-tariffs-discussed-in-eu-fta-talks</loc>
     <news:news>
       <news:publication>
