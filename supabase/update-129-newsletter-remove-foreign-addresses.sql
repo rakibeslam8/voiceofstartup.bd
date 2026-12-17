@@ -11,3 +11,8 @@ where status = 'active' and source = 'import' and (
   or split_part(lower(email), '@', 2) ~ '^hotmail\.(fr|de|it|es|co\.uk)$');
 -- To undo: update public.subscribers set status='active' where status='unsubscribed' and source='import' and <same rule>;
 --   (only for people who did not click Unsubscribe themselves — check unsubscribed_at if that column is set)
+
+-- Later the same day the owner said: "don't touch the newest 300, do the clean-up on the older ones".
+-- So the 95 addresses marked above that fell inside the 300 newest (by created_at) were put back to 'active',
+-- and one address with a mistyped domain (gmail spelled wrong) was marked 'unsubscribed'.
+-- Final: active 1,370, unsubscribed 94 (older addresses only; the 300 newest are untouched).
