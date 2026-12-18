@@ -1826,48 +1826,4 @@
       <news:title>Is AI stifling future leaders?</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/rooftop-solar-dominates-bb-s-green-refinance-scheme</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:34:07.236Z</news:publication_date>
-      <news:title>বাংলাদেশ ব্যাংকের সবুজ পুনঃঅর্থায়ন স্কিমে ছাদে সৌরবিদ্যুতের দাপট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/rooftop-solar-dominates-bb-s-green-refinance-scheme</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:34:07.236Z</news:publication_date>
-      <news:title>Rooftop solar dominates BB’s green refinance scheme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/islamic-banks-losing-ground-in-remittance-market</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:33:06.783Z</news:publication_date>
-      <news:title>প্রবাসী আয়ের বাজারে পিছিয়ে পড়ছে ইসলামি ব্যাংকগুলো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/islamic-banks-losing-ground-in-remittance-market</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:33:06.783Z</news:publication_date>
-      <news:title>Islamic banks losing ground in remittance market</news:title>
-    </news:news>
-  </url>
 </urlset>
