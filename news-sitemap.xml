@@ -2090,26 +2090,4 @@
       <news:title>Nvidia shares down 50%, or almost $2.9 tn, from peak</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gold-prices-hit-record-highs-this-year-then-36-fall-what-will-happen-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:02:07.113Z</news:publication_date>
-      <news:title>সোনার দাম এ বছর ইতিহাসে সর্বোচ্চ, তারপর ৩৬% দরপতন, ২০২৭ সালে কী হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gold-prices-hit-record-highs-this-year-then-36-fall-what-will-happen-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:02:07.113Z</news:publication_date>
-      <news:title>Gold hit record high this year, then fell 36%: what lies ahead in 2027?</news:title>
-    </news:news>
-  </url>
 </urlset>
