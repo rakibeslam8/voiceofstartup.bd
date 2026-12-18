@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/board-of-directors-of-padma-bank-dissolved-administrator-appointed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:32:06.344Z</news:publication_date>
+      <news:title>পদ্মা ব্যাংকের পরিচালনা পর্ষদ বিলুপ্ত, প্রশাসক নিয়োগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/board-of-directors-of-padma-bank-dissolved-administrator-appointed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:32:06.344Z</news:publication_date>
+      <news:title>Board of Directors of Padma Bank dissolved, Administrator appointed</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cenbank-dissolves-padma-bank-board-appoints-administrator</loc>
     <news:news>
       <news:publication>
@@ -1846,28 +1868,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T17:02:09.846Z</news:publication_date>
       <news:title>Basic trousers and T-shirts make up nearly half of apparel exports as high-end share slips</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:32:07.591Z</news:publication_date>
-      <news:title>শাহজালালের তৃতীয় টার্মিনাল বাংলাদেশের ভবিষ্যতের জন্য বিনিয়োগ: রাষ্ট্রপতি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/hsia-terminal-3-is-an-investment-in-bangladesh-s-future-president</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:32:07.591Z</news:publication_date>
-      <news:title>HSIA Terminal 3 is an investment in Bangladesh&#39;s future: President</news:title>
     </news:news>
   </url>
 </urlset>
