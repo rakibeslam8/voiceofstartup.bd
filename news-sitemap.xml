@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cryptocurrency-theft-of-9-billion-dollars-in-one-year-who-is-behind-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:02:12.834Z</news:publication_date>
+      <news:title>এক বছরেই ৯০০ কোটি ডলারের ক্রিপ্টোকারেন্সি চুরি, পেছনে কারা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cryptocurrency-theft-of-9-billion-dollars-in-one-year-who-is-behind-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:02:12.834Z</news:publication_date>
+      <news:title>Cryptocurrency theft of 9 billion dollars in one year, who is behind it?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/board-of-directors-of-padma-bank-dissolved-administrator-appointed</loc>
     <news:news>
       <news:publication>
@@ -1846,28 +1868,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T18:33:06.783Z</news:publication_date>
       <news:title>Islamic banks losing ground in remittance market</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/almost-half-of-apparel-exports-are-cheap-trousers-and-t-shirts-the-sha</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:02:09.846Z</news:publication_date>
-      <news:title>পোশাক রপ্তানির প্রায় অর্ধেকই সস্তা ট্রাউজার ও টি–শার্ট, উচ্চমূল্যের পণ্যের হিস্যা কমেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/almost-half-of-apparel-exports-are-cheap-trousers-and-t-shirts-the-sha</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:02:09.846Z</news:publication_date>
-      <news:title>Basic trousers and T-shirts make up nearly half of apparel exports as high-end share slips</news:title>
     </news:news>
   </url>
 </urlset>

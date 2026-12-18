@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:02:12 GMT</lastBuildDate>
+    <item>
+      <title>এক বছরেই ৯০০ কোটি ডলারের ক্রিপ্টোকারেন্সি চুরি, পেছনে কারা</title>
+      <link>https://www.voiceofstartup.bd/read/cryptocurrency-theft-of-9-billion-dollars-in-one-year-who-is-behind-it</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cryptocurrency-theft-of-9-billion-dollars-in-one-year-who-is-behind-it</guid>
+      <pubDate>Fri, 18 Dec 2026 17:02:12 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>চলতি বছর ক্রিপ্টোকারেন্সি চুরি দ্বিগুণের বেশি বেড়ে রেকর্ড ৯০০ কোটি ডলারে পৌঁছেছে। এসব চুরির পেছনে উত্তর কোরিয়ার হ্যাকারদের বড় ভূমিকা রয়েছে বলে অভিযোগ।</description>
+    </item>
     <item>
       <title>পদ্মা ব্যাংকের পরিচালনা পর্ষদ বিলুপ্ত, প্রশাসক নিয়োগ</title>
       <link>https://www.voiceofstartup.bd/read/board-of-directors-of-padma-bank-dissolved-administrator-appointed</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 18:35:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ন্যাশনাল বোর্ড অফ রেভিনিউ (NBR) কাস্টমস অপারেশনে অটোমেটেড রিস্ক ম্যানেজমেন্ট সিস্টেম (ARMS) ব্যবহার করার জন্য স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (SOPs) জারি করেছে, যার লক্ষ্য কার্গো স্ক্রীনিং উন্নত করা এবং পণ্যের ক্লিয়ারেন্স ত্বরান্বিত করা।</description>
-    </item>
-    <item>
-      <title>প্রকৃত কোম্পানির মালিকদের ফাঁস করতে শক্তিশালী আইন চায় টিআইবি</title>
-      <link>https://www.voiceofstartup.bd/read/tib-wants-stronger-law-to-expose-real-company-owners</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/tib-wants-stronger-law-to-expose-real-company-owners</guid>
-      <pubDate>Thu, 17 Dec 2026 18:34:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ট্রান্সপারেন্সি ইন্টারন্যাশনাল বাংলাদেশ (টিআইবি) গতকাল সরকারকে একটি পাবলিক রেজিস্টার সহ একটি স্বতন্ত্র আইন প্রণয়ন করার আহ্বান জানিয়েছিল যে চূড়ান্তভাবে কে কোম্পানির মালিক তা প্রকাশ করার জন্য, খসড়া কোম্পানি আইন, ২০২৬ শুধুমাত্র আংশিকভাবে এই সমস্যাটির সমাধান করে।</description>
     </item>
   </channel>
 </rss>
