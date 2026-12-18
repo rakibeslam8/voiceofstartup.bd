@@ -1980,48 +1980,4 @@
       <news:title>UK inflation steady ahead of Bank of England decision</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/g20-leaders-press-for-ai-rules-as-trump-backs-industry-self-policing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:03:09.636Z</news:publication_date>
-      <news:title>এআই নিয়ন্ত্রণে বিধি চান জি২০ নেতারা, শিল্পের আত্মনিয়ন্ত্রণের পক্ষে ট্রাম্প</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/g20-leaders-press-for-ai-rules-as-trump-backs-industry-self-policing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:03:09.636Z</news:publication_date>
-      <news:title>G20 leaders press for AI rules as Trump backs industry self-policing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-raises-its-estimate-of-catastrophic-ai-risk-citing-unrelease</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:02:06.091Z</news:publication_date>
-      <news:title>অপ্রকাশিত মডেলের সক্ষমতা দেখে এআইয়ের বিপর্যয় ঝুঁকির মূল্যায়ন বাড়াল অ্যানথ্রপিক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-raises-its-estimate-of-catastrophic-ai-risk-citing-unrelease</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:02:06.091Z</news:publication_date>
-      <news:title>Anthropic raises its estimate of catastrophic AI risk, citing unreleased model</news:title>
-    </news:news>
-  </url>
 </urlset>
