@@ -1870,26 +1870,4 @@
       <news:title>Khalilur Rahman elected chairman of Al-Arafah Islami Bank</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/after-two-centuries-the-design-of-the-euro-notes-is-changing-what-will</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:32:07.756Z</news:publication_date>
-      <news:title>দুই যুগ পর বদলে যাচ্ছে ইউরোর নোটের নকশা, নতুন নোটে কী থাকছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/after-two-centuries-the-design-of-the-euro-notes-is-changing-what-will</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:32:07.756Z</news:publication_date>
-      <news:title>Euro banknotes get first major redesign in two decades: What the new notes will show</news:title>
-    </news:news>
-  </url>
 </urlset>
