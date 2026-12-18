@@ -1562,48 +1562,4 @@
       <news:title>World&#39;s billionaire count tops 3,000, Elon Musk leads</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/oil-rebounds-slightly</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:33:02.225Z</news:publication_date>
-      <news:title>তেলের দাম কিছুটা ঘুরে দাঁড়াল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/oil-rebounds-slightly</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:33:02.225Z</news:publication_date>
-      <news:title>Oil rebounds slightly</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brazil-canada-push-ahead-with-bilateral-trade-deal-talks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:32:16.894Z</news:publication_date>
-      <news:title>দ্বিপক্ষীয় বাণিজ্য চুক্তি নিয়ে আলোচনায় এগোচ্ছে ব্রাজিল ও কানাডা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brazil-canada-push-ahead-with-bilateral-trade-deal-talks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:32:16.894Z</news:publication_date>
-      <news:title>Brazil, Canada push ahead with bilateral trade deal talks</news:title>
-    </news:news>
-  </url>
 </urlset>
