@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cenbank-pushes-banks-to-expand-sme-and-retail-loans-asks-for-time-boun</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:33:16.385Z</news:publication_date>
+      <news:title>সেনব্যাঙ্ক ব্যাংকগুলিকে এসএমই এবং খুচরা ঋণ সম্প্রসারণের জন্য চাপ দেয়, সময়সীমাবদ্ধ কর্ম পরিকল্পনার জন্য বলে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cenbank-pushes-banks-to-expand-sme-and-retail-loans-asks-for-time-boun</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:33:16.385Z</news:publication_date>
+      <news:title>Cenbank pushes banks to expand SME and retail loans, asks for time-bound action plan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/theranos-founder-elizabeth-holmes-moves-to-vacate-fraud-convictions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:32:07.294Z</news:publication_date>
+      <news:title>থেরানোসের প্রতিষ্ঠাতা এলিজাবেথ হোমস প্রতারণার অভিযোগ থেকে সরে এসেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/theranos-founder-elizabeth-holmes-moves-to-vacate-fraud-convictions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:32:07.294Z</news:publication_date>
+      <news:title>Theranos founder Elizabeth Holmes moves to vacate fraud convictions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dutch-bangla-tops-in-debit-cards-citibank-in-credit-followed-by-kara</loc>
     <news:news>
       <news:publication>
