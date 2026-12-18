@@ -2002,26 +2002,4 @@
       <news:title>Gold hit record high this year, then fell 36%: what lies ahead in 2027?</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/from-a-war-torn-country-to-an-economy-of-501-billion-dollars-how-much</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T02:32:13.272Z</news:publication_date>
-      <news:title>যুদ্ধবিধ্বস্ত দেশ থেকে ৫০১ বিলিয়ন ডলারের অর্থনীতি, কোন খাতে কত এগোল বাংলাদেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/from-a-war-torn-country-to-an-economy-of-501-billion-dollars-how-much</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T02:32:13.272Z</news:publication_date>
-      <news:title>From war-ravaged nation to $501bn economy: how far Bangladesh has come, sector by sector</news:title>
-    </news:news>
-  </url>
 </urlset>
