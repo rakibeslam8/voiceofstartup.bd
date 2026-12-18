@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/in-jhenaidah-villages-jaggery-survives-but-a-way-of-life-fades</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:32:07.276Z</news:publication_date>
+      <news:title>ঝিনাইদহের গ্রামগুলোতে গুড় টিকে থাকলেও জীবনযাপনের একটি উপায় বিবর্ণ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/in-jhenaidah-villages-jaggery-survives-but-a-way-of-life-fades</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:32:07.276Z</news:publication_date>
+      <news:title>In Jhenaidah villages, jaggery survives but a way of life fades</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/old-dhaka-still-awaits-relocation-chemical-businesses-as-fire-risks-mo</loc>
     <news:news>
       <news:publication>
@@ -2066,28 +2088,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T07:02:11.292Z</news:publication_date>
       <news:title>How Bangladesh phased out Pakistani currency after independence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nvidia-shares-down-50-or-almost-2-9-tn-from-peak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:32:05.031Z</news:publication_date>
-      <news:title>সর্বোচ্চ অবস্থান থেকে ৫০% দর হারাল এনভিডিয়া, উধাও প্রায় ২.৯ ট্রিলিয়ন ডলার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nvidia-shares-down-50-or-almost-2-9-tn-from-peak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:32:05.031Z</news:publication_date>
-      <news:title>Nvidia shares down 50%, or almost $2.9 tn, from peak</news:title>
     </news:news>
   </url>
 </urlset>

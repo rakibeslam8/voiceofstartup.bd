@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:32:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:32:07 GMT</lastBuildDate>
+    <item>
+      <title>ঝিনাইদহের গ্রামগুলোতে গুড় টিকে থাকলেও জীবনযাপনের একটি উপায় বিবর্ণ</title>
+      <link>https://www.voiceofstartup.bd/read/in-jhenaidah-villages-jaggery-survives-but-a-way-of-life-fades</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/in-jhenaidah-villages-jaggery-survives-but-a-way-of-life-fades</guid>
+      <pubDate>Fri, 18 Dec 2026 06:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>একটি লালিত শীতের ঐতিহ্য গ্রামীণ পরিবারগুলি থেকে ধীরে ধীরে বিলুপ্ত হয়ে যাচ্ছে, এমনকি বাণিজ্যিক উৎপাদন অব্যাহত থাকলেও</description>
+    </item>
     <item>
       <title>পুরান ঢাকা এখনও স্থানান্তরের অপেক্ষায় রয়েছে রাসায়নিক ব্যবসায়, কারণ আগুনের ঝুঁকি বাড়ছে</title>
       <link>https://www.voiceofstartup.bd/read/old-dhaka-still-awaits-relocation-chemical-businesses-as-fire-risks-mo</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 14:33:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>স্কয়ার ফার্মাসিউটিক্যালস পিএলসি ৩০ জুন, ২০২৬-এ শেষ হওয়া বছরের জন্য ১৩০ শতাংশ নগদ লভ্যাংশ ঘোষণা করেছে।</description>
-    </item>
-    <item>
-      <title>শিক্ষা, কৃষি, পানি ও রেলসেবায় প্রায় ৮০ কোটি ডলার দিচ্ছে এডিবি</title>
-      <link>https://www.voiceofstartup.bd/read/post-mxrnrgd9sb8</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxrnrgd9sb8</guid>
-      <pubDate>Thu, 17 Dec 2026 14:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আজ বৃহস্পতিবার ঢাকায় বাংলাদেশ সরকার ও এডিবির মধ্যে এ বিষয়ে চারটি ঋণচুক্তি সই হয়েছে।</description>
     </item>
   </channel>
 </rss>
