@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:33:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:32:05 GMT</lastBuildDate>
+    <item>
+      <title>সরকার নতুন অর্থনৈতিক সীমান্ত হিসেবে &#39;সৃজনশীল অর্থনীতি&#39; গড়ে তুলতে চায়: ফিনমিন</title>
+      <link>https://www.voiceofstartup.bd/read/govt-wants-to-build-creative-economy-as-new-economic-frontier-finmin</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-wants-to-build-creative-economy-as-new-economic-frontier-finmin</guid>
+      <pubDate>Fri, 18 Dec 2026 15:32:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>তিনি বলেন, অর্থ মন্ত্রণালয় সঙ্গীত, সংস্কৃতি, চলচ্চিত্র এবং অন্যান্য সৃজনশীল খাতকে অর্থনৈতিকভাবে লাভজনক করার চেষ্টা করছে।</description>
+    </item>
     <item>
       <title>বাংলাদেশ-উত্থাপিত প্রতিষ্ঠাতার ইউএস হেলথ এআই উদ্যোগ $৭০ মিলিয়ন সুরক্ষিত করেছে</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-raised-founder-s-us-health-ai-venture-secures-70-million</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 17:32:08 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আইওএমের তথ্য</description>
-    </item>
-    <item>
-      <title>বিদেশে বাংলাদেশি মিশনে কর্মরতদের জরুরি দেশে ফেরার সুবিধা নিয়ে নতুন নির্দেশনা</title>
-      <link>https://www.voiceofstartup.bd/read/new-instructions-on-emergency-return-facility-for-bangladeshi-mission</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/new-instructions-on-emergency-return-facility-for-bangladeshi-mission</guid>
-      <pubDate>Thu, 17 Dec 2026 17:02:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>অর্থ বিভাগের নির্দেশনা</description>
     </item>
   </channel>
 </rss>

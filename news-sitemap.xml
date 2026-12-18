@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-wants-to-build-creative-economy-as-new-economic-frontier-finmin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:32:05.351Z</news:publication_date>
+      <news:title>সরকার নতুন অর্থনৈতিক সীমান্ত হিসেবে &#39;সৃজনশীল অর্থনীতি&#39; গড়ে তুলতে চায়: ফিনমিন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-wants-to-build-creative-economy-as-new-economic-frontier-finmin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:32:05.351Z</news:publication_date>
+      <news:title>Govt wants to build &#39;creative economy&#39; as new economic frontier: FinMin</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-raised-founder-s-us-health-ai-venture-secures-70-million</loc>
     <news:news>
       <news:publication>
