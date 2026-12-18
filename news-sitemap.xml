@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/old-dhaka-still-awaits-relocation-chemical-businesses-as-fire-risks-mo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:32:09.473Z</news:publication_date>
+      <news:title>পুরান ঢাকা এখনও স্থানান্তরের অপেক্ষায় রয়েছে রাসায়নিক ব্যবসায়, কারণ আগুনের ঝুঁকি বাড়ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/old-dhaka-still-awaits-relocation-chemical-businesses-as-fire-risks-mo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:32:09.473Z</news:publication_date>
+      <news:title>Old Dhaka still awaits relocation chemical businesses as fire risks mount</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-growth-in-expatriate-income-is-67-percent-in-a-span-of-five-years</loc>
     <news:news>
       <news:publication>
