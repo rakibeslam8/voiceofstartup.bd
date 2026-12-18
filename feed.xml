@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:33:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:02:11 GMT</lastBuildDate>
+    <item>
+      <title>পাঁচ বছরের ব্যবধানে প্রবাসী আয়ে প্রবৃদ্ধি ৬৭ শতাংশ</title>
+      <link>https://www.voiceofstartup.bd/read/the-growth-in-expatriate-income-is-67-percent-in-a-span-of-five-years</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-growth-in-expatriate-income-is-67-percent-in-a-span-of-five-years</guid>
+      <pubDate>Fri, 18 Dec 2026 05:02:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অর্থবছরের প্রথম পাঁচ মাস</description>
+    </item>
     <item>
       <title>সেনব্যাঙ্ক ব্যাংকগুলিকে এসএমই এবং খুচরা ঋণ সম্প্রসারণের জন্য চাপ দেয়, সময়সীমাবদ্ধ কর্ম পরিকল্পনার জন্য বলে</title>
       <link>https://www.voiceofstartup.bd/read/cenbank-pushes-banks-to-expand-sme-and-retail-loans-asks-for-time-boun</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 14:03:02 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>অ্যাপল চুপচাপ তার ভিশন প্রো হেডসেটটি তার নিজস্ব দোকানে চালাতে দিচ্ছে, এটি বিক্রি হওয়ার তিন বছরেরও কম সময় পরে, একজন খুচরা কর্মচারী ব্লুমবার্গকে বলেছিল যে ডিভাইসটি &quot;সত্যিই একটি মৃত পণ্যের মতো মনে হচ্ছে&quot;।</description>
-    </item>
-    <item>
-      <title>অ্যাসেট প্রকল্প: প্রায় ৭৮ হাজার প্রশিক্ষণার্থীর অর্ধেকের বেশি নারী</title>
-      <link>https://www.voiceofstartup.bd/read/post-mxrmou29jch</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxrmou29jch</guid>
-      <pubDate>Thu, 17 Dec 2026 14:02:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>মোট প্রশিক্ষণার্থীর মধ্যে ৪২ হাজার ৩২৭ জনই নারী। এটি মোট প্রশিক্ষণার্থীর ৫৪ দশমিক ৫ শতাংশ।</description>
     </item>
   </channel>
 </rss>
