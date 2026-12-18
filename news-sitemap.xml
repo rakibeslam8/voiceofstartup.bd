@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/whose-interest-is-the-us-protecting-by-banning-chinese-car-imports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:32:08.612Z</news:publication_date>
+      <news:title>চীনা গাড়ি আমদানি নিষিদ্ধ করে কার স্বার্থ রক্ষা করছে যুক্তরাষ্ট্র</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/whose-interest-is-the-us-protecting-by-banning-chinese-car-imports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:32:08.612Z</news:publication_date>
+      <news:title>Whose interest is the US protecting by banning Chinese car imports?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/in-jhenaidah-villages-jaggery-survives-but-a-way-of-life-fades</loc>
     <news:news>
       <news:publication>
@@ -2000,72 +2022,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T08:02:06.091Z</news:publication_date>
       <news:title>Anthropic raises its estimate of catastrophic AI risk, citing unreleased model</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-enters-2027-with-upper-hand-as-us-trade-tensions-rumble-on</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:34:07.356Z</news:publication_date>
-      <news:title>বাণিজ্য উত্তেজনার মধ্যেই সুবিধাজনক অবস্থানে থেকে ২০২৭ সালে পা রাখছে চীন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-enters-2027-with-upper-hand-as-us-trade-tensions-rumble-on</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:34:07.356Z</news:publication_date>
-      <news:title>China enters 2027 with upper hand as US trade tensions rumble on</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-is-openai-s-skydive-and-how-does-it-work</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:33:07.376Z</news:publication_date>
-      <news:title>ওপেনএআইয়ের ‘স্কাইডাইভ’ কী, কীভাবে কাজ করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-is-openai-s-skydive-and-how-does-it-work</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:33:07.376Z</news:publication_date>
-      <news:title>What is OpenAI&#39;s Skydive, and how does it work?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-needs-faster-carbon-market-rollout-environment-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:32:04.857Z</news:publication_date>
-      <news:title>দেশে দ্রুত কার্বন বাজার কার্যকর করা দরকার: পরিবেশমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-needs-faster-carbon-market-rollout-environment-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:32:04.857Z</news:publication_date>
-      <news:title>Bangladesh needs faster carbon market rollout: environment minister</news:title>
     </news:news>
   </url>
 </urlset>
