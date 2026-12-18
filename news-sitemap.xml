@@ -1936,48 +1936,4 @@
       <news:title>China, US agree to cooperate in chip sector</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/when-cyberattacks-halt-cargo-why-bangladesh-must-secure-its-digital-su</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:03:09.425Z</news:publication_date>
-      <news:title>সাইবার হামলায় থমকে যেতে পারে পণ্য পরিবহন: ডিজিটাল সরবরাহব্যবস্থা সুরক্ষিত করতেই হবে বাংলাদেশকে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/when-cyberattacks-halt-cargo-why-bangladesh-must-secure-its-digital-su</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:03:09.425Z</news:publication_date>
-      <news:title>When cyberattacks halt cargo: Why Bangladesh must secure its digital supply chains</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bjmc-will-lease-4-jute-mills-of-133-acres-of-land</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:02:11.760Z</news:publication_date>
-      <news:title>১৩৩ একর জমির ৪ পাটকল ইজারা দেবে বিজেএমসি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bjmc-will-lease-4-jute-mills-of-133-acres-of-land</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:02:11.760Z</news:publication_date>
-      <news:title>BJMC to lease out four jute mills spanning 133 acres</news:title>
-    </news:news>
-  </url>
 </urlset>
