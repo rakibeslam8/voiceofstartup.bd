@@ -2068,26 +2068,4 @@
       <news:title>Bangladesh needs faster carbon market rollout: environment minister</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-pakistani-currency-was-abolished-after-independence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:02:11.292Z</news:publication_date>
-      <news:title>স্বাধীনতার পর পাকিস্তানি মুদ্রা যেভাবে বাতিল হয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-pakistani-currency-was-abolished-after-independence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:02:11.292Z</news:publication_date>
-      <news:title>How Bangladesh phased out Pakistani currency after independence</news:title>
-    </news:news>
-  </url>
 </urlset>
