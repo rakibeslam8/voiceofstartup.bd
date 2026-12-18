@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/33-brands-of-banned-pesticides-found-in-use-in-satkhira-study</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:33:05.731Z</news:publication_date>
+      <news:title>সাতক্ষীরায় ৩৩ ব্র্যান্ডের নিষিদ্ধ কীটনাশক পাওয়া গেছে: গবেষণা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/33-brands-of-banned-pesticides-found-in-use-in-satkhira-study</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:33:05.731Z</news:publication_date>
+      <news:title>33 brands of banned pesticides found in use in Satkhira: Study</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-secondhand-clothing-market-is-growing-abroad-what-is-the-message-f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:32:10.780Z</news:publication_date>
+      <news:title>বিদেশে পুরোনো পোশাকের বাজার বড় হচ্ছে, বাংলাদেশের জন্য বার্তা কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-secondhand-clothing-market-is-growing-abroad-what-is-the-message-f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:32:10.780Z</news:publication_date>
+      <news:title>The secondhand clothing market is growing abroad, what is the message for Bangladesh?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/whose-interest-is-the-us-protecting-by-banning-chinese-car-imports</loc>
     <news:news>
       <news:publication>
