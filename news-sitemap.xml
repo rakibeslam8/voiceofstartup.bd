@@ -1892,48 +1892,4 @@
       <news:title>Euro banknotes get first major redesign in two decades: What the new notes will show</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/check-in-for-first-commercial-flight-begins-at-3rd-terminal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:03:03.073Z</news:publication_date>
-      <news:title>তৃতীয় টার্মিনালে প্রথম বাণিজ্যিক ফ্লাইটের চেক-ইন শুরু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/check-in-for-first-commercial-flight-begins-at-3rd-terminal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:03:03.073Z</news:publication_date>
-      <news:title>Check-in for first commercial flight begins at 3rd Terminal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/biman-check-in-begins-at-dhaka-airport-s-third-terminal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:02:06.300Z</news:publication_date>
-      <news:title>ঢাকা বিমানবন্দরের তৃতীয় টার্মিনালে বিমানের চেক-ইন শুরু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/biman-check-in-begins-at-dhaka-airport-s-third-terminal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:02:06.300Z</news:publication_date>
-      <news:title>Biman check-in begins at Dhaka airport&#39;s third terminal</news:title>
-    </news:news>
-  </url>
 </urlset>
