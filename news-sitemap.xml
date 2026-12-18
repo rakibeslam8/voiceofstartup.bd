@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/52-expatriate-cips-are-from-chattogram-region-who-are-they</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T11:32:07.720Z</news:publication_date>
+      <news:title>প্রবাসী সিআইপির ৫২ জনই চট্টগ্রাম অঞ্চলের, তাঁরা কারা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/52-expatriate-cips-are-from-chattogram-region-who-are-they</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T11:32:07.720Z</news:publication_date>
+      <news:title>52 expatriate CIPs are from Chattogram region, who are they?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/33-brands-of-banned-pesticides-found-in-use-in-satkhira-study</loc>
     <news:news>
       <news:publication>
@@ -1890,28 +1912,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T12:32:06.328Z</news:publication_date>
       <news:title>Arriving Bangladeshi e-passport holders to get automated immigration at Dhaka airport’s third terminal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-businessmen-write-to-the-prime-minister-to-release-the-workers-deta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T11:32:07.024Z</news:publication_date>
-      <news:title>মজুরি আন্দোলনে আটক শ্রমিকদের মুক্তি দিতে প্রধানমন্ত্রীকে চিঠি যুক্তরাষ্ট্রের ব্যবসায়ীদের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-businessmen-write-to-the-prime-minister-to-release-the-workers-deta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T11:32:07.024Z</news:publication_date>
-      <news:title>US industry groups urge PM to free workers held over wage protests</news:title>
     </news:news>
   </url>
 </urlset>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:32:07 GMT</lastBuildDate>
+    <item>
+      <title>প্রবাসী সিআইপির ৫২ জনই চট্টগ্রাম অঞ্চলের, তাঁরা কারা</title>
+      <link>https://www.voiceofstartup.bd/read/52-expatriate-cips-are-from-chattogram-region-who-are-they</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/52-expatriate-cips-are-from-chattogram-region-who-are-they</guid>
+      <pubDate>Fri, 18 Dec 2026 11:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্যবসাসংক্রান্ত ভ্রমণে আকাশ, রেল, সড়ক ও নৌপথে বিভিন্ন যানবাহনে আসন সংরক্ষণের ক্ষেত্রে অগ্রাধিকার পাবেন নির্বাচিত প্রবাসী সিআইপিরা। তাঁরা বিমানবন্দরে ভিআইপি লাউঞ্জ–২ ‘চামেলী’ ব্যবহার ও স্পেশাল হ্যান্ডলিংয়ের সুবিধা পাবেন।</description>
+    </item>
     <item>
       <title>সাতক্ষীরায় ৩৩ ব্র্যান্ডের নিষিদ্ধ কীটনাশক পাওয়া গেছে: গবেষণা</title>
       <link>https://www.voiceofstartup.bd/read/33-brands-of-banned-pesticides-found-in-use-in-satkhira-study</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 16:33:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ব্যারিস্টার এসকে মতিউর রহমান ২০২৭ সালের জন্য জুনিয়র চেম্বার ইন্টারন্যাশনাল (জেসিআই) বাংলাদেশের জাতীয় সভাপতি নির্বাচিত হয়েছেন।</description>
-    </item>
-    <item>
-      <title>কোম্পানির প্রকৃত মালিকের তথ্য প্রকাশে আলাদা আইন চায় টিআইবি</title>
-      <link>https://www.voiceofstartup.bd/read/tib-wants-a-separate-law-to-disclose-information-about-beneficial-owne</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/tib-wants-a-separate-law-to-disclose-information-about-beneficial-owne</guid>
-      <pubDate>Thu, 17 Dec 2026 16:32:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আজ বৃহস্পতিবার এক বিবৃতিতে এ দাবি জানায় সংস্থাটি। বাণিজ্য মন্ত্রণালয়ের প্রকাশিত কোম্পানি আইনের খসড়ায় কোম্পানির উল্লেখযোগ্য মালিকানার তথ্য প্রকাশের বিধানকে ইতিবাচক উদ্যোগ হিসেবে দেখছে টিআইবি।</description>
     </item>
   </channel>
 </rss>
