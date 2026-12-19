@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:02:07.763Z</news:publication_date>
+      <news:title>মার্কিন যুক্তরাষ্ট্র ছোট আমদানিকারকদের জন্য ট্রাম্পের শুল্ক ফেরত বাড়াতে সম্মত হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:02:07.763Z</news:publication_date>
+      <news:title>US agrees to extend Trump tariff refunds for smaller importers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-plastic-waste-becomes-pipes-chairs-and-exports</loc>
     <news:news>
       <news:publication>
@@ -1538,28 +1560,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T07:33:04.086Z</news:publication_date>
       <news:title>Actor Siam Ahmed named brand ambassador of Nagad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/city-bank-to-raise-tk-1-200cr-through-green-zero-coupon-bonds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:02:05.541Z</news:publication_date>
-      <news:title>গ্রিন জিরো-কুপন বন্ডে ১,২০০ কোটি টাকা তুলবে সিটি ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/city-bank-to-raise-tk-1-200cr-through-green-zero-coupon-bonds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:02:05.541Z</news:publication_date>
-      <news:title>City Bank to raise Tk 1,200cr through green zero-coupon bonds</news:title>
     </news:news>
   </url>
 </urlset>

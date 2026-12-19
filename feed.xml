@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:33:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:02:07 GMT</lastBuildDate>
+    <item>
+      <title>মার্কিন যুক্তরাষ্ট্র ছোট আমদানিকারকদের জন্য ট্রাম্পের শুল্ক ফেরত বাড়াতে সম্মত হয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers</guid>
+      <pubDate>Sat, 19 Dec 2026 07:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>শুক্রবার আদালতে দায়ের করা তথ্য অনুযায়ী, সরকার ইটনের আগের রায়ে আপিল করার কথা বিবেচনা করছে যা আমদানিকারকদের যারা পৃথকভাবে রিফান্ডের জন্য মামলা করেনি তাদের অনুমতি দিয়েছে।</description>
+    </item>
     <item>
       <title>প্লাস্টিক বর্জ্য কিভাবে পাইপ, চেয়ার এবং রপ্তানি হয়</title>
       <link>https://www.voiceofstartup.bd/read/how-plastic-waste-becomes-pipes-chairs-and-exports</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 19:06:12 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>অ্যাডভান্সড কেমিক্যাল ইন্ডাস্ট্রিজ (এসিআই) পিএলসি-র চারটি ব্র্যান্ড - এসিআই পিওর সল্ট, স্বপ্ন, স্যাভলন এবং ইয়ামাহা - তাদের নিজ নিজ ক্যাটাগরিতে বাংলাদেশের সবচেয়ে প্রিয় ব্র্যান্ড হিসেবে স্বীকৃত হয়েছে।</description>
-    </item>
-    <item>
-      <title>গ্রিন ডেল্টা সাফা পুরস্কারে স্বর্ণপদক লাভ করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/green-delta-wins-gold-at-safa-awards</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/green-delta-wins-gold-at-safa-awards</guid>
-      <pubDate>Thu, 17 Dec 2026 19:05:13 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>গ্রিন ডেল্টা ইন্স্যুরেন্স পিএলসি SAFA অ্যাওয়ার্ডস ২০২৫-এ সামগ্রিক বিজয়ী -- গোল্ড স্বীকৃতি লাভ করেছে।</description>
     </item>
   </channel>
 </rss>
