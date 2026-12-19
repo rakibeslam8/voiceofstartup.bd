@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:36:10.340Z</news:publication_date>
+      <news:title>তরুণরা ভয় পায় AI তাদের চাকরি কেড়ে নিচ্ছে। মাউন্টিং সাক্ষ্য ইঙ্গিত করে যে তারা সঠিক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:36:10.340Z</news:publication_date>
+      <news:title>Young people fear AI is taking their jobs. Mounting evidence suggests they’re right</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ncc-bank-wins-mastercard-award-for-sme-card-services</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:34:05.516Z</news:publication_date>
+      <news:title>এনসিসি ব্যাংক এসএমই কার্ড পরিষেবার জন্য মাস্টারকার্ড পুরস্কার জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ncc-bank-wins-mastercard-award-for-sme-card-services</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:34:05.516Z</news:publication_date>
+      <news:title>NCC Bank wins Mastercard award for SME card services</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bank-asia-donates-ultrasound-machine-to-sylhet-heart-foundation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:33:04.499Z</news:publication_date>
+      <news:title>সিলেট হার্ট ফাউন্ডেশনকে আল্ট্রাসাউন্ড মেশিন দিয়েছে ব্যাংক এশিয়া</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-donates-ultrasound-machine-to-sylhet-heart-foundation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:33:04.499Z</news:publication_date>
+      <news:title>Bank Asia donates ultrasound machine to Sylhet heart foundation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/vegetable-exports-eye-bigger-global-markets</loc>
     <news:news>
       <news:publication>
