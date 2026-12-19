@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/a-category-dominates-gainers-z-category-takes-the-hit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:32:04.992Z</news:publication_date>
+      <news:title>এ-ক্যাটাগরি লাভকারীদের প্রাধান্য দেয়, জেড-ক্যাটাগরি হিট নেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/a-category-dominates-gainers-z-category-takes-the-hit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:32:04.992Z</news:publication_date>
+      <news:title>A-category dominates gainers, Z-category takes the hit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/customs-collection-in-the-country-increased-by-14-percent-why-did-it-i</loc>
     <news:news>
       <news:publication>
