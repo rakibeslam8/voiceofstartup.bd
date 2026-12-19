@@ -1562,48 +1562,4 @@
       <news:title>A fee of Tk 100 will be charged if you buy a savings card, notification will be issued soon</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/vivo-v80-a-fine-camera-and-a-huge-battery-held-back-by-last-year-s-chi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:03:02.309Z</news:publication_date>
-      <news:title>Vivo V80: একটি সূক্ষ্ম ক্যামেরা এবং একটি বিশাল ব্যাটারি, গত বছরের চিপ দ্বারা আটকে রাখা হয়েছে৷</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/vivo-v80-a-fine-camera-and-a-huge-battery-held-back-by-last-year-s-chi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:03:02.309Z</news:publication_date>
-      <news:title>Vivo V80: a fine camera and a huge battery, held back by last year’s chip</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-should-have-no-disputes-with-bbs-over-data-finance-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:02:05.737Z</news:publication_date>
-      <news:title>তথ্য নিয়ে বিবিএসের সঙ্গে সরকারের কোনো বিরোধ থাকা উচিত নয়: অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-should-have-no-disputes-with-bbs-over-data-finance-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:02:05.737Z</news:publication_date>
-      <news:title>Govt should have no disputes with BBS over data: Finance minister</news:title>
-    </news:news>
-  </url>
 </urlset>
