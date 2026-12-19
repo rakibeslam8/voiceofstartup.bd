@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/modern-park-futsal-court-etc-will-be-under-farmgate-metrorail-station</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T17:32:08.575Z</news:publication_date>
+      <news:title>ফার্মগেট মেট্রোরেল স্টেশনের নিচে হবে আধুনিক পার্ক, ফুটসাল কোর্ট, আরও যা যা থাকছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/modern-park-futsal-court-etc-will-be-under-farmgate-metrorail-station</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T17:32:08.575Z</news:publication_date>
+      <news:title>Modern Park, Futsal Court, etc. will be under Farmgate Metrorail Station</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bsti-has-revealed-the-way-to-identify-genuine-date-molasses</loc>
     <news:news>
       <news:publication>
@@ -1208,28 +1230,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T18:32:06.053Z</news:publication_date>
       <news:title>Bangladesh&#39;s apparel prices in Europe fall nearly 6% in 10 months</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/about-1-million-bangladeshis-in-europe-how-many-in-which-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:32:08.410Z</news:publication_date>
-      <news:title>ইউরোপে প্রায় ১০ লাখ বাংলাদেশি, কোন দেশে কতজন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/about-1-million-bangladeshis-in-europe-how-many-in-which-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T17:32:08.410Z</news:publication_date>
-      <news:title>About 1 million Bangladeshis in Europe, how many in which country?</news:title>
     </news:news>
   </url>
 </urlset>
