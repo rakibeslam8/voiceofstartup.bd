@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/how-plastic-waste-becomes-pipes-chairs-and-exports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T06:33:07.695Z</news:publication_date>
+      <news:title>প্লাস্টিক বর্জ্য কিভাবে পাইপ, চেয়ার এবং রপ্তানি হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-plastic-waste-becomes-pipes-chairs-and-exports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T06:33:07.695Z</news:publication_date>
+      <news:title>How plastic waste becomes pipes, chairs and exports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T06:32:04.929Z</news:publication_date>
+      <news:title>ট্রাম্প বলেছেন বেসেন্ট, লুটনিক চীনের চিপ রপ্তানি বিরোধকে &#39;সোজা&#39; করেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T06:32:04.929Z</news:publication_date>
+      <news:title>Trump says Bessent, Lutnick &#39;straightened out&#39; China chip export dispute</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/starting-with-five-dumbas-zahirul-now-has-an-annual-income-of-tk-14-la</loc>
     <news:news>
       <news:publication>
@@ -1516,50 +1560,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T07:02:05.541Z</news:publication_date>
       <news:title>City Bank to raise Tk 1,200cr through green zero-coupon bonds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-anxiety-moves-from-layoff-worries-to-existential-fears</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:33:05.037Z</news:publication_date>
-      <news:title>এআই নিয়ে উদ্বেগ: চাকরি হারানোর ভয় ছাড়িয়ে এখন অস্তিত্বের শঙ্কা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-anxiety-moves-from-layoff-worries-to-existential-fears</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:33:05.037Z</news:publication_date>
-      <news:title>AI anxiety moves from layoff worries to existential fears</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-senate-passes-chinese-car-ban-through-at-least-2042</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:32:04.387Z</news:publication_date>
-      <news:title>অন্তত ২০৪২ সাল পর্যন্ত চীনা গাড়ি নিষিদ্ধের বিল পাস মার্কিন সিনেটে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-senate-passes-chinese-car-ban-through-at-least-2042</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T06:32:04.387Z</news:publication_date>
-      <news:title>US Senate passes Chinese car ban through at least 2042</news:title>
     </news:news>
   </url>
 </urlset>
