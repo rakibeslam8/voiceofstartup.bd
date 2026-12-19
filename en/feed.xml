@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:03:04 GMT</lastBuildDate>
+    <item>
+      <title>US consumer sentiment improves in December, but inflation concerns remain</title>
+      <link>https://www.voiceofstartup.bd/en/read/us-consumer-sentiment-improves-in-december-but-inflation-concerns-rema</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/us-consumer-sentiment-improves-in-december-but-inflation-concerns-rema</guid>
+      <pubDate>Sat, 19 Dec 2026 07:03:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>For the first time this year, the share of consumers expressing uncertainty over business conditions in the next 12 months outnumbered those expecting poor conditions</description>
+    </item>
     <item>
       <title>US agrees to extend Trump tariff refunds for smaller importers</title>
       <link>https://www.voiceofstartup.bd/en/read/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 19:07:03 GMT</pubDate>
       <category>Market Insights</category>
       <description>Oil prices rose 2 percent on Thursday, extending the previous day’s gains, as fresh attacks on tankers in the Middle East revived concerns about disruptions to supplies from a key producing region.</description>
-    </item>
-    <item>
-      <title>ACI brands win four best brand awards</title>
-      <link>https://www.voiceofstartup.bd/en/read/aci-brands-win-four-best-brand-awards</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/aci-brands-win-four-best-brand-awards</guid>
-      <pubDate>Thu, 17 Dec 2026 19:06:12 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Four brands of Advanced Chemical Industries (ACI) PLC -- ACI Pure Salt, Shwapno, Savlon and Yamaha -- have been recognised as Bangladesh’s most loved brands in their respective categories.</description>
     </item>
   </channel>
 </rss>

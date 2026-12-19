@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-consumer-sentiment-improves-in-december-but-inflation-concerns-rema</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:03:04.305Z</news:publication_date>
+      <news:title>ডিসেম্বরে মার্কিন ভোক্তাদের মনোভাব উন্নত হয়েছে, কিন্তু মুদ্রাস্ফীতির উদ্বেগ রয়ে গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-consumer-sentiment-improves-in-december-but-inflation-concerns-rema</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:03:04.305Z</news:publication_date>
+      <news:title>US consumer sentiment improves in December, but inflation concerns remain</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers</loc>
     <news:news>
       <news:publication>
