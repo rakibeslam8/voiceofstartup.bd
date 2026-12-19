@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:34:05.711Z</news:publication_date>
+      <news:title>টয়োটা বাংলাদেশ নতুন হিলাক্স নিয়ে এসেছে, ইয়ারিস ক্রস হাইব্রিড পুনঃপ্রবর্তন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:34:05.711Z</news:publication_date>
+      <news:title>Toyota Bangladesh introduces new Hilux, reintroduces Yaris Cross Hybrid</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/mgi-sponsors-buet-s-8th-international-chemical-engineering-conference</loc>
     <news:news>
       <news:publication>

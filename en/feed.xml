@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:33:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:34:05 GMT</lastBuildDate>
+    <item>
+      <title>Toyota Bangladesh introduces new Hilux, reintroduces Yaris Cross Hybrid</title>
+      <link>https://www.voiceofstartup.bd/en/read/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid</guid>
+      <pubDate>Sat, 19 Dec 2026 07:34:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The initiatives mark a significant milestone for the company, the sole official and authorised distributor of brand-new Toyota vehicles, Toyota Genuine Parts, and Toyota Genuine Motor Oil in Bangladesh, according to a press release</description>
+    </item>
     <item>
       <title>MGI sponsors BUET&#39;s 8th international chemical engineering conference</title>
       <link>https://www.voiceofstartup.bd/en/read/mgi-sponsors-buet-s-8th-international-chemical-engineering-conference</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 19:11:03 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The Asian Development Bank (ADB) and the government yesterday signed four loan agreements worth $795 million to improve education, boost agricultural productivity, expand access to safe water and sanitation, and modernise railway services.</description>
-    </item>
-    <item>
-      <title>No second SIM without a seven-day wait</title>
-      <link>https://www.voiceofstartup.bd/en/read/no-second-sim-without-a-seven-day-wait</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/no-second-sim-without-a-seven-day-wait</guid>
-      <pubDate>Thu, 17 Dec 2026 19:10:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The Bangladesh Telecommunication Regulatory Commission (BTRC) has decided to introduce a mandatory seven-day waiting period before a customer can register another SIM card using the same national identity (NID) card, regardless of the mobile operator.</description>
     </item>
   </channel>
 </rss>
