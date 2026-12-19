@@ -1606,26 +1606,4 @@
       <news:title>ADB, Bangladesh sign $795m loan deal to improve education, agriculture, water, rail services</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/prime-bank-to-issue-tk-300cr-subordinated-bond</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:32:05.211Z</news:publication_date>
-      <news:title>৩০০ কোটি টাকার সাবঅর্ডিনেটেড বন্ড ছাড়বে প্রাইম ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-to-issue-tk-300cr-subordinated-bond</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:32:05.211Z</news:publication_date>
-      <news:title>Prime Bank to issue Tk 300cr subordinated bond</news:title>
-    </news:news>
-  </url>
 </urlset>
