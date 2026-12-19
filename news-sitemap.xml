@@ -1452,26 +1452,4 @@
       <news:title>TikTok fined €1.91 billion by EU over harmful addictive designs</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxrjh59zs0t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:32:06.708Z</news:publication_date>
-      <news:title>ফ্যামিলি কার্ড, কৃষক কার্ডসহ নির্বাচনী প্রতিশ্রুতির অগ্রগতি দেখাতে ড্যাশবোর্ড করছে সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxrjh59zs0t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:32:06.708Z</news:publication_date>
-      <news:title>The government is making a dashboard to show the progress of election promises including family card, farmer card</news:title>
-    </news:news>
-  </url>
 </urlset>
