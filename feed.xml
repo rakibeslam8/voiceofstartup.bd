@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:20:00 GMT</lastBuildDate>
+    <item>
+      <title>পাঁচটি দুম্বা দিয়ে শুরু, জাহিরুলের এখন বছরে আয় ১৪ লাখ টাকা</title>
+      <link>https://www.voiceofstartup.bd/read/starting-with-five-dumbas-zahirul-now-has-an-annual-income-of-tk-14-la</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/starting-with-five-dumbas-zahirul-now-has-an-annual-income-of-tk-14-la</guid>
+      <pubDate>Sat, 19 Dec 2026 06:20:00 GMT</pubDate>
+      <category>ফাউন্ডার স্টোরি</category>
+      <description>চাকরির পাশাপাশি পাঁচটি দুম্বা দিয়ে খামার শুরু করেন জাহিরুল। এখন তাঁর খামারে ২৫টি দুম্বা, বছরে আয় প্রায় ১৪ লাখ টাকা।</description>
+    </item>
     <item>
       <title>আট দিন পর সোনার দাম কমল ভরিতে ৩১৪৯ টাকা</title>
       <link>https://www.voiceofstartup.bd/read/after-eight-days-the-price-of-gold-rose-to-tk-3149-per-lotus</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 19:03:21 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>প্রাইম ব্যাংক পিএলসি সম্প্রতি ক্রিয়েটিভ বিজনেস গ্রুপের সাথে একটি পে-রোল ব্যাংকিং চুক্তি স্বাক্ষর করেছে। ক্রিয়েটিভ বিজনেস গ্রুপ হল তথ্যপ্রযুক্তি (আইটি)-চালিত পরিষেবা, পেশাদার দক্ষতা উন্নয়ন এবং শিক্ষা ক্ষেত্রে কাজ করা একটি বৈচিত্র্যময় ব্যবসায়িক গোষ্ঠী। এই চুক্তির মাধ্যমে তারা ব্যাপক পে-রোল ব্যাংক</description>
-    </item>
-    <item>
-      <title>সন্দেহজনকভাবে ৮৫ কোটি টাকা উত্তোলন, দোষারোপ করা হচ্ছে কম্বলের ওপর, বলছে মার্কেটাইল ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/tk-85cr-pulled-out-suspiciously-mercantile-bank-blames-blankets</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/tk-85cr-pulled-out-suspiciously-mercantile-bank-blames-blankets</guid>
-      <pubDate>Thu, 17 Dec 2026 18:40:43 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বেসরকারি ঋণদাতা মার্কেটাইল ব্যাংকে বাংলাদেশ ব্যাংকের একটি বিশেষ পরিদর্শনে দেখা গেছে যে ২০২০ থেকে ২০২৫ সালের মধ্যে একটি অস্থায়ী অ্যাকাউন্ট থেকে ৮৫ কোটিরও বেশি টাকা উত্তোলন করা হয়েছে এবং অজানা খাতে সন্দেহজনকভাবে লেনদেন করা হয়েছে।</description>
     </item>
   </channel>
 </rss>
