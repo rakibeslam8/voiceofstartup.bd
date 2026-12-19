@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:32:04.853Z</news:publication_date>
+      <news:title>ChatGPT এখন লাইভ ভিডিওর মাধ্যমে ব্যবহারকারীদের দেখতে এবং প্রতিক্রিয়া জানাতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:32:04.853Z</news:publication_date>
+      <news:title>ChatGPT can now see and respond to users through live video</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/jaggery-is-pure-or-adulterated-how-to-know-said-bsti</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:31:06.964Z</news:publication_date>
+      <news:title>গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/jaggery-is-pure-or-adulterated-how-to-know-said-bsti</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:31:06.964Z</news:publication_date>
+      <news:title>Jaggery is pure or adulterated - how to know, said BSTI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/looking-like-expensive-brands-the-price-is-much-lower-this-is-how-the</loc>
     <news:news>
       <news:publication>
@@ -1318,50 +1362,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T14:02:04.290Z</news:publication_date>
       <news:title>Asset Project: More than half of the nearly 78,000 trainees are women</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/former-openai-and-anthropic-researchers-say-safety-was-bent-to-keep-pa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T13:33:02.841Z</news:publication_date>
-      <news:title>প্রাক্তন ওপেনএআই এবং নৃতাত্ত্বিক গবেষকরা বলেছেন যে সুরক্ষা প্রতিদ্বন্দ্বীদের সাথে তাল মিলিয়ে চলার জন্য বাঁকানো হয়েছিল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/former-openai-and-anthropic-researchers-say-safety-was-bent-to-keep-pa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T13:33:02.841Z</news:publication_date>
-      <news:title>Former OpenAI and Anthropic researchers say safety was bent to keep pace with rivals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/google-launches-titanium-its-first-dedicated-cyber-model-but-only-for</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T13:32:03.515Z</news:publication_date>
-      <news:title>গুগল টাইটানিয়াম চালু করেছে, তার প্রথম ডেডিকেটেড সাইবার মডেল, কিন্তু শুধুমাত্র পরীক্ষিত ডিফেন্ডারদের জন্য</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/google-launches-titanium-its-first-dedicated-cyber-model-but-only-for</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T13:32:03.515Z</news:publication_date>
-      <news:title>Google launches Titanium, its first dedicated cyber model, but only for vetted defenders</news:title>
     </news:news>
   </url>
 </urlset>
