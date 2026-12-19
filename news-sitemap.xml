@@ -1276,26 +1276,4 @@
       <news:title>Smartphone production drops 19.9% as memory prices surge</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/square-pharma-declares-130-cash-dividend-for-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:33:03.032Z</news:publication_date>
-      <news:title>স্কয়ার ফার্মা ২০২৬ সালের জন্য ১৩০% নগদ লভ্যাংশ ঘোষণা করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/square-pharma-declares-130-cash-dividend-for-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:33:03.032Z</news:publication_date>
-      <news:title>Square Pharma declares 130% cash dividend for 2026</news:title>
-    </news:news>
-  </url>
 </urlset>
