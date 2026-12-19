@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/citizens-bank-opens-banani-branch-launches-agent-banking</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:41:04.344Z</news:publication_date>
+      <news:title>সিটিজেন ব্যাংকের বনানী শাখা চালু, এজেন্ট ব্যাংকিং চালু হয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/citizens-bank-opens-banani-branch-launches-agent-banking</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:41:04.344Z</news:publication_date>
+      <news:title>Citizens Bank opens Banani branch, launches agent banking</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/is-bangladesh-ready-for-a-sovereign-bond</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:40:08.675Z</news:publication_date>
+      <news:title>বাংলাদেশ কি সার্বভৌম বন্ডের জন্য প্রস্তুত?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/is-bangladesh-ready-for-a-sovereign-bond</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:40:08.675Z</news:publication_date>
+      <news:title>Is Bangladesh ready for a sovereign bond?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/cable-industry-buckles-under-demand-slump</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:39:06.782Z</news:publication_date>
+      <news:title>ক্যাবল ইন্ডাস্ট্রি চাহিদা মন্দার কবলে পড়ে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cable-industry-buckles-under-demand-slump</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:39:06.782Z</news:publication_date>
+      <news:title>Cable industry buckles under demand slump</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/spanish-market-shines-for-knitwear-exporters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:38:06.751Z</news:publication_date>
+      <news:title>স্প্যানিশ বাজার নিটওয়্যার রপ্তানিকারকদের জন্য উজ্জ্বল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/spanish-market-shines-for-knitwear-exporters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:38:06.751Z</news:publication_date>
+      <news:title>Spanish market shines for knitwear exporters</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-t</loc>
     <news:news>
       <news:publication>
