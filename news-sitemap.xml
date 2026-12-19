@@ -1430,26 +1430,4 @@
       <news:title>15 journalists including Prothom Alo Arifur Rahman received the ERF Best Reporting Award</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tiktok-fined-1-91-billion-by-eu-over-harmful-addictive-designs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:34:05.684Z</news:publication_date>
-      <news:title>ক্ষতিকারক আসক্তির ডিজাইনের জন্য EU দ্বারা TikTok কে €১.৯১ বিলিয়ন জরিমানা করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tiktok-fined-1-91-billion-by-eu-over-harmful-addictive-designs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:34:05.684Z</news:publication_date>
-      <news:title>TikTok fined €1.91 billion by EU over harmful addictive designs</news:title>
-    </news:news>
-  </url>
 </urlset>
