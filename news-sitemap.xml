@@ -1606,26 +1606,4 @@
       <news:title>Govt should have no disputes with BBS over data: Finance minister</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxrf6ryucmr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:32:04.436Z</news:publication_date>
-      <news:title>আনোয়ার গ্রুপ দেশে আনল নতুন বৈদ্যুতিক গাড়ি, দাম কত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxrf6ryucmr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:32:04.436Z</news:publication_date>
-      <news:title>Anwar Group brought new electric cars in the country, what is the price?</news:title>
-    </news:news>
-  </url>
 </urlset>
