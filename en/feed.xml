@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:32:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:32:04 GMT</lastBuildDate>
+    <item>
+      <title>Inflation eases, but rising health costs deepen household burden</title>
+      <link>https://www.voiceofstartup.bd/en/read/inflation-eases-but-rising-health-costs-deepen-household-burden</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/inflation-eases-but-rising-health-costs-deepen-household-burden</guid>
+      <pubDate>Sat, 19 Dec 2026 05:32:04 GMT</pubDate>
+      <category>Lifestyle</category>
+      <description>Beneath these two broad categories lies a less visible but increasingly worrying trend: the rising cost of healthcare.</description>
+    </item>
     <item>
       <title>The government wants to know the reason behind the plan to import LPG by private enterprises</title>
       <link>https://www.voiceofstartup.bd/en/read/the-government-wants-to-know-the-reason-behind-the-plan-to-import-lpg</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 18:38:08 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bangladesh and the European Union (EU) have held preliminary discussions on a possible Free Trade Agreement (FTA), covering rules of origin, trade in goods, tariffs and public procurement.</description>
-    </item>
-    <item>
-      <title>Burnt by low prices, potato farmers plant less</title>
-      <link>https://www.voiceofstartup.bd/en/read/burnt-by-low-prices-potato-farmers-plant-less</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/burnt-by-low-prices-potato-farmers-plant-less</guid>
-      <pubDate>Thu, 17 Dec 2026 18:37:05 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>Potato farmers across Bangladesh are reducing cultivation after suffering heavy losses for two consecutive years due to bumper harvests and falling prices, raising concerns over a possible decline in potato supply next year.</description>
     </item>
   </channel>
 </rss>

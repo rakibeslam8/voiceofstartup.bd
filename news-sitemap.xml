@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/inflation-eases-but-rising-health-costs-deepen-household-burden</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T05:32:04.512Z</news:publication_date>
+      <news:title>মুদ্রাস্ফীতি সহজ হয়, কিন্তু ক্রমবর্ধমান স্বাস্থ্য খরচ পরিবারের বোঝাকে আরও গভীর করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/inflation-eases-but-rising-health-costs-deepen-household-burden</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T05:32:04.512Z</news:publication_date>
+      <news:title>Inflation eases, but rising health costs deepen household burden</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-government-wants-to-know-the-reason-behind-the-plan-to-import-lpg</loc>
     <news:news>
       <news:publication>
@@ -1516,28 +1538,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T06:02:04.353Z</news:publication_date>
       <news:title>IMF mission due in January for talks on new loan as old programme dropped</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxr4gyzngeb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T05:32:04.344Z</news:publication_date>
-      <news:title>ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxr4gyzngeb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T05:32:04.344Z</news:publication_date>
-      <news:title>India to gain tariff benefits for garments, leather and other sectors under EU free trade deal</news:title>
     </news:news>
   </url>
 </urlset>
