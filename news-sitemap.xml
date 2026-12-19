@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/customs-collection-in-the-country-increased-by-14-percent-why-did-it-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:03:12.233Z</news:publication_date>
+      <news:title>দেশে শুল্ক আদায় বেড়েছে ১৪ শতাংশ, বাড়ল কেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/customs-collection-in-the-country-increased-by-14-percent-why-did-it-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:03:12.233Z</news:publication_date>
+      <news:title>Customs collection in the country increased by 14 percent, why did it increase?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ninth-generation-toyota-hilux-car-in-the-market-price-93-97-lakhs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:02:09.620Z</news:publication_date>
+      <news:title>নবম প্রজন্মের টয়োটা হাইলাক্স গাড়ি বাজারে, দাম ৯৩–৯৭ লাখ টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ninth-generation-toyota-hilux-car-in-the-market-price-93-97-lakhs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:02:09.620Z</news:publication_date>
+      <news:title>Ninth generation Toyota Hilux car in the market, price 93-97 lakhs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</loc>
     <news:news>
       <news:publication>
@@ -1252,28 +1296,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T16:02:09.169Z</news:publication_date>
       <news:title>Govt restores tax benefits for textile mills</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/smartphone-production-drops-19-9-as-memory-prices-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:01:09.783Z</news:publication_date>
-      <news:title>মেমরির দাম বেড়ে যাওয়ায় স্মার্টফোনের উৎপাদন ১৯.৯% ​​কমে গেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/smartphone-production-drops-19-9-as-memory-prices-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:01:09.783Z</news:publication_date>
-      <news:title>Smartphone production drops 19.9% as memory prices surge</news:title>
     </news:news>
   </url>
 </urlset>
