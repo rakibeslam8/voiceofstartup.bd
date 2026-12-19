@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-wins-12-awards-at-asia-pacific-ict-competition</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:05:05.604Z</news:publication_date>
+      <news:title>এশিয়া-প্যাসিফিক আইসিটি প্রতিযোগিতায় বাংলাদেশ ১২টি পুরস্কার জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-wins-12-awards-at-asia-pacific-ict-competition</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:05:05.604Z</news:publication_date>
+      <news:title>Bangladesh wins 12 awards at Asia-Pacific ICT competition</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/rsrm-posts-tk-560cr-loss-in-3yrs-as-factory-stays-shut</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:04:04.588Z</news:publication_date>
+      <news:title>কারখানা বন্ধ থাকার কারণে RSRM ৩ বছরে ৫৬০ কোটি টাকার ক্ষতি করেছে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rsrm-posts-tk-560cr-loss-in-3yrs-as-factory-stays-shut</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:04:04.588Z</news:publication_date>
+      <news:title>RSRM posts Tk 560cr loss in 3yrs as factory stays shut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/many-banks-still-limping-despite-tk-85-000cr-lifeline</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:03:07.047Z</news:publication_date>
+      <news:title>৮৫,০০০ কোটি টাকা লাইফলাইন সত্ত্বেও অনেক ব্যাংক এখনও স্থবির</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/many-banks-still-limping-despite-tk-85-000cr-lifeline</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:03:07.047Z</news:publication_date>
+      <news:title>Many banks still limping despite Tk 85,000cr lifeline</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/new-opportunities-for-women-emerge-in-ev-sector</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:02:05.950Z</news:publication_date>
+      <news:title>ইভি সেক্টরে নারীদের জন্য নতুন সুযোগের উন্মেষ ঘটছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/new-opportunities-for-women-emerge-in-ev-sector</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:02:05.950Z</news:publication_date>
+      <news:title>New opportunities for women emerge in EV sector</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-retains-top-spot-in-eu-denim-market-despite-export-decline</loc>
     <news:news>
       <news:publication>
@@ -988,94 +1076,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T19:07:03.296Z</news:publication_date>
       <news:title>Oil prices extend gains</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/aci-brands-win-four-best-brand-awards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:06:12.114Z</news:publication_date>
-      <news:title>এসিআই ব্র্যান্ড চারটি সেরা ব্র্যান্ড পুরস্কার জিতেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/aci-brands-win-four-best-brand-awards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:06:12.114Z</news:publication_date>
-      <news:title>ACI brands win four best brand awards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/green-delta-wins-gold-at-safa-awards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:05:13.187Z</news:publication_date>
-      <news:title>গ্রিন ডেল্টা সাফা পুরস্কারে স্বর্ণপদক লাভ করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/green-delta-wins-gold-at-safa-awards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:05:13.187Z</news:publication_date>
-      <news:title>Green Delta wins gold at SAFA awards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brac-bank-prothom-alo-launch-women-entrepreneur-awards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:04:19.062Z</news:publication_date>
-      <news:title>ব্র্যাক ব্যাংক, প্রথম আলো মহিলা উদ্যোক্তা পুরস্কার চালু করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brac-bank-prothom-alo-launch-women-entrepreneur-awards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:04:19.062Z</news:publication_date>
-      <news:title>BRAC Bank, Prothom Alo launch women entrepreneur awards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/prime-bank-signs-payroll-banking-deal-with-creative-business-group</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:03:21.213Z</news:publication_date>
-      <news:title>প্রাইম ব্যাংক ক্রিয়েটিভ বিজনেস গ্রুপের সাথে বেতন-ভাতা ব্যাংকিং চুক্তি স্বাক্ষর করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-signs-payroll-banking-deal-with-creative-business-group</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T19:03:21.213Z</news:publication_date>
-      <news:title>Prime Bank signs payroll banking deal with Creative Business Group</news:title>
     </news:news>
   </url>
 </urlset>
