@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/indigenous-workers-help-overcome-labour-shortage-at-mirsarai-industria</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:01:11.068Z</news:publication_date>
+      <news:title>মিরসরাই শিল্পাঞ্চলে শ্রম ঘাটতি কাটিয়ে উঠতে সাহায্য করছে আদিবাসী শ্রমিকরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/indigenous-workers-help-overcome-labour-shortage-at-mirsarai-industria</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:01:11.068Z</news:publication_date>
+      <news:title>Indigenous workers help overcome labour shortage at Mirsarai industrial zone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cryptocurrency-theft-of-9-billion-dollars-in-one-year-who-is-behind-it</loc>
     <news:news>
       <news:publication>

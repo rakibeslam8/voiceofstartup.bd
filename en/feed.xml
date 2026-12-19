@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:02:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:01:11 GMT</lastBuildDate>
+    <item>
+      <title>Indigenous workers help overcome labour shortage at Mirsarai industrial zone</title>
+      <link>https://www.voiceofstartup.bd/en/read/indigenous-workers-help-overcome-labour-shortage-at-mirsarai-industria</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/indigenous-workers-help-overcome-labour-shortage-at-mirsarai-industria</guid>
+      <pubDate>Sat, 19 Dec 2026 02:01:11 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Initially, the company recruited more than 100 workers from Mirsarai and Sitakunda, but that was not enough to run operations. Even village-level meetings failed to encourage people.</description>
+    </item>
     <item>
       <title>Cryptocurrency theft of 9 billion dollars in one year, who is behind it?</title>
       <link>https://www.voiceofstartup.bd/en/read/cryptocurrency-theft-of-9-billion-dollars-in-one-year-who-is-behind-it</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 18:36:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Whenever someone asks my date of birth to “verify my identity”, I wonder how secret it really is. My bank, the passport office and my mobile operator know it. Possibly a gentleman selling databases on Telegram does too. Only I still struggle to remember it.</description>
-    </item>
-    <item>
-      <title>Smarter cargo screening under new customs rules</title>
-      <link>https://www.voiceofstartup.bd/en/read/smarter-cargo-screening-under-new-customs-rules</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/smarter-cargo-screening-under-new-customs-rules</guid>
-      <pubDate>Thu, 17 Dec 2026 18:35:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The National Board of Revenue (NBR) has issued Standard Operating Procedures (SOPs) for using the Automated Risk Management System (ARMS) in customs operations, aiming to improve cargo screening and speed up the clearance of goods.</description>
     </item>
   </channel>
 </rss>

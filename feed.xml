@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:02:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:01:11 GMT</lastBuildDate>
+    <item>
+      <title>মিরসরাই শিল্পাঞ্চলে শ্রম ঘাটতি কাটিয়ে উঠতে সাহায্য করছে আদিবাসী শ্রমিকরা</title>
+      <link>https://www.voiceofstartup.bd/read/indigenous-workers-help-overcome-labour-shortage-at-mirsarai-industria</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/indigenous-workers-help-overcome-labour-shortage-at-mirsarai-industria</guid>
+      <pubDate>Sat, 19 Dec 2026 02:01:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>প্রাথমিকভাবে, কোম্পানিটি মিরসরাই এবং সীতাকুণ্ড থেকে ১০০ জনের বেশি কর্মী নিয়োগ করেছিল, কিন্তু এটি অপারেশন চালানোর জন্য যথেষ্ট ছিল না। এমনকি গ্রাম পর্যায়ের মিটিংও মানুষকে উৎসাহ দিতে ব্যর্থ হয়েছে।</description>
+    </item>
     <item>
       <title>এক বছরেই ৯০০ কোটি ডলারের ক্রিপ্টোকারেন্সি চুরি, পেছনে কারা</title>
       <link>https://www.voiceofstartup.bd/read/cryptocurrency-theft-of-9-billion-dollars-in-one-year-who-is-behind-it</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 18:36:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>যখনই কেউ &quot;আমার পরিচয় যাচাই করতে&quot; আমার জন্মতারিখ জিজ্ঞেস করে, আমি ভাবি এটা আসলে কতটা গোপন। আমার ব্যাঙ্ক, পাসপোর্ট অফিস এবং আমার মোবাইল অপারেটর এটা জানে। সম্ভবত টেলিগ্রামে ডাটাবেস বিক্রি করা একজন ভদ্রলোকও করেন। শুধু আমি এখনও এটা মনে রাখার জন্য সংগ্রাম.</description>
-    </item>
-    <item>
-      <title>নতুন কাস্টমস নিয়মের অধীনে আরও স্মার্ট কার্গো স্ক্রিনিং</title>
-      <link>https://www.voiceofstartup.bd/read/smarter-cargo-screening-under-new-customs-rules</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/smarter-cargo-screening-under-new-customs-rules</guid>
-      <pubDate>Thu, 17 Dec 2026 18:35:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ন্যাশনাল বোর্ড অফ রেভিনিউ (NBR) কাস্টমস অপারেশনে অটোমেটেড রিস্ক ম্যানেজমেন্ট সিস্টেম (ARMS) ব্যবহার করার জন্য স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (SOPs) জারি করেছে, যার লক্ষ্য কার্গো স্ক্রীনিং উন্নত করা এবং পণ্যের ক্লিয়ারেন্স ত্বরান্বিত করা।</description>
     </item>
   </channel>
 </rss>
