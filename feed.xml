@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:02:09 GMT</lastBuildDate>
+    <item>
+      <title>দেখতে দামি ব্র্যান্ডের মতো, দাম অনেক কম, যেভাবে বাড়ছে ‘ডুপ’ পণ্যের এই ব্যবসা</title>
+      <link>https://www.voiceofstartup.bd/read/looking-like-expensive-brands-the-price-is-much-lower-this-is-how-the</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/looking-like-expensive-brands-the-price-is-much-lower-this-is-how-the</guid>
+      <pubDate>Sat, 19 Dec 2026 12:02:09 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>নামীদামি ব্র্যান্ডের পোশাক, প্রসাধনী কিংবা সুগন্ধির মতো দেখতে পণ্য পাওয়া যাচ্ছে অনেক কম দামে। ‘ডুপ’ নামে পরিচিত এসব পণ্যের জনপ্রিয়তা বাড়ছে। ক্রেতাদের কেনাকাটার অভ্যাসে এই পরিবর্তন নতুন চ্যালেঞ্জ তৈরি করছে বিলাস পণ্যের ব্যবসায়।</description>
+    </item>
     <item>
       <title>২৫ দিনে এক হাজার কোটি টাকার গ্রিন বন্ডের সাবস্ক্রিপশন শেষ করল ব্র্যাক ব্যাংক</title>
       <link>https://www.voiceofstartup.bd/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 18 Dec 2026 05:02:11 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>অর্থবছরের প্রথম পাঁচ মাস</description>
-    </item>
-    <item>
-      <title>সেনব্যাঙ্ক ব্যাংকগুলিকে এসএমই এবং খুচরা ঋণ সম্প্রসারণের জন্য চাপ দেয়, সময়সীমাবদ্ধ কর্ম পরিকল্পনার জন্য বলে</title>
-      <link>https://www.voiceofstartup.bd/read/cenbank-pushes-banks-to-expand-sme-and-retail-loans-asks-for-time-boun</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cenbank-pushes-banks-to-expand-sme-and-retail-loans-asks-for-time-boun</guid>
-      <pubDate>Fri, 18 Dec 2026 04:33:16 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>কেন্দ্রীয় ব্যাংকের কর্মকর্তারা ঋণ বাড়ানোর উপায় নিয়ে আলোচনা করতে ২০টি ব্যাংকের শীর্ষ কর্মকর্তাদের সঙ্গে বৈঠক করছেন</description>
     </item>
   </channel>
 </rss>
