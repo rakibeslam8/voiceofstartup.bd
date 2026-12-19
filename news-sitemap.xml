@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T10:02:05.862Z</news:publication_date>
+      <news:title>২৫ দিনে এক হাজার কোটি টাকার গ্রিন বন্ডের সাবস্ক্রিপশন শেষ করল ব্র্যাক ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T10:02:05.862Z</news:publication_date>
+      <news:title>BRAC Bank completed the subscription of 1000 crore green bonds in 25 days</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/anthropic-expands-claude-safeguards-on-ai-research</loc>
     <news:news>
       <news:publication>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:02:05 GMT</lastBuildDate>
+    <item>
+      <title>BRAC Bank completed the subscription of 1000 crore green bonds in 25 days</title>
+      <link>https://www.voiceofstartup.bd/en/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</guid>
+      <pubDate>Sat, 19 Dec 2026 10:02:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>100% subscription of BRAC Bank&#39;s Tk 1,000 crore green bond has been completed in 25 days. The bond proceeds will be invested in renewable energy, eco-friendly buildings and energy efficiency projects in the industrial sector.</description>
+    </item>
     <item>
       <title>Anthropic expands Claude safeguards on AI research</title>
       <link>https://www.voiceofstartup.bd/en/read/anthropic-expands-claude-safeguards-on-ai-research</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 18 Dec 2026 04:33:16 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Central bank officials are meeting top officials of 20 banks to discuss ways to increase lending</description>
-    </item>
-    <item>
-      <title>Theranos founder Elizabeth Holmes moves to vacate fraud convictions</title>
-      <link>https://www.voiceofstartup.bd/en/read/theranos-founder-elizabeth-holmes-moves-to-vacate-fraud-convictions</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/theranos-founder-elizabeth-holmes-moves-to-vacate-fraud-convictions</guid>
-      <pubDate>Fri, 18 Dec 2026 04:32:07 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Former Theranos CEO Elizabeth Holmes filed a motion Thursday to vacate her sentence after being convicted of four counts of defrauding investors who backed her company&#39;s supposedly revolutionary blood-testing technology.</description>
     </item>
   </channel>
 </rss>
