@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-government-wants-to-know-the-reason-behind-the-plan-to-import-lpg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:32:10.300Z</news:publication_date>
+      <news:title>বেসরকারি উদ্যোগে এলপিজি আমদানির পরিকল্পনা জানতে চায় সরকার, কারণ কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-government-wants-to-know-the-reason-behind-the-plan-to-import-lpg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:32:10.300Z</news:publication_date>
+      <news:title>The government wants to know the reason behind the plan to import LPG by private enterprises</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/indigenous-workers-help-overcome-labour-shortage-at-mirsarai-industria</loc>
     <news:news>
       <news:publication>
@@ -1560,28 +1582,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T03:32:03.987Z</news:publication_date>
       <news:title>Why does a Tk 25 crore wall stand in the way of mutual fund growth?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxqy1hmnqff</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T02:32:04.275Z</news:publication_date>
-      <news:title>বিলিয়নিয়ারের সংখ্যা ৩ হাজার ছাড়াল, শীর্ষে ইলন মাস্ক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxqy1hmnqff</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T02:32:04.275Z</news:publication_date>
-      <news:title>World&#39;s billionaire count tops 3,000, Elon Musk leads</news:title>
     </news:news>
   </url>
 </urlset>

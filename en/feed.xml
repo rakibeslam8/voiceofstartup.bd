@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:01:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:32:10 GMT</lastBuildDate>
+    <item>
+      <title>The government wants to know the reason behind the plan to import LPG by private enterprises</title>
+      <link>https://www.voiceofstartup.bd/en/read/the-government-wants-to-know-the-reason-behind-the-plan-to-import-lpg</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-government-wants-to-know-the-reason-behind-the-plan-to-import-lpg</guid>
+      <pubDate>Sat, 19 Dec 2026 02:32:10 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The importers have been asked to provide the import quantity, price, premium and other information by December 21.</description>
+    </item>
     <item>
       <title>Indigenous workers help overcome labour shortage at Mirsarai industrial zone</title>
       <link>https://www.voiceofstartup.bd/en/read/indigenous-workers-help-overcome-labour-shortage-at-mirsarai-industria</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 17 Dec 2026 18:37:05 GMT</pubDate>
       <category>Market Insights</category>
       <description>Potato farmers across Bangladesh are reducing cultivation after suffering heavy losses for two consecutive years due to bumper harvests and falling prices, raising concerns over a possible decline in potato supply next year.</description>
-    </item>
-    <item>
-      <title>Everyone knows my date of birth except me</title>
-      <link>https://www.voiceofstartup.bd/en/read/everyone-knows-my-date-of-birth-except-me</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/everyone-knows-my-date-of-birth-except-me</guid>
-      <pubDate>Thu, 17 Dec 2026 18:36:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Whenever someone asks my date of birth to “verify my identity”, I wonder how secret it really is. My bank, the passport office and my mobile operator know it. Possibly a gentleman selling databases on Telegram does too. Only I still struggle to remember it.</description>
     </item>
   </channel>
 </rss>
