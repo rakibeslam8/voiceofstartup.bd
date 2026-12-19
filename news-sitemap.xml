@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/anthropic-expands-claude-safeguards-on-ai-research</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:32:05.828Z</news:publication_date>
+      <news:title>নৃতাত্ত্বিক এআই গবেষণায় ক্লড সুরক্ষা প্রসারিত করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/anthropic-expands-claude-safeguards-on-ai-research</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:32:05.828Z</news:publication_date>
+      <news:title>Anthropic expands Claude safeguards on AI research</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/anthropic-to-limit-claude-s-role-in-ai-research</loc>
     <news:news>
       <news:publication>
@@ -1582,28 +1604,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T10:32:04.436Z</news:publication_date>
       <news:title>Anwar Group brought new electric cars in the country, what is the price?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/adb-bangladesh-sign-795m-loan-deal-to-improve-education-agriculture-wa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T09:32:04.728Z</news:publication_date>
-      <news:title>এডিবি, বাংলাদেশ শিক্ষা, কৃষি, পানি, রেল পরিষেবার উন্নতির জন্য $৭৯৫ মিলিয়ন ঋণ চুক্তি স্বাক্ষর করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/adb-bangladesh-sign-795m-loan-deal-to-improve-education-agriculture-wa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T09:32:04.728Z</news:publication_date>
-      <news:title>ADB, Bangladesh sign $795m loan deal to improve education, agriculture, water, rail services</news:title>
     </news:news>
   </url>
 </urlset>
