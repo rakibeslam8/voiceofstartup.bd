@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:34:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:02:04 GMT</lastBuildDate>
+    <item>
+      <title>Anthropic to limit Claude’s role in AI research</title>
+      <link>https://www.voiceofstartup.bd/en/read/anthropic-to-limit-claude-s-role-in-ai-research</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/anthropic-to-limit-claude-s-role-in-ai-research</guid>
+      <pubDate>Sat, 19 Dec 2026 08:02:04 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Anthropic will block its next Opus model from assisting pretraining research, part of efforts to slow AI models improving at AI development.</description>
+    </item>
     <item>
       <title>Toyota Bangladesh introduces new Hilux, reintroduces Yaris Cross Hybrid</title>
       <link>https://www.voiceofstartup.bd/en/read/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 18 Dec 2026 03:02:10 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>At the end of last October, the number of debit cards in the country was more than 4 crore 15 lakh. And the number of credit cards was about 28 lakh 59 thousand and prepaid cards about 98 lakh.</description>
-    </item>
-    <item>
-      <title>ADB, Bangladesh sign $795m loans for agri, education</title>
-      <link>https://www.voiceofstartup.bd/en/read/adb-bangladesh-sign-795m-loans-for-agri-education</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/adb-bangladesh-sign-795m-loans-for-agri-education</guid>
-      <pubDate>Thu, 17 Dec 2026 19:11:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The Asian Development Bank (ADB) and the government yesterday signed four loan agreements worth $795 million to improve education, boost agricultural productivity, expand access to safe water and sanitation, and modernise railway services.</description>
     </item>
   </channel>
 </rss>
