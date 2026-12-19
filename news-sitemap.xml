@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/mgi-sponsors-buet-s-8th-international-chemical-engineering-conference</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:33:03.786Z</news:publication_date>
+      <news:title>এমজিআই স্পন্সর বুয়েটের ৮ম আন্তর্জাতিক রাসায়নিক প্রকৌশল সম্মেলন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/mgi-sponsors-buet-s-8th-international-chemical-engineering-conference</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:33:03.786Z</news:publication_date>
+      <news:title>MGI sponsors BUET&#39;s 8th international chemical engineering conference</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/jensen-huang-surpassed-bill-gates-how-wealth-increased-by-2-lakhs-in-4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:32:08.301Z</news:publication_date>
+      <news:title>বিল গেটসকে ছাড়িয়ে গেলেন জেনসেন হুয়াং, ৪৮ ঘণ্টায় সম্পদ ২ লাখ বাড়ল কীভাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/jensen-huang-surpassed-bill-gates-how-wealth-increased-by-2-lakhs-in-4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:32:08.301Z</news:publication_date>
+      <news:title>Jensen Huang surpassed Bill Gates, how wealth increased by 2 lakhs in 48 hours</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-consumer-sentiment-improves-in-december-but-inflation-concerns-rema</loc>
     <news:news>
       <news:publication>
@@ -1560,28 +1604,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T08:02:04.327Z</news:publication_date>
       <news:title>Samsung hikes investment in US chipmaking to $133 bn</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxr8skn9b85</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:33:04.086Z</news:publication_date>
-      <news:title>অভিনেতা সিয়াম আহমেদ নগদের পণ্যদূত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxr8skn9b85</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:33:04.086Z</news:publication_date>
-      <news:title>Actor Siam Ahmed named brand ambassador of Nagad</news:title>
     </news:news>
   </url>
 </urlset>
