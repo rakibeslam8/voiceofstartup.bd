@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:02:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:05:00 GMT</lastBuildDate>
+    <item>
+      <title>তুরস্ক থেকে ডিজিটাল সমাধান দিচ্ছে ‘আরএ অ্যাপ স্টুডিও’</title>
+      <link>https://www.voiceofstartup.bd/read/ra-app-studio-offers-digital-solutions-from-t-rkiye</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ra-app-studio-offers-digital-solutions-from-t-rkiye</guid>
+      <pubDate>Sun, 20 Dec 2026 10:05:00 GMT</pubDate>
+      <category>ফাউন্ডার স্টোরি</category>
+      <description>তুরস্কের দুজ্জে (Düzce) শহর থেকে উদ্যোক্তা রেজেপ আইদেমির (Recep Aydemir)-এর হাত ধরে গড়ে ওঠা স্বতন্ত্র সফটওয়্যার স্টুডিও ‘RA App Studio’ কাস্টম সফটওয়্যার, ওয়েবসাইট ও মোবাইল অ্যাপের…</description>
+    </item>
     <item>
       <title>সংস্কারের ৯০ শতাংশ চ্যালেঞ্জ বাস্তবায়নে: রেহমান সোবহান</title>
       <link>https://www.voiceofstartup.bd/read/90-percent-of-reform-challenges-in-implementation-rehman-sobhan</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 19:03:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>২০২৪ সালে আওয়ামী লীগ সরকারের পতনের পর থেকে বাংলাদেশ ব্যাংক ১২টি বাণিজ্যিক ব্যাংককে প্রায় ৮৫,০০০ কোটি টাকা ঋণ দিয়েছে, তবুও অনেকে এখনও খারাপ ঋণের অধীনে লড়াই করছে।</description>
-    </item>
-    <item>
-      <title>ইভি সেক্টরে নারীদের জন্য নতুন সুযোগের উন্মেষ ঘটছে</title>
-      <link>https://www.voiceofstartup.bd/read/new-opportunities-for-women-emerge-in-ev-sector</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/new-opportunities-for-women-emerge-in-ev-sector</guid>
-      <pubDate>Sat, 19 Dec 2026 19:02:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>এই মাসে প্রকাশিত এশিয়ান ডেভেলপমেন্ট ব্যাঙ্কের কার্যপত্রে বলা হয়েছে, বৈদ্যুতিক যানবাহন বৃদ্ধির ফলে বাংলাদেশের পুরুষ-শাসিত পরিবহন সেক্টরে নারীদের জন্য নতুন সুযোগের উদ্ভব হয়েছে, যদিও অংশগ্রহণ সীমিত রয়েছে।</description>
     </item>
   </channel>
 </rss>

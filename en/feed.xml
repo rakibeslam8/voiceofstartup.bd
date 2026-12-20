@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:02:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:05:00 GMT</lastBuildDate>
+    <item>
+      <title>RA App Studio offers digital solutions from Türkiye</title>
+      <link>https://www.voiceofstartup.bd/en/read/ra-app-studio-offers-digital-solutions-from-t-rkiye</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ra-app-studio-offers-digital-solutions-from-t-rkiye</guid>
+      <pubDate>Sun, 20 Dec 2026 10:05:00 GMT</pubDate>
+      <category>Founder Stories</category>
+      <description>RA App Studio, an independent software studio founded by entrepreneur Recep Aydemir from Düzce, Turkey, is helping small businesses with digital transformation through custom…</description>
+    </item>
     <item>
       <title>90 percent of reform challenges in implementation: Rehman Sobhan</title>
       <link>https://www.voiceofstartup.bd/en/read/90-percent-of-reform-challenges-in-implementation-rehman-sobhan</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 19:03:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The Bangladesh Bank has lent about Tk 85,000 crore to 12 commercial banks since the fall of the Awami League government in 2024, yet many are still struggling under bad debts.</description>
-    </item>
-    <item>
-      <title>New opportunities for women emerge in EV sector</title>
-      <link>https://www.voiceofstartup.bd/en/read/new-opportunities-for-women-emerge-in-ev-sector</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/new-opportunities-for-women-emerge-in-ev-sector</guid>
-      <pubDate>Sat, 19 Dec 2026 19:02:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>New opportunities for women have emerged in Bangladesh’s male-dominated transport sector as electric vehicles grow, though participation remains limited, according to an Asian Development Bank working paper published this month.</description>
     </item>
   </channel>
 </rss>
