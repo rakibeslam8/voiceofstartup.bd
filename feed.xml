@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:03:10 GMT</lastBuildDate>
+    <item>
+      <title>দেশে ৬০ লাখ বৈদ্যুতিক তিন চাকার গাড়ি, পরিবহন খাতে কর্মসংস্থানে পিছিয়ে নারীরা: এডিবি</title>
+      <link>https://www.voiceofstartup.bd/read/6-million-electric-three-wheelers-in-country-women-lag-behind-in-emplo</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/6-million-electric-three-wheelers-in-country-women-lag-behind-in-emplo</guid>
+      <pubDate>Sun, 20 Dec 2026 12:03:10 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>দেশে প্রায় ৬০ লাখ বৈদ্যুতিক তিন চাকার যানবাহন চলাচল করছে বলে সংশ্লিষ্ট অংশীজনদের ধারণা। বড় এই বাজারে নারীদের যুক্ত হওয়ার সুযোগ আছে। তবে কর্মসংস্থানে তাঁদের অংশগ্রহণ এখনো সীমিত।</description>
+    </item>
     <item>
       <title>রপ্তানি বাড়াতে ঐতিহ্যবাহী পাটজাত পণ্যের বাইরে এগিয়ে যান: বাণিজ্যমন্ত্রী</title>
       <link>https://www.voiceofstartup.bd/read/move-beyond-traditional-jute-goods-to-boost-exports-commerce-minister</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 19:34:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>এনসিসি ব্যাংক পিএলসি এসএমই কার্ড পণ্যের মাধ্যমে উদ্ভাবনী ব্যাংকিং পরিষেবার জন্য মাস্টারকার্ড এক্সিলেন্স অ্যাওয়ার্ডের অষ্টম সংস্করণে ‘এক্সেলেন্স ইন মাস্টারকার্ড এসএমই বিজনেস ২০২৫-২৬’ পেয়েছে।</description>
-    </item>
-    <item>
-      <title>সিলেট হার্ট ফাউন্ডেশনকে আল্ট্রাসাউন্ড মেশিন দিয়েছে ব্যাংক এশিয়া</title>
-      <link>https://www.voiceofstartup.bd/read/bank-asia-donates-ultrasound-machine-to-sylhet-heart-foundation</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bank-asia-donates-ultrasound-machine-to-sylhet-heart-foundation</guid>
-      <pubDate>Sat, 19 Dec 2026 19:33:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ব্যাংক এশিয়া পিএলসি তার কর্পোরেট সামাজিক দায়বদ্ধতা (CSR) উদ্যোগের অংশ হিসেবে ন্যাশনাল হার্ট ফাউন্ডেশন, সিলেটকে একটি রঙিন ডপলার আলট্রাসনোগ্রাফি মেশিন দান করেছে।</description>
     </item>
   </channel>
 </rss>
