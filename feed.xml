@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:02:07 GMT</lastBuildDate>
+    <item>
+      <title>টুথপিক থেকে কৃত্রিম আঁশ, মিরসরাইয়ের পণ্য যাচ্ছে ২৩ দেশে</title>
+      <link>https://www.voiceofstartup.bd/read/from-toothpicks-to-synthetic-fibres-mirsarai-s-products-are-sold-in-23</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/from-toothpicks-to-synthetic-fibres-mirsarai-s-products-are-sold-in-23</guid>
+      <pubDate>Sun, 20 Dec 2026 08:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>মিরসরাই অর্থনৈতিক অঞ্চল</description>
+    </item>
     <item>
       <title>অর্পিত স্বার্থ, আমলাতান্ত্রিক প্রতিদ্বন্দ্বিতা বড় অর্থনৈতিক সংস্কারকে আটকে দেয়: অধ্যয়ন</title>
       <link>https://www.voiceofstartup.bd/read/vested-interests-bureaucratic-rivalry-stall-major-economic-reforms-stu</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 13:32:04 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>OpenAI তার ভয়েস মডেলের একটি নতুন সংস্করণ চালু করেছে যা ব্যবহারকারীদের ChatGPT-এর সাথে লাইভ ভিডিও শেয়ার করতে দেয়, কৃত্রিম বুদ্ধিমত্তা (AI) চ্যাটবট ফোনের ক্যামেরার মাধ্যমে যা দেখে তার উপর ভিত্তি করে প্রশ্নের উত্তর দিতে সক্ষম করে।</description>
-    </item>
-    <item>
-      <title>গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই</title>
-      <link>https://www.voiceofstartup.bd/read/jaggery-is-pure-or-adulterated-how-to-know-said-bsti</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/jaggery-is-pure-or-adulterated-how-to-know-said-bsti</guid>
-      <pubDate>Sat, 19 Dec 2026 13:31:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বিএসটিআই বলেছে, গুড় নরম হলেই খাঁটি কিংবা শক্ত হলেই ভেজাল, এমন ধারণা সঠিক নয়। গুড়ের রং, ঘ্রাণ, স্বাদ ও গঠন দেখে প্রাথমিকভাবে এর মান সম্পর্কে ধারণা পাওয়া যায়।</description>
     </item>
   </channel>
 </rss>
