@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/vested-interests-bureaucratic-rivalry-stall-major-economic-reforms-stu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:32:08.302Z</news:publication_date>
+      <news:title>অর্পিত স্বার্থ, আমলাতান্ত্রিক প্রতিদ্বন্দ্বিতা বড় অর্থনৈতিক সংস্কারকে আটকে দেয়: অধ্যয়ন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/vested-interests-bureaucratic-rivalry-stall-major-economic-reforms-stu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:32:08.302Z</news:publication_date>
+      <news:title>Vested interests, bureaucratic rivalry stall major economic reforms: Study</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/perplexity-s-ai-agent-did-105-million-in-work-in-a-month-on-slack-comp</loc>
     <news:news>
       <news:publication>
@@ -1208,28 +1230,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T08:32:10.780Z</news:publication_date>
       <news:title>The secondhand clothing market is growing abroad, what is the message for Bangladesh?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/whose-interest-is-the-us-protecting-by-banning-chinese-car-imports</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:32:08.612Z</news:publication_date>
-      <news:title>চীনা গাড়ি আমদানি নিষিদ্ধ করে কার স্বার্থ রক্ষা করছে যুক্তরাষ্ট্র</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/whose-interest-is-the-us-protecting-by-banning-chinese-car-imports</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:32:08.612Z</news:publication_date>
-      <news:title>Whose interest is the US protecting by banning Chinese car imports?</news:title>
     </news:news>
   </url>
 </urlset>
