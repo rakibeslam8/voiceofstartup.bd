@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:32:07 GMT</lastBuildDate>
+    <item>
+      <title>Governor asks banks to raise per capita loans to Tk 30,000 nationwide</title>
+      <link>https://www.voiceofstartup.bd/en/read/governor-asks-banks-to-raise-per-capita-loans-to-tk-30-000-nationwide</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/governor-asks-banks-to-raise-per-capita-loans-to-tk-30-000-nationwide</guid>
+      <pubDate>Sun, 20 Dec 2026 13:32:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>He wants 45 percent to go to corporate borrowers, 35 percent to cottage, micro, small and medium enterprises (CMSME), and 20 percent to retail customers by the end of the next year</description>
+    </item>
     <item>
       <title>Padma Bank administrators to assess assets, liabilities under resolution process</title>
       <link>https://www.voiceofstartup.bd/en/read/padma-bank-administrators-to-assess-assets-liabilities-under-resolutio</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 19:41:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Citizens Bank has recently inaugurated its Banani branch on Kamal Ataturk Avenue in Banani, Dhaka, marking another milestone in the bank’s expansion of its banking network and customer service initiatives.</description>
-    </item>
-    <item>
-      <title>Is Bangladesh ready for a sovereign bond?</title>
-      <link>https://www.voiceofstartup.bd/en/read/is-bangladesh-ready-for-a-sovereign-bond</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/is-bangladesh-ready-for-a-sovereign-bond</guid>
-      <pubDate>Sat, 19 Dec 2026 19:40:08 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Global debt markets reward patience, not urgency. After treating a sovereign bond as a distant idea for a decade, Bangladesh suddenly seems hurried. The first sale, targeted for December, is now planned for early January, in New York or London.</description>
     </item>
   </channel>
 </rss>

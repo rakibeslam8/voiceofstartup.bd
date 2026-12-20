@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:32:07 GMT</lastBuildDate>
+    <item>
+      <title>সারাদেশে মাথাপিছু ঋণ ৩০ হাজার টাকায় বাড়াতে ব্যাংকগুলোকে নির্দেশ গভর্নর</title>
+      <link>https://www.voiceofstartup.bd/read/governor-asks-banks-to-raise-per-capita-loans-to-tk-30-000-nationwide</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/governor-asks-banks-to-raise-per-capita-loans-to-tk-30-000-nationwide</guid>
+      <pubDate>Sun, 20 Dec 2026 13:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>তিনি আগামী বছরের শেষ নাগাদ ৪৫ শতাংশ কর্পোরেট ঋণগ্রহীতাদের কাছে, ৩৫ শতাংশ কুটির, ক্ষুদ্র, ক্ষুদ্র ও মাঝারি উদ্যোগে (সিএমএসএমই) এবং ২০ শতাংশ খুচরা গ্রাহকদের কাছে যেতে চান।</description>
+    </item>
     <item>
       <title>পদ্মা ব্যাংকের প্রশাসকরা রেজুলেশন প্রক্রিয়ার অধীনে সম্পদ, দায় মূল্যায়ন করবেন</title>
       <link>https://www.voiceofstartup.bd/read/padma-bank-administrators-to-assess-assets-liabilities-under-resolutio</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 19:41:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সিটিজেন ব্যাংক সম্প্রতি ঢাকার বনানীতে কামাল আতাতুর্ক এভিনিউতে তার বনানী শাখা উদ্বোধন করেছে, যা ব্যাংকের ব্যাংকিং নেটওয়ার্ক এবং গ্রাহক সেবা উদ্যোগের সম্প্রসারণে আরেকটি মাইলফলক চিহ্নিত করেছে।</description>
-    </item>
-    <item>
-      <title>বাংলাদেশ কি সার্বভৌম বন্ডের জন্য প্রস্তুত?</title>
-      <link>https://www.voiceofstartup.bd/read/is-bangladesh-ready-for-a-sovereign-bond</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/is-bangladesh-ready-for-a-sovereign-bond</guid>
-      <pubDate>Sat, 19 Dec 2026 19:40:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বৈশ্বিক ঋণ বাজার ধৈর্যের প্রতিদান দেয়, জরুরী নয়। এক দশক ধরে একটি সার্বভৌম বন্ডকে দূরের ধারণা হিসাবে বিবেচনা করার পরে, বাংলাদেশ হঠাৎ তাড়াহুড়ো করে বলে মনে হচ্ছে। প্রথম বিক্রয়, ডিসেম্বরের জন্য লক্ষ্য করা হয়েছে, এখন জানুয়ারির প্রথম দিকে নিউ ইয়র্ক বা লন্ডনে পরিকল্পনা করা হয়েছে।</description>
     </item>
   </channel>
 </rss>
