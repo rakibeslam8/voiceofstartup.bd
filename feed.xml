@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:02:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:32:18 GMT</lastBuildDate>
+    <item>
+      <title>এআইয়ের যুগেও বাড়বে কৃষি, নির্মাণ ও নার্সিংয়ে চাকরি, কমবে যেসব পেশায়</title>
+      <link>https://www.voiceofstartup.bd/read/jobs-in-agriculture-construction-and-nursing-will-also-increase-in-the</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/jobs-in-agriculture-construction-and-nursing-will-also-increase-in-the</guid>
+      <pubDate>Sun, 20 Dec 2026 05:32:18 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>২০৩২ সালের মধ্যে ২১ কোটি ৭০ লাখ নতুন চাকরি সৃষ্টি হতে পারে, বিলুপ্ত হবে ১২ কোটি ৮০ লাখ, নিট কর্মসংস্থান হবে ৮ কোটি ৯০ লাখ।</description>
+    </item>
     <item>
       <title>পাকিস্তানের সেই ২২ পরিবার: অর্থ, ক্ষমতা ও বৈষম্যের এক বিস্ময়কর কাহিনি</title>
       <link>https://www.voiceofstartup.bd/read/those-22-families-of-pakistan-a-surprising-story-of-money-power-and-in</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 07:33:03 GMT</pubDate>
       <category>ইভেন্ট ও ওয়ার্কশপ</category>
       <description>বুয়েট কাউন্সিল ভবনে তিন দিনব্যাপী এই সম্মেলনের উদ্বোধন করেন প্রধান অতিথি বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রী ইকবাল হাসান মাহমুদ।</description>
-    </item>
-    <item>
-      <title>বিল গেটসকে ছাড়িয়ে গেলেন জেনসেন হুয়াং, ৪৮ ঘণ্টায় সম্পদ ২ লাখ বাড়ল কীভাবে</title>
-      <link>https://www.voiceofstartup.bd/read/jensen-huang-surpassed-bill-gates-how-wealth-increased-by-2-lakhs-in-4</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/jensen-huang-surpassed-bill-gates-how-wealth-increased-by-2-lakhs-in-4</guid>
-      <pubDate>Sat, 19 Dec 2026 07:32:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বিশ্বের শীর্ষ ধনীদের তালিকায় ১৩তম স্থান উঠে এসেছেন জেনসেন হুয়াং। বিল গেটসের সম্পদের পরিমাণ ১১৭ বিলিয়ন ডলার। তাঁর অবস্থান ১৫তম।</description>
     </item>
   </channel>
 </rss>
