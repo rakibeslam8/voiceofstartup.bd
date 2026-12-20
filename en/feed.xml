@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:05:06 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI admits its researchers can&#39;t always track what AI agents are doing</title>
+      <link>https://www.voiceofstartup.bd/en/read/openai-admits-its-researchers-can-t-always-track-what-ai-agents-are-do</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/openai-admits-its-researchers-can-t-always-track-what-ai-agents-are-do</guid>
+      <pubDate>Sun, 20 Dec 2026 08:05:06 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>OpenAI has published a new report admitting that its own researchers often can&#39;t say what decisions its AI coding tool, Codex, made while helping with research, even when asked about work from the past week.</description>
+    </item>
+    <item>
+      <title>Los Angeles container port set to break volume record after US-China trade truce</title>
+      <link>https://www.voiceofstartup.bd/en/read/los-angeles-container-port-set-to-break-volume-record-after-us-china-t</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/los-angeles-container-port-set-to-break-volume-record-after-us-china-t</guid>
+      <pubDate>Sun, 20 Dec 2026 08:04:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>During the first 11 months of 2026, the Los Angeles port processed 10,082,586 20-foot equivalent units</description>
+    </item>
     <item>
       <title>From toothpicks to synthetic fibres, Mirsarai&#39;s products are sold in 23 countries</title>
       <link>https://www.voiceofstartup.bd/en/read/from-toothpicks-to-synthetic-fibres-mirsarai-s-products-are-sold-in-23</link>
@@ -230,22 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 15:03:12 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>UNCTAD report</description>
-    </item>
-    <item>
-      <title>Ninth generation Toyota Hilux car in the market, price 93-97 lakhs</title>
-      <link>https://www.voiceofstartup.bd/en/read/ninth-generation-toyota-hilux-car-in-the-market-price-93-97-lakhs</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ninth-generation-toyota-hilux-car-in-the-market-price-93-97-lakhs</guid>
-      <pubDate>Sat, 19 Dec 2026 15:02:09 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>Along with the new Hilux car, Toyota Bangladesh has brought Toyota&#39;s own brand of motor oil to the country&#39;s market. Apart from this, the company has announced special prices on three models of cars at the end of the year.</description>
-    </item>
-    <item>
-      <title>ChatGPT can now see and respond to users through live video</title>
-      <link>https://www.voiceofstartup.bd/en/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</guid>
-      <pubDate>Sat, 19 Dec 2026 13:32:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>OpenAI has introduced a new version of its voice model that allows users to share live video with ChatGPT, enabling the artificial intelligence (AI) chatbot to respond to questions based on what it sees through a phone&#39;s camera.</description>
     </item>
   </channel>
 </rss>

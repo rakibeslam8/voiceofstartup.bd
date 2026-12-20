@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:05:06 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI স্বীকার করে যে এর গবেষকরা সবসময় AI এজেন্টরা কী করছে তা ট্র্যাক করতে পারে না</title>
+      <link>https://www.voiceofstartup.bd/read/openai-admits-its-researchers-can-t-always-track-what-ai-agents-are-do</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/openai-admits-its-researchers-can-t-always-track-what-ai-agents-are-do</guid>
+      <pubDate>Sun, 20 Dec 2026 08:05:06 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>OpenAI একটি নতুন প্রতিবেদন প্রকাশ করেছে যে স্বীকার করেছে যে তার নিজস্ব গবেষকরা প্রায়শই বলতে পারেন না যে তার AI কোডিং টুল, কোডেক্স, গবেষণায় সহায়তা করার সময় কী সিদ্ধান্ত নিয়েছে, এমনকি গত সপ্তাহের কাজ সম্পর্কে জিজ্ঞাসা করা হলেও।</description>
+    </item>
+    <item>
+      <title>মার্কিন-চীন বাণিজ্য যুদ্ধবিরতির পর লস অ্যাঞ্জেলেস কন্টেইনার বন্দর ভলিউম রেকর্ড ভাঙবে</title>
+      <link>https://www.voiceofstartup.bd/read/los-angeles-container-port-set-to-break-volume-record-after-us-china-t</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/los-angeles-container-port-set-to-break-volume-record-after-us-china-t</guid>
+      <pubDate>Sun, 20 Dec 2026 08:04:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>২০২৬ সালের প্রথম ১১ মাসে, লস অ্যাঞ্জেলেস বন্দর ১০,০৮২,৫৮৬ ২০-ফুট সমতুল্য ইউনিট প্রক্রিয়া করেছে</description>
+    </item>
     <item>
       <title>টুথপিক থেকে কৃত্রিম আঁশ, মিরসরাইয়ের পণ্য যাচ্ছে ২৩ দেশে</title>
       <link>https://www.voiceofstartup.bd/read/from-toothpicks-to-synthetic-fibres-mirsarai-s-products-are-sold-in-23</link>
@@ -230,22 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 15:03:12 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আঙ্কটাডের প্রতিবেদন</description>
-    </item>
-    <item>
-      <title>নবম প্রজন্মের টয়োটা হাইলাক্স গাড়ি বাজারে, দাম ৯৩–৯৭ লাখ টাকা</title>
-      <link>https://www.voiceofstartup.bd/read/ninth-generation-toyota-hilux-car-in-the-market-price-93-97-lakhs</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ninth-generation-toyota-hilux-car-in-the-market-price-93-97-lakhs</guid>
-      <pubDate>Sat, 19 Dec 2026 15:02:09 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>নতুন হাইলাক্স গাড়ির পাশাপাশি টয়োটার নিজস্ব ব্র্যান্ডের মোটর অয়েল দেশের বাজারে এনেছে টয়োটা বাংলাদেশ। এ ছাড়া বছর শেষে তিন মডেলের গাড়িতে বিশেষ মূল্য ঘোষণা করেছে প্রতিষ্ঠানটি।</description>
-    </item>
-    <item>
-      <title>ChatGPT এখন লাইভ ভিডিওর মাধ্যমে ব্যবহারকারীদের দেখতে এবং প্রতিক্রিয়া জানাতে পারে</title>
-      <link>https://www.voiceofstartup.bd/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</guid>
-      <pubDate>Sat, 19 Dec 2026 13:32:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>OpenAI তার ভয়েস মডেলের একটি নতুন সংস্করণ চালু করেছে যা ব্যবহারকারীদের ChatGPT-এর সাথে লাইভ ভিডিও শেয়ার করতে দেয়, কৃত্রিম বুদ্ধিমত্তা (AI) চ্যাটবট ফোনের ক্যামেরার মাধ্যমে যা দেখে তার উপর ভিত্তি করে প্রশ্নের উত্তর দিতে সক্ষম করে।</description>
     </item>
   </channel>
 </rss>
