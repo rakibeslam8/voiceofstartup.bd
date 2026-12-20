@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:33:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:02:19 GMT</lastBuildDate>
+    <item>
+      <title>দুই ব্যাংকের গ্রাহকের অর্থ চুরি, অনলাইন সেবা বন্ধ একাধিক ব্যাংকের</title>
+      <link>https://www.voiceofstartup.bd/read/post-mxw3g7h71o8</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxw3g7h71o8</guid>
+      <pubDate>Sun, 20 Dec 2026 17:02:19 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্যাংকে সাইবার হামলা</description>
+    </item>
     <item>
       <title>সাইবার হুমকি ব্যাঙ্কগুলিকে সতর্ক করে তুলেছে</title>
       <link>https://www.voiceofstartup.bd/read/cyber-threats-put-banks-on-alert</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 06:33:06 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>বৃহত্তর চীনের রাজস্ব এক বছরের আগের থেকে নভেম্বর পর্যন্ত তিন মাসে ৩২ শতাংশ কমেছে</description>
-    </item>
-    <item>
-      <title>বাণিজ্যের সম্ভাবনা আছে, উদ্যোক্তার পুঁজি নেই; যা করা দরকার</title>
-      <link>https://www.voiceofstartup.bd/read/there-is-business-potential-no-entrepreneur-s-capital-what-needs-to-be</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/there-is-business-potential-no-entrepreneur-s-capital-what-needs-to-be</guid>
-      <pubDate>Sun, 20 Dec 2026 06:32:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>কুড়িগ্রামের ব্যবসা–বাণিজ্য</description>
     </item>
   </channel>
 </rss>
