@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/padma-bank-on-track-for-closure-no-decision-yet-on-depositors-banglade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:32:10.922Z</news:publication_date>
+      <news:title>অবসায়নের পথে পদ্মা ব্যাংক, আমানতকারীদের বিষয়ে এখনই সিদ্ধান্ত নয়: বাংলাদেশ ব্যাংকের মুখপাত্র</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/padma-bank-on-track-for-closure-no-decision-yet-on-depositors-banglade</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:32:10.922Z</news:publication_date>
+      <news:title>Padma Bank on track for closure, no decision yet on depositors: Bangladesh Bank Spokesperson</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ra-app-studio-offers-digital-solutions-from-t-rkiye</loc>
     <news:news>
       <news:publication>
