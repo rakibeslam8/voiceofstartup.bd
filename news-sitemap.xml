@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/move-beyond-traditional-jute-goods-to-boost-exports-commerce-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:02:06.812Z</news:publication_date>
+      <news:title>রপ্তানি বাড়াতে ঐতিহ্যবাহী পাটজাত পণ্যের বাইরে এগিয়ে যান: বাণিজ্যমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/move-beyond-traditional-jute-goods-to-boost-exports-commerce-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:02:06.812Z</news:publication_date>
+      <news:title>Move beyond traditional jute goods to boost exports: commerce minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nsu-yef-concludes-eighth-edition-of-econprodigy</loc>
     <news:news>
       <news:publication>
