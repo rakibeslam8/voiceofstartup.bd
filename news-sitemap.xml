@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/multiple-banks-suspend-digital-services-to-address-cyberattack-risks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:03:02.676Z</news:publication_date>
+      <news:title>সাইবার আক্রমণের ঝুঁকি মোকাবেলায় একাধিক ব্যাঙ্ক ডিজিটাল পরিষেবা স্থগিত করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/multiple-banks-suspend-digital-services-to-address-cyberattack-risks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:03:02.676Z</news:publication_date>
+      <news:title>Multiple banks suspend digital services to address cyberattack risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxw5l2obp93</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:02:06.215Z</news:publication_date>
+      <news:title>ছাঁটাই হয়েছেন আড়াই হাজার পোশাকশ্রমিক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxw5l2obp93</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:02:06.215Z</news:publication_date>
+      <news:title>Two and a half thousand garment workers have been retrenched</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxw4igdzcaj</loc>
     <news:news>
       <news:publication>
