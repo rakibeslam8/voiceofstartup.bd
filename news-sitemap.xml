@@ -1166,26 +1166,4 @@
       <news:title>Theranos founder Elizabeth Holmes moves to vacate fraud convictions</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dutch-bangla-tops-in-debit-cards-citibank-in-credit-followed-by-kara</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:02:10.585Z</news:publication_date>
-      <news:title>ডেবিট কার্ডে শীর্ষে ডাচ্-বাংলা, ক্রেডিটে সিটি ব্যাংক, এরপর কারা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dutch-bangla-tops-in-debit-cards-citibank-in-credit-followed-by-kara</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T03:02:10.585Z</news:publication_date>
-      <news:title>Dutch-Bangla tops in debit cards, Citibank in credit, followed by Kara</news:title>
-    </news:news>
-  </url>
 </urlset>
