@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:33:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:34:12 GMT</lastBuildDate>
+    <item>
+      <title>ব্যাংক বেইলআউটের মাধ্যমে জনগণের অর্থের দ্বিগুণ লুটপাট আর হবে না: তিতুমীর</title>
+      <link>https://www.voiceofstartup.bd/read/no-more-double-looting-of-public-money-through-bank-bailouts-titumir</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/no-more-double-looting-of-public-money-through-bank-bailouts-titumir</guid>
+      <pubDate>Sun, 20 Dec 2026 12:34:12 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>উপদেষ্টা বলেছেন যে ডিসেম্বরের পরে নিয়ন্ত্রক নৈপুণ্যের অবসান ঘটবে এবং ভবিষ্যতে ব্যাঙ্ক বেলআউটগুলি কঠোরভাবে লক্ষ্যবস্তু, শর্তসাপেক্ষ, সময়সীমাবদ্ধ এবং স্বচ্ছ হবে, কারণ সরকার ব্যাঙ্কিং আইনগুলি সংশোধন করতে এবং জবাবদিহিতা জোরদার করতে চলেছে৷</description>
+    </item>
     <item>
       <title>সরকার TCB এর মাধ্যমে আমদানির জন্য ক্ষুদ্র বিনিয়োগকারীদের অর্থ সংগ্রহ করতে দেবে</title>
       <link>https://www.voiceofstartup.bd/read/govt-to-let-small-investors-pool-money-for-imports-through-tcb</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 19:39:06 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>বাংলাদেশের ক্যাবল নির্মাতাদের বার্ষিক উৎপাদন ক্ষমতা প্রায় ১৫,০০০ কোটি টাকা।</description>
-    </item>
-    <item>
-      <title>স্প্যানিশ বাজার নিটওয়্যার রপ্তানিকারকদের জন্য উজ্জ্বল</title>
-      <link>https://www.voiceofstartup.bd/read/spanish-market-shines-for-knitwear-exporters</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/spanish-market-shines-for-knitwear-exporters</guid>
-      <pubDate>Sat, 19 Dec 2026 19:38:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>২০২৬ সালের প্রথম দশ মাসে স্পেনের বাংলাদেশী নিটওয়্যারের আমদানি ৩.৩৩ শতাংশ বৃদ্ধি পেয়েছে, যা ইউরোপীয় ইউনিয়নে (ইইউ) পোশাক রপ্তানির ব্যাপক হ্রাসের মধ্যে দেশের পোশাক রপ্তানিকারকদের জন্য একটি উজ্জ্বল স্থান প্রদান করেছে।</description>
     </item>
   </channel>
 </rss>
