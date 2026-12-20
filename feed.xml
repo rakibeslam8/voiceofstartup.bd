@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:02:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:33:27 GMT</lastBuildDate>
+    <item>
+      <title>সাইবার হুমকি ব্যাঙ্কগুলিকে সতর্ক করে তুলেছে</title>
+      <link>https://www.voiceofstartup.bd/read/cyber-threats-put-banks-on-alert</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cyber-threats-put-banks-on-alert</guid>
+      <pubDate>Sun, 20 Dec 2026 16:33:27 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>সোনালী, ইসলামী ব্যাংক কিছু ডিজিটাল পরিষেবা স্থগিত করেছে</description>
+    </item>
+    <item>
+      <title>সিটি ব্যাংকে ৮.২ লক্ষ নওয়ানা সিএনজি, আফতাব অটোমোবাইলস শেয়ার হস্তান্তরের অনুমোদন দিল ডিএসই</title>
+      <link>https://www.voiceofstartup.bd/read/dse-approves-transfer-of-8-2-lakh-navana-cng-aftab-automobiles-shares</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dse-approves-transfer-of-8-2-lakh-navana-cng-aftab-automobiles-shares</guid>
+      <pubDate>Sun, 20 Dec 2026 16:32:23 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>স্টক এক্সচেঞ্জের নিয়মিত ট্রেডিং সিস্টেমের বাইরে ১৭ ডিসেম্বর ২০২৩ থেকে ৩০ কার্যদিবসের মধ্যে স্থানান্তরগুলি সম্পন্ন করতে হবে।</description>
+    </item>
     <item>
       <title>বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন</title>
       <link>https://www.voiceofstartup.bd/read/why-gates-and-zuckerberg-following-buffett-s-example-will-not-leave-al</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 06:32:08 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>কুড়িগ্রামের ব্যবসা–বাণিজ্য</description>
-    </item>
-    <item>
-      <title>এআইয়ের যুগেও বাড়বে কৃষি, নির্মাণ ও নার্সিংয়ে চাকরি, কমবে যেসব পেশায়</title>
-      <link>https://www.voiceofstartup.bd/read/jobs-in-agriculture-construction-and-nursing-will-also-increase-in-the</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/jobs-in-agriculture-construction-and-nursing-will-also-increase-in-the</guid>
-      <pubDate>Sun, 20 Dec 2026 05:32:18 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>২০৩২ সালের মধ্যে ২১ কোটি ৭০ লাখ নতুন চাকরি সৃষ্টি হতে পারে, বিলুপ্ত হবে ১২ কোটি ৮০ লাখ, নিট কর্মসংস্থান হবে ৮ কোটি ৯০ লাখ।</description>
-    </item>
-    <item>
-      <title>পাকিস্তানের সেই ২২ পরিবার: অর্থ, ক্ষমতা ও বৈষম্যের এক বিস্ময়কর কাহিনি</title>
-      <link>https://www.voiceofstartup.bd/read/those-22-families-of-pakistan-a-surprising-story-of-money-power-and-in</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/those-22-families-of-pakistan-a-surprising-story-of-money-power-and-in</guid>
-      <pubDate>Sun, 20 Dec 2026 05:02:26 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>পাকিস্তানের ২২ পরিবারের ইতিহাস সেই বৈষম্যের গুরুত্বপূর্ণ অর্থনৈতিক দিক তুলে ধরে। এই বৈষম্য শুধু অর্থনীতির মধ্যে সীমাবদ্ধ থাকেনি, তা রাজনৈতিক অসন্তোষকে তীব্র করেছে। ছয় দফা আন্দোলনের অর্থনৈতিক দাবিগুলোর মধ্যেও এর প্রতিফলন ছিল।</description>
     </item>
   </channel>
 </rss>
