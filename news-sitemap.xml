@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-to-let-small-investors-pool-money-for-imports-through-tcb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:33:06.706Z</news:publication_date>
+      <news:title>সরকার TCB এর মাধ্যমে আমদানির জন্য ক্ষুদ্র বিনিয়োগকারীদের অর্থ সংগ্রহ করতে দেবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-to-let-small-investors-pool-money-for-imports-through-tcb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:33:06.706Z</news:publication_date>
+      <news:title>Govt to let small investors pool money for imports through TCB</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/we-have-grown-old-waiting-for-reforms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:32:04.509Z</news:publication_date>
+      <news:title>&#39;সংস্কারের অপেক্ষায় আমরা বৃদ্ধ হয়েছি&#39;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/we-have-grown-old-waiting-for-reforms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:32:04.509Z</news:publication_date>
+      <news:title>&#39;We have grown old waiting for reforms&#39;</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/6-million-electric-three-wheelers-in-country-women-lag-behind-in-emplo</loc>
     <news:news>
       <news:publication>
@@ -1428,50 +1472,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T15:32:05.351Z</news:publication_date>
       <news:title>Govt wants to build &#39;creative economy&#39; as new economic frontier: FinMin</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-raised-founder-s-us-health-ai-venture-secures-70-million</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:33:03.689Z</news:publication_date>
-      <news:title>বাংলাদেশ-উত্থাপিত প্রতিষ্ঠাতার ইউএস হেলথ এআই উদ্যোগ $৭০ মিলিয়ন সুরক্ষিত করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-raised-founder-s-us-health-ai-venture-secures-70-million</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:33:03.689Z</news:publication_date>
-      <news:title>Bangladesh-raised founder’s US health AI venture secures $70 million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/income-tax-on-poultry-fish-and-cattle-farms-has-been-reduced</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:32:06.588Z</news:publication_date>
-      <news:title>হাঁস–মুরগি, মাছ ও গবাদিপশুর খামারের আয়ে কর কমল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/income-tax-on-poultry-fish-and-cattle-farms-has-been-reduced</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:32:06.588Z</news:publication_date>
-      <news:title>Income tax on poultry, fish and cattle farms has been reduced</news:title>
     </news:news>
   </url>
 </urlset>
