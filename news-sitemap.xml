@@ -1430,26 +1430,4 @@
       <news:title>Income tax on poultry, fish and cattle farms has been reduced</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/52-expatriate-cips-are-from-chattogram-region-who-are-they</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:32:07.720Z</news:publication_date>
-      <news:title>প্রবাসী সিআইপির ৫২ জনই চট্টগ্রাম অঞ্চলের, তাঁরা কারা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/52-expatriate-cips-are-from-chattogram-region-who-are-they</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:32:07.720Z</news:publication_date>
-      <news:title>52 expatriate CIPs are from Chattogram region, who are they?</news:title>
-    </news:news>
-  </url>
 </urlset>
