@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:02:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:32:08 GMT</lastBuildDate>
+    <item>
+      <title>থার্মেক্স স্পিনিংয়ের সম্পত্তি নিলাম স্থগিত করল ব্যাংক</title>
+      <link>https://www.voiceofstartup.bd/read/bank-postpones-auction-of-thermex-spinning-assets</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bank-postpones-auction-of-thermex-spinning-assets</guid>
+      <pubDate>Sun, 20 Dec 2026 14:32:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সম্পত্তি নিলামে বিক্রির জন্য ২ ডিসেম্বর দেশের কয়েকটি সংবাদপত্রে বিজ্ঞাপন প্রকাশ করে। সেই নিলাম বিজ্ঞপ্তিতে দরপত্র দাখিলের সময়সীমা ছিল আগামী ১০ জানুয়ারি পর্যন্ত। তবে ৮ ডিসেম্বর নিলাম স্থগিতাদেশ করে বিজ্ঞপ্তি দেয় জনতা ব্যাংক।</description>
+    </item>
     <item>
       <title>শাইনপুকুর সিরামিকস ৬.৭৬ কোটি টাকা মুনাফায় ফিরে এসেছে, ২.৫% নগদ লভ্যাংশ ঘোষণা করেছে</title>
       <link>https://www.voiceofstartup.bd/read/shinepukur-ceramics-rebounds-to-tk6-76cr-profit-declares-2-5-cash-divi</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 03:32:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>প্রায় ৬০ লক্ষ বৈদ্যুতিক থ্রি-হুইলারগুলি দৈনিক ২.৫ কোটি যাত্রী পরিবহন করে এবং ৬০ লক্ষ লোকের জীবিকা নির্বাহ করে।</description>
-    </item>
-    <item>
-      <title>অডিটে পড়লে বাড়ি–গাড়ি, প্রবাসী আয়সহ ১২টি বিষয় দেখবেন আয়কর কর্মকর্তারা, বাকিগুলো কী</title>
-      <link>https://www.voiceofstartup.bd/read/in-the-audit-the-income-tax-officials-will-look-at-12-things-including</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/in-the-audit-the-income-tax-officials-will-look-at-12-things-including</guid>
-      <pubDate>Sun, 20 Dec 2026 02:32:13 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>চাকরি, কৃষি, ব্যবসার আয়ের পাশাপাশি বাড়ি-গাড়ি, বাড়িভাড়া, প্রবাসী আয়সহ ১২টি বিষয় খতিয়ে দেখার জন্য আয়কর রিটার্ন অডিট নির্দেশনা জারি করেছে এনবিআর।</description>
     </item>
   </channel>
 </rss>

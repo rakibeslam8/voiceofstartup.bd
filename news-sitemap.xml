@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bank-postpones-auction-of-thermex-spinning-assets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:32:08.243Z</news:publication_date>
+      <news:title>থার্মেক্স স্পিনিংয়ের সম্পত্তি নিলাম স্থগিত করল ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bank-postpones-auction-of-thermex-spinning-assets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:32:08.243Z</news:publication_date>
+      <news:title>Bank postpones auction of Thermex Spinning assets</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/shinepukur-ceramics-rebounds-to-tk6-76cr-profit-declares-2-5-cash-divi</loc>
     <news:news>
       <news:publication>
