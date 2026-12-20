@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/perplexity-s-ai-agent-did-105-million-in-work-in-a-month-on-slack-comp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:03:03.412Z</news:publication_date>
+      <news:title>Perplexity এর AI এজেন্ট স্ল্যাকে এক মাসে $১০৫ মিলিয়ন কাজ করেছে, কোম্পানি বলেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/perplexity-s-ai-agent-did-105-million-in-work-in-a-month-on-slack-comp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:03:03.412Z</news:publication_date>
+      <news:title>Perplexity&#39;s AI agent did $105 million in work in a month on Slack, company says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/meena-bazar-opens-new-outlet-in-mirpur-7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:02:04.604Z</news:publication_date>
+      <news:title>মিরপুর-৭-এ নতুন আউটলেট খুলেছে মীনা বাজার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/meena-bazar-opens-new-outlet-in-mirpur-7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:02:04.604Z</news:publication_date>
+      <news:title>Meena Bazar opens new outlet in Mirpur-7</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/vietnam-s-vietjet-to-take-delivery-of-14-new-airbus-boeing-aircraft-ov</loc>
     <news:news>
       <news:publication>

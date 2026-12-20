@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:34:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:03:03 GMT</lastBuildDate>
+    <item>
+      <title>Perplexity&#39;s AI agent did $105 million in work in a month on Slack, company says</title>
+      <link>https://www.voiceofstartup.bd/en/read/perplexity-s-ai-agent-did-105-million-in-work-in-a-month-on-slack-comp</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/perplexity-s-ai-agent-did-105-million-in-work-in-a-month-on-slack-comp</guid>
+      <pubDate>Sun, 20 Dec 2026 07:03:03 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Perplexity said its AI agent, Perplexity Computer, completed an estimated $105 million worth of work across engineering, marketing, communications, and sales in its first month on Slack, according to an announcement on Slack&#39;s website by Nate Kupp, Perplexity&#39;s vice president of engineering.</description>
+    </item>
+    <item>
+      <title>Meena Bazar opens new outlet in Mirpur-7</title>
+      <link>https://www.voiceofstartup.bd/en/read/meena-bazar-opens-new-outlet-in-mirpur-7</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/meena-bazar-opens-new-outlet-in-mirpur-7</guid>
+      <pubDate>Sun, 20 Dec 2026 07:02:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Customers can also shop online by visiting meenabazaronline.com</description>
+    </item>
     <item>
       <title>Vietnam&#39;s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks</title>
       <link>https://www.voiceofstartup.bd/en/read/vietnam-s-vietjet-to-take-delivery-of-14-new-airbus-boeing-aircraft-ov</link>
@@ -230,22 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 12:02:09 GMT</pubDate>
       <category>Market Insights</category>
       <description>Products that look like branded clothes, cosmetics or perfumes are available at very low prices. Popularity of these products known as &#39;doop&#39; is increasing. This shift in consumer shopping habits is creating new challenges for the luxury goods business.</description>
-    </item>
-    <item>
-      <title>BRAC Bank completed the subscription of 1000 crore green bonds in 25 days</title>
-      <link>https://www.voiceofstartup.bd/en/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</guid>
-      <pubDate>Sat, 19 Dec 2026 10:02:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>100% subscription of BRAC Bank&#39;s Tk 1,000 crore green bond has been completed in 25 days. The bond proceeds will be invested in renewable energy, eco-friendly buildings and energy efficiency projects in the industrial sector.</description>
-    </item>
-    <item>
-      <title>Anthropic expands Claude safeguards on AI research</title>
-      <link>https://www.voiceofstartup.bd/en/read/anthropic-expands-claude-safeguards-on-ai-research</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/anthropic-expands-claude-safeguards-on-ai-research</guid>
-      <pubDate>Sat, 19 Dec 2026 09:32:05 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Under the new policy, Claude will refuse requests related to pretraining, the first stage of building large language models. The blocked areas include training data, tokenizers, model architectures, optimizers, and scaling at all model sizes.</description>
     </item>
   </channel>
 </rss>
