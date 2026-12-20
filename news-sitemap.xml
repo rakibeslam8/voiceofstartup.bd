@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/reinstate-sacked-garment-workers-say-labour-leaders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:34:03.827Z</news:publication_date>
+      <news:title>Reinstate sacked garment workers, say labour leaders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/reinstate-sacked-garment-workers-say-labour-leaders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:34:03.827Z</news:publication_date>
+      <news:title>Reinstate sacked garment workers, say labour leaders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/uk-retail-sales-rebound-despite-subdued-consumer-mood</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:33:03.965Z</news:publication_date>
+      <news:title>UK retail sales rebound despite subdued consumer mood</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/uk-retail-sales-rebound-despite-subdued-consumer-mood</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:33:03.965Z</news:publication_date>
+      <news:title>UK retail sales rebound despite subdued consumer mood</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-plans-single-vat-rate-fewer-exemptions-in-revenue-reform-push</loc>
     <news:news>
       <news:publication>
