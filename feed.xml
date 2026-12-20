@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:05:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:33:04 GMT</lastBuildDate>
+    <item>
+      <title>অ্যাপল সিরির জন্য এআই এজেন্ট ডেভেলপার খুঁজছে</title>
+      <link>https://www.voiceofstartup.bd/read/apple-is-looking-for-ai-agent-developers-for-siri</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/apple-is-looking-for-ai-agent-developers-for-siri</guid>
+      <pubDate>Sun, 20 Dec 2026 08:33:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>অ্যাপল ক্যালিফোর্নিয়ার কুপারটিনোতে অবস্থিত &#39;সিরি এজেন্ট মডেলিং&#39;-এ কাজ করার জন্য একজন মেশিন লার্নিং রিসার্চ ইঞ্জিনিয়ারের জন্য একটি নতুন কাজের তালিকা পোস্ট করেছে।</description>
+    </item>
+    <item>
+      <title>ব্যাংকিং সংকট ঘনীভূত হওয়ায় কয়েকটি ব্যাংক বন্ধ করে দেওয়া উচিত: সৈয়দ মাহবুবুর রহমান</title>
+      <link>https://www.voiceofstartup.bd/read/some-banks-should-be-shut-down-as-banking-crisis-deepens-syed-mahbubur</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/some-banks-should-be-shut-down-as-banking-crisis-deepens-syed-mahbubur</guid>
+      <pubDate>Sun, 20 Dec 2026 08:32:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>গবেষণায় আরও দেখা গেছে যে ২০২৬ সালের জুনে ৬১টি ব্যাঙ্কের মধ্যে ২১টি ১০% ন্যূনতম মূলধনের প্রয়োজনের নীচে ছিল।</description>
+    </item>
     <item>
       <title>OpenAI স্বীকার করে যে এর গবেষকরা সবসময় AI এজেন্টরা কী করছে তা ট্র্যাক করতে পারে না</title>
       <link>https://www.voiceofstartup.bd/read/openai-admits-its-researchers-can-t-always-track-what-ai-agents-are-do</link>
@@ -230,22 +246,6 @@
       <pubDate>Sat, 19 Dec 2026 16:02:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই</description>
-    </item>
-    <item>
-      <title>এ-ক্যাটাগরি লাভকারীদের প্রাধান্য দেয়, জেড-ক্যাটাগরি হিট নেয়</title>
-      <link>https://www.voiceofstartup.bd/read/a-category-dominates-gainers-z-category-takes-the-hit</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/a-category-dominates-gainers-z-category-takes-the-hit</guid>
-      <pubDate>Sat, 19 Dec 2026 15:32:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বীমা, টেক্সটাইল এবং ভ্রমণ স্টকগুলি সাপ্তাহিক বাজারের লাভকে চালিত করে।</description>
-    </item>
-    <item>
-      <title>দেশে শুল্ক আদায় বেড়েছে ১৪ শতাংশ, বাড়ল কেন</title>
-      <link>https://www.voiceofstartup.bd/read/customs-collection-in-the-country-increased-by-14-percent-why-did-it-i</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/customs-collection-in-the-country-increased-by-14-percent-why-did-it-i</guid>
-      <pubDate>Sat, 19 Dec 2026 15:03:12 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আঙ্কটাডের প্রতিবেদন</description>
     </item>
   </channel>
 </rss>
