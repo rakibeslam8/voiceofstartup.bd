@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-plans-single-vat-rate-fewer-exemptions-in-revenue-reform-push</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:05:05.470Z</news:publication_date>
+      <news:title>সরকার একক ভ্যাট হারের পরিকল্পনা করেছে, রাজস্ব সংস্কারের ধাক্কায় কম ছাড়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-plans-single-vat-rate-fewer-exemptions-in-revenue-reform-push</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:05:05.470Z</news:publication_date>
+      <news:title>Govt plans single VAT rate, fewer exemptions in revenue reform push</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/weak-protection-energy-woes-deter-foreign-investment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:03:03.222Z</news:publication_date>
+      <news:title>দুর্বল সুরক্ষা, শক্তির সমস্যা বিদেশী বিনিয়োগকে বাধা দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/weak-protection-energy-woes-deter-foreign-investment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:03:03.222Z</news:publication_date>
+      <news:title>Weak protection, energy woes deter foreign investment</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bb-may-liquidate-padma-bank</loc>
     <news:news>
       <news:publication>
