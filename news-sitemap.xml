@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/padma-bank-may-be-liquidated-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:03:04.809Z</news:publication_date>
+      <news:title>পদ্মা ব্যাংক অবলুপ্ত হতে পারে: বিবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/padma-bank-may-be-liquidated-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:03:04.809Z</news:publication_date>
+      <news:title>Padma Bank may be liquidated: BB</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nbr-split-remains-stalled-33-years-after-first-proposal-study</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:02:07.894Z</news:publication_date>
+      <news:title>প্রথম প্রস্তাবের ৩৩ বছর পর এনবিআর বিভক্তি স্থগিত: সমীক্ষা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nbr-split-remains-stalled-33-years-after-first-proposal-study</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:02:07.894Z</news:publication_date>
+      <news:title>NBR split remains stalled 33 years after first proposal: Study</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/apple-is-looking-for-ai-agent-developers-for-siri</loc>
     <news:news>
       <news:publication>
