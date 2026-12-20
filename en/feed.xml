@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:03:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:02:03 GMT</lastBuildDate>
+    <item>
+      <title>BB may liquidate Padma Bank</title>
+      <link>https://www.voiceofstartup.bd/en/read/bb-may-liquidate-padma-bank</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bb-may-liquidate-padma-bank</guid>
+      <pubDate>Sun, 20 Dec 2026 19:02:03 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The Bangladesh Bank is considering liquidating the crisis-hit Padma Bank, though no final decision has been taken, the regulator’s spokesperson Arief Hossain Khan told The Daily Star yesterday.</description>
+    </item>
     <item>
       <title>Multiple banks suspend digital services to address cyberattack risks</title>
       <link>https://www.voiceofstartup.bd/en/read/multiple-banks-suspend-digital-services-to-address-cyberattack-risks</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 07:32:08 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The study examined four major reform initiatives: the bifurcation of the National Board of Revenue (NBR), enforcement of Basel III banking standards, expansion of bonded warehouse facilities beyond the readymade garment (RMG) sector, and development of the Active Pharmaceutical Ingredients (API) ind</description>
-    </item>
-    <item>
-      <title>Perplexity&#39;s AI agent did $105 million in work in a month on Slack, company says</title>
-      <link>https://www.voiceofstartup.bd/en/read/perplexity-s-ai-agent-did-105-million-in-work-in-a-month-on-slack-comp</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/perplexity-s-ai-agent-did-105-million-in-work-in-a-month-on-slack-comp</guid>
-      <pubDate>Sun, 20 Dec 2026 07:03:03 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Perplexity said its AI agent, Perplexity Computer, completed an estimated $105 million worth of work across engineering, marketing, communications, and sales in its first month on Slack, according to an announcement on Slack&#39;s website by Nate Kupp, Perplexity&#39;s vice president of engineering.</description>
     </item>
   </channel>
 </rss>
