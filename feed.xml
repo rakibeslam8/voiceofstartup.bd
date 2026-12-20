@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:02:04 GMT</lastBuildDate>
+    <item>
+      <title>শাইনপুকুর সিরামিকস ৬.৭৬ কোটি টাকা মুনাফায় ফিরে এসেছে, ২.৫% নগদ লভ্যাংশ ঘোষণা করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/shinepukur-ceramics-rebounds-to-tk6-76cr-profit-declares-2-5-cash-divi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/shinepukur-ceramics-rebounds-to-tk6-76cr-profit-declares-2-5-cash-divi</guid>
+      <pubDate>Sun, 20 Dec 2026 14:02:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>শাইনপুকুর সিরামিকস লভ্যাংশ প্রদান এড়িয়ে গেছে কারণ এটি ২০২৪-২৫ এর জন্য শেয়ারহোল্ডারদের জন্য বিস্তৃত লোকসানের কারণে কোনো লভ্যাংশ ঘোষণা করেনি।</description>
+    </item>
     <item>
       <title>সারাদেশে মাথাপিছু ঋণ ৩০ হাজার টাকায় বাড়াতে ব্যাংকগুলোকে নির্দেশ গভর্নর</title>
       <link>https://www.voiceofstartup.bd/read/governor-asks-banks-to-raise-per-capita-loans-to-tk-30-000-nationwide</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 02:32:13 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>চাকরি, কৃষি, ব্যবসার আয়ের পাশাপাশি বাড়ি-গাড়ি, বাড়িভাড়া, প্রবাসী আয়সহ ১২টি বিষয় খতিয়ে দেখার জন্য আয়কর রিটার্ন অডিট নির্দেশনা জারি করেছে এনবিআর।</description>
-    </item>
-    <item>
-      <title>সিটিজেন ব্যাংকের বনানী শাখা চালু, এজেন্ট ব্যাংকিং চালু হয়েছে</title>
-      <link>https://www.voiceofstartup.bd/read/citizens-bank-opens-banani-branch-launches-agent-banking</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/citizens-bank-opens-banani-branch-launches-agent-banking</guid>
-      <pubDate>Sat, 19 Dec 2026 19:41:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সিটিজেন ব্যাংক সম্প্রতি ঢাকার বনানীতে কামাল আতাতুর্ক এভিনিউতে তার বনানী শাখা উদ্বোধন করেছে, যা ব্যাংকের ব্যাংকিং নেটওয়ার্ক এবং গ্রাহক সেবা উদ্যোগের সম্প্রসারণে আরেকটি মাইলফলক চিহ্নিত করেছে।</description>
     </item>
   </channel>
 </rss>

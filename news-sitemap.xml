@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shinepukur-ceramics-rebounds-to-tk6-76cr-profit-declares-2-5-cash-divi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:02:04.786Z</news:publication_date>
+      <news:title>শাইনপুকুর সিরামিকস ৬.৭৬ কোটি টাকা মুনাফায় ফিরে এসেছে, ২.৫% নগদ লভ্যাংশ ঘোষণা করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shinepukur-ceramics-rebounds-to-tk6-76cr-profit-declares-2-5-cash-divi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:02:04.786Z</news:publication_date>
+      <news:title>Shinepukur Ceramics rebounds to Tk6.76cr profit, declares 2.5% cash dividend</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/governor-asks-banks-to-raise-per-capita-loans-to-tk-30-000-nationwide</loc>
     <news:news>
       <news:publication>
