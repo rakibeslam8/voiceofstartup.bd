@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/adp-implementation-falls-to-five-year-low-of-9-65-in-july-nov</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:03:02.728Z</news:publication_date>
+      <news:title>ADP implementation falls to five-year low of 9.65% in July-Nov</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adp-implementation-falls-to-five-year-low-of-9-65-in-july-nov</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:03:02.728Z</news:publication_date>
+      <news:title>ADP implementation falls to five-year low of 9.65% in July-Nov</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxx85y0g75f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:02:05.373Z</news:publication_date>
+      <news:title>মুঠোফোনে অর্থ লেনদেনও নজরদারি করবে সরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxx85y0g75f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:02:05.373Z</news:publication_date>
+      <news:title>The government will also monitor money transactions on mobile phones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/robi-secures-first-two-900mhz-spectrum-blocks-for-tk-239cr</loc>
     <news:news>
       <news:publication>
@@ -2220,28 +2264,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T13:31:06.964Z</news:publication_date>
       <news:title>Jaggery is pure or adulterated - how to know, said BSTI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/looking-like-expensive-brands-the-price-is-much-lower-this-is-how-the</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T12:02:09.184Z</news:publication_date>
-      <news:title>দেখতে দামি ব্র্যান্ডের মতো, দাম অনেক কম, যেভাবে বাড়ছে ‘ডুপ’ পণ্যের এই ব্যবসা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/looking-like-expensive-brands-the-price-is-much-lower-this-is-how-the</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T12:02:09.184Z</news:publication_date>
-      <news:title>Looking like expensive brands, the price is much lower, this is how the business of &#39;dup&#39; products is growing</news:title>
     </news:news>
   </url>
 </urlset>
