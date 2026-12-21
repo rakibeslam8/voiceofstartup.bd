@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/regulatory-gaps-high-premiums-limit-climate-insurance-for-poor-farmers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:33:08.654Z</news:publication_date>
+      <news:title>নিয়ন্ত্রক ফাঁক, উচ্চ প্রিমিয়াম দরিদ্র কৃষকদের জন্য জলবায়ু বীমা সীমিত করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/regulatory-gaps-high-premiums-limit-climate-insurance-for-poor-farmers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:33:08.654Z</news:publication_date>
+      <news:title>Regulatory gaps, high premiums limit climate insurance for poor farmers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-reel-from-cyberattack-threat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:32:08.008Z</news:publication_date>
+      <news:title>ব্যাঙ্কগুলি সাইবার আক্রমণের হুমকি থেকে রিল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-reel-from-cyberattack-threat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:32:08.008Z</news:publication_date>
+      <news:title>Banks reel from cyberattack threat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-is-making-cyberattacks-easier</loc>
     <news:news>
       <news:publication>
