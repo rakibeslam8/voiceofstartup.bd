@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cultivation-of-traditional-rice-varieties-declines-in-ctg-region</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:35:00.000Z</news:publication_date>
+      <news:title>চট্টগ্রাম অঞ্চলে ঐতিহ্যবাহী ধানের জাত চাষ কমে যাচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cultivation-of-traditional-rice-varieties-declines-in-ctg-region</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:35:00.000Z</news:publication_date>
+      <news:title>Cultivation of traditional rice varieties declines in Ctg region</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bsec-extends-beximco-green-sukuk-tenure-to-2032-to-avert-default</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:34:00.000Z</news:publication_date>
+      <news:title>ডিফল্ট এড়াতে BSEC বেক্সিমকো গ্রিন সুকুকের মেয়াদ ২০৩২ পর্যন্ত বাড়িয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsec-extends-beximco-green-sukuk-tenure-to-2032-to-avert-default</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:34:00.000Z</news:publication_date>
+      <news:title>BSEC extends Beximco Green Sukuk tenure to 2032 to avert default</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladeshi-women-keep-western-clothes-affordable-buyers-must-ensure-w</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:33:00.000Z</news:publication_date>
+      <news:title>বাংলাদেশি নারীরা পশ্চিমা পোশাক সাশ্রয়ী মূল্যে রাখেন; ক্রেতাদের অবশ্যই জয়-জয়কার চুক্তি নিশ্চিত করতে হবে: তিতুমীর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladeshi-women-keep-western-clothes-affordable-buyers-must-ensure-w</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:33:00.000Z</news:publication_date>
+      <news:title>Bangladeshi women keep Western clothes affordable; buyers must ensure win-win deals: Titumir</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxxdiu6s8ac</loc>
     <news:news>
       <news:publication>
@@ -9,6 +75,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T14:32:05.009Z</news:publication_date>
       <news:title>গ্রাহকের সম্পূর্ণ পরিচয় না দেওয়া হিসাবের লেনদেন বন্ধের নির্দেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxxdiu6s8ac</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:32:05.009Z</news:publication_date>
+      <news:title>Order to close account transactions without full identification of the customer</news:title>
     </news:news>
   </url>
   <url>
