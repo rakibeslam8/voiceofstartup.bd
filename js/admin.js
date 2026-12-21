@@ -1961,7 +1961,7 @@
     let cardsHtml = "";
     const chunks = rest.split(/(?=<h3>)/).filter((c) => c.trim());
     chunks.forEach((chunk, ci) => {
-      const top = ci === 0 && chunks.length >= 3;
+      const top = ci === 0 && chunks.length >= 3 && !/^<h3>\s*[০-৯0-9]{1,2}[.।)]/.test(chunk);   // numbered cards (offers, steps) are not news: no "TOP STORY" badge
       let cut = chunk.length;
       const a = chunk.search(/<hr\s*\/?>/), b = chunk.indexOf("<h2>");
       if (a >= 0) cut = Math.min(cut, a);
