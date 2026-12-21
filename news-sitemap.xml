@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-lags-behind-india-pakistan-and-bhutan-in-the-average-wages</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:02:07.987Z</news:publication_date>
+      <news:title>কৃষিশ্রমিকের গড় মজুরিতে ভারত, পাকিস্তান ও ভুটানের চেয়ে পিছিয়ে বাংলাদেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-lags-behind-india-pakistan-and-bhutan-in-the-average-wages</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:02:07.987Z</news:publication_date>
+      <news:title>Bangladesh lags behind India, Pakistan and Bhutan in the average wages of agricultural workers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxwaxylb9xi</loc>
     <news:news>
       <news:publication>
