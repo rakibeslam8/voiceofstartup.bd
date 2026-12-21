@@ -8,7 +8,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T13:33:03.601Z</news:publication_date>
-      <news:title>BB orders suspension of transactions in accounts with incomplete KYC</news:title>
+      <news:title>BB অসম্পূর্ণ KYC সহ অ্যাকাউন্টে লেনদেন স্থগিত করার নির্দেশ দেয়৷</news:title>
     </news:news>
   </url>
   <url>
@@ -31,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T13:32:05.033Z</news:publication_date>
       <news:title>আন্তর্জাতিক সনদ অর্জন করল পপুলার ফার্মাসিউটিক্যালস</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxxbdof199t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T13:32:05.033Z</news:publication_date>
+      <news:title>Popular Pharmaceuticals got the international certificate</news:title>
     </news:news>
   </url>
   <url>
