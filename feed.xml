@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:32:07 GMT</lastBuildDate>
+    <item>
+      <title>ম্যাকসন্স স্পিনিং-এর অধিক পরিচালন, কাঁচামাল খরচের মধ্যে FY26-এ Tk192cr লোকসান হয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/maksons-spinning-incurs-tk192cr-loss-in-fy26-amid-higher-operational-r</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/maksons-spinning-incurs-tk192cr-loss-in-fy26-amid-higher-operational-r</guid>
+      <pubDate>Mon, 21 Dec 2026 16:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>চার বছর পর এর ক্রমবর্ধমান লোকসান ৬০১ কোটি টাকায় পৌঁছেছে</description>
+    </item>
     <item>
       <title>সাইবার হামলা কেন বাড়ছে?</title>
       <link>https://www.voiceofstartup.bd/read/why-are-cyber-attacks-escalating</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 09:32:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সাইবার নিরাপত্তাঝুঁকির প্রেক্ষাপটে সতর্কতামূলক ব্যবস্থা হিসেবে বিকাশ অ্যাপের ব্যাংকিং সেবা ও কয়েকটি ডিজিটাল ব্যাংকিং সুবিধা সাময়িকভাবে স্থগিত রাখা হয়েছে।</description>
-    </item>
-    <item>
-      <title>ইউনিলিভার বাংলাদেশ উপকূল সংরক্ষণকে এগিয়ে নিতে কেওক্রাডং বাংলাদেশের সাথে অংশীদারিত্ব করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/unilever-bangladesh-partners-with-kewkradong-bangladesh-to-advance-coa</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/unilever-bangladesh-partners-with-kewkradong-bangladesh-to-advance-coa</guid>
-      <pubDate>Mon, 21 Dec 2026 08:34:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>একটি প্রেস বিজ্ঞপ্তিতে বলা হয়েছে, এই উদ্যোগটি বাংলাদেশে আইসিসির ২০ বছরের কার্যক্রমকে চিহ্নিত করেছে, যা দেশের উপকূলীয় পরিবেশ রক্ষায় দুই দশকের সম্মিলিত প্রচেষ্টাকে তুলে ধরেছে।</description>
     </item>
   </channel>
 </rss>
