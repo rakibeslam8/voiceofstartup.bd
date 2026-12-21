@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:02:06 GMT</lastBuildDate>
+    <item>
+      <title>সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক</title>
+      <link>https://www.voiceofstartup.bd/read/post-mxx60sshb1y</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxx60sshb1y</guid>
+      <pubDate>Mon, 21 Dec 2026 11:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সাইবার হামলার আশঙ্কায় দেশের বেশির ভাগ ব্যাংক ইন্টারনেটভিত্তিক বিভিন্ন সেবা বন্ধ রেখেছে। কেন্দ্রীয় ব্যাংককে আনুষ্ঠানিকভাবে পাঁচটি ব্যাংক তাদের সেবা বন্ধ রাখার কথা জানিয়েছে। অন্য ব্যাংকগুলোও সতর্কতামূলকভাবে একই পদক্ষেপ নিয়েছে।</description>
+    </item>
     <item>
       <title>বাংলাদেশ ব্যাংক MFS গ্রাহক, সরকারি সংস্থার কাছে লেনদেনের ডেটা খুলেছে</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-bank-opens-mfs-customer-transaction-data-to-govt-agency</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 20:02:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ফেডারেল রিজার্ভ ব্যাপকভাবে মুদ্রাস্ফীতি দমন করতে পরের বছর সুদের হার বাড়ানো অব্যাহত রাখবে বলে আশা করা হচ্ছে, তাই কী একটি শক বিপরীতমুখী হতে পারে?</description>
-    </item>
-    <item>
-      <title>আজ সংশোধিত নিয়মের অধীনে 900MHz স্পেকট্রাম নিলাম</title>
-      <link>https://www.voiceofstartup.bd/read/900mhz-spectrum-auction-under-revised-rules-today</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/900mhz-spectrum-auction-under-revised-rules-today</guid>
-      <pubDate>Sun, 20 Dec 2026 19:42:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ টেলিকমিউনিকেশন রেগুলেটরি কমিশন (বিটিআরসি) বর্ধিত ৯০০ মেগাহার্টজ ব্যান্ডে ৮.৪ মেগাহার্টজ (মেগাহার্টজ) কম ফ্রিকোয়েন্সি মোবাইল স্পেকট্রামের জন্য বরাদ্দের নিয়ম সংশোধন করেছে, যা আজ নিলাম হতে চলেছে।</description>
     </item>
   </channel>
 </rss>

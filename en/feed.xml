@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:02:06 GMT</lastBuildDate>
+    <item>
+      <title>সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mxx60sshb1y</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxx60sshb1y</guid>
+      <pubDate>Mon, 21 Dec 2026 11:02:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>সাইবার হামলায় কোনো ব্যাংকের গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য এখনো পায়নি বাংলাদেশ ব্যাংক। তবে সাইবার হামলার আশঙ্কায় দেশের বেশির ভাগ ব্যাংক ইন্টারনেটভিত্তিক বিভিন্ন সেবা বন্ধ রেখেছে।</description>
+    </item>
     <item>
       <title>Bangladesh Bank opens MFS customer, transaction data to govt agency</title>
       <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-opens-mfs-customer-transaction-data-to-govt-agency</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 20:02:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The Federal Reserve is widely expected to continue raising interest rates next year to quell inflation, so what could cause a shock reversal?</description>
-    </item>
-    <item>
-      <title>900MHz spectrum auction under revised rules today</title>
-      <link>https://www.voiceofstartup.bd/en/read/900mhz-spectrum-auction-under-revised-rules-today</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/900mhz-spectrum-auction-under-revised-rules-today</guid>
-      <pubDate>Sun, 20 Dec 2026 19:42:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The Bangladesh Telecommunication Regulatory Commission (BTRC) has amended the allocation rules for 8.4 megahertz (MHz) of low-frequency mobile spectrum in the extended 900MHz band, which is scheduled to be auctioned today.</description>
     </item>
   </channel>
 </rss>
