@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxx63cgit8q</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:04:04.912Z</news:publication_date>
+      <news:title>বাংলাদেশের নারী শ্রমিকদের অবদানের ন্যায্য হিস্যা চাইলেন রাশেদ আল মাহমুদ তিতুমীর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxx63cgit8q</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:04:04.912Z</news:publication_date>
+      <news:title>Rashed Al Mahmud Titumir wanted a fair share of the contribution of women workers in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxx60sshb1y</loc>
     <news:news>
       <news:publication>
@@ -9,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T11:02:06.083Z</news:publication_date>
       <news:title>সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxx60sshb1y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:02:06.083Z</news:publication_date>
+      <news:title>No data on loss of customer money due to cyber attack: Bangladesh Bank</news:title>
     </news:news>
   </url>
   <url>

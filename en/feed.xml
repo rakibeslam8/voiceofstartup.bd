@@ -6,14 +6,22 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:04:04 GMT</lastBuildDate>
     <item>
-      <title>সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক</title>
+      <title>Rashed Al Mahmud Titumir wanted a fair share of the contribution of women workers in Bangladesh</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mxx63cgit8q</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxx63cgit8q</guid>
+      <pubDate>Mon, 21 Dec 2026 11:04:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Adviser Rashed Al Mahmud Titumir commented that Bangladeshi women workers have contributed to keeping prices of products affordable in the US and European markets and controlling inflation.</description>
+    </item>
+    <item>
+      <title>No data on loss of customer money due to cyber attack: Bangladesh Bank</title>
       <link>https://www.voiceofstartup.bd/en/read/post-mxx60sshb1y</link>
       <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxx60sshb1y</guid>
       <pubDate>Mon, 21 Dec 2026 11:02:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
-      <description>সাইবার হামলায় কোনো ব্যাংকের গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য এখনো পায়নি বাংলাদেশ ব্যাংক। তবে সাইবার হামলার আশঙ্কায় দেশের বেশির ভাগ ব্যাংক ইন্টারনেটভিত্তিক বিভিন্ন সেবা বন্ধ রেখেছে।</description>
+      <description>Most of the country&#39;s banks have stopped various internet-based services due to fear of cyber attacks. Five banks have officially informed the central bank to stop their services. Other banks have taken similar steps as a precaution.</description>
     </item>
     <item>
       <title>Bangladesh Bank opens MFS customer, transaction data to govt agency</title>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 20:03:02 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bengal Commercial Bank PLC has opened its 39th branch in Bashundhara Residential Area in Dhaka, expanding its network to bring banking services closer to customers.</description>
-    </item>
-    <item>
-      <title>Fed rate cuts in 2027 may be extremely underpriced</title>
-      <link>https://www.voiceofstartup.bd/en/read/fed-rate-cuts-in-2027-may-be-extremely-underpriced</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/fed-rate-cuts-in-2027-may-be-extremely-underpriced</guid>
-      <pubDate>Sun, 20 Dec 2026 20:02:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The Federal Reserve is widely expected to continue raising interest rates next year to quell inflation, so what could cause a shock reversal?</description>
     </item>
   </channel>
 </rss>
