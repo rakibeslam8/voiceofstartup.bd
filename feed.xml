@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:03:06 GMT</lastBuildDate>
+    <item>
+      <title>সাইবার হামলা কেন বাড়ছে?</title>
+      <link>https://www.voiceofstartup.bd/read/why-are-cyber-attacks-escalating</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/why-are-cyber-attacks-escalating</guid>
+      <pubDate>Mon, 21 Dec 2026 16:03:06 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ঢাকা থেকে সিউল পর্যন্ত, এআই-চালিত আক্রমণগুলি ব্যাঙ্ক এবং সরকারগুলিকে আঘাত করছে যত দ্রুত ডিফেন্ডাররা প্রতিক্রিয়া জানাতে পারে।</description>
+    </item>
+    <item>
+      <title>সাইবার জালিয়াতি: ক্ষতির দায় কে বহন করে, ব্যাংক না গ্রাহক?</title>
+      <link>https://www.voiceofstartup.bd/read/cyber-fraud-who-bears-the-loss-banks-or-customers</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cyber-fraud-who-bears-the-loss-banks-or-customers</guid>
+      <pubDate>Mon, 21 Dec 2026 16:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশের বেশ কয়েকটি ব্যাংকে সাইবার হামলার ফলে এবং গ্রাহকরা তাদের অ্যাকাউন্ট থেকে অর্থ হারিয়ে ফেলেছে, একটি মূল প্রশ্ন উঠে এসেছে: কার ক্ষতি বহন করা উচিত, ব্যাংক না গ্রাহকদের?</description>
+    </item>
     <item>
       <title>তাইওয়ানের বিজ্ঞান মেলায় যোগ দিচ্ছেন তিন বাংলাদেশি শিক্ষার্থী</title>
       <link>https://www.voiceofstartup.bd/read/three-bangladeshi-students-to-join-taiwan-science-fair</link>
@@ -230,22 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 08:34:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>একটি প্রেস বিজ্ঞপ্তিতে বলা হয়েছে, এই উদ্যোগটি বাংলাদেশে আইসিসির ২০ বছরের কার্যক্রমকে চিহ্নিত করেছে, যা দেশের উপকূলীয় পরিবেশ রক্ষায় দুই দশকের সম্মিলিত প্রচেষ্টাকে তুলে ধরেছে।</description>
-    </item>
-    <item>
-      <title>বিইউপি দল আন্তঃবিশ্ববিদ্যালয় এইচআর কেস প্রতিযোগিতায় জিতেছে</title>
-      <link>https://www.voiceofstartup.bd/read/bup-team-wins-inter-university-hr-case-competition</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bup-team-wins-inter-university-hr-case-competition</guid>
-      <pubDate>Mon, 21 Dec 2026 08:33:02 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সারাদেশের ২৭টি বিশ্ববিদ্যালয়ের মোট ১৭৩টি দল প্রতিযোগিতায় অংশগ্রহণ করে। প্রতিযোগিতার বেশ কয়েকটি রাউন্ডের পরে, শীর্ষ ছয়টি দল গ্র্যান্ড ফাইনালের জন্য যোগ্যতা অর্জন করেছিল। ফাইনাল রাউন্ডে, BUP থেকে টিম Bubblepop Electric চ্যাম্পিয়ন হিসেবে আবির্ভূত হয়</description>
-    </item>
-    <item>
-      <title>রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা শুরু বৃহস্পতিবার</title>
-      <link>https://www.voiceofstartup.bd/read/post-mxx0nwe9pwj</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxx0nwe9pwj</guid>
-      <pubDate>Mon, 21 Dec 2026 08:32:06 GMT</pubDate>
-      <category>ইভেন্ট ও ওয়ার্কশপ</category>
-      <description>আগামী বৃহস্পতিবার থেকে রাজধানীতে শুরু হচ্ছে রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা। মেলায় আবাসন, নির্মাণসামগ্রী, ব্যাংক ও আর্থিক প্রতিষ্ঠানের ২২০টি স্টল থাকবে।</description>
     </item>
   </channel>
 </rss>

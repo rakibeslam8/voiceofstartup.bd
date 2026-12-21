@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/why-are-cyber-attacks-escalating</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:03:06.665Z</news:publication_date>
+      <news:title>সাইবার হামলা কেন বাড়ছে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/why-are-cyber-attacks-escalating</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:03:06.665Z</news:publication_date>
+      <news:title>Why are cyber attacks escalating?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/cyber-fraud-who-bears-the-loss-banks-or-customers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:02:07.435Z</news:publication_date>
+      <news:title>সাইবার জালিয়াতি: ক্ষতির দায় কে বহন করে, ব্যাংক না গ্রাহক?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cyber-fraud-who-bears-the-loss-banks-or-customers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:02:07.435Z</news:publication_date>
+      <news:title>Cyber fraud: Who bears the loss, banks or customers?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/three-bangladeshi-students-to-join-taiwan-science-fair</loc>
     <news:news>
       <news:publication>
@@ -2462,28 +2506,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T17:32:08.575Z</news:publication_date>
       <news:title>Modern Park, Futsal Court, etc. will be under Farmgate Metrorail Station</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bsti-has-revealed-the-way-to-identify-genuine-date-molasses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T16:02:04.786Z</news:publication_date>
-      <news:title>খাঁটি খেজুরের গুড় চেনার উপায় জানাল বিএসটিআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bsti-has-revealed-the-way-to-identify-genuine-date-molasses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T16:02:04.786Z</news:publication_date>
-      <news:title>BSTI has revealed the way to identify genuine date molasses</news:title>
     </news:news>
   </url>
 </urlset>
