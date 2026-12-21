@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:32:03 GMT</lastBuildDate>
+    <item>
+      <title>রেমিট্যান্স হাউসগুলোর নেটওয়ার্ক ব্যবহার করে সাইবার হামলা হয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/post-mxx98hnn7uk</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxx98hnn7uk</guid>
+      <pubDate>Mon, 21 Dec 2026 12:32:03 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>রেমিট্যান্স হাউসগুলোর নেটওয়ার্ক ব্যবহার করে সাইবার হামলা হয়েছে বলে জানিয়েছেন শাহজালাল ইসলামী ব্যাংকের এমডি মোসলেহ উদ্দীন আহমেদ। প্রবাসী আয় আনতে একক গেটওয়ে তৈরির প্রস্তাব দিয়েছেন তিনি।</description>
+    </item>
     <item>
       <title>জুলাই-নভেম্বরে ADP বাস্তবায়ন পাঁচ বছরের সর্বনিম্ন ৯.৬৫% এ নেমে এসেছে</title>
       <link>https://www.voiceofstartup.bd/read/adp-implementation-falls-to-five-year-low-of-9-65-in-july-nov</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 03:02:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আইএলওর প্রতিবেদন</description>
-    </item>
-    <item>
-      <title>দেশের ব্যাংক খাতে বড় সাইবার হামলা</title>
-      <link>https://www.voiceofstartup.bd/read/post-mxwaxylb9xi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxwaxylb9xi</guid>
-      <pubDate>Sun, 20 Dec 2026 20:32:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>দেশের ব্যাংক খাতে বড় সাইবার হামলা</description>
     </item>
   </channel>
 </rss>
