@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/70-deputy-general-managers-of-government-banks-have-been-promoted-to-g</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:07:09.663Z</news:publication_date>
+      <news:title>সরকারি ব্যাংকের ৭০ জন উপমহাব্যবস্থাপক পদোন্নতি পেয়ে মহাব্যবস্থাপক হলেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/70-deputy-general-managers-of-government-banks-have-been-promoted-to-g</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:07:09.663Z</news:publication_date>
+      <news:title>70 Deputy General Managers of Government Banks have been promoted to General Managers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/women-s-unpaid-farm-work-worth-up-to-tk-86-300cr-a-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:06:07.701Z</news:publication_date>
+      <news:title>মহিলাদের অবৈতনিক খামারের কাজ বছরে ৮৬,৩০০ কোটি টাকা পর্যন্ত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/women-s-unpaid-farm-work-worth-up-to-tk-86-300cr-a-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:06:07.701Z</news:publication_date>
+      <news:title>Women’s unpaid farm work worth up to Tk 86,300cr a year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/hope-is-back-now-new-year-must-deliver</loc>
     <news:news>
       <news:publication>
