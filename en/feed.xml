@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:04:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:32:04 GMT</lastBuildDate>
+    <item>
+      <title>Three Bangladeshi students to join Taiwan science fair</title>
+      <link>https://www.voiceofstartup.bd/en/read/three-bangladeshi-students-to-join-taiwan-science-fair</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/three-bangladeshi-students-to-join-taiwan-science-fair</guid>
+      <pubDate>Mon, 21 Dec 2026 15:32:04 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Three Bangladeshi students are set to represent the country at the Taiwan International Science Fair (TISF) 2027.</description>
+    </item>
     <item>
       <title>What happens if you miss the 31 December income tax return deadline?</title>
       <link>https://www.voiceofstartup.bd/en/read/what-happens-if-you-miss-the-31-december-income-tax-return-deadline</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 08:32:06 GMT</pubDate>
       <category>Events &amp; Workshops</category>
       <description>Rehab&#39;s five-day housing fair is starting from next Thursday in the capital. The fair will have 220 stalls of housing, construction materials, banks and financial institutions.</description>
-    </item>
-    <item>
-      <title>Unpaid farm work averages Tk 77,000 a year per woman: CPD</title>
-      <link>https://www.voiceofstartup.bd/en/read/unpaid-farm-work-averages-tk-77-000-a-year-per-woman-cpd</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/unpaid-farm-work-averages-tk-77-000-a-year-per-woman-cpd</guid>
-      <pubDate>Mon, 21 Dec 2026 08:04:06 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Data was collected from 3,736 women in 2,808 households across all eight divisions in January and February 2026</description>
     </item>
   </channel>
 </rss>
