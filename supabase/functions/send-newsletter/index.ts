@@ -99,7 +99,10 @@ async function sendMany(S, msgs, fetchFn) {
   return { results };
 }
 
-const fill = (html, vars) => html.replace(/\{\{(UNSUB_URL|EMAIL)\}\}/g, (_, k) => vars[k] || "");
+/* The owner asked (21 Dec 2026) that no subscriber mail says "you subscribed". Older saved drafts, or an admin page that is still open with an old script,
+   may still carry those two lines, so they are removed here at send time as well (the unsubscribe link and contact line stay). */
+const NO_SUBSCRIBED_LINES = /[^<>]*নিউজলেটার সাবস্ক্রাইব করেছেন[^<>]*<br>\s*You are receiving this email because you subscribed on voiceofstartup\.bd\.<br>\s*/g;
+const fill = (html, vars) => html.replace(NO_SUBSCRIBED_LINES, "").replace(/\{\{(UNSUB_URL|EMAIL)\}\}/g, (_, k) => vars[k] || "");
 
 /* ---------- request handler ---------- */
 export async function handle(req, deps) {
