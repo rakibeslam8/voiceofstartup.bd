@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:31:11 GMT</lastBuildDate>
+    <item>
+      <title>Cyber ​​attacks in countries including France, India, UK, global financial system at risk</title>
+      <link>https://www.voiceofstartup.bd/en/read/cyber-attacks-in-countries-including-france-india-uk-global-financial</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cyber-attacks-in-countries-including-france-india-uk-global-financial</guid>
+      <pubDate>Mon, 21 Dec 2026 05:31:11 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Financial institutions in various countries around the world have been cyber-attacked, including the theft of large sums of money from banks in India and France. The security of the banking sector has been raised due to the increasing capabilities of hackers with the help of AI.</description>
+    </item>
     <item>
       <title>Customers lose digital access as 25 banks curb services as precaution</title>
       <link>https://www.voiceofstartup.bd/en/read/customers-lose-digital-access-as-25-banks-curb-services-as-precaution</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 13:32:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>He wants 45 percent to go to corporate borrowers, 35 percent to cottage, micro, small and medium enterprises (CMSME), and 20 percent to retail customers by the end of the next year</description>
-    </item>
-    <item>
-      <title>Padma Bank administrators to assess assets, liabilities under resolution process</title>
-      <link>https://www.voiceofstartup.bd/en/read/padma-bank-administrators-to-assess-assets-liabilities-under-resolutio</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/padma-bank-administrators-to-assess-assets-liabilities-under-resolutio</guid>
-      <pubDate>Sun, 20 Dec 2026 13:02:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh Bank appoints one administrator and four assistants to oversee the bank&#39;s affairs following its declaration as non-viable.</description>
     </item>
   </channel>
 </rss>
