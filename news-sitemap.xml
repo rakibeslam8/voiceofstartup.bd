@@ -8,7 +8,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T13:03:05.096Z</news:publication_date>
-      <news:title>BB freezes unverified accounts amid cyber threat</news:title>
+      <news:title>সাইবার হুমকির মধ্যে BB আনভেরিফাইড অ্যাকাউন্ট ফ্রিজ করেছে</news:title>
     </news:news>
   </url>
   <url>
@@ -31,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T13:02:04.044Z</news:publication_date>
       <news:title>আপনার ব্যাংক হিসাব সুরক্ষিত আছে কি না, বুঝবেন কীভাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxxab2riu55</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T13:02:04.044Z</news:publication_date>
+      <news:title>How to know if your bank account is secure or not?</news:title>
     </news:news>
   </url>
   <url>
