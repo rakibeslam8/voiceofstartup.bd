@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:39:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:02:25 GMT</lastBuildDate>
+    <item>
+      <title>ডিজিটাল লেনদেনে বড় ধাক্কা</title>
+      <link>https://www.voiceofstartup.bd/read/a-major-setback-in-digital-transactions</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/a-major-setback-in-digital-transactions</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:25 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ব্যাংক খাতে সাইবার হামলা</description>
+    </item>
     <item>
       <title>আল-আরাফাহ ইসলামী ব্যাংক বিসিবির ঘরোয়া ক্রিকেট টুর্নামেন্টের একচেটিয়া ব্যাংকিং অংশীদার হয়ে উঠেছে।</title>
       <link>https://www.voiceofstartup.bd/read/al-arafah-islami-bank-becomes-exclusive-banking-partner-of-bcb-s-domes</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 14:32:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আজ সোমবার (২১ ডিসেম্বর) বাংলাদেশ ব্যাংকের ব্যাংকিং প্রবিধি ও নীতি বিভাগ থেকে এ-সংক্রান্ত একটি নির্দেশনা জারি করা হয়েছে। নির্দেশনা না মানলে শাস্তিমূলক ব্যবস্থা নেওয়া হবে বলেও জানিয়েছে কেন্দ্রীয় ব্যাংক।</description>
-    </item>
-    <item>
-      <title>টেকনো বাংলাদেশে POP 20C স্মার্টফোন লঞ্চ করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/tecno-launches-pop-20c-smartphone-in-bangladesh</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/tecno-launches-pop-20c-smartphone-in-bangladesh</guid>
-      <pubDate>Mon, 21 Dec 2026 14:03:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>টেকনো বাংলাদেশে POP 20C স্মার্টফোন লঞ্চ করেছে।</description>
     </item>
   </channel>
 </rss>

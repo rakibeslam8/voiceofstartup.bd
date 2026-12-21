@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:39:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:02:25 GMT</lastBuildDate>
+    <item>
+      <title>A major setback in digital transactions</title>
+      <link>https://www.voiceofstartup.bd/en/read/a-major-setback-in-digital-transactions</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/a-major-setback-in-digital-transactions</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:25 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Cyber attacks in the banking sector</description>
+    </item>
     <item>
       <title>Al-Arafah Islami Bank becomes exclusive banking partner of BCB’s domestic cricket tournament</title>
       <link>https://www.voiceofstartup.bd/en/read/al-arafah-islami-bank-becomes-exclusive-banking-partner-of-bcb-s-domes</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 14:32:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Today, Monday (December 21), an instruction regarding this has been issued from the Banking Regulations and Policy Department of Bangladesh Bank. The central bank also said that disciplinary action will be taken if the instructions are not followed.</description>
-    </item>
-    <item>
-      <title>Tecno launches POP 20C smartphone in Bangladesh</title>
-      <link>https://www.voiceofstartup.bd/en/read/tecno-launches-pop-20c-smartphone-in-bangladesh</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/tecno-launches-pop-20c-smartphone-in-bangladesh</guid>
-      <pubDate>Mon, 21 Dec 2026 14:03:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Tecno has launched the POP 20C smartphone in Bangladesh.</description>
     </item>
   </channel>
 </rss>
