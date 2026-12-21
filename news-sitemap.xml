@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/hope-is-back-now-new-year-must-deliver</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:02:06.269Z</news:publication_date>
+      <news:title>আশা ফিরে এসেছে, এখন নতুন বছর দিতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/hope-is-back-now-new-year-must-deliver</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:02:06.269Z</news:publication_date>
+      <news:title>Hope is back, now new year must deliver</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/krishi-bank-customers-lose-about-tk-3cr-in-cyberattack</loc>
     <news:news>
       <news:publication>
@@ -2594,28 +2616,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T19:02:05.950Z</news:publication_date>
       <news:title>New opportunities for women emerge in EV sector</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-retains-top-spot-in-eu-denim-market-despite-export-decline</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T18:02:04.810Z</news:publication_date>
-      <news:title>রপ্তানি কমলেও ইইউ ডেনিমের বাজারে শীর্ষস্থান ধরে রেখেছে বাংলাদেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-retains-top-spot-in-eu-denim-market-despite-export-decline</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T18:02:04.810Z</news:publication_date>
-      <news:title>Bangladesh retains top spot in EU denim market despite export decline</news:title>
     </news:news>
   </url>
 </urlset>

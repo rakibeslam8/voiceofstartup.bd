@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:35:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:02:06 GMT</lastBuildDate>
+    <item>
+      <title>আশা ফিরে এসেছে, এখন নতুন বছর দিতে হবে</title>
+      <link>https://www.voiceofstartup.bd/read/hope-is-back-now-new-year-must-deliver</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/hope-is-back-now-new-year-must-deliver</guid>
+      <pubDate>Mon, 21 Dec 2026 18:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>একজন ব্যবসায়ী হিসেবে, আমি ২০২৬কে নতুন করে প্রত্যাশা, অর্থনৈতিক চ্যালেঞ্জ এবং গুরুত্বপূর্ণ শিক্ষার বছর হিসেবে দেখি।</description>
+    </item>
     <item>
       <title>সাইবার আক্রমণে কৃষি ব্যাংকের গ্রাহকরা প্রায় ৩ কোটি টাকা হারান</title>
       <link>https://www.voiceofstartup.bd/read/krishi-bank-customers-lose-about-tk-3cr-in-cyberattack</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 10:03:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আইনি এবং সাইবার নিরাপত্তা বিশেষজ্ঞরা বলছেন যে এই নির্দিষ্টতার অভাব পেমেন্ট অ্যান্ড সেটেলমেন্ট সিস্টেম অ্যাক্ট ২০২৪-এর ধারা ১৩-এর সাথে সাংঘর্ষিক, যা পেমেন্ট সিস্টেমের তথ্য প্রকাশকে সীমাবদ্ধ করে।</description>
-    </item>
-    <item>
-      <title>সাইবার হামলার আশঙ্কায় কিছু আর্থিক পরিষেবা সীমিত: অর্থমন্ত্রী</title>
-      <link>https://www.voiceofstartup.bd/read/some-financial-services-limited-amid-cyberattack-fears-finance-ministe</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/some-financial-services-limited-amid-cyberattack-fears-finance-ministe</guid>
-      <pubDate>Mon, 21 Dec 2026 10:02:06 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>সাইবার আক্রমণ একাধিক দিক থেকে আসছিল এবং একটি অত্যন্ত প্রযুক্তিগত চ্যালেঞ্জ তৈরি করেছিল, তিনি বলেছিলেন</description>
     </item>
   </channel>
 </rss>
