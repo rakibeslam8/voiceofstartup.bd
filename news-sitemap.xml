@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-opens-mfs-customer-transaction-data-to-govt-agency</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:03:04.608Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংক MFS গ্রাহক, সরকারি সংস্থার কাছে লেনদেনের ডেটা খুলেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-opens-mfs-customer-transaction-data-to-govt-agency</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:03:04.608Z</news:publication_date>
+      <news:title>Bangladesh Bank opens MFS customer, transaction data to govt agency</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/some-financial-services-limited-amid-cyberattack-fears-finance-ministe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:02:06.707Z</news:publication_date>
+      <news:title>সাইবার হামলার আশঙ্কায় কিছু আর্থিক পরিষেবা সীমিত: অর্থমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/some-financial-services-limited-amid-cyberattack-fears-finance-ministe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:02:06.707Z</news:publication_date>
+      <news:title>Some financial services limited amid cyberattack fears: finance minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cyberattacks-on-banks-and-government-servers-what-s-happened-so-far-wh</loc>
     <news:news>
       <news:publication>
@@ -2132,28 +2176,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T12:02:09.184Z</news:publication_date>
       <news:title>Looking like expensive brands, the price is much lower, this is how the business of &#39;dup&#39; products is growing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T10:02:05.862Z</news:publication_date>
-      <news:title>২৫ দিনে এক হাজার কোটি টাকার গ্রিন বন্ডের সাবস্ক্রিপশন শেষ করল ব্র্যাক ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brac-bank-completed-the-subscription-of-1000-crore-green-bonds-in-25-d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T10:02:05.862Z</news:publication_date>
-      <news:title>BRAC Bank completed the subscription of 1000 crore green bonds in 25 days</news:title>
     </news:news>
   </url>
 </urlset>
