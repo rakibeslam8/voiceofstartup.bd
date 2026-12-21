@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-orders-suspension-of-transactions-in-accounts-with-incomplete-kyc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T13:33:03.601Z</news:publication_date>
+      <news:title>BB orders suspension of transactions in accounts with incomplete KYC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-orders-suspension-of-transactions-in-accounts-with-incomplete-kyc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T13:33:03.601Z</news:publication_date>
+      <news:title>BB orders suspension of transactions in accounts with incomplete KYC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxxbdof199t</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T13:32:05.033Z</news:publication_date>
+      <news:title>আন্তর্জাতিক সনদ অর্জন করল পপুলার ফার্মাসিউটিক্যালস</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bb-freezes-unverified-accounts-amid-cyber-threat</loc>
     <news:news>
       <news:publication>
@@ -2286,50 +2319,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T15:02:09.620Z</news:publication_date>
       <news:title>Ninth generation Toyota Hilux car in the market, price 93-97 lakhs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T13:32:04.853Z</news:publication_date>
-      <news:title>ChatGPT এখন লাইভ ভিডিওর মাধ্যমে ব্যবহারকারীদের দেখতে এবং প্রতিক্রিয়া জানাতে পারে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/chatgpt-can-now-see-and-respond-to-users-through-live-video</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T13:32:04.853Z</news:publication_date>
-      <news:title>ChatGPT can now see and respond to users through live video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/jaggery-is-pure-or-adulterated-how-to-know-said-bsti</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T13:31:06.964Z</news:publication_date>
-      <news:title>গুড় খাঁটি নাকি ভেজাল—চিনবেন কীভাবে, জানাল বিএসটিআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/jaggery-is-pure-or-adulterated-how-to-know-said-bsti</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T13:31:06.964Z</news:publication_date>
-      <news:title>Jaggery is pure or adulterated - how to know, said BSTI</news:title>
     </news:news>
   </url>
 </urlset>
