@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/how-much-profit-does-an-airline-make-by-transporting-one-passenger</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:32:11.278Z</news:publication_date>
+      <news:title>একজন যাত্রী পরিবহন করে উড়োজাহাজ কোম্পানির কত মুনাফা হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-much-profit-does-an-airline-make-by-transporting-one-passenger</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:32:11.278Z</news:publication_date>
+      <news:title>How much profit does an airline make by transporting one passenger?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-lags-behind-india-pakistan-and-bhutan-in-the-average-wages</loc>
     <news:news>
       <news:publication>

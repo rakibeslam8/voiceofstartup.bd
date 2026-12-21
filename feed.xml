@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:32:11 GMT</lastBuildDate>
+    <item>
+      <title>একজন যাত্রী পরিবহন করে উড়োজাহাজ কোম্পানির কত মুনাফা হয়</title>
+      <link>https://www.voiceofstartup.bd/read/how-much-profit-does-an-airline-make-by-transporting-one-passenger</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/how-much-profit-does-an-airline-make-by-transporting-one-passenger</guid>
+      <pubDate>Mon, 21 Dec 2026 03:32:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিশ্বে উড়োজাহাজের টিকিটের গড় দাম বাড়লেও যাত্রীপ্রতি উড়োজাহাজ কোম্পানিগুলোর নিট মুনাফা কমছে। দুই বছরের ব্যবধানে এই মুনাফা প্রায় ৭০ শতাংশ কমতে পারে বলে জানিয়েছে আইএটিএ।</description>
+    </item>
     <item>
       <title>কৃষিশ্রমিকের গড় মজুরিতে ভারত, পাকিস্তান ও ভুটানের চেয়ে পিছিয়ে বাংলাদেশ</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-lags-behind-india-pakistan-and-bhutan-in-the-average-wages</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 20 Dec 2026 12:34:12 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>উপদেষ্টা বলেছেন যে ডিসেম্বরের পরে নিয়ন্ত্রক নৈপুণ্যের অবসান ঘটবে এবং ভবিষ্যতে ব্যাঙ্ক বেলআউটগুলি কঠোরভাবে লক্ষ্যবস্তু, শর্তসাপেক্ষ, সময়সীমাবদ্ধ এবং স্বচ্ছ হবে, কারণ সরকার ব্যাঙ্কিং আইনগুলি সংশোধন করতে এবং জবাবদিহিতা জোরদার করতে চলেছে৷</description>
-    </item>
-    <item>
-      <title>সরকার TCB এর মাধ্যমে আমদানির জন্য ক্ষুদ্র বিনিয়োগকারীদের অর্থ সংগ্রহ করতে দেবে</title>
-      <link>https://www.voiceofstartup.bd/read/govt-to-let-small-investors-pool-money-for-imports-through-tcb</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-to-let-small-investors-pool-money-for-imports-through-tcb</guid>
-      <pubDate>Sun, 20 Dec 2026 12:33:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>যখনই দাম বাড়ে, তখনই মানুষ একটি সিন্ডিকেটকে সন্দেহ করে। এই অবিশ্বাস দূর করতে হলে আরও বিনিয়োগকারীদের আমদানিতে অংশ নিতে হবে বলে মন্তব্য করেন বাণিজ্যমন্ত্রী</description>
     </item>
   </channel>
 </rss>
