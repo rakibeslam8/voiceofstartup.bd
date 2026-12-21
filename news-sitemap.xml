@@ -1,6 +1,402 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cyberattacks-on-banks-and-government-servers-what-s-happened-so-far-wh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:36:03.436Z</news:publication_date>
+      <news:title>ব্যাংক এবং সরকারী সার্ভারে সাইবার আক্রমণ: এখন পর্যন্ত যা ঘটেছে; পরবর্তী কি?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cyberattacks-on-banks-and-government-servers-what-s-happened-so-far-wh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:36:03.436Z</news:publication_date>
+      <news:title>Cyberattacks on banks and government servers: What’s happened so far; what’s next?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bkash-suspends-bank-linked-services-keeps-wallet-running</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:35:03.475Z</news:publication_date>
+      <news:title>বিকাশ ব্যাংক-সংযুক্ত পরিষেবা স্থগিত করে, ওয়ালেট চালু রাখে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bkash-suspends-bank-linked-services-keeps-wallet-running</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:35:03.475Z</news:publication_date>
+      <news:title>bKash suspends bank-linked services, keeps wallet running</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxx2vmxtgq6</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:34:06.373Z</news:publication_date>
+      <news:title>বর্তমানে বিভিন্ন দিক থেকে সাইবার হামলা হচ্ছে: অর্থমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxx2vmxtgq6</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:34:06.373Z</news:publication_date>
+      <news:title>Currently cyber attacks are coming from different directions: Finance Minister</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/online-banking-to-stay-shut-until-cyber-threat-clears-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:33:03.522Z</news:publication_date>
+      <news:title>সাইবার হুমকি পরিষ্কার না হওয়া পর্যন্ত অনলাইন ব্যাংকিং বন্ধ থাকবে: বিবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/online-banking-to-stay-shut-until-cyber-threat-clears-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:33:03.522Z</news:publication_date>
+      <news:title>Online banking to stay shut until cyber threat clears: BB</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxx2t0csx6b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:32:03.782Z</news:publication_date>
+      <news:title>ব্যাংক থেকে টাকা আনা, রেমিট্যান্সসহ বিকাশের ৫ সেবা বন্ধ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxx2t0csx6b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:32:03.782Z</news:publication_date>
+      <news:title>5 services of development including bringing money from the bank, remittance are closed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/unilever-bangladesh-partners-with-kewkradong-bangladesh-to-advance-coa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:34:03.214Z</news:publication_date>
+      <news:title>ইউনিলিভার বাংলাদেশ উপকূল সংরক্ষণকে এগিয়ে নিতে কেওক্রাডং বাংলাদেশের সাথে অংশীদারিত্ব করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/unilever-bangladesh-partners-with-kewkradong-bangladesh-to-advance-coa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:34:03.214Z</news:publication_date>
+      <news:title>Unilever Bangladesh partners with Kewkradong Bangladesh to advance coastal conservation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bup-team-wins-inter-university-hr-case-competition</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:33:02.152Z</news:publication_date>
+      <news:title>বিইউপি দল আন্তঃবিশ্ববিদ্যালয় এইচআর কেস প্রতিযোগিতায় জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bup-team-wins-inter-university-hr-case-competition</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:33:02.152Z</news:publication_date>
+      <news:title>BUP team wins inter-university HR case competition</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxx0nwe9pwj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:32:06.152Z</news:publication_date>
+      <news:title>রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা শুরু বৃহস্পতিবার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxx0nwe9pwj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:32:06.152Z</news:publication_date>
+      <news:title>Rehab&#39;s five-day housing fair begins on Thursday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/unpaid-farm-work-averages-tk-77-000-a-year-per-woman-cpd</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:04:06.064Z</news:publication_date>
+      <news:title>অবৈতনিক খামারের কাজের গড় প্রতি মহিলা প্রতি বছরে ৭৭,০০০ টাকা: CPD</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/unpaid-farm-work-averages-tk-77-000-a-year-per-woman-cpd</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:04:06.064Z</news:publication_date>
+      <news:title>Unpaid farm work averages Tk 77,000 a year per woman: CPD</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/over-half-of-eligible-poor-households-miss-out-on-women-s-benefits-bbs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:03:04.418Z</news:publication_date>
+      <news:title>যোগ্য দরিদ্র পরিবারের অর্ধেকেরও বেশি নারী সুবিধা বঞ্চিত: বিবিএস</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/over-half-of-eligible-poor-households-miss-out-on-women-s-benefits-bbs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:03:04.418Z</news:publication_date>
+      <news:title>Over half of eligible poor households miss out on women’s benefits: BBS</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-expect-to-resume-limited-digital-services-within-2-3-days-amid-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:37:00.000Z</news:publication_date>
+      <news:title>এআই সাইবারট্যাকের ভয়ে ব্যাঙ্কগুলি ২-৩ দিনের মধ্যে সীমিত ডিজিটাল পরিষেবাগুলি পুনরায় চালু করার আশা করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-expect-to-resume-limited-digital-services-within-2-3-days-amid-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:37:00.000Z</news:publication_date>
+      <news:title>Banks expect to resume limited digital services within 2-3 days amid AI cyberattack fears</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-powered-hacking-tools-supercharge-cyber-criminals</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:36:05.568Z</news:publication_date>
+      <news:title>এআই-চালিত হ্যাকিং সরঞ্জামগুলি সাইবার অপরাধীদের সুপারচার্জ করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-powered-hacking-tools-supercharge-cyber-criminals</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:36:05.568Z</news:publication_date>
+      <news:title>AI-powered hacking tools supercharge cyber criminals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/digital-banking-services-suspended-what-customers-should-do</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:35:12.018Z</news:publication_date>
+      <news:title>ডিজিটাল ব্যাংকিং পরিষেবা স্থগিত: গ্রাহকদের কি করা উচিত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/digital-banking-services-suspended-what-customers-should-do</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:35:12.018Z</news:publication_date>
+      <news:title>Digital banking services suspended: What customers should do</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/another-record-wave-of-borrowing-could-shake-global-markets-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:34:26.047Z</news:publication_date>
+      <news:title>ঋণ নেওয়ার আরেকটি রেকর্ড পরিমাণ ঢেউ ২০২৭ সালে বিশ্ব বাজারকে নাড়িয়ে দিতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/another-record-wave-of-borrowing-could-shake-global-markets-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:34:26.047Z</news:publication_date>
+      <news:title>Another record wave of borrowing could shake global markets in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/openai-faces-harsher-demands-from-lenders-ft-reports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:33:09.064Z</news:publication_date>
+      <news:title>OpenAI ঋণদাতাদের কাছ থেকে আরও কঠোর দাবির সম্মুখীন, FT-এর রিপোর্ট</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/openai-faces-harsher-demands-from-lenders-ft-reports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:33:09.064Z</news:publication_date>
+      <news:title>OpenAI faces harsher demands from lenders, FT reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/if-a-customer-s-money-is-stolen-the-bank-will-refund-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:32:15.060Z</news:publication_date>
+      <news:title>গ্রাহকের অর্থ চুরি হলে ব্যাংকই তা ফেরত দেবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/if-a-customer-s-money-is-stolen-the-bank-will-refund-it</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:32:15.060Z</news:publication_date>
+      <news:title>If a customer&#39;s money is stolen, the bank will refund it</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/a-woman-works-in-agriculture-for-tk-77-000-a-year-but-does-not-get-pai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:02:19.732Z</news:publication_date>
+      <news:title>কৃষিতে একজন নারীর বছরে ৭৭ হাজার টাকার শ্রম, পান না মজুরি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/a-woman-works-in-agriculture-for-tk-77-000-a-year-but-does-not-get-pai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:02:19.732Z</news:publication_date>
+      <news:title>A woman works in agriculture for Tk 77,000 a year, but does not get paid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/stay-alert-not-alarmed-how-to-keep-your-bank-account-safe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:32:07.776Z</news:publication_date>
+      <news:title>সতর্ক থাকুন, শঙ্কিত হবেন না: কীভাবে আপনার ব্যাঙ্ক অ্যাকাউন্ট নিরাপদ রাখবেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/stay-alert-not-alarmed-how-to-keep-your-bank-account-safe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:32:07.776Z</news:publication_date>
+      <news:title>Stay alert, not alarmed: How to keep your bank account safe</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cyber-attacks-in-countries-including-france-india-uk-global-financial</loc>
     <news:news>
       <news:publication>
@@ -1758,248 +2154,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T10:02:05.862Z</news:publication_date>
       <news:title>BRAC Bank completed the subscription of 1000 crore green bonds in 25 days</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-expands-claude-safeguards-on-ai-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T09:32:05.828Z</news:publication_date>
-      <news:title>নৃতাত্ত্বিক এআই গবেষণায় ক্লড সুরক্ষা প্রসারিত করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-expands-claude-safeguards-on-ai-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T09:32:05.828Z</news:publication_date>
-      <news:title>Anthropic expands Claude safeguards on AI research</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-to-limit-claude-s-role-in-ai-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:02:04.876Z</news:publication_date>
-      <news:title>এআই গবেষণায় ক্লডের ভূমিকা সীমিত করার জন্য নৃতাত্ত্বিক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-to-limit-claude-s-role-in-ai-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:02:04.876Z</news:publication_date>
-      <news:title>Anthropic to limit Claude’s role in AI research</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:34:05.711Z</news:publication_date>
-      <news:title>টয়োটা বাংলাদেশ নতুন হিলাক্স নিয়ে এসেছে, ইয়ারিস ক্রস হাইব্রিড পুনঃপ্রবর্তন করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:34:05.711Z</news:publication_date>
-      <news:title>Toyota Bangladesh introduces new Hilux, reintroduces Yaris Cross Hybrid</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/mgi-sponsors-buet-s-8th-international-chemical-engineering-conference</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:33:03.786Z</news:publication_date>
-      <news:title>এমজিআই স্পন্সর বুয়েটের ৮ম আন্তর্জাতিক রাসায়নিক প্রকৌশল সম্মেলন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/mgi-sponsors-buet-s-8th-international-chemical-engineering-conference</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:33:03.786Z</news:publication_date>
-      <news:title>MGI sponsors BUET&#39;s 8th international chemical engineering conference</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/jensen-huang-surpassed-bill-gates-how-wealth-increased-by-2-lakhs-in-4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:32:08.301Z</news:publication_date>
-      <news:title>বিল গেটসকে ছাড়িয়ে গেলেন জেনসেন হুয়াং, ৪৮ ঘণ্টায় সম্পদ ২ লাখ বাড়ল কীভাবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/jensen-huang-surpassed-bill-gates-how-wealth-increased-by-2-lakhs-in-4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:32:08.301Z</news:publication_date>
-      <news:title>Jensen Huang surpassed Bill Gates, how wealth increased by 2 lakhs in 48 hours</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-consumer-sentiment-improves-in-december-but-inflation-concerns-rema</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:03:04.305Z</news:publication_date>
-      <news:title>ডিসেম্বরে মার্কিন ভোক্তাদের মনোভাব উন্নত হয়েছে, কিন্তু মুদ্রাস্ফীতির উদ্বেগ রয়ে গেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-consumer-sentiment-improves-in-december-but-inflation-concerns-rema</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:03:04.305Z</news:publication_date>
-      <news:title>US consumer sentiment improves in December, but inflation concerns remain</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:02:07.763Z</news:publication_date>
-      <news:title>মার্কিন যুক্তরাষ্ট্র ছোট আমদানিকারকদের জন্য ট্রাম্পের শুল্ক ফেরত বাড়াতে সম্মত হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:02:07.763Z</news:publication_date>
-      <news:title>US agrees to extend Trump tariff refunds for smaller importers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-plastic-waste-becomes-pipes-chairs-and-exports</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:33:07.695Z</news:publication_date>
-      <news:title>প্লাস্টিক বর্জ্য কিভাবে পাইপ, চেয়ার এবং রপ্তানি হয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-plastic-waste-becomes-pipes-chairs-and-exports</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:33:07.695Z</news:publication_date>
-      <news:title>How plastic waste becomes pipes, chairs and exports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:32:04.929Z</news:publication_date>
-      <news:title>ট্রাম্প বলেছেন বেসেন্ট, লুটনিক চীনের চিপ রপ্তানি বিরোধকে &#39;সোজা&#39; করেছেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:32:04.929Z</news:publication_date>
-      <news:title>Trump says Bessent, Lutnick &#39;straightened out&#39; China chip export dispute</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/starting-with-five-dumbas-zahirul-now-has-an-annual-income-of-tk-14-la</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:20:00.000Z</news:publication_date>
-      <news:title>পাঁচটি দুম্বা দিয়ে শুরু, জাহিরুলের এখন বছরে আয় ১৪ লাখ টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/starting-with-five-dumbas-zahirul-now-has-an-annual-income-of-tk-14-la</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:20:00.000Z</news:publication_date>
-      <news:title>Starting with five dumbas, Zahirul now has an annual income of Tk 14 lakh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/after-eight-days-the-price-of-gold-rose-to-tk-3149-per-lotus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:02:08.745Z</news:publication_date>
-      <news:title>আট দিন পর সোনার দাম কমল ভরিতে ৩১৪৯ টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/after-eight-days-the-price-of-gold-rose-to-tk-3149-per-lotus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T06:02:08.745Z</news:publication_date>
-      <news:title>After eight days, the price of gold rose to Tk 3149 per lotus</news:title>
     </news:news>
   </url>
 </urlset>
