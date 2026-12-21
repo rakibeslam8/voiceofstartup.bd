@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/robi-secures-first-two-900mhz-spectrum-blocks-for-tk-239cr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:32:03.678Z</news:publication_date>
+      <news:title>Robi secures first two 900MHz spectrum blocks for Tk 239cr</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/robi-secures-first-two-900mhz-spectrum-blocks-for-tk-239cr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:32:03.678Z</news:publication_date>
+      <news:title>Robi secures first two 900MHz spectrum blocks for Tk 239cr</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxx63cgit8q</loc>
     <news:news>
       <news:publication>
