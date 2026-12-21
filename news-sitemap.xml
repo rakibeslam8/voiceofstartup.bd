@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-is-making-cyberattacks-easier</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:10:06.429Z</news:publication_date>
+      <news:title>AI সাইবার আক্রমণ সহজ করে তুলছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-is-making-cyberattacks-easier</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:10:06.429Z</news:publication_date>
+      <news:title>AI is making cyberattacks easier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-aims-to-turn-consumers-into-solar-power-producers-titumir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:09:06.876Z</news:publication_date>
+      <news:title>ভোক্তাদের সৌরবিদ্যুৎ উৎপাদনকারীতে পরিণত করার লক্ষ্য সরকারের: তিতুমীর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-aims-to-turn-consumers-into-solar-power-producers-titumir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:09:06.876Z</news:publication_date>
+      <news:title>Govt aims to turn consumers into solar power producers: Titumir</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/satellite-company-gets-formal-operator-licence-after-8-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:08:04.635Z</news:publication_date>
+      <news:title>স্যাটেলাইট কোম্পানি ৮ বছর পর আনুষ্ঠানিক অপারেটর লাইসেন্স পায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/satellite-company-gets-formal-operator-licence-after-8-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:08:04.635Z</news:publication_date>
+      <news:title>Satellite Company gets formal operator licence after 8 years</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/70-deputy-general-managers-of-government-banks-have-been-promoted-to-g</loc>
     <news:news>
       <news:publication>
