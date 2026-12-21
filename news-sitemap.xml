@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxxdiu6s8ac</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:32:05.009Z</news:publication_date>
+      <news:title>গ্রাহকের সম্পূর্ণ পরিচয় না দেওয়া হিসাবের লেনদেন বন্ধের নির্দেশ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/tecno-launches-pop-20c-smartphone-in-bangladesh</loc>
     <news:news>
       <news:publication>

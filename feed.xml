@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:32:05 GMT</lastBuildDate>
+    <item>
+      <title>গ্রাহকের সম্পূর্ণ পরিচয় না দেওয়া হিসাবের লেনদেন বন্ধের নির্দেশ</title>
+      <link>https://www.voiceofstartup.bd/read/post-mxxdiu6s8ac</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mxxdiu6s8ac</guid>
+      <pubDate>Mon, 21 Dec 2026 14:32:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আজ সোমবার (২১ ডিসেম্বর) বাংলাদেশ ব্যাংকের ব্যাংকিং প্রবিধি ও নীতি বিভাগ থেকে এ-সংক্রান্ত একটি নির্দেশনা জারি করা হয়েছে। নির্দেশনা না মানলে শাস্তিমূলক ব্যবস্থা নেওয়া হবে বলেও জানিয়েছে কেন্দ্রীয় ব্যাংক।</description>
+    </item>
     <item>
       <title>টেকনো বাংলাদেশে POP 20C স্মার্টফোন লঞ্চ করেছে</title>
       <link>https://www.voiceofstartup.bd/read/tecno-launches-pop-20c-smartphone-in-bangladesh</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 07:33:09 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>রয়টার্স বুধবার জানিয়েছে যে, OpenAI সাম্প্রতিক সপ্তাহগুলিতে ব্যাঙ্কগুলির সাথে যোগাযোগ করেছে যাতে তারা পাবলিক হওয়ার আগে তার বহু বিলিয়ন ডলারের রিভলভিং ক্রেডিট ফ্যাসিলিটি সম্প্রসারিত করতে পারে।</description>
-    </item>
-    <item>
-      <title>গ্রাহকের অর্থ চুরি হলে ব্যাংকই তা ফেরত দেবে</title>
-      <link>https://www.voiceofstartup.bd/read/if-a-customer-s-money-is-stolen-the-bank-will-refund-it</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/if-a-customer-s-money-is-stolen-the-bank-will-refund-it</guid>
-      <pubDate>Mon, 21 Dec 2026 07:32:15 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সাইবার হামলায় গ্রাহক ক্ষতিগ্রস্ত হলে আস্থায় কিছুটা চিড় ধরে। তাই গ্রাহক আর্থিকভাবে ক্ষতিগ্রস্ত হলে ব্যাংকের পক্ষ থেকে সেই ক্ষতি পুষিয়ে দেওয়া হয়।</description>
     </item>
   </channel>
 </rss>

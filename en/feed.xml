@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:32:05 GMT</lastBuildDate>
+    <item>
+      <title>গ্রাহকের সম্পূর্ণ পরিচয় না দেওয়া হিসাবের লেনদেন বন্ধের নির্দেশ</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mxxdiu6s8ac</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxxdiu6s8ac</guid>
+      <pubDate>Mon, 21 Dec 2026 14:32:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>গ্রাহকের পরিচয় যাচাইয়ে বাধ্যবাধকতা থাকলেও তা যথাযথভাবে অনুসরণ না করায় অসন্তোষ প্রকাশ করেছে বাংলাদেশ ব্যাংক।</description>
+    </item>
     <item>
       <title>Tecno launches POP 20C smartphone in Bangladesh</title>
       <link>https://www.voiceofstartup.bd/en/read/tecno-launches-pop-20c-smartphone-in-bangladesh</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 07:33:09 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Reuters reported on Wednesday OpenAI approached banks in recent weeks about expanding its multibillion-dollar revolving credit facility ahead of going public</description>
-    </item>
-    <item>
-      <title>If a customer&#39;s money is stolen, the bank will refund it</title>
-      <link>https://www.voiceofstartup.bd/en/read/if-a-customer-s-money-is-stolen-the-bank-will-refund-it</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/if-a-customer-s-money-is-stolen-the-bank-will-refund-it</guid>
-      <pubDate>Mon, 21 Dec 2026 07:32:15 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>If customers suffer losses due to cyberattacks, their trust is somewhat shaken. Therefore, if a customer suffers financial loss, the bank compensates for that loss.</description>
     </item>
   </channel>
 </rss>
