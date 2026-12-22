@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/batexpo-returns-in-march-to-celebrate-50-years-of-rmg-industry</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:04:03.850Z</news:publication_date>
+      <news:title>BATEXPO RMG শিল্পের ৫০ বছর উদযাপন করতে মার্চ মাসে ফিরে আসে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/batexpo-returns-in-march-to-celebrate-50-years-of-rmg-industry</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:04:03.850Z</news:publication_date>
+      <news:title>BATEXPO returns in March to celebrate 50 years of RMG industry</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/no-need-to-worry-about-bank-deposits-amid-cyberattacks-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:03:06.130Z</news:publication_date>
+      <news:title>সাইবার হামলার মধ্যে ব্যাংক আমানত নিয়ে চিন্তা করার দরকার নেই: বিবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/no-need-to-worry-about-bank-deposits-amid-cyberattacks-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:03:06.130Z</news:publication_date>
+      <news:title>No need to worry about bank deposits amid cyberattacks: BB</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-starts-publishing-cash-dollar-rates-online-for-greater</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:02:05.547Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংক বৃহত্তর স্বচ্ছতার জন্য নগদ ডলারের রেট অনলাইনে প্রকাশ করা শুরু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-starts-publishing-cash-dollar-rates-online-for-greater</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:02:05.547Z</news:publication_date>
+      <news:title>Bangladesh Bank starts publishing cash dollar rates online for greater transparency</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament</loc>
     <news:news>
       <news:publication>
@@ -2748,28 +2814,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T14:32:08.243Z</news:publication_date>
       <news:title>Bank postpones auction of Thermex Spinning assets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/shinepukur-ceramics-rebounds-to-tk6-76cr-profit-declares-2-5-cash-divi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:02:04.786Z</news:publication_date>
-      <news:title>শাইনপুকুর সিরামিকস ৬.৭৬ কোটি টাকা মুনাফায় ফিরে এসেছে, ২.৫% নগদ লভ্যাংশ ঘোষণা করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/shinepukur-ceramics-rebounds-to-tk6-76cr-profit-declares-2-5-cash-divi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:02:04.786Z</news:publication_date>
-      <news:title>Shinepukur Ceramics rebounds to Tk6.76cr profit, declares 2.5% cash dividend</news:title>
     </news:news>
   </url>
 </urlset>
