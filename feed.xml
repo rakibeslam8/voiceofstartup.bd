@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:06:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:32:08 GMT</lastBuildDate>
+    <item>
+      <title>১২ ব্যাংকে তদন্ত শুরু, গ্রাহকের অর্থ চুরি হয়েছে কি না খতিয়ে দেখবে কেন্দ্রীয় ব্যাংক</title>
+      <link>https://www.voiceofstartup.bd/read/12-bank-investigation-started-central-bank-will-check-whether-the-cust</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/12-bank-investigation-started-central-bank-will-check-whether-the-cust</guid>
+      <pubDate>Tue, 22 Dec 2026 09:32:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সাইবার হামলা</description>
+    </item>
     <item>
       <title>অনলাইন ব্যাংকিং আবার চালু করেছে কয়েকটি ব্যাংক, লেনদেনের সীমা কমেছে</title>
       <link>https://www.voiceofstartup.bd/read/online-banking-has-been-re-introduced-by-some-banks-with-reduced-trans</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 18:35:08 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>প্রাইম ব্যাংক পিএলসি এবং এসিআই মোটরস লিমিটেড কুটির, মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোগের (সিএমএসএমই) জন্য অটো লিজ অর্থায়ন চালু করতে একটি সমঝোতা স্মারক (এমওইউ) স্বাক্ষর করেছে।</description>
-    </item>
-    <item>
-      <title>নিয়ন্ত্রক ফাঁক, উচ্চ প্রিমিয়াম দরিদ্র কৃষকদের জন্য জলবায়ু বীমা সীমিত করে</title>
-      <link>https://www.voiceofstartup.bd/read/regulatory-gaps-high-premiums-limit-climate-insurance-for-poor-farmers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/regulatory-gaps-high-premiums-limit-climate-insurance-for-poor-farmers</guid>
-      <pubDate>Mon, 21 Dec 2026 18:33:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>অক্সফ্যাম-ডব্লিউএফপি স্পষ্ট প্রবিধান, প্রিমিয়াম ভর্তুকি এবং জলবায়ু ডেটাতে আরও ভাল অ্যাক্সেসের জন্য সংক্ষিপ্ত আহ্বান জানিয়েছে, যখন ইড্রা বলে যে প্রস্তাবিত মাইক্রোইনস্যুরেন্স কাঠামো জলবায়ু-সম্পর্কিত কভারেজকে সামঞ্জস্য করতে পারে।</description>
     </item>
   </channel>
 </rss>

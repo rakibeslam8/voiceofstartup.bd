@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/12-bank-investigation-started-central-bank-will-check-whether-the-cust</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:32:08.047Z</news:publication_date>
+      <news:title>১২ ব্যাংকে তদন্ত শুরু, গ্রাহকের অর্থ চুরি হয়েছে কি না খতিয়ে দেখবে কেন্দ্রীয় ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/12-bank-investigation-started-central-bank-will-check-whether-the-cust</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:32:08.047Z</news:publication_date>
+      <news:title>12 Bank investigation started, central bank will check whether the customer&#39;s money has been stolen or not</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/online-banking-has-been-re-introduced-by-some-banks-with-reduced-trans</loc>
     <news:news>
       <news:publication>
