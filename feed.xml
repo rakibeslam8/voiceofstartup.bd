@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:34:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:02:04 GMT</lastBuildDate>
+    <item>
+      <title>সাইবার হামলার বিরুদ্ধে সরকার বাড়তি সতর্কতা নিচ্ছে: অর্থমন্ত্রী</title>
+      <link>https://www.voiceofstartup.bd/read/government-taking-extra-precautions-against-cyberattacks-finance-minis</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/government-taking-extra-precautions-against-cyberattacks-finance-minis</guid>
+      <pubDate>Tue, 22 Dec 2026 07:02:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>তিনি আরও বলেন, সরকার আজ পরে পরিস্থিতি নিয়ে বিস্তারিত বিবৃতি জারি করবে</description>
+    </item>
     <item>
       <title>মুদ্রাস্ফীতি, AI এবং ঋণ ২০২৭ সালে কেন্দ্রীয় ব্যাংকারদের মেধা পরীক্ষা করবে</title>
       <link>https://www.voiceofstartup.bd/read/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 16:02:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বাংলাদেশের বেশ কয়েকটি ব্যাংকে সাইবার হামলার ফলে এবং গ্রাহকরা তাদের অ্যাকাউন্ট থেকে অর্থ হারিয়ে ফেলেছে, একটি মূল প্রশ্ন উঠে এসেছে: কার ক্ষতি বহন করা উচিত, ব্যাংক না গ্রাহকদের?</description>
-    </item>
-    <item>
-      <title>তাইওয়ানের বিজ্ঞান মেলায় যোগ দিচ্ছেন তিন বাংলাদেশি শিক্ষার্থী</title>
-      <link>https://www.voiceofstartup.bd/read/three-bangladeshi-students-to-join-taiwan-science-fair</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/three-bangladeshi-students-to-join-taiwan-science-fair</guid>
-      <pubDate>Mon, 21 Dec 2026 15:32:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>তাইওয়ান ইন্টারন্যাশনাল সায়েন্স ফেয়ার (টিআইএসএফ) ২০২৭-এ তিন বাংলাদেশি শিক্ষার্থী দেশের প্রতিনিধিত্ব করতে প্রস্তুত।</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:34:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:02:04 GMT</lastBuildDate>
+    <item>
+      <title>Government taking extra precautions against cyberattacks: finance minister</title>
+      <link>https://www.voiceofstartup.bd/en/read/government-taking-extra-precautions-against-cyberattacks-finance-minis</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/government-taking-extra-precautions-against-cyberattacks-finance-minis</guid>
+      <pubDate>Tue, 22 Dec 2026 07:02:04 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>He also said the government would issue a detailed statement on the situation later today</description>
+    </item>
     <item>
       <title>Inflation, AI and debt will test central bankers&#39; mettle in 2027</title>
       <link>https://www.voiceofstartup.bd/en/read/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 16:02:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>As cyberattacks hit several banks in Bangladesh and customers lose money from their accounts, a key question has emerged: who should bear the loss, the banks or the customers?</description>
-    </item>
-    <item>
-      <title>Three Bangladeshi students to join Taiwan science fair</title>
-      <link>https://www.voiceofstartup.bd/en/read/three-bangladeshi-students-to-join-taiwan-science-fair</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/three-bangladeshi-students-to-join-taiwan-science-fair</guid>
-      <pubDate>Mon, 21 Dec 2026 15:32:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Three Bangladeshi students are set to represent the country at the Taiwan International Science Fair (TISF) 2027.</description>
     </item>
   </channel>
 </rss>
