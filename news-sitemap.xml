@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/customer-information-must-be-refrained-from-being-used-on-ai-platforms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:33:05.843Z</news:publication_date>
+      <news:title>গ্রাহকের তথ্য এআই প্ল্যাটফর্মে ব্যবহার থেকে বিরত থাকতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/customer-information-must-be-refrained-from-being-used-on-ai-platforms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:33:05.843Z</news:publication_date>
+      <news:title>Customer information must be refrained from being used on AI platforms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/us-house-approves-broad-chips-export-control-legislation-sends-bill-to</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:32:03.778Z</news:publication_date>
+      <news:title>ইউএস হাউস বিস্তৃত চিপস রপ্তানি-নিয়ন্ত্রণ আইন অনুমোদন করেছে, ট্রাম্পের কাছে বিল পাঠায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-house-approves-broad-chips-export-control-legislation-sends-bill-to</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:32:03.778Z</news:publication_date>
+      <news:title>US House approves broad chips export-control legislation, sends bill to Trump</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/gold-price-is-now-2-lakh-per-bar-falling-twice-this-week</loc>
     <news:news>
       <news:publication>
@@ -2594,50 +2638,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T06:34:04.614Z</news:publication_date>
       <news:title>Vietnam&#39;s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportsw</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T06:33:06.072Z</news:publication_date>
-      <news:title>স্পোর্টসওয়্যার বাজার পরিবর্তনে আবেদন পুনরুদ্ধার করতে নাইকি চীনে চড়াই-উৎরাইয়ের মুখোমুখি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportsw</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T06:33:06.072Z</news:publication_date>
-      <news:title>Nike faces uphill battle in China to regain appeal in shifting sportswear market</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/there-is-business-potential-no-entrepreneur-s-capital-what-needs-to-be</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T06:32:08.778Z</news:publication_date>
-      <news:title>বাণিজ্যের সম্ভাবনা আছে, উদ্যোক্তার পুঁজি নেই; যা করা দরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/there-is-business-potential-no-entrepreneur-s-capital-what-needs-to-be</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T06:32:08.778Z</news:publication_date>
-      <news:title>There is business potential, no entrepreneur&#39;s capital; what needs to be done</news:title>
     </news:news>
   </url>
 </urlset>
