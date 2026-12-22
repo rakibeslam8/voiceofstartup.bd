@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/five-skills-you-need-for-the-workplace-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:36:05.918Z</news:publication_date>
+      <news:title>২০২৭ সালে কর্মক্ষেত্রের জন্য আপনার প্রয়োজনীয় পাঁচটি দক্ষতা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/five-skills-you-need-for-the-workplace-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:36:05.918Z</news:publication_date>
+      <news:title>Five skills you need for the workplace in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/china-threatens-countermeasures-over-new-us-chip-restrictions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:35:06.160Z</news:publication_date>
+      <news:title>নতুন মার্কিন চিপ বিধিনিষেধ নিয়ে চীন &#39;পাল্টা ব্যবস্থা&#39;র হুমকি দিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/china-threatens-countermeasures-over-new-us-chip-restrictions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:35:06.160Z</news:publication_date>
+      <news:title>China threatens &#39;countermeasures&#39; over new US chip restrictions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/crown-cement-shareholders-approve-22-5-cash-dividend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:34:06.938Z</news:publication_date>
+      <news:title>ক্রাউন সিমেন্টের শেয়ারহোল্ডাররা ২২.৫% নগদ লভ্যাংশ অনুমোদন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/crown-cement-shareholders-approve-22-5-cash-dividend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:34:06.938Z</news:publication_date>
+      <news:title>Crown Cement shareholders approve 22.5% cash dividend</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/12-banks-targeted-in-cyberattacks-bangladesh-bank-to-assess-financial</loc>
     <news:news>
       <news:publication>
