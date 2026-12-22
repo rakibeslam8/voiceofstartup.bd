@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:34:06 GMT</lastBuildDate>
+    <item>
+      <title>মুদ্রাস্ফীতি, AI এবং ঋণ ২০২৭ সালে কেন্দ্রীয় ব্যাংকারদের মেধা পরীক্ষা করবে</title>
+      <link>https://www.voiceofstartup.bd/read/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027</guid>
+      <pubDate>Tue, 22 Dec 2026 06:34:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>কৃত্রিম বুদ্ধিমত্তা আমেরিকান ডেটা সেন্টার থেকে জাপানি চিপমেকিং সরঞ্জামগুলিতে বিনিয়োগকে চালিত করেছে, যা বিশ্বব্যাপী বৃদ্ধির একটি প্রধান ইঞ্জিন হয়ে উঠেছে</description>
+    </item>
     <item>
       <title>গ্রাহকের তথ্য এআই প্ল্যাটফর্মে ব্যবহার থেকে বিরত থাকতে হবে</title>
       <link>https://www.voiceofstartup.bd/read/customer-information-must-be-refrained-from-being-used-on-ai-platforms</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 15:32:04 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>তাইওয়ান ইন্টারন্যাশনাল সায়েন্স ফেয়ার (টিআইএসএফ) ২০২৭-এ তিন বাংলাদেশি শিক্ষার্থী দেশের প্রতিনিধিত্ব করতে প্রস্তুত।</description>
-    </item>
-    <item>
-      <title>আপনি ৩১ ডিসেম্বর আয়কর রিটার্নের সময়সীমা মিস করলে কি হবে?</title>
-      <link>https://www.voiceofstartup.bd/read/what-happens-if-you-miss-the-31-december-income-tax-return-deadline</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/what-happens-if-you-miss-the-31-december-income-tax-return-deadline</guid>
-      <pubDate>Mon, 21 Dec 2026 15:04:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ব্যক্তিগত করদাতারা বছরের শেষ পর্যন্ত দেরী-ফাইলিং জরিমানা ছাড়াই ফাইল করতে পারেন, তবে সময়সীমা মিস করলে তাদের কমপক্ষে ৩,০০০ টাকা খরচ হতে পারে, মার্চের পরে ন্যূনতম জরিমানা ৫,০০০ টাকায় বাড়তে পারে।</description>
     </item>
   </channel>
 </rss>

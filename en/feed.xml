@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:34:06 GMT</lastBuildDate>
+    <item>
+      <title>Inflation, AI and debt will test central bankers&#39; mettle in 2027</title>
+      <link>https://www.voiceofstartup.bd/en/read/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027</guid>
+      <pubDate>Tue, 22 Dec 2026 06:34:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Artificial intelligence has powered investment from American data centres to Japanese chipmaking equipment, becoming a major engine of global growth</description>
+    </item>
     <item>
       <title>Customer information must be refrained from being used on AI platforms</title>
       <link>https://www.voiceofstartup.bd/en/read/customer-information-must-be-refrained-from-being-used-on-ai-platforms</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 15:32:04 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Three Bangladeshi students are set to represent the country at the Taiwan International Science Fair (TISF) 2027.</description>
-    </item>
-    <item>
-      <title>What happens if you miss the 31 December income tax return deadline?</title>
-      <link>https://www.voiceofstartup.bd/en/read/what-happens-if-you-miss-the-31-december-income-tax-return-deadline</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/what-happens-if-you-miss-the-31-december-income-tax-return-deadline</guid>
-      <pubDate>Mon, 21 Dec 2026 15:04:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Individual taxpayers can file without a late-filing penalty until year-end, but missing the deadline could cost them at least Tk3,000, with the minimum fine rising to Tk5,000 after March.</description>
     </item>
   </channel>
 </rss>
