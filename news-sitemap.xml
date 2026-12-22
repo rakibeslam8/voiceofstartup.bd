@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-lets-merchant-banks-transact-through-nitas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:04:04.126Z</news:publication_date>
+      <news:title>BB মার্চেন্ট ব্যাঙ্কগুলিকে NITA-এর মাধ্যমে লেনদেন করতে দেয়৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-lets-merchant-banks-transact-through-nitas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:04:04.126Z</news:publication_date>
+      <news:title>BB lets merchant banks transact through NITAs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/cyber-attacks-took-place-in-7-more-countries-on-monday-and-tuesday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:03:08.156Z</news:publication_date>
+      <news:title>সোম ও মঙ্গলবার আরও ৭ দেশে সাইবার হামলা হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cyber-attacks-took-place-in-7-more-countries-on-monday-and-tuesday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:03:08.156Z</news:publication_date>
+      <news:title>Cyber ​​attacks took place in 7 more countries on Monday and Tuesday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ekneke-approved-14-projects-of-tk-14-thousand-crores</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:02:07.187Z</news:publication_date>
+      <news:title>একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ekneke-approved-14-projects-of-tk-14-thousand-crores</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:02:07.187Z</news:publication_date>
+      <news:title>Ekneke approved 14 projects of Tk 14 thousand crores</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/muktadir-looks-to-tap-african-european-markets-through-morocco</loc>
     <news:news>
       <news:publication>
@@ -2946,50 +3012,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T19:02:03.715Z</news:publication_date>
       <news:title>BB may liquidate Padma Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/multiple-banks-suspend-digital-services-to-address-cyberattack-risks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:03:02.676Z</news:publication_date>
-      <news:title>সাইবার আক্রমণের ঝুঁকি মোকাবেলায় একাধিক ব্যাঙ্ক ডিজিটাল পরিষেবা স্থগিত করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/multiple-banks-suspend-digital-services-to-address-cyberattack-risks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:03:02.676Z</news:publication_date>
-      <news:title>Multiple banks suspend digital services to address cyberattack risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxw5l2obp93</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:02:06.215Z</news:publication_date>
-      <news:title>ছাঁটাই হয়েছেন আড়াই হাজার পোশাকশ্রমিক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxw5l2obp93</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:02:06.215Z</news:publication_date>
-      <news:title>Two and a half thousand garment workers have been retrenched</news:title>
     </news:news>
   </url>
 </urlset>
