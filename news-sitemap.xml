@@ -2794,26 +2794,4 @@
       <news:title>Bangladesh lags behind India, Pakistan and Bhutan in the average wages of agricultural workers</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxwaxylb9xi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T20:32:05.552Z</news:publication_date>
-      <news:title>দেশের ব্যাংক খাতে বড় সাইবার হামলা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxwaxylb9xi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T20:32:05.552Z</news:publication_date>
-      <news:title>A major cyber attack on the country&#39;s banking sector</news:title>
-    </news:news>
-  </url>
 </urlset>
