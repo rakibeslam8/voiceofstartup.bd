@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-plans-tk500cr-allocation-to-develop-creative-economy-khosru</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:32:07.979Z</news:publication_date>
+      <news:title>সৃজনশীল অর্থনীতির উন্নয়নে সরকার ৫০০ কোটি টাকা বরাদ্দের পরিকল্পনা করছে: খসরু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-plans-tk500cr-allocation-to-develop-creative-economy-khosru</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:32:07.979Z</news:publication_date>
+      <news:title>Govt plans Tk500cr allocation to develop creative economy: Khosru</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/batexpo-returns-in-march-to-celebrate-50-years-of-rmg-industry</loc>
     <news:news>
       <news:publication>
@@ -2792,28 +2814,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T15:02:15.347Z</news:publication_date>
       <news:title>Why Gates and Zuckerberg, following Buffett&#39;s example, will not leave all their wealth to their children</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-postpones-auction-of-thermex-spinning-assets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:32:08.243Z</news:publication_date>
-      <news:title>থার্মেক্স স্পিনিংয়ের সম্পত্তি নিলাম স্থগিত করল ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-postpones-auction-of-thermex-spinning-assets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:32:08.243Z</news:publication_date>
-      <news:title>Bank postpones auction of Thermex Spinning assets</news:title>
     </news:news>
   </url>
 </urlset>
