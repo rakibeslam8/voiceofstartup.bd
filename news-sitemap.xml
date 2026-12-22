@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/google-deepmind-team-lead-quits-warns-ai-development-moving-too-fast</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:33:13.260Z</news:publication_date>
+      <news:title>গুগল ডিপমাইন্ড টিম লিড ছেড়ে দিয়েছে, সতর্ক করেছে AI ডেভেলপমেন্ট খুব দ্রুত চলছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/google-deepmind-team-lead-quits-warns-ai-development-moving-too-fast</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:33:13.260Z</news:publication_date>
+      <news:title>Google DeepMind team lead quits, warns AI development moving too fast</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/pksf-doubles-employment-generation-allocation-to-tk22-000-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:32:06.801Z</news:publication_date>
+      <news:title>PKSF কর্মসংস্থান সৃষ্টির বরাদ্দ দ্বিগুণ করেছে ২২,০০০ কোটি টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pksf-doubles-employment-generation-allocation-to-tk22-000-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:32:06.801Z</news:publication_date>
+      <news:title>PKSF doubles employment generation allocation to Tk22,000 crore</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bb-to-bring-all-banks-under-asset-quality-review</loc>
     <news:news>
       <news:publication>
