@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:34:03 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশ সুপার লিগ ঘোষণা করেছে ফ্রি ফায়ার</title>
+      <link>https://www.voiceofstartup.bd/read/free-fire-announces-bangladesh-super-league</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/free-fire-announces-bangladesh-super-league</guid>
+      <pubDate>Tue, 22 Dec 2026 14:34:03 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>গ্যারেনা ফ্রি ফায়ার বাংলাদেশ সুপার লিগ (বিএসএল) ঘোষণা করেছে, একটি ক্রিকেট টুর্নামেন্ট যেখানে বিষয়বস্তু নির্মাতা, এস্পোর্টস খেলোয়াড় এবং গেমিং উত্সাহীদের সমন্বিত করা হয়েছে, বাংলাদেশে ২৪ এবং ২৫ ডিসেম্বরের জন্য নির্ধারিত ম্যাচগুলি।</description>
+    </item>
+    <item>
+      <title>ডিএসই ২০৩১ সালের মধ্যে $২০০ বিলিয়ন বাজার মূলধনের লক্ষ্য রাখে</title>
+      <link>https://www.voiceofstartup.bd/read/dse-targets-200-billion-market-capitalisation-by-2031</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dse-targets-200-billion-market-capitalisation-by-2031</guid>
+      <pubDate>Tue, 22 Dec 2026 14:33:06 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>লক্ষ্যটি ডিএসইর ২০২৬-২০৩১ সালের কৌশলগত পরিকল্পনার অংশ</description>
+    </item>
     <item>
       <title>সৃজনশীল অর্থনীতির উন্নয়নে সরকার ৫০০ কোটি টাকা বরাদ্দের পরিকল্পনা করছে: খসরু</title>
       <link>https://www.voiceofstartup.bd/read/govt-plans-tk500cr-allocation-to-develop-creative-economy-khosru</link>
@@ -230,22 +246,6 @@
       <pubDate>Tue, 22 Dec 2026 07:35:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>একটি প্রেস রিলিজ অনুসারে, অতিথিরা আন্তর্জাতিক এবং স্থানীয় সুস্বাদু খাবার সমন্বিত উৎসবের ডাইনিং অভিজ্ঞতার একটি বিস্তৃত নির্বাচন অন্বেষণ করতে পারেন</description>
-    </item>
-    <item>
-      <title>ক্রাউন প্লাজা ঢাকা গুলশান উৎসবমুখর ডাইনিং, টেকসই উদ্যোগ নিয়ে বড়দিন উদযাপনের পরিকল্পনা করেছে</title>
-      <link>https://www.voiceofstartup.bd/read/crowne-plaza-dhaka-gulshan-plans-christmas-celebrations-with-festive-d</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/crowne-plaza-dhaka-gulshan-plans-christmas-celebrations-with-festive-d</guid>
-      <pubDate>Tue, 22 Dec 2026 07:34:08 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>একটি প্রেস রিলিজ অনুসারে, হোটেলের ক্রিসমাস উদযাপনে এর RRR - হ্রাস অন্তর্ভুক্ত থাকবে। নবায়ন করুন। রাইড উদ্যোগ, যার লক্ষ্য হল বাতিল হোটেল লিনেনকে দ্বিতীয় জীবন দেওয়ার মাধ্যমে স্থায়িত্ব প্রচার করা</description>
-    </item>
-    <item>
-      <title>Haier পুরষ্কার দুটি গ্রাহক সম্পৃক্ততা প্রচারাভিযানের বিজয়ীদের</title>
-      <link>https://www.voiceofstartup.bd/read/haier-awards-winners-of-two-customer-engagement-campaigns</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/haier-awards-winners-of-two-customer-engagement-campaigns</guid>
-      <pubDate>Tue, 22 Dec 2026 07:33:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>একটি প্রেস বিজ্ঞপ্তিতে বলা হয়েছে, ‘প্লে উইথ দ্য নাম্বার ওয়ানস’ এবং ‘মাই হায়ার এসি স্টোরি’ শিরোনামের প্রচারাভিযানের অধীনে মোট ৪৩ জন গ্রাহক পুরস্কার জিতেছেন।</description>
     </item>
   </channel>
 </rss>

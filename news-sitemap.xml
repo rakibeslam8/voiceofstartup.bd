@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/free-fire-announces-bangladesh-super-league</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:34:03.360Z</news:publication_date>
+      <news:title>বাংলাদেশ সুপার লিগ ঘোষণা করেছে ফ্রি ফায়ার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/free-fire-announces-bangladesh-super-league</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:34:03.360Z</news:publication_date>
+      <news:title>Free Fire announces Bangladesh Super League</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dse-targets-200-billion-market-capitalisation-by-2031</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:33:06.239Z</news:publication_date>
+      <news:title>ডিএসই ২০৩১ সালের মধ্যে $২০০ বিলিয়ন বাজার মূলধনের লক্ষ্য রাখে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dse-targets-200-billion-market-capitalisation-by-2031</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:33:06.239Z</news:publication_date>
+      <news:title>DSE targets $200 billion market capitalisation by 2031</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-plans-tk500cr-allocation-to-develop-creative-economy-khosru</loc>
     <news:news>
       <news:publication>
