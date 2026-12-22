@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:33:07 GMT</lastBuildDate>
+    <item>
+      <title>মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার সংসদ ভেঙে দেওয়ার আহ্বান প্রত্যাখ্যান করেছেন</title>
+      <link>https://www.voiceofstartup.bd/read/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament</guid>
+      <pubDate>Tue, 22 Dec 2026 13:33:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সাবেক মিত্ররা ঐক্য সরকারের প্রতি সমর্থন প্রত্যাহার করলেও আনোয়ার বলেছেন যে তিনি আরামদায়ক সংখ্যাগরিষ্ঠতা ধরে রেখেছেন</description>
+    </item>
     <item>
       <title>সাইবার হামলা ১২টি ব্যাঙ্ক, একটি নন-ব্যাঙ্ক এবং নগদ: বিবিকে আঘাত করেছে</title>
       <link>https://www.voiceofstartup.bd/read/cyberattacks-hit-12-banks-one-non-bank-and-nagad-bb</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 22 Dec 2026 06:33:05 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>বিশ্বব্যাপী ডিজিটাল সম্পদে সাইবার হামলার প্রবণতা বাড়ছে। কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহার করে হ্যাকাররা এখন দ্রুত বিভিন্ন প্রযুক্তিগত ব্যবস্থার দুর্বলতা খুঁজে বের করে তা কাজে লাগাচ্ছেন।</description>
-    </item>
-    <item>
-      <title>ইউএস হাউস বিস্তৃত চিপস রপ্তানি-নিয়ন্ত্রণ আইন অনুমোদন করেছে, ট্রাম্পের কাছে বিল পাঠায়</title>
-      <link>https://www.voiceofstartup.bd/read/us-house-approves-broad-chips-export-control-legislation-sends-bill-to</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/us-house-approves-broad-chips-export-control-legislation-sends-bill-to</guid>
-      <pubDate>Tue, 22 Dec 2026 06:32:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>হাউস ভোট ৩৩১-০ উন্নত চিপ উপর রপ্তানি নিয়ন্ত্রণ সমর্থন</description>
     </item>
   </channel>
 </rss>

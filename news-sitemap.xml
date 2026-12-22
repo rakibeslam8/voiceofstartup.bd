@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:33:07.060Z</news:publication_date>
+      <news:title>মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার সংসদ ভেঙে দেওয়ার আহ্বান প্রত্যাখ্যান করেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:33:07.060Z</news:publication_date>
+      <news:title>Malaysia PM Anwar rejects calls to dissolve parliament</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cyberattacks-hit-12-banks-one-non-bank-and-nagad-bb</loc>
     <news:news>
       <news:publication>
@@ -2748,28 +2770,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T14:02:04.786Z</news:publication_date>
       <news:title>Shinepukur Ceramics rebounds to Tk6.76cr profit, declares 2.5% cash dividend</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/governor-asks-banks-to-raise-per-capita-loans-to-tk-30-000-nationwide</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:32:07.573Z</news:publication_date>
-      <news:title>সারাদেশে মাথাপিছু ঋণ ৩০ হাজার টাকায় বাড়াতে ব্যাংকগুলোকে নির্দেশ গভর্নর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/governor-asks-banks-to-raise-per-capita-loans-to-tk-30-000-nationwide</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:32:07.573Z</news:publication_date>
-      <news:title>Governor asks banks to raise per capita loans to Tk 30,000 nationwide</news:title>
     </news:news>
   </url>
 </urlset>

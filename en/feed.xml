@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:33:07 GMT</lastBuildDate>
+    <item>
+      <title>Malaysia PM Anwar rejects calls to dissolve parliament</title>
+      <link>https://www.voiceofstartup.bd/en/read/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament</guid>
+      <pubDate>Tue, 22 Dec 2026 13:33:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Former allies withdraw support for unity government, but Anwar says he retains a comfortable majority</description>
+    </item>
     <item>
       <title>Cyberattacks hit 12 banks, one non-bank and Nagad: BB</title>
       <link>https://www.voiceofstartup.bd/en/read/cyberattacks-hit-12-banks-one-non-bank-and-nagad-bb</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 22 Dec 2026 06:33:05 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Cyber ​​attacks on digital assets are on the rise worldwide. Using artificial intelligence (AI), hackers are now rapidly finding and exploiting vulnerabilities in various technological systems.</description>
-    </item>
-    <item>
-      <title>US House approves broad chips export-control legislation, sends bill to Trump</title>
-      <link>https://www.voiceofstartup.bd/en/read/us-house-approves-broad-chips-export-control-legislation-sends-bill-to</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/us-house-approves-broad-chips-export-control-legislation-sends-bill-to</guid>
-      <pubDate>Tue, 22 Dec 2026 06:32:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>House votes 331-0 to back export controls over advanced chips</description>
     </item>
   </channel>
 </rss>
