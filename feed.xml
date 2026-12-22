@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:02:09 GMT</lastBuildDate>
+    <item>
+      <title>সোনার দাম এখন ভরিপ্রতি ২ লাখ, এ সপ্তাহে কমল দুবার</title>
+      <link>https://www.voiceofstartup.bd/read/gold-price-is-now-2-lakh-per-bar-falling-twice-this-week</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/gold-price-is-now-2-lakh-per-bar-falling-twice-this-week</guid>
+      <pubDate>Tue, 22 Dec 2026 06:02:09 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>দেশের বাজারে টানা দুই দফায় সোনার দাম কমেছে ভরিতে ৬ হাজার ২৯৭ টাকা। আন্তর্জাতিক বাজারেও কমেছে সোনা ও রুপার দাম।</description>
+    </item>
     <item>
       <title>এআই ব্যবহার করে সাইবার হামলা, যুক্তরাষ্ট্রে রেকর্ডসংখ্যক বিমা দাবি</title>
       <link>https://www.voiceofstartup.bd/read/cyber-attacks-using-ai-drive-record-number-of-insurance-claims-in-us</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 15:02:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>অনুমোদনটি আল ইসতিসনা নামে ইসলামিক বন্ডে আরও সময় দেওয়ার পথ খুলে দেয়, যা কোম্পানিটি মেয়াদপূর্তির তারিখের মধ্যে পরিশোধ করতে অক্ষম।</description>
-    </item>
-    <item>
-      <title>চট্টগ্রাম অঞ্চলে ঐতিহ্যবাহী ধানের জাত চাষ কমে যাচ্ছে</title>
-      <link>https://www.voiceofstartup.bd/read/cultivation-of-traditional-rice-varieties-declines-in-ctg-region</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cultivation-of-traditional-rice-varieties-declines-in-ctg-region</guid>
-      <pubDate>Mon, 21 Dec 2026 14:35:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>কৃষকরা উচ্চ ফলনের জন্য হাইব্রিড জাতের দিকে ঝুঁকছে, স্থানীয় জাতগুলিকে ঝুঁকির মধ্যে ফেলেছে</description>
     </item>
   </channel>
 </rss>
