@@ -102,7 +102,10 @@ async function sendMany(S, msgs, fetchFn) {
 /* The owner asked (21 Dec 2026) that no subscriber mail says "you subscribed". Older saved drafts, or an admin page that is still open with an old script,
    may still carry those two lines, so they are removed here at send time as well (the unsubscribe link and contact line stay). */
 const NO_SUBSCRIBED_LINES = /[^<>]*নিউজলেটার সাবস্ক্রাইব করেছেন[^<>]*<br>\s*You are receiving this email because you subscribed on voiceofstartup\.bd\.<br>\s*/g;
-const fill = (html, vars) => html.replace(NO_SUBSCRIBED_LINES, "").replace(/\{\{(UNSUB_URL|EMAIL)\}\}/g, (_, k) => vars[k] || "");
+/* 22 Dec 2026: the owner also asked to remove the visible "Unsubscribe" link from the mail body. The mail header "List-Unsubscribe" (see unsubHeaders) is NOT touched:
+   Gmail, Apple Mail and others show their own Unsubscribe button from it, and the /unsubscribe page keeps working for people who already have a link. */
+const NO_UNSUB_LINK = /<br>\s*<a [^>]*href="\{\{UNSUB_URL\}\}"[^>]*>[^<]*<\/a>/g;
+const fill = (html, vars) => html.replace(NO_SUBSCRIBED_LINES, "").replace(NO_UNSUB_LINK, "").replace(/\{\{(UNSUB_URL|EMAIL)\}\}/g, (_, k) => vars[k] || "");
 
 /* ---------- request handler ---------- */
 export async function handle(req, deps) {
