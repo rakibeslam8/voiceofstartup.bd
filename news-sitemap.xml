@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/alliance-finance-supports-brac-university-climate-awareness-initiative</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:37:05.866Z</news:publication_date>
+      <news:title>অ্যালায়েন্স ফাইন্যান্স ব্র্যাক ইউনিভার্সিটির জলবায়ু সচেতনতামূলক উদ্যোগকে সমর্থন করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/alliance-finance-supports-brac-university-climate-awareness-initiative</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:37:05.866Z</news:publication_date>
+      <news:title>Alliance Finance supports BRAC University climate awareness initiative</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/idra-allows-bgic-to-restart-marine-insurance-business</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:36:04.808Z</news:publication_date>
+      <news:title>আইডিআরএ বিজিআইসিকে সামুদ্রিক বীমা ব্যবসা পুনরায় চালু করার অনুমতি দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/idra-allows-bgic-to-restart-marine-insurance-business</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:36:04.808Z</news:publication_date>
+      <news:title>IDRA allows BGIC to restart marine insurance business</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/musk-begins-giving-spacex-shares-to-millions-of-children</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:34:06.403Z</news:publication_date>
+      <news:title>কস্তুরী লক্ষ লক্ষ বাচ্চাদের স্পেসএক্স শেয়ার দেওয়া শুরু করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/musk-begins-giving-spacex-shares-to-millions-of-children</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:34:06.403Z</news:publication_date>
+      <news:title>Musk begins giving SpaceX shares to millions of children</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/asset-quality-of-8-more-banks-in-the-country-will-be-verified</loc>
     <news:news>
       <news:publication>
