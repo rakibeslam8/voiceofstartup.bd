@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:04:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:32:07 GMT</lastBuildDate>
+    <item>
+      <title>পাদাখেপ মানবিক উন্নয়ন কেন্দ্র দক্ষতা বাড়াতে, আরএসএস সুবিধাভোগীদের জন্য বাজারে প্রবেশাধিকারের জন্য কর্মশালার আয়োজন করে</title>
+      <link>https://www.voiceofstartup.bd/read/padakhep-manabik-unnayan-kendra-holds-workshop-to-boost-skills-market</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/padakhep-manabik-unnayan-kendra-holds-workshop-to-boost-skills-market</guid>
+      <pubDate>Tue, 22 Dec 2026 11:32:07 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>এক প্রেস বিজ্ঞপ্তিতে বলা হয়, হোস্ট কমিউনিটির আর্থ-সামাজিক উন্নয়ন এবং এফডিএমএন থ্রু ক্যাপাসিটি এনহ্যান্সমেন্ট প্রজেক্ট (আইএসও কম্পোনেন্ট ০৫), এসডি-১৪ ওয়ার্ক প্ল্যানের অধীনে প্রথম কর্মশালা মঙ্গলবার ঢাকার বাংলাদেশ শিশু একাডেমিতে অনুষ্ঠিত হয়।</description>
+    </item>
     <item>
       <title>সাইবার হামলায় তিন ব্যাংক থেকে ৪৮ লাখ টাকা চুরি হয়েছে: আইসিটি মন্ত্রী</title>
       <link>https://www.voiceofstartup.bd/read/tk-48-lakh-stolen-from-three-banks-in-cyberattacks-ict-minister</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 21:02:25 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>ব্যাংক খাতে সাইবার হামলা</description>
-    </item>
-    <item>
-      <title>আল-আরাফাহ ইসলামী ব্যাংক বিসিবির ঘরোয়া ক্রিকেট টুর্নামেন্টের একচেটিয়া ব্যাংকিং অংশীদার হয়ে উঠেছে।</title>
-      <link>https://www.voiceofstartup.bd/read/al-arafah-islami-bank-becomes-exclusive-banking-partner-of-bcb-s-domes</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/al-arafah-islami-bank-becomes-exclusive-banking-partner-of-bcb-s-domes</guid>
-      <pubDate>Mon, 21 Dec 2026 18:39:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আল-আরাফাহ ইসলামী ব্যাংক PLC দেশে ক্রিকেটের উন্নয়ন ও প্রসারে সহায়তা করার অঙ্গীকারের অংশ হিসেবে বাংলাদেশ ক্রিকেট বোর্ডের (BCB) ঘরোয়া ক্রিকেট টুর্নামেন্ট, ডোমেস্টিক থ্রি (D-3) ট্রফির একচেটিয়া ব্যাংকিং অংশীদার হয়ে উঠেছে।</description>
     </item>
   </channel>
 </rss>
