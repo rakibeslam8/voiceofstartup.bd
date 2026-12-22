@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:37:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:38:04 GMT</lastBuildDate>
+    <item>
+      <title>মুক্তাদির মরোক্কোর মাধ্যমে আফ্রিকান, ইউরোপীয় বাজারগুলিকে ট্যাপ করতে দেখছেন৷</title>
+      <link>https://www.voiceofstartup.bd/read/muktadir-looks-to-tap-african-european-markets-through-morocco</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/muktadir-looks-to-tap-african-european-markets-through-morocco</guid>
+      <pubDate>Tue, 22 Dec 2026 17:38:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাণিজ্যমন্ত্রী খন্দকার আবদুল মুক্তাদির গতকাল বলেছেন, আফ্রিকান ও ইউরোপীয় বাজারে রপ্তানি সম্প্রসারণের জন্য বাংলাদেশ মরক্কোর সঙ্গে বাণিজ্য ও বিনিয়োগ সহযোগিতা জোরদার করার ওপর জোর দিয়েছে।</description>
+    </item>
     <item>
       <title>অ্যালায়েন্স ফাইন্যান্স ব্র্যাক ইউনিভার্সিটির জলবায়ু সচেতনতামূলক উদ্যোগকে সমর্থন করে</title>
       <link>https://www.voiceofstartup.bd/read/alliance-finance-supports-brac-university-climate-awareness-initiative</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 22 Dec 2026 09:06:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ব্র্যাক ব্যাংক, ইবিএল, সিটি ব্যাংক, ঢাকা ব্যাংকসহ কয়েকটি ব্যাংক অনলাইন ও অ্যাপভিত্তিক ব্যাংকিং সেবা পুনরায় চালু করেছে।</description>
-    </item>
-    <item>
-      <title>OpenAI Voyager চালু করেছে, নির্বাচিত অংশীদারদের জন্য একটি এআই প্রোগ্রাম</title>
-      <link>https://www.voiceofstartup.bd/read/openai-launches-voyager-an-ai-program-for-select-partners</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/openai-launches-voyager-an-ai-program-for-select-partners</guid>
-      <pubDate>Tue, 22 Dec 2026 09:04:04 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>ওপেনএআই ভয়েজার নামে একটি নতুন প্রোগ্রাম চালু করেছে, যা নির্বাচিত কোম্পানি এবং গবেষণা সংস্থাগুলিকে উন্নত এআই ক্ষমতাগুলিতে প্রাথমিক অ্যাক্সেস দেওয়ার জন্য ডিজাইন করা হয়েছে।</description>
     </item>
   </channel>
 </rss>
