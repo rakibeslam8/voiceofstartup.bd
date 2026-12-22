@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:35:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:02:10 GMT</lastBuildDate>
+    <item>
+      <title>Cyber ​​attack on 14 institutions</title>
+      <link>https://www.voiceofstartup.bd/en/read/cyber-attack-on-14-institutions</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cyber-attack-on-14-institutions</guid>
+      <pubDate>Tue, 22 Dec 2026 21:02:10 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Banks and financial institutions</description>
+    </item>
     <item>
       <title>Lack of invoices, middlemen hurdles to Ramadan price control: Traders</title>
       <link>https://www.voiceofstartup.bd/en/read/lack-of-invoices-middlemen-hurdles-to-ramadan-price-control-traders</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 22 Dec 2026 12:35:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>He is expected to take up a position at a fintech company, according to sources.</description>
-    </item>
-    <item>
-      <title>Govt to introduce quarterly monitoring of five-year reform and development framework</title>
-      <link>https://www.voiceofstartup.bd/en/read/govt-to-introduce-quarterly-monitoring-of-five-year-reform-and-develop</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/govt-to-introduce-quarterly-monitoring-of-five-year-reform-and-develop</guid>
-      <pubDate>Tue, 22 Dec 2026 12:34:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The General Economics Division will assess ministries’ performance against targets, while the Implementation Monitoring and Evaluation Division will lead the preparation of quarterly progress reports on the framework.</description>
     </item>
   </channel>
 </rss>

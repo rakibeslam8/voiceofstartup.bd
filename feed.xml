@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:35:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:02:10 GMT</lastBuildDate>
+    <item>
+      <title>সাইবার হামলা ১৪ প্রতিষ্ঠানে</title>
+      <link>https://www.voiceofstartup.bd/read/cyber-attack-on-14-institutions</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cyber-attack-on-14-institutions</guid>
+      <pubDate>Tue, 22 Dec 2026 21:02:10 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ব্যাংক ও আর্থিক প্রতিষ্ঠান</description>
+    </item>
     <item>
       <title>চালানের অভাব, মধ্যস্বত্বভোগীরা রমজানে মূল্য নিয়ন্ত্রণে বাধা: ব্যবসায়ীরা</title>
       <link>https://www.voiceofstartup.bd/read/lack-of-invoices-middlemen-hurdles-to-ramadan-price-control-traders</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 22 Dec 2026 12:35:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সূত্র অনুসারে, তিনি একটি ফিনটেক কোম্পানিতে একটি পদ গ্রহণ করবেন বলে আশা করা হচ্ছে।</description>
-    </item>
-    <item>
-      <title>সরকার পাঁচ বছরের সংস্কার ও উন্নয়ন কাঠামোর ত্রৈমাসিক পর্যবেক্ষণ চালু করবে</title>
-      <link>https://www.voiceofstartup.bd/read/govt-to-introduce-quarterly-monitoring-of-five-year-reform-and-develop</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-to-introduce-quarterly-monitoring-of-five-year-reform-and-develop</guid>
-      <pubDate>Tue, 22 Dec 2026 12:34:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সাধারণ অর্থনীতি বিভাগ লক্ষ্যমাত্রার বিপরীতে মন্ত্রণালয়ের কর্মক্ষমতা মূল্যায়ন করবে, যখন বাস্তবায়ন পরিবীক্ষণ ও মূল্যায়ন বিভাগ কাঠামোর ত্রৈমাসিক অগ্রগতি প্রতিবেদন তৈরির নেতৃত্ব দেবে।</description>
     </item>
   </channel>
 </rss>
