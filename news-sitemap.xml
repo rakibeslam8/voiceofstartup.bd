@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cyberattacks-hit-12-banks-one-non-bank-and-nagad-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:03:04.689Z</news:publication_date>
+      <news:title>সাইবার হামলা ১২টি ব্যাঙ্ক, একটি নন-ব্যাঙ্ক এবং নগদ: বিবিকে আঘাত করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cyberattacks-hit-12-banks-one-non-bank-and-nagad-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:03:04.689Z</news:publication_date>
+      <news:title>Cyberattacks hit 12 banks, one non-bank and Nagad: BB</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dse-chairman-mominul-islam-resigns</loc>
     <news:news>
       <news:publication>
