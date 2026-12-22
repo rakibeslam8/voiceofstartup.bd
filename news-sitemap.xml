@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/asset-quality-of-8-more-banks-in-the-country-will-be-verified</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:32:18.853Z</news:publication_date>
+      <news:title>দেশে আরও ৮ ব্যাংকের সম্পদের মান যাচাই করা হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/asset-quality-of-8-more-banks-in-the-country-will-be-verified</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:32:18.853Z</news:publication_date>
+      <news:title>Asset quality of 8 more banks in the country will be verified</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dse-targets-fourfold-increase-in-daily-turnover-to-tk3-000cr-in-five-y</loc>
     <news:news>
       <news:publication>
@@ -2880,28 +2902,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T18:02:06.215Z</news:publication_date>
       <news:title>Two and a half thousand garment workers have been retrenched</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxw4igdzcaj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T17:32:04.444Z</news:publication_date>
-      <news:title>নিত্যপণ্য আমদানিতে ছোটদের যুক্ত করতে চায় সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxw4igdzcaj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T17:32:04.444Z</news:publication_date>
-      <news:title>The government wants to involve minors in the import of daily commodities</news:title>
     </news:news>
   </url>
 </urlset>
