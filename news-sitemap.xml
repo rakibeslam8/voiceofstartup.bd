@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dse-chairman-mominul-islam-resigns</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:35:04.868Z</news:publication_date>
+      <news:title>পদত্যাগ করেছেন ডিএসইর চেয়ারম্যান মমিনুল ইসলাম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dse-chairman-mominul-islam-resigns</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:35:04.868Z</news:publication_date>
+      <news:title>DSE chairman Mominul Islam resigns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-to-introduce-quarterly-monitoring-of-five-year-reform-and-develop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:34:05.475Z</news:publication_date>
+      <news:title>সরকার পাঁচ বছরের সংস্কার ও উন্নয়ন কাঠামোর ত্রৈমাসিক পর্যবেক্ষণ চালু করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-to-introduce-quarterly-monitoring-of-five-year-reform-and-develop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:34:05.475Z</news:publication_date>
+      <news:title>Govt to introduce quarterly monitoring of five-year reform and development framework</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-national-port-strategy-a-national-priority-for-maritime-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:33:09.222Z</news:publication_date>
+      <news:title>বাংলাদেশের জাতীয় বন্দর কৌশল: সামুদ্রিক উচ্চাকাঙ্ক্ষার জন্য একটি জাতীয় অগ্রাধিকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-national-port-strategy-a-national-priority-for-maritime-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:33:09.222Z</news:publication_date>
+      <news:title>Bangladesh’s national port strategy: a national priority for maritime ambitions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-requests-to-be-careful-about-fake-phone-calls-messages</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:32:08.523Z</news:publication_date>
+      <news:title>ভুয়া ফোনকল, বার্তা ও লিংক সম্পর্কে সতর্ক থাকার অনুরোধ বাংলাদেশ ব্যাংকের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-requests-to-be-careful-about-fake-phone-calls-messages</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:32:08.523Z</news:publication_date>
+      <news:title>Bangladesh Bank requests to be careful about fake phone calls, messages and links</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/padakhep-manabik-unnayan-kendra-holds-workshop-to-boost-skills-market</loc>
     <news:news>
       <news:publication>
@@ -2682,72 +2770,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:02:05.909Z</news:publication_date>
       <news:title>Padma Bank administrators to assess assets, liabilities under resolution process</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/no-more-double-looting-of-public-money-through-bank-bailouts-titumir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:34:12.791Z</news:publication_date>
-      <news:title>ব্যাংক বেইলআউটের মাধ্যমে জনগণের অর্থের দ্বিগুণ লুটপাট আর হবে না: তিতুমীর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/no-more-double-looting-of-public-money-through-bank-bailouts-titumir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:34:12.791Z</news:publication_date>
-      <news:title>No more double looting of public money through bank bailouts: Titumir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-to-let-small-investors-pool-money-for-imports-through-tcb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:33:06.706Z</news:publication_date>
-      <news:title>সরকার TCB এর মাধ্যমে আমদানির জন্য ক্ষুদ্র বিনিয়োগকারীদের অর্থ সংগ্রহ করতে দেবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-to-let-small-investors-pool-money-for-imports-through-tcb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:33:06.706Z</news:publication_date>
-      <news:title>Govt to let small investors pool money for imports through TCB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/we-have-grown-old-waiting-for-reforms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:32:04.509Z</news:publication_date>
-      <news:title>&#39;সংস্কারের অপেক্ষায় আমরা বৃদ্ধ হয়েছি&#39;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/we-have-grown-old-waiting-for-reforms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:32:04.509Z</news:publication_date>
-      <news:title>&#39;We have grown old waiting for reforms&#39;</news:title>
     </news:news>
   </url>
 </urlset>
