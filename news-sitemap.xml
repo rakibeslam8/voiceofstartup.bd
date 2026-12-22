@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/openai-launches-voyager-an-ai-program-for-select-partners</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:04:04.786Z</news:publication_date>
+      <news:title>OpenAI Voyager চালু করেছে, নির্বাচিত অংশীদারদের জন্য একটি এআই প্রোগ্রাম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/openai-launches-voyager-an-ai-program-for-select-partners</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:04:04.786Z</news:publication_date>
+      <news:title>OpenAI launches Voyager, an AI program for select partners</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-probes-12-banks-after-cyberattack-reports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:03:07.451Z</news:publication_date>
+      <news:title>সাইবার হামলার রিপোর্টের পর বিবি ১২টি ব্যাঙ্কের তদন্ত করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-probes-12-banks-after-cyberattack-reports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:03:07.451Z</news:publication_date>
+      <news:title>BB probes 12 banks after cyberattack reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/foodi-users-win-helicopter-rides-through-food-orders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:02:04.870Z</news:publication_date>
+      <news:title>ফুডি ব্যবহারকারীরা খাবারের অর্ডারের মাধ্যমে হেলিকপ্টার রাইড জয় করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/foodi-users-win-helicopter-rides-through-food-orders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:02:04.870Z</news:publication_date>
+      <news:title>Foodi users win helicopter rides through food orders</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/five-skills-you-need-for-the-workplace-in-2027</loc>
     <news:news>
       <news:publication>
@@ -2682,50 +2748,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T10:02:09.220Z</news:publication_date>
       <news:title>90 percent of reform challenges in implementation: Rehman Sobhan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/padma-bank-may-be-liquidated-bb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:03:04.809Z</news:publication_date>
-      <news:title>পদ্মা ব্যাংক অবলুপ্ত হতে পারে: বিবি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/padma-bank-may-be-liquidated-bb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:03:04.809Z</news:publication_date>
-      <news:title>Padma Bank may be liquidated: BB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nbr-split-remains-stalled-33-years-after-first-proposal-study</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:02:07.894Z</news:publication_date>
-      <news:title>প্রথম প্রস্তাবের ৩৩ বছর পর এনবিআর বিভক্তি স্থগিত: সমীক্ষা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nbr-split-remains-stalled-33-years-after-first-proposal-study</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:02:07.894Z</news:publication_date>
-      <news:title>NBR split remains stalled 33 years after first proposal: Study</news:title>
     </news:news>
   </url>
 </urlset>
