@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cyber-attacks-using-ai-drive-record-number-of-insurance-claims-in-us</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T05:01:10.870Z</news:publication_date>
+      <news:title>এআই ব্যবহার করে সাইবার হামলা, যুক্তরাষ্ট্রে রেকর্ডসংখ্যক বিমা দাবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cyber-attacks-using-ai-drive-record-number-of-insurance-claims-in-us</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T05:01:10.870Z</news:publication_date>
+      <news:title>Cyber ​​attacks using AI drive record number of insurance claims in US</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxy5dz2po23</loc>
     <news:news>
       <news:publication>
@@ -2616,28 +2638,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:32:18.348Z</news:publication_date>
       <news:title>Jobs in agriculture, construction and nursing will also increase in the age of AI, while jobs in other occupations will decrease</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/those-22-families-of-pakistan-a-surprising-story-of-money-power-and-in</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:02:26.564Z</news:publication_date>
-      <news:title>পাকিস্তানের সেই ২২ পরিবার: অর্থ, ক্ষমতা ও বৈষম্যের এক বিস্ময়কর কাহিনি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/those-22-families-of-pakistan-a-surprising-story-of-money-power-and-in</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:02:26.564Z</news:publication_date>
-      <news:title>Those 22 Families of Pakistan: A Surprising Story of Money, Power and Inequality</news:title>
     </news:news>
   </url>
 </urlset>

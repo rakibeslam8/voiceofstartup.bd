@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:01:10 GMT</lastBuildDate>
+    <item>
+      <title>Cyber ​​attacks using AI drive record number of insurance claims in US</title>
+      <link>https://www.voiceofstartup.bd/en/read/cyber-attacks-using-ai-drive-record-number-of-insurance-claims-in-us</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cyber-attacks-using-ai-drive-record-number-of-insurance-claims-in-us</guid>
+      <pubDate>Tue, 22 Dec 2026 05:01:10 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>US cyber insurance claims rise to record highs as cyberattacks using artificial intelligence (AI) increase. The insurance companies are also preparing to increase the premium.</description>
+    </item>
     <item>
       <title>Who will pay if money is stolen from the bank in a cyber attack?</title>
       <link>https://www.voiceofstartup.bd/en/read/post-mxy5dz2po23</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 14:35:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Farmers increasingly shift to hybrid varieties for higher yields, putting local varieties at risk</description>
-    </item>
-    <item>
-      <title>BSEC extends Beximco Green Sukuk tenure to 2032 to avert default</title>
-      <link>https://www.voiceofstartup.bd/en/read/bsec-extends-beximco-green-sukuk-tenure-to-2032-to-avert-default</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bsec-extends-beximco-green-sukuk-tenure-to-2032-to-avert-default</guid>
-      <pubDate>Mon, 21 Dec 2026 14:34:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Trading halted until restructuring ends; regulator mandates mortgage of solar project land to protect investors</description>
     </item>
   </channel>
 </rss>
