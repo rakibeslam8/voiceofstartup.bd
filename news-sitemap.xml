@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/12-banks-targeted-in-cyberattacks-bangladesh-bank-to-assess-financial</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:33:05.445Z</news:publication_date>
+      <news:title>সাইবার হামলায় ১২টি ব্যাংক লক্ষ্যবস্তু, আর্থিক ক্ষতি নিরূপণ করবে বাংলাদেশ ব্যাংক: মুখপাত্র</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/12-banks-targeted-in-cyberattacks-bangladesh-bank-to-assess-financial</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:33:05.445Z</news:publication_date>
+      <news:title>12 banks targeted in cyberattacks, Bangladesh Bank to assess financial losses: Spokesperson</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nothing-to-panic-about-cyber-attacks-finance-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:32:06.901Z</news:publication_date>
+      <news:title>সাইবার হামলা নিয়ে আতঙ্কিত হওয়ার কিছু নেই: অর্থমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nothing-to-panic-about-cyber-attacks-finance-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:32:06.901Z</news:publication_date>
+      <news:title>Nothing to panic about cyber attacks: Finance Minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/anthropic-updates-the-rulebook-that-shapes-claude-s-character</loc>
     <news:news>
       <news:publication>
@@ -2616,50 +2660,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T09:02:07.894Z</news:publication_date>
       <news:title>NBR split remains stalled 33 years after first proposal: Study</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/apple-is-looking-for-ai-agent-developers-for-siri</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:33:04.393Z</news:publication_date>
-      <news:title>অ্যাপল সিরির জন্য এআই এজেন্ট ডেভেলপার খুঁজছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/apple-is-looking-for-ai-agent-developers-for-siri</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:33:04.393Z</news:publication_date>
-      <news:title>Apple is looking for AI agent developers for Siri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/some-banks-should-be-shut-down-as-banking-crisis-deepens-syed-mahbubur</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:32:06.674Z</news:publication_date>
-      <news:title>ব্যাংকিং সংকট ঘনীভূত হওয়ায় কয়েকটি ব্যাংক বন্ধ করে দেওয়া উচিত: সৈয়দ মাহবুবুর রহমান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/some-banks-should-be-shut-down-as-banking-crisis-deepens-syed-mahbubur</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:32:06.674Z</news:publication_date>
-      <news:title>Some banks should be shut down as banking crisis deepens: Syed Mahbubur Rahman</news:title>
     </news:news>
   </url>
 </urlset>
