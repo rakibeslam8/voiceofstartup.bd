@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-to-bring-all-banks-under-asset-quality-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:02:03.762Z</news:publication_date>
+      <news:title>বিবি সকল ব্যাংককে সম্পদের গুণমান পর্যালোচনার আওতায় আনবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-to-bring-all-banks-under-asset-quality-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:02:03.762Z</news:publication_date>
+      <news:title>BB to bring all banks under asset quality review</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/free-fire-announces-bangladesh-super-league</loc>
     <news:news>
       <news:publication>
@@ -2836,28 +2858,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T16:32:23.708Z</news:publication_date>
       <news:title>DSE approves transfer of 8.2 lakh Navana CNG, Aftab Automobiles shares to City Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/why-gates-and-zuckerberg-following-buffett-s-example-will-not-leave-al</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:02:15.347Z</news:publication_date>
-      <news:title>বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/why-gates-and-zuckerberg-following-buffett-s-example-will-not-leave-al</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T15:02:15.347Z</news:publication_date>
-      <news:title>Why Gates and Zuckerberg, following Buffett&#39;s example, will not leave all their wealth to their children</news:title>
     </news:news>
   </url>
 </urlset>

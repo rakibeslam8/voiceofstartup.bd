@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:02:03 GMT</lastBuildDate>
+    <item>
+      <title>বিবি সকল ব্যাংককে সম্পদের গুণমান পর্যালোচনার আওতায় আনবে</title>
+      <link>https://www.voiceofstartup.bd/read/bb-to-bring-all-banks-under-asset-quality-review</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bb-to-bring-all-banks-under-asset-quality-review</guid>
+      <pubDate>Tue, 22 Dec 2026 15:02:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিবি গভর্নর বলেন, এশীয় উন্নয়ন ব্যাংকের সহায়তায় ইতিমধ্যে নয়টি ব্যাংকের AQR সম্পন্ন হয়েছে</description>
+    </item>
     <item>
       <title>বাংলাদেশ সুপার লিগ ঘোষণা করেছে ফ্রি ফায়ার</title>
       <link>https://www.voiceofstartup.bd/read/free-fire-announces-bangladesh-super-league</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 22 Dec 2026 08:03:18 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>প্রতিবার আপনি ব্যাংকের কার্ড দিয়ে কেনাকাটা করেন কিংবা মুঠোফোনে ব্যাংকের অ্যাপ ব্যবহার করেন, তখন আপনার লেনদেনের নিরাপত্তা নিশ্চিত করে গণিতের একটি বিশেষ ব্যবস্থা।</description>
-    </item>
-    <item>
-      <title>রেডিসন ব্লু ঢাকা ওয়াটার গার্ডেন উৎসবমুখর খাবারের অভিজ্ঞতা প্রদান করে</title>
-      <link>https://www.voiceofstartup.bd/read/radisson-blu-dhaka-water-garden-offers-festive-dining-experiences</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/radisson-blu-dhaka-water-garden-offers-festive-dining-experiences</guid>
-      <pubDate>Tue, 22 Dec 2026 07:35:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>একটি প্রেস রিলিজ অনুসারে, অতিথিরা আন্তর্জাতিক এবং স্থানীয় সুস্বাদু খাবার সমন্বিত উৎসবের ডাইনিং অভিজ্ঞতার একটি বিস্তৃত নির্বাচন অন্বেষণ করতে পারেন</description>
     </item>
   </channel>
 </rss>
