@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/anthropic-updates-the-rulebook-that-shapes-claude-s-character</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:04:06.317Z</news:publication_date>
+      <news:title>নৃতাত্ত্বিক নিয়মবই আপডেট করে যা ক্লডের চরিত্রকে আকার দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/anthropic-updates-the-rulebook-that-shapes-claude-s-character</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:04:06.317Z</news:publication_date>
+      <news:title>Anthropic updates the rulebook that shapes Claude&#39;s character</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/can-ai-break-the-security-lock-of-your-money-in-the-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:03:18.618Z</news:publication_date>
+      <news:title>এআই কি ভেঙে ফেলতে পারবে ব্যাংকে রাখা আপনার টাকার নিরাপত্তার তালা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/can-ai-break-the-security-lock-of-your-money-in-the-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:03:18.618Z</news:publication_date>
+      <news:title>Can AI break the security lock of your money in the bank?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/radisson-blu-dhaka-water-garden-offers-festive-dining-experiences</loc>
     <news:news>
       <news:publication>
@@ -2616,50 +2660,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T08:32:06.674Z</news:publication_date>
       <news:title>Some banks should be shut down as banking crisis deepens: Syed Mahbubur Rahman</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/openai-admits-its-researchers-can-t-always-track-what-ai-agents-are-do</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:05:06.092Z</news:publication_date>
-      <news:title>OpenAI স্বীকার করে যে এর গবেষকরা সবসময় AI এজেন্টরা কী করছে তা ট্র্যাক করতে পারে না</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/openai-admits-its-researchers-can-t-always-track-what-ai-agents-are-do</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:05:06.092Z</news:publication_date>
-      <news:title>OpenAI admits its researchers can&#39;t always track what AI agents are doing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/los-angeles-container-port-set-to-break-volume-record-after-us-china-t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:04:06.412Z</news:publication_date>
-      <news:title>মার্কিন-চীন বাণিজ্য যুদ্ধবিরতির পর লস অ্যাঞ্জেলেস কন্টেইনার বন্দর ভলিউম রেকর্ড ভাঙবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/los-angeles-container-port-set-to-break-volume-record-after-us-china-t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:04:06.412Z</news:publication_date>
-      <news:title>Los Angeles container port set to break volume record after US-China trade truce</news:title>
     </news:news>
   </url>
 </urlset>
