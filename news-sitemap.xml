@@ -2904,26 +2904,4 @@
       <news:title>The government wants to involve minors in the import of daily commodities</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxw3g7h71o8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T17:02:19.999Z</news:publication_date>
-      <news:title>দুই ব্যাংকের গ্রাহকের অর্থ চুরি, অনলাইন সেবা বন্ধ একাধিক ব্যাংকের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxw3g7h71o8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T17:02:19.999Z</news:publication_date>
-      <news:title>The customer&#39;s money of two banks was stolen, the online services of several banks were closed</news:title>
-    </news:news>
-  </url>
 </urlset>
