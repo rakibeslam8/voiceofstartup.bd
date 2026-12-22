@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:04:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:06:06 GMT</lastBuildDate>
+    <item>
+      <title>Online banking has been re-introduced by some banks, with reduced transaction limits</title>
+      <link>https://www.voiceofstartup.bd/en/read/online-banking-has-been-re-introduced-by-some-banks-with-reduced-trans</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/online-banking-has-been-re-introduced-by-some-banks-with-reduced-trans</guid>
+      <pubDate>Tue, 22 Dec 2026 09:06:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Some banks including BRAC Bank, EBL, City Bank, Dhaka Bank have re-launched online and app based banking services.</description>
+    </item>
     <item>
       <title>OpenAI launches Voyager, an AI program for select partners</title>
       <link>https://www.voiceofstartup.bd/en/read/openai-launches-voyager-an-ai-program-for-select-partners</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 21 Dec 2026 18:33:08 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Oxfam-WFP brief calls for clearer regulations, premium subsidies and better access to climate data, while Idra says the proposed microinsurance framework can accommodate climate-related coverage.</description>
-    </item>
-    <item>
-      <title>Banks reel from cyberattack threat</title>
-      <link>https://www.voiceofstartup.bd/en/read/banks-reel-from-cyberattack-threat</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/banks-reel-from-cyberattack-threat</guid>
-      <pubDate>Mon, 21 Dec 2026 18:32:08 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Lenders assessing cybersecurity risks amid uncertainty over their readiness to defend against AI-driven attacks.</description>
     </item>
   </channel>
 </rss>
