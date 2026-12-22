@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxy5dz2po23</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:32:07.345Z</news:publication_date>
+      <news:title>সাইবার হামলায় ব্যাংক থেকে টাকা চুরি হলে তা দেবে কে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxy5dz2po23</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:32:07.345Z</news:publication_date>
+      <news:title>Who will pay if money is stolen from the bank in a cyber attack?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/under-the-new-pay-structure-assistant-judges-will-receive-a-basic-sala</loc>
     <news:news>
       <news:publication>
@@ -2616,28 +2638,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:02:26.564Z</news:publication_date>
       <news:title>Those 22 Families of Pakistan: A Surprising Story of Money, Power and Inequality</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/electric-three-wheelers-generate-tk1-75-lakh-crore-but-women-underrepr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:32:06.474Z</news:publication_date>
-      <news:title>বৈদ্যুতিক থ্রি-হুইলারগুলি ১.৭৫ লক্ষ কোটি টাকা আয় করে, কিন্তু মহিলাদের কম প্রতিনিধিত্ব: ADB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/electric-three-wheelers-generate-tk1-75-lakh-crore-but-women-underrepr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:32:06.474Z</news:publication_date>
-      <news:title>Electric three-wheelers generate Tk1.75 lakh crore, but women underrepresented: ADB</news:title>
     </news:news>
   </url>
 </urlset>
