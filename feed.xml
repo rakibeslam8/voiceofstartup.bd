@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:32:00 GMT</lastBuildDate>
+    <item>
+      <title>আরও ৩৮টি পোশাক কারখানা RSC নিরাপত্তার স্বীকৃতি পেয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/38-more-garment-factories-get-rsc-safety-recognition</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/38-more-garment-factories-get-rsc-safety-recognition</guid>
+      <pubDate>Wed, 23 Dec 2026 19:32:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>৩৮টি পোশাক কারখানা গতকাল তাদের কর্মক্ষেত্রে ন্যূনতম জীবন-নিরাপত্তার মান নিশ্চিত করার জন্য কারখানার নিরাপত্তা পর্যবেক্ষণ সংস্থা RMG সাসটেইনেবিলিটি কাউন্সিল (RSC) থেকে আনুষ্ঠানিক স্বীকৃতি পেয়েছে।</description>
+    </item>
     <item>
       <title>জাপানের সাথে ব্যবসায়িক সম্পর্ক পরিচিতির চেয়ে বেশি প্রয়োজন</title>
       <link>https://www.voiceofstartup.bd/read/business-ties-with-japan-need-more-than-introductions</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বিশ্বব্যাংকের সাবেক অর্থনীতিবিদ বলেছেন, ব্যাংকগুলোর দুর্বল আর্থিক অবস্থা, জ্বালানি সংকট ও বিনিয়োগ-চাহিদার ঘাটতির কারণেই বেসরকারি খাতে ঋণপ্রবাহ আটকে আছে।</description>
-    </item>
-    <item>
-      <title>ভারতের নুমালিগড় থেকে ১ লাখ টন ডিজেল আমদানি করবে সরকার</title>
-      <link>https://www.voiceofstartup.bd/read/post-my08h201rob</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my08h201rob</guid>
-      <pubDate>Wed, 23 Dec 2026 14:35:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আজ সচিবালয়ে অর্থমন্ত্রীর সভাপতিত্বে অনুষ্ঠিত সভায় এ–সংক্রান্ত প্রস্তাব অনুমোদন হয়। এ ডিজেল আমদানিতে খরচ হবে বাংলাদেশি মুদ্রায় ১ হাজার ৩২ কোটি টাকা।</description>
     </item>
   </channel>
 </rss>
