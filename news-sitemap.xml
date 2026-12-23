@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my0drfjj331</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:03:00.359Z</news:publication_date>
+      <news:title>বাংলাদেশের আকাশে এখন দেখা যাচ্ছে ২০২৬ সালের শেষ বড় চাঁদ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my0drfjj331</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:03:00.359Z</news:publication_date>
+      <news:title>The last big moon of 2026 is now visible in the sky of Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bb-revises-self-assessment-formats-for-payment-service-providers</loc>
     <news:news>
       <news:publication>
@@ -4618,28 +4640,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:32:08.542Z</news:publication_date>
       <news:title>53 percent of women from poor families do not receive government assistance, BBS survey</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/6-ministries-and-departments-could-not-spend-5-percent-of-adp-in-five</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:02:08.451Z</news:publication_date>
-      <news:title>পাঁচ মাসে এডিপির ৫ শতাংশ অর্থ ব্যয় করতে পারেনি ৬ মন্ত্রণালয় ও বিভাগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/6-ministries-and-departments-could-not-spend-5-percent-of-adp-in-five</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:02:08.451Z</news:publication_date>
-      <news:title>6 ministries and departments could not spend 5 percent of ADP in five months</news:title>
     </news:news>
   </url>
 </urlset>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:03:00 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশের আকাশে এখন দেখা যাচ্ছে ২০২৬ সালের শেষ বড় চাঁদ</title>
+      <link>https://www.voiceofstartup.bd/read/post-my0drfjj331</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my0drfjj331</guid>
+      <pubDate>Wed, 23 Dec 2026 17:03:00 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>আজ বাংলাদেশের আকাশে ডানা মেলেছে এ বছরের সবচেয়ে বড় ও উজ্জ্বলতম চাঁদ সুপারমুন।</description>
+    </item>
     <item>
       <title>পেমেন্ট সেবাদাতাদের স্ব-মূল্যায়ন প্রতিবেদনের ছক সংশোধন করল বাংলাদেশ ব্যাংক</title>
       <link>https://www.voiceofstartup.bd/read/bb-revises-self-assessment-formats-for-payment-service-providers</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 12:11:00 GMT</pubDate>
       <category>ফাউন্ডার স্টোরি</category>
       <description>পোষা প্রাণীর খাবার, চিকিৎসা, গ্রুমিং ও বোর্ডিং সেবাকে এক প্ল্যাটফর্মে নিয়ে এসেছে চট্টগ্রামের তরুণ উদ্যোক্তা আদিল ওয়াহাবের স্টার্টআপ ‘পেটিক্যাটি’ (PetyCaty), যার অ্যান্ড্রয়েড অ্যাপ সম্প্রতি গুগল প্লে-স্টোরে চালু হয়েছে।</description>
-    </item>
-    <item>
-      <title>ওয়েব ৩.০ কী, কেন গুরুত্বপূর্ণ</title>
-      <link>https://www.voiceofstartup.bd/read/post-my031m0vciq</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my031m0vciq</guid>
-      <pubDate>Wed, 23 Dec 2026 12:06:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>বর্তমানে আমরা যে ইন্টারনেট ব্যবহার করি, তার বড় অংশই ওয়েব ২.০-ভিত্তিক। সার্চ ইঞ্জিনে তথ্য খোঁজা কিংবা সামাজিক যোগাযোগমাধ্যমে ছবি ও ভিডিও আদান-প্রদান, সবই এই ব্যবস্থার অংশ।</description>
     </item>
   </channel>
 </rss>
