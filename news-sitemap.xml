@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my020f7rj5x</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:36:00.196Z</news:publication_date>
+      <news:title>সিস্টেমের ত্রুটিতে গ্রাহকের টাকা খোয়া গেলে ব্যাংককে ক্ষতিপূরণ দিতে হবে: বাংলাদেশ ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my020f7rj5x</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:36:00.196Z</news:publication_date>
+      <news:title>Bank to compensate if customer&#39;s money is lost due to system error: Bangladesh Bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/malware-campaign-uses-fake-official-files-to-target-bangladesh-experts</loc>
     <news:news>
       <news:publication>
