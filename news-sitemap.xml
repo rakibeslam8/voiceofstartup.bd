@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzysliegbn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:03:04.621Z</news:publication_date>
+      <news:title>মহাকাশ থেকেও ধরা পড়ছে এআই ডেটা সেন্টারের দূষণ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzyrbm1f01</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:02:05.125Z</news:publication_date>
+      <news:title>চট্টগ্রামে বাবার স্মৃতি খুঁজতে এসে চোখ ভিজল গুগল কর্মকর্তার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzypzq51b0</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:01:03.077Z</news:publication_date>
+      <news:title>শিশুর ইউটিউব ফিডে এআই ভিডিও—অভিভাবকের জন্য সতর্কবার্তা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzyoxhrgq9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:00:13.512Z</news:publication_date>
+      <news:title>ধর্মবিষয়ক মন্ত্রণালয়ে চাকরির সুযোগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzynhtihtb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:59:06.548Z</news:publication_date>
+      <news:title>মাইক্রোবায়োলজি পড়ে দেশে-বিদেশে ক্যারিয়ার গড়ার সুযোগ কোথায়?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzynhtihtb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:59:06.548Z</news:publication_date>
+      <news:title>Where is the opportunity to build a career at home and abroad by studying microbiology?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxzym55y9m2</loc>
     <news:news>
       <news:publication>
@@ -9,6 +75,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T09:58:03.487Z</news:publication_date>
       <news:title>পিএসসির অধীন নন–ক্যাডারে বড় নিয়োগ, পদ ৯৮৮</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzym55y9m2</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:58:03.487Z</news:publication_date>
+      <news:title>Major recruitment in non-cadre under PSC, post 988</news:title>
     </news:news>
   </url>
   <url>
@@ -23,6 +100,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzyktzzvai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:57:02.355Z</news:publication_date>
+      <news:title>Job opportunities in Southeast Bank, application deadline is December 28</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxzyjkkfrr7</loc>
     <news:news>
       <news:publication>
@@ -31,6 +119,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T09:56:03.476Z</news:publication_date>
       <news:title>ডায়াবেটিস নেই, তবু কেন মুখ শুকিয়ে যায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzyjkkfrr7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:56:03.476Z</news:publication_date>
+      <news:title>No diabetes, but why is the mouth dry?</news:title>
     </news:news>
   </url>
   <url>
@@ -45,6 +144,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzyigiu4yn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:55:11.583Z</news:publication_date>
+      <news:title>Did not get GPA-5 in HSC, got gold medal in university</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxzyh2oys9f</loc>
     <news:news>
       <news:publication>
@@ -53,6 +163,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T09:54:07.012Z</news:publication_date>
       <news:title>প্রধানমন্ত্রীর কার্যালয়ের অধীনে ৭৪৬ পদে নিয়োগে আবেদন শেষ ২৩ ডিসেম্বর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzyh2oys9f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:54:07.012Z</news:publication_date>
+      <news:title>The application deadline for 746 posts under the Prime Minister&#39;s office is December 23</news:title>
     </news:news>
   </url>
   <url>
@@ -3683,50 +3804,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T11:02:06.083Z</news:publication_date>
       <news:title>No data on loss of customer money due to cyber attack: Bangladesh Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-opens-mfs-customer-transaction-data-to-govt-agency</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:03:04.608Z</news:publication_date>
-      <news:title>বাংলাদেশ ব্যাংক MFS গ্রাহক, সরকারি সংস্থার কাছে লেনদেনের ডেটা খুলেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-opens-mfs-customer-transaction-data-to-govt-agency</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:03:04.608Z</news:publication_date>
-      <news:title>Bangladesh Bank opens MFS customer, transaction data to govt agency</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/some-financial-services-limited-amid-cyberattack-fears-finance-ministe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:02:06.707Z</news:publication_date>
-      <news:title>সাইবার হামলার আশঙ্কায় কিছু আর্থিক পরিষেবা সীমিত: অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/some-financial-services-limited-amid-cyberattack-fears-finance-ministe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:02:06.707Z</news:publication_date>
-      <news:title>Some financial services limited amid cyberattack fears: finance minister</news:title>
     </news:news>
   </url>
 </urlset>
