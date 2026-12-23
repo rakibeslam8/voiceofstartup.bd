@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shimanto-bank-holds-annual-risk-conference</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:08:00.160Z</news:publication_date>
+      <news:title>শিমন্তো ব্যাংক বার্ষিক ঝুঁকি সম্মেলন করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shimanto-bank-holds-annual-risk-conference</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:08:00.160Z</news:publication_date>
+      <news:title>Shimanto Bank holds annual risk conference</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/writing-coal-s-obituary-asia-s-three-biggest-users-say-not-so-fast</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:07:07.251Z</news:publication_date>
+      <news:title>কয়লার মৃত্যুবরণ লিখছেন? এশিয়ার তিন বৃহত্তম ব্যবহারকারী বলছেন, এত দ্রুত নয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/writing-coal-s-obituary-asia-s-three-biggest-users-say-not-so-fast</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:07:07.251Z</news:publication_date>
+      <news:title>Writing coal’s obituary? Asia’s three biggest users say not so fast</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-int-l-trade-fair-should-not-be-a-mere-annual-routine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:07:00.166Z</news:publication_date>
+      <news:title>ঢাকা আন্তর্জাতিক বাণিজ্য মেলা নিছক বার্ষিক রুটিন হওয়া উচিত নয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-int-l-trade-fair-should-not-be-a-mere-annual-routine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:07:00.166Z</news:publication_date>
+      <news:title>Dhaka int’l trade fair should not be a mere annual routine</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-chamber-calls-for-better-business-climate-as-fdi-drops</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:07:00.166Z</news:publication_date>
+      <news:title>এফডিআই কমে যাওয়ায় ঢাকা চেম্বার ভালো ব্যবসায়িক পরিবেশের আহ্বান জানিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-chamber-calls-for-better-business-climate-as-fdi-drops</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:07:00.166Z</news:publication_date>
+      <news:title>Dhaka chamber calls for better business climate as FDI drops</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/adb-to-lend-bangladesh-5b-over-next-2-years-54-at-market-based-rates</loc>
     <news:news>
       <news:publication>
