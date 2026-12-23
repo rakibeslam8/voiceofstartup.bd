@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzz49hk20n</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:12:08.906Z</news:publication_date>
+      <news:title>২০২৬ সালের বিজ্ঞানদুনিয়া বদলে দেওয়া ১০ ব্যক্তি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-must-bear-100-of-customer-losses-from-cyberattacks-ahsan-mansur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:11:05.146Z</news:publication_date>
+      <news:title>Banks must bear 100% of customer losses from cyberattacks: Ahsan Mansur</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-must-bear-100-of-customer-losses-from-cyberattacks-ahsan-mansur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:11:05.146Z</news:publication_date>
+      <news:title>Banks must bear 100% of customer losses from cyberattacks: Ahsan Mansur</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzz1malu5z</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:10:05.532Z</news:publication_date>
+      <news:title>ঢাকা উত্তর সিটি করপোরেশনে দৈনিক মজুরিতে নিয়োগ, পদ ১৪০৪</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzz0aylgeu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:09:04.181Z</news:publication_date>
+      <news:title>দিনটা খারাপ যাচ্ছে, মন ভালো করতে পারেন এই ৬ উপায়ে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzz0aylgeu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:09:04.181Z</news:publication_date>
+      <news:title>The day is going bad, you can improve your mind in these 6 ways</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxzyz1eaux7</loc>
     <news:news>
       <news:publication>
@@ -9,6 +75,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T10:08:05.129Z</news:publication_date>
       <news:title>কেটি পেরির প্রেমে পড়ার গল্প শোনালেন জাস্টিন ট্রুডো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzyz1eaux7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:08:05.129Z</news:publication_date>
+      <news:title>Justin Trudeau tells the story of falling in love with Katy Perry</news:title>
     </news:news>
   </url>
   <url>
@@ -23,6 +100,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzyxq3o9s9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:07:03.857Z</news:publication_date>
+      <news:title>Job opportunities for 53 people in USEP Bangladesh, monthly salary Tk 40 thousand</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxzywej1544</loc>
     <news:news>
       <news:publication>
@@ -34,6 +122,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzywej1544</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:06:02.184Z</news:publication_date>
+      <news:title>Padma Bank customers want deposit refund guarantee</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ditf-should-not-be-a-mere-annual-routine-commerce-minister</loc>
     <news:news>
       <news:publication>
@@ -41,7 +140,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-23T10:05:05.305Z</news:publication_date>
-      <news:title>DITF should not be a mere annual routine: commerce minister</news:title>
+      <news:title>ডিআইটিএফ নিছক বার্ষিক রুটিন হওয়া উচিত নয়: বাণিজ্যমন্ত্রী</news:title>
     </news:news>
   </url>
   <url>
