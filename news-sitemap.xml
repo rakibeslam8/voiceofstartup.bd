@@ -4642,48 +4642,4 @@
       <news:title>The risk of cyber attacks is not limited to technical infrastructure</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/cyber-security-agency-gives-5-tips-to-customers-to-avoid-the-risk-of-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:33:08.760Z</news:publication_date>
-      <news:title>হামলার ঝুঁকি এড়াতে গ্রাহকদের ৫ পরামর্শ দিল সাইবার সুরক্ষা এজেন্সি, পরামর্শগুলো কী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/cyber-security-agency-gives-5-tips-to-customers-to-avoid-the-risk-of-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:33:08.760Z</news:publication_date>
-      <news:title>Cyber ​​Security Agency gives 5 tips to customers to avoid the risk of attack, what are the tips?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/53-percent-of-women-from-poor-families-do-not-receive-government-assis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:32:08.542Z</news:publication_date>
-      <news:title>সরকারি সহায়তা পান না ৫৩ শতাংশ দরিদ্র পরিবারের নারী, বিবিএসের জরিপ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/53-percent-of-women-from-poor-families-do-not-receive-government-assis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:32:08.542Z</news:publication_date>
-      <news:title>53 percent of women from poor families do not receive government assistance, BBS survey</news:title>
-    </news:news>
-  </url>
 </urlset>
