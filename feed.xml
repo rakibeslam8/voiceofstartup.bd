@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:03:00 GMT</lastBuildDate>
+    <item>
+      <title>সেনব্যাঙ্ক ব্যাঙ্কগুলির সাইবার আক্রমণের ক্ষতির বিবরণ চায়, রিপোর্ট করার জন্য দুই দিন সময় দেয়</title>
+      <link>https://www.voiceofstartup.bd/read/cenbank-seeks-banks-cyberattack-loss-details-gives-two-days-to-report</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cenbank-seeks-banks-cyberattack-loss-details-gives-two-days-to-report</guid>
+      <pubDate>Wed, 23 Dec 2026 18:03:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অডিট দলগুলিকে আক্রমণগুলি চিহ্নিত করতে, আর্থিক ক্ষতির মূল্যায়ন এবং নিরাপত্তার দুর্বলতাগুলি চিহ্নিত করার নির্দেশ দেওয়া হয়েছে৷</description>
+    </item>
     <item>
       <title>বাংলাদেশকে প্রায় ৩৮ কোটি ডলার দিচ্ছে বিশ্বব্যাংক, খরচ কোথায় হবে</title>
       <link>https://www.voiceofstartup.bd/read/post-my0exw96cse</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 12:36:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>প্রতিটি লেনদেন আলাদাভাবে নিষ্পত্তি না করে একজন বিনিয়োগকারীর কেনা ও বেচার পরিমাণ সমন্বয় করা হবে এবং শুধু নিট পরিমাণই নিষ্পত্তি হবে।</description>
-    </item>
-    <item>
-      <title>প্রতিদিন রাত ১০টা পর্যন্ত দোকানপাট খোলা থাকবে</title>
-      <link>https://www.voiceofstartup.bd/read/post-my046rih0iw</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my046rih0iw</guid>
-      <pubDate>Wed, 23 Dec 2026 12:36:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ঈদুল ফিতর উপলক্ষে দোকানপাট, মার্কেট ও শপিং মল বা বিপণিবিতান সকাল ১০টা থেকে রাত ১০টা পর্যন্ত খোলা রাখা যাবে।</description>
     </item>
   </channel>
 </rss>

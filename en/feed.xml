@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:03:00 GMT</lastBuildDate>
+    <item>
+      <title>Cenbank seeks banks’ cyberattack loss details, gives two days to report</title>
+      <link>https://www.voiceofstartup.bd/en/read/cenbank-seeks-banks-cyberattack-loss-details-gives-two-days-to-report</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cenbank-seeks-banks-cyberattack-loss-details-gives-two-days-to-report</guid>
+      <pubDate>Wed, 23 Dec 2026 18:03:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Audit teams instructed to trace attacks, assess financial damage and identify security vulnerabilities</description>
+    </item>
     <item>
       <title>World Bank approves $378 million for Bangladesh health and digital projects</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my0exw96cse</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 12:36:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Instead of settling each transaction separately, the system will offset an investor&#39;s purchases and sales of a security and settle only the net quantity</description>
-    </item>
-    <item>
-      <title>Shops, malls allowed to stay open till 10pm every day</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-my046rih0iw</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my046rih0iw</guid>
-      <pubDate>Wed, 23 Dec 2026 12:36:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Ahead of Eid-ul-Fitr, shops, markets and shopping malls may stay open from 10am to 10pm.</description>
     </item>
   </channel>
 </rss>
