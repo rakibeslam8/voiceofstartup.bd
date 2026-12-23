@@ -79,6 +79,53 @@ async function detect(bytes: Uint8Array, site: string): Promise<Det> {
 }
 
 
+/* ---- cover fit score (0-100) for the big top-story box: little crop, enough pixels, a real photo (not a logo / flat poster) ---- */
+type Fit = { w: number; h: number; fit: number; note: string };
+const TARGET_AR = 1.65;   // the top-story picture box is between 1.5 and 1.78 wide
+async function fitOf(bytes: Uint8Array, cropY?: number): Promise<Fit> {
+  await init();
+  let res: Fit = { w: 0, h: 0, fit: 0, note: "unreadable" };
+  ImageMagick.read(bytes, (img) => {
+    img.autoOrient(); const w = img.width, h = cropY && cropY > 0 && cropY < img.height ? cropY : img.height;
+    img.clone((c) => {
+      if (h < c.height) { c.crop(new MagickGeometry(0, 0, c.width, h)); c.resetPage(); }
+      const N = 64, g = new MagickGeometry(N, N); g.ignoreAspectRatio = true; c.resize(g);
+      c.getPixels((px) => {
+        const b = px.toByteArray(0, 0, N, N, "RGB")!;
+        const bins = new Map<number, number>(); let flat = 0, cnt = 0;
+        for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+          const i = (y * N + x) * 3, key = ((b[i] >> 4) << 8) | ((b[i + 1] >> 4) << 4) | (b[i + 2] >> 4);
+          bins.set(key, (bins.get(key) || 0) + 1);
+          if (x < N - 1 && y < N - 1) {
+            const r = i + 3, d = i + N * 3;
+            const m = Math.max(Math.abs(b[i] - b[r]), Math.abs(b[i + 1] - b[r + 1]), Math.abs(b[i + 2] - b[r + 2]), Math.abs(b[i] - b[d]), Math.abs(b[i + 1] - b[d + 1]), Math.abs(b[i + 2] - b[d + 2]));
+            if (m <= 4) flat++; cnt++;
+          }
+        }
+        let top = 0; for (const v of bins.values()) if (v > top) top = v;
+        const nb = bins.size, topShare = top / (N * N), flatF = flat / cnt;
+        const ar = w / h, loss = ar > TARGET_AR ? 1 - TARGET_AR / ar : 1 - ar / TARGET_AR;
+        const clamp = (v: number) => Math.max(0, Math.min(100, v));
+        const A = clamp(100 - (loss - 0.05) * 500), B = clamp(((w - 400) / 400) * 100);
+        const graphic = nb < 150 || (topShare > 0.3 && flatF > 0.55) || flatF > 0.75;
+        const C = graphic ? 25 : 100;
+        res = { w, h, fit: Math.round(Math.min(A, B, C)), note: `ar=${ar.toFixed(2)} crop=${Math.round(loss * 100)}% A=${Math.round(A)} B=${Math.round(B)} C=${C} nb=${nb} top=${Math.round(topShare * 100)}% flat=${Math.round(flatF * 100)}%` };
+      });
+    });
+  });
+  return res;
+}
+async function saveFit(db: ReturnType<typeof createClient>, postId: string, f: Fit) {
+  await db.from("posts").update({ cover_fit: f.fit, cover_w: f.w, cover_h: f.h, cover_fit_note: f.note.slice(0, 200) }).eq("id", postId);
+}
+async function fitOnly(db: ReturnType<typeof createClient>, row: { post_id: string; image_url: string }) {
+  try {
+    if (!mine(row.image_url)) return "error";
+    const r = await fetch(row.image_url); if (!r.ok) return "error";
+    const f = await fitOf(new Uint8Array(await r.arrayBuffer())); await saveFit(db, row.post_id, f); return "fit";
+  } catch { return "error"; }
+}
+
 async function cropBytes(bytes: Uint8Array, cropY: number): Promise<{ bytes: Uint8Array; type: string; ext: string; w: number; h: number } | null> {
   await init(); let out: Uint8Array | null = null, type = "image/webp", ext = "webp", w = 0, h = 0;
   const head = bytes;
@@ -105,7 +152,7 @@ async function applyOne(db: ReturnType<typeof createClient>, row: { post_id: str
     const r = await fetch(row.image_url); if (!r.ok) { await log({ status: "error", note: `picture answered ${r.status}` }); return "error"; }
     const bytes = new Uint8Array(await r.arrayBuffer());
     const d = await detect(bytes, row.site);
-    if (d.crop == null) { await log({ status: "none", note: d.why, w: d.w, h: d.h }); return "none"; }
+    if (d.crop == null) { await log({ status: "none", note: d.why, w: d.w, h: d.h }); try { await saveFit(db, row.post_id, await fitOf(bytes)); } catch { /* score later */ } return "none"; }
     const c = await cropBytes(bytes, d.crop); if (!c) { await log({ status: "error", note: "could not crop" }); return "error"; }
     const dt = new Date(), path = `import/cropped/${dt.getUTCFullYear()}${String(dt.getUTCMonth() + 1).padStart(2, "0")}/${Date.now().toString(36)}${rnd(4)}.${c.ext}`;
     const up = await db.storage.from("post-images").upload(path, c.bytes, { contentType: c.type, cacheControl: "31536000", upsert: false });
@@ -114,6 +161,7 @@ async function applyOne(db: ReturnType<typeof createClient>, row: { post_id: str
     const { error } = await db.from("posts").update({ image_url: nu }).eq("id", row.post_id).eq("image_url", row.image_url);
     if (error) { await log({ status: "error", note: "save: " + error.message.slice(0, 80) }); return "error"; }
     await log({ status: "cropped", new_url: nu, crop_y: d.crop, w: c.w, h: d.h });
+    try { await saveFit(db, row.post_id, await fitOf(bytes, d.crop)); } catch { /* score later */ }
     return "cropped";
   } catch (e) { await log({ status: "error", note: String((e as Error).message || e).slice(0, 100) }); return "error"; }
 }
@@ -143,8 +191,25 @@ Deno.serve(async (req) => {
     const { data: todo, error } = await db.rpc("img_crop_todo", { p_limit: Math.min(Math.max(body.limit || 3, 1), 6) });
     if (error) return json({ ok: false, error: error.message }, 500);
     const by: Record<string, number> = {};
+    const lim = Math.min(Math.max(body.limit || 3, 1), 6);
     for (const row of (todo || []) as { post_id: string; site: string; image_url: string }[]) { const r = await applyOne(db, row); by[r] = (by[r] || 0) + 1; }
-    return json({ ok: true, did: (todo || []).length, by });
+    // spare capacity: give the newest already-checked articles their fit score
+    let extra = 0;
+    if ((todo || []).length < lim) {
+      const { data: ft } = await db.rpc("img_fit_todo", { p_limit: lim - (todo || []).length });
+      for (const row of (ft || []) as { post_id: string; site: string; image_url: string }[]) { const r = await fitOnly(db, row); by[r] = (by[r] || 0) + 1; extra++; }
+    }
+    return json({ ok: true, did: (todo || []).length + extra, by });
+  }
+  if (body.mode === "fit") {   // test / repair: score given articles now and show the numbers
+    const res: unknown[] = [];
+    for (const id of ((body as { ids?: string[] }).ids || []).slice(0, 8)) {
+      const { data: p } = await db.from("posts").select("id,image_url,slug").eq("id", id).maybeSingle();
+      if (!p || !p.image_url || !mine(p.image_url)) { res.push({ id, error: "no picture of ours" }); continue; }
+      try { const r = await fetch(p.image_url); const f = await fitOf(new Uint8Array(await r.arrayBuffer())); await saveFit(db, p.id, f); res.push({ id, slug: p.slug.slice(0, 40), ...f }); }
+      catch (e) { res.push({ id, error: String((e as Error).message || e).slice(0, 100) }); }
+    }
+    return json({ ok: true, res });
   }
   if (body.mode === "undo") {
     const { data: rows } = await db.from("cover_crop_log").select("id,post_id,old_url,new_url").eq("status", "cropped").limit(body.limit || 200);

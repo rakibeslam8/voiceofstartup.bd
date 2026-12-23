@@ -154,6 +154,7 @@
   const stateOf = (p) => (p.status !== "published" ? "draft" : new Date(p.publish_at) > new Date() ? "sched" : "live");
   const pillOf = (p) => {
     const s = stateOf(p);
+    if (s === "live" && p.tr_hold) return `<span class="pill sched" title="Hidden from visitors until the other language is ready (a few minutes)">TRANSLATING</span>`;
     return s === "live" ? `<span class="pill live">LIVE</span>` : s === "sched" ? `<span class="pill sched">SCHEDULED</span>` : `<span class="pill draft">DRAFT</span>`;
   };
 
@@ -188,7 +189,7 @@
   }
 
   /* ---------------- data ---------------- */
-  const LIST_COLS = "id,slug,category,status,publish_at,featured,title_bn,title_en,source,author,image_url,views,shares,updated_at";
+  const LIST_COLS = "id,slug,category,status,publish_at,featured,tr_hold,title_bn,title_en,source,author,image_url,views,shares,updated_at";
   async function loadPosts(force) {
     if (postsLoaded && !force) return posts;
     const { data, error } = await fetchAll(() => sb.from("posts").select(LIST_COLS).order("publish_at", { ascending: false }).order("id"));

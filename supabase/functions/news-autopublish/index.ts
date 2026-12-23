@@ -3,6 +3,7 @@
 // Publishes ONE ready draft per run as a normal article, doing what a person does in "Review & publish":
 //   pictures copied into our own storage (post-images), cover = first picture, other language translated (same translator as the editor),
 //   topic from the draft (news-prepare picked it), source link + site name kept, published now, NO push notification (push_sent_at is set).
+//   If the other language is not ready yet the article is saved but HIDDEN (posts.tr_hold) until the translation worker has finished it.
 // Rules: only stories FOUND AFTER the switch was turned on; duplicates and "similar" stories are never auto-published (they stay in New);
 // daily limit (news_run.auto_max_per_day); 3 tries per story, then it stays in New with the reason shown; nothing is ever deleted.
 // Callers: the schedule (x-cron-secret) or the signed-in owner. Nothing here can be reached by editors or visitors.
@@ -75,7 +76,7 @@ async function publishOne(db: any, row: any, dry = false) {
   if (lead && (!cover || lead[2] === cover)) { if (!cover) cover = lead[2]; if (!coverAlt) coverAlt = lead[1]; md = (md.slice(0, lead.index) + md.slice(lead.index! + lead[0].length)).replace(/ {2,}/g, " ").replace(/\n{3,}/g, "\n\n").trim(); }
 
   // 2) the other language: one quick try with the same translator as the editor. The free translators often block server addresses, so this is only a bonus:
-  //    if it fails the article is published AT ONCE in its own language and the translation worker (GitHub, tools/translate_worker.mjs, every 15 minutes)
+  //    if it fails the article is saved HIDDEN (tr_hold) in its own language and the translation worker (GitHub, tools/translate_worker.mjs, every 15 minutes)
   //    adds the other language a few minutes later. Nothing waits and nothing is retried here.
   const titleL = String(d.title || row.title || "").replace(/\s+/g, " ").trim();
   if (!titleL) throw new Skip("no headline");
@@ -102,16 +103,10 @@ async function publishOne(db: any, row: any, dry = false) {
   const T = (l: string, a: string, b: string) => (l === L ? a : b);
   const altL = coverAlt.slice(0, 300);
   const nowIso = new Date().toISOString();
-  // every 5th automatically published article becomes the homepage top story (only if it has a cover picture; otherwise the next one with a cover takes the slot)
-  let feat = false, featN = 0;
-  if (!dry && cover) {
-    const { count: kPub } = await db.from("news_inbox").select("id", { count: "exact", head: true }).not("auto_post_id", "is", null);
-    const { data: rn } = await db.from("news_run").select("auto_feat_n").eq("id", 1).maybeSingle();
-    featN = Number(rn?.auto_feat_n) || 0;
-    feat = featN < Math.floor(((kPub || 0) + 1) / 5);
-  }
+  // the homepage top story is NOT decided here any more: the database job auto_pick_top_story() picks it a few minutes later (right topic + a cover that fits)
   const post = {
-    slug, category: TOPICS.includes(d.category) ? d.category : "business", status: dry ? "draft" : "published", publish_at: nowIso, featured: feat,
+    slug, category: TOPICS.includes(d.category) ? d.category : "business", status: dry ? "draft" : "published", publish_at: nowIso, featured: false,
+    tr_hold: !dry && !translated,   // other language not ready yet: hidden from visitors until the translation worker has finished (database job tr_release shows it)
     title_bn: T("bn", titleL, titleO), title_en: T("en", titleL, titleO),
     excerpt_bn: T("bn", excerptL.slice(0, 300), excerptO), excerpt_en: T("en", excerptL.slice(0, 300), excerptO),
     body_bn: T("bn", md, bodyO), body_en: T("en", md, bodyO),
@@ -125,8 +120,7 @@ async function publishOne(db: any, row: any, dry = false) {
   if (dry) return { dry: true, saved_as_draft: true, post_id: ins.data.id, slug: ins.data.slug, translated, pictures: `${got.size}/${pics.length}`, cover: !!cover, note, why: [...why] };
   const pnote = [note, pics.length && got.size < pics.length ? `${pics.length - got.size} of ${pics.length} pictures could not be copied (${[...why][0] || "unknown reason"}).` : ""].filter(Boolean).join(" ");
   await db.from("news_inbox").update({ status: "used", handled_by: "auto-publish", handled_at: nowIso, auto_post_id: ins.data.id, auto_at: nowIso, auto_note: pnote || null }).eq("id", row.id);
-  if (feat) await db.from("news_run").update({ auto_feat_n: featN + 1 }).eq("id", 1);
-  return { published: true, top_story: feat, slug: ins.data.slug, translated, pictures: `${got.size}/${pics.length}` };
+  return { published: true, held_for_translation: !translated, slug: ins.data.slug, translated, pictures: `${got.size}/${pics.length}` };
 }
 
 Deno.serve(async (req) => {
