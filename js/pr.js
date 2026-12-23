@@ -196,7 +196,7 @@
   function statsHtml() {
     const s = (st.pub.page || {}).stats || {};
     const tiles = [];
-    if (s.followers) tiles.push(["👥", compact(s.followers) + "+", T("ফলোয়ার", "Followers")]);
+    if (s.followers) tiles.push(["👥", compact(s.followers) + "+", T("সব প্ল্যাটফর্মে ফলোয়ার", "Followers across all platforms")]);
     if (s.avg_views) tiles.push(["👁️", compact(s.avg_views) + "+", T("প্রতি পোস্টে গড় ভিউ", "Average views per post")]);
     if (s.peak_min && s.peak_max) tiles.push(["🔥", compact(s.peak_min) + " – " + compact(s.peak_max), T("ভালো পারফর্ম করা পোস্টে ভিউ", "Views on top-performing posts")]);
     if (s.monthly_visitors) tiles.push(["🌐", compact(s.monthly_visitors) + "+", T("মাসিক ওয়েবসাইট ভিজিটর", "Website visitors every month")]);
