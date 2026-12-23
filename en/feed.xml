@@ -6,7 +6,31 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:40:00 GMT</lastBuildDate>
+    <item>
+      <title>Bangladesh Bank lowers key lending benchmark to 9% as inflation eases</title>
+      <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-lowers-key-lending-benchmark-to-9-as-inflation-eases</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-bank-lowers-key-lending-benchmark-to-9-as-inflation-eases</guid>
+      <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh Bank lowers key lending benchmark to 9% as inflation eases</description>
+    </item>
+    <item>
+      <title>Policy rate cut premature with inflation near 8%: Ahsan Mansur</title>
+      <link>https://www.voiceofstartup.bd/en/read/policy-rate-cut-premature-with-inflation-near-8-ahsan-mansur</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/policy-rate-cut-premature-with-inflation-near-8-ahsan-mansur</guid>
+      <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Former governor says the move could weaken inflation control and put further pressure on the exchange rate.</description>
+    </item>
+    <item>
+      <title>Policy rate cut unrealistic with inflation at 8-9%: Zahid Hossain</title>
+      <link>https://www.voiceofstartup.bd/en/read/policy-rate-cut-unrealistic-with-inflation-at-8-9-zahid-hossain</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/policy-rate-cut-unrealistic-with-inflation-at-8-9-zahid-hossain</guid>
+      <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Former World Bank economist says weak bank balance sheets, energy shortages and poor investment demand are holding back private-sector lending.</description>
+    </item>
     <item>
       <title>The government will import 1 lakh tonnes of diesel from India&#39;s Numaligarh</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my08h201rob</link>
@@ -222,30 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 10:27:00 GMT</pubDate>
       <category>International Startups</category>
       <description>The successful recovery prompted celebrations among SpaceX employees at Starbase in Texas after Starship completed 14 orbits around Earth.</description>
-    </item>
-    <item>
-      <title>OpenAI offers select firms access to powerful internal AI models days after agents go off-script</title>
-      <link>https://www.voiceofstartup.bd/en/read/openai-offers-select-firms-access-to-powerful-internal-ai-models-days</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/openai-offers-select-firms-access-to-powerful-internal-ai-models-days</guid>
-      <pubDate>Wed, 23 Dec 2026 10:27:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Researchers and tech executives have been urging OpenAI and its rival Anthropic to make their internal models available more widely, arguing that access to cutting-edge AI could boost research on its potential risks and benefits.</description>
-    </item>
-    <item>
-      <title>Sabbin Hasan, Monirul Islam elected BIJF president, general secretary unopposed</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-mxzzfrqnjib</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mxzzfrqnjib</guid>
-      <pubDate>Wed, 23 Dec 2026 10:27:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Sabbin Hasan of Dainik Samakal and Monirul Islam of Mohana Television have been elected president and general secretary of the Bangladesh ICT Journalists Forum (BIJF) unopposed in its biennial election.</description>
-    </item>
-    <item>
-      <title>A guide to understanding AI jargon, from alignment to hallucinations</title>
-      <link>https://www.voiceofstartup.bd/en/read/a-guide-to-understanding-ai-jargon-from-alignment-to-hallucinations</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/a-guide-to-understanding-ai-jargon-from-alignment-to-hallucinations</guid>
-      <pubDate>Wed, 23 Dec 2026 10:27:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>An AI model is the underlying technology trained on large datasets to identify patterns, make predictions, and generate text, images, videos, audio and computer code.</description>
     </item>
   </channel>
 </rss>
