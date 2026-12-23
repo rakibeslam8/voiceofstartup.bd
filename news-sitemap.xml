@@ -1,6 +1,226 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:15:04.311Z</news:publication_date>
+      <news:title>এনভিডিয়া ব্যর্থ হওয়ায় ইন্টেল চীনের প্রধান এআই চিপ প্রতিশ্রুতি জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:15:04.311Z</news:publication_date>
+      <news:title>Intel wins major China AI chip commitments as Nvidia falters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:14:08.976Z</news:publication_date>
+      <news:title>স্পেসএক্সের লক্ষ্য অভূতপূর্ব রকেট পুনরুদ্ধারের সাথে স্টারশিপ ফ্লাইটকে ক্যাপ করা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:14:08.976Z</news:publication_date>
+      <news:title>SpaceX aims to cap Starship flight with unprecedented rocket recovery</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/japan-plans-curbs-on-overseas-access-to-data-centre-computing-power</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:13:04.874Z</news:publication_date>
+      <news:title>জাপান ডেটা সেন্টার কম্পিউটিং শক্তিতে বিদেশী অ্যাক্সেসের উপর নিষেধাজ্ঞার পরিকল্পনা করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/japan-plans-curbs-on-overseas-access-to-data-centre-computing-power</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:13:04.874Z</news:publication_date>
+      <news:title>Japan plans curbs on overseas access to data centre computing power</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/unpatched-vulnerability-lets-hackers-spread-through-government-systems</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:12:08.128Z</news:publication_date>
+      <news:title>&#39;আনপ্যাচড দুর্বলতা&#39; হ্যাকারদের সরকারী সিস্টেমের মাধ্যমে ছড়িয়ে দিতে দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/unpatched-vulnerability-lets-hackers-spread-through-government-systems</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:12:08.128Z</news:publication_date>
+      <news:title>‘Unpatched vulnerability’ lets hackers spread through government systems</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/no-digital-banking-until-security-is-assured-bangladesh-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:11:03.994Z</news:publication_date>
+      <news:title>নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ডিজিটাল ব্যাংকিং হবে না: বাংলাদেশ ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/no-digital-banking-until-security-is-assured-bangladesh-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:11:03.994Z</news:publication_date>
+      <news:title>No digital banking until security is assured: Bangladesh Bank</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/cpd-values-women-s-unrecognised-agricultural-labour-at-tk-211-daily</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:10:08.667Z</news:publication_date>
+      <news:title>সিপিডি নারীদের অস্বীকৃত কৃষি শ্রমকে দৈনিক ২১১ টাকা মূল্য দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cpd-values-women-s-unrecognised-agricultural-labour-at-tk-211-daily</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:10:08.667Z</news:publication_date>
+      <news:title>CPD values women’s unrecognised agricultural labour at Tk 211 daily</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-view-count-will-not-be-visible-in-x-s-main-feed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:09:05.328Z</news:publication_date>
+      <news:title>এক্সের মূল ফিডে দেখা যাবে না পোস্টের ভিউ সংখ্যা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-view-count-will-not-be-visible-in-x-s-main-feed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:09:05.328Z</news:publication_date>
+      <news:title>Post view count will not be visible in X&#39;s main feed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/development-spending-reaches-just-9-65-as-health-projects-lag</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:08:06.190Z</news:publication_date>
+      <news:title>স্বাস্থ্য প্রকল্পগুলি পিছিয়ে থাকায় উন্নয়ন ব্যয় মাত্র ৯.৬৫% এ পৌঁছেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/development-spending-reaches-just-9-65-as-health-projects-lag</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:08:06.190Z</news:publication_date>
+      <news:title>Development spending reaches just 9.65% as health projects lag</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/rupee-weighed-down-by-fading-inflows-oil-pressures-and-waning-momentum</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:07:05.163Z</news:publication_date>
+      <news:title>বিবর্ণ প্রবাহ, তেলের চাপ এবং ক্ষয়প্রাপ্ত গতিতে রুপির ওজন কমে গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rupee-weighed-down-by-fading-inflows-oil-pressures-and-waning-momentum</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:07:05.163Z</news:publication_date>
+      <news:title>Rupee weighed down by fading inflows, oil pressures and waning momentum</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/how-much-pithapuli-to-eat-in-winter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:06:09.997Z</news:publication_date>
+      <news:title>শীতে পিঠাপুলি কতটুকু খাবেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-much-pithapuli-to-eat-in-winter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:06:09.997Z</news:publication_date>
+      <news:title>How much pithapuli to eat in winter</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/new-information-on-the-behavior-of-water-vapor-and-ice-particles-on-sa</loc>
     <news:news>
       <news:publication>
