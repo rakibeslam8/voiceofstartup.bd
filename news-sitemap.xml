@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-overseas-worker-outflow-falls-35-in-2026-remittances-may</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
+      <news:title>২০২৬ সালে বাংলাদেশের বিদেশী কর্মীর বহিঃপ্রবাহ ৩৫% কমেছে; রেমিটেন্স বাড়তে পারে ১২%: RMMRU</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-overseas-worker-outflow-falls-35-in-2026-remittances-may</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
+      <news:title>Bangladesh&#39;s overseas worker outflow falls 35% in 2026; remittances may rise 12%: RMMRU</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/roblox-faces-us-lawsuit-over-child-safety-and-parental-controls</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
+      <news:title>Roblox শিশুদের নিরাপত্তা এবং পিতামাতার নিয়ন্ত্রণ নিয়ে মার্কিন মামলার মুখোমুখি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/roblox-faces-us-lawsuit-over-child-safety-and-parental-controls</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
+      <news:title>Roblox faces US lawsuit over child safety and parental controls</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-orders-banks-to-audit-cyberattack-losses</loc>
     <news:news>
       <news:publication>
