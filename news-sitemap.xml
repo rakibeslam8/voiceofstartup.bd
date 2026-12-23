@@ -4620,26 +4620,4 @@
       <news:title>Under the new pay structure, Assistant Judges will receive a basic salary of Tk. 61,870, and District Judges will receive Tk. 1,41,700</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/a-major-setback-in-digital-transactions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:02:25.721Z</news:publication_date>
-      <news:title>ডিজিটাল লেনদেনে বড় ধাক্কা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/a-major-setback-in-digital-transactions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:02:25.721Z</news:publication_date>
-      <news:title>A major setback in digital transactions</news:title>
-    </news:news>
-  </url>
 </urlset>
