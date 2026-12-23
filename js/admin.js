@@ -2037,6 +2037,7 @@ ${cardsHtml}
     }
     let locked = cur.status === "sent";
     let senderState = null;        // result of {action:"status"} (null = checking)
+    let rc = { tab: "sent", q: "", rows: [], total: 0, counts: null, busy: false, loaded: false, err: "", seq: 0 };   // "Recipients" panel (who got it / who is waiting)
     let busy = false, tab = "edit";
 
     const $n = (id) => $("#" + id, view);
@@ -2070,8 +2071,9 @@ ${cardsHtml}
         </div>
         <div class="card nl-prev"><h2>Email preview <span class="muted" style="font-weight:500;font-size:.85rem">(exactly what subscribers get)</span></h2><iframe id="nl-frame" title="Email preview" sandbox="" class="nl-frame"></iframe></div>
       </div>
+      <div class="card nl-rcpt" id="nl-rcpt" style="margin-top:16px" ${cur.id && cur.total ? "" : "hidden"}></div>
       <div class="card" style="margin-top:16px"><h2>Past newsletters</h2>${histHtml()}</div>`;
-      wire(); preview(); drawUM();
+      wire(); preview(); drawUM(); drawRcpt();
     }
 
     // Automatic e-mails to members (welcome, orders, company/account) — switches + counts. Needs update-101; the page works without it.
@@ -2109,6 +2111,83 @@ ${cardsHtml}
         <ol><li>Create a free account at <b>brevo.com</b> (300 e-mails a day free; resend.com also works), add the domain <b>voiceofstartup.bd</b> and add the DNS records they show (this lets your emails reach the inbox, not spam).</li>
         <li>Create an API key. In <b>Supabase → Edge Functions → Secrets</b> add <code>BREVO_API_KEY</code> (or <code>RESEND_API_KEY</code>) and <code>MAIL_FROM</code> = <code>Voice of Startup Bangladesh &lt;newsletter@voiceofstartup.bd&gt;</code> (also add <code>DAILY_LIMIT</code> = 300 for Brevo's free plan, or 100 for Resend's).</li>
         <li>Reload this page — this box turns green. After that, sending is one click.</li></ol></div>`;
+    }
+
+    /* ---- Recipients panel: who got this newsletter, who is still waiting, who is skipped, who failed (admin-only, read-only) ---- */
+    const RC_TABS = [["sent", "Sent"], ["waiting", "Waiting"], ["skipped", "Skipped"], ["failed", "Failed"]];
+    const RC_HINT = {
+      sent: "People this newsletter was delivered to, newest first.",
+      waiting: "Active subscribers who have not got it yet, in the order they will be sent (top = next).",
+      skipped: "Bounced or blocked addresses. They will never be mailed.",
+      failed: "Addresses the mail service rejected; use “Retry failed” above to try them again.",
+    };
+    const RC_PAGE = 100;
+    async function rcFetch(which, q, off, limit) {
+      const { data, error } = await sb.rpc("admin_campaign_recipients", { p_campaign: cur.id, p_which: which, p_q: q || null, p_limit: limit, p_offset: off });
+      if (error) throw error;
+      return data || [];
+    }
+    async function loadRcpt(reset) {
+      if (!cur.id || !cur.total) return;
+      const seq = ++rc.seq; rc.busy = true; rc.err = "";
+      if (reset) { rc.rows = []; rc.total = 0; }
+      drawRcpt();
+      try {
+        const need = reset || !rc.counts;
+        const [cnt, rows] = await Promise.all([
+          need ? sb.rpc("admin_campaign_recipient_counts", { p_campaign: cur.id }) : Promise.resolve({ data: rc.counts }),
+          rcFetch(rc.tab, rc.q, rc.rows.length, RC_PAGE),
+        ]);
+        if (seq !== rc.seq || !view.isConnected) return;
+        if (cnt.error) throw cnt.error;
+        rc.counts = cnt.data || rc.counts;
+        rc.rows = rc.rows.concat(rows);
+        rc.total = rows.length ? Number(rows[0].r_total) : (reset ? 0 : rc.total);
+        rc.loaded = true;
+      } catch (e) {
+        if (seq !== rc.seq) return;
+        rc.err = /does not exist|schema cache|PGRST202|42883/i.test(String(e.message || e)) ? "The recipient list needs update-147 in Supabase (not applied yet)." : "Could not load the list: " + (e.message || e);
+      }
+      rc.busy = false; drawRcpt();
+    }
+    function rcCounts() { return rc.counts || {}; }
+    function drawRcpt() {
+      const box = $n("nl-rcpt"); if (!box || !cur.id || !cur.total) return;
+      if (!box.dataset.built) {
+        box.dataset.built = "1";
+        box.innerHTML = `<h2>Recipients <span class="muted" style="font-weight:500;font-size:.85rem">— who got this newsletter and who is next</span></h2>
+          <div class="nl-rtabs" id="rc-tabs" role="tablist" aria-label="Recipient lists"></div>
+          <div class="nl-rtools"><input class="inp" id="rc-q" type="search" maxlength="100" placeholder="Search an e-mail address…" aria-label="Search recipients" value="${esc(rc.q)}"><button type="button" class="b b-line b-sm" id="rc-csv">⬇ Download this list (CSV)</button></div>
+          <p class="muted nl-rhint" id="rc-hint"></p><div id="rc-list"></div>`;
+        $n("rc-q").addEventListener("input", () => { clearTimeout(drawRcpt.t); drawRcpt.t = setTimeout(() => { rc.q = $n("rc-q").value.trim(); loadRcpt(true); }, 350); });
+        $n("rc-tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-rt]"); if (!b || b.dataset.rt === rc.tab) return; rc.tab = b.dataset.rt; loadRcpt(true); });
+        $n("rc-csv").onclick = rcCsv;
+        $n("rc-list").addEventListener("click", (e) => { if (e.target.closest("#rc-more")) loadRcpt(false); });
+      }
+      const c = rcCounts();
+      $n("rc-tabs").innerHTML = RC_TABS.map(([k, t]) => `<button type="button" role="tab" class="nl-rtab${rc.tab === k ? " on" : ""}" data-rt="${k}" aria-selected="${rc.tab === k}">${t} <b>${c[k] == null ? "…" : fmtN(c[k])}</b></button>`).join("");
+      $n("rc-hint").textContent = RC_HINT[rc.tab];
+      const list = $n("rc-list");
+      if (rc.err) { list.innerHTML = `<div class="msg err">${esc(rc.err)}</div>`; return; }
+      if (!rc.rows.length) { list.innerHTML = rc.busy ? `<p class="muted">Loading…</p>` : `<p class="muted">${rc.q ? "No address matches your search." : "Nobody in this list."}</p>`; return; }
+      list.innerHTML = `<div class="nl-rl">${rc.rows.map((r) => `<div class="nl-rr"><span class="e">${esc(r.r_email)}</span><span class="t">${r.r_at ? esc(fmtDT(r.r_at)) : ""}${r.r_note ? `<small>${esc(r.r_note)}</small>` : ""}</span></div>`).join("")}</div>
+        <p class="muted" style="margin:8px 0 0;font-size:.88rem">Showing ${fmtN(rc.rows.length)} of ${fmtN(rc.total)}${rc.q ? " matching" : ""}.</p>
+        ${rc.rows.length < rc.total ? `<button type="button" class="b b-line" id="rc-more" ${rc.busy ? "disabled" : ""} style="margin-top:8px">${rc.busy ? "Loading…" : "Show more"}</button>` : ""}`;
+    }
+    async function rcCsv() {
+      const btn = $n("rc-csv"); if (!btn || btn.disabled) return;
+      btn.disabled = true; const t0 = btn.textContent; btn.textContent = "Preparing…";
+      try {
+        const out = [["Email", "Time (Dhaka)", "Note"]];
+        for (let off = 0; off < 20000; off += 500) {
+          const rows = await rcFetch(rc.tab, rc.q, off, 500);
+          rows.forEach((r) => out.push([r.r_email, r.r_at ? fmtDT(r.r_at) : "", r.r_note || ""]));
+          if (rows.length < 500) break;
+        }
+        downloadCsv(`newsletter-${rc.tab}-${new Date().toISOString().slice(0, 10)}.csv`, out);
+        toast(`${fmtN(out.length - 1)} addresses downloaded`, "ok");
+      } catch (e) { toast("Could not download the list", "err"); }
+      btn.disabled = false; btn.textContent = t0;
     }
 
     function progHtml() {
@@ -2171,6 +2250,7 @@ ${cardsHtml}
         if (r.paused) { final = r.paused === "daily_limit" ? { t: "Daily sending limit reached. You do not need to do anything: the rest goes out by itself, a little at a time, as the 24-hour limit frees up (people are never emailed twice).", k: "" } : r.paused === "busy" ? { t: "The automatic sender is already working on this newsletter. It keeps going by itself, you can close this page.", k: "" } : { t: "Stopped: " + (r.error || "the email service refused the request. Check the API key and the verified domain."), k: "err" }; break; }
       }
       hist = [cur, ...hist.filter((x) => x.id !== cur.id)];
+      rc.loaded = false;
       draw();
       if (final.t) say(final.t, final.k);
     }
@@ -2225,7 +2305,7 @@ ${cardsHtml}
 
     // "Duplicate as new" hand-over
     if (!cur.id) { try { const d = JSON.parse(sessionStorage.getItem("vosb-nl-dup") || "null"); if (d) { cur = { ...cur, ...d }; sessionStorage.removeItem("vosb-nl-dup"); } } catch (e) {} }
-    draw(); loadUM();
+    draw(); loadUM(); if (cur.id && cur.total) loadRcpt(true);
     callSender({ action: "status" }).then((r) => {
       if (!view.isConnected) return;
       senderState = r.ok ? r : { configured: false, error: r.error, message: r.message };
