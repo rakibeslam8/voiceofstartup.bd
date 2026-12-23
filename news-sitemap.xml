@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/adb-to-lend-bangladesh-5b-over-next-2-years-54-at-market-based-rates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:38:00.442Z</news:publication_date>
+      <news:title>ADB আগামী ২ বছরে বাংলাদেশকে ৫ বিলিয়ন ডলার ঋণ দেবে, বাজার ভিত্তিক হারে ৫৪%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adb-to-lend-bangladesh-5b-over-next-2-years-54-at-market-based-rates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:38:00.442Z</news:publication_date>
+      <news:title>ADB to lend Bangladesh $5b over next 2 years, 54% at market-based rates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-sells-98-5m-at-auction-to-boost-dollar-supply</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:38:00.442Z</news:publication_date>
+      <news:title>ডলারের সরবরাহ বাড়াতে BB নিলামে $98.5m বিক্রি করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-sells-98-5m-at-auction-to-boost-dollar-supply</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:38:00.442Z</news:publication_date>
+      <news:title>BB sells $98.5m at auction to boost dollar supply</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/more-time-for-graduation-but-no-time-to-waste</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:38:00.442Z</news:publication_date>
+      <news:title>স্নাতকের জন্য আরও সময়, তবে নষ্ট করার সময় নেই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/more-time-for-graduation-but-no-time-to-waste</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:38:00.442Z</news:publication_date>
+      <news:title>More time for graduation, but no time to waste</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/beximco-s-sukuk-funded-teesta-solar-earns-tk2-090cr-from-power-sales-p</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:38:00.442Z</news:publication_date>
+      <news:title>বেক্সিমকোর সুকুক-অর্থায়নকৃত তিস্তা সোলার বিদ্যুৎ বিক্রি থেকে ২,০৯০ কোটি টাকা আয় করেছে, কুপনে ১,৪২৮ কোটি টাকা পরিশোধ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/beximco-s-sukuk-funded-teesta-solar-earns-tk2-090cr-from-power-sales-p</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:38:00.442Z</news:publication_date>
+      <news:title>Beximco&#39;s sukuk-funded Teesta Solar earns Tk2,090cr from power sales, pays Tk1,428cr in coupons</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cenbank-seeks-banks-cyberattack-loss-details-gives-two-days-to-report</loc>
     <news:news>
       <news:publication>
@@ -4376,50 +4464,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T21:02:25.721Z</news:publication_date>
       <news:title>A major setback in digital transactions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/al-arafah-islami-bank-becomes-exclusive-banking-partner-of-bcb-s-domes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T18:39:05.162Z</news:publication_date>
-      <news:title>আল-আরাফাহ ইসলামী ব্যাংক বিসিবির ঘরোয়া ক্রিকেট টুর্নামেন্টের একচেটিয়া ব্যাংকিং অংশীদার হয়ে উঠেছে।</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/al-arafah-islami-bank-becomes-exclusive-banking-partner-of-bcb-s-domes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T18:39:05.162Z</news:publication_date>
-      <news:title>Al-Arafah Islami Bank becomes exclusive banking partner of BCB’s domestic cricket tournament</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/green-shift-key-to-post-ldc-rmg-textile-competitiveness</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T18:38:05.354Z</news:publication_date>
-      <news:title>পোস্ট-এলডিসি আরএমজি, টেক্সটাইল প্রতিযোগিতার জন্য সবুজ শিফট কী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/green-shift-key-to-post-ldc-rmg-textile-competitiveness</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T18:38:05.354Z</news:publication_date>
-      <news:title>Green shift key to post-LDC RMG, textile competitiveness</news:title>
     </news:news>
   </url>
 </urlset>
