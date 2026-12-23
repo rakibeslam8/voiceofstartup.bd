@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-orders-banks-to-audit-cyberattack-losses</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:40:00.190Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংক ব্যাংকগুলোকে সাইবার হামলায় ক্ষতি নিরীক্ষা করার নির্দেশ দিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-orders-banks-to-audit-cyberattack-losses</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:40:00.190Z</news:publication_date>
+      <news:title>Bangladesh Bank orders banks to audit cyberattack losses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/google-tests-product-ads-inside-ai-generated-responses-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:40:00.190Z</news:publication_date>
+      <news:title>Google এআই-উত্পন্ন প্রতিক্রিয়াগুলির মধ্যে পণ্য বিজ্ঞাপনগুলি পরীক্ষা করে: রিপোর্ট৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/google-tests-product-ads-inside-ai-generated-responses-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:40:00.190Z</news:publication_date>
+      <news:title>Google tests product ads inside AI-generated responses: report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my06bwr3itm</loc>
     <news:news>
       <news:publication>
