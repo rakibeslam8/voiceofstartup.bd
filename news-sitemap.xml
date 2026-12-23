@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/farmers-exempt-from-source-tax-on-direct-paddy-sales-nbr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:40:00.202Z</news:publication_date>
+      <news:title>কৃষকরা সরাসরি ধান বিক্রির উপর উৎস কর থেকে অব্যাহতি: এনবিআর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/farmers-exempt-from-source-tax-on-direct-paddy-sales-nbr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:40:00.202Z</news:publication_date>
+      <news:title>Farmers exempt from source tax on direct paddy sales: NBR</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-offers-7-loans-to-rmg-factories-for-two-months-wages</loc>
     <news:news>
       <news:publication>

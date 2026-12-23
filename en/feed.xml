@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:40:00 GMT</lastBuildDate>
+    <item>
+      <title>Farmers exempt from source tax on direct paddy sales: NBR</title>
+      <link>https://www.voiceofstartup.bd/en/read/farmers-exempt-from-source-tax-on-direct-paddy-sales-nbr</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/farmers-exempt-from-source-tax-on-direct-paddy-sales-nbr</guid>
+      <pubDate>Wed, 23 Dec 2026 15:40:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Farmers who sell paddy directly to the government under its domestic procurement programme will not have tax deducted at source from their payments</description>
+    </item>
     <item>
       <title>Bangladesh Bank offers 7% loans to RMG factories for two months&#39; wages</title>
       <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-offers-7-loans-to-rmg-factories-for-two-months-wages</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 11:36:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Funds moved between banks or to mobile financial services (MFS) in the cyber attack have been traced, and steps have been taken to stop them leaving the country, the central bank said.</description>
-    </item>
-    <item>
-      <title>Malware campaign uses fake official files to target Bangladesh: experts</title>
-      <link>https://www.voiceofstartup.bd/en/read/malware-campaign-uses-fake-official-files-to-target-bangladesh-experts</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/malware-campaign-uses-fake-official-files-to-target-bangladesh-experts</guid>
-      <pubDate>Wed, 23 Dec 2026 11:07:01 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>BGD e-GOV CIRT rated the threat “high” and alerted government offices, defence organisations, diplomatic missions and others</description>
     </item>
   </channel>
 </rss>

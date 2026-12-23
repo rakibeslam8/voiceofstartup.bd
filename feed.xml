@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:40:00 GMT</lastBuildDate>
+    <item>
+      <title>কৃষকরা সরাসরি ধান বিক্রির উপর উৎস কর থেকে অব্যাহতি: এনবিআর</title>
+      <link>https://www.voiceofstartup.bd/read/farmers-exempt-from-source-tax-on-direct-paddy-sales-nbr</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/farmers-exempt-from-source-tax-on-direct-paddy-sales-nbr</guid>
+      <pubDate>Wed, 23 Dec 2026 15:40:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>যে কৃষকরা সরাসরি সরকারের কাছে ধান বিক্রি করেন তার গার্হস্থ্য ক্রয় কর্মসূচির অধীনে তাদের অর্থপ্রদান থেকে উৎসে কর কর্তন করা হবে না।</description>
+    </item>
     <item>
       <title>আরএমজি কারখানাগুলোকে দুই মাসের মজুরিতে ৭ শতাংশ ঋণ দেয় বাংলাদেশ ব্যাংক</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-bank-offers-7-loans-to-rmg-factories-for-two-months-wages</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 11:36:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সাইবার হামলায় এক ব্যাংক থেকে অন্য ব্যাংক বা মোবাইল আর্থিক সেবার (এমএফএস) মাধ্যমে সরিয়ে নেওয়া অর্থ শনাক্ত করা সম্ভব হয়েছে। এসব অর্থ দেশের বাইরে চলে যাওয়া ঠেকাতেও ব্যবস্থা নেওয়া হয়েছে।</description>
-    </item>
-    <item>
-      <title>জাল সরকারি নথি ব্যবহার করে বাংলাদেশকে লক্ষ্য করে ম্যালওয়্যার প্রচারণা: সতর্কবার্তা বিশেষজ্ঞদের</title>
-      <link>https://www.voiceofstartup.bd/read/malware-campaign-uses-fake-official-files-to-target-bangladesh-experts</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/malware-campaign-uses-fake-official-files-to-target-bangladesh-experts</guid>
-      <pubDate>Wed, 23 Dec 2026 11:07:01 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বিজিডি ই-গভ সিআইআরটি হুমকিটিকে ‘উচ্চ’ মাত্রার বলে চিহ্নিত করেছে এবং সরকারি দপ্তর, প্রতিরক্ষা সংস্থা, কূটনৈতিক মিশনসহ সংশ্লিষ্টদের সতর্ক করেছে।</description>
     </item>
   </channel>
 </rss>
