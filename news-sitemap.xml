@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/open-market-dollar-crosses-tk131-as-bb-curb-squeezes-cash-supply</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:13:05.963Z</news:publication_date>
+      <news:title>খোলা বাজারে ডলার ১৩১ টাকা ছাড়িয়েছে কারণ BB কার্ব নগদ সরবরাহ কমিয়ে দিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/open-market-dollar-crosses-tk131-as-bb-curb-squeezes-cash-supply</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:13:05.963Z</news:publication_date>
+      <news:title>Open market dollar crosses Tk131 as BB curb squeezes cash supply</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/family-businesses-also-prioritize-quick-profits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:12:05.850Z</news:publication_date>
+      <news:title>পারিবারিক ব্যবসায়ও দ্রুত মুনাফায় প্রাধান্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/family-businesses-also-prioritize-quick-profits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:12:05.850Z</news:publication_date>
+      <news:title>Family businesses also prioritize quick profits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/think-of-the-cost-of-cyber-security-as-an-investment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:11:07.133Z</news:publication_date>
+      <news:title>সাইবার নিরাপত্তার ব্যয়কে বিনিয়োগ ভাবতে হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/think-of-the-cost-of-cyber-security-as-an-investment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:11:07.133Z</news:publication_date>
+      <news:title>Think of the cost of cyber security as an investment</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/chattogram-is-ahead-of-dhaka-in-purchasing-power-of-salary</loc>
     <news:news>
       <news:publication>
