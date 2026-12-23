@@ -73,11 +73,11 @@ const L = {
     ],
     p3_h: "Example posts", p3_sub: "Founder-story posts from our page — each with the performance Meta reported for it.",
     pv: "Views", pr: "Reactions", pc: "Comments", ps: "Shares",
-    p4_h: "Ways to work with us", p4_sub: "Every paid piece is clearly labelled Sponsored.",
+    p4_h: "Ways to work with us", p4_sub: "",
     th_s: "Service", th_d: "What you get", th_p: "Price", th_b: "Booking",
     quote: "Quoted per brief",
     svc: [
-      ["Sponsored article", "Your brand or story as an article on the VOSB website in Bangla and English, clearly labelled Sponsored.", "Up to 10 per day"],
+      ["Sponsored article", "Your brand or story as an article on the VOSB website in Bangla and English.", "Up to 10 per day"],
       ["Facebook post", "A promotional post on the Voice of Startup Bangladesh Facebook page.", "1 per day"],
       ["Founder story / interview", "An in-depth feature or interview about your founder journey.", "Date from calendar"],
       ["Event / launch coverage", "Coverage and promotion for your event, product or app launch.", "On request"],
@@ -105,7 +105,7 @@ const L = {
     price_note2: "All prices are in Bangladeshi taka (৳), per item. The exact scope is confirmed from your brief.",
     cov_h: "What we cover", cov: ["Latest news", "Funding & competitions", "Founder stories", "Business & policy", "Opportunities for new entrepreneurs", "Startup & company directory"],
     why_h: "Why partner with us",
-    why: (f) => [["Proven reach", `${f} Facebook views in 28 days, up 11x on the previous 28 days.`], ["Bilingual", "Sponsored articles are published in both Bangla and English."], ["Trusted sources", "Information is gathered from official government sources, and paid content is clearly labelled."]],
+    why: (f) => [["Proven reach", `${f} Facebook views in 28 days, up 11x on the previous 28 days.`], ["Bilingual", "Sponsored articles are published in both Bangla and English."], ["Trusted sources", "Information is gathered from official government sources."]],
   },
   bn: {
     locale: "bn-BD", dir: "ltr",
@@ -130,11 +130,11 @@ const L = {
     ],
     p3_h: "উদাহরণ পোস্ট", p3_sub: "আমাদের পেজের ফাউন্ডার-স্টোরি পোস্ট — প্রতিটির নিচে মেটা-র দেওয়া পারফরম্যান্স।",
     pv: "ভিউ", pr: "রিঅ্যাকশন", pc: "কমেন্ট", ps: "শেয়ার",
-    p4_h: "আমাদের সাথে কাজের উপায়", p4_sub: "প্রতিটি পেইড কনটেন্টে স্পষ্টভাবে “Sponsored” লেবেল থাকে।",
+    p4_h: "আমাদের সাথে কাজের উপায়", p4_sub: "",
     th_s: "সেবা", th_d: "যা পাবেন", th_p: "দাম", th_b: "বুকিং",
     quote: "ব্রিফ অনুযায়ী কোটেশন",
     svc: [
-      ["স্পনসর্ড আর্টিকেল", "আপনার ব্র্যান্ড বা গল্প নিয়ে লেখা আর্টিকেল VOSB ওয়েবসাইটে বাংলা ও ইংরেজি দুই ভাষায় প্রকাশ হবে। “Sponsored” লেবেল সহ।", "প্রতিদিন সর্বোচ্চ ১০টি"],
+      ["স্পনসর্ড আর্টিকেল", "আপনার ব্র্যান্ড বা গল্প নিয়ে লেখা আর্টিকেল VOSB ওয়েবসাইটে বাংলা ও ইংরেজি দুই ভাষায় প্রকাশ হবে।", "প্রতিদিন সর্বোচ্চ ১০টি"],
       ["ফেসবুক পোস্ট", "Voice of Startup Bangladesh ফেসবুক পেজে প্রমোশনাল পোস্ট।", "প্রতিদিন ১টি"],
       ["ফাউন্ডার স্টোরি / ইন্টারভিউ", "আপনার উদ্যোক্তা-যাত্রা নিয়ে বিস্তারিত ফিচার বা ইন্টারভিউ।", "ক্যালেন্ডার থেকে তারিখ"],
       ["ইভেন্ট / লঞ্চ কভারেজ", "আপনার ইভেন্ট, প্রোডাক্ট বা অ্যাপ লঞ্চের কভারেজ ও প্রচার।", "অনুরোধে"],
@@ -162,7 +162,7 @@ const L = {
     price_note2: "সব দাম বাংলাদেশি টাকায় (৳), প্রতিটির জন্য। আপনার ব্রিফ অনুযায়ী কাজের পরিধি নিশ্চিত করা হয়।",
     cov_h: "আমরা যা কভার করি", cov: ["সর্বশেষ সংবাদ", "ফান্ডিং ও প্রতিযোগিতা", "ফাউন্ডার স্টোরি", "ব্যবসা ও নীতিমালা", "নতুন উদ্যোক্তাদের জন্য সুযোগ", "স্টার্টআপ ও কোম্পানি ডিরেক্টরি"],
     why_h: "কেন আমাদের সাথে",
-    why: (f) => [["প্রমাণিত রিচ", `গত ২৮ দিনে ফেসবুকে ${f} ভিউ — আগের ২৮ দিনের চেয়ে ১১ গুণ বেশি।`], ["দুই ভাষায়", "স্পনসর্ড আর্টিকেল বাংলা ও ইংরেজি দুই ভাষাতেই প্রকাশ হয়।"], ["নির্ভরযোগ্য সূত্র", "তথ্য সংগ্রহ করা হয় সরকারি সূত্র থেকে, আর পেইড কনটেন্টে স্পষ্ট লেবেল থাকে।"]],
+    why: (f) => [["প্রমাণিত রিচ", `গত ২৮ দিনে ফেসবুকে ${f} ভিউ — আগের ২৮ দিনের চেয়ে ১১ গুণ বেশি।`], ["দুই ভাষায়", "স্পনসর্ড আর্টিকেল বাংলা ও ইংরেজি দুই ভাষাতেই প্রকাশ হয়।"], ["নির্ভরযোগ্য সূত্র", "তথ্য সংগ্রহ করা হয় সরকারি সূত্র থেকে।"]],
   },
 };
 
@@ -309,7 +309,7 @@ td.pq b{display:block;font-size:11pt;color:var(--t)}td.pq small{display:block;fo
   ${foot(4)}</section>
 
 <section class="page"><div class="bar-top"></div>
-  <h2>${esc(t.p4_h)}</h2><p class="sub">${esc(t.p4_sub)}</p>
+  <h2>${esc(t.p4_h)}</h2>${t.p4_sub ? `<p class="sub">${esc(t.p4_sub)}</p>` : ""}
   <div class="pnote">${esc(t.price_note2)}</div>
   <table><thead><tr><th>${esc(t.th_s)}</th><th>${esc(t.th_d)}</th><th>${esc(t.th_p)}</th><th>${esc(t.th_b)}</th></tr></thead><tbody>${rows}</tbody></table>
   <div class="sec"><h3>${esc(t.how_h)}</h3><ol class="how">${how}</ol></div>

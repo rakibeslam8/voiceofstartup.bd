@@ -265,7 +265,7 @@
           <div class="ac-note pr-notice">ℹ️ ${T("এই প্ল্যানে প্রতি মাসে যা পাবেন:", "What you get every month:")}<ul class="pr-plan-items">${items}</ul></div>
           ${monthsPicker(pl, o)}
           <fieldset><legend>${T("১. আপনার তথ্য", "1. About you")}</legend><div class="ac-grid2">${p.F.CORE.map((k) => p.fieldHtml(k, "plan")).join("")}</div></fieldset>
-          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি কনটেন্টে “Sponsored” লেবেল থাকবে, প্রতি মাসে নিজে নবায়ন করতে হবে এবং মাসের শেষে বাকি আইটেম বাতিল হয়। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand the content will be labelled “Sponsored”, that I renew myself each month, and that unused items expire when the month ends. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
+          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি প্রতি মাসে নিজে নবায়ন করতে হবে এবং মাসের শেষে বাকি আইটেম বাতিল হয়। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand that I renew myself each month, and that unused items expire when the month ends. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
         </form>
         <aside class="pr-sum ac-card" aria-label="${T("প্ল্যান সারাংশ", "Plan summary")}">
           <h3>${T("প্ল্যান সারাংশ", "Plan summary")}</h3>
@@ -351,7 +351,7 @@
           <fieldset><legend>${T("২. কী প্রচার করবেন", "2. What to promote")}</legend><div class="ac-grid2">${p.fieldHtml("what", s.key)}${set.map((k) => p.fieldHtml(k, s.key)).join("")}${p.fieldHtml("notes", s.key)}</div></fieldset>
           ${xf.length ? `<fieldset><legend>${num()}${T("এই সেবার জন্য আরও তথ্য", "More details for this service")}</legend><div class="ac-grid2">${xf.map(p.xfHtml).join("")}</div></fieldset>` : ""}
           ${sched ? `<fieldset class="pr-datefs" id="pr-datefs"><legend>${num()}${T("প্রকাশের তারিখ বেছে নিন", "Choose your publish date")}</legend><div class="pr-cal" id="pr-cal">${p.calBlock(s)}</div><span class="ac-err" data-err="dates" role="alert"></span></fieldset>` : ""}
-          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি কনটেন্টে “Sponsored” লেবেল থাকবে এবং বিভ্রান্তিকর বা বেআইনি কনটেন্ট VOSB প্রকাশ নাও করতে পারে। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand the content will be labelled “Sponsored” and that VOSB may decline misleading or unlawful content. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
+          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি বিভ্রান্তিকর বা বেআইনি কনটেন্ট VOSB প্রকাশ নাও করতে পারে। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand that VOSB may decline misleading or unlawful content. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
         </form>
         <aside class="pr-sum ac-card" aria-label="${T("বুকিং সারাংশ", "Booking summary")}">
           <h3>${T("বুকিং সারাংশ", "Booking summary")}</h3>
