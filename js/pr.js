@@ -199,8 +199,9 @@
     if (s.followers) tiles.push(["👥", compact(s.followers) + "+", T("সোশ্যাল মিডিয়ায় ফলোয়ার", "Social media followers")]);
     if (s.avg_views) tiles.push(["👁️", compact(s.avg_views) + "+", T("প্রতি পোস্টে গড় ভিউ", "Average views per post")]);
     if (s.peak_min && s.peak_max) tiles.push(["🔥", compact(s.peak_min) + " – " + compact(s.peak_max), T("ভালো পারফর্ম করা পোস্টে ভিউ", "Views on top-performing posts")]);
+    if (s.video_views) tiles.push(["🎬", compact(s.video_views) + "+", T("রিলস ও ভিডিওতে ভিউ", "Reels & video views")]);
     if (s.monthly_visitors) tiles.push(["🌐", compact(s.monthly_visitors) + "+", T("মাসিক ওয়েবসাইট ভিজিটর", "Website visitors every month")]);
-    return `<div class="pr-stats" role="list">${tiles.map((t) => `<div class="pr-stat" role="listitem"><span class="pr-stat-ic" aria-hidden="true">${t[0]}</span><b>${esc(t[1])}</b><small>${esc(t[2])}</small></div>`).join("")}</div>
+    return `<div class="pr-stats n${tiles.length}" role="list">${tiles.map((t) => `<div class="pr-stat" role="listitem"><span class="pr-stat-ic" aria-hidden="true">${t[0]}</span><b>${esc(t[1])}</b><small>${esc(t[2])}</small></div>`).join("")}</div>
       <p class="pr-fine">${T("ভিউ পেজের গড় ও সাম্প্রতিক পারফরম্যান্স — নির্দিষ্ট ভিউ বা ফলাফলের নিশ্চয়তা নয়।", "Figures are page averages and recent performance — views and results are not guaranteed.")}</p>`;
   }
   /* proof of work: real Meta post numbers (owner screenshots, 11–15 Nov 2026) + companies featured in our directory. Update when new numbers come. */
