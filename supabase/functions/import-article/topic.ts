@@ -1,7 +1,7 @@
 // Picks the article topic (js/config.js -> categories) for a story, with no AI: weighted keyword matching on the headline, the
 // publisher's own keywords, the web-address section and the first part of the text, plus a default topic per source.
 // Used by news-prepare (ready drafts), import-article ("Import from a link") and news-retopic (re-check of published stories).
-// Keep all copies identical.  v2 = 23 Dec 2026.
+// Keep all copies identical.  v3 = 23 Dec 2026 (v2 + a few rules found by re-reading published stories).
 // Topic ids: funding founder business opportunity tech market events guide international interview lifestyle
 // Word rules: a plain Bangla word matches a word that STARTS with it (endings like -র, -ে, -গুলো are fine); an English word must be the whole word (or its plural);
 //             "=word" must match the whole word; a phrase with a space is matched as text.
@@ -26,6 +26,13 @@ const KW: Record<string, string[]> = {
 
 /** Patterns tested on the headline (full weight) and on the first part of the text (weight 1, once). [pattern, headline weight, label] */
 const PAT: Record<string, Array<[RegExp, number, string]>> = {
+  business: [
+    [/(বয়সসীমা|age limit)[^।]{0,40}(দাবি|আন্দোলন|বৈঠক|মন্ত্রিসভা|cabinet|protest|demand)|(দাবি|আন্দোলন|বৈঠক|মন্ত্রিসভা)[^।]{0,40}(বয়সসীমা|age limit)|বয়সসীমা\s*[০-৯0-9]+\s*:|অনশন|hunger strike/i, 9, "policy or protest news"],
+    [/\b(funding|credit|liquidity|cash) crunch\b|\bred tape\b|alumni|অ্যালামনাই/i, 7, "business news"],
+  ],
+  lifestyle: [
+    [/(অদ্ভুত|আজব)\s*(নিয়ম|নীতি|ঘটনা|কাণ্ড)/u, 9, "odd-stories"],
+  ],
   tech: [
     [/cyber\s?(attack|attacks|threat|threats|security|crime|crimes|incident)|ransomware|\bhackers?\b|hacking|data breach|সাইবার\s*(হামলা|আক্রমণ|নিরাপত্তা|অপরাধ)|হ্যাকার/i, 6, "cyber"],
   ],
@@ -55,6 +62,7 @@ const PAT: Record<string, Array<[RegExp, number, string]>> = {
     [/\b(quit (his|her|their) job|from scratch|started with|left (his|her|their) job to|journey of|how a .{0,30} (built|turned))\b/i, 6, "success story"],
   ],
   funding: [
+    [/\b(win|wins|won|awarded|receives?)\b[^.।]{0,50}\b(fund|grant)\b/i, 8, "wins a fund"],
     [/(raises?|raised|secures?|secured|bags?|lands?|closes)\s+(a\s+)?\$?\s?[\d.,]+\s*(m|b|k|million|billion)?|\$\s?[\d.,]+\s*(million|billion|m|b)\b[^.]{0,30}(round|funding|investment)|\bseed (round|funding|stage)\b|\bseries [a-e]\b|\bpre-seed\b/i, 6, "money raised"],
     [/\$\s?[\d০-৯.,]+\s*(মিলিয়ন|বিলিয়ন)?[^।]{0,25}(সুরক্ষিত|সংগ্রহ|পেল|পেয়েছে|তুলল|তুলেছে)/u, 6, "money raised"],
     [/(startup|startups|স্টার্টআপ|innovation|innovative|ইনোভেশন|entrepreneur|entrepreneurs|উদ্যোক্তা)[^.।]{0,45}(competition|contest|prize|award|challenge|world cup|প্রতিযোগিতা|পুরস্কার)|(competition|contest|challenge|world cup|প্রতিযোগিতা)[^.।]{0,45}(startup|startups|স্টার্টআপ|innovation|ইনোভেশন)/i, 6, "startup competition"],
@@ -128,6 +136,9 @@ export function pickTopic(i: { title?: string; keywords?: string; text?: string;
   if (entre && valid.includes("founder")) total.founder = (total.founder || 0) + 6;
   else if (sub && valid.includes(sub)) total[sub] = (total[sub] || 0) + 2.5;
   if (src) total[src] = (total[src] || 0) + 2.5;
+  // a job-section / job-source bonus only counts when the headline really looks like a job, exam or study notice (not an age-limit protest, a hunger strike, odd office rules…)
+  const jobish = /নিয়োগ|চাকরি[^।]{0,14}সুযোগ|সুযোগ[^।]{0,14}চাকরি|পদে|পদ\s*[০-৯0-9]|আবেদন|বিজ্ঞপ্তি|সময়সূচি|প্রিলি|বিসিএস|ভর্তি|প্রশিক্ষণ|ইন্টার্ন|বৃত্তি|স্কলারশিপ|ক্যারিয়ার|ফলাফল|\b(jobs?|recruit\w*|vacanc\w*|hiring|apply|internship|scholarship|career|careers)\b/iu.test(title);
+  if (!jobish) { if (sub === "opportunity") total.opportunity = (total.opportunity || 0) - 2.5; if (src === "opportunity") total.opportunity = (total.opportunity || 0) - 2.5; }
   let best = "", bs = 0;
   for (const id of TIE) { const s = total[id] || 0; if (s > bs) { best = id; bs = s; } }
   const content = best ? score[best] || 0 : 0;

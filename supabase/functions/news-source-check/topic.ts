@@ -1,4 +1,3 @@
-// Compact copy of ../news-retopic/topic.ts (comments and spaces removed only to fit the deploy size limit). Edit the readable one,then regenerate.
 export type TopicPick={ id: string; fit: "good" | "weak"; why: string };
 const KW: Record<string,string[]>={
 funding: ["ফান্ডিং","তহবিল সংগ্রহ","বিনিয়োগ পেল","বিনিয়োগ সংগ্রহ","সিরিজ এ","সিরিজ বি","সিড রাউন্ড","প্রি-সিড","ভেঞ্চার","=ভিসি","অনুদান","গ্রান্ট","পিচ","স্টার্টআপ প্রতিযোগিতা","funding","series a","series b","seed round","pre-seed","venture","grant","pitch","accelerator"],
@@ -15,6 +14,13 @@ lifestyle: ["রেসিপি","রান্না","খাবার","খা�
 };
 /** Patterns tested on the headline (full weight) and on the first part of the text (weight 1,once). [pattern,headline weight,label] */
 const PAT: Record<string,Array<[RegExp,number,string]>>={
+business: [
+[/(বয়সসীমা|age limit)[^।]{0,40}(দাবি|আন্দোলন|বৈঠক|মন্ত্রিসভা|cabinet|protest|demand)|(দাবি|আন্দোলন|বৈঠক|মন্ত্রিসভা)[^।]{0,40}(বয়সসীমা|age limit)|বয়সসীমা\s*[০-৯0-9]+\s*:|অনশন|hunger strike/i,9,"policy or protest news"],
+[/\b(funding|credit|liquidity|cash) crunch\b|\bred tape\b|alumni|অ্যালামনাই/i,7,"business news"],
+],
+lifestyle: [
+[/(অদ্ভুত|আজব)\s*(নিয়ম|নীতি|ঘটনা|কাণ্ড)/u,9,"odd-stories"],
+],
 tech: [
 [/cyber\s?(attack|attacks|threat|threats|security|crime|crimes|incident)|ransomware|\bhackers?\b|hacking|data breach|সাইবার\s*(হামলা|আক্রমণ|নিরাপত্তা|অপরাধ)|হ্যাকার/i,6,"cyber"],
 ],
@@ -44,6 +50,7 @@ founder: [
 [/\b(quit (his|her|their) job|from scratch|started with|left (his|her|their) job to|journey of|how a .{0,30} (built|turned))\b/i,6,"success story"],
 ],
 funding: [
+[/\b(win|wins|won|awarded|receives?)\b[^.।]{0,50}\b(fund|grant)\b/i,8,"wins a fund"],
 [/(raises?|raised|secures?|secured|bags?|lands?|closes)\s+(a\s+)?\$?\s?[\d.,]+\s*(m|b|k|million|billion)?|\$\s?[\d.,]+\s*(million|billion|m|b)\b[^.]{0,30}(round|funding|investment)|\bseed (round|funding|stage)\b|\bseries [a-e]\b|\bpre-seed\b/i,6,"money raised"],
 [/\$\s?[\d০-৯.,]+\s*(মিলিয়ন|বিলিয়ন)?[^।]{0,25}(সুরক্ষিত|সংগ্রহ|পেল|পেয়েছে|তুলল|তুলেছে)/u,6,"money raised"],
 [/(startup|startups|স্টার্টআপ|innovation|innovative|ইনোভেশন|entrepreneur|entrepreneurs|উদ্যোক্তা)[^.।]{0,45}(competition|contest|prize|award|challenge|world cup|প্রতিযোগিতা|পুরস্কার)|(competition|contest|challenge|world cup|প্রতিযোগিতা)[^.।]{0,45}(startup|startups|স্টার্টআপ|innovation|ইনোভেশন)/i,6,"startup competition"],
@@ -112,6 +119,8 @@ const entre=!!i.subsection&&isEntrepreneurSection(String(i.subsection));
 if (entre&&valid.includes("founder")) total.founder=(total.founder||0) + 6;
 else if (sub&&valid.includes(sub)) total[sub]=(total[sub]||0) + 2.5;
 if (src) total[src]=(total[src]||0) + 2.5;
+const jobish=/নিয়োগ|চাকরি[^।]{0,14}সুযোগ|সুযোগ[^।]{0,14}চাকরি|পদে|পদ\s*[০-৯0-9]|আবেদন|বিজ্ঞপ্তি|সময়সূচি|প্রিলি|বিসিএস|ভর্তি|প্রশিক্ষণ|ইন্টার্ন|বৃত্তি|স্কলারশিপ|ক্যারিয়ার|ফলাফল|\b(jobs?|recruit\w*|vacanc\w*|hiring|apply|internship|scholarship|career|careers)\b/iu.test(title);
+if (!jobish) { if (sub === "opportunity") total.opportunity=(total.opportunity||0) - 2.5; if (src === "opportunity") total.opportunity=(total.opportunity||0) - 2.5; }
 let best="",bs=0;
 for (const id of TIE) { const s=total[id]||0; if (s > bs) { best=id; bs=s; } }
 const content=best ? score[best]||0 : 0;
