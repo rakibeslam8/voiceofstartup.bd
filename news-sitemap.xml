@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/investors-can-buy-sell-27-leading-stocks-same-day-from-next-week</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:36:00.210Z</news:publication_date>
+      <news:title>বিনিয়োগকারীরা পরের সপ্তাহ থেকে একই দিনে ২৭টি শীর্ষস্থানীয় স্টক কিনতে, বিক্রি করতে পারবেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/investors-can-buy-sell-27-leading-stocks-same-day-from-next-week</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:36:00.210Z</news:publication_date>
+      <news:title>Investors can buy, sell 27 leading stocks same day from next week</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my046rih0iw</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:36:00.210Z</news:publication_date>
+      <news:title>প্রতিদিন রাত ১০টা পর্যন্ত দোকানপাট খোলা থাকবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my046rih0iw</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:36:00.210Z</news:publication_date>
+      <news:title>Shops will be open till 10pm every day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my045hv903u</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:36:00.210Z</news:publication_date>
+      <news:title>শিশু কারও ক্ষতি করার কথা ভাবলে কি সেটি ওসিডি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my045hv903u</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:36:00.210Z</news:publication_date>
+      <news:title>If a child thinks about harming someone, is it OCD?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/wb-okays-378-million-health-digital-projects-for-bangladesh</loc>
     <news:news>
       <news:publication>
@@ -42,6 +108,28 @@
       </news:publication>
       <news:publication_date>2026-12-23T12:11:00.444Z</news:publication_date>
       <news:title>Eid shopping season brings daily 10pm closing for shops nationwide</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/adil-wahab-a-young-entrepreneur-from-chattogram-built-the-pet-digital</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:11:00.000Z</news:publication_date>
+      <news:title>চট্টগ্রাম থেকে পোষা প্রাণীর ডিজিটাল ইকোসিস্টেম ‘পেটিক্যাটি’ গড়ল তরুণ উদ্যোক্তা আদিল ওয়াহাব</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adil-wahab-a-young-entrepreneur-from-chattogram-built-the-pet-digital</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:11:00.000Z</news:publication_date>
+      <news:title>Adil Wahab, a young entrepreneur from Chattogram, built the pet digital ecosystem &#39;Petikatty&#39;</news:title>
     </news:news>
   </url>
   <url>
