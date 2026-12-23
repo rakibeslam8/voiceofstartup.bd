@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzz80764db</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:16:00.242Z</news:publication_date>
+      <news:title>আপনার তথ্য আপনার সম্পত্তি—নতুন আইনে এআই–যুগের অধিকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzz80764db</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:16:00.242Z</news:publication_date>
+      <news:title>Your data is your property—rights in the new AI-era</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzz5i6e9xr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:15:00.288Z</news:publication_date>
+      <news:title>অনলাইন ব্যাংকিংয়ে যেভাবে তথ্য ও অর্থ চুরি হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzz5i6e9xr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:15:00.288Z</news:publication_date>
+      <news:title>How information and money are stolen in online banking</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mxzz6pwtv2i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:15:00.288Z</news:publication_date>
+      <news:title>১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে গ্রামীণফোন একাডেমি ও জাতীয় বিশ্ববিদ্যালয়ের উদ্যোগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzz6pwtv2i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:15:00.288Z</news:publication_date>
+      <news:title>Initiative of Grameenphone Academy and National University to improve the skills of 1 lakh students</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mxzz49hk20n</loc>
     <news:news>
       <news:publication>
@@ -12,6 +78,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzz49hk20n</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:12:08.906Z</news:publication_date>
+      <news:title>10 people who will change the world of science in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/banks-must-bear-100-of-customer-losses-from-cyberattacks-ahsan-mansur</loc>
     <news:news>
       <news:publication>
@@ -19,7 +96,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-23T10:11:05.146Z</news:publication_date>
-      <news:title>Banks must bear 100% of customer losses from cyberattacks: Ahsan Mansur</news:title>
+      <news:title>সাইবার অ্যাটাক থেকে গ্রাহকদের ১০০% ক্ষতি ব্যাংককে বহন করতে হবে: আহসান মনসুর</news:title>
     </news:news>
   </url>
   <url>
@@ -42,6 +119,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T10:10:05.532Z</news:publication_date>
       <news:title>ঢাকা উত্তর সিটি করপোরেশনে দৈনিক মজুরিতে নিয়োগ, পদ ১৪০৪</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mxzz1malu5z</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:10:05.532Z</news:publication_date>
+      <news:title>Recruitment in Dhaka North City Corporation on daily wages, post 1404</news:title>
     </news:news>
   </url>
   <url>
