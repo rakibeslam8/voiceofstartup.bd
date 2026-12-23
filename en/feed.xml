@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:32:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:37:00 GMT</lastBuildDate>
+    <item>
+      <title>S&amp;P downgrades Nvidia credit rating over Huang scandal</title>
+      <link>https://www.voiceofstartup.bd/en/read/s-p-downgrades-nvidia-credit-rating-over-huang-scandal</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/s-p-downgrades-nvidia-credit-rating-over-huang-scandal</guid>
+      <pubDate>Wed, 23 Dec 2026 19:37:00 GMT</pubDate>
+      <category>International Startups</category>
+      <description>Credit rating agency S&amp;P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO Jensen Huang’s adultery scandal.</description>
+    </item>
     <item>
       <title>38 more garment factories get RSC safety recognition</title>
       <link>https://www.voiceofstartup.bd/en/read/38-more-garment-factories-get-rsc-safety-recognition</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Former governor says the move could weaken inflation control and put further pressure on the exchange rate.</description>
-    </item>
-    <item>
-      <title>Policy rate cut unrealistic with inflation at 8-9%: Zahid Hossain</title>
-      <link>https://www.voiceofstartup.bd/en/read/policy-rate-cut-unrealistic-with-inflation-at-8-9-zahid-hossain</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/policy-rate-cut-unrealistic-with-inflation-at-8-9-zahid-hossain</guid>
-      <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Former World Bank economist says weak bank balance sheets, energy shortages and poor investment demand are holding back private-sector lending.</description>
     </item>
   </channel>
 </rss>

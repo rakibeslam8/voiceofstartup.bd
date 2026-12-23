@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:32:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:37:00 GMT</lastBuildDate>
+    <item>
+      <title>S&amp;P হুয়াং কেলেঙ্কারির জন্য এনভিডিয়া ক্রেডিট রেটিং ডাউনগ্রেড করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/s-p-downgrades-nvidia-credit-rating-over-huang-scandal</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/s-p-downgrades-nvidia-credit-rating-over-huang-scandal</guid>
+      <pubDate>Wed, 23 Dec 2026 19:37:00 GMT</pubDate>
+      <category>আন্তর্জাতিক স্টার্টআপ</category>
+      <description>ক্রেডিট রেটিং এজেন্সি S&amp;P গ্লোবাল সিইও জেনসেন হুয়াংয়ের ব্যভিচার কেলেঙ্কারির দ্বারা প্রকাশিত কোম্পানির প্রশাসনিক ব্যর্থতার উদ্ধৃতি দিয়ে মঙ্গলবার মার্কিন চিপ জায়ান্ট এনভিডিয়াকে &quot;এএ-&quot;-এ এক ধাপ কমিয়েছে।</description>
+    </item>
     <item>
       <title>আরও ৩৮টি পোশাক কারখানা RSC নিরাপত্তার স্বীকৃতি পেয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/38-more-garment-factories-get-rsc-safety-recognition</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>সাবেক গভর্নর বলেছেন, এই পদক্ষেপে মূল্যস্ফীতি নিয়ন্ত্রণের উদ্যোগ দুর্বল হতে পারে এবং বিনিময় হারের ওপর আরও চাপ তৈরি হতে পারে।</description>
-    </item>
-    <item>
-      <title>মূল্যস্ফীতি ৮-৯ শতাংশে থাকতে নীতি সুদহার কমানো বাস্তবসম্মত নয়: জাহিদ হোসেন</title>
-      <link>https://www.voiceofstartup.bd/read/policy-rate-cut-unrealistic-with-inflation-at-8-9-zahid-hossain</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/policy-rate-cut-unrealistic-with-inflation-at-8-9-zahid-hossain</guid>
-      <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বিশ্বব্যাংকের সাবেক অর্থনীতিবিদ বলেছেন, ব্যাংকগুলোর দুর্বল আর্থিক অবস্থা, জ্বালানি সংকট ও বিনিয়োগ-চাহিদার ঘাটতির কারণেই বেসরকারি খাতে ঋণপ্রবাহ আটকে আছে।</description>
     </item>
   </channel>
 </rss>
