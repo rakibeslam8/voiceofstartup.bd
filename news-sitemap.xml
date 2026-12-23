@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/new-information-on-the-behavior-of-water-vapor-and-ice-particles-on-sa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:05:09.526Z</news:publication_date>
+      <news:title>শনি গ্রহের চাঁদে পানির বাষ্প ও বরফকণার আচরণ নিয়ে নতুন তথ্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/new-information-on-the-behavior-of-water-vapor-and-ice-particles-on-sa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:05:09.526Z</news:publication_date>
+      <news:title>New information on the behavior of water vapor and ice particles on Saturn&#39;s moons</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-new-model-of-chatgpt-can-tell-the-password-of-the-smartphone-just</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:04:04.534Z</news:publication_date>
+      <news:title>আঙুলের নড়াচড়া দেখেই স্মার্টফোনের পাসওয়ার্ড জানাতে পারে চ্যাটজিপিটির নতুন মডেল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-new-model-of-chatgpt-can-tell-the-password-of-the-smartphone-just</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:04:04.534Z</news:publication_date>
+      <news:title>The new model of ChatGPT can tell the password of the smartphone just by looking at the movement of the finger</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:02:04.150Z</news:publication_date>
+      <news:title>নৃতাত্ত্বিক এআই এজেন্টদের দ্বারা দুর্ব্যবহার সনাক্ত করা কঠিন হয়ে উঠছে: রিপোর্ট</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:02:04.150Z</news:publication_date>
+      <news:title>Misbehavior by Anthropic AI agents becoming harder to detect: report</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-chernobyl-could-happen-google-deepmind-researcher-quits-urges-indus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:01:06.130Z</news:publication_date>
+      <news:title>&#39;এআই চেরনোবিল ঘটতে পারে&#39;: গুগল ডিপমাইন্ড গবেষক পদত্যাগ করেছেন, শিল্পকে ধীর করার আহ্বান জানিয়েছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-chernobyl-could-happen-google-deepmind-researcher-quits-urges-indus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:01:06.130Z</news:publication_date>
+      <news:title>&#39;AI Chernobyl could happen&#39;: Google DeepMind researcher quits, urges industry to slow down</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/gph-ispat-is-converting-bank-loans-of-tk-10-000-crore-into-bonds</loc>
     <news:news>
       <news:publication>
