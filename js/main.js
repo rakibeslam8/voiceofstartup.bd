@@ -513,8 +513,17 @@
     if (catxState !== "idle" || postsState !== "ready" || !API || !API.listByCat || !document.getElementById("home-cats")) return;
     const need = C.categories.filter((c) => POSTS.filter((p) => p.cat === c.id).length < 8);
     if (!need.length) { catxState = "done"; return; }
-    catxState = "busy";
-    Promise.all(need.map((c) => API.listByCat(c.id, 8).then((rows) => { CATX[c.id] = rows; }).catch(() => {}))).then(() => { catxState = "done"; refresh(); });
+    /* topic lists kept from the last visit are drawn at once; the fresh lists (already on their way since api.js) replace them, and the page is redrawn only if they differ */
+    const kept = API.cachedCats ? API.cachedCats() : {}, warm = need.every((c) => kept[c.id]);
+    if (warm) need.forEach((c) => { CATX[c.id] = kept[c.id]; });
+    catxState = warm ? "done" : "busy";
+    const got = {};
+    Promise.all(need.map((c) => API.listByCat(c.id, 8).then((rows) => { got[c.id] = rows; }).catch(() => {}))).then(() => {
+      let changed = !warm;
+      need.forEach((c) => { if (got[c.id]) { if (warm && !(API.sameList && API.sameList(CATX[c.id], got[c.id]))) changed = true; CATX[c.id] = got[c.id]; } });
+      catxState = "done";
+      if (changed) refresh();
+    });
   }
   /* loading placeholders for the topic sections, so the page does not stay blank and then jump when the sections arrive */
   const skSections = () => [0, 1].map((i) => `<section class="cs cs-${i}" aria-hidden="true"><div class="sec-head"><span class="sk sk-m sk-h"></span></div>
@@ -1296,9 +1305,13 @@
     if (!API || !API.configured) { postsState = "ready"; refresh(); return; }
     postsState = "loading";
     { const fixed = document.body.dataset.cat; if (fixed) { if (CATP[fixed] && CATP[fixed].state === "error") delete CATP[fixed]; ensureCatPage(fixed); } }   // topic pages: ask for the topic's own stories in parallel
-    try { POSTS = await API.listPosts(); postsState = "ready"; }
-    catch (e) { postsState = "error"; }
-    refresh();
+    /* the list kept from the last visit (under 6 hours old) is drawn at once; the fresh list replaces it and the page is redrawn only if something changed */
+    let early = false;
+    try { const kept = API.cachedPosts && API.cachedPosts(); if (kept) { POSTS = kept; postsState = "ready"; early = true; refresh(); } } catch (e) { early = false; }
+    let same = false;
+    try { const fresh = await API.listPosts(); same = early && !!(API.sameList && API.sameList(POSTS, fresh)); POSTS = fresh; postsState = "ready"; }
+    catch (e) { if (!early) postsState = "error"; else same = true; }   // offline or a slow answer: keep showing the kept list
+    if (!same) refresh();
     if (postsState === "ready" && ST.q) { runServerSearch(); renderNews(); }   // page opened with ?q=... : look beyond the first 200 stories too
     loadAllOlder();
   }
