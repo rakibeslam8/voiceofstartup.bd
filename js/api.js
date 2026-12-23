@@ -45,48 +45,11 @@
     };
   }
 
-  /* ---------- speed: start the main requests at once, and keep the last lists in this browser ----------
-     api.js is read before main.js, so the news list (and on the home page the topic lists) start downloading while main.js is still
-     being fetched and read, not after it. The last answers are also kept in this browser (localStorage) so the next page opens at once
-     with them; the fresh answer replaces them a moment later (main.js redraws only if something changed). Nothing is shown that the
-     database has not already shown to every visitor: the same public, live stories. */
-  const LIST_CACHE = "vosb-list-v1", CATX_CACHE = "vosb-catx-v1", CACHE_MAX_AGE = 6 * 3600 * 1000;
-  let earlyList = null;
-  const earlyCats = {};
-  const catxKept = {};   // topic lists answered in this page (all written together, so parallel answers do not overwrite each other)
-  const lsRead = (k) => { try { const c = JSON.parse(localStorage.getItem(k) || "null"); return c && typeof c === "object" ? c : null; } catch (e) { return null; } };
-  const lsWrite = (k, v) => { setTimeout(() => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage full or blocked: just skip the cache */ } }, 400); };
-  { const c0 = lsRead(CATX_CACHE); if (c0 && c0.c && typeof c0.c === "object") Object.keys(c0.c).forEach((k) => { if (/^[a-z0-9_-]+$/.test(k)) catxKept[k] = c0.c[k]; }); }
-  const fresh = (t) => typeof t === "number" && Date.now() - t >= 0 && Date.now() - t < CACHE_MAX_AGE;
-
-  async function fetchPosts(limit) {
-    const res = await rest(`posts?select=${LIST_COLS}&order=publish_at.desc&limit=${limit || 200}`, { priority: "high" });
-    if (!res.ok) throw new Error("posts " + res.status);
-    const rows = await res.json();
-    if (!limit) lsWrite(LIST_CACHE, { t: Date.now(), rows });
-    return rows.map(normalize);
-  }
-
   async function listPosts(limit) {
     if (!configured) return [];
-    if (!limit && earlyList) { const p = earlyList; earlyList = null; return p; }
-    return fetchPosts(limit);
-  }
-
-  /* the list kept from the last visit (null when there is none or it is older than 6 hours) */
-  function cachedPosts() {
-    const c = lsRead(LIST_CACHE);
-    return c && fresh(c.t) && Array.isArray(c.rows) && c.rows.length ? c.rows.map(normalize) : null;
-  }
-
-  /* true when two lists show the same stories with the same text and pictures, so the page need not be drawn again */
-  function sameList(a, b) {
-    if (!a || !b || a.length !== b.length) return false;
-    for (let i = 0; i < a.length; i++) {
-      const x = a[i], y = b[i];
-      if (x.slug !== y.slug || x.updated !== y.updated || x.cat !== y.cat || x.featured !== y.featured || x.image !== y.image || x.title.bn !== y.title.bn || x.title.en !== y.title.en) return false;
-    }
-    return true;
+    const res = await rest(`posts?select=${LIST_COLS}&order=publish_at.desc&limit=${limit || 200}`);
+    if (!res.ok) throw new Error("posts " + res.status);
+    return (await res.json()).map(normalize);
   }
 
   /* older stories: the list above loads only the newest 200; this fetches the next older batch (used by "Read more" on the news page) */
@@ -98,32 +61,11 @@
   }
 
   /* the newest stories of ONE topic (home page sections: a topic whose stories are older than the newest 200 still gets its full set of cards) */
-  async function fetchByCat(cat, limit) {
-    const res = await rest(`posts?select=${LIST_COLS}&category=eq.${encodeURIComponent(cat)}&order=publish_at.desc&limit=${limit}`);
-    if (!res.ok) throw new Error("posts " + res.status);
-    const rows = await res.json(), out = rows.map(normalize);
-    Object.defineProperty(out, "raw", { value: rows });   // kept for the cache, written only when the page really used this list
-    return out;
-  }
-  function rememberCat(cat, out) {
-    if (!out || !out.raw) return;
-    catxKept[cat] = { t: Date.now(), rows: out.raw };
-    Object.keys(catxKept).forEach((k) => { if (!fresh(catxKept[k] && catxKept[k].t)) delete catxKept[k]; });
-    lsWrite(CATX_CACHE, { c: catxKept });
-  }
   async function listByCat(cat, limit) {
     if (!configured || !/^[a-z0-9_-]+$/.test(cat || "")) return [];
-    const lim = Math.min(limit || 8, 24), key = cat + ":" + lim;
-    let p;
-    if (earlyCats[key]) { p = earlyCats[key]; delete earlyCats[key]; } else p = fetchByCat(cat, lim);
-    if (lim === 8) p.then((out) => rememberCat(cat, out), () => {});
-    return p;
-  }
-  /* topic lists kept from the last visit: { topicId: [stories] } (only those younger than 6 hours) */
-  function cachedCats() {
-    const c = lsRead(CATX_CACHE), out = {};
-    if (c && c.c && typeof c.c === "object") Object.keys(c.c).forEach((k) => { const e = c.c[k]; if (/^[a-z0-9_-]+$/.test(k) && e && fresh(e.t) && Array.isArray(e.rows) && e.rows.length) out[k] = e.rows.map(normalize); });
-    return out;
+    const res = await rest(`posts?select=${LIST_COLS}&category=eq.${encodeURIComponent(cat)}&order=publish_at.desc&limit=${Math.min(limit || 8, 24)}`);
+    if (!res.ok) throw new Error("posts " + res.status);
+    return (await res.json()).map(normalize);
   }
 
   /* server-side search - only used once the site has more stories than the list loads up front */
@@ -275,21 +217,5 @@
     return res.json();
   }
 
-  /* kick-off (see "speed" above): the news list on every page, the topic lists on the home page, the topic's own list on a topic page */
-  if (configured) {
-    try {
-      earlyList = fetchPosts(); earlyList.catch(() => {});
-      const cats = C.categories || [], path = location.pathname.replace(/\/+$/, "").replace(/\.html$/, "") || "/";
-      const start = (id, n) => { const p = fetchByCat(id, n); p.catch(() => {}); earlyCats[id + ":" + n] = p; };
-      if (path === "/" || path === "/index") {
-        const known = Object.keys(catxKept).filter((id) => fresh(catxKept[id] && catxKept[id].t) && cats.some((c) => c.id === id));
-        (known.length ? known : cats.map((c) => c.id)).forEach((id) => start(id, 8));   // first visit: all topics; later: only the topics that needed their own list last time
-      } else {
-        const c = cats.find((x) => "/" + x.slug === path);
-        if (c) start(c.id, 24);
-      }
-    } catch (e) { /* never block the page */ }
-  }
-
-  window.VOSB_API = { configured, normalize, listPosts, cachedPosts, sameList, listOlder, listByCat, cachedCats, searchPosts, getPost, trackView, trackShare, trackVisit, trackApp, listAds, cachedAds, adImpression, adClick, subscribe, unsubscribe };
+  window.VOSB_API = { configured, normalize, listPosts, listOlder, listByCat, searchPosts, getPost, trackView, trackShare, trackVisit, trackApp, listAds, cachedAds, adImpression, adClick, subscribe, unsubscribe };
 })();
