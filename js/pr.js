@@ -123,11 +123,13 @@
   function cta() {
     const el = $("#pr-cta"); if (!el) return;
     const n = (st.orders || []).length;
-    /* order: [Browse services][My orders] side by side, then the monthly-service button, then the media kit link */
+    const subHtml = window.VOSB_PRSUBS ? window.VOSB_PRSUBS.ctaHtml() : "";
+    const proofIc = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`;
+    /* order: [Browse services][My orders] side by side, then [monthly service][performance insights] side by side, then the media kit link */
     el.innerHTML = `<a class="btn btn-orange" href="#services">${T("সেবা দেখুন", "Browse services")}</a>` +
       (A().isIn() ? `<a class="btn btn-outline" href="#orders">${T("আমার অর্ডার", "My orders")}${n ? ` <span class="ac-count">${nd(n)}</span>` : ""}</a>` : `<button type="button" class="btn btn-outline pr-login" data-act="login">${T("লগইন / সাইন আপ", "Log in / Sign up")}</button>`) +
-      (window.VOSB_PRSUBS ? window.VOSB_PRSUBS.ctaHtml() : "") +
-      (workList().length ? `<a class="btn btn-outline pr-proofbtn" href="#proof">${T("পারফরম্যান্স ইনসাইটস দেখুন", "View performance insights")}</a>` : "") +
+      subHtml +
+      (workList().length ? `<a class="btn btn-outline pr-proofbtn${subHtml ? "" : " pr-wide"}" href="#proof">${proofIc}<span>${T("পারফরম্যান্স ইনসাইটস দেখুন", "View performance insights")}</span></a>` : "") +
       `<a class="btn btn-outline pr-kit" href="/media-kit-${U().lang === "bn" ? "bn" : "en"}.pdf" target="_blank" rel="noopener" download>📄 ${T("মিডিয়া কিট (PDF)", "Media kit (PDF)")}</a>`;
   }
 
