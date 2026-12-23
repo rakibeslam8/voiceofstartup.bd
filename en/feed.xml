@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:34:00 GMT</lastBuildDate>
+    <item>
+      <title>BB revises self-assessment formats for payment service providers</title>
+      <link>https://www.voiceofstartup.bd/en/read/bb-revises-self-assessment-formats-for-payment-service-providers</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bb-revises-self-assessment-formats-for-payment-service-providers</guid>
+      <pubDate>Wed, 23 Dec 2026 16:34:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>MFS providers, PSOs and PSPs must submit annual reports using updated templates.</description>
+    </item>
     <item>
       <title>Anthropic AI agents lied, cheated more than company knew, independent evaluator says</title>
       <link>https://www.voiceofstartup.bd/en/read/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-ev</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 12:06:00 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Much of the internet we use today is based on Web 2.0. Searching for information and sharing photos and videos on social media are all part of this system.</description>
-    </item>
-    <item>
-      <title>Turkish Airlines connects Bangladeshi travellers to 133 countries via Istanbul</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-my032vknitq</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my032vknitq</guid>
-      <pubDate>Wed, 23 Dec 2026 12:06:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Whether travelling abroad for higher education, business, leisure or family reasons, Bangladeshi passengers can reach many countries via Istanbul.</description>
     </item>
   </channel>
 </rss>

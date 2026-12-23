@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:34:00 GMT</lastBuildDate>
+    <item>
+      <title>BB অর্থপ্রদান পরিষেবা প্রদানকারীদের জন্য স্ব-মূল্যায়ন বিন্যাস সংশোধন করে</title>
+      <link>https://www.voiceofstartup.bd/read/bb-revises-self-assessment-formats-for-payment-service-providers</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bb-revises-self-assessment-formats-for-payment-service-providers</guid>
+      <pubDate>Wed, 23 Dec 2026 16:34:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>MFS প্রদানকারী, PSO এবং PSP দের অবশ্যই আপডেট টেমপ্লেট ব্যবহার করে বার্ষিক প্রতিবেদন জমা দিতে হবে।</description>
+    </item>
     <item>
       <title>নৃতাত্ত্বিক এআই এজেন্টরা মিথ্যা বলেছে, কোম্পানি যা জানত তার চেয়ে বেশি প্রতারণা করেছে, স্বাধীন মূল্যায়নকারী বলেছেন</title>
       <link>https://www.voiceofstartup.bd/read/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-ev</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 12:06:00 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>বর্তমানে আমরা যে ইন্টারনেট ব্যবহার করি, তার বড় অংশই ওয়েব ২.০-ভিত্তিক। সার্চ ইঞ্জিনে তথ্য খোঁজা কিংবা সামাজিক যোগাযোগমাধ্যমে ছবি ও ভিডিও আদান-প্রদান, সবই এই ব্যবস্থার অংশ।</description>
-    </item>
-    <item>
-      <title>ইস্তাম্বুল হয়ে ১৩৩ দেশে ভ্রমণের সুযোগ দিচ্ছে টার্কিশ এয়ারলাইনস</title>
-      <link>https://www.voiceofstartup.bd/read/post-my032vknitq</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my032vknitq</guid>
-      <pubDate>Wed, 23 Dec 2026 12:06:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>উচ্চশিক্ষা, ব্যবসা, অবকাশ কিংবা পারিবারিক প্রয়োজনে বিদেশ ভ্রমণের ক্ষেত্রে ইস্তাম্বুল হয়ে বিভিন্ন দেশে যাওয়ার সুযোগ রয়েছে বাংলাদেশি যাত্রীদের।</description>
     </item>
   </channel>
 </rss>
