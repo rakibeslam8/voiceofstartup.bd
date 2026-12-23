@@ -4356,26 +4356,4 @@
       <news:title>The government will also monitor money transactions on mobile phones</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/robi-secures-first-two-900mhz-spectrum-blocks-for-tk-239cr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:32:03.678Z</news:publication_date>
-      <news:title>রবি ২৩৯ কোটি টাকায় প্রথম দুটি 900MHz স্পেকট্রাম ব্লক সুরক্ষিত করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/robi-secures-first-two-900mhz-spectrum-blocks-for-tk-239cr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:32:03.678Z</news:publication_date>
-      <news:title>Robi secures first two 900MHz spectrum blocks for Tk 239cr</news:title>
-    </news:news>
-  </url>
 </urlset>
