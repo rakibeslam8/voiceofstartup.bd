@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/anthropic-s-own-tests-show-claude-lying-and-covering-its-tracks-under</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:05:05.448Z</news:publication_date>
+      <news:title>অ্যানথ্রপিকের নিজস্ব পরীক্ষায় দেখা যায় ক্লড মিথ্যা বলছে এবং চাপের মধ্যে তার ট্র্যাকগুলি ঢেকে রেখেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/anthropic-s-own-tests-show-claude-lying-and-covering-its-tracks-under</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:05:05.448Z</news:publication_date>
+      <news:title>Anthropic&#39;s own tests show Claude lying and covering its tracks under pressure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/our-boss-is-chatgpt-employee-exasperation-at-management-by-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:04:04.826Z</news:publication_date>
+      <news:title>&#39;আমাদের বস হল চ্যাটজিপিটি&#39;: এআই-এর ব্যবস্থাপনায় কর্মীর ক্ষোভ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/our-boss-is-chatgpt-employee-exasperation-at-management-by-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:04:04.826Z</news:publication_date>
+      <news:title>&#39;Our boss is ChatGPT&#39;: employee exasperation at management by AI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-ceo-reiterates-call-for-us-chip-exports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:03:04.942Z</news:publication_date>
+      <news:title>এনভিডিয়া সিইও মার্কিন চিপ রপ্তানির আহ্বান পুনর্ব্যক্ত করেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-ceo-reiterates-call-for-us-chip-exports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:03:04.942Z</news:publication_date>
+      <news:title>Nvidia CEO reiterates call for US chip exports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/padma-bank-customers-protest-demand-return-of-deposits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:02:06.237Z</news:publication_date>
+      <news:title>আমানত ফেরতের দাবিতে পদ্মা ব্যাংকের গ্রাহকদের বিক্ষোভ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/padma-bank-customers-protest-demand-return-of-deposits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:02:06.237Z</news:publication_date>
+      <news:title>Padma Bank customers protest, demand return of deposits</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cyber-attack-on-14-institutions</loc>
     <news:news>
       <news:publication>
@@ -2682,28 +2770,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T07:32:15.060Z</news:publication_date>
       <news:title>If a customer&#39;s money is stolen, the bank will refund it</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/a-woman-works-in-agriculture-for-tk-77-000-a-year-but-does-not-get-pai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:02:19.732Z</news:publication_date>
-      <news:title>কৃষিতে একজন নারীর বছরে ৭৭ হাজার টাকার শ্রম, পান না মজুরি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/a-woman-works-in-agriculture-for-tk-77-000-a-year-but-does-not-get-pai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:02:19.732Z</news:publication_date>
-      <news:title>A woman works in agriculture for Tk 77,000 a year, but does not get paid</news:title>
     </news:news>
   </url>
 </urlset>
