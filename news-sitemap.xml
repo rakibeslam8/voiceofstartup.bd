@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/gph-ispat-is-converting-bank-loans-of-tk-10-000-crore-into-bonds</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:02:08.103Z</news:publication_date>
+      <news:title>১০ হাজার কোটি টাকার ব্যাংকঋণকে বন্ডে রূপান্তর করছে জিপিএইচ ইস্পাত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/gph-ispat-is-converting-bank-loans-of-tk-10-000-crore-into-bonds</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:02:08.103Z</news:publication_date>
+      <news:title>GPH Ispat is converting bank loans of Tk 10,000 crore into bonds</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/open-market-dollar-crosses-tk131-as-bb-curb-squeezes-cash-supply</loc>
     <news:news>
       <news:publication>
@@ -2792,28 +2814,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:04:06.064Z</news:publication_date>
       <news:title>Unpaid farm work averages Tk 77,000 a year per woman: CPD</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/over-half-of-eligible-poor-households-miss-out-on-women-s-benefits-bbs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:03:04.418Z</news:publication_date>
-      <news:title>যোগ্য দরিদ্র পরিবারের অর্ধেকেরও বেশি নারী সুবিধা বঞ্চিত: বিবিএস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/over-half-of-eligible-poor-households-miss-out-on-women-s-benefits-bbs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:03:04.418Z</news:publication_date>
-      <news:title>Over half of eligible poor households miss out on women’s benefits: BBS</news:title>
     </news:news>
   </url>
 </urlset>
