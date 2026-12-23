@@ -158,9 +158,10 @@ window.VOSB_ADMIN_PR = function (X) {
       </div>
       <div class="exp-row pr-mode" role="tablist" aria-label="Orders or unsubmitted forms"><button type="button" class="b b-sm b-orange" data-m="orders" role="tab" aria-selected="true">Orders <span class="muted-w">${fmtN(rows.length)}</span></button><button type="button" class="b b-sm b-line" data-m="drafts" role="tab" aria-selected="false">Not submitted <span class="muted-w">${fmtN(drafts.length)}</span></button></div>
       <div class="exp-row pr-mode" id="pubrow" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0" role="group" aria-label="Posts to publish soon"><span class="muted-w" style="align-self:center">📅 To publish:</span>
+        <button type="button" class="b b-sm b-orange" data-d="all">All dates</button>
         <button type="button" class="b b-sm b-line" data-d="today" title="Orders not yet delivered with a publish date of today (Dhaka)">Today <span class="muted-w">${fmtN(cT)}</span></button>
         <button type="button" class="b b-sm b-line" data-d="tomorrow" title="Orders not yet delivered with a publish date of tomorrow (Dhaka)">Tomorrow <span class="muted-w">${fmtN(cN)}</span></button>
-        <button type="button" class="b b-sm b-orange" data-d="all">All dates</button></div>
+</div>
       <div class="msg info">bKash “Send Money” cannot be confirmed automatically: open your bKash app/SMS, find the TrxID shown below with the same amount, then press <b>Verify</b>. For quote orders, press <b>Manage</b> and type the price — the buyer is notified and can pay from their “My orders” page.</div>
       <div class="co-filters pr-filters"><input class="inp" id="q" type="search" placeholder="Search order no., brand, name, phone, e-mail, TrxID…" aria-label="Search" autocomplete="off" value="${esc(st.q)}">
         <select class="sel" id="fs" aria-label="Order status"><option value="all">All statuses</option>${ORD_ST.map((s) => `<option value="${s}">${ORD_L[s]}</option>`).join("")}</select>
