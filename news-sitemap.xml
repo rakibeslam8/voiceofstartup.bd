@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/business-ties-with-japan-need-more-than-introductions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:13:00.448Z</news:publication_date>
+      <news:title>জাপানের সাথে ব্যবসায়িক সম্পর্ক পরিচিতির চেয়ে বেশি প্রয়োজন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/business-ties-with-japan-need-more-than-introductions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:13:00.448Z</news:publication_date>
+      <news:title>Business ties with Japan need more than introductions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/mobile-phone-users-flag-poor-services-at-btrc-hearing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:13:00.448Z</news:publication_date>
+      <news:title>বিটিআরসির শুনানিতে মোবাইল ফোন ব্যবহারকারীরা খারাপ পরিষেবার পতাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/mobile-phone-users-flag-poor-services-at-btrc-hearing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:13:00.448Z</news:publication_date>
+      <news:title>Mobile phone users flag poor services at BTRC hearing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/shimanto-bank-holds-annual-risk-conference</loc>
     <news:news>
       <news:publication>
