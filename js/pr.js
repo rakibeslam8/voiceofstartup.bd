@@ -127,7 +127,7 @@
     el.innerHTML = `<a class="btn btn-orange" href="#services">${T("সেবা দেখুন", "Browse services")}</a>` +
       (A().isIn() ? `<a class="btn btn-outline" href="#orders">${T("আমার অর্ডার", "My orders")}${n ? ` <span class="ac-count">${nd(n)}</span>` : ""}</a>` : `<button type="button" class="btn btn-outline pr-login" data-act="login">${T("লগইন / সাইন আপ", "Log in / Sign up")}</button>`) +
       (window.VOSB_PRSUBS ? window.VOSB_PRSUBS.ctaHtml() : "") +
-      (workList().length ? `<a class="btn btn-outline pr-proofbtn" href="#proof">📊 ${T("আগের কাজের রেজাল্ট দেখুন", "See our past results")}</a>` : "") +
+      (workList().length ? `<a class="btn btn-outline pr-proofbtn" href="#proof">${T("পারফরম্যান্স ইনসাইটস দেখুন", "View performance insights")}</a>` : "") +
       `<a class="btn btn-outline pr-kit" href="/media-kit-${U().lang === "bn" ? "bn" : "en"}.pdf" target="_blank" rel="noopener" download>📄 ${T("মিডিয়া কিট (PDF)", "Media kit (PDF)")}</a>`;
   }
 
