@@ -4576,26 +4576,4 @@
       <news:title>Cyber fraud: Who bears the loss, banks or customers?</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/three-bangladeshi-students-to-join-taiwan-science-fair</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:32:04.027Z</news:publication_date>
-      <news:title>তাইওয়ানের বিজ্ঞান মেলায় যোগ দিচ্ছেন তিন বাংলাদেশি শিক্ষার্থী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/three-bangladeshi-students-to-join-taiwan-science-fair</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:32:04.027Z</news:publication_date>
-      <news:title>Three Bangladeshi students to join Taiwan science fair</news:title>
-    </news:news>
-  </url>
 </urlset>
