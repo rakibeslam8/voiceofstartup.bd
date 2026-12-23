@@ -132,15 +132,18 @@ window.VOSB_ADMIN_TOOLS = function (X) {
   async function loadPlan() { try { const r = await sb.from("site_settings").select("key,value").in("key", ["supabase_plan", UMKEY]); const rows = (r && r.data) || []; rows.forEach((x) => { if (x.key === "supabase_plan" && typeof x.value === "string" && PLANS[x.value]) PLAN = x.value; if (x.key === UMKEY && x.value && typeof x.value === "object") UM = x.value; }); } catch (e) { /* keep the last known values */ } return PLAN; }
   const mb = (n) => { n = Number(n) || 0; return n >= 1073741824 ? (n / 1073741824).toFixed(2) + " GB" : (n / 1048576).toFixed(n >= 10485760 ? 0 : 1) + " MB"; };
 
-  /* Traffic bars (Free plan limits checked 16 Dec 2026 on the owner's Supabase Usage page: egress 5 GB, cached egress 5 GB, edge function calls 500,000, log ingestion 1 GB per billing month). */
-  const TRAFFIC = [["egress", "Egress (data sent out)", 5, "GB"], ["cached", "Cached egress (sent from cache)", 5, "GB"], ["edge", "Edge function calls", 500000, ""], ["logs", "Log ingestion", 1, "GB"]];
+  /* Traffic bars. Free limits checked 16 Dec 2026 on the owner's Supabase Usage page (egress 5 GB, cached egress 5 GB, edge function calls 500,000, log ingestion 1 GB per billing month).
+     Pro limits read from the owner's Supabase upgrade screen on 23 Dec 2026 (250 GB egress, 250 GB cached egress) and the Pro price list (2 million function calls). Log ingestion on Pro was not checked, so its bar is hidden there (null).
+     The Free numbers stay here and in the saved readings: choosing Free again in the plan box brings the Free bars straight back. */
+  const TRAFFIC_LIM = { free: { egress: 5, cached: 5, edge: 500000, logs: 1 }, pro: { egress: 250, cached: 250, edge: 2000000, logs: null }, team: { egress: 250, cached: 250, edge: 2000000, logs: null } };
+  const TRAFFIC = [["egress", "Egress (data sent out)", "GB"], ["cached", "Cached egress (sent from cache)", "GB"], ["edge", "Edge function calls", ""], ["logs", "Log ingestion", "GB"]];
   function trafficBlock(paid, bar, lvl) {
     const out = { html: "", worst: 0, tips: [] };
     const num = (v) => (isFinite(Number(v)) && v !== null && v !== "" ? Number(v) : null);
     const fm = (v, unit) => (unit ? Number(v).toFixed(v >= 100 ? 0 : 2) + " " + unit : fmtN(Math.round(v)));
     let body = "";
-    if (paid) body = `<p class="muted" style="margin:6px 0">This plan has bigger limits. Check them on the Supabase Usage page (organization → Usage); the free-plan bars are hidden here.</p>`;
-    else if (!UM) body = `<p class="muted" style="margin:6px 0">No traffic numbers saved yet. Open Supabase → your organization → Usage, then press the button below and copy the numbers in.</p>`;
+    const LIMS = TRAFFIC_LIM[PLAN] || TRAFFIC_LIM.free, pname = (PLANS[PLAN] || PLANS.free).name;
+    if (!UM) body = `<p class="muted" style="margin:6px 0">No traffic numbers saved yet. Open Supabase → your organization → Usage, then press the button below and copy the numbers in.</p>`;
     else {
       const nowMs = Date.now(), savedMs = UM.saved_at ? new Date(UM.saved_at).getTime() : null;
       const age = savedMs ? Math.floor((nowMs - savedMs) / 864e5) : null;
@@ -164,15 +167,17 @@ window.VOSB_ADMIN_TOOLS = function (X) {
       const guess = sinceDays >= 0.1;
       let rateNote = "";
       if (newMonth) body += `<p class="muted" style="margin:6px 0">A new Supabase month has started (the old one ended ${esc(UM.cycle_end)}). Press the button below and copy the new numbers from the Usage page.</p>`;
-      else TRAFFIC.forEach(([k, label, lim, unit]) => {
+      else TRAFFIC.forEach(([k, label, unit]) => {
+        const lim = LIMS[k]; if (lim === null || lim === undefined) return;
         const real = num(UM[k]); if (real === null) return;
         const rt = rateOf(k), v = real + (rt && guess ? rt.r * sinceDays : 0);
         const pc = v / lim; out.worst = Math.max(out.worst, pc);
         if (k === "egress" && rt) rateNote = ` Egress is growing about ${fm(rt.r, unit)} a day (pace from ${rt.how}).`;
         body += bar(label, (guess ? "≈ " : "") + fm(v, unit), fm(lim, unit), pc, tag);
-        if (pc >= 1) out.tips.push(`${label}: ${guess ? "about " : ""}${fm(v, unit)} is above the free limit of ${fm(lim, unit)}.${k === "egress" || k === "cached" ? " Supabase may restrict the project after its grace date unless usage drops or the plan changes — see the Free plan guide. I can look for what is using it." : ""}`);
+        if (pc >= 1) out.tips.push(`${label}: ${guess ? "about " : ""}${fm(v, unit)} is above the ${pname} plan limit of ${fm(lim, unit)}.${k === "egress" || k === "cached" ? " Supabase may restrict the project unless usage drops or the plan changes — see the plan guide. I can look for what is using it." : ""}`);
         if ((k === "egress" || k === "cached") && elapsed && pc < 1) { const proj = (v / elapsed) * 30; if (proj > lim) out.tips.push(`${label}: at this speed about ${fm(proj, unit)} will be used by the end of the month (limit ${fm(lim, unit)}).`); }
       });
+      if (paid && LIMS.logs === null) body += `<p class="muted" style="margin:6px 0 0;font-size:.84rem">Log ingestion is not shown on the ${esc(pname)} plan (its limit was not checked here). Look at it on the Supabase Usage page if you want.</p>`;
       const stale = age !== null && age > 3;
       body += `<p class="muted" style="margin:4px 0 0;font-size:.84rem;line-height:1.5;background:rgba(0,0,0,.04);border-radius:10px;padding:9px 11px">Real numbers last copied from the Supabase Usage page ${age === null ? "" : age === 0 ? "today" : age + " day(s) ago"}${daysLeft !== null && !newMonth ? ` · this month ends ${esc(UM.cycle_end)} (${daysLeft} day(s) left)` : ""}.${guess && !newMonth ? ` The “≈” bars are an <b>estimate</b>: the last real number plus the daily pace since then.${esc(rateNote)} Press “Update the numbers” any time to put in the real ones.` : ""}${stale ? ` <b>These real numbers are ${age} days old, so the estimate may be far off — please update them.</b>` : ""}</p>`;
       if (stale) out.worst = Math.max(out.worst, 0.7);
