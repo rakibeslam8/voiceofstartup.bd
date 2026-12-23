@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:06:00 GMT</lastBuildDate>
+    <item>
+      <title>সাইবার হামলায় ক্ষতির হিসাব চেয়ে বাংলাদেশ ব্যাংকের চিঠি</title>
+      <link>https://www.voiceofstartup.bd/read/post-my0mdfaxoim</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my0mdfaxoim</guid>
+      <pubDate>Wed, 23 Dec 2026 21:06:00 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>নিরীক্ষা দল গঠনের নির্দেশ</description>
+    </item>
     <item>
       <title>জেনসেন হুয়াং কেলেঙ্কারিতে এনভিডিয়ার ক্রেডিট রেটিং কমাল এসঅ্যান্ডপি</title>
       <link>https://www.voiceofstartup.bd/read/s-p-downgrades-nvidia-credit-rating-over-huang-scandal</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>মূল্যস্ফীতি কমার লক্ষণ দেখা দেওয়ায় ছয় মাসের মধ্যে দ্বিতীয়বারের মতো নীতি সুদহার ০.৫ শতাংশ পয়েন্ট কমিয়ে ৯ শতাংশ করেছে বাংলাদেশ ব্যাংক। নতুন হার কার্যকর হবে ৩ জানুয়ারি থেকে।</description>
-    </item>
-    <item>
-      <title>মূল্যস্ফীতি ৮ শতাংশের কাছাকাছি থাকতে নীতি সুদহার কমানো অপরিণত সিদ্ধান্ত: আহসান মনসুর</title>
-      <link>https://www.voiceofstartup.bd/read/policy-rate-cut-premature-with-inflation-near-8-ahsan-mansur</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/policy-rate-cut-premature-with-inflation-near-8-ahsan-mansur</guid>
-      <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সাবেক গভর্নর বলেছেন, এই পদক্ষেপে মূল্যস্ফীতি নিয়ন্ত্রণের উদ্যোগ দুর্বল হতে পারে এবং বিনিময় হারের ওপর আরও চাপ তৈরি হতে পারে।</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:06:00 GMT</lastBuildDate>
+    <item>
+      <title>Bangladesh Bank&#39;s letter asking for an account of the damage caused by the cyber attack</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-my0mdfaxoim</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my0mdfaxoim</guid>
+      <pubDate>Wed, 23 Dec 2026 21:06:00 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Instructions for formation of audit team</description>
+    </item>
     <item>
       <title>S&amp;P downgrades Nvidia credit rating over Huang scandal</title>
       <link>https://www.voiceofstartup.bd/en/read/s-p-downgrades-nvidia-credit-rating-over-huang-scandal</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bangladesh Bank lowers key lending benchmark to 9% as inflation eases</description>
-    </item>
-    <item>
-      <title>Policy rate cut premature with inflation near 8%: Ahsan Mansur</title>
-      <link>https://www.voiceofstartup.bd/en/read/policy-rate-cut-premature-with-inflation-near-8-ahsan-mansur</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/policy-rate-cut-premature-with-inflation-near-8-ahsan-mansur</guid>
-      <pubDate>Wed, 23 Dec 2026 14:40:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Former governor says the move could weaken inflation control and put further pressure on the exchange rate.</description>
     </item>
   </channel>
 </rss>
