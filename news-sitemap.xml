@@ -2794,26 +2794,4 @@
       <news:title>Rehab&#39;s five-day housing fair begins on Thursday</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/unpaid-farm-work-averages-tk-77-000-a-year-per-woman-cpd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:04:06.064Z</news:publication_date>
-      <news:title>অবৈতনিক খামারের কাজের গড় প্রতি মহিলা প্রতি বছরে ৭৭,০০০ টাকা: CPD</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/unpaid-farm-work-averages-tk-77-000-a-year-per-woman-cpd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:04:06.064Z</news:publication_date>
-      <news:title>Unpaid farm work averages Tk 77,000 a year per woman: CPD</news:title>
-    </news:news>
-  </url>
 </urlset>
