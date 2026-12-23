@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my0exw96cse</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:38:00.158Z</news:publication_date>
+      <news:title>বাংলাদেশকে প্রায় ৩৮ কোটি ডলার দিচ্ছে বিশ্বব্যাংক, খরচ কোথায় হবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my0exw96cse</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:38:00.158Z</news:publication_date>
+      <news:title>The World Bank is giving about 380 million dollars to Bangladesh, where will it be spent?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my0eva5fbxm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:38:00.158Z</news:publication_date>
+      <news:title>আরও সাইবার হামলার শঙ্কা, ঘরে নগদ অর্থ রাখার পরামর্শ ইউরোপে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my0eva5fbxm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:38:00.158Z</news:publication_date>
+      <news:title>Fears of more cyber attacks, Europe advises to keep cash at home</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my0du0cwezj</loc>
     <news:news>
       <news:publication>
@@ -4596,50 +4640,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T18:02:06.269Z</news:publication_date>
       <news:title>Hope is back, now new year must deliver</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/krishi-bank-customers-lose-about-tk-3cr-in-cyberattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:35:06.033Z</news:publication_date>
-      <news:title>সাইবার আক্রমণে কৃষি ব্যাংকের গ্রাহকরা প্রায় ৩ কোটি টাকা হারান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/krishi-bank-customers-lose-about-tk-3cr-in-cyberattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:35:06.033Z</news:publication_date>
-      <news:title>Krishi Bank customers lose about Tk 3cr in cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-risk-of-cyber-attacks-is-not-limited-to-technical-infrastructure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:34:05.698Z</news:publication_date>
-      <news:title>সাইবার হামলার ঝুঁকি শুধু প্রযুক্তিগত অবকাঠামোতেই সীমাবদ্ধ থাকে না</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-risk-of-cyber-attacks-is-not-limited-to-technical-infrastructure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:34:05.698Z</news:publication_date>
-      <news:title>The risk of cyber attacks is not limited to technical infrastructure</news:title>
     </news:news>
   </url>
 </urlset>
