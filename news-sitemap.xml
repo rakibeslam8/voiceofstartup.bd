@@ -2816,26 +2816,4 @@
       <news:title>Over half of eligible poor households miss out on women’s benefits: BBS</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/banks-expect-to-resume-limited-digital-services-within-2-3-days-amid-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:37:00.000Z</news:publication_date>
-      <news:title>এআই সাইবারট্যাকের ভয়ে ব্যাঙ্কগুলি ২-৩ দিনের মধ্যে সীমিত ডিজিটাল পরিষেবাগুলি পুনরায় চালু করার আশা করছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/banks-expect-to-resume-limited-digital-services-within-2-3-days-amid-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:37:00.000Z</news:publication_date>
-      <news:title>Banks expect to resume limited digital services within 2-3 days amid AI cyberattack fears</news:title>
-    </news:news>
-  </url>
 </urlset>
