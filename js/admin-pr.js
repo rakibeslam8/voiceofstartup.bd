@@ -143,8 +143,11 @@ window.VOSB_ADMIN_PR = function (X) {
     const paidSum = rows.filter((o) => o.pay_status === "verified" && o.kind !== "free").reduce((n, o) => n + Number(o.amount || 0), 0);
     const waiting = rows.filter((o) => o.pay_status === "pending").length, quotes = rows.filter((o) => o.kind === "quote" && o.amount == null && o.status === "new").length;
     const pre = window.VOSB_PR_OPEN || {}; window.VOSB_PR_OPEN = null;
-    const st = { q: pre.q || "", s: "all", p: "all", v: "all", m: "orders" }, keepMode = pre.mode || view._prm || "orders";
+    const st = { q: pre.q || "", s: "all", p: "all", v: "all", m: "orders", d: "all" }, keepMode = pre.mode || view._prm || "orders";
     const svcNames = [...new Map(rows.concat(drafts).map((o) => [o.service_key, o.service_name_en])).entries()];
+    const dT = dhakaToday(), dN = new Date(Date.now() + 6 * 3600e3 + 86400e3).toISOString().slice(0, 10);
+    const dueOn = (o, day) => !["delivered", "cancelled", "rejected"].includes(o.status) && (bks[o.id] || []).some((b) => b.day === day);
+    const cT = rows.filter((o) => dueOn(o, dT)).length, cN = rows.filter((o) => dueOn(o, dN)).length;
     view.innerHTML = head("PR orders", `<span class="exp-row"><button type="button" class="b b-line b-sm" data-exp="pr_clients" data-act="1" title="Clients with an order that is not cancelled or rejected">⬇ Active clients (CSV)</button><button type="button" class="b b-line b-sm" data-exp="pr_clients" data-act="0">⬇ All clients (CSV)</button><button type="button" class="b b-line b-sm" data-exp="pr_drafts" data-act="0" title="People who started an order but did not submit it (name, e-mail, phone)">⬇ Not submitted (CSV)</button></span>`) + tabs("orders") + `
       <div class="tiles">
         <div class="tile r"><small>Payments to verify</small><b>${fmtN(waiting)}</b></div>
@@ -154,6 +157,10 @@ window.VOSB_ADMIN_PR = function (X) {
         <div class="tile"><small>Not submitted</small><b>${fmtN(drafts.length)}</b></div>
       </div>
       <div class="exp-row pr-mode" role="tablist" aria-label="Orders or unsubmitted forms"><button type="button" class="b b-sm b-orange" data-m="orders" role="tab" aria-selected="true">Orders <span class="muted-w">${fmtN(rows.length)}</span></button><button type="button" class="b b-sm b-line" data-m="drafts" role="tab" aria-selected="false">Not submitted <span class="muted-w">${fmtN(drafts.length)}</span></button></div>
+      <div class="exp-row pr-mode" id="pubrow" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0" role="group" aria-label="Posts to publish soon"><span class="muted-w" style="align-self:center">📅 To publish:</span>
+        <button type="button" class="b b-sm b-line" data-d="today" title="Orders not yet delivered with a publish date of today (Dhaka)">Today <span class="muted-w">${fmtN(cT)}</span></button>
+        <button type="button" class="b b-sm b-line" data-d="tomorrow" title="Orders not yet delivered with a publish date of tomorrow (Dhaka)">Tomorrow <span class="muted-w">${fmtN(cN)}</span></button>
+        <button type="button" class="b b-sm b-orange" data-d="all">All dates</button></div>
       <div class="msg info">bKash “Send Money” cannot be confirmed automatically: open your bKash app/SMS, find the TrxID shown below with the same amount, then press <b>Verify</b>. For quote orders, press <b>Manage</b> and type the price — the buyer is notified and can pay from their “My orders” page.</div>
       <div class="co-filters pr-filters"><input class="inp" id="q" type="search" placeholder="Search order no., brand, name, phone, e-mail, TrxID…" aria-label="Search" autocomplete="off" value="${esc(st.q)}">
         <select class="sel" id="fs" aria-label="Order status"><option value="all">All statuses</option>${ORD_ST.map((s) => `<option value="${s}">${ORD_L[s]}</option>`).join("")}</select>
@@ -178,10 +185,10 @@ window.VOSB_ADMIN_PR = function (X) {
     const paint = () => {
       if (st.m === "drafts") return paintDrafts();
       const q = st.q.toLowerCase();
-      const l = rows.filter((o) => (st.s === "all" || o.status === st.s) && (st.p === "all" || o.pay_status === st.p) && (st.v === "all" || o.service_key === st.v)
+      const l = rows.filter((o) => (st.s === "all" || o.status === st.s) && (st.p === "all" || o.pay_status === st.p) && (st.v === "all" || o.service_key === st.v) && (st.d === "all" || dueOn(o, st.d === "today" ? dT : dN))
         && (!q || [o.order_no, o.user_email, o.trx_id, o.sender_msisdn, o.brief && o.brief.brand, o.brief && o.brief.name, o.brief && o.brief.phone, o.brief && o.brief.email].some((x) => (x || "").toLowerCase().includes(q))))
         .sort((a, b) => rank(a) - rank(b) || (b.created_at || "").localeCompare(a.created_at || ""));
-      $("#cnt", view).textContent = `${l.length} order${l.length === 1 ? "" : "s"}`;
+      $("#cnt", view).textContent = `${l.length} order${l.length === 1 ? "" : "s"}${st.d === "all" ? "" : " to publish " + st.d + " (not yet delivered)"}`;
       $("#list", view).innerHTML = l.length ? l.map((o) => {
         const br = o.brief || {}, quote = o.kind === "quote" && o.amount == null;
         const amt = quote ? `<span class="pill pr-pending">Needs price</span>` : o.kind === "free" ? pill("verified", "Free campaign") : o.kind === "subscription" ? pill("verified", "In subscription") : `${esc(bdt(o.amount))}`;
@@ -197,7 +204,12 @@ window.VOSB_ADMIN_PR = function (X) {
     $$("[data-m]", view).forEach((b) => b.addEventListener("click", () => {
       st.m = view._prm = b.dataset.m;
       $$("[data-m]", view).forEach((x) => { const on = x === b; x.classList.toggle("b-orange", on); x.classList.toggle("b-line", !on); x.setAttribute("aria-selected", on ? "true" : "false"); });
-      $("#fs", view).style.display = $("#fp", view).style.display = st.m === "drafts" ? "none" : "";
+      $("#fs", view).style.display = $("#fp", view).style.display = $("#pubrow", view).style.display = st.m === "drafts" ? "none" : "";
+      paint();
+    }));
+    $$("[data-d]", view).forEach((b) => b.addEventListener("click", () => {
+      st.d = b.dataset.d === st.d && st.d !== "all" ? "all" : b.dataset.d;
+      $$("[data-d]", view).forEach((x) => { const on = x.dataset.d === st.d; x.classList.toggle("b-orange", on); x.classList.toggle("b-line", !on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
       paint();
     }));
     $("#fs", view).addEventListener("change", (e) => { st.s = e.target.value; paint(); });
