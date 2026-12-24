@@ -1049,12 +1049,12 @@
 
   /* ---------------- editor ---------------- */
   const BLANK = () => ({
-    id: null, slug: "", slugTouched: false, category: "funding", status: "draft", publish_at: nowLocalInput(), featured: false,
+    id: null, slug: "", slugTouched: false, category: "funding", status: "draft", publish_at: nowLocalInput(), featured: false, top_pin_hours: null,
     title_bn: "", title_en: "", excerpt_bn: "", excerpt_en: "", body_bn: "", body_en: "",
     source: "VOSB", source_url: "", author: "VOSB Desk", image_url: "", image_alt: "", image_alt_bn: "", image_alt_en: "",
     auto_translated_bn: false, auto_translated_en: false,
   });
-  const FIELDS = ["category", "publish_at", "featured", "title_bn", "title_en", "excerpt_bn", "excerpt_en", "body_bn", "body_en", "source", "source_url", "author", "image_url", "image_alt_bn", "image_alt_en", "slug"];
+  const FIELDS = ["category", "publish_at", "featured", "top_pin_hours", "title_bn", "title_en", "excerpt_bn", "excerpt_en", "body_bn", "body_en", "source", "source_url", "author", "image_url", "image_alt_bn", "image_alt_en", "slug"];
 
   async function viewEditor(view, idOrNew) {
     let ed = BLANK();
@@ -1134,7 +1134,7 @@
             <div class="fld"><label for="f-srcu">Source link <span class="hint">(optional)</span></label><input class="inp" id="f-srcu" type="url" placeholder="https://…" inputmode="url"></div>
             <div class="fld"><label for="f-au">Author</label><input class="inp" id="f-au" maxlength="80"></div>
             <label class="chk"><input type="checkbox" id="f-feat"> ★ Show as top story on homepage</label>
-            <p class="hint" style="margin:-4px 0 0 26px">When you turn this on, the article holds the homepage top story for 20 hours. After that the automatic top story rules continue as usual.</p>
+            <div id="f-feath-w" class="fld" style="margin:-2px 0 0 26px;display:none"><label for="f-feath">Stay as top story for (hours)</label><input class="inp" id="f-feath" type="number" min="1" max="720" step="1" inputmode="numeric" style="max-width:120px"><span class="hint">Any number of hours (1–720). Use what the customer ordered; customers can order up to 20. When the time ends, the automatic top story rules continue as usual. Changing it later keeps the same start time.</span></div>
           </div>
           <div class="card">
             <h2>Web address</h2>
@@ -1153,7 +1153,7 @@
       if (ed.source && !SOURCES.includes(ed.source)) $f("f-src").insertAdjacentHTML("beforeend", `<option>${esc(ed.source)}</option>`);
       if (window.VOSB_ENH_SELECT) window.VOSB_ENH_SELECT($f("f-cat"));
       $f("f-cat").value = ed.category; $f("f-date").value = ed.publish_at; $f("f-src").value = ed.source || "VOSB";
-      $f("f-srcu").value = ed.source_url; $f("f-au").value = ed.author; $f("f-feat").checked = ed.featured; $f("f-slug").value = ed.slug;
+      $f("f-srcu").value = ed.source_url; $f("f-au").value = ed.author; $f("f-feat").checked = ed.featured; $f("f-feath").value = ed.top_pin_hours || 20; $f("f-feath-w").style.display = ed.featured ? "" : "none"; $f("f-slug").value = ed.slug;
     }
     function fillLang() {
       $$("#lt button").forEach((b) => { b.classList.toggle("on", b.dataset.l === tab); b.classList.toggle("has", !!(ed["title_" + b.dataset.l] || ed["body_" + b.dataset.l])); b.setAttribute("aria-selected", b.dataset.l === tab); });
@@ -1219,7 +1219,8 @@
     $f("f-src").onchange = (e) => set("source", e.target.value);
     $f("f-srcu").oninput = (e) => set("source_url", e.target.value.trim());
     $f("f-au").oninput = (e) => set("author", e.target.value);
-    $f("f-feat").onchange = (e) => set("featured", e.target.checked);
+    $f("f-feat").onchange = (e) => { set("featured", e.target.checked); $f("f-feath-w").style.display = e.target.checked ? "" : "none"; };
+    $f("f-feath").oninput = (e) => { const n = Math.round(Number(e.target.value)); set("top_pin_hours", n >= 1 && n <= 720 ? n : null); };
     $f("f-alt").oninput = (e) => { set("image_alt_" + tab, e.target.value); touched[tab] = true; };
     $f("f-slug").oninput = (e) => { ed.slugTouched = true; set("slug", e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, "-").replace(/-{2,}/g, "-")); slugUrl(); };
     $f("f-slug").onblur = () => { ed.slug = ed.slug.replace(/^-+|-+$/g, ""); $f("f-slug").value = ed.slug; slugUrl(); };
@@ -1473,7 +1474,7 @@
       }
       ed.slug = slug; $f("f-slug").value = slug; slugUrl();
       const row = {
-        slug, category: ed.category, status, publish_at: fromLocalInput(ed.publish_at), featured: ed.featured,
+        slug, category: ed.category, status, publish_at: fromLocalInput(ed.publish_at), featured: ed.featured, top_pin_hours: ed.top_pin_hours >= 1 && ed.top_pin_hours <= 720 ? ed.top_pin_hours : (ed.featured ? 20 : null),
         title_bn: ed.title_bn.trim(), title_en: ed.title_en.trim(), excerpt_bn: ed.excerpt_bn.trim(), excerpt_en: ed.excerpt_en.trim(),
         body_bn: ed.body_bn, body_en: ed.body_en,
         source: ed.source === "Other" ? "Other" : ed.source, source_url: ed.source_url || null, author: ed.author.trim() || "VOSB Desk",
