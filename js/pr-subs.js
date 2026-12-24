@@ -53,6 +53,16 @@
   /* ---------- helpers ---------- */
   const unl = (i) => i.qty == null;   // no number = unlimited
   const worth = (pl) => ((pl.items || []).some(unl) ? 0 : (pl.items || []).reduce((a, i) => a + (Number(i.price) > 0 ? Number(i.price) * i.qty : 0), 0));
+  /* "Company listing for funding" is shown as a ✓ benefit line (not as a numbered item); the plan still stores it as an item so the member can claim the free code */
+  const FL = "funding_listing";
+  const perkLi = (t) => `<li class="perk"><i aria-hidden="true">✓</i><span>${P().esc(t)}</span></li>`;
+  const listingLine = (i) => {
+    const { T, nd, money } = P(), fee = Number((S.cfg || {}).listing_fee) || 0, q = i.qty == null ? 0 : Number(i.qty), n = nd(q);
+    const bn = q ? `${n}টি কোম্পানি ফান্ডিংয়ের জন্য ফ্রি লিস্টিং` : "ফান্ডিংয়ের জন্য কোম্পানি লিস্টিং ফ্রি", en = q ? `${q} company listing${q > 1 ? "s" : ""} for funding — free` : "Company listings for funding — free";
+    return perkLi(T(bn + (fee ? ` (সাধারণ মূল্য ${money(fee)})` : ""), en + (fee ? ` (normally ${money(fee)})` : "")));
+  };
+  const itemsLi = (pl) => (pl.items || []).filter((i) => i.svc !== FL).map((i) => `<li><i aria-hidden="true">${P().esc(i.icon || "📣")}</i><span><b>${qtxt(i)}</b> ${P().esc(P().T(i.name_bn, i.name_en))}</span></li>`).join("")
+    + (pl.items || []).filter((i) => i.svc === FL).map(listingLine).join("");
   const qtxt = (i) => (unl(i) ? P().T("আনলিমিটেড", "Unlimited") : P().nd(i.qty));
   const myFor = (key) => (S.my || []).find((x) => x.plan_key === key && ALIVE.includes(x.status));
   const svcName = (k, m) => { const p = P(), s = p.svcByKey(k) || (m && m[k]); return s ? p.T(s.name_bn, s.name_en) : k; };
@@ -82,7 +92,7 @@
     const { T, esc, money, nd } = P();
     const w = worth(pl), save = w > pl.price && w > 0 ? Math.round((1 - pl.price / w) * 100) : 0;
     const mine = myFor(pl.key), out = pl.seats != null && pl.seats_left === 0 && !mine;
-    const items = (pl.items || []).map((i) => `<li><i aria-hidden="true">${esc(i.icon || "📣")}</i><span><b>${qtxt(i)}</b> ${esc(T(i.name_bn, i.name_en))}</span></li>`).join("");
+    const items = itemsLi(pl);
     const perks = (pl.perks || []).map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("");
     const badge = T(pl.badge_bn, pl.badge_en);
     const seats = pl.seats == null ? "" : out ? `<span class="pr-badge out">${T("সব সিট শেষ", "Sold out")}</span>` : `<span class="pr-badge ${pl.seats_left <= 3 ? "hot" : "cal"}">${pl.seats_left <= 3 ? "🔥 " : ""}${T(`${nd(pl.seats_left)}টি সিট বাকি`, `${pl.seats_left} seat${pl.seats_left === 1 ? "" : "s"} left`)}</span>`;
@@ -273,7 +283,7 @@
     if (pl.seats != null && pl.seats_left === 0) { root().innerHTML = gone(["এই প্ল্যানের সব সিট এখন নেওয়া হয়ে গেছে।", "All seats of this plan are taken right now."]); return; }
     if (!st.o || !st.o.sub || st.o.subKey !== "plan:" + key) st.o = newSubForm(pl);
     const o = st.o, mo = o.months || 1, list = (Number(pl.price) || 0) * mo, price = monthsPrice(pl, mo), bdisc = Math.max(0, list - price), disc = o.applied && o.quote ? Number(o.quote.discount) || 0 : 0, net = Math.max(0, price - disc);
-    const items = (pl.items || []).map((i) => `<li><i aria-hidden="true">${esc(i.icon || "📣")}</i><span><b>${qtxt(i)}</b> ${esc(T(i.name_bn, i.name_en))}</span></li>`).join("") + (pl.perks || []).map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("");
+    const items = itemsLi(pl) + (pl.perks || []).map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("");
     root().innerHTML = `<div class="pr-back"><a href="#subscription">← ${T("মাসিক প্ল্যান", "Monthly plans")}</a></div>
       <div class="pr-order">
         <form class="pr-form ac-card ac-form" id="pr-form" novalidate autocomplete="on">
