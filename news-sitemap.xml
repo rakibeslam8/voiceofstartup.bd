@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/acc-sought-release-of-663-s-alam-bank-accounts-what-do-the-rules-allow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:07:06.188Z</news:publication_date>
+      <news:title>এস আলমের ৬৬৩টি ব্যাংক হিসাব খালাস চেয়েছে দুদক। নিয়ম কি অনুমতি দেয়?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/acc-sought-release-of-663-s-alam-bank-accounts-what-do-the-rules-allow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:07:06.188Z</news:publication_date>
+      <news:title>ACC sought release of 663 S Alam bank accounts. What do the rules allow?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/digital-banking-to-remain-partly-restricted-until-full-cyber-clearance</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:06:07.265Z</news:publication_date>
+      <news:title>সম্পূর্ণ সাইবার ক্লিয়ারেন্স না হওয়া পর্যন্ত ডিজিটাল ব্যাংকিং আংশিকভাবে সীমাবদ্ধ থাকবে: বিবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/digital-banking-to-remain-partly-restricted-until-full-cyber-clearance</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:06:07.265Z</news:publication_date>
+      <news:title>Digital banking to remain partly restricted until full cyber clearance: BB</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bsec-chairman-masud-khan-got-the-rank-of-senior-secretary</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:05:09.609Z</news:publication_date>
+      <news:title>সিনিয়র সচিবের পদমর্যাদা পেলেন বিএসইসির চেয়ারম্যান মাসুদ খান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsec-chairman-masud-khan-got-the-rank-of-senior-secretary</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:05:09.609Z</news:publication_date>
+      <news:title>BSEC Chairman Masud Khan got the rank of Senior Secretary</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/angan-seeks-comfort</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:04:10.005Z</news:publication_date>
+      <news:title>স্বাচ্ছন্দ্যের খোঁজে অঙ্গন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/angan-seeks-comfort</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:04:10.005Z</news:publication_date>
+      <news:title>Angan seeks comfort</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/animal-testing-and-slaughtering-matching-fresh-fish-and-meat</loc>
     <news:news>
       <news:publication>
@@ -4970,50 +5058,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T09:32:08.047Z</news:publication_date>
       <news:title>12 Bank investigation started, central bank will check whether the customer&#39;s money has been stolen or not</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/online-banking-has-been-re-introduced-by-some-banks-with-reduced-trans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:06:06.405Z</news:publication_date>
-      <news:title>অনলাইন ব্যাংকিং আবার চালু করেছে কয়েকটি ব্যাংক, লেনদেনের সীমা কমেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/online-banking-has-been-re-introduced-by-some-banks-with-reduced-trans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:06:06.405Z</news:publication_date>
-      <news:title>Online banking has been re-introduced by some banks, with reduced transaction limits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/openai-launches-voyager-an-ai-program-for-select-partners</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:04:04.786Z</news:publication_date>
-      <news:title>OpenAI Voyager চালু করেছে, নির্বাচিত অংশীদারদের জন্য একটি এআই প্রোগ্রাম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/openai-launches-voyager-an-ai-program-for-select-partners</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:04:04.786Z</news:publication_date>
-      <news:title>OpenAI launches Voyager, an AI program for select partners</news:title>
     </news:news>
   </url>
 </urlset>
