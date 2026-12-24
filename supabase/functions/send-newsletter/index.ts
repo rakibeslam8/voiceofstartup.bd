@@ -99,6 +99,15 @@ async function sendMany(S, msgs, fetchFn) {
   return { results };
 }
 
+/* Test / preview mails (one message): if the provider has a short problem (429 or 5xx, e.g. Brevo's own outage shows as "522"),
+   wait a moment and try once more, then give a plain message instead of the raw provider error. Real newsletter sends have their own retry loop below. */
+const PROVIDER_BUSY = "Our mail provider (" + "Brevo" + ") is having a problem on its side right now, so this mail could not be sent. Nothing is wrong with your newsletter or settings. Please try again in a few minutes.";
+async function sendOneWithRetry(S, msg, fetchFn) {
+  let out = await sendMany(S, [msg], fetchFn);
+  if (out.rate) { await sleep(3000); out = await sendMany(S, [msg], fetchFn); }
+  return out;
+}
+
 /* The owner asked (21 Dec 2026) that no subscriber mail says "you subscribed". Older saved drafts, or an admin page that is still open with an old script,
    may still carry those two lines, so they are removed here at send time as well (the unsubscribe link and contact line stay). */
 const NO_SUBSCRIBED_LINES = /[^<>]*নিউজলেটার সাবস্ক্রাইব করেছেন[^<>]*<br>\s*You are receiving this email because you subscribed on voiceofstartup\.bd\.<br>\s*/g;
@@ -151,8 +160,9 @@ export async function handle(req, deps) {
     const subject = "[TEST] " + String(body.subject || "").slice(0, 190);
     const unsub = `${S.origin}/unsubscribe`;
     const html = fill(String(body.html || ""), { UNSUB_URL: unsub, EMAIL: to });
-    const { results, fatal, error } = await sendMany(S, [{ to, subject, html, unsub }], fetchFn);
+    const { results, fatal, error, rate } = await sendOneWithRetry(S, { to, subject, html, unsub }, fetchFn);
     if (fatal) return json({ ok: false, error: "provider_rejected", message: fatal });
+    if (rate) return json({ ok: false, error: "provider_busy", message: PROVIDER_BUSY, detail: String(error || "").slice(0, 80) });
     const r = results[0];
     return r && r.ok ? json({ ok: true }) : json({ ok: false, error: "send_failed", message: (r && r.error) || error || "Could not send" });
   }
@@ -167,8 +177,9 @@ export async function handle(req, deps) {
     const subject = "[PREVIEW] " + String(body.subject || "").slice(0, 180);
     const unsub = `${S.origin}/unsubscribe`;
     const html = fill(String(body.html || "").slice(0, 200000), { UNSUB_URL: unsub, EMAIL: to });
-    const { results, fatal, error } = await sendMany(S, [{ to, subject, html, unsub }], fetchFn);
+    const { results, fatal, error, rate } = await sendOneWithRetry(S, { to, subject, html, unsub }, fetchFn);
     if (fatal) return json({ ok: false, error: "provider_rejected", message: fatal });
+    if (rate) return json({ ok: false, error: "provider_busy", message: PROVIDER_BUSY, detail: String(error || "").slice(0, 80) });
     const r = results[0];
     return r && r.ok ? json({ ok: true, to }) : json({ ok: false, error: "send_failed", message: (r && r.error) || error || "Could not send" });
   }
