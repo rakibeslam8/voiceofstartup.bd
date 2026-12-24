@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:36:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:42:06 GMT</lastBuildDate>
+    <item>
+      <title>Govt to cut tax on cashew imports by over two-thirds</title>
+      <link>https://www.voiceofstartup.bd/en/read/govt-to-cut-tax-on-cashew-imports-by-over-two-thirds</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/govt-to-cut-tax-on-cashew-imports-by-over-two-thirds</guid>
+      <pubDate>Thu, 24 Dec 2026 19:42:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The government has decided to cut total taxes on imported raw cashew nuts to about 8 percent from nearly 28 percent to help local processors compete and encourage processing at home.</description>
+    </item>
+    <item>
+      <title>BRAC Bank wins remittance award for third consecutive year</title>
+      <link>https://www.voiceofstartup.bd/en/read/brac-bank-wins-remittance-award-for-third-consecutive-year</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/brac-bank-wins-remittance-award-for-third-consecutive-year</guid>
+      <pubDate>Thu, 24 Dec 2026 19:41:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>BRAC Bank has won the Remittance Award from the Ministry of Expatriates’ Welfare and Overseas Employment for the third consecutive year, in recognition of its contribution to increasing remittance inflows through formal banking channels.</description>
+    </item>
     <item>
       <title>BSEC approves gold, silver, palm oil for commodity futures trading</title>
       <link>https://www.voiceofstartup.bd/en/read/bsec-approves-gold-silver-palm-oil-for-commodity-futures-trading</link>
@@ -230,22 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 13:32:06 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>OpenAI will tighten controls before resuming internal use of an experimental AI model whose agents built a virtual world for a group wedding.</description>
-    </item>
-    <item>
-      <title>Dutch court orders Meta to halt sales of smart glasses in the Netherlands</title>
-      <link>https://www.voiceofstartup.bd/en/read/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherla</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherla</guid>
-      <pubDate>Thu, 24 Dec 2026 13:03:05 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Meta, in a statement, said it fundamentally disagreed with the decision, which was &quot;based on an incorrect assessment of how our products and privacy protections work&quot;, and that it would appeal.</description>
-    </item>
-    <item>
-      <title>New book on how to use AI properly</title>
-      <link>https://www.voiceofstartup.bd/en/read/a-book-on-techniques-for-using-ai-properly</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/a-book-on-techniques-for-using-ai-properly</guid>
-      <pubDate>Thu, 24 Dec 2026 13:02:07 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>The book explains the benefits of AI and teaches readers how to give it clear instructions.</description>
     </item>
   </channel>
 </rss>
