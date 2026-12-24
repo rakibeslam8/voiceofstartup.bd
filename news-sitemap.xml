@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-third-quarter-gdp-growth-unrevised-at-4-3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:36:08.017Z</news:publication_date>
+      <news:title>মার্কিন তৃতীয় ত্রৈমাসিক জিডিপি প্রবৃদ্ধি অসংশোধিত ৪.৩%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-third-quarter-gdp-growth-unrevised-at-4-3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:36:08.017Z</news:publication_date>
+      <news:title>US third-quarter GDP growth unrevised at 4.3%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:35:05.423Z</news:publication_date>
+      <news:title>ওয়াল সেন্ট এনভিডিয়াতে উচ্চতর শেষ হয় কিন্তু মুদ্রাস্ফীতির ডেটা সতর্কতা জারি করে বলে বাণিজ্য বিচ্ছিন্ন হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:35:05.423Z</news:publication_date>
+      <news:title>Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-housing-sector-is-expected-to-recover-from-the-stagnation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:34:09.361Z</news:publication_date>
+      <news:title>স্থবিরতা কাটিয়ে আবাসন খাতের ঘুরে দাঁড়ানোর প্রত্যাশা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-housing-sector-is-expected-to-recover-from-the-stagnation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:34:09.361Z</news:publication_date>
+      <news:title>The housing sector is expected to recover from the stagnation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/a-cut-in-policy-rates-is-a-positive-message-for-traders</loc>
     <news:news>
       <news:publication>
@@ -4904,50 +4970,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:03:18.618Z</news:publication_date>
       <news:title>Can AI break the security lock of your money in the bank?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/radisson-blu-dhaka-water-garden-offers-festive-dining-experiences</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:35:04.018Z</news:publication_date>
-      <news:title>রেডিসন ব্লু ঢাকা ওয়াটার গার্ডেন উৎসবমুখর খাবারের অভিজ্ঞতা প্রদান করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/radisson-blu-dhaka-water-garden-offers-festive-dining-experiences</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:35:04.018Z</news:publication_date>
-      <news:title>Radisson Blu Dhaka Water Garden offers festive dining experiences</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/crowne-plaza-dhaka-gulshan-plans-christmas-celebrations-with-festive-d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:34:08.655Z</news:publication_date>
-      <news:title>ক্রাউন প্লাজা ঢাকা গুলশান উৎসবমুখর ডাইনিং, টেকসই উদ্যোগ নিয়ে বড়দিন উদযাপনের পরিকল্পনা করেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/crowne-plaza-dhaka-gulshan-plans-christmas-celebrations-with-festive-d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:34:08.655Z</news:publication_date>
-      <news:title>Crowne Plaza Dhaka Gulshan plans Christmas celebrations with festive dining, sustainability initiative</news:title>
     </news:news>
   </url>
 </urlset>
