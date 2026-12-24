@@ -5258,26 +5258,4 @@
       <news:title>BB to bring all banks under asset quality review</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/free-fire-announces-bangladesh-super-league</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:34:03.360Z</news:publication_date>
-      <news:title>বাংলাদেশ সুপার লিগ ঘোষণা করেছে ফ্রি ফায়ার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/free-fire-announces-bangladesh-super-league</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:34:03.360Z</news:publication_date>
-      <news:title>Free Fire announces Bangladesh Super League</news:title>
-    </news:news>
-  </url>
 </urlset>
