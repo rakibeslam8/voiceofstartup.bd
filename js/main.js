@@ -108,6 +108,18 @@
   const formatDateTime = (iso) => bnDigits(
     toDate(iso).toLocaleString(lang === "bn" ? "bn-BD" : "en-GB", { timeZone: "Asia/Dhaka", year: "numeric", month: "long", day: "numeric", hour: "numeric", minute: "2-digit", hour12: true }));
 
+
+  /* "14 minutes ago" on news cards (24 Dec 2026): under 1 hour -> minutes, under 24 hours -> hours, older -> the date. Worked out in the browser, so cached pages never go stale. */
+  const ago = (iso) => {
+    if (!iso || /^\d{4}-\d{2}-\d{2}$/.test(iso)) return formatDate(iso);
+    const sec = Math.floor((Date.now() - toDate(iso).getTime()) / 1000);
+    if (!(sec >= 0) || sec >= 86400) return formatDate(iso);
+    if (sec < 60) return T("এইমাত্র", "Just now");
+    if (sec < 3600) { const m = Math.floor(sec / 60); return T(bnDigits(m) + " মিনিট আগে", m + " min ago"); }
+    const h = Math.floor(sec / 3600); return T(bnDigits(h) + " ঘণ্টা আগে", h + (h === 1 ? " hour ago" : " hours ago"));
+  };
+  setInterval(() => { if (document.hidden) return; document.querySelectorAll("[data-ago]").forEach((el) => { const t = ago(el.getAttribute("data-ago")); if (el.textContent !== t) el.textContent = t; }); }, 60000);
+
   /* ---------- Header / footer ---------- */
   // "Topics" drop-down: every topic page is linked from the main menu (plain <details>, works without JS)
   function topicsMenu(page) {
@@ -366,7 +378,7 @@
         <div class="post-meta"><span class="badge">${esc(pick(c))}</span><span class="badge verified">✔ ${esc(p.source)}</span></div>
         <h3>${esc(pick(p.title))}</h3>
         <p>${esc(pick(p.excerpt))}</p>
-        <div class="post-foot"><span class="post-date">${formatDate(p.date)}</span><span class="post-go">${T("পড়ুন", "Read")} <i aria-hidden="true">→</i></span></div>
+        <div class="post-foot"><span class="post-date" data-ago="${p.date}">${ago(p.date)}</span><span class="post-go">${T("পড়ুন", "Read")} <i aria-hidden="true">→</i></span></div>
       </div></a>`;
   }
 
@@ -378,7 +390,7 @@
         <div class="post-meta"><span class="badge top">★ ${label || T("প্রধান খবর", "Top story")}</span><span class="badge">${esc(pick(c))}</span><span class="badge verified">✔ ${esc(p.source)}</span></div>
         <h3>${esc(pick(p.title))}</h3>
         <p>${esc(pick(p.excerpt))}</p>
-        <div class="post-foot"><span class="post-date">${formatDate(p.date)}</span><span class="post-go">${T("পুরো খবর পড়ুন", "Read the full story")} <i aria-hidden="true">→</i></span></div>
+        <div class="post-foot"><span class="post-date" data-ago="${p.date}">${ago(p.date)}</span><span class="post-go">${T("পুরো খবর পড়ুন", "Read the full story")} <i aria-hidden="true">→</i></span></div>
       </div></a>`;
   }
 
@@ -465,22 +477,22 @@
     const c = catOf(p.cat) || C.categories[0];
     const img = p.image ? `<div class="pt-img has-img">${coverImg(p, lead)}</div>` : coverBox(p, "pt-img");
     return `<a class="pt${lead ? " pt-lead" : ""}" href="${readUrl(p)}">${img}
-      <div class="pt-body"><span class="pt-cat">${esc(pick(c))}</span><h3>${esc(pick(p.title))}</h3>${lead ? `<p>${esc(pick(p.excerpt))}</p>` : ""}<span class="pt-meta">${formatDate(p.date)}</span></div></a>`;
+      <div class="pt-body"><span class="pt-cat">${esc(pick(c))}</span><h3>${esc(pick(p.title))}</h3>${lead ? `<p>${esc(pick(p.excerpt))}</p>` : ""}<span class="pt-meta" data-ago="${p.date}">${ago(p.date)}</span></div></a>`;
   }
   function feedItem(p) {
     const c = catOf(p.cat) || C.categories[0];
     const img = p.image ? `<div class="fx-img has-img">${coverImg(p)}</div>` : coverBox(p, "fx-img");
-    return `<a class="fx" href="${readUrl(p)}">${img}<div class="fx-body"><span class="fx-cat">${esc(pick(c))}</span><h3>${esc(pick(p.title))}</h3><p>${esc(pick(p.excerpt))}</p><span class="fx-date">${formatDate(p.date)}</span></div></a>`;
+    return `<a class="fx" href="${readUrl(p)}">${img}<div class="fx-body"><span class="fx-cat">${esc(pick(c))}</span><h3>${esc(pick(p.title))}</h3><p>${esc(pick(p.excerpt))}</p><span class="fx-date" data-ago="${p.date}">${ago(p.date)}</span></div></a>`;
   }
   function smallCard(p) {
     const c = catOf(p.cat) || C.categories[0];
     const img = p.image ? `<div class="sc-img has-img">${coverImg(p)}</div>` : coverBox(p, "sc-img");
-    return `<a class="sc" href="${readUrl(p)}">${img}<div class="sc-body"><h3>${esc(pick(p.title))}</h3><span class="sc-date">${formatDate(p.date)}</span></div></a>`;
+    return `<a class="sc" href="${readUrl(p)}">${img}<div class="sc-body"><h3>${esc(pick(p.title))}</h3><span class="sc-date" data-ago="${p.date}">${ago(p.date)}</span></div></a>`;
   }
   function newsCard(p) {
     const c = catOf(p.cat) || C.categories[0];
     const img = p.image ? `<div class="nc-img has-img">${coverImg(p)}</div>` : coverBox(p, "nc-img");
-    return `<a class="nc" href="${readUrl(p)}">${img}<div class="nc-body"><span class="nc-cat">${esc(pick(c))}</span><h3>${esc(pick(p.title))}</h3><p>${esc(pick(p.excerpt))}</p><span class="nc-date">${formatDate(p.date)}</span></div></a>`;
+    return `<a class="nc" href="${readUrl(p)}">${img}<div class="nc-body"><span class="nc-cat">${esc(pick(c))}</span><h3>${esc(pick(p.title))}</h3><p>${esc(pick(p.excerpt))}</p><span class="nc-date" data-ago="${p.date}">${ago(p.date)}</span></div></a>`;
   }
   const newsLead = (p) => tile(p, true).replace('class="pt pt-lead"', 'class="pt pt-lead news-lead"');
   const skTile = (n) => Array.from({ length: n }, (_, i) => `<div class="pt pt-sk${i ? "" : " pt-lead"}" aria-hidden="true"><div class="pt-img"></div><div class="pt-body"><i></i><i></i></div></div>`).join("");
