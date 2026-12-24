@@ -1095,6 +1095,17 @@ window.VOSB_ADMIN_PR = function (X) {
           <div class="acts">${p.deleted_at ? `<button type="button" class="b b-green b-sm" data-a="pres" data-id="${esc(p.id)}">Restore</button>` : `<button type="button" class="b b-line b-sm" data-a="ptoggle" data-id="${esc(p.id)}">${p.active ? "Turn off" : "Turn on"}</button><button type="button" class="b b-line b-sm" data-a="pedit" data-id="${esc(p.id)}">Edit</button><button type="button" class="b b-ghost b-sm" data-a="prem" data-id="${esc(p.id)}">Remove</button>`}</div></div>`; }).join("") : `<div class="empty"><b>${st.rm ? "Nothing removed" : "No plans yet"}</b></div>`}</div>${st.rm ? "" : capacity()}`;
       $("#rm", view).addEventListener("change", (e) => { st.rm = e.target.checked; paintPlans(); });
     };
+    const dhakaMonth = () => new Date(Date.now() + 6 * 3600e3).toISOString().slice(0, 7);
+    const seatManual = (c) => (c.seat_manual && c.seat_manual.month === dhakaMonth() ? Number(c.seat_manual.n) || 0 : 0);
+    const seatInfo = async () => {
+      const el = $("#sf-info", view); if (!el) return;
+      try {
+        const m0 = dhakaMonth() + "-01", d = new Date(m0 + "T00:00:00Z"); d.setUTCMonth(d.getUTCMonth() + 1);
+        const r = must(await sb.from("pr_sub_periods").select("sub_id").eq("pay_status", "verified").gt("price", 0).gte("start_day", m0).lt("start_day", d.toISOString().slice(0, 10)));
+        const real = new Set((r || []).map((x) => x.sub_id)).size, man = Number(($("#c-sm", view) || {}).value) || 0, from = Number(($("#c-sf", view) || {}).value) || 0, tot = real + man;
+        el.textContent = `This month: ${real} booked on the site + ${man} added by you = ${tot} shown` + (from > 0 ? (tot >= from ? ` — the line is showing on /pr.` : ` — the line stays hidden until ${from}.`) : ` — the line is switched off (0).`);
+      } catch (e) { el.textContent = ""; }
+    };
     const paintSet = () => {
       body.innerHTML = `<form class="card" id="cf" novalidate><h2>Subscription page settings</h2>
         ${chk("c-on", "Subscriptions are open (plans, the Subscription button and the section show on /pr)", on)}
@@ -1105,15 +1116,18 @@ window.VOSB_ADMIN_PR = function (X) {
         ${chk("c-ml", "Also send subscriber notices by e-mail (payment checked, renewal reminders). Bell and phone notices always work.", cfg.mail !== false)}
         <div class="pr-three">${fld("c-md", "Subscribers book at least … days ahead", inp("c-md", cfg.min_days_ahead == null ? 1 : cfg.min_days_ahead, 'inputmode="numeric"'), "0 = same day. Never earlier than the service’s own lead time.")}${fld("c-rd", "Renewal reminder: days before the end", inp("c-rd", cfg.remind_days == null ? 5 : cfg.remind_days, 'inputmode="numeric"'))}${fld("c-gd", "Seat grace after a month ends (days)", inp("c-gd", cfg.grace_days == null ? 7 : cfg.grace_days, 'inputmode="numeric"'), "A seat is held this long so they can renew.")}</div>
         ${fld("c-sf", "Show “seats booked this month” once real bookings reach … (0 = never show)", inp("c-sf", cfg.seat_show_from == null ? 10 : cfg.seat_show_from, 'inputmode="numeric"'), "It is the REAL number of paid plan months that start this month; it grows by itself and starts again from 0 each month. Below this number the line stays hidden.")}
+        ${fld("c-sm", "Bookings confirmed outside the site this month (e-mail / WhatsApp)", inp("c-sm", seatManual(cfg), 'inputmode="numeric"'), "Add only REAL bookings you confirmed by e-mail or WhatsApp. They are added to the on-site count and the number goes back to 0 by itself next month.")}
+        <p class="muted" id="sf-info" style="margin:-4px 0 10px">Counting…</p>
         <div class="pr-two">${fld("c-re", "Rules under the plans (English)", txt("c-re", (cfg.rules_en || []).join("\n"), 5, 900), "One line each")}${fld("c-rb", "Rules under the plans (Bangla)", txt("c-rb", (cfg.rules_bn || []).join("\n"), 5, 900), "One line each")}</div>
         <div class="msg err" hidden id="cm"></div><div class="acts"><button type="submit" class="b b-orange">Save</button></div></form>`;
+      seatInfo(); ["c-sm", "c-sf"].forEach((id) => { const el = $("#" + id, view); if (el) el.addEventListener("input", seatInfo); });
       $("#cf", view).addEventListener("submit", (e) => {
         e.preventDefault(); const b = e.submitter || $("button[type=submit]", view), cm = $("#cm", view); cm.hidden = true;
         busy(b, async () => {
           const g = (id) => { const el = $("#" + id, view); return el.type === "checkbox" ? el.checked : el.value.trim(); };
           try {
             const iv = (id, lo, hi, label) => { const n = num(g(id)); if (!Number.isInteger(n) || n < lo || n > hi) throw new Error(label + " must be a whole number from " + lo + " to " + hi + "."); return n; };
-            const value = Object.assign({}, cfg, { enabled: g("c-on"), title_en: g("c-te"), title_bn: g("c-tb"), intro_en: g("c-ie"), intro_bn: g("c-ib"), btn_en: g("c-be"), btn_bn: g("c-bb"), btn_price: g("c-bp"), mail: g("c-ml"), min_days_ahead: iv("c-md", 0, 60, "Days ahead"), remind_days: iv("c-rd", 0, 30, "Reminder days"), grace_days: iv("c-gd", 0, 60, "Grace days"), seat_show_from: iv("c-sf", 0, 1000, "Show seats from"), rules_en: lines(g("c-re")).slice(0, 8), rules_bn: lines(g("c-rb")).slice(0, 8) });
+            const value = Object.assign({}, cfg, { enabled: g("c-on"), title_en: g("c-te"), title_bn: g("c-tb"), intro_en: g("c-ie"), intro_bn: g("c-ib"), btn_en: g("c-be"), btn_bn: g("c-bb"), btn_price: g("c-bp"), mail: g("c-ml"), min_days_ahead: iv("c-md", 0, 60, "Days ahead"), remind_days: iv("c-rd", 0, 30, "Reminder days"), grace_days: iv("c-gd", 0, 60, "Grace days"), seat_show_from: iv("c-sf", 0, 1000, "Show seats from"), seat_manual: { month: dhakaMonth(), n: iv("c-sm", 0, 1000, "Bookings outside the site") }, rules_en: lines(g("c-re")).slice(0, 8), rules_bn: lines(g("c-rb")).slice(0, 8) });
             must(await sb.from("site_settings").upsert({ key: "pr_subs", value, updated_at: new Date().toISOString() }, { onConflict: "key" }));
             toast(value.enabled ? "Saved — subscriptions are live on /pr" : "Saved — subscriptions are hidden on /pr", "ok"); await reload();
           } catch (er) { cm.hidden = false; cm.textContent = errMsg(er); }
