@@ -2013,6 +2013,28 @@ ${cardsHtml}
     return data || { ok: false, error: "empty", message: "No answer from the sending service." };
   }
 
+  /* Used by Mail center → "Send an update" → Newsletter subscribers: the same newsletter campaign + sender as the Newsletter page
+     (daily cap, skip bounced, nobody twice, Recipients panel). Owner only: the campaigns table and the sender both check the owner login. */
+  window.VOSB_NL = {
+    async test({ to, subject, preview, md }) {
+      return callSender({ action: "test", to, subject, html: buildEmail({ subject, preview, md }) });
+    },
+    async start({ subject, preview, md, audience }) {
+      if (!subject || !String(md || "").trim() || !["all", "bn", "en"].includes(audience)) return { ok: false, message: "Missing title, message or audience." };
+      const row = { subject, preview: preview || "", audience, body_md: md, body_html: buildEmail({ subject, preview, md }), updated_at: new Date().toISOString() };
+      const ins = await sb.from("campaigns").insert(row).select("id").single();
+      if (ins.error) return { ok: false, message: "Could not save: " + ins.error.message };
+      let out = { ok: true, id: ins.data.id, sent: 0, failed: 0, total: 0, paused: null, done: false };
+      for (let g = 0; g < 400; g++) {
+        const r = await callSender({ action: "send", campaign_id: ins.data.id });
+        if (!r.ok) return { ...out, ok: false, message: r.message || "Sending stopped." };
+        out = { ...out, sent: r.sent, failed: r.failed, total: r.total, paused: r.paused || null, done: !!r.done };
+        if (r.done || r.paused) break;
+      }
+      return out;
+    },
+  };
+
   async function viewNewsletter(view, idOrNew) {
     view.innerHTML = `<div class="page-h"><h1>Send newsletter</h1></div><div class="card"><p class="muted">Loading…</p></div>`;
     const [subRes, histRes, posts_] = await Promise.all([

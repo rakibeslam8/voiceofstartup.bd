@@ -252,7 +252,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
   }
 
   /* ================================================================= 2. SEND AN UPDATE ================================================================= */
-  const AUD = [["all", "Every member"], ["marketing", "Members who agreed to updates"], ["founder", "Founders"], ["investor", "Investors"], ["reader", "Readers"], ["other", "Other members"],
+  const AUD = [["all", "Every member"], ["subscribers", "Newsletter subscribers (e-mail only)"], ["marketing", "Members who agreed to updates"], ["founder", "Founders"], ["investor", "Investors"], ["reader", "Readers"], ["other", "Other members"],
     ["company_owners", "Company owners"], ["competition", "Competition applicants"], ["buyers", "PR buyers"], ["selected", "Chosen people…"]];
   const LINKS = [["", "My account (default)"], ["/news", "News"], ["/funding", "Funding"], ["/founder-stories", "Founder stories"], ["/companies", "Company directory"], ["/competition", "Competition"], ["/pr", "Ads & PR"], ["/list-your-company", "List your company"], ["__other", "Another page of this site…"]];
   const audName = (k) => (AUD.find((a) => a[0] === k) || [k, k])[1];
@@ -266,6 +266,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
     view.innerHTML = head("mail/send") + `<div class="card ml-send"><h2>Send an update</h2>
       <p class="muted" style="margin:0 0 12px">Everyone you choose gets a bell message and a phone alert (if they allowed it). If you tick the box below they also get an e-mail. Only members with a confirmed address and an active account are counted.</p>
       <div class="fld"><label for="ms-aud">Who gets it</label><select class="sel" id="ms-aud">${AUD.map(([k, t]) => `<option value="${k}">${esc(t)}${k === "selected" ? "" : ` — ${fmtN(counts[k] || 0)}`}</option>`).join("")}</select></div>
+      <div class="msg" id="ms-subnote" hidden>Newsletter subscribers are everyone on the newsletter list (members and people who only subscribed). They get an <b>e-mail only</b> — no bell message, because many have no account. Anyone who unsubscribed or whose address bounced is left out automatically, nobody gets it twice, and the number above is live. It goes out through the same safe newsletter sender, shares the daily limit, and keeps going by itself. <b>Send yourself a test first.</b> <code>{name}</code> is not used here (subscribers have no names). Follow progress in Newsletter → Recipients.</div>
       <div id="ms-pick" hidden><div class="fld"><label for="ms-find">Find a member <span class="hint">— type a name or e-mail, then press Add</span></label><input class="inp" id="ms-find" type="search" maxlength="60" placeholder="e.g. rina or name@example.com"></div>
         <div id="ms-res" class="ml-res"></div><div id="ms-chips" class="ml-picked"></div></div>
       <div class="ml-two"><div class="fld"><label for="ms-te">Title (English)</label><input class="inp" id="ms-te" maxlength="160" placeholder="e.g. New: investor matching is live"></div>
@@ -278,7 +279,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
       <label class="chk" style="margin:4px 0 12px"><input type="checkbox" id="ms-em" checked> <span><b>Also send by e-mail</b> <span class="muted">— uncheck to send only the bell message</span></span></label>
       <div class="msg" id="ms-fc" aria-live="polite" hidden></div>
       <div class="ml-prev" id="ms-prev" aria-live="polite"></div>
-      <div class="acts"><button type="button" class="b b-orange b-lg" id="ms-go">Send update</button></div>
+      <div class="acts"><button type="button" class="b b-orange b-lg" id="ms-go">Send update</button><button type="button" class="b b-line b-lg" id="ms-test" hidden>Send a test to me</button></div>
       <p class="hint muted" style="margin-top:10px">The free e-mail sender allows about 300 e-mails a day for the whole site, and the last 100 slots are kept for important mail. If a send is bigger than the room that is left, the rest go out by themselves over the next days (a mail waits up to 14 days). Max 500 people in one send.</p></div>
       <div class="card" style="margin-top:16px"><h2>Updates you sent</h2>${histHtml(hist)}</div>`;
 
@@ -294,10 +295,56 @@ window.VOSB_ADMIN_MAIL = function (X) {
     };
     drawPicked();
     const forecast = () => {
-      const box = $("#ms-fc", view), n = audSel.value === "selected" ? picked.size : counts[audSel.value] || 0, txt = $("#ms-em", view).checked ? window.VOSB_MAIL_FORECAST(MS, n, fmtN) : "";
+      const box = $("#ms-fc", view), n = audSel.value === "selected" ? picked.size : counts[audSel.value] || 0, txt = audSel.value === "subscribers" ? subForecast(n) : $("#ms-em", view).checked ? window.VOSB_MAIL_FORECAST(MS, n, fmtN) : "";
       box.hidden = !txt; box.textContent = txt;
     };
-    audSel.addEventListener("change", () => { $("#ms-pick", view).hidden = audSel.value !== "selected"; forecast(); });
+    const subForecast = (n) => {
+      if (!(n > 0)) return "";
+      const cap = Math.max(1, Number(MS && !MS.winddown && MS.news_cap) || 200), days = Math.max(1, Math.ceil(n / cap));
+      const other = MS && Number(MS.nl_active) > 0 ? Math.max(0, Number(MS.nl_total || 0) - Number(MS.nl_sent || 0)) : 0;
+      return `Newsletter e-mails go out at about ${fmtN(cap)} a day (the rest of the daily limit stays free for important mail), so ${fmtN(n)} subscribers need about ${days} ${days === 1 ? "day" : "days"}.${other ? ` Another newsletter still has ${fmtN(other)} e-mails to send and shares the same daily limit.` : ""} It continues by itself — you can close the page.`;
+    };
+    const applyAud = () => {
+      const sub = audSel.value === "subscribers", em = $("#ms-em", view);
+      $("#ms-pick", view).hidden = audSel.value !== "selected";
+      $("#ms-subnote", view).hidden = !sub; $("#ms-test", view).hidden = !sub;
+      if (sub) em.checked = true; em.disabled = sub;
+      $("#ms-go", view).textContent = sub ? "Send to newsletter subscribers" : "Send update";
+      const first = $("#ms-ln option[value='']", view); if (first) first.textContent = sub ? "No button" : "My account (default)";
+      forecast();
+    };
+    /* Newsletter subscribers: build one or two newsletter campaigns (Bangla readers / English readers) from the form */
+    const subJobs = () => {
+      const te = val("ms-te").trim(), tb = val("ms-tb").trim(), be = val("ms-be"), bb = val("ms-bb");
+      const clean = (x) => String(x || "").replace(/\r/g, "").replace(/\{name\}/g, "").replace(/[ \t]+([,،.!?।])/g, "$1").replace(/[ \t]{2,}/g, " ").trim();
+      let link = val("ms-ln"); if (link === "__other") link = val("ms-lv").trim();
+      if (link && (!/^\/[A-Za-z0-9\-._~\/?=&%#]*$/.test(link) || link.startsWith("//"))) return { err: "The button page must look like /news" };
+      const mk = (lang, title, body) => {
+        const t = clean(title).replace(/\s+/g, " ").replace(/^#+\s*/, ""), paras = clean(body).split(/\n{2,}/).filter(Boolean).map((x) => x.replace(/\n/g, "  \n"));
+        const btn = link ? `[${lang === "bn" ? "বিস্তারিত দেখুন" : "See details"} →](https://www.voiceofstartup.bd${link})` : "";
+        const md = ["## " + t, ...paras, btn].filter(Boolean).join("\n\n");
+        const plain = clean(body).replace(/\s+/g, " ");
+        return { lang, subject: t, preview: (plain || t).slice(0, 110), md };
+      };
+      const jobs = [];
+      if (tb && te) { if (counts.subs_bn > 0) jobs.push({ ...mk("bn", tb, bb), audience: "bn", n: counts.subs_bn }); if (counts.subs_en > 0) jobs.push({ ...mk("en", te, be), audience: "en", n: counts.subs_en }); }
+      else if (tb) jobs.push({ ...mk("bn", tb, bb), audience: "all", n: counts.subscribers || 0 });
+      else if (te) jobs.push({ ...mk("en", te, be), audience: "all", n: counts.subscribers || 0 });
+      return { jobs };
+    };
+    audSel.addEventListener("change", applyAud);
+    $("#ms-test", view).addEventListener("click", (e) => busy(e.currentTarget, async () => {
+      if (!window.VOSB_NL) { toast("The newsletter sender is not loaded — reload the page", "err"); return; }
+      const j = subJobs(); if (j.err) { toast(j.err, "err"); return; }
+      if (!j.jobs.length) { toast("Write a title first", "err"); return; }
+      const ses = await sb.auth.getSession(), to = ses && ses.data && ses.data.session && ses.data.session.user && ses.data.session.user.email;
+      if (!to) { toast("Sign in again, then retry", "err"); return; }
+      for (const x of j.jobs) {
+        const r = await window.VOSB_NL.test({ to, subject: x.subject, preview: x.preview, md: x.md });
+        if (!r.ok) { toast(r.message || "Could not send the test", "err"); return; }
+      }
+      toast(`Test sent to ${to} ✓ (${j.jobs.length > 1 ? "Bangla and English versions; " : ""}check the spam folder the first time)`, "ok");
+    }));
     $("#ms-em", view).addEventListener("change", forecast);
     setTimeout(forecast, 400); setTimeout(forecast, 2500);
     $("#ms-ln", view).addEventListener("change", () => { $("#ms-lo", view).hidden = val("ms-ln") !== "__other"; });
@@ -323,6 +370,23 @@ window.VOSB_ADMIN_MAIL = function (X) {
       const aud = audSel.value, te = val("ms-te").trim(), tb = val("ms-tb").trim();
       if (!te && !tb) { toast("Write a title first", "err"); return; }
       if (aud === "selected" && !picked.size) { toast("Pick at least one person", "err"); return; }
+      if (aud === "subscribers") {
+        if (!window.VOSB_NL) { toast("The newsletter sender is not loaded — reload the page", "err"); return; }
+        const j = subJobs(); if (j.err) { toast(j.err, "err"); return; }
+        if (!j.jobs.length) { toast("There are no active subscribers for this language", "err"); return; }
+        const total = j.jobs.reduce((a, x) => a + x.n, 0), fc = subForecast(total);
+        const okS = await modal({ title: `Send to ${fmtN(total)} newsletter subscribers?`, body: `“${j.jobs.map((x) => x.subject).join("” and “")}” will be e-mailed to the newsletter list${j.jobs.length > 1 ? " (Bangla and English readers get their own language)" : ""}. ${fc} Nobody gets it twice. This cannot be undone — send yourself a test first.`, ok: "Send to subscribers", cancel: "Not yet", danger: true });
+        if (!okS) return;
+        let sentNow = 0;
+        for (const x of j.jobs) {
+          const r = await window.VOSB_NL.start({ subject: x.subject, preview: x.preview, md: x.md, audience: x.audience });
+          if (!r.ok) { toast(r.message || "Sending stopped", "err"); return; }
+          sentNow += r.sent || 0;
+        }
+        toast(`Started ✓ ${fmtN(sentNow)} sent so far, the rest goes out by itself — follow it in Newsletter → Recipients`, "ok");
+        viewSend(view);
+        return;
+      }
       let link = val("ms-ln"); if (link === "__other") link = val("ms-lv").trim();
       const n = aud === "selected" ? picked.size : counts[aud] || 0, wantMail = $("#ms-em", view).checked;
       const ok = await modal({ title: `Send to ${fmtN(n)} ${n === 1 ? "person" : "people"}?`, body: `${audName(aud)} will get “${te || tb}”${wantMail ? " by e-mail and in the bell" : " in the bell only"}.${wantMail ? " " + window.VOSB_MAIL_FORECAST(MS, n, fmtN) : ""} You cannot take it back after it is sent (waiting e-mails can still be cancelled in Sent & waiting).`, ok: "Send now", cancel: "Not yet" });
