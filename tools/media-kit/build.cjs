@@ -8,32 +8,44 @@ const { chromium } = require("playwright");
 const ROOT = path.resolve(__dirname, "..", "..");
 
 /* ===================== DATA (update this block each month) ===================== */
+/* Rebuilt 24 Dec 2026 from: the live PR page settings (site_settings pr_page / pr_subs), the live service + plan tables, the "Our work" list (Admin → Ads & PR → Our work) and first-party queries (real readers only). Never type a number that is not in a screenshot or a query. */
 const DATA = {
-  asOf: "2026-11-20",
-  fb28: { views: 1200000, viewsGrowth: "11x", engagement: 47134, engagementGrowth: "631%", follows: 3666, followsGrowth: "180%" }, // Meta page insights, last 28 days vs previous 28
-  // the 9 most recent posts on the page at the time (Meta "Views" per post)
-  posts: [["2026-11-16", 25461], ["2026-11-15", 79870], ["2026-11-14", 87268], ["2026-11-12", 87771], ["2026-11-11", 137068], ["2026-11-09", 4348], ["2026-11-08", 73611], ["2026-11-07", 2883], ["2026-11-06", 29030]],
-  examples: [ // image, date, Meta views, reactions, comments, shares
+  asOf: "2026-12-24",
+  // numbers shown on the PR page (site_settings.pr_page.stats) — reported by the VOSB team from Meta page insights; visitors = owner-reported
+  stats: { avgViews: 30000, peakMin: 70000, peakMax: 130000, videoViews: 200000, followers: 15000, visitors: 20000 },
+  // the owner's "Our work" list (live on /pr). kind: graphic | reel | article. views = Meta views (articles: page reads reported by VOSB)
+  work: [
+    { kind: "reel", date: "2026-11-26", views: 204000, react: 7700, com: 84, sh: 847, url: "https://www.facebook.com/share/v/1JzSPVZmYs/", en: "The story of a college student building a crore-taka enterprise with 200 employees", bn: "কলেজ শিক্ষার্থী থেকে কোটি টাকার উদ্যোগ ২০০ কর্মীর শিল্পপ্রতিষ্ঠান গড়ার গল্প" },
+    { kind: "graphic", date: "2026-12-20", views: 30000, react: 140, com: 10, sh: 102, url: "https://m.facebook.com/story.php?story_fbid=pfbid02Nz3WuepGpKEqScPi7PaJLGH7kfBBCbvXZZSWk9Cy6aab24gBHcEomBxRXgRJ1u56l&id=61592823530899", en: "Starting with five dumbas, Zahirul now has an annual income of Tk 14 lakh", bn: "পাঁচটি দুম্বা দিয়ে শুরু, জাহিরুলের এখন বছরে আয় ১৪ লাখ টাকা" },
+    { kind: "graphic", date: "2026-12-02", views: 25600, react: 147, com: 17, sh: 54, url: "https://m.facebook.com/story.php?story_fbid=pfbid021fgCBFTik8dUnaCpDf8e8gtcv8aXGYSxKkbYkNWsMQQTLxDXD7k64n4FaXmLjXr5l&id=61592823530899", en: "Exporting pickles to 19 countries starting from just Tk 300", bn: "মাত্র ৩০০ টাকা থেকে শুরু এখন ১৯ দেশে আচার রপ্তানি" },
+    { kind: "graphic", date: "2026-11-22", views: 76500, react: 441, com: 22, sh: 69, url: "https://m.facebook.com/story.php?story_fbid=pfbid0WDrBsvv6uB3J2L4Fhg4CYoRSArXPaAc1wUQu3QQJWiRRu7uNmnVuwxSCCimjwgzKl&id=61592823530899", en: "Engineer-turned-farmer Ruhul builds 550-bigha 'King Silage' business", bn: "প্রকৌশল পেশা ছেড়ে কৃষি উদ্যোক্তা, ৫৫০ বিঘার ‘কিং সাইলেজ’ গড়ে সফল রুহুল" },
+    { kind: "graphic", date: "2026-11-21", views: 75000, react: 214, com: 6, sh: 66, url: "https://www.facebook.com/share/1HbeMYY68a/", en: "Two brothers build a 'crore-taka business' on Facebook with cartoons and memes", bn: "কার্টুন ও মিম বানিয়ে ফেসবুকে দিয়ে ‘কোটি টাকার ব্যবসা’ করেছেন দুই ভাই" },
+    { kind: "graphic", date: "2026-11-15", views: 79870, react: 432, com: 18, sh: 87, url: "https://www.facebook.com/photo.php?fbid=122134510581427451&set=a.122093445141427451&type=3", en: "Handmade scented soap from Narsingdi goes to Japan", bn: "হাতে বানানো সুগন্ধি সাবান, যাচ্ছে নরসিংদী থেকে জাপানে" },
+    { kind: "graphic", date: "2026-11-14", views: 87268, react: 604, com: 16, sh: 132, url: "https://m.facebook.com/story.php?story_fbid=pfbid02YtABhfctDRUDy6Boit7u7ipm5HjEVvRkCNgJMgKVSmabvLfEAQpfuNP3vo9gDAgjl&id=61592823530899", en: "Pineapple, banana and jute-fibre products now sold in 39 countries", bn: "আনারস, কলা ও পাটের সুতায় তৈরি পণ্য যাচ্ছে ৩৯ দেশে" },
+    { kind: "graphic", date: "2026-11-12", views: 87771, react: 419, com: 12, sh: 97, url: "https://www.facebook.com/photo.php?fbid=122133845553427451&set=a.122093445141427451&type=3", en: "Started with ৳10,000 — now earning ৳20 lakh a month", bn: "১০ হাজার টাকায় শুরু, এখন মাসে আয় ২০ লাখ টাকা" },
+    { kind: "graphic", date: "2026-11-11", views: 137068, react: 537, com: 21, sh: 127, url: "https://m.facebook.com/story.php?story_fbid=pfbid02VXYfYWgVruXiWzT24qa124RRmfrpghhnGTYD96mh99WQfzdNJVxyNLoHMgzwXiz4l&id=61592823530899", en: "Started with ৳30,000 — now exporting ৳28 crore", bn: "৩০ হাজার টাকায় ব্যবসা শুরু, এখন রপ্তানিই ২৮ কোটি টাকা" },
+    { kind: "article", date: "2026-11-09", views: 9300, react: null, com: null, sh: 549, url: "https://www.voiceofstartup.bd/read/the-story-of-an-engineer-becoming-a-businessman", en: "The story of an engineer becoming a businessman", bn: "একজন প্রকৌশলীর ব্যবসায়ী হওয়ার গল্প" },
+    { kind: "article", date: "2026-11-04", views: 8600, react: null, com: null, sh: 389, url: "https://www.voiceofstartup.bd/read/from-academician-to-entrepreneur-dr-naheem-mahtab-s-bold-vision-to-tra", en: "Corporate Leadership from the Classroom: Dr. Brave initiative of Nahim Mahtab", bn: "ক্লাসরুম থেকে কর্পোরেট নেতৃত্ব: ড. নাহিম মাহতাবের সাহসী উদ্যোগ" },
+    { kind: "article", date: "2026-10-28", views: 5770, react: 200, com: 10, sh: 52, url: "https://www.voiceofstartup.bd/read/30-lakhs-start-profit-2-5-crores-in-three-years", en: "Started with 3 million taka, profit reached 2.5 crore taka in three years", bn: "৩০ লাখে শুরু, তিন বছরে মুনাফা আড়াই কোটি টাকা" },
+  ],
+  examples: [ // the four photo cards that have local images (img/ folder): same posts as in `work`
     { img: "p-nov11.jpg", date: "2026-11-11", views: 137068, react: 537, com: 21, sh: 127, en: "Started with ৳30,000 — now exporting ৳28 crore", bn: "৩০ হাজার টাকায় ব্যবসা শুরু, এখন রপ্তানিই ২৮ কোটি টাকা" },
     { img: "p-nov12.jpg", date: "2026-11-12", views: 87771, react: 419, com: 12, sh: 97, en: "Started with ৳10,000 — now earning ৳20 lakh a month", bn: "১০ হাজার টাকায় শুরু, এখন মাসে আয় ২০ লাখ টাকা" },
     { img: "p-nov14.jpg", date: "2026-11-14", views: 87268, react: 604, com: 16, sh: 132, en: "Pineapple, banana and jute-fibre products now sold in 39 countries", bn: "আনারস, কলা ও পাটের সুতায় তৈরি পণ্য যাচ্ছে ৩৯ দেশে" },
     { img: "p-nov15.jpg", date: "2026-11-15", views: 79870, react: 432, com: 18, sh: 87, en: "Handmade scented soap from Narsingdi goes to Japan", bn: "হাতে বানানো সুগন্ধি সাবান, যাচ্ছে নরসিংদী থেকে জাপানে" },
   ],
-  // first-party analytics + database, last 30 days to asOf. REAL READERS ONLY: bots/crawlers and the owner's own visits are excluded (the admin dashboard totals include them, so they look higher).
-  site: { visitorsOwner: 20000, viewsOwner: 35000, visitors30: 8286, views30: 14549, reads30: 9449, newsletter: 1413, articles: 169, articles30: 126, companies: 27, shares: 269,
-    members: { founder: 12, reader: 12, investor: 2, other: 2 },
+  // first-party analytics + database, 30 days to asOf. REAL READERS ONLY (bots/crawlers and the owner's own visits excluded).
+  site: { reads30: 5441, newsletter: 2660, articles: 1515, articles30: 1327, companies: 52, shares: 405,
+    members: { founder: 27, reader: 19, investor: 5, other: 6 },
     top: [ // most-read articles, real-reader reads, all time
-      { en: "Started with Tk 30,000, now exports worth Tk 28 crore", bn: "৩০ হাজার টাকায় ব্যবসা শুরু, এখন রপ্তানিই ২৮ কোটি টাকা", reads: 1868 },
-      { en: "Started with Tk 30 lakh, profit of Tk 2.5 crore in three years", bn: "৩০ লাখে শুরু, তিন বছরে মুনাফা আড়াই কোটি টাকা", reads: 964 },
-      { en: "Abu Manzur Saif quits government job to become a successful entrepreneur", bn: "সরকারি চাকরি ছেড়ে সফল উদ্যোক্তা আবু মঞ্জুর সাঈফ", reads: 829 },
-      { en: "IDLC's SME Utsav loan: up to Tk 35 lakh without collateral", bn: "আইডিএলসির এসএমই উৎসব ঋণ: জামানত ছাড়া ৩৫ লাখ টাকা পাওয়া যাবে", reads: 778 },
-      { en: "Started with Tk 10,000, now earns Tk 20 lakh a month", bn: "১০ হাজার টাকায় শুরু, এখন মাসে আয় ২০ লাখ টাকা", reads: 746 },
+      { en: "Started with Tk 30,000, now exports worth Tk 28 crore", bn: "৩০ হাজার টাকায় ব্যবসা শুরু, এখন রপ্তানিই ২৮ কোটি টাকা", reads: 1939 },
+      { en: "Started with Tk 30 lakh, profit of Tk 2.5 crore in three years", bn: "৩০ লাখে শুরু, তিন বছরে মুনাফা আড়াই কোটি টাকা", reads: 993 },
+      { en: "Abu Manzur Saif quits government job to become a successful entrepreneur", bn: "সরকারি চাকরি ছেড়ে সফল উদ্যোক্তা আবু মঞ্জুর সাঈফ", reads: 852 },
+      { en: "IDLC's SME Utsav loan: up to Tk 35 lakh without collateral", bn: "আইডিএলসির এসএমই উৎসব ঋণ: জামানত ছাড়া ৩৫ লাখ টাকা পাওয়া যাবে", reads: 792 },
+      { en: "Started with Tk 10,000, now earns Tk 20 lakh a month", bn: "১০ হাজার টাকায় শুরু, এখন মাসে আয় ২০ লাখ টাকা", reads: 764 },
     ] },
-  prices: [3000, 4000, 2000, 5000, null, null],   // per service, same order as the service rows (owner, 20 Nov 2026); null = custom
-  founderFreeUntil: "2026-12-31",                // founder story is free until this date (introductory offer) — rebuild the kit after it passes
-  facebookFollowers: 15000, followersCombined: 20000,                      // approx., all social channels combined — figure given by the owner (not from a screenshot)
   whatsapp: { show: "+880 1404-792132", wa: "8801404792132" },
-  // Audience of the best post (11 Nov, 137,068 views): Meta post-details screenshots. NOT page-wide.
+  // Audience of the best photo-card post (11 Nov, 137,068 views): Meta post-details screenshots. NOT page-wide.
   aud: { post: "2026-11-11", views: 137068, viewers: 82000, nonFollowers: 96, followers: 4,
     age: [["35–44", 43.8], ["25–34", 30.3], ["45–54", 13.6], ["other", 12.3]],
     gender: { men: 76, women: 8, unknown: 16 },
@@ -41,13 +53,41 @@ const DATA = {
     source: [["suggested", 92.5], ["followerfeed", 3.8], ["unavailable", 1.7], ["search", 0.1]] },
   // companies profiled in the VOSB directory (curated listings — NOT clients). Logos cropped from the directory screenshots.
   dir: [["pathao", "Pathao"], ["grameenphone", "Grameenphone"], ["bkash", "bKash"], ["walton", "Walton Group"], ["shikho", "Shikho"], ["nagad", "Nagad"], ["pran-rfl", "PRAN-RFL Group"], ["akij", "Akij Group"], ["aci", "ACI Limited"], ["chaldal", "Chaldal"]],
+  // live services (pr_services, visible on /pr) — price null = "quoted per brief". slot caps: article 10/day, post 1/day, reel 1/day
+  svc: [
+    { k: "article", price: 1500, en: ["Article Post", "Your brand or story as an article on the VOSB website in Bangla and English.", "Up to 10 per day"], bn: ["আর্টিকেল পোস্ট", "আপনার ব্র্যান্ড বা গল্প নিয়ে লেখা আর্টিকেল VOSB ওয়েবসাইটে বাংলা ও ইংরেজি দুই ভাষায় প্রকাশ হবে।", "প্রতিদিন ১০টি পর্যন্ত"] },
+    { k: "post", price: 3000, en: ["Facebook Graphic / Photo Card", "A promotional post on the Voice of Startup Bangladesh Facebook page.", "1 per day"], bn: ["ফেসবুক গ্রাফিক / ফটো কার্ড", "Voice of Startup Bangladesh ফেসবুক পেজে প্রমোশনাল পোস্ট।", "প্রতিদিন ১টি"] },
+    { k: "reel", price: 5000, en: ["Video / Reels Post", "Your product, service or event promoted as a vertical video / Reel.", "1 per day"], bn: ["ভিডিও বা রিলস পোস্ট", "ভিডিও বা রিলস আকারে আপনার পণ্য, সেবা বা ইভেন্টের প্রচার।", "প্রতিদিন ১টি"] },
+    { k: "combo", price: 7500, en: ["Package: Article + Photo Card + Video", "One campaign across the website, the page and video — more reach together.", "1 per day"], bn: ["প্যাকেজ: আর্টিকেল + ফটো কার্ড + ভিডিও", "একই ক্যাম্পেইনে ওয়েবসাইট, পেজ ও ভিডিও — একসাথে বেশি রিচ।", "প্রতিদিন ১টি"] },
+    { k: "funding_listing", price: 1000, en: ["Company listing for funding", "List your company in the VOSB company directory for funding.", "Apply online"], bn: ["ফান্ডিংয়ের জন্য কোম্পানি লিস্টিং", "VOSB কোম্পানি ডিরেক্টরিতে ফান্ডিংয়ের জন্য আপনার কোম্পানি লিস্টিং।", "অনলাইনে আবেদন"] },
+    { k: "event", price: null, en: ["Event / launch coverage", "Coverage and promotion for your event, product or app launch.", "On request"], bn: ["ইভেন্ট / লঞ্চ কভারেজ", "আপনার ইভেন্ট, প্রোডাক্ট বা অ্যাপ লঞ্চের কভারেজ ও প্রচার।", "অনুরোধে"] },
+    { k: "collab", price: null, en: ["Brand collaboration / long-term partnership", "Monthly or yearly partnership with regular content and promotion.", "On request"], bn: ["ব্র্যান্ড কোলাবরেশন / দীর্ঘমেয়াদি পার্টনারশিপ", "মাসিক বা বার্ষিক পার্টনারশিপ — নিয়মিত কনটেন্ট ও প্রচার।", "অনুরোধে"] },
+    { k: "hiring", price: null, en: ["Job & hiring promotion", "Promote your job openings on the website and the page.", "On request"], bn: ["নিয়োগ / চাকরির প্রচার", "আপনার নিয়োগ বিজ্ঞপ্তি ওয়েবসাইট ও পেজে প্রচার।", "অনুরোধে"] },
+    { k: "newsletter", price: null, en: ["Newsletter sponsorship", "Your message to our newsletter subscribers.", "On request"], bn: ["নিউজলেটার স্পনসরশিপ", "আমাদের নিউজলেটার সাবস্ক্রাইবারদের কাছে আপনার মেসেজ।", "অনুরোধে"] },
+    { k: "banner", price: null, en: ["Website banner ads", "A monthly banner ad in a chosen spot on the website.", "On request"], bn: ["ওয়েবসাইট ব্যানার বিজ্ঞাপন", "ওয়েবসাইটের নির্দিষ্ট জায়গায় মাসিক ব্যানার বিজ্ঞাপন।", "অনুরোধে"] },
+    { k: "top_story", price: null, en: ["Top story / homepage placement", "Keep your article visible as a top story on the homepage for longer.", "On request"], bn: ["টপ স্টোরি / হোমপেজ প্লেসমেন্ট", "আপনার আর্টিকেল হোমপেজের টপ স্টোরি হিসেবে বেশি সময় দৃশ্যমান।", "অনুরোধে"] },
+  ],
+  // live monthly plans (pr_plans) + rules (site_settings.pr_subs). items = [qty, service key]
+  plans: [
+    { en: "Basic", bn: "Basic", tag: ["For new founders", "নতুন উদ্যোক্তাদের জন্য"], price: 2700, items: [[1, "article"], [1, "post"]], perks: [], bulk: [[3, 10]] },
+    { en: "Pro", bn: "Pro", tag: ["For a regular presence", "নিয়মিত উপস্থিতির জন্য"], price: 4500, popular: true, items: [[2, "article"], [2, "post"], [1, "top_story"], [1, "reel"]], perks: [["1 company listing for funding", "১টি কোম্পানি ফান্ডিংয়ের জন্য ফ্রি লিস্টিং"]], bulk: [[3, 10]] },
+    { en: "Premium", bn: "Premium", tag: ["Maximum reach and coverage", "সর্বোচ্চ রিচ ও কভারেজ"], price: 12000, items: [[4, "article"], [4, "post"], [2, "reel"], [1, "banner"], [1, "hiring"], [2, "top_story"]], perks: [["1 company listing for funding", "১টি কোম্পানি ফান্ডিংয়ের জন্য ফ্রি লিস্টিং"], ["30-day support", "৩০ দিন সাপোর্ট"]], bulk: [[3, 10], [6, 15], [12, 20]] },
+  ],
+  plansIntro: ["Regular promotion on a small budget — a fixed monthly price for articles, Facebook posts and reels.", "ছোট বাজেটে নিয়মিত প্রচার — প্রতি মাসে নির্দিষ্ট দামে আর্টিকেল, ফেসবুক পোস্ট ও রিলস।"],
+  plansRules: [
+    ["Book your items within the month; unused items expire when the month ends.", "মাসের মধ্যে আইটেমগুলো বুক করুন; মেয়াদ শেষে বাকি আইটেম বাতিল হয়।"],
+    ["Pick publish dates yourself on the calendar — it shows the real free days.", "প্রকাশের তারিখ ক্যালেন্ডারে আসল খালি দিন দেখে নিজে বেছে নিন।"],
+    ["Pay with bKash; renew each month (nothing is charged automatically).", "পেমেন্ট বিকাশে; প্রতি মাসে নবায়ন করতে হয় (অটো কাটা হয় না)।"],
+  ],
   email: "partnerships@voiceofstartup.bd",
 };
 /* ================================================================================= */
 
-const sum = DATA.posts.reduce((a, p) => a + p[1], 0), max = Math.max(...DATA.posts.map((p) => p[1]));
-const over70 = DATA.posts.filter((p) => p[1] >= 70000).length;
-const sorted = DATA.posts.map((p) => p[1]).sort((a, b) => a - b), median = sorted[(sorted.length - 1) / 2];
+const works = DATA.work, posts = works.filter((w) => w.kind !== "article");
+const max = Math.max(...posts.map((p) => p.views)), sum = posts.reduce((a, p) => a + p.views, 0);
+const over70 = posts.filter((p) => p.views >= 70000).length;
+const topReel = Math.max(...posts.filter((p) => p.kind === "reel").map((p) => p.views)), topCard = Math.max(...posts.filter((p) => p.kind === "graphic").map((p) => p.views));
+const SP = Object.fromEntries(DATA.svc.map((s) => [s.k, s]));
 
 const L = {
   en: {
@@ -166,18 +206,72 @@ const L = {
   },
 };
 
+/* ---- strings added in the 24 Dec 2026 rebuild (everything else comes from L above) ---- */
+const M = {
+  en: {
+    k_avg: "Average views per post", k_peak: "Views on top-performing posts", k_video: "Reels & video views", k_fol: "Social media followers", k_news2: "Newsletter subscribers",
+    fbk: "Facebook", cap_cover: "Facebook figures are the VOSB team’s summary of the page’s Meta insights. Each post performs differently and views are not guaranteed. Monthly website visitors are as reported by the VOSB team.",
+    also2: "Find us on Facebook, Instagram, LinkedIn, YouTube and X.",
+    work_h: "Featured Facebook work — views per post", work_sub: "Selected recent photo cards and reels from our page, with the views Meta reported. Not every post performs this well.",
+    s_total: "Total views (these 9 posts)", s_reel: "Top reel", s_card: "Top photo-card post", s_70: "Posts above 70,000 views",
+    reel_tag: "Reel",
+    notes: [
+      "Facebook figures (views per post, reels) are as reported by Meta for the posts shown. The average (30K+), the top-post range and the 200K+ video views are the VOSB team’s summary of the page’s performance. “Views” counts each time content is shown or played — one person can view more than once.",
+      "Monthly website visitors (20,000+) is the figure reported by the VOSB team. Article reads, newsletter, directory and member numbers are first-party data (30 days to {ASOF}); reads count real readers only — bots, crawlers and our own team’s visits are excluded.",
+      "All figures are a snapshot and change daily. We do not guarantee a specific number of views, clicks or sales; every post performs differently.",
+    ],
+    ex_sub: "Photo-card posts from our page — each with the performance Meta reported for it.",
+    more_h: "Featured work", more_sub: "Every work sample featured on our PR page. Views, reactions and shares are as reported by Meta; for articles, “views” are reads of the article page reported by VOSB.",
+    th_t: "Type", th_ti: "Title", th_da: "Date", th_v: "Views", th_r: "Reactions", th_sh: "Shares", th_l: "Link", t_graphic: "Photo card", t_reel: "Reel", t_article: "Article", open: "Open",
+    svc_h: "Services & prices", svc_note: "All prices are in Bangladeshi taka (৳), per item. Services marked “Quoted per brief” are priced after we read your brief. We do not guarantee a specific number of views or sales.",
+    th_s: "Service", th_d: "What you get", th_p: "Price", th_b: "Booking", quote: "Quoted per brief", per: "per item",
+    how: ["Pick a service", "Choose a publish date on the booking calendar", "Send your brief", "Pay with bKash — we publish and share the link in “My orders”"],
+    plans_h: "Monthly plans", month: "/ month", incl: "Included every month", extra: "Also included", multi: "Pay several months at once",
+    sep: (w, s, p) => `Priced services bought separately: ${w} — you save ${s} (${p}%)`, mo: (m, tot, p) => `${m} months: ${tot} (${p}% off)`, rules_h: "How plans work", pop: "Most popular",
+    why: (a, b, c) => [["Proven reach", `Average ${a}+ views per post, strong posts reach ${b}, and our top reel passed ${c} views.`], ["Bilingual", "Sponsored articles are published in both Bangla and English."], ["Trusted sources", "Information is gathered from official government sources."]],
+    dir_n: (n) => `${n} company profiles are published in our directory.`,
+    art_note: (a, b) => `${new Intl.NumberFormat("en-US").format(a)} articles published in total, ${new Intl.NumberFormat("en-US").format(b)} in the last 30 days`,
+  },
+  bn: {
+    k_avg: "প্রতি পোস্টে গড় ভিউ", k_peak: "ভালো পারফর্ম করা পোস্টে ভিউ", k_video: "রিলস ও ভিডিওতে ভিউ", k_fol: "সোশ্যাল মিডিয়ায় ফলোয়ার", k_news2: "নিউজলেটার সাবস্ক্রাইবার",
+    fbk: "ফেসবুক", cap_cover: "ফেসবুকের সংখ্যাগুলো মেটা ইনসাইটস থেকে VOSB টিমের সারাংশ। প্রতিটি পোস্টের পারফরম্যান্স আলাদা, নির্দিষ্ট ভিউয়ের নিশ্চয়তা দেওয়া হয় না। মাসিক ওয়েবসাইট ভিজিটর VOSB টিমের দেওয়া তথ্য।",
+    also2: "আমরা ফেসবুক, ইনস্টাগ্রাম, লিংকডইন, ইউটিউব ও এক্স-এ আছি।",
+    work_h: "নির্বাচিত ফেসবুক কাজ — প্রতি পোস্টের ভিউ", work_sub: "আমাদের পেজের সাম্প্রতিক নির্বাচিত ফটো কার্ড ও রিলস, মেটা-র দেওয়া ভিউসহ। সব পোস্ট এত ভালো করে না।",
+    s_total: "মোট ভিউ (এই ৯টি পোস্ট)", s_reel: "সেরা রিলস", s_card: "সেরা ফটো কার্ড পোস্ট", s_70: "৭০ হাজারের বেশি ভিউ",
+    reel_tag: "রিলস",
+    notes: [
+      "ফেসবুকের সংখ্যা (প্রতি পোস্টের ভিউ, রিলস) দেখানো পোস্টগুলোর জন্য মেটা-র দেওয়া তথ্য। গড় (৩০ হাজার+), ভালো পোস্টের রেঞ্জ ও ২ লাখ+ ভিডিও ভিউ পেজের পারফরম্যান্স নিয়ে VOSB টিমের সারাংশ। “ভিউ” মানে কনটেন্ট যতবার দেখানো বা চালানো হয়েছে — একই ব্যক্তি একাধিকবার দেখতে পারেন।",
+      "মাসিক ওয়েবসাইট ভিজিটর (২০,০০০+) VOSB টিমের দেওয়া তথ্য। আর্টিকেল রিড, নিউজলেটার, ডিরেক্টরি ও সদস্যের সংখ্যা আমাদের নিজস্ব ডেটা ({ASOF} পর্যন্ত ৩০ দিন); রিড শুধু প্রকৃত পাঠকের — বট, ক্রলার ও আমাদের নিজস্ব টিমের ভিজিট বাদ।",
+      "সংখ্যাগুলো একটি নির্দিষ্ট দিনের চিত্র এবং প্রতিদিন বদলায়। নির্দিষ্ট ভিউ, ক্লিক বা বিক্রির নিশ্চয়তা দেওয়া হয় না; প্রতিটি পোস্টের পারফরম্যান্স আলাদা।",
+    ],
+    ex_sub: "আমাদের পেজের ফটো কার্ড পোস্ট — প্রতিটির নিচে মেটা-র দেওয়া পারফরম্যান্স।",
+    more_h: "নির্বাচিত কাজ", more_sub: "আমাদের PR পেজে দেখানো সব নমুনা কাজ। ভিউ, রিঅ্যাকশন ও শেয়ার মেটা-র দেওয়া তথ্য; আর্টিকেলের ক্ষেত্রে “ভিউ” মানে VOSB-র জানানো আর্টিকেল পেজের রিড।",
+    th_t: "ধরন", th_ti: "শিরোনাম", th_da: "তারিখ", th_v: "ভিউ", th_r: "রিঅ্যাকশন", th_sh: "শেয়ার", th_l: "লিংক", t_graphic: "ফটো কার্ড", t_reel: "রিলস", t_article: "আর্টিকেল", open: "খুলুন",
+    svc_h: "সেবা ও দাম", svc_note: "সব দাম বাংলাদেশি টাকায় (৳), প্রতিটির জন্য। “ব্রিফ অনুযায়ী কোটেশন” লেখা সেবার দাম আপনার ব্রিফ দেখে জানানো হয়। নির্দিষ্ট ভিউ বা বিক্রির নিশ্চয়তা দেওয়া হয় না।",
+    th_s: "সেবা", th_d: "যা পাবেন", th_p: "দাম", th_b: "বুকিং", quote: "ব্রিফ অনুযায়ী কোটেশন", per: "প্রতিটি",
+    how: ["একটি সেবা বেছে নিন", "বুকিং ক্যালেন্ডার থেকে প্রকাশের তারিখ নিন", "আপনার ব্রিফ পাঠান", "বিকাশে পেমেন্ট করুন — আমরা প্রকাশ করে “আমার অর্ডার”-এ লিংক দেব"],
+    plans_h: "মাসিক সাবস্ক্রিপশন", month: "/ মাস", incl: "প্রতি মাসে যা পাবেন", extra: "আরও পাবেন", multi: "একসাথে কয়েক মাসের টাকা দিলে",
+    sep: (w, s, p) => `দামসহ সেবাগুলো আলাদা কিনলে ${w} — সাশ্রয় ${s} (${p}%)`, mo: (m, tot, p) => `${m} মাস: ${tot} (${p}% ছাড়)`, rules_h: "প্ল্যান যেভাবে কাজ করে", pop: "সবচেয়ে জনপ্রিয়",
+    why: (a, b, c) => [["প্রমাণিত রিচ", `প্রতি পোস্টে গড়ে ${a}+ ভিউ, ভালো পোস্টে ${b}, আর আমাদের সেরা রিলস ${c} ভিউ ছাড়িয়েছে।`], ["দুই ভাষায়", "স্পনসর্ড আর্টিকেল বাংলা ও ইংরেজি দুই ভাষাতেই প্রকাশ হয়।"], ["নির্ভরযোগ্য সূত্র", "তথ্য সংগ্রহ করা হয় সরকারি অনুমোদিত সংস্থার সূত্র থেকে।"]],
+    dir_n: (n) => `আমাদের ডিরেক্টরিতে ${n}টি কোম্পানির প্রোফাইল প্রকাশিত আছে।`,
+  },
+};
+const TOTAL = 7;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 function html(lang) {
-  const t = L[lang], asof = t.date(DATA.asOf, { day: "numeric", month: "long", year: "numeric" });
-  const foot = (n) => `<div class="foot"><span>Voice of Startup Bangladesh · ${esc(t.title)}</span><span>${t.asof}: ${asof}</span><span>${t.page} ${t.n(n)}/${t.n(5)}</span></div>`;
+  const t = Object.assign({}, L[lang], M[lang]), asof = t.date(DATA.asOf, { day: "numeric", month: "long", year: "numeric" });
+  const foot = (n) => `<div class="foot"><span>Voice of Startup Bangladesh · ${esc(t.title)}</span><span>${t.asof}: ${asof}</span><span>${t.page} ${t.n(n)}/${t.n(TOTAL)}</span></div>`;
   const stat = (v, k, g, sub) => `<div class="stat"><b>${v}</b><span>${k}</span>${g ? `<i>${g}${sub ? " " + esc(sub) : ""}</i>` : ""}</div>`;
-  const f = DATA.fb28, s = DATA.site;
-  const bars = DATA.posts.map(([d, v]) => `<div class="bar"><span class="bd">${t.date(d)}</span><div class="bt"><div class="bf${v >= 70000 ? " hi" : ""}" style="width:${Math.max(1.5, (v / max) * 100)}%"></div></div><span class="bv">${t.n(v)}</span></div>`).join("");
+  const S = DATA.stats, s = DATA.site, taka = (x) => "৳" + t.n(x), dname = (w) => w.title_x;
+  const tag = (w) => (w.kind === "reel" ? ` <span class="rt">${esc(t.reel_tag)}</span>` : "");
+  const byDate = posts.slice().sort((a, b) => (a.date < b.date ? 1 : -1));
+  const bars = byDate.map((p) => `<div class="bar"><span class="bd">${t.date(p.date)}${tag(p)}</span><div class="bt"><div class="bf${p.views >= 70000 ? " hi" : ""}" style="width:${Math.max(1.5, (p.views / max) * 100)}%"></div></div><span class="bv">${t.n(p.views)}</span></div>`).join("");
   const ex = DATA.examples.map((e) => `<figure class="ex"><img src="img/${e.img}" alt=""><figcaption><div class="et">${esc(lang === "bn" ? e.bn : e.en)}</div><div class="ed">${t.date(e.date, { day: "numeric", month: "long", year: "numeric" })}</div>
     <div class="em"><span><b>${t.n(e.views)}</b>${t.pv}</span><span><b>${t.n(e.react)}</b>${t.pr}</span><span><b>${t.n(e.com)}</b>${t.pc}</span><span><b>${t.n(e.sh)}</b>${t.ps}</span></div></figcaption></figure>`).join("");
-  const priceCell = (i) => { const a = DATA.prices[i]; if (a == null) return `<b>${esc(i === 4 ? t.custom_disc : t.custom_q)}</b>`; return `<b>৳${t.n(a)}</b><small>${esc(t.units[i])}</small>${i === 2 ? `<em>${esc(t.free_until)}</em>` : ""}`; };
-  const rows = t.svc.map((r, i) => `<tr><td class="sn">${esc(r[0])}</td><td>${esc(r[1])}</td><td class="pq">${priceCell(i)}</td><td>${esc(r[2])}</td></tr>`).join("");
+  const dash = "–", nz = (x) => (x == null ? dash : t.n(x));
+  const workRows = works.slice().sort((a, b) => (a.date < b.date ? 1 : -1)).map((w) => `<tr><td class="wt">${esc(t["t_" + w.kind])}</td><td>${esc(lang === "bn" ? w.bn : w.en)}</td><td class="nw">${t.date(w.date, { day: "numeric", month: "short", year: "numeric" })}</td><td class="num">${t.n(w.views)}</td><td class="num">${nz(w.react)}</td><td class="num">${nz(w.sh)}</td><td class="nw"><a href="${esc(w.url)}">${esc(t.open)}</a></td></tr>`).join("");
+  const svcRows = DATA.svc.map((r) => { const d = r[lang]; return `<tr><td class="sn">${esc(d[0])}</td><td>${esc(d[1])}</td><td class="pq">${r.price == null ? `<b class="qq">${esc(t.quote)}</b>` : `<b>${taka(r.price)}</b><small>${esc(t.per)}</small>`}</td><td>${esc(d[2])}</td></tr>`; }).join("");
   const A = DATA.aud, hb = (label, v) => `<div class="hb"><span>${esc(label)}</span><div class="bt"><div class="bf hi" style="width:${v}%"></div></div><b>${t.pct(v)}</b></div>`;
   const bnd = (x) => (lang === "bn" ? String(x).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[d]) : x);
   const lab = (k) => bnd(L[lang][k] !== undefined ? L[lang][k] : k);
@@ -191,6 +285,19 @@ function html(lang) {
   const dirHtml = `<div class="logos">${DATA.dir.map(([k, n]) => `<div class="lg"><img src="logos/${k}.png" alt=""><span>${esc(n)}</span></div>`).join("")}</div>`;
   const how = t.how.map((h, i) => `<li><b>${t.n(i + 1)}</b><span>${esc(h)}</span></li>`).join("");
   const notes = t.notes.map((n) => `<li>${esc(n.replace(/\{ASOF\}/g, asof))}</li>`).join("");
+  // plans
+  const worth = (p) => p.items.reduce((a, [q, k]) => a + q * (SP[k].price || 0), 0);
+  const planHtml = DATA.plans.map((p) => {
+    const w = worth(p), save = w - p.price, pct = w ? Math.round((save / w) * 100) : 0;
+    const li = p.items.map(([q, k]) => `<li>${t.n(q)} × ${esc(SP[k][lang][0])}</li>`).join("");
+    const perks = p.perks.map((x) => `<li>${esc(lang === "bn" ? x[1] : x[0])}</li>`).join("");
+    const bulk = p.bulk.map(([m, pc]) => `<div>${esc(t.mo(t.n(m), taka(Math.round((p.price * m * (100 - pc)) / 100)), t.n(pc)))}</div>`).join("");
+    return `<div class="plan${p.popular ? " pop" : ""}">${p.popular ? `<span class="badge">${esc(t.pop)}</span>` : ""}<h4>${esc(p[lang])}</h4><div class="tg">${esc(p.tag[lang === "bn" ? 1 : 0])}</div>
+      <div class="pp">${taka(p.price)} <small>${esc(t.month)}</small></div>
+      <div class="ph">${esc(t.incl)}</div><ul>${li}</ul>${perks ? `<div class="ph">${esc(t.extra)}</div><ul>${perks}</ul>` : ""}
+      ${save > 0 ? `<div class="sv">${esc(t.sep(taka(w), taka(save), t.n(pct)))}</div>` : ""}<div class="ph">${esc(t.multi)}</div><div class="mm">${bulk}</div></div>`;
+  }).join("");
+  const rules = DATA.plansRules.map((r) => `<li>${esc(r[lang === "bn" ? 1 : 0])}</li>`).join("");
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Voice of Startup Bangladesh — ${esc(t.title)}</title><style>
 @font-face{font-family:"Hind Siliguri";font-weight:400;src:url(fonts/hind-siliguri-bengali-400-normal.woff2);unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
 @font-face{font-family:"Hind Siliguri";font-weight:600;src:url(fonts/hind-siliguri-bengali-600-normal.woff2);unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
@@ -210,6 +317,7 @@ h2{font-size:17pt;line-height:1.25;font-weight:700;margin-bottom:1.5mm}
 h3{font-size:11.5pt;font-weight:700;margin:0 0 1.5mm}
 .sub{color:var(--m);font-size:9.5pt;margin-bottom:5mm}
 .bar-top{height:3mm;background:var(--o);position:absolute;left:0;right:0;top:0}
+a{color:var(--od);text-decoration:none}
 /* cover */
 .cover{background:linear-gradient(180deg,#fff 0,#fff 58%,var(--os) 100%)}
 .cover .logo{height:24mm;margin-top:4mm}
@@ -219,6 +327,7 @@ h3{font-size:11.5pt;font-weight:700;margin:0 0 1.5mm}
 .cover .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;margin-top:12mm}
 .stat{background:#fff;border:1px solid var(--l);border-top:3px solid var(--o);border-radius:3mm;padding:4mm 4mm 3.5mm}
 .stat b{display:block;font-size:22pt;line-height:1.15;font-weight:700}
+.stat b .lvw{font-size:${lang==="bn"?"15pt":"22pt"};display:inline-block;line-height:${lang==="bn"?"1.55":"1.15"};white-space:nowrap;color:var(--t);font-weight:700}
 .stat span{display:block;font-size:9.5pt;color:var(--m)}
 .stat i{display:block;font-style:normal;font-size:8.5pt;color:var(--g);font-weight:600;margin-top:1mm}
 .cap{font-size:9pt;color:var(--m);margin:3mm 0 0}
@@ -226,31 +335,32 @@ h3{font-size:11.5pt;font-weight:700;margin:0 0 1.5mm}
 .about p{margin-top:1mm}
 .also{margin-top:5mm;font-size:9.5pt;color:var(--m)}
 /* page 2 */
-.two{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
 .sum{display:grid;grid-template-columns:repeat(5,1fr);gap:2.5mm;margin:3mm 0 4mm}
-.sum div{background:var(--os);border-radius:2.5mm;padding:2.5mm 2.5mm}.sum b{display:block;font-size:13pt;line-height:1.2}.sum span{font-size:8.5pt;color:var(--m)}
-.bar{display:grid;grid-template-columns:20mm 1fr 20mm;align-items:center;gap:2mm;margin:.8mm 0;font-size:9pt}
+.sum div{background:var(--os);border-radius:2.5mm;padding:2.5mm 2.5mm}.sum b{display:block;font-size:13pt;line-height:1.2}.sum span{font-size:8.5pt;color:var(--m);line-height:1.3;display:block}
+.bar{display:grid;grid-template-columns:30mm 1fr 20mm;align-items:center;gap:2mm;margin:.8mm 0;font-size:9pt}
 .bd{color:var(--m)}.bv{text-align:right;font-weight:600}
+.rt{display:inline-block;background:var(--k);color:#fff;border-radius:1mm;font-size:7pt;padding:0 1.3mm;margin-left:1mm;vertical-align:1px}
 .bt{height:4.2mm;background:#f1f1f1;border-radius:1mm;overflow:hidden}.bf{height:100%;background:#f5b48a}.bf.hi{background:var(--o)}
 .sec{margin-top:5mm}
 .top{list-style:none;margin-top:1.5mm}.top li{display:grid;grid-template-columns:6mm 1fr auto;gap:2mm;align-items:baseline;padding:1.2mm 0;border-bottom:1px solid var(--l);font-size:9.5pt}.top b{color:var(--od)}.top em{font-style:normal;font-weight:600;color:var(--t)}
-.pnote{background:var(--os);border-left:3px solid var(--o);border-radius:0 2mm 2mm 0;padding:3mm 4mm;font-size:10.5pt;font-weight:600;margin-top:1mm}
+.pnote{background:var(--os);border-left:3px solid var(--o);border-radius:0 2mm 2mm 0;padding:3mm 4mm;font-size:10pt;font-weight:600;margin-top:1mm}
 .web{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-top:2mm}.web .stat{padding:2.5mm 4mm 2.2mm}.web .stat b{font-size:17pt}
 .small{font-size:8.5pt;color:var(--m);margin-top:1mm}
 .notes{margin-top:4mm;border-top:1px solid var(--l);padding-top:3mm}.notes ul{padding-left:4.5mm;font-size:8.5pt;color:var(--m)}.notes li{margin:1mm 0}
-/* page 3 */
+/* examples */
 .exg{display:grid;grid-template-columns:1fr 1fr;gap:5mm 5mm;margin-top:1mm}
 .ex{border:1px solid var(--l);border-radius:3mm;overflow:hidden;background:#fff}
 .ex img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 0}
 .ex figcaption{padding:2.5mm 3.5mm 3mm}
 .et{font-weight:700;font-size:10pt;line-height:1.35}.ed{font-size:8.5pt;color:var(--m);margin-bottom:2mm}
 .em{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5mm}.em span{font-size:7.5pt;color:var(--m);line-height:1.25}.em b{display:block;font-size:11pt;color:var(--t)}
-/* page 4 */
-table{width:100%;border-collapse:collapse;font-size:10pt;margin-top:2mm}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:9.5pt;margin-top:2mm}
 th{background:var(--k);color:#fff;text-align:left;font-weight:600;padding:2mm 2.5mm;font-size:9pt}
-td{border-bottom:1px solid var(--l);padding:1.7mm 2.5mm;vertical-align:top}
-td.sn{font-weight:700;width:34mm}td.pq{width:36mm;color:var(--od);font-weight:600}
+td{border-bottom:1px solid var(--l);padding:1.6mm 2.5mm;vertical-align:top;line-height:1.4}
+td.sn{font-weight:700;width:38mm}td.pq{width:34mm;color:var(--od);font-weight:600}
 td:last-child{width:28mm}
+.worktbl td{font-size:9pt;padding:2mm 2mm}.worktbl th{padding:2mm 2mm}.worktbl td.wt{width:19mm;color:var(--od);font-weight:600}.worktbl td.num{text-align:right;width:16mm;font-weight:600}.worktbl th.num{text-align:right}.worktbl td.nw{white-space:nowrap;width:22mm}
 .how{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:2mm}
 .how li{background:var(--os);border-radius:2.5mm;padding:3mm}.how b{display:inline-flex;width:6mm;height:6mm;border-radius:50%;background:var(--o);color:#fff;align-items:center;justify-content:center;font-size:9pt;margin-bottom:1.5mm}.how span{display:block;font-size:9pt;line-height:1.4}
 .cov{display:grid;grid-template-columns:1fr 1fr;gap:1.5mm 6mm;margin-top:2mm;list-style:none}.cov li{font-size:10.5pt;padding-left:5mm;position:relative}.cov li:before{content:"";position:absolute;left:0;top:2.6mm;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--o)}
@@ -260,63 +370,86 @@ td:last-child{width:28mm}
 .stk{display:flex;height:5.5mm;border-radius:1.5mm;overflow:hidden;margin:1mm 0 2mm}.stk i{display:block;height:100%}.leg{font-size:8.5pt;color:var(--m);display:flex;gap:4mm;flex-wrap:wrap}.leg b{color:var(--t)}.leg u{display:inline-block;width:2.4mm;height:2.4mm;border-radius:50%;margin-right:1mm;text-decoration:none}
 .ins{margin-top:4mm;background:var(--os);border-left:3px solid var(--o);border-radius:0 2mm 2mm 0;padding:3mm 4mm;font-size:10pt;font-weight:600}
 .logos{display:grid;grid-template-columns:repeat(5,1fr);gap:4mm 3mm;margin-top:2.5mm}.lg{text-align:center;font-size:8.5pt;line-height:1.25}.lg img{width:21mm;height:21mm;border-radius:14%;border:1px solid var(--l);display:block;margin:0 auto 1.5mm;object-fit:cover}
-td.pq b{display:block;font-size:11pt;color:var(--t)}td.pq small{display:block;font-size:8.5pt;color:var(--m);font-weight:400}td.pq em{display:block;font-style:normal;font-size:8.5pt;color:var(--g);font-weight:700;margin-top:.5mm}
-.contact{margin-top:4mm;background:var(--k);color:#fff;border-radius:3mm;padding:4mm 6mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+td.pq b{display:block;font-size:11pt;color:var(--t)}td.pq b.qq{font-size:9pt;color:var(--m);font-weight:600}td.pq small{display:block;font-size:8.5pt;color:var(--m);font-weight:400}
+.contact{margin-top:5mm;background:var(--k);color:#fff;border-radius:3mm;padding:4mm 6mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm}
 .contact h3{color:#fff}.contact a{color:#ffb98c;text-decoration:none}.contact p{font-size:9.5pt;margin-top:1mm}
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5mm;margin-top:3mm}
+.plan{position:relative;border:1px solid var(--l);border-top:3px solid var(--o);border-radius:3mm;padding:4mm 4mm 3.5mm}
+.plan.pop{border:1.6px solid var(--o);border-top:3px solid var(--o);background:#fffaf6}
+.badge{position:absolute;top:-3.2mm;right:3mm;background:var(--o);color:#fff;font-size:7.5pt;font-weight:700;border-radius:99px;padding:.4mm 2.6mm}
+.plan h4{font-size:13pt}.plan .tg{font-size:8.5pt;color:var(--m)}
+.plan .pp{font-size:19pt;font-weight:700;margin:1.5mm 0 2mm;line-height:1.2}.plan .pp small{font-size:9pt;color:var(--m);font-weight:400}
+.plan .ph{font-size:8pt;font-weight:700;color:var(--od);text-transform:uppercase;letter-spacing:.03em;margin:2.5mm 0 .8mm}
+.plan ul{list-style:none;font-size:9.5pt}.plan li{padding:.5mm 0 .5mm 4mm;position:relative;line-height:1.35}.plan li:before{content:"";position:absolute;left:0;top:2.1mm;width:1.9mm;height:1.9mm;border-radius:50%;background:var(--g)}
+.plan .sv{font-size:8.5pt;color:var(--g);font-weight:600;margin-top:2.5mm;line-height:1.35}
+.plan .mm{font-size:8.5pt;color:var(--m);line-height:1.5}
+.rules{padding-left:4.5mm;font-size:9pt;color:var(--m);margin-top:1.5mm}.rules li{margin:.8mm 0}
 </style></head><body>
 
 <section class="page cover"><div class="bar-top"></div>
   <img class="logo" src="../../assets/logo.png" alt="Voice of Startup Bangladesh">
   <div class="kick">${esc(t.kicker)}</div><h1>${esc(t.title)}</h1><div class="lead">${esc(t.sub)}</div>
   <div class="grid">
-    ${stat(t.compact(f.views), `${t.k_views} · ${t.fb}`, t.growth(f.viewsGrowth), "")}
-    ${stat(t.n(f.engagement), `${t.k_eng} · ${t.fb}`, t.growth(f.engagementGrowth), "")}
-    ${stat(t.n(f.follows), `${t.k_follows} · ${t.fb}`, t.growth(f.followsGrowth), "")}
+    ${stat(t.compact(S.avgViews) + "+", `${t.k_avg} · ${t.fbk}`, "", "")}
+    ${stat(`<span class="lvw">${t.compact(S.peakMin)}–${t.compact(S.peakMax)}</span>`, `${t.k_peak} · ${t.fbk}`, "", "")}
+    ${stat(t.compact(S.videoViews) + "+", `${t.k_video} · ${t.fbk}`, "", "")}
   </div>
   <div class="grid" style="margin-top:4mm">
-    ${stat(t.n(s.visitorsOwner) + "+", `${t.k_vis} · ${t.web}`, "", "")}
-    ${stat(t.n(s.viewsOwner) + "+", `${t.k_pv} · ${t.web}`, "", "")}
-    ${stat(t.n(s.newsletter), t.k_news, "", "")}
+    ${stat(t.n(S.visitors) + "+", `${t.k_vis} · ${t.web}`, "", "")}
+    ${stat(t.n(S.followers) + "+", t.k_fol, "", "")}
+    ${stat(t.n(s.newsletter), t.k_news2, "", "")}
   </div>
-  <p class="cap">${esc(t.fb)}, ${esc(t.last28)} (${esc(t.vsprev)}). ${esc(t.cap_web)}</p>
-  <div class="about"><h3>${esc(t.about_h)}</h3><p>${esc(t.about)}</p><p class="also">${esc(t.also)}${esc(t.combined(t.n(DATA.followersCombined)))}</p></div>
+  <p class="cap">${esc(t.cap_cover)}</p>
+  <div class="about"><h3>${esc(t.about_h)}</h3><p>${esc(t.about)}</p><p class="also">${esc(t.also2)}</p></div>
   <div class="about" style="margin-top:8mm"><h3>${esc(t.cov_h)}</h3><ul class="cov">${t.cov.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></div>
   ${foot(1)}</section>
 
 <section class="page"><div class="bar-top"></div>
   <h2>${esc(t.p2_h)}</h2><p class="sub">${esc(t.who)}</p>
-  <h3>${esc(t.fb_h)}</h3><p class="small" style="margin:0 0 2mm">${esc(t.fb_sub)}</p>
-  <div class="sum"><div><b>${t.n(sum)}</b><span>${esc(t.fb_sum1)}</span></div><div><b>${t.n(Math.round(sum / DATA.posts.length))}</b><span>${esc(t.fb_sum5)}</span></div><div><b>${t.n(median)}</b><span>${esc(t.fb_sum4)}</span></div><div><b>${t.n(max)}</b><span>${esc(t.fb_sum3)}</span></div><div><b>${t.n(over70)} ${t.of} ${t.n(DATA.posts.length)}</b><span>${esc(t.fb_sum2)}</span></div></div>
+  <h3>${esc(t.work_h)}</h3><p class="small" style="margin:0 0 2mm">${esc(t.work_sub)}</p>
+  <div class="sum"><div><b>${t.n(sum)}</b><span>${esc(t.s_total)}</span></div><div><b>${t.n(topReel)}</b><span>${esc(t.s_reel)}</span></div><div><b>${t.n(topCard)}</b><span>${esc(t.s_card)}</span></div><div><b>${t.n(over70)} ${t.of} ${t.n(posts.length)}</b><span>${esc(t.s_70)}</span></div><div><b>${t.n(S.followers)}+</b><span>${esc(t.k_fol)}</span></div></div>
   ${bars}
   <div class="sec"><h3>${esc(t.web_h)} <span style="font-weight:400;color:var(--m);font-size:9pt">· ${esc(t.last30)}</span></h3>
-    <div class="web">${stat(t.n(s.visitorsOwner) + "+", t.k_vis, "", "")}${stat(t.n(s.viewsOwner) + "+", t.k_pv, "", "")}${stat(t.n(s.reads30), t.k_reads, "", "")}</div>
-    <div class="web">${stat(t.n(s.newsletter), t.k_news, "", "")}${stat(t.n(s.articles), t.k_art, "", "")}${stat(t.n(s.companies), t.k_co, "", "")}</div>
+    <div class="web">${stat(t.n(S.visitors) + "+", t.k_vis, "", "")}${stat(t.n(s.reads30), t.k_reads, "", "")}${stat(t.n(s.newsletter), t.k_news, "", "")}</div>
+    <div class="web">${stat(t.n(s.articles), t.k_art, "", "")}${stat(t.n(s.companies), t.k_co, "", "")}${stat(t.n(s.members.founder + s.members.reader + s.members.investor + s.members.other), t.k_members, "", "")}</div>
     <p class="small">${esc(t.art_note(s.articles, s.articles30))} · ${esc(t.news_note)} · ${esc(t.co_note)}</p></div>
   <div class="sec"><h3>${esc(t.top_h)}</h3><ol class="top">${s.top.map((x, i) => `<li><b>${t.n(i + 1)}</b><span>${esc(lang === "bn" ? x.bn : x.en)}</span><em>${t.n(x.reads)} ${esc(t.reads)}</em></li>`).join("")}</ol>
     <p class="small">${esc(t.mem(s.members, s.members.founder + s.members.reader + s.members.investor + s.members.other, s.shares))}</p></div>
-  <div class="notes"><h3>${esc(t.notes_h)}</h3><ul>${notes}</ul></div>
   ${foot(2)}</section>
 
 <section class="page"><div class="bar-top"></div>
   <h2>${esc(t.aud_h)}</h2><p class="sub">${esc(t.aud_sub(t.date(A.post, { day: "numeric", month: "long", year: "numeric" }), t.compact(A.viewers)))}</p>
   ${audHtml}
-  <div class="sec" style="margin-top:7mm"><h3>${esc(t.dir_h)}</h3><p class="small" style="margin:0 0 1mm">${esc(t.dir_sub)}</p>${dirHtml}</div>
+  <div class="sec" style="margin-top:7mm"><h3>${esc(t.dir_h)}</h3><p class="small" style="margin:0 0 1mm">${esc(t.dir_sub)} ${esc(t.dir_n(t.n(s.companies)))}</p>${dirHtml}</div>
+  <div class="notes" style="margin-top:9mm"><h3>${esc(t.notes_h)}</h3><ul>${notes}</ul></div>
   ${foot(3)}</section>
 
 <section class="page"><div class="bar-top"></div>
-  <h2>${esc(t.p3_h)}</h2><p class="sub">${esc(t.p3_sub)}</p>
+  <h2>${esc(t.p3_h)}</h2><p class="sub">${esc(t.ex_sub)}</p>
   <div class="exg">${ex}</div>
   ${foot(4)}</section>
 
 <section class="page"><div class="bar-top"></div>
-  <h2>${esc(t.p4_h)}</h2>${t.p4_sub ? `<p class="sub">${esc(t.p4_sub)}</p>` : ""}
-  <div class="pnote">${esc(t.price_note2)}</div>
-  <table><thead><tr><th>${esc(t.th_s)}</th><th>${esc(t.th_d)}</th><th>${esc(t.th_p)}</th><th>${esc(t.th_b)}</th></tr></thead><tbody>${rows}</tbody></table>
+  <h2>${esc(t.more_h)}</h2><p class="sub">${esc(t.more_sub)}</p>
+  <table class="worktbl"><thead><tr><th>${esc(t.th_t)}</th><th>${esc(t.th_ti)}</th><th>${esc(t.th_da)}</th><th class="num">${esc(t.th_v)}</th><th class="num">${esc(t.th_r)}</th><th class="num">${esc(t.th_sh)}</th><th>${esc(t.th_l)}</th></tr></thead><tbody>${workRows}</tbody></table>
+  ${foot(5)}</section>
+
+<section class="page"><div class="bar-top"></div>
+  <h2>${esc(t.svc_h)}</h2>
+  <div class="pnote">${esc(t.svc_note)}</div>
+  <table><thead><tr><th>${esc(t.th_s)}</th><th>${esc(t.th_d)}</th><th>${esc(t.th_p)}</th><th>${esc(t.th_b)}</th></tr></thead><tbody>${svcRows}</tbody></table>
   <div class="sec"><h3>${esc(t.how_h)}</h3><ol class="how">${how}</ol></div>
-  <div class="sec"><h3>${esc(t.why_h)}</h3><div class="why">${t.why(t.compact(f.views)).map((w) => `<div><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join("")}</div></div>
+  ${foot(6)}</section>
+
+<section class="page"><div class="bar-top"></div>
+  <h2>${esc(t.plans_h)}</h2><p class="sub">${esc(DATA.plansIntro[lang === "bn" ? 1 : 0])}</p>
+  <div class="plans">${planHtml}</div>
+  <div class="sec"><h3>${esc(t.rules_h)}</h3><ul class="rules">${rules}</ul></div>
+  <div class="sec"><h3>${esc(t.why_h)}</h3><div class="why">${t.why(t.compact(S.avgViews), t.compact(S.peakMin) + "–" + t.compact(S.peakMax), t.compact(S.videoViews)).map((w) => `<div><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join("")}</div></div>
   <div class="contact"><div><h3>${esc(t.c_h)}</h3><p>${esc(t.c_mail)}: <a href="mailto:${DATA.email}">${DATA.email}</a></p><p>WhatsApp: <a href="https://wa.me/${DATA.whatsapp.wa}">${DATA.whatsapp.show}</a></p><p>www.voiceofstartup.bd</p></div>
     <div><h3>${esc(t.c_book)}</h3><p><a href="https://www.voiceofstartup.bd/pr">www.voiceofstartup.bd/pr</a></p><p>facebook.com/voiceofstartupbd</p></div></div>
-  ${foot(5)}</section>
+  ${foot(7)}</section>
 </body></html>`;
 }
 
@@ -327,7 +460,7 @@ td.pq b{display:block;font-size:11pt;color:var(--t)}td.pq small{display:block;fo
     fs.writeFileSync(tmp, html(lang));
     const page = await browser.newPage();
     await page.goto("file://" + tmp); await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(400);
-    const out = path.join(ROOT, `media-kit-${lang}.pdf`);
+    const out = path.join(process.env.KIT_OUT || ROOT, `media-kit-${lang}.pdf`);
     await page.pdf({ path: out, format: "A4", printBackground: true, preferCSSPageSize: true });
     await page.close(); fs.unlinkSync(tmp);
     console.log("wrote", out, (fs.statSync(out).size / 1024).toFixed(0) + " KB");

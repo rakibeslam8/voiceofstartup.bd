@@ -1,3 +1,20 @@
+# Media kit (PDF) — status, 2026-12-24 (REBUILT)
+
+**Rebuilt 24 Dec 2026: 7 A4 pages per language** (`/media-kit-en.pdf`, `/media-kit-bn.pdf`): cover · audience & performance · who sees our content + directory + how to read the numbers · 4 example photo cards · featured work table (all "Our work" items, with links) · services & prices · monthly plans (Basic/Pro/Premium) + why partner + contact.
+
+**Where the numbers come from now**
+- Prices, services, plans, plan perks, discounts and rules: live tables (`pr_services`, `pr_plans`, `site_settings.pr_subs`) as of 24 Dec. Prices: article ৳1,500 · Facebook graphic ৳3,000 · reel ৳5,000 · combo ৳7,500 · company listing ৳1,000; others "Quoted per brief". Plans: Basic ৳2,700 · Pro ৳4,500 · Premium ৳12,000 (3/6/12-month discounts as in the plan table).
+- Cover tiles = the PR page tiles (`site_settings.pr_page.stats`): 30K+ average views/post, 70K–130K top posts, 200K+ reels & video views, 20,000+ monthly visitors (owner-reported), 15,000+ social followers. Newsletter 2,660 active subscribers (query).
+- Featured work (bars + table) = the live "Our work" list (Admin → Ads & PR → Our work), copied into `DATA.work`.
+- First-party (real readers only, 30 days): 5,441 article reads; 1,515 published articles (1,327 in 30 days); 52 company profiles; 57 members; 405 shares; top-5 most-read articles.
+- Audience page (age/gender/country/source) is still from the Meta screenshots of the 11 Nov 2026 post only, labelled as that post.
+- REMOVED in this rebuild: the Nov Meta 28-day tiles (1.2M views / 11x), "35,000+ page views", "about 20,000 followers combined", founder-story price/free-until line, "something else" row, the 9-post chart of 6–16 Nov. Not used (no proof yet): "২০ লাখ ভিউ", "৪টি ফান্ডিং".
+- Measured real-reader visitors in the last 30 days were 7,090 (page views 10,069). The kit still shows the owner-reported 20,000+ visitors, same as the PR page, labelled "reported by the VOSB team".
+
+**Rebuild:** edit the DATA block at the top of `tools/media-kit/build.cjs`, then `NODE_PATH=$(npm root -g) node tools/media-kit/build.cjs` (Playwright). It rewrites both PDFs in the site root. After any price/plan/work change re-run it (the PDFs do not follow the database by themselves).
+
+---- older notes (20 Nov 2026) below ----
+
 # Media kit (PDF) — status, 2026-11-20
 
 **Live files:** `/media-kit-en.pdf` and `/media-kit-bn.pdf` (site root, 4 A4 pages each, one language per file). robots.txt disallows both (they are not meant to rank). Linked from the PR page hero ("Media kit (PDF)" button, shown to everyone since 20 Nov; follows the site language). The PDF URLs themselves are public, so anyone with the link can open them.
