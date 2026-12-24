@@ -189,7 +189,7 @@
   }
 
   /* ---------------- data ---------------- */
-  const LIST_COLS = "id,slug,category,status,publish_at,featured,tr_hold,title_bn,title_en,source,author,image_url,views,shares,updated_at";
+  const LIST_COLS = "id,slug,category,status,publish_at,featured,top_pin_until,tr_hold,title_bn,title_en,source,author,image_url,views,shares,updated_at";
   async function loadPosts(force) {
     if (postsLoaded && !force) return posts;
     const { data, error } = await fetchAll(() => sb.from("posts").select(LIST_COLS).order("publish_at", { ascending: false }).order("id"));
@@ -904,7 +904,7 @@
     return `<div class="row" data-id="${p.id}">
       <div class="th">${p.image_url ? `<img src="${esc(p.image_url)}" alt="" loading="lazy">` : c.icon}<span class="sn" title="Serial number">${(i | 0) + 1}</span></div>
       <div class="ti"><h3>${esc(title)}</h3>
-        <div class="meta">${pillOf(p)}${p.featured ? `<span class="pill top">★ TOP</span>` : ""}<span>${esc(c.en)}</span><span>${esc(fmtDT(p.publish_at))}</span>
+        <div class="meta">${pillOf(p)}${p.featured ? `<span class="pill top">★ TOP</span>` : ""}${p.featured && p.top_pin_until && new Date(p.top_pin_until) > new Date() ? `<span class="pill top" title="Holds the homepage top spot until then">📌 till ${esc(fmtDT(p.top_pin_until))}</span>` : ""}<span>${esc(c.en)}</span><span>${esc(fmtDT(p.publish_at))}</span>
           <span>👁 <span class="stat">${fmtN(p.views)}</span></span><span>↗ <span class="stat">${fmtN(p.shares)}</span></span></div></div>
       <div class="acts">
         <a class="b b-line b-sm" href="#/edit/${p.id}">Edit</a>
@@ -1134,6 +1134,7 @@
             <div class="fld"><label for="f-srcu">Source link <span class="hint">(optional)</span></label><input class="inp" id="f-srcu" type="url" placeholder="https://…" inputmode="url"></div>
             <div class="fld"><label for="f-au">Author</label><input class="inp" id="f-au" maxlength="80"></div>
             <label class="chk"><input type="checkbox" id="f-feat"> ★ Show as top story on homepage</label>
+            <p class="hint" style="margin:-4px 0 0 26px">When you turn this on, the article holds the homepage top story for 20 hours. After that the automatic top story rules continue as usual.</p>
           </div>
           <div class="card">
             <h2>Web address</h2>

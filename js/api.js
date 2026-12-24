@@ -12,7 +12,7 @@
   const headers = (extra) => Object.assign({ apikey: S.anonKey, Authorization: "Bearer " + S.anonKey }, extra || {});
   const rest = (path, init) => fetch(base + "/rest/v1/" + path, Object.assign({ headers: headers() }, init || {}));
 
-  const LIST_COLS = "id,slug,category,publish_at,updated_at,featured,views,title_bn,title_en,excerpt_bn,excerpt_en,source,source_url,author,image_url,image_alt,image_alt_bn,image_alt_en,auto_translated_bn,auto_translated_en";
+  const LIST_COLS = "id,slug,category,publish_at,updated_at,featured,top_pin_until,views,title_bn,title_en,excerpt_bn,excerpt_en,source,source_url,author,image_url,image_alt,image_alt_bn,image_alt_en,auto_translated_bn,auto_translated_en";
 
   /* DB row -> object the site renders */
   function normalize(r) {
@@ -30,6 +30,7 @@
       date: r.publish_at,
       updated: r.updated_at,
       featured: !!r.featured,
+      pinUntil: r.top_pin_until || "",
       source: r.source || "VOSB",
       sourceUrl: r.source_url || "",
       author: r.author || "VOSB Desk",

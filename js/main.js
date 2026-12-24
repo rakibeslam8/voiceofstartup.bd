@@ -434,7 +434,18 @@
       <div class="socials es-socials">${Object.keys(C.social).map((k) => `<a class="social-btn" href="${C.social[k]}" target="_blank" rel="noopener">${ICON[k]}${LABEL[k]}</a>`).join("")}</div>
     </div>`;
 
-  const topStory = () => (postsState === "ready" ? POSTS.find((p) => p.featured) || POSTS[0] : null) || null;
+  /* A top story starred by an admin/editor holds the big card for 20 h (posts.top_pin_until, set by the database);
+     after that the normal rule applies again: newest starred article. */
+  const topStory = () => {
+    if (postsState !== "ready") return null;
+    const now = Date.now();
+    let pin = null;
+    POSTS.forEach((p) => {
+      const t = p.featured && p.pinUntil ? Date.parse(p.pinUntil) : 0;
+      if (t > now && (!pin || t > pin.t)) pin = { t, p };
+    });
+    return (pin && pin.p) || POSTS.find((p) => p.featured) || POSTS[0] || null;
+  };
   mount("featured", () => { const f = topStory(); return f ? featuredCard(f) : ""; });
   /* ---------- home: news-portal layout ---------- */
   const homeSets = () => {
