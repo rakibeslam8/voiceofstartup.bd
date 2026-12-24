@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/unilever-bangladesh-chattogram-city-corporation-and-ypsa-advance-inclu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:06:07.100Z</news:publication_date>
+      <news:title>ইউনিলিভার বাংলাদেশ, চট্টগ্রাম সিটি কর্পোরেশন এবং ওয়াইপিএসএ চট্টগ্রামে অগ্রিম অন্তর্ভুক্ত প্লাস্টিক বর্জ্য ব্যবস্থাপনা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/unilever-bangladesh-chattogram-city-corporation-and-ypsa-advance-inclu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:06:07.100Z</news:publication_date>
+      <news:title>Unilever Bangladesh, Chattogram City Corporation and YPSA advance inclusive plastic waste management in Chattogram</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-ships-first-ever-consignment-of-brown-eggs-to-bhutan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:05:06.815Z</news:publication_date>
+      <news:title>বাংলাদেশ প্রথমবারের মতো বাদামি ডিমের চালান ভুটানে পাঠায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-ships-first-ever-consignment-of-brown-eggs-to-bhutan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:05:06.815Z</news:publication_date>
+      <news:title>Bangladesh ships first-ever consignment of brown eggs to Bhutan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-moves-closer-to-its-first-commodity-derivatives-exchange</loc>
     <news:news>
       <news:publication>
