@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/daffodil-computers-to-form-subsidiary-for-ict-manufacturing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:33:06.467Z</news:publication_date>
+      <news:title>ড্যাফোডিল কম্পিউটার আইসিটি উৎপাদনের সহায়ক প্রতিষ্ঠান গঠন করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/daffodil-computers-to-form-subsidiary-for-ict-manufacturing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:33:06.467Z</news:publication_date>
+      <news:title>Daffodil Computers to form subsidiary for ICT manufacturing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/auto-expo-is-going-on-in-dhaka-young-people-are-interested-in-electric</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:32:09.468Z</news:publication_date>
+      <news:title>ঢাকায় চলছে অটো এক্সপো, বৈদ্যুতিক গাড়ি ও মোটরসাইকেলে আগ্রহ তরুণদের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/auto-expo-is-going-on-in-dhaka-young-people-are-interested-in-electric</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:32:09.468Z</news:publication_date>
+      <news:title>Auto Expo is going on in Dhaka, young people are interested in electric cars and motorcycles</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/future-workforce-depends-on-quality-education-says-dialogue</loc>
     <news:news>
       <news:publication>
@@ -5234,50 +5278,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T14:34:03.360Z</news:publication_date>
       <news:title>Free Fire announces Bangladesh Super League</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dse-targets-200-billion-market-capitalisation-by-2031</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:33:06.239Z</news:publication_date>
-      <news:title>ডিএসই ২০৩১ সালের মধ্যে $২০০ বিলিয়ন বাজার মূলধনের লক্ষ্য রাখে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dse-targets-200-billion-market-capitalisation-by-2031</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:33:06.239Z</news:publication_date>
-      <news:title>DSE targets $200 billion market capitalisation by 2031</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-plans-tk500cr-allocation-to-develop-creative-economy-khosru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:32:07.979Z</news:publication_date>
-      <news:title>সৃজনশীল অর্থনীতির উন্নয়নে সরকার ৫০০ কোটি টাকা বরাদ্দের পরিকল্পনা করছে: খসরু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-plans-tk500cr-allocation-to-develop-creative-economy-khosru</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:32:07.979Z</news:publication_date>
-      <news:title>Govt plans Tk500cr allocation to develop creative economy: Khosru</news:title>
     </news:news>
   </url>
 </urlset>
