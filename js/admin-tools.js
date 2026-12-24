@@ -654,7 +654,7 @@ window.VOSB_ADMIN_TOOLS = function (X) {
     const drawAuto = () => {
       const box = $("#ib-auto", view); if (!box) return;
       const on = !!run.auto_publish, mx = run.auto_max_per_day || 40;
-      const limits = [10, 20, 40, 80, 150, 300].concat([mx]).filter((v, i, a) => a.indexOf(v) === i).sort((a, b) => a - b);
+      const limits = [10, 20, 40, 80, 150, 300, 500, 800, 1000].concat([mx]).filter((v, i, a) => a.indexOf(v) === i).sort((a, b) => a - b);
       box.className = "card ib-auto" + (on ? " on" : "");
       box.innerHTML = `<h2 class="ib-aut-t">🤖 Auto-publish <span class="pill ${on ? "pr-verified" : "pr-pending"}">${on ? "ON" : "OFF"}</span></h2>
         <p class="ib-aut-p">${on
