@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/how-can-you-keep-your-mind-calm-by-cooking</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:37:15.698Z</news:publication_date>
+      <news:title>রান্না করেও মন শান্ত রাখতে পারেন, কীভাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-can-you-keep-your-mind-calm-by-cooking</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:37:15.698Z</news:publication_date>
+      <news:title>How can you keep your mind calm by cooking?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/crowne-plaza-dhaka-airport-to-host-christmas-new-year-celebrations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:36:08.273Z</news:publication_date>
+      <news:title>ক্রাউন প্লাজা ঢাকা বিমানবন্দর বড়দিন, নববর্ষ উদযাপনের আয়োজন করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/crowne-plaza-dhaka-airport-to-host-christmas-new-year-celebrations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:36:08.273Z</news:publication_date>
+      <news:title>Crowne Plaza Dhaka Airport to host Christmas, New Year celebrations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tie-up-talks</loc>
     <news:news>
       <news:publication>
