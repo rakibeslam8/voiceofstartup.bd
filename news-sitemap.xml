@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:03:05.019Z</news:publication_date>
+      <news:title>OpenAI AI মডেলের অভ্যন্তরীণ ব্যবহার পুনরায় শুরু করবে যার এজেন্টরা বিয়ের পরিকল্পনা করেছিল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:03:05.019Z</news:publication_date>
+      <news:title>OpenAI to resume internal use of AI model whose agents planned wedding</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-name-of-the-tiger-is-associated-with-the-sweet-of-gaur-pal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:02:07.071Z</news:publication_date>
+      <news:title>বাঘার নামের সঙ্গে জড়িয়ে আছে গৌর পালের মিষ্টি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-name-of-the-tiger-is-associated-with-the-sweet-of-gaur-pal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:02:07.071Z</news:publication_date>
+      <news:title>The name of the tiger is associated with the sweet of Gaur Pal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-can-you-keep-your-mind-calm-by-cooking</loc>
     <news:news>
       <news:publication>
@@ -4904,28 +4948,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T07:32:04.773Z</news:publication_date>
       <news:title>Jalalabad Gas holds 40th annual general meeting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/government-taking-extra-precautions-against-cyberattacks-finance-minis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:02:04.604Z</news:publication_date>
-      <news:title>সাইবার হামলার বিরুদ্ধে সরকার বাড়তি সতর্কতা নিচ্ছে: অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/government-taking-extra-precautions-against-cyberattacks-finance-minis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:02:04.604Z</news:publication_date>
-      <news:title>Government taking extra precautions against cyberattacks: finance minister</news:title>
     </news:news>
   </url>
 </urlset>
