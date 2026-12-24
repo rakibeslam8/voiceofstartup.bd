@@ -660,3 +660,12 @@ html[data-theme="dark"] .pr-use { background: #1b1b1f; border-color: var(--line)
 .pr-lhow { margin: 0; font-size: .88rem; }
 .pr-use:has(.pr-lcode) .pr-use-act { grid-column: 1 / -1; }
 html[data-theme="dark"] .pr-lcode { background: #25252a; }
+
+/* phone hero: the two small fact boxes share one row (price | next free date) instead of leaving a blank space beside each; a lone box fills the row */
+@media (max-width: 600px) {
+  .pr-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+  .pr-fact { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; min-width: 0; padding: 9px 12px; }
+  .pr-fact i { display: none; }
+  .pr-fact em { font-size: .76rem; line-height: 1.25; }
+  .pr-fact b { font-size: .98rem; line-height: 1.25; overflow-wrap: anywhere; }
+}
