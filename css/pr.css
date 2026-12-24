@@ -677,18 +677,18 @@ html[data-theme="dark"] .pr-lcode { background: #25252a; }
 .pr-seats b { font-weight: 600; }
 html[data-theme="dark"] .pr-seats { background: rgba(255, 117, 34, .16); }
 
-/* ===== hero buttons: compact size, smaller text (24 Dec 2026, owner: "buttons look big on desktop and mobile") — keep LAST ===== */
-.pr-cta { gap: 8px; margin-top: 16px; max-width: 480px; }
-.pr-cta .btn { padding: 8px 16px; font-size: .86rem; line-height: 1.25; min-height: 0; gap: 6px; border-width: 1.5px; box-shadow: none; }
-.pr-cta .btn.btn-orange { box-shadow: 0 4px 12px rgba(255,117,34,.22); }
-.pr-cta .pr-proofbtn { gap: 6px; }
-.pr-cta .btn svg { flex: none; width: 16px; height: 16px; }   /* every hero button has the same icon style */
-.pr-cta .pr-kit svg { width: 14px; height: 14px; }
-.pr-cta .btn .ac-count { font-size: .74rem; min-width: 18px; height: 18px; padding: 0 6px; line-height: 18px; }
-.pr-cta .pr-kit { font-size: .8rem; padding: 2px 0 0; }
-@media (min-width: 701px) { .pr-cta { max-width: 500px; } }
+/* ===== hero buttons: medium size (24 Dec 2026: first too big, then too small -> in between) — keep LAST ===== */
+.pr-cta { gap: 9px; margin-top: 16px; max-width: 520px; }
+.pr-cta .btn { padding: 11px 20px; font-size: .92rem; line-height: 1.25; min-height: 0; gap: 8px; border-width: 1.5px; box-shadow: none; }
+.pr-cta .btn.btn-orange { box-shadow: 0 5px 14px rgba(255,117,34,.24); }
+.pr-cta .pr-proofbtn { gap: 8px; }
+.pr-cta .btn svg { flex: none; width: 18px; height: 18px; }   /* every hero button has the same icon style */
+.pr-cta .pr-kit svg { width: 15px; height: 15px; }
+.pr-cta .btn .ac-count { font-size: .78rem; min-width: 20px; height: 20px; padding: 0 7px; line-height: 20px; }
+.pr-cta .pr-kit { font-size: .84rem; padding: 3px 0 0; }
+@media (min-width: 701px) { .pr-cta { max-width: 540px; } }
 @media (max-width: 700px) {
-  .pr-cta { gap: 8px; margin-top: 14px; }
-  .pr-cta .btn { padding: 7px 12px; font-size: .82rem; }
-  .pr-cta .pr-kit { font-size: .78rem; }
+  .pr-cta { gap: 9px; margin-top: 14px; }
+  .pr-cta .btn { padding: 9px 14px; font-size: .88rem; }
+  .pr-cta .pr-kit { font-size: .8rem; }
 }
