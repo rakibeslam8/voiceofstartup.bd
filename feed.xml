@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:04:07 GMT</lastBuildDate>
+    <item>
+      <title>গভর্নর আরএমজি কারখানা বন্ধ রোধে অর্থায়নের আহ্বান জানিয়েছেন; ব্যাংকগুলো সতর্ক</title>
+      <link>https://www.voiceofstartup.bd/read/governor-urges-financing-to-prevent-rmg-factory-closures-banks-cautiou</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/governor-urges-financing-to-prevent-rmg-factory-closures-banks-cautiou</guid>
+      <pubDate>Thu, 24 Dec 2026 19:04:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশ ব্যাংকের ৮৯টি কারখানার জরিপ দেখা গেছে যে ৭২টি আংশিকভাবে চালু রয়েছে এবং ১৭টি বন্ধ রয়েছে, তাদের সংগ্রামের মূল কারণগুলির মধ্যে আর্থিক সীমাবদ্ধতা রয়েছে।</description>
+    </item>
     <item>
       <title>রাজনীতিকে অর্থনীতির বাইরে রাখুন: দেবপ্রিয়া</title>
       <link>https://www.voiceofstartup.bd/read/keep-politics-out-of-the-economy-debapriya</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 12:04:08 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>ঠান্ডা জ্বর, ভাইরাস সংক্রমণ, অ্যালার্জি কিংবা শ্বাসনালির প্রদাহ—বিভিন্ন কারণে কাশি হতে পারে। কিছু ঘরোয়া উপায় অস্বস্তিকর কাশির যন্ত্রণা কিছুটা কমাতে সাহায্য করতে পারে।</description>
-    </item>
-    <item>
-      <title>পদ্মার চরের সবজিতে সমৃদ্ধ বাঘার ৫০০ বছরের পুরোনো হাট</title>
-      <link>https://www.voiceofstartup.bd/read/the-500-year-old-market-of-baghar-is-rich-in-padma-s-fodder-vegetables</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-500-year-old-market-of-baghar-is-rich-in-padma-s-fodder-vegetables</guid>
-      <pubDate>Thu, 24 Dec 2026 12:02:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>হাটবাজার</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:04:07 GMT</lastBuildDate>
+    <item>
+      <title>Governor urges financing to prevent RMG factory closures; banks cautious</title>
+      <link>https://www.voiceofstartup.bd/en/read/governor-urges-financing-to-prevent-rmg-factory-closures-banks-cautiou</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/governor-urges-financing-to-prevent-rmg-factory-closures-banks-cautiou</guid>
+      <pubDate>Thu, 24 Dec 2026 19:04:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>A Bangladesh Bank survey of 89 factories found that 72 are partially operational and 17 remain closed, with financial constraints among the key reasons for their struggles.</description>
+    </item>
     <item>
       <title>Keep politics out of the economy: Debapriya</title>
       <link>https://www.voiceofstartup.bd/en/read/keep-politics-out-of-the-economy-debapriya</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 12:04:08 GMT</pubDate>
       <category>Lifestyle</category>
       <description>A cough can have many causes, from colds and viral infections to allergies and airway inflammation. Some home remedies may help ease the discomfort.</description>
-    </item>
-    <item>
-      <title>Vegetables from the Padma chars fill Bagha&#39;s 500-year-old haat</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-500-year-old-market-of-baghar-is-rich-in-padma-s-fodder-vegetables</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-500-year-old-market-of-baghar-is-rich-in-padma-s-fodder-vegetables</guid>
-      <pubDate>Thu, 24 Dec 2026 12:02:09 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Most of the vegetables at Bagha&#39;s roughly 500-year-old haat in Rajshahi now come from the Padma river chars, keeping produce fresh and prices low.</description>
     </item>
   </channel>
 </rss>
