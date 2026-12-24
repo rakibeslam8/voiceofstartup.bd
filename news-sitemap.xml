@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-moves-closer-to-its-first-commodity-derivatives-exchange</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:04:03.762Z</news:publication_date>
+      <news:title>বাংলাদেশ তার প্রথম পণ্য ডেরাইভেটিভ এক্সচেঞ্জের কাছাকাছি চলে এসেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-moves-closer-to-its-first-commodity-derivatives-exchange</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:04:03.762Z</news:publication_date>
+      <news:title>Bangladesh moves closer to its first commodity derivatives exchange</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-sets-murabahah-rules-bars-deal-renewal-on-same-goods</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:03:08.647Z</news:publication_date>
+      <news:title>BB মুরাবাহাহ নিয়ম সেট করে, বার একই পণ্যের উপর নবায়ন চুক্তি করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-sets-murabahah-rules-bars-deal-renewal-on-same-goods</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:03:08.647Z</news:publication_date>
+      <news:title>BB sets Murabahah rules, bars deal renewal on same goods</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/tk-17-000-wage-is-not-suitable-for-the-living-of-garment-workers-deman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:02:09.445Z</news:publication_date>
+      <news:title>১৭ হাজার টাকা মজুরি পোশাকশ্রমিকদের জীবনযাপনের উপযোগী হয়নি, যৌক্তিক করার দাবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tk-17-000-wage-is-not-suitable-for-the-living-of-garment-workers-deman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:02:09.445Z</news:publication_date>
+      <news:title>Tk 17,000 wage is not suitable for the living of garment workers, demands to be rationalized</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/daffodil-computers-to-form-subsidiary-for-ict-manufacturing</loc>
     <news:news>
       <news:publication>
@@ -5234,28 +5300,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T15:32:06.801Z</news:publication_date>
       <news:title>PKSF doubles employment generation allocation to Tk22,000 crore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-to-bring-all-banks-under-asset-quality-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:02:03.762Z</news:publication_date>
-      <news:title>বিবি সকল ব্যাংককে সম্পদের গুণমান পর্যালোচনার আওতায় আনবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-to-bring-all-banks-under-asset-quality-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:02:03.762Z</news:publication_date>
-      <news:title>BB to bring all banks under asset quality review</news:title>
     </news:news>
   </url>
 </urlset>
