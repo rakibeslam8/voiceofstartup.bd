@@ -1441,6 +1441,14 @@ html[data-theme="dark"] .crm { background: rgba(255, 255, 255, .03); }
   .pr-it-q { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px; } .pr-it-q span { font-size: .85rem; }
   .pr-it-x { padding-inline: 14px; } .pr-it-x span { display: inline; }
 }
+/* "Months paid at once / Discount %" rows: two small number boxes side by side on a wide screen; on a phone each box gets its own full line (label left, number right) and Remove sits under them */
+.pr-it.pr-it-bk { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
+@media (max-width: 560px) {
+  .pr-it.pr-it-bk { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .pr-it.pr-it-bk .pr-it-q { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) 110px; align-items: center; }
+  .pr-it.pr-it-bk .pr-it-q span { line-height: 1.25; }
+  .pr-it.pr-it-bk .pr-it-x { grid-column: 1 / -1; justify-self: start; }
+}
 html[data-theme="dark"] .pr-it.bad { background: #3a1613; }
 
 .modal .acts.pr-sacts { justify-content: flex-start; margin-top: 10px; gap: 8px; }

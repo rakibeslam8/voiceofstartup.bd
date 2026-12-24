@@ -966,7 +966,7 @@ window.VOSB_ADMIN_PR = function (X) {
   const lines = (t) => String(t || "").split(/\n/).map((x) => x.trim()).filter(Boolean);
   const perkLines = (perks) => (Array.isArray(perks) ? perks : []).map((x) => (x.en || "") + (x.bn ? " | " + x.bn : "")).join("\n");
   /* multi-month discounts of a plan: rows of "months" + "% off" (up to 6) */
-  const bulkRow = (b) => `<div class="pr-it" data-bk><label class="pr-it-q"><span>Months paid at once</span><input class="inp" data-k="m" inputmode="numeric" maxlength="2" value="${esc(b.months == null ? "" : b.months)}"></label><label class="pr-it-q"><span>Discount %</span><input class="inp" data-k="pc" inputmode="numeric" maxlength="2" value="${esc(b.percent == null ? "" : b.percent)}"></label><button type="button" class="b b-ghost b-sm pr-it-x" data-br aria-label="Remove this row">✕ <span>Remove</span></button></div>`;
+  const bulkRow = (b) => `<div class="pr-it pr-it-bk" data-bk><label class="pr-it-q"><span>Months paid at once</span><input class="inp" data-k="m" inputmode="numeric" maxlength="2" value="${esc(b.months == null ? "" : b.months)}"></label><label class="pr-it-q"><span>Discount %</span><input class="inp" data-k="pc" inputmode="numeric" maxlength="2" value="${esc(b.percent == null ? "" : b.percent)}"></label><button type="button" class="b b-ghost b-sm pr-it-x" data-br aria-label="Remove this row">✕ <span>Remove</span></button></div>`;
   const bulkHtml = (list) => `<div class="pr-its" data-bks>${(list || []).map(bulkRow).join("")}</div><button type="button" class="b b-line b-sm" data-ba>➕ Add a discount</button>`;
   const bindBulk = (bg) => bg.addEventListener("click", (e) => {
     const a = e.target.closest("[data-ba]"), r = e.target.closest("[data-br]");

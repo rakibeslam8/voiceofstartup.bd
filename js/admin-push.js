@@ -16,7 +16,15 @@ window.VOSB_ADMIN_PUSH = function (X) {
   /* ---------------- Alerts inbox: everything that happened (the same events that are pushed to the phone) ---------------- */
   const AL = { pr_order: ["🧾", "#/pr"], pr_payment: ["💳", "#/pr"], payment_submitted: ["💳", "#/payments"], application_submitted: ["🏢", "#/companies"], delete_request: ["🗑️", "#/companies"], valuation_request: ["📊", "#/valuations"],
     investor_interest: ["📈", "#/interests"], investment_proposed: ["🤝", "#/deals"], investment_confirmed: ["🤝", "#/deals"], new_member: ["👤", "#/users"], account_deleted: ["👋", "#/deletions"],
-    new_subscriber: ["✉️", "#/subscribers"], new_review: ["⭐", "#/reviews"], new_comment: ["💬", "#/reviews"], post_comment: ["💬", "#/posts"], app_installed: ["📲", "#/dashboard"] };
+    new_subscriber: ["✉️", "#/subscribers"], new_review: ["⭐", "#/reviews"], new_comment: ["💬", "#/reviews"], post_comment: ["💬", "#/posts"], app_installed: ["📲", "#/dashboard"],
+    admin_daily: ["🔔", "#/today"], help_new: ["💬", "#/help"], chat_new: ["💬", "#/company-messages"], chat_report: ["🚩", "#/company-messages"], comp_submitted: ["🏆", "#/comp"],
+    pr_cancelled: ["🧾", "#/pr"], sub_cancelled: ["🧾", "#/subs"], investment_cancelled: ["🤝", "#/deals"], mail_limit: ["✉️", "#/mail"], mail_stuck: ["✉️", "#/mail"], mail_key_expiry: ["✉️", "#/mail"] };
+  /* where a tap on an alert should go: the page the alert was saved with (when it names one), else the page for its kind; the morning reminder goes to PR orders when only PR items are waiting */
+  const hashOf = (l) => { const m = /#(\/[A-Za-z0-9\-\/_]*)/.exec(String(l || "")); return m ? "#" + m[1] : ""; };
+  const dest = (x) => {
+    if (x.kind === "admin_daily") { const t = (x.title_en || "") + " " + (x.body_en || ""); return /PR/.test(t) && !/payment/i.test(t) ? "#/pr" : "#/today"; }
+    return hashOf(x.link) || (AL[x.kind] || [])[1] || "#/today";
+  };
   const ago = (iso) => { const m = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000)); return m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : m < 10080 ? Math.round(m / 1440) + " d ago" : fmtDT(iso); };
   async function renderAlerts(view) {
     const st = view._st || (view._st = { unread: false });
@@ -28,7 +36,7 @@ window.VOSB_ADMIN_PUSH = function (X) {
     const l = st.unread ? items.filter((x) => !x.read_at) : items;
     view.innerHTML = `<div class="page-h"><h1>Alerts${unread ? ` <span class="pill pr-pending" style="vertical-align:middle">${unread} new</span>` : ""}</h1><a class="b b-line" href="#/push">🔔 Push settings</a></div>
       <div class="card"><div class="sc-gh"><label class="chk" style="margin:0"><input type="checkbox" id="al-u"${st.unread ? " checked" : ""}> Unread only</label><button type="button" class="b b-line b-sm" data-a="all"${unread ? "" : " disabled"}>Mark all as read</button></div>
-        <div class="rows">${l.length ? l.map((x) => { const k = AL[x.kind] || ["🔔", "#/dashboard"]; return `<a class="row pr-row al-row${x.read_at ? "" : " al-new"}" href="${k[1]}" data-a="open" data-id="${esc(x.id)}"><div class="th co-logo">${k[0]}</div><div class="ti"><h3>${esc(x.title_en || x.title_bn || x.kind)}</h3><div class="meta">${x.body_en ? `<span>${esc(x.body_en)}</span>` : ""}<span>${esc(ago(x.created_at))}</span></div></div>${x.read_at ? "" : `<i class="al-dot" aria-label="Unread"></i>`}</a>`; }).join("")
+        <div class="rows">${l.length ? l.map((x) => { const k = AL[x.kind] || ["🔔", "#/today"]; return `<a class="row pr-row al-row${x.read_at ? "" : " al-new"}" href="${dest(x)}" data-a="open" data-id="${esc(x.id)}"><div class="th co-logo">${k[0]}</div><div class="ti"><h3>${esc(x.title_en || x.title_bn || x.kind)}</h3><div class="meta">${x.body_en ? `<span>${esc(x.body_en)}</span>` : ""}<span>${esc(ago(x.created_at))}</span></div></div>${x.read_at ? "" : `<i class="al-dot" aria-label="Unread"></i>`}</a>`; }).join("")
           : `<div class="empty"><b>${st.unread ? "No unread alerts" : "No alerts yet"}</b>New orders, payments, applications, sign-ups and comments will appear here.</div>`}</div>
         ${items.length >= 100 ? `<p class="muted" style="margin:10px 0 0">Showing the latest 100.</p>` : ""}</div>`;
     const done = () => { if (window.VOSB_ADMIN_ALERTS_REFRESH) window.VOSB_ADMIN_ALERTS_REFRESH(); };
