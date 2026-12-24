@@ -106,12 +106,12 @@
       ${save ? `<p class="pr-plan-worth">${T("আলাদা কিনলে", "Bought one by one")} <s>${money(w)}</s> · <b>${T(`${nd(save)}% সাশ্রয়`, `Save ${save}%`)}</b></p>` : ""}
       <ul class="pr-plan-items">${items}${perks}</ul>${btn}</article>`;
   }
-  /* the REAL number of seats booked this month (paid plan months that start this month), shown only once it reaches the owner's "show from" number */
+  /* the REAL number of subscribers this month (paid plan months that start this month), shown only once it reaches the owner's "show from" number */
   function seatLine(c) {
     const st = c.seats || {}, n = Number(st.booked) || 0, from = Number(st.show_from) || 0;
     if (!(from > 0) || n < from) return "";
     const { T, nd, esc } = P();
-    return `<p class="pr-seats"><span aria-hidden="true">🔥</span> <b>${esc(T("এই মাসে ইতিমধ্যে " + nd(n) + "টি সিট বুকড", n + " seats already booked this month"))}</b></p>`;
+    return `<p class="pr-seats"><span aria-hidden="true">🔥</span> <b>${esc(T("এই মাসে ইতিমধ্যে " + nd(n) + " জন সাবস্ক্রাইবার যুক্ত হয়েছেন", n + (n === 1 ? " subscriber" : " subscribers") + " already joined this month"))}</b></p>`;
   }
   function sectionHtml() {
     if (!S.on || !(S.plans || []).length) return "";
