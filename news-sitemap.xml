@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nearly-52-000-borrowers-seek-interest-relief-to-settle-tk-514bn-in-loa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:32:04.686Z</news:publication_date>
+      <news:title>প্রায় ৫২,০০০ ঋণগ্রহীতারা ৫১৪ বিলিয়ন টাকার ঋণ নিষ্পত্তি করতে সুদের ত্রাণ চেয়েছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nearly-52-000-borrowers-seek-interest-relief-to-settle-tk-514bn-in-loa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:32:04.686Z</news:publication_date>
+      <news:title>Nearly 52,000 borrowers seek interest relief to settle Tk 514bn in loans</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/govt-to-cut-tax-on-cashew-imports-by-over-two-thirds</loc>
     <news:news>
       <news:publication>

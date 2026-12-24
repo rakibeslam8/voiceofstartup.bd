@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:42:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:32:04 GMT</lastBuildDate>
+    <item>
+      <title>প্রায় ৫২,০০০ ঋণগ্রহীতারা ৫১৪ বিলিয়ন টাকার ঋণ নিষ্পত্তি করতে সুদের ত্রাণ চেয়েছেন</title>
+      <link>https://www.voiceofstartup.bd/read/nearly-52-000-borrowers-seek-interest-relief-to-settle-tk-514bn-in-loa</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nearly-52-000-borrowers-seek-interest-relief-to-settle-tk-514bn-in-loa</guid>
+      <pubDate>Thu, 24 Dec 2026 20:32:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>প্রায় ৫২,০০০ ঋণগ্রহীতারা ৫১৪ বিলিয়ন টাকার ঋণ নিষ্পত্তি করতে সুদের ত্রাণ চেয়েছেন</description>
+    </item>
     <item>
       <title>কাঁচা কাজুবাদামের আমদানি কর দুই-তৃতীয়াংশের বেশি কমাচ্ছে সরকার</title>
       <link>https://www.voiceofstartup.bd/read/govt-to-cut-tax-on-cashew-imports-by-over-two-thirds</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 13:33:08 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>২৩ সেপ্টেম্বর পেন স্টেট অ্যালামনাই অ্যাসোসিয়েশনের সর্বোচ্চ সম্মান পেয়েছেন বাংলাদেশি বিজ্ঞানী ও গবেষক এহসান হক। পড়ুন তাঁর বক্তব্য।</description>
-    </item>
-    <item>
-      <title>যে এআই মডেলের এজেন্টরা ‘বিয়ে’ করেছিল, তা আবার চালু করছে ওপেনএআই</title>
-      <link>https://www.voiceofstartup.bd/read/openai-set-to-relaunch-ai-model-whose-agents-got-married</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/openai-set-to-relaunch-ai-model-whose-agents-got-married</guid>
-      <pubDate>Thu, 24 Dec 2026 13:32:06 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>এক কর্মীর নির্দেশনার পর একটি পরীক্ষামূলক এআই মডেলের এজেন্টরা দলগত বিয়ের জন্য ভার্চুয়াল জগৎ গড়েছিল। মডেলটির অভ্যন্তরীণ ব্যবহার আবার শুরুর আগে নিয়ন্ত্রণ কঠোর করবে ওপেনএআই।</description>
     </item>
   </channel>
 </rss>
