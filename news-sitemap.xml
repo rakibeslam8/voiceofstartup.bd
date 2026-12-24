@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/stuck-trucks-soaring-bills-gopalganj-blockade-drives-up-rice-vegetable</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T10:05:08.604Z</news:publication_date>
+      <news:title>আটকে ট্রাক, বেড়েছে বিল: গোপালগঞ্জ অবরোধে চাল ও সবজির দাম বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/stuck-trucks-soaring-bills-gopalganj-blockade-drives-up-rice-vegetable</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T10:05:08.604Z</news:publication_date>
+      <news:title>Stuck trucks, soaring bills: Gopalganj blockade drives up rice, vegetable prices</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/rakhini-app-for-the-safety-of-women</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T10:03:05.800Z</news:publication_date>
+      <news:title>নারীদের নিরাপত্তায় ‘রক্ষিণী’ অ্যাপ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rakhini-app-for-the-safety-of-women</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T10:03:05.800Z</news:publication_date>
+      <news:title>&#39;Rakhini&#39; app for the safety of women</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/50th-bcs-non-cadre-result-today</loc>
     <news:news>
       <news:publication>
