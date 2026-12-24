@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:32:10 GMT</lastBuildDate>
+    <item>
+      <title>আবার ট্রিলিয়ন ডলারের মালিক হওয়ার পথে ইলন মাস্ক, কারণ কী</title>
+      <link>https://www.voiceofstartup.bd/read/elon-musk-is-on-his-way-to-becoming-a-trillion-dollar-owner-again-why</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/elon-musk-is-on-his-way-to-becoming-a-trillion-dollar-owner-again-why</guid>
+      <pubDate>Thu, 24 Dec 2026 11:32:10 GMT</pubDate>
+      <category>আন্তর্জাতিক স্টার্টআপ</category>
+      <description>বুধবার স্পেসএক্সের শেয়ারের দাম বাড়ায় ইলন মাস্কের সম্পদ একপর্যায়ে ৩৫ বিলিয়ন ডলার বেড়েছিল। পরে আবার তা বেশ খানিকটা কমে যায়।</description>
+    </item>
     <item>
       <title>নতুনধরা স্যাটেলাইট সিটিতে ৪০০ রেডি প্লট</title>
       <link>https://www.voiceofstartup.bd/read/400-ready-plots-in-new-dhara-satellite-city</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 07:33:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>শুধু সুদের হার কমালে বা অর্থের প্রবাহ বাড়লেই মূল্যস্ফীতি বেড়ে যায়, তা নয়। বাজারব্যবস্থার দুর্বলতাসহ অন্য কারণেও মূল্যস্ফীতি বৃদ্ধি পায়।</description>
-    </item>
-    <item>
-      <title>তিন দশকের আস্থায় নাভানা</title>
-      <link>https://www.voiceofstartup.bd/read/navana-with-three-decades-of-trust</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/navana-with-three-decades-of-trust</guid>
-      <pubDate>Thu, 24 Dec 2026 07:32:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>‘বৈচিত্র্যময় স্থাপনার নির্মাণ’ ও ‘ব্রডেন লাইফ বাউন্ডারিজ’ দর্শনকে ধারণ করে এবারের রিহ্যাব ফেয়ারে গোল্ড স্পনসর হিসেবে ১০ নম্বর স্টলে অংশ নিয়েছে নাভানা।</description>
     </item>
   </channel>
 </rss>
