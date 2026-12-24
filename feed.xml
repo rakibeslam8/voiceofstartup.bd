@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:35:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:37:08 GMT</lastBuildDate>
+    <item>
+      <title>বিনিয়োগকারীরা ২০২৬ সালে সাইডলাইনে ছিলেন</title>
+      <link>https://www.voiceofstartup.bd/read/investors-stayed-on-the-sidelines-in-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/investors-stayed-on-the-sidelines-in-2026</guid>
+      <pubDate>Thu, 24 Dec 2026 18:37:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>যদি ব্যবসায়িক আস্থা একটি গ্রাফে প্লট করা হয়, তাহলে ২০২৬-এর বক্ররেখা প্রতিটি ডোবার পরে আশা বাড়তে দেখাবে। বিনিয়োগকারীদের অপেক্ষায় রেখে নির্বাচনের অনিশ্চয়তার মধ্য দিয়ে বছরটি শুরু হয়েছিল।</description>
+    </item>
     <item>
       <title>সংসদীয় সংস্থা ব্যাংকিং সমস্যার মূল্যায়ন করার জন্য প্যানেল গঠন করে</title>
       <link>https://www.voiceofstartup.bd/read/parliamentary-body-forms-panel-to-assess-banking-woes</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 11:33:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>দ্রুত বিক্রির এই দৌড়ে অনেক সময় আড়ালে পড়ে যায় নির্মাণের আসল মান, আইনি স্বচ্ছতা ও সময়মতো হস্তান্তরের প্রতিশ্রুতি।</description>
-    </item>
-    <item>
-      <title>আবার ট্রিলিয়ন ডলারের মালিক হওয়ার পথে ইলন মাস্ক, কারণ কী</title>
-      <link>https://www.voiceofstartup.bd/read/elon-musk-is-on-his-way-to-becoming-a-trillion-dollar-owner-again-why</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/elon-musk-is-on-his-way-to-becoming-a-trillion-dollar-owner-again-why</guid>
-      <pubDate>Thu, 24 Dec 2026 11:32:10 GMT</pubDate>
-      <category>আন্তর্জাতিক স্টার্টআপ</category>
-      <description>বুধবার স্পেসএক্সের শেয়ারের দাম বাড়ায় ইলন মাস্কের সম্পদ একপর্যায়ে ৩৫ বিলিয়ন ডলার বেড়েছিল। পরে আবার তা বেশ খানিকটা কমে যায়।</description>
     </item>
   </channel>
 </rss>

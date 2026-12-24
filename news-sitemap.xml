@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/investors-stayed-on-the-sidelines-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:37:08.544Z</news:publication_date>
+      <news:title>বিনিয়োগকারীরা ২০২৬ সালে সাইডলাইনে ছিলেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/investors-stayed-on-the-sidelines-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:37:08.544Z</news:publication_date>
+      <news:title>Investors stayed on the sidelines in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/parliamentary-body-forms-panel-to-assess-banking-woes</loc>
     <news:news>
       <news:publication>

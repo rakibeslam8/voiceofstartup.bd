@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:35:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:37:08 GMT</lastBuildDate>
+    <item>
+      <title>Investors stayed on the sidelines in 2026</title>
+      <link>https://www.voiceofstartup.bd/en/read/investors-stayed-on-the-sidelines-in-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/investors-stayed-on-the-sidelines-in-2026</guid>
+      <pubDate>Thu, 24 Dec 2026 18:37:08 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>If business confidence were plotted on a graph, the curve for 2026 would show hopes rising after every dip. The year started with election uncertainty keeping investors waiting.</description>
+    </item>
     <item>
       <title>Parliamentary body forms panel to assess banking woes</title>
       <link>https://www.voiceofstartup.bd/en/read/parliamentary-body-forms-panel-to-assess-banking-woes</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 11:33:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>In the rush to sell quickly, the real quality of construction, legal transparency and the promise of timely handover are often lost from view.</description>
-    </item>
-    <item>
-      <title>Elon Musk nears trillion-dollar fortune again: why</title>
-      <link>https://www.voiceofstartup.bd/en/read/elon-musk-is-on-his-way-to-becoming-a-trillion-dollar-owner-again-why</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/elon-musk-is-on-his-way-to-becoming-a-trillion-dollar-owner-again-why</guid>
-      <pubDate>Thu, 24 Dec 2026 11:32:10 GMT</pubDate>
-      <category>International Startups</category>
-      <description>Elon Musk&#39;s wealth rose by $35 billion at one point on Wednesday as SpaceX shares climbed, before easing back considerably.</description>
     </item>
   </channel>
 </rss>
