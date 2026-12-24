@@ -52,7 +52,7 @@
 
   /* ---------- helpers ---------- */
   const unl = (i) => i.qty == null;   // no number = unlimited
-  const worth = (pl) => ((pl.items || []).some(unl) ? 0 : (pl.items || []).reduce((a, i) => a + (Number(i.price) > 0 ? Number(i.price) * i.qty : 0), 0));
+  const worth = (pl) => ((pl.items || []).some(unl) ? 0 : (pl.items || []).reduce((a, i) => a + (Number(i.price) > 0 && i.svc !== "funding_listing" ? Number(i.price) * i.qty : 0), 0));
   /* "Company listing for funding" is shown as a ✓ benefit line (not as a numbered item); the plan still stores it as an item so the member can claim the free code */
   const FL = "funding_listing";
   const perkLi = (t) => `<li class="perk"><i aria-hidden="true">✓</i><span>${P().esc(t)}</span></li>`;

@@ -170,6 +170,10 @@
   const reduced = () => { try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } };
   function revealHtml(s, anim) {
     const sp = anim ? Array.from({ length: 12 }, (_, i) => `<i class="pr-sp" style="--a:${i * 30}deg;--d:${34 + (i % 3) * 16}px;--t:${(i % 4) * 40}ms" aria-hidden="true"></i>`).join("") : "";
+    if (s.key === "funding_listing") {   // not an order: the person lists the company directly (a plan's free listing is claimed as a code in "My subscription")
+      return `<div class="pr-rv${anim ? " anim" : ""}">${sp}<div class="pr-price"><b data-count="${s.price}">${money(s.price)}</b><span>${esc(T(s.unit_bn, s.unit_en))}</span></div></div>
+      <a class="btn btn-orange pr-order-b" href="/apply">${T("লিস্ট করুন →", "List now →")}</a>`;
+    }
     const of = window.VOSB_PRSUBS && window.VOSB_PRSUBS.offerFor ? window.VOSB_PRSUBS.offerFor(s.key) : null;   // subscriber with room left: ৳0
     if (of) return `<div class="pr-rv${anim ? " anim" : ""}"><div class="pr-price sub"><b>${money(0)}</b>${s.price != null ? `<s>${money(s.price)}</s>` : ""}<span>${T("সাবস্ক্রাইবার", "Subscriber")} · ${of.left == null ? T("আনলিমিটেড", "Unlimited") : nd(of.left) + " " + T("বাকি", "left")}</span></div></div>
       <button type="button" class="btn btn-orange pr-order-b" data-order="${esc(s.key)}">${T("বুক করুন →", "Book now →")}</button>`;
