@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/once-the-international-trade-center-was-a-500-year-old-tiger-hut-where</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:02:08.503Z</news:publication_date>
+      <news:title>একসময় আন্তর্জাতিক বাণিজ্যকেন্দ্র ছিল ৫০০ বছরের বাঘা হাট, বিক্রি হতো হাতি-ঘোড়া</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/once-the-international-trade-center-was-a-500-year-old-tiger-hut-where</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:02:08.503Z</news:publication_date>
+      <news:title>Once the international trade center was a 500-year-old tiger hut, where elephants and horses were sold</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/oil-falls-on-trump-comments-ruling-out-immediate-iran-action</loc>
     <news:news>
       <news:publication>
@@ -4882,28 +4904,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T06:32:03.778Z</news:publication_date>
       <news:title>US House approves broad chips export-control legislation, sends bill to Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gold-price-is-now-2-lakh-per-bar-falling-twice-this-week</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:02:09.882Z</news:publication_date>
-      <news:title>সোনার দাম এখন ভরিপ্রতি ২ লাখ, এ সপ্তাহে কমল দুবার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gold-price-is-now-2-lakh-per-bar-falling-twice-this-week</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:02:09.882Z</news:publication_date>
-      <news:title>Gold price is now 2 lakh per bar, falling twice this week</news:title>
     </news:news>
   </url>
 </urlset>
