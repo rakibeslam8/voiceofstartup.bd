@@ -61,12 +61,15 @@ async function resendOne(S, m, fetchFn) {
 
 async function brevoOne(S, m, fetchFn) {
   const from = parseFrom(S.from);
-  const r = await fetchFn("https://api.brevo.com/v3/smtp/email", {
-    method: "POST",
-    headers: { "api-key": S.key, "Content-Type": "application/json", accept: "application/json" },
-    body: JSON.stringify({ sender: { name: from.name || undefined, email: from.email }, to: [{ email: m.to }], subject: m.subject, htmlContent: m.html,
-      replyTo: S.replyTo ? { email: S.replyTo } : undefined, headers: unsubHeaders(m.unsub) }),
-  });
+  let r;
+  try {
+    r = await fetchFn("https://api.brevo.com/v3/smtp/email", {
+      method: "POST",
+      headers: { "api-key": S.key, "Content-Type": "application/json", accept: "application/json" },
+      body: JSON.stringify({ sender: { name: from.name || undefined, email: from.email }, to: [{ email: m.to }], subject: m.subject, htmlContent: m.html,
+        replyTo: S.replyTo ? { email: S.replyTo } : undefined, headers: unsubHeaders(m.unsub) }),
+    });
+  } catch (e) { return { ok: false, status: 599, retryAfter: 0, error: `brevo 599: network error ${String(e && e.message || e).slice(0, 120)}` }; }
   if (r.ok) return { ok: true };
   const t = await r.text().catch(() => "");
   return { ok: false, status: r.status, retryAfter: Number(r.headers.get("retry-after")) || 0, error: `brevo ${r.status}: ${t.slice(0, 200)}` };
@@ -106,6 +109,15 @@ async function sendOneWithRetry(S, msg, fetchFn) {
   let out = await sendMany(S, [msg], fetchFn);
   if (out.rate) { await sleep(3000); out = await sendMany(S, [msg], fetchFn); }
   return out;
+}
+
+/* 24 Dec 2026: the owner wants to know INSTANTLY when the mail provider fails. A provider problem (5xx, 429, wrong key) is reported to the database,
+   which raises one admin alert (inbox + phone push; at most one every 30 minutes) and one "working again" alert later. Never breaks sending itself. */
+async function reportMail(db, source, out) {
+  try {
+    if (out.rate || out.fatal) await db.rpc("mail_provider_failed", { p_source: source, p_error: String(out.error || out.fatal || "").slice(0, 160) });
+    else if ((out.results || []).some((x) => x.ok)) await db.rpc("mail_provider_ok", { p_source: source });
+  } catch (e) { /* ignore */ }
 }
 
 /* The owner asked (21 Dec 2026) that no subscriber mail says "you subscribed". Older saved drafts, or an admin page that is still open with an old script,
@@ -160,7 +172,9 @@ export async function handle(req, deps) {
     const subject = "[TEST] " + String(body.subject || "").slice(0, 190);
     const unsub = `${S.origin}/unsubscribe`;
     const html = fill(String(body.html || ""), { UNSUB_URL: unsub, EMAIL: to });
-    const { results, fatal, error, rate } = await sendOneWithRetry(S, { to, subject, html, unsub }, fetchFn);
+    const out = await sendOneWithRetry(S, { to, subject, html, unsub }, fetchFn);
+    await reportMail(db, "test", out);
+    const { results, fatal, error, rate } = out;
     if (fatal) return json({ ok: false, error: "provider_rejected", message: fatal });
     if (rate) return json({ ok: false, error: "provider_busy", message: PROVIDER_BUSY, detail: String(error || "").slice(0, 80) });
     const r = results[0];
@@ -177,7 +191,9 @@ export async function handle(req, deps) {
     const subject = "[PREVIEW] " + String(body.subject || "").slice(0, 180);
     const unsub = `${S.origin}/unsubscribe`;
     const html = fill(String(body.html || "").slice(0, 200000), { UNSUB_URL: unsub, EMAIL: to });
-    const { results, fatal, error, rate } = await sendOneWithRetry(S, { to, subject, html, unsub }, fetchFn);
+    const out = await sendOneWithRetry(S, { to, subject, html, unsub }, fetchFn);
+    await reportMail(db, "test", out);
+    const { results, fatal, error, rate } = out;
     if (fatal) return json({ ok: false, error: "provider_rejected", message: fatal });
     if (rate) return json({ ok: false, error: "provider_busy", message: PROVIDER_BUSY, detail: String(error || "").slice(0, 80) });
     const r = results[0];
@@ -248,7 +264,9 @@ export async function handle(req, deps) {
       const unsub = `${S.origin}/unsubscribe?t=${r.token}`;
       msgs.push({ sid: r.id, to: r.email, subject: c.subject, html: fill(c.body_html, { UNSUB_URL: unsub, EMAIL: r.email }), unsub });
     }
-    const { results, rate, fatal, error, retryAfter } = await sendMany(S, msgs, fetchFn);
+    const out = await sendMany(S, msgs, fetchFn);
+    await reportMail(db, "newsletter", out);
+    const { results, rate, fatal, error, retryAfter } = out;
     const log = [];
     results.forEach((res, i) => log.push({ campaign_id: id, subscriber_id: msgs[i].sid, status: res.ok ? "sent" : "failed", error: res.ok ? null : String(res.error || "").slice(0, 300) }));
     skipped.forEach((r) => log.push({ campaign_id: id, subscriber_id: r.id, status: "failed", error: "invalid address" }));

@@ -18,7 +18,7 @@ window.VOSB_ADMIN_PUSH = function (X) {
     investor_interest: ["📈", "#/interests"], investment_proposed: ["🤝", "#/deals"], investment_confirmed: ["🤝", "#/deals"], new_member: ["👤", "#/users"], account_deleted: ["👋", "#/deletions"],
     new_subscriber: ["✉️", "#/subscribers"], new_review: ["⭐", "#/reviews"], new_comment: ["💬", "#/reviews"], post_comment: ["💬", "#/posts"], app_installed: ["📲", "#/dashboard"],
     admin_daily: ["🔔", "#/today"], help_new: ["💬", "#/help"], chat_new: ["💬", "#/company-messages"], chat_report: ["🚩", "#/company-messages"], comp_submitted: ["🏆", "#/comp"],
-    pr_cancelled: ["🧾", "#/pr"], sub_cancelled: ["🧾", "#/subs"], investment_cancelled: ["🤝", "#/deals"], mail_limit: ["✉️", "#/mail"], mail_stuck: ["✉️", "#/mail"], mail_key_expiry: ["✉️", "#/mail"] };
+    pr_cancelled: ["🧾", "#/pr"], sub_cancelled: ["🧾", "#/subs"], investment_cancelled: ["🤝", "#/deals"], mail_limit: ["✉️", "#/mail"], mail_stuck: ["✉️", "#/mail"], mail_key_expiry: ["✉️", "#/mail"], mail_provider_down: ["🚨", "#/mail"], mail_provider_ok: ["✅", "#/mail"] };
   /* where a tap on an alert should go: the page the alert was saved with (when it names one), else the page for its kind; the morning reminder goes to PR orders when only PR items are waiting */
   const hashOf = (l) => { const m = /#(\/[A-Za-z0-9\-\/_]*)/.exec(String(l || "")); return m ? "#" + m[1] : ""; };
   const dest = (x) => {
