@@ -151,9 +151,11 @@
     const paid = svcs().filter((s) => s.price != null && Number(s.price) > 0).sort((x, y) => Number(x.price) - Number(y.price))[0];
     const g = st.slots && st.slots.groups; let first = "";
     if (g) Object.keys(g).forEach((k) => { const d = g[k].days.find((x) => x.left > 0); if (d && (!first || d.d < first)) first = d.d; });
+    const fic = (d) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+    const FIC = { price: fic('<path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.3"/>'), date: fic('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>') };
     const out = [];
-    if (paid) out.push(`<span class="pr-fact"><i aria-hidden="true">💰</i><em>${T("দাম শুরু", "Starting from")}</em><b>${money(paid.price)}</b></span>`);
-    if (first) out.push(`<span class="pr-fact"><i aria-hidden="true">📅</i><em>${T("পরবর্তী খালি তারিখ", "Next free date")}</em><b>${esc(fmtD(first, true))}</b></span>`);
+    if (paid) out.push(`<span class="pr-fact"><i aria-hidden="true">${FIC.price}</i><em>${T("দাম শুরু", "Starting from")}</em><b>${money(paid.price)}</b></span>`);
+    if (first) out.push(`<span class="pr-fact"><i aria-hidden="true">${FIC.date}</i><em>${T("পরবর্তী খালি তারিখ", "Next free date")}</em><b>${esc(fmtD(first, true))}</b></span>`);
     el.innerHTML = out.join("");
   }
 

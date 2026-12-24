@@ -692,3 +692,13 @@ html[data-theme="dark"] .pr-seats { background: rgba(255, 117, 34, .16); }
   .pr-cta .btn { padding: 9px 14px; font-size: .88rem; }
   .pr-cta .pr-kit { font-size: .8rem; }
 }
+
+/* ===== hero fact boxes: line icon in a small tile on every screen (24 Dec 2026; the phone layout used to hide the icons) ===== */
+.pr-fact { align-items: center; }
+.pr-fact i { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 9px; background: var(--orange-soft, #fff1e8); color: var(--orange-dark, #e55f0f); }
+.pr-fact i svg { width: 17px; height: 17px; }
+@media (max-width: 600px) {
+  .pr-fact { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 9px; row-gap: 1px; align-items: center; padding: 8px 11px; }
+  .pr-fact i { display: inline-grid; grid-row: 1 / 3; width: 30px; height: 30px; }
+  .pr-fact em, .pr-fact b { grid-column: 2; }
+}
