@@ -111,7 +111,7 @@
     const st = c.seats || {}, n = Number(st.booked) || 0, from = Number(st.show_from) || 0;
     if (!(from > 0) || n < from) return "";
     const { T, nd, esc } = P();
-    return `<p class="pr-seats"><span aria-hidden="true">🔥</span> <b>${esc(T("এই মাসে ইতিমধ্যে " + nd(n) + " জন সাবস্ক্রাইবার যুক্ত হয়েছেন", n + (n === 1 ? " subscriber" : " subscribers") + " already joined this month"))}</b></p>`;
+    return `<p class="pr-seats"><span aria-hidden="true">🔥</span> <b>${esc(T("এই মাসে " + nd(n) + " জন সাবস্ক্রাইবার", n + (n === 1 ? " subscriber" : " subscribers") + " this month"))}</b></p>`;
   }
   function sectionHtml() {
     if (!S.on || !(S.plans || []).length) return "";

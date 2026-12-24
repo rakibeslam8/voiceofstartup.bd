@@ -671,6 +671,6 @@ html[data-theme="dark"] .pr-lcode { background: #25252a; }
 }
 
 /* real "seats booked this month" line under the monthly-plans intro */
-.pr-seats { display: inline-flex; align-items: center; gap: 6px; margin: 10px 0 0 !important; padding: 6px 14px; border-radius: 999px; background: var(--orange-soft, #fff1e8); color: var(--orange-dark, #e55f0f) !important; font-weight: 700; font-size: .92rem; }
-.pr-seats b { font-weight: 700; }
+.pr-seats { display: inline-flex; align-items: center; gap: 6px; margin: 8px 0 0 !important; padding: 4px 11px; border-radius: 999px; background: var(--orange-soft, #fff1e8); color: var(--orange-dark, #e55f0f) !important; font-weight: 600; font-size: .8rem; line-height: 1.4; }
+.pr-seats b { font-weight: 600; }
 html[data-theme="dark"] .pr-seats { background: rgba(255, 117, 34, .16); }
