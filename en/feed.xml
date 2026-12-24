@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:40:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:45:00 GMT</lastBuildDate>
+    <item>
+      <title>After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions</title>
+      <link>https://www.voiceofstartup.bd/en/read/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-res</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-res</guid>
+      <pubDate>Thu, 24 Dec 2026 04:45:00 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions</description>
+    </item>
     <item>
       <title>Modhumoti Bank disburses Tk 20cr in agri loans to Tangail farmers</title>
       <link>https://www.voiceofstartup.bd/en/read/modhumoti-bank-disburses-tk-20cr-in-agri-loans-to-tangail-farmers</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 23 Dec 2026 17:03:00 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>This year&#39;s biggest and brightest supermoon rose over Bangladesh tonight.</description>
-    </item>
-    <item>
-      <title>BB revises self-assessment formats for payment service providers</title>
-      <link>https://www.voiceofstartup.bd/en/read/bb-revises-self-assessment-formats-for-payment-service-providers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bb-revises-self-assessment-formats-for-payment-service-providers</guid>
-      <pubDate>Wed, 23 Dec 2026 16:34:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>MFS providers, PSOs and PSPs must submit annual reports using updated templates.</description>
     </item>
   </channel>
 </rss>
