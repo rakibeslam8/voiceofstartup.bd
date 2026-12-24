@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/400-ready-plots-in-new-dhara-satellite-city</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:03:04.417Z</news:publication_date>
+      <news:title>নতুনধরা স্যাটেলাইট সিটিতে ৪০০ রেডি প্লট</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/400-ready-plots-in-new-dhara-satellite-city</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:03:04.417Z</news:publication_date>
+      <news:title>400 Ready Plots in New Dhara Satellite City</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/jaggery-worth-tk-70-lakh-traded-in-three-hours</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:02:09.212Z</news:publication_date>
+      <news:title>তিন ঘণ্টায় ৭০ লাখ টাকার গুড় কেনাবেচা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/jaggery-worth-tk-70-lakh-traded-in-three-hours</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:02:09.212Z</news:publication_date>
+      <news:title>Jaggery worth Tk 70 lakh traded in three hours</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/imports-from-the-us-on-the-rise-those-from-india-decline</loc>
     <news:news>
       <news:publication>
@@ -5146,72 +5190,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T11:32:07.011Z</news:publication_date>
       <news:title>Padakhep Manabik Unnayan Kendra holds workshop to boost skills, market access for RSS beneficiaries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tk-48-lakh-stolen-from-three-banks-in-cyberattacks-ict-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:04:05.778Z</news:publication_date>
-      <news:title>সাইবার হামলায় তিন ব্যাংক থেকে ৪৮ লাখ টাকা চুরি হয়েছে: আইসিটি মন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tk-48-lakh-stolen-from-three-banks-in-cyberattacks-ict-minister</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:04:05.778Z</news:publication_date>
-      <news:title>Tk 48 lakh stolen from three banks in cyberattacks: ICT minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nbr-chief-tells-new-officials-not-to-seek-income-beyond-salaries</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:03:05.847Z</news:publication_date>
-      <news:title>এনবিআর প্রধান নতুন কর্মকর্তাদের &#39;বেতনের বাইরে&#39; আয় না চাইতে বলেছেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nbr-chief-tells-new-officials-not-to-seek-income-beyond-salaries</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:03:05.847Z</news:publication_date>
-      <news:title>NBR chief tells new officials not to seek income &#39;beyond salaries&#39;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/munir-uddin-faruk-appointed-dmd-of-uttara-bank</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:02:03.980Z</news:publication_date>
-      <news:title>মুনির উদ্দিন ফারুক উত্তরা ব্যাংকের ডিএমডি নিয়োগ পেয়েছেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/munir-uddin-faruk-appointed-dmd-of-uttara-bank</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:02:03.980Z</news:publication_date>
-      <news:title>Munir Uddin Faruk appointed DMD of Uttara Bank</news:title>
     </news:news>
   </url>
 </urlset>
