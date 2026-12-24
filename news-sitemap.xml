@@ -4598,26 +4598,4 @@
       <news:title>Cyber ​​attacks using AI drive record number of insurance claims in US</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mxy5dz2po23</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:32:07.345Z</news:publication_date>
-      <news:title>সাইবার হামলায় ব্যাংক থেকে টাকা চুরি হলে তা দেবে কে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mxy5dz2po23</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:32:07.345Z</news:publication_date>
-      <news:title>Who will pay if money is stolen from the bank in a cyber attack?</news:title>
-    </news:news>
-  </url>
 </urlset>
