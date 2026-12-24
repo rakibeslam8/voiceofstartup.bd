@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:32:09 GMT</lastBuildDate>
+    <item>
+      <title>প্রথম বাংলাদেশি হিসেবে চাঁদে বেতারসংকেত পাঠালেন মুনীম রানা</title>
+      <link>https://www.voiceofstartup.bd/read/munim-rana-was-the-first-bangladeshi-to-send-a-radio-signal-to-the-moo</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/munim-rana-was-the-first-bangladeshi-to-send-a-radio-signal-to-the-moo</guid>
+      <pubDate>Thu, 24 Dec 2026 15:32:09 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>হ্যাম রেডিওর সবচেয়ে কঠিন চ্যালেঞ্জ হলো মহাকাশ যোগাযোগ, যার অন্যতম মাধ্যম হলো আর্থ-মুন-আর্থ (ইএমই) বেতার যোগাযোগ স্থাপন।</description>
+    </item>
     <item>
       <title>ইউনিলিভার বাংলাদেশ, চট্টগ্রাম সিটি কর্পোরেশন এবং ওয়াইপিএসএ চট্টগ্রামে অগ্রিম অন্তর্ভুক্ত প্লাস্টিক বর্জ্য ব্যবস্থাপনা</title>
       <link>https://www.voiceofstartup.bd/read/unilever-bangladesh-chattogram-city-corporation-and-ypsa-advance-inclu</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 09:34:07 GMT</pubDate>
       <category>সুযোগ ও কাজের তথ্য</category>
       <description>৫০তম বিসিএস নন-ক্যাডার ফলাফল আজ প্রকাশিত হচ্ছে, যেখানে ক্যাডার ও নন-ক্যাডারের ফল আলাদাভাবে প্রকাশিত হবে।</description>
-    </item>
-    <item>
-      <title>নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ব্যাংকের ডিজিটাল সেবা পুরোপুরি চালু হবে না: বাংলাদেশ ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/bank-s-digital-services-will-not-be-fully-operational-until-security-i</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bank-s-digital-services-will-not-be-fully-operational-until-security-i</guid>
-      <pubDate>Thu, 24 Dec 2026 09:33:03 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সাইবার হামলা</description>
     </item>
   </channel>
 </rss>

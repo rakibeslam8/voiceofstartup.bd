@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:32:09 GMT</lastBuildDate>
+    <item>
+      <title>Munim Rana was the first Bangladeshi to send a radio signal to the moon</title>
+      <link>https://www.voiceofstartup.bd/en/read/munim-rana-was-the-first-bangladeshi-to-send-a-radio-signal-to-the-moo</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/munim-rana-was-the-first-bangladeshi-to-send-a-radio-signal-to-the-moo</guid>
+      <pubDate>Thu, 24 Dec 2026 15:32:09 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>One of the most difficult challenges for ham radio is space communications, one of which is Earth-Moon-Earth (EME) wireless communications.</description>
+    </item>
     <item>
       <title>Unilever Bangladesh, Chattogram City Corporation and YPSA advance inclusive plastic waste management in Chattogram</title>
       <link>https://www.voiceofstartup.bd/en/read/unilever-bangladesh-chattogram-city-corporation-and-ypsa-advance-inclu</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 09:34:07 GMT</pubDate>
       <category>Opportunities &amp; Resources</category>
       <description>The results for the non-cadre posts of the 50th BCS are being published today, separately from the cadre results announced earlier.</description>
-    </item>
-    <item>
-      <title>Banks&#39; digital services will not fully resume until security is assured: Bangladesh Bank</title>
-      <link>https://www.voiceofstartup.bd/en/read/bank-s-digital-services-will-not-be-fully-operational-until-security-i</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bank-s-digital-services-will-not-be-fully-operational-until-security-i</guid>
-      <pubDate>Thu, 24 Dec 2026 09:33:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Central bank says no full reopening of digital banking without final clearance from the National Cyber Security Agency, as the risk of cyberattacks has eased.</description>
     </item>
   </channel>
 </rss>
