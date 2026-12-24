@@ -123,14 +123,26 @@
   function cta() {
     const el = $("#pr-cta"); if (!el) return;
     const n = (st.orders || []).length;
+    const ic = (d) => `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+    /* one icon set for every hero button (same stroke style, colour follows the text) */
+    const IC = window.VOSB_PRIC = {
+      browse: ic('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'),
+      orders: ic('<path d="M9 4h6a1 1 0 0 1 1 1v1H8V5a1 1 0 0 1 1-1z"/><path d="M8 6H6a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1h-2"/><path d="M9 12h6M9 16h4"/>'),
+      login: ic('<path d="M15 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3"/><path d="M10 17l5-5-5-5M15 12H3"/>'),
+      plans: ic('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/>'),
+      mysub: ic('<circle cx="12" cy="12" r="9"/><path d="M8.3 12.3l2.6 2.6 4.8-5.2"/>'),
+      proof: ic('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'),
+      kit: ic('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>')
+    };
+    const proofIc = IC.proof;
     const subHtml = window.VOSB_PRSUBS ? window.VOSB_PRSUBS.ctaHtml() : "";
-    const proofIc = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`;
+
     /* order: [Browse services][My orders] side by side, then [monthly service][performance insights] side by side, then the media kit link */
-    el.innerHTML = `<a class="btn btn-orange" href="#services">${T("সেবা দেখুন", "Browse services")}</a>` +
-      (A().isIn() ? `<a class="btn btn-outline" href="#orders">${T("আমার অর্ডার", "My orders")}${n ? ` <span class="ac-count">${nd(n)}</span>` : ""}</a>` : `<button type="button" class="btn btn-outline pr-login" data-act="login">${T("লগইন / সাইন আপ", "Log in / Sign up")}</button>`) +
+    el.innerHTML = `<a class="btn btn-orange" href="#services">${IC.browse}<span>${T("সেবা দেখুন", "Browse services")}</span></a>` +
+      (A().isIn() ? `<a class="btn btn-outline" href="#orders">${IC.orders}<span>${T("আমার অর্ডার", "My orders")}</span>${n ? ` <span class="ac-count">${nd(n)}</span>` : ""}</a>` : `<button type="button" class="btn btn-outline pr-login" data-act="login">${IC.login}<span>${T("লগইন / সাইন আপ", "Log in / Sign up")}</span></button>`) +
       subHtml +
       (workList().length ? `<a class="btn btn-outline pr-proofbtn${subHtml ? "" : " pr-wide"}" href="#proof">${proofIc}<span>${T("পারফরম্যান্স ইনসাইটস দেখুন", "View performance insights")}</span></a>` : "") +
-      `<a class="btn btn-outline pr-kit" href="/media-kit-${U().lang === "bn" ? "bn" : "en"}.pdf" target="_blank" rel="noopener" download>📄 ${T("মিডিয়া কিট (PDF)", "Media kit (PDF)")}</a>`;
+      `<a class="btn btn-outline pr-kit" href="/media-kit-${U().lang === "bn" ? "bn" : "en"}.pdf" target="_blank" rel="noopener" download>${IC.kit}<span>${T("মিডিয়া কিট (PDF)", "Media kit (PDF)")}</span></a>`;
   }
 
   /* hero quick facts (shown above the buttons, so they are on the first phone screen): the lowest listed price and the earliest free date */
@@ -649,7 +661,7 @@
   function gateCard() {
     root.innerHTML = `<div class="ac-card ac-center pr-gatecard"><div class="ac-big" aria-hidden="true">🔐</div><h1>${T("লগইন প্রয়োজন", "Sign in to continue")}</h1>
       <p class="muted">${T("অর্ডার করতে বা আপনার অর্ডার দেখতে লগইন বা সাইন আপ করুন। অ্যাকাউন্ট বিনামূল্যে — এক মিনিটেই হয়ে যায়।", "Log in or sign up to place an order or see your orders. An account is free and takes a minute.")}</p>
-      <p class="ac-acts" style="justify-content:center"><button type="button" class="btn btn-orange" data-act="login">${T("লগইন / সাইন আপ", "Log in / Sign up")}</button><a class="btn btn-outline" href="#services" data-act="home">${T("সব সেবা দেখুন", "See all services")}</a></p></div>`;
+      <p class="ac-acts" style="justify-content:center"><button type="button" class="btn btn-orange" data-act="login">${IC.login}<span>${T("লগইন / সাইন আপ", "Log in / Sign up")}</span></button><a class="btn btn-outline" href="#services" data-act="home">${T("সব সেবা দেখুন", "See all services")}</a></p></div>`;
     if (!st.gateShown) { st.gateShown = true; setTimeout(() => { if (!A().isIn()) A().open("login"); }, 350); }
   }
   /* big text boxes so buyers can write their whole story; they also keep growing (up to 420px) while typing */

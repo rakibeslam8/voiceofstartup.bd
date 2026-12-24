@@ -682,7 +682,8 @@ html[data-theme="dark"] .pr-seats { background: rgba(255, 117, 34, .16); }
 .pr-cta .btn { padding: 8px 16px; font-size: .86rem; line-height: 1.25; min-height: 0; gap: 6px; border-width: 1.5px; box-shadow: none; }
 .pr-cta .btn.btn-orange { box-shadow: 0 4px 12px rgba(255,117,34,.22); }
 .pr-cta .pr-proofbtn { gap: 6px; }
-.pr-cta .pr-proofbtn svg { width: 15px; height: 15px; }
+.pr-cta .btn svg { flex: none; width: 16px; height: 16px; }   /* every hero button has the same icon style */
+.pr-cta .pr-kit svg { width: 14px; height: 14px; }
 .pr-cta .btn .ac-count { font-size: .74rem; min-width: 18px; height: 18px; padding: 0 6px; line-height: 18px; }
 .pr-cta .pr-kit { font-size: .8rem; padding: 2px 0 0; }
 @media (min-width: 701px) { .pr-cta { max-width: 500px; } }

@@ -85,8 +85,9 @@
     const p = P(), { T, money, esc, A, nd } = p;
     const min = Math.min.apply(null, S.plans.map((x) => Number(x.price) || 0));
     const lbl = T(S.cfg.btn_bn || "মাসিক প্যাকেজ দেখুন", S.cfg.btn_en || "View monthly plans") + (S.cfg.btn_price !== true ? "" : " · " + T(money(min) + " থেকে", "from " + money(min)));
+    const IC = window.VOSB_PRIC || {};
     const mine = (S.my || []).filter((x) => ALIVE.includes(x.status)).length;
-    return `<a class="btn btn-outline pr-subbtn" href="#subscription">✨ ${esc(lbl)}</a>` + (A().isIn() && mine ? `<a class="btn btn-outline" href="#subs">${T("আমার সাবস্ক্রিপশন", "My subscription")} <span class="ac-count">${nd(mine)}</span></a>` : "");
+    return `<a class="btn btn-outline pr-subbtn" href="#subscription">${IC.plans || "✨"}<span>${esc(lbl)}</span></a>` + (A().isIn() && mine ? `<a class="btn btn-outline" href="#subs">${IC.mysub || ""}<span>${T("আমার সাবস্ক্রিপশন", "My subscription")}</span> <span class="ac-count">${nd(mine)}</span></a>` : "");
   }
   function planCard(pl) {
     const { T, esc, money, nd } = P();
