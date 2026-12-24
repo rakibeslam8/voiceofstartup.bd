@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/a-cut-in-policy-rates-is-a-positive-message-for-traders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:33:07.015Z</news:publication_date>
+      <news:title>নীতি সুদহার কমানো ব্যবসায়ীদের কাছে ইতিবাচক বার্তা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/a-cut-in-policy-rates-is-a-positive-message-for-traders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:33:07.015Z</news:publication_date>
+      <news:title>A cut in policy rates is a positive message for traders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/navana-with-three-decades-of-trust</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:32:05.715Z</news:publication_date>
+      <news:title>তিন দশকের আস্থায় নাভানা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/navana-with-three-decades-of-trust</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:32:05.715Z</news:publication_date>
+      <news:title>Navana with three decades of trust</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding</loc>
     <news:news>
       <news:publication>
@@ -4904,50 +4948,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T07:34:08.655Z</news:publication_date>
       <news:title>Crowne Plaza Dhaka Gulshan plans Christmas celebrations with festive dining, sustainability initiative</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/haier-awards-winners-of-two-customer-engagement-campaigns</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:33:06.634Z</news:publication_date>
-      <news:title>Haier পুরষ্কার দুটি গ্রাহক সম্পৃক্ততা প্রচারাভিযানের বিজয়ীদের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/haier-awards-winners-of-two-customer-engagement-campaigns</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:33:06.634Z</news:publication_date>
-      <news:title>Haier awards winners of two customer engagement campaigns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/jalalabad-gas-holds-40th-annual-general-meeting</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:32:04.773Z</news:publication_date>
-      <news:title>জালালাবাদ গ্যাসের ৪০তম বার্ষিক সাধারণ সভা অনুষ্ঠিত হয়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/jalalabad-gas-holds-40th-annual-general-meeting</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:32:04.773Z</news:publication_date>
-      <news:title>Jalalabad Gas holds 40th annual general meeting</news:title>
     </news:news>
   </url>
 </urlset>
