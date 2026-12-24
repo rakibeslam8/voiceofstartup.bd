@@ -404,7 +404,7 @@ window.VOSB_ADMIN_PR = function (X) {
     view.innerHTML = hd() + (await tb()) + loadingCard();
     let rows, used, lused, svcs, sused, plans;
     try {
-      [rows, used, lused, svcs, sused, plans] = await Promise.all([sb.from("pr_coupons").select("*").order("created_at", { ascending: false }), fetchAll(() => sb.from("pr_orders").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), fetchAll(() => sb.from("listing_payments").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), sb.from("pr_services").select("key,name_en").is("deleted_at", null).order("sort"), fetchAll(() => sb.from("pr_sub_periods").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), sb.from("pr_plans").select("key,name_en").is("deleted_at", null).order("sort")]);
+      [rows, used, lused, svcs, sused, plans] = await Promise.all([sb.from("pr_coupons").select("*").order("created_at", { ascending: false }), fetchAll(() => sb.from("pr_orders").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), fetchAll(() => sb.from("listing_payments").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), sb.from("pr_services").select("key,name_en").is("deleted_at", null).order("sort").neq("key", "funding_listing"), fetchAll(() => sb.from("pr_sub_periods").select("coupon_code,status,discount").not("coupon_code", "is", null).order("id")), sb.from("pr_plans").select("key,name_en").is("deleted_at", null).order("sort")]);
       rows = must(rows) || []; used = must(used) || []; lused = must(lused) || []; svcs = (must(svcs) || []).concat((must(plans) || []).map((x) => ({ key: "sub:" + x.key, name_en: "✨ Subscription — " + x.name_en }))); sused = must(sused) || [];
     } catch (e) { view.innerHTML = hd() + (await tb()) + errorCard(e); return; }
     if (!view.isConnected) return;
@@ -727,7 +727,7 @@ window.VOSB_ADMIN_PR = function (X) {
     view.innerHTML = head("Free campaigns") + tabs("campaigns") + loadingCard();
     let rows, used, svcs;
     try {
-      [rows, used, svcs] = await Promise.all([sb.from("pr_campaigns").select("*").order("created_at", { ascending: false }), fetchAll(() => sb.from("pr_orders").select("campaign_id,status").not("campaign_id", "is", null).order("id")), sb.from("pr_services").select("key,name_en").is("deleted_at", null).order("sort")]);
+      [rows, used, svcs] = await Promise.all([sb.from("pr_campaigns").select("*").order("created_at", { ascending: false }), fetchAll(() => sb.from("pr_orders").select("campaign_id,status").not("campaign_id", "is", null).order("id")), sb.from("pr_services").select("key,name_en").is("deleted_at", null).order("sort").neq("key", "funding_listing")]);
       rows = must(rows) || []; used = must(used) || []; svcs = must(svcs) || [];
     } catch (e) { view.innerHTML = head("Free campaigns") + tabs("campaigns") + errorCard(e); return; }
     if (!view.isConnected) return;

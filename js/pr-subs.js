@@ -55,8 +55,8 @@
   const worth = (pl) => ((pl.items || []).some(unl) ? 0 : (pl.items || []).reduce((a, i) => a + (Number(i.price) > 0 ? Number(i.price) * i.qty : 0), 0));
   const qtxt = (i) => (unl(i) ? P().T("আনলিমিটেড", "Unlimited") : P().nd(i.qty));
   const myFor = (key) => (S.my || []).find((x) => x.plan_key === key && ALIVE.includes(x.status));
-  const svcName = (k) => { const p = P(), s = p.svcByKey(k); return s ? p.T(s.name_bn, s.name_en) : k; };
-  const svcIcon = (k) => { const s = P().svcByKey(k); return (s && s.icon) || "📣"; };
+  const svcName = (k, m) => { const p = P(), s = p.svcByKey(k) || (m && m[k]); return s ? p.T(s.name_bn, s.name_en) : k; };
+  const svcIcon = (k, m) => { const s = P().svcByKey(k) || (m && m[k]); return (s && s.icon) || "📣"; };
   /* multi-month pay: pl.bulk = [{months, percent}] — the database re-checks every price (sub_quote / sub_subscribe / sub_renew) */
   const bulkOf = (pl, m) => (pl.bulk || []).find((b) => Number(b.months) === m);
   const monthsPrice = (pl, m) => { const b = m > 1 ? bulkOf(pl, m) : null, pct = b ? Number(b.percent) || 0 : 0; return Math.round((Number(pl.price) || 0) * m * (100 - pct) / 100); };
@@ -155,13 +155,29 @@
     if (s.nxt) return ["ok", "শিগগিরই শুরু", "Starts soon"];
     return ["warn", "মেয়াদ শেষ", "Expired"];
   }
+  function listingRow(sub, cur, i) {
+    const { T, esc, nd } = P(), m = cur.svcs, used = (cur.used || {}).funding_listing || 0, u = unl(i), left = u ? Infinity : Math.max(i.qty - used, 0), pct = u ? 0 : Math.min(100, Math.round((used / i.qty) * 100));
+    const codes = (cur.listing_codes || []).map((c) => `<div class="pr-lcode"><b>${esc(c.code)}</b> <small class="muted">${c.used ? T("ব্যবহৃত", "Used") : T("ব্যবহার করা হয়নি", "Not used yet")}</small></div>`).join("");
+    const busy = S.lbusy === cur.id;
+    const act = sub.status !== "active" ? "" : left > 0 ? `<button type="button" class="btn btn-orange ac-sm" data-sub-act="claim-listing" data-id="${esc(cur.id)}"${busy ? " disabled" : ""}>${busy ? T("অপেক্ষা করুন…", "Please wait…") : T("ফ্রি লিস্টিং কোড নিন", "Get my free listing code")}</button>` : "";
+    const how = codes ? `<p class="muted pr-lhow">${T("কোডটি কপি করে ", "Copy the code, then ")}<a href="/list-your-company">${T("কোম্পানি লিস্ট করুন", "list your company")}</a>${T(" পেজে পেমেন্টের ধাপে কুপন বক্সে দিন — ফি ৳০ হবে।", " and paste it in the coupon box at the payment step — the fee becomes ৳0.")}</p>` : "";
+    return `<div class="pr-use"><div class="pr-use-top"><span><i aria-hidden="true">${esc(svcIcon("funding_listing", m))}</i> ${esc(svcName("funding_listing", m))}</span><b>${u ? `${nd(used)} ${T("ব্যবহৃত · আনলিমিটেড", "used · Unlimited")}` : `${nd(used)} / ${nd(i.qty)}`}</b></div>${u ? "" : `<div class="pr-meter" role="img" aria-label="${nd(used)} / ${nd(i.qty)}"><span style="width:${pct}%"></span></div>`}${codes}${S.lmsg && S.lbusy == null && S.lmsgFor === cur.id ? `<div class="pr-cmsg err" role="status">${esc(S.lmsg)}</div>` : ""}${how}<div class="pr-use-act">${act}</div></div>`;
+  }
   function useRows(sub, cur) {
     const { T, esc, nd } = P();
     return (cur.items || []).map((i) => {
+      if (i.svc === "funding_listing") return listingRow(sub, cur, i);
       const used = (cur.used || {})[i.svc] || 0, u = unl(i), left = u ? Infinity : Math.max(i.qty - used, 0), pct = u ? 0 : Math.min(100, Math.round((used / i.qty) * 100));
       const act = sub.status !== "active" ? "" : left > 0 ? `<a class="btn btn-orange ac-sm" href="#subbook/${encodeURIComponent(cur.id)}/${encodeURIComponent(i.svc)}">${T("বুক করুন", "Book")}${u ? "" : ` · ${nd(left)} ${T("বাকি", "left")}`}</a>` : `<small class="muted">${T("সব ব্যবহার হয়েছে", "All used")}</small>`;
-      return `<div class="pr-use"><div class="pr-use-top"><span><i aria-hidden="true">${esc(svcIcon(i.svc))}</i> ${esc(svcName(i.svc))}</span><b>${u ? `${nd(used)} ${T("ব্যবহৃত · আনলিমিটেড", "used · Unlimited")}` : `${nd(used)} / ${nd(i.qty)}`}</b></div>${u ? "" : `<div class="pr-meter" role="img" aria-label="${nd(used)} / ${nd(i.qty)}"><span style="width:${pct}%"></span></div>`}<div class="pr-use-act">${act}</div></div>`;
+      return `<div class="pr-use"><div class="pr-use-top"><span><i aria-hidden="true">${esc(svcIcon(i.svc, cur.svcs))}</i> ${esc(svcName(i.svc, cur.svcs))}</span><b>${u ? `${nd(used)} ${T("ব্যবহৃত · আনলিমিটেড", "used · Unlimited")}` : `${nd(used)} / ${nd(i.qty)}`}</b></div>${u ? "" : `<div class="pr-meter" role="img" aria-label="${nd(used)} / ${nd(i.qty)}"><span style="width:${pct}%"></span></div>`}<div class="pr-use-act">${act}</div></div>`;
     }).join("");
+  }
+  async function claimListing(id) {
+    const p = P(); if (S.lbusy) return;
+    S.lbusy = id; S.lmsg = ""; p.render(true);
+    try { await p.rpc("sub_claim_listing", { p_period: id }); S.my = null; await loadMy(); S.lbusy = null; }
+    catch (e) { S.lbusy = null; S.lmsg = /quota_left/.test(String((e && e.message) || e)) ? p.T("এই মাসের ফ্রি লিস্টিং আপনি আগেই নিয়ে নিয়েছেন।", "You have already claimed your free listing for this plan.") : (p.prErr ? p.prErr(e) : p.friendly(e)); S.lmsgFor = id; }
+    p.render(true);
   }
   function periodCouponBox(due) {
     const { T, esc, money } = P(), has = !!due.coupon;
@@ -442,6 +458,7 @@
       case "cpn-off": { const o = p.st.o; if (o) { o.applied = ""; o.quote = null; o.coupon = ""; o.cmsg = ""; p.render(true); } break; }
       case "pcpn-on": periodCoupon(d.id); break;
       case "pcpn-off": periodCoupon(d.id, true); break;
+      case "claim-listing": claimListing(d.id); break;
       case "book": doBook(); break;
       case "bookmore": S.bdone = null; p.st.o = null; p.st.subSl = null; S.my = null; p.render(true); break;
       case "refresh": S.my = null; p.render(true); break;

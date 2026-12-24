@@ -652,3 +652,11 @@ html[data-theme="dark"] .pr-use { background: #1b1b1f; border-color: var(--line)
 @media (max-width: 1099px) {
   .pr-stats .pr-stat:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
+
+/* free listing code on a subscription item */
+.pr-lcode, .pr-lhow, .pr-use > .pr-cmsg { grid-column: 1 / -1; }
+.pr-lcode { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 10px; border: 1px dashed var(--line); border-radius: 10px; background: #fff; }
+.pr-lcode b { letter-spacing: .06em; font-size: 1.02rem; word-break: break-all; user-select: all; }
+.pr-lhow { margin: 0; font-size: .88rem; }
+.pr-use:has(.pr-lcode) .pr-use-act { grid-column: 1 / -1; }
+html[data-theme="dark"] .pr-lcode { background: #25252a; }
