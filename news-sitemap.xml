@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/50th-bcs-non-cadre-result-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:34:07.414Z</news:publication_date>
+      <news:title>৫০তম বিসিএসের নন-ক্যাডার ফল আজ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/50th-bcs-non-cadre-result-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:34:07.414Z</news:publication_date>
+      <news:title>50th BCS non-cadre result today</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bank-s-digital-services-will-not-be-fully-operational-until-security-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:33:03.708Z</news:publication_date>
+      <news:title>নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত ব্যাংকের ডিজিটাল সেবা পুরোপুরি চালু হবে না: বাংলাদেশ ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bank-s-digital-services-will-not-be-fully-operational-until-security-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:33:03.708Z</news:publication_date>
+      <news:title>Bank&#39;s digital services will not be fully operational until security is ensured: Bangladesh Bank</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/singapore-to-charge-megaspeed-cloud-firm-at-centre-of-nvidia-chip-smug</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:32:04.506Z</news:publication_date>
+      <news:title>সিঙ্গাপুর মেগাস্পিড চার্জ করবে, এনভিডিয়া চিপ-পাচার কেলেঙ্কারির কেন্দ্রে ক্লাউড ফার্ম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/singapore-to-charge-megaspeed-cloud-firm-at-centre-of-nvidia-chip-smug</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:32:04.506Z</news:publication_date>
+      <news:title>Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/acc-sought-release-of-663-s-alam-bank-accounts-what-do-the-rules-allow</loc>
     <news:news>
       <news:publication>
@@ -5058,28 +5124,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T10:02:04.685Z</news:publication_date>
       <news:title>GAC, GolfHouse offer golf benefits to E9 buyers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/12-bank-investigation-started-central-bank-will-check-whether-the-cust</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:32:08.047Z</news:publication_date>
-      <news:title>১২ ব্যাংকে তদন্ত শুরু, গ্রাহকের অর্থ চুরি হয়েছে কি না খতিয়ে দেখবে কেন্দ্রীয় ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/12-bank-investigation-started-central-bank-will-check-whether-the-cust</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T09:32:08.047Z</news:publication_date>
-      <news:title>12 Bank investigation started, central bank will check whether the customer&#39;s money has been stolen or not</news:title>
     </news:news>
   </url>
 </urlset>
