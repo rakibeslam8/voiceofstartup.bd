@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/trump-praised-air-india-for-buying-boeing-aircraft</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:32:06.552Z</news:publication_date>
+      <news:title>বোয়িংয়ের উড়োজাহাজ কেনায় এয়ার ইন্ডিয়ার প্রশংসা করলেন ট্রাম্প</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/trump-praised-air-india-for-buying-boeing-aircraft</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:32:06.552Z</news:publication_date>
+      <news:title>Trump praised Air India for buying Boeing aircraft</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/munim-rana-was-the-first-bangladeshi-to-send-a-radio-signal-to-the-moo</loc>
     <news:news>
       <news:publication>
@@ -5256,72 +5278,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T17:32:18.853Z</news:publication_date>
       <news:title>Asset quality of 8 more banks in the country will be verified</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dse-targets-fourfold-increase-in-daily-turnover-to-tk3-000cr-in-five-y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:34:06.305Z</news:publication_date>
-      <news:title>পাঁচ বছরে দৈনিক লেনদেন চারগুণ বৃদ্ধির লক্ষ্যমাত্রা ৩,০০০ কোটি টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dse-targets-fourfold-increase-in-daily-turnover-to-tk3-000cr-in-five-y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:34:06.305Z</news:publication_date>
-      <news:title>DSE targets fourfold increase in daily turnover to Tk3,000cr in five years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/formation-of-new-wage-board-for-epz-workers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:33:07.531Z</news:publication_date>
-      <news:title>ইপিজেডের শ্রমিকদের জন্য নতুন মজুরি বোর্ড গঠন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/formation-of-new-wage-board-for-epz-workers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:33:07.531Z</news:publication_date>
-      <news:title>Formation of new wage board for EPZ workers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dse-new-chairman-salim-barkat-outgoing-chairman-mominul-going-to-aci</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:32:09.224Z</news:publication_date>
-      <news:title>ডিএসইর নতুন চেয়ারম্যান সেলিম বরকত, বিদায়ী চেয়ারম্যান মমিনুল যাচ্ছেন এসিআইয়ে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dse-new-chairman-salim-barkat-outgoing-chairman-mominul-going-to-aci</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:32:09.224Z</news:publication_date>
-      <news:title>DSE new chairman Salim Barkat, outgoing chairman Mominul going to ACI</news:title>
     </news:news>
   </url>
 </urlset>

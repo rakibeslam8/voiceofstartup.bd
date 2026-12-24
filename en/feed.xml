@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:32:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:32:06 GMT</lastBuildDate>
+    <item>
+      <title>Trump praised Air India for buying Boeing aircraft</title>
+      <link>https://www.voiceofstartup.bd/en/read/trump-praised-air-india-for-buying-boeing-aircraft</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/trump-praised-air-india-for-buying-boeing-aircraft</guid>
+      <pubDate>Thu, 24 Dec 2026 16:32:06 GMT</pubDate>
+      <category>International Startups</category>
+      <description>New Boeing 787-9 Dreamliner flights will be launched from January 9 to Mumbai in India and New York in the United States.</description>
+    </item>
     <item>
       <title>Munim Rana becomes first Bangladeshi to bounce radio signal off the Moon</title>
       <link>https://www.voiceofstartup.bd/en/read/munim-rana-was-the-first-bangladeshi-to-send-a-radio-signal-to-the-moo</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 10:03:05 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>The app lets users call for emergency help with a single tap, dial emergency services and send their location to family members.</description>
-    </item>
-    <item>
-      <title>50th BCS non-cadre results out today</title>
-      <link>https://www.voiceofstartup.bd/en/read/50th-bcs-non-cadre-result-today</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/50th-bcs-non-cadre-result-today</guid>
-      <pubDate>Thu, 24 Dec 2026 09:34:07 GMT</pubDate>
-      <category>Opportunities &amp; Resources</category>
-      <description>The results for the non-cadre posts of the 50th BCS are being published today, separately from the cadre results announced earlier.</description>
     </item>
   </channel>
 </rss>
