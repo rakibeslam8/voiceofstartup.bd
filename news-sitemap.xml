@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/building-flats-only-for-the-upper-class-will-not-solve-the-housing-pro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:33:10.499Z</news:publication_date>
+      <news:title>শুধু উচ্চবিত্তের জন্য ফ্ল্যাট বানালে আবাসন সমস্যার সমাধান হবে না</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/building-flats-only-for-the-upper-class-will-not-solve-the-housing-pro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:33:10.499Z</news:publication_date>
+      <news:title>Building flats only for the upper class will not solve the housing problem</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/suffering-in-income-tax-return-submission-due-to-server-complications</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:32:08.915Z</news:publication_date>
+      <news:title>সার্ভার জটিলতায় আয়কর রিটার্ন জমায় ভোগান্তি, সময় বাড়ানোর দাবি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/suffering-in-income-tax-return-submission-due-to-server-complications</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:32:08.915Z</news:publication_date>
+      <news:title>Suffering in income tax return submission due to server complications, demand for extension of time</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/trump-praised-air-india-for-buying-boeing-aircraft</loc>
     <news:news>
       <news:publication>
@@ -5256,28 +5300,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T17:34:06.403Z</news:publication_date>
       <news:title>Musk begins giving SpaceX shares to millions of children</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/asset-quality-of-8-more-banks-in-the-country-will-be-verified</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T17:32:18.853Z</news:publication_date>
-      <news:title>দেশে আরও ৮ ব্যাংকের সম্পদের মান যাচাই করা হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/asset-quality-of-8-more-banks-in-the-country-will-be-verified</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T17:32:18.853Z</news:publication_date>
-      <news:title>Asset quality of 8 more banks in the country will be verified</news:title>
     </news:news>
   </url>
 </urlset>
