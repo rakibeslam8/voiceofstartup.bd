@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/oil-falls-on-trump-comments-ruling-out-immediate-iran-action</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:05:06.231Z</news:publication_date>
+      <news:title>তাৎক্ষণিক ইরানের পদক্ষেপ বাতিল করে ট্রাম্পের মন্তব্যে তেল পড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oil-falls-on-trump-comments-ruling-out-immediate-iran-action</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:05:06.231Z</news:publication_date>
+      <news:title>Oil falls on Trump comments ruling out immediate Iran action</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/this-week-after-two-rounds-of-decline-the-price-of-gold-increased-reac</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:04:11.523Z</news:publication_date>
+      <news:title>চলতি সপ্তাহে দুই দফা কমার পর বাড়ল সোনার দাম, ভরি ২ লাখ ২ হাজার টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/this-week-after-two-rounds-of-decline-the-price-of-gold-increased-reac</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:04:11.523Z</news:publication_date>
+      <news:title>This week, after two rounds of decline, the price of gold increased, reaching 2 lakh Tk 2 thousand</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/saudi-arabia-and-ifc-are-interested-in-trying-to-sell-the-combined-isl</loc>
     <news:news>
       <news:publication>
