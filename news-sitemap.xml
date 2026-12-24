@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bagha-market-is-worth-thousands-of-crores-of-rupees-a-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:05:10.944Z</news:publication_date>
+      <news:title>বাঘা হাটে বছরে হাজার কোটি টাকার কারবার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bagha-market-is-worth-thousands-of-crores-of-rupees-a-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:05:10.944Z</news:publication_date>
+      <news:title>Bagha market is worth thousands of crores of rupees a year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/even-if-the-policy-interest-rate-is-reduced-there-is-no-pressure-to-re</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:03:04.509Z</news:publication_date>
+      <news:title>নীতি সুদহার কমলেও ঋণের সুদহার কমানোর চাপ তৈরি হচ্ছে না</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/even-if-the-policy-interest-rate-is-reduced-there-is-no-pressure-to-re</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:03:04.509Z</news:publication_date>
+      <news:title>Even if the policy interest rate is reduced, there is no pressure to reduce the loan interest rate</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/stars-whose-love-marriage-and-divorce-were-discussed-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:02:13.777Z</news:publication_date>
+      <news:title>২০২৬ সালে আলোচনায় ছিল যেসব তারকার প্রেম, বিয়ে ও বিচ্ছেদ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/stars-whose-love-marriage-and-divorce-were-discussed-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:02:13.777Z</news:publication_date>
+      <news:title>Stars whose love, marriage and divorce were discussed in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-third-quarter-gdp-growth-unrevised-at-4-3</loc>
     <news:news>
       <news:publication>
@@ -4926,50 +4992,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:32:06.901Z</news:publication_date>
       <news:title>Nothing to panic about cyber attacks: Finance Minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-updates-the-rulebook-that-shapes-claude-s-character</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:04:06.317Z</news:publication_date>
-      <news:title>নৃতাত্ত্বিক নিয়মবই আপডেট করে যা ক্লডের চরিত্রকে আকার দেয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-updates-the-rulebook-that-shapes-claude-s-character</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:04:06.317Z</news:publication_date>
-      <news:title>Anthropic updates the rulebook that shapes Claude&#39;s character</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/can-ai-break-the-security-lock-of-your-money-in-the-bank</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:03:18.618Z</news:publication_date>
-      <news:title>এআই কি ভেঙে ফেলতে পারবে ব্যাংকে রাখা আপনার টাকার নিরাপত্তার তালা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/can-ai-break-the-security-lock-of-your-money-in-the-bank</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:03:18.618Z</news:publication_date>
-      <news:title>Can AI break the security lock of your money in the bank?</news:title>
     </news:news>
   </url>
 </urlset>
