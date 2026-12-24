@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:03:05 GMT</lastBuildDate>
+    <item>
+      <title>Dutch court orders Meta to halt sales of smart glasses in the Netherlands</title>
+      <link>https://www.voiceofstartup.bd/en/read/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherla</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherla</guid>
+      <pubDate>Thu, 24 Dec 2026 13:03:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Meta, in a statement, said it fundamentally disagreed with the decision, which was &quot;based on an incorrect assessment of how our products and privacy protections work&quot;, and that it would appeal.</description>
+    </item>
     <item>
       <title>A book on techniques for using AI properly</title>
       <link>https://www.voiceofstartup.bd/en/read/a-book-on-techniques-for-using-ai-properly</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 08:12:00 GMT</pubDate>
       <category>Founder Stories</category>
       <description>Initiated by an expatriate Bangladeshi, the Teltrips team has created a completely free, verified and community-driven travel information center—where travelers get real costs,…</description>
-    </item>
-    <item>
-      <title>Bagha Haat Does Tk 1,000 Crore in Business a Year</title>
-      <link>https://www.voiceofstartup.bd/en/read/bagha-market-is-worth-thousands-of-crores-of-rupees-a-year</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bagha-market-is-worth-thousands-of-crores-of-rupees-a-year</guid>
-      <pubDate>Thu, 24 Dec 2026 08:05:10 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The main haat under Bagha Municipality meets twice a week, on Sundays and Thursdays. This year it was leased for Tk 36.7 lakh, including VAT and tax.</description>
     </item>
   </channel>
 </rss>

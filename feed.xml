@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:02:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:03:05 GMT</lastBuildDate>
+    <item>
+      <title>ডাচ আদালত মেটাকে নেদারল্যান্ডসে স্মার্ট গ্লাস বিক্রি বন্ধ করার নির্দেশ দিয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherla</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherla</guid>
+      <pubDate>Thu, 24 Dec 2026 13:03:05 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>মেটা, একটি বিবৃতিতে বলেছে যে এটি সিদ্ধান্তের সাথে মৌলিকভাবে একমত নয়, যা &quot;আমাদের পণ্য এবং গোপনীয়তা সুরক্ষা কীভাবে কাজ করে তার একটি ভুল মূল্যায়নের উপর ভিত্তি করে&quot; এবং এটি আপিল করবে।</description>
+    </item>
     <item>
       <title>এআই সঠিকভাবে ব্যবহারের কৌশল নিয়ে বই</title>
       <link>https://www.voiceofstartup.bd/read/a-book-on-techniques-for-using-ai-properly</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 08:12:00 GMT</pubDate>
       <category>ফাউন্ডার স্টোরি</category>
       <description>টিকিট বিক্রি বা ট্যুর প্যাকেজের কমিশনের বাইরে দাঁড়িয়ে প্রবাসী এক বাংলাদেশির উদ্যোগে শুরু হওয়া ‘টেলট্রিপস টিম’ তৈরি করেছে একটি সম্পূর্ণ ফ্রি, যাচাইকৃত ও কমিউনিটি-নির্ভর ভ্রমণ…</description>
-    </item>
-    <item>
-      <title>বাঘা হাটে বছরে হাজার কোটি টাকার কারবার</title>
-      <link>https://www.voiceofstartup.bd/read/bagha-market-is-worth-thousands-of-crores-of-rupees-a-year</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bagha-market-is-worth-thousands-of-crores-of-rupees-a-year</guid>
-      <pubDate>Thu, 24 Dec 2026 08:05:10 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাঘা পৌরসভার অধীনে রবি ও বৃহস্পতিবার—সপ্তাহে দুই দিন বসে মূল হাট। চলতি বছর ভ্যাট-ট্যাক্সসহ হাটটির ইজারামূল্য ৩৬ লাখ ৭০ হাজার টাকা।</description>
     </item>
   </channel>
 </rss>

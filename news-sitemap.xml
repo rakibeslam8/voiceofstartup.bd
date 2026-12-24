@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherla</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:03:05.715Z</news:publication_date>
+      <news:title>ডাচ আদালত মেটাকে নেদারল্যান্ডসে স্মার্ট গ্লাস বিক্রি বন্ধ করার নির্দেশ দিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherla</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:03:05.715Z</news:publication_date>
+      <news:title>Dutch court orders Meta to halt sales of smart glasses in the Netherlands</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/a-book-on-techniques-for-using-ai-properly</loc>
     <news:news>
       <news:publication>
