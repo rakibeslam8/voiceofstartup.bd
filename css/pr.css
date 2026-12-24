@@ -371,7 +371,7 @@ html[data-theme="dark"] .pr-stat-ic { background: rgba(255,117,34,.16); }
 @media (max-width: 700px) {
   .pr-hero { padding: 18px 0 16px; }
   .pr-hero-grid { gap: 0; }
-  #pr-hero-r { display: none; }                                   /* next free date is already in the quick-fact chips */
+  #pr-hero-r { margin-top: 16px; }                                /* the next-free-dates card now shows on phone too (24 Dec 2026), under the buttons */
   .pr-facts { margin: 12px 0 0; gap: 8px; }
   .pr-fact { padding: 7px 11px; border-radius: 12px; box-shadow: none; }
   .pr-cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
@@ -701,4 +701,17 @@ html[data-theme="dark"] .pr-seats { background: rgba(255, 117, 34, .16); }
   .pr-fact { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 9px; row-gap: 1px; align-items: center; padding: 8px 11px; }
   .pr-fact i { display: inline-grid; grid-row: 1 / 3; width: 30px; height: 30px; }
   .pr-fact em, .pr-fact b { grid-column: 2; }
+}
+
+/* ===== phone: compact "next free dates" card under the hero buttons (24 Dec 2026) ===== */
+@media (max-width: 700px) {
+  .pr-hr-card { padding: 14px 14px 12px; }
+  .pr-hr-h { margin-bottom: 4px; }
+  .pr-hr-h h2 { font-size: .98rem; }
+  .pr-hr-list li { padding: 8px 0; }
+  .pr-hr-t b, .pr-hr-d b { font-size: .9rem; }
+  .pr-hr-t small, .pr-hr-d small { font-size: .74rem; }
+  .pr-hero .pr-hr-note { font-size: .78rem; padding-top: 8px; }
+  .pr-hr-chips { gap: 5px; margin-top: 8px; }
+  .pr-hr-chips span { font-size: .74rem; padding: 3px 9px; }
 }
