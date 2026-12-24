@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tie-up-talks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:33:03.865Z</news:publication_date>
+      <news:title>টয়োটা টাই-আপ আলোচনার রিপোর্টে নিসানের শেয়ার ২ বছরে সবচেয়ে বেশি বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tie-up-talks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:33:03.865Z</news:publication_date>
+      <news:title>Nissan shares surge most in 2 years on reports of Toyota tie-up talks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/kuakata-tourism-struggles-as-christmas-bookings-drop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:32:10.342Z</news:publication_date>
+      <news:title>বড়দিনের বুকিং কমে যাওয়ায় কুয়াকাটা পর্যটনে বিপর্যয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/kuakata-tourism-struggles-as-christmas-bookings-drop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:32:10.342Z</news:publication_date>
+      <news:title>Kuakata tourism struggles as Christmas bookings drop</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/once-the-international-trade-center-was-a-500-year-old-tiger-hut-where</loc>
     <news:news>
       <news:publication>
@@ -4838,72 +4882,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T07:02:04.604Z</news:publication_date>
       <news:title>Government taking extra precautions against cyberattacks: finance minister</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:34:06.054Z</news:publication_date>
-      <news:title>মুদ্রাস্ফীতি, AI এবং ঋণ ২০২৭ সালে কেন্দ্রীয় ব্যাংকারদের মেধা পরীক্ষা করবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:34:06.054Z</news:publication_date>
-      <news:title>Inflation, AI and debt will test central bankers&#39; mettle in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/customer-information-must-be-refrained-from-being-used-on-ai-platforms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:33:05.843Z</news:publication_date>
-      <news:title>গ্রাহকের তথ্য এআই প্ল্যাটফর্মে ব্যবহার থেকে বিরত থাকতে হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/customer-information-must-be-refrained-from-being-used-on-ai-platforms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:33:05.843Z</news:publication_date>
-      <news:title>Customer information must be refrained from being used on AI platforms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-house-approves-broad-chips-export-control-legislation-sends-bill-to</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:32:03.778Z</news:publication_date>
-      <news:title>ইউএস হাউস বিস্তৃত চিপস রপ্তানি-নিয়ন্ত্রণ আইন অনুমোদন করেছে, ট্রাম্পের কাছে বিল পাঠায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-house-approves-broad-chips-export-control-legislation-sends-bill-to</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:32:03.778Z</news:publication_date>
-      <news:title>US House approves broad chips export-control legislation, sends bill to Trump</news:title>
     </news:news>
   </url>
 </urlset>
