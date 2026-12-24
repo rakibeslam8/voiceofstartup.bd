@@ -73,7 +73,7 @@ const DATA = {
     { en: "Pro", bn: "Pro", tag: ["For a regular presence", "নিয়মিত উপস্থিতির জন্য"], price: 4500, popular: true, items: [[2, "article"], [2, "post"], [1, "top_story"], [1, "reel"]], perks: [["1 company listing for funding", "১টি কোম্পানি ফান্ডিংয়ের জন্য ফ্রি লিস্টিং"]], bulk: [[3, 10]] },
     { en: "Premium", bn: "Premium", tag: ["Maximum reach and coverage", "সর্বোচ্চ রিচ ও কভারেজ"], price: 12000, items: [[4, "article"], [4, "post"], [2, "reel"], [1, "banner"], [1, "hiring"], [2, "top_story"]], perks: [["1 company listing for funding", "১টি কোম্পানি ফান্ডিংয়ের জন্য ফ্রি লিস্টিং"], ["30-day support", "৩০ দিন সাপোর্ট"]], bulk: [[3, 10], [6, 15], [12, 20]] },
   ],
-  plansIntro: ["Regular promotion on a small budget — a fixed monthly price for articles, Facebook posts and reels.", "ছোট বাজেটে নিয়মিত প্রচার — প্রতি মাসে নির্দিষ্ট দামে আর্টিকেল, ফেসবুক পোস্ট ও রিলস।"],
+  plansIntro: ["Regular promotion on a small budget — a fixed monthly price for articles, Facebook posts and reels. Every month we will offer this opportunity to 1,000 startups and businesses across Bangladesh.", "ছোট বাজেটে নিয়মিত প্রচার — প্রতি মাসে নির্দিষ্ট দামে আর্টিকেল, ফেসবুক পোস্ট ও রিলস। সারা বাংলাদেশ থেকে প্রতি মাসে ১,০০০ স্টার্টআপ বা ব্যবসাকে আমরা এই সুযোগ দেব।"],
   plansRules: [
     ["Book your items within the month; unused items expire when the month ends.", "মাসের মধ্যে আইটেমগুলো বুক করুন; মেয়াদ শেষে বাকি আইটেম বাতিল হয়।"],
     ["Pick publish dates yourself on the calendar — it shows the real free days.", "প্রকাশের তারিখ ক্যালেন্ডারে আসল খালি দিন দেখে নিজে বেছে নিন।"],
