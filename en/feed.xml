@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:33:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:32:04 GMT</lastBuildDate>
+    <item>
+      <title>The government will import fuel oil and diesel during January-June 2027</title>
+      <link>https://www.voiceofstartup.bd/en/read/the-government-will-import-fuel-oil-and-diesel-during-january-june-202</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-government-will-import-fuel-oil-and-diesel-during-january-june-202</guid>
+      <pubDate>Fri, 25 Dec 2026 10:32:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>From January to June 2027, fuel oil from various countries under the JTUG agreement to meet the country&#39;s fuel oil demand...</description>
+    </item>
     <item>
       <title>South Korea says suspected AI hack exposes data of 860,000 travellers</title>
       <link>https://www.voiceofstartup.bd/en/read/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 18:34:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Endosulfan and carbofuran, highly hazardous pesticides banned by the Bangladesh government, are still being sold and used in parts of the country, a recent study has found.</description>
-    </item>
-    <item>
-      <title>Robot reporting to sir</title>
-      <link>https://www.voiceofstartup.bd/en/read/robot-reporting-to-sir</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/robot-reporting-to-sir</guid>
-      <pubDate>Thu, 24 Dec 2026 18:33:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Imagine a local conglomerate putting an AI agent in its organogram. The first challenge is finding it. HR says Admin has it, Admin says a consultant took it in 2014, and the chairman points to his own head.</description>
     </item>
   </channel>
 </rss>

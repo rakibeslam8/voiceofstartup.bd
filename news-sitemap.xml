@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-government-will-import-fuel-oil-and-diesel-during-january-june-202</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:32:04.660Z</news:publication_date>
+      <news:title>২০২৭ সালে জানুয়ারি-জুন মেয়াদে জ্বালানি তেল ও ডিজেল আমদানি করবে সরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-government-will-import-fuel-oil-and-diesel-during-january-june-202</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:32:04.660Z</news:publication_date>
+      <news:title>The government will import fuel oil and diesel during January-June 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers</loc>
     <news:news>
       <news:publication>
