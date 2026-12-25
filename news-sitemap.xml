@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my2xxcvsml5</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:05:00.454Z</news:publication_date>
+      <news:title>হোয়াটসঅ্যাপে যুক্ত হচ্ছে কোয়ান্টাম কম্পিউটার–প্রতিরোধী শক্তিশালী নিরাপত্তাব্যবস্থা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my2xxcvsml5</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:05:00.454Z</news:publication_date>
+      <news:title>WhatsApp adds quantum computer-proof security system</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-s-billion-dollar-business-groups-2025-26</loc>
     <news:news>
       <news:publication>
@@ -3936,72 +3958,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T12:11:00.000Z</news:publication_date>
       <news:title>Adil Wahab, a young entrepreneur from Chattogram, built the pet digital ecosystem &#39;Petikatty&#39;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my031m0vciq</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:06:00.538Z</news:publication_date>
-      <news:title>ওয়েব ৩.০ কী, কেন গুরুত্বপূর্ণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my031m0vciq</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:06:00.538Z</news:publication_date>
-      <news:title>What is Web 3.0, and why does it matter?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my032vknitq</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:06:00.538Z</news:publication_date>
-      <news:title>ইস্তাম্বুল হয়ে ১৩৩ দেশে ভ্রমণের সুযোগ দিচ্ছে টার্কিশ এয়ারলাইনস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my032vknitq</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:06:00.538Z</news:publication_date>
-      <news:title>Turkish Airlines connects Bangladeshi travellers to 133 countries via Istanbul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-cuts-policy-rate-by-50-basis-points-to-9</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:06:00.538Z</news:publication_date>
-      <news:title>নীতি সুদহার ৫০ বেসিস পয়েন্ট কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-cuts-policy-rate-by-50-basis-points-to-9</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:06:00.538Z</news:publication_date>
-      <news:title>Bangladesh Bank cuts policy rate by 50 basis points to 9%</news:title>
     </news:news>
   </url>
 </urlset>
