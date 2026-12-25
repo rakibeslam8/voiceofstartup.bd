@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my33aajnjy7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T14:36:00.129Z</news:publication_date>
+      <news:title>হারানো হাত বা পায়ে রোগী ব্যথা পায় কেন, চিকিৎসা কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my33aajnjy7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T14:36:00.129Z</news:publication_date>
+      <news:title>Why does the patient feel pain in the missing arm or leg, what is the treatment?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my3152j5tqe</loc>
     <news:news>
       <news:publication>
@@ -3694,72 +3716,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T14:40:00.368Z</news:publication_date>
       <news:title>Policy rate cut unrealistic with inflation at 8-9%: Zahid Hossain</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my08h201rob</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:35:00.483Z</news:publication_date>
-      <news:title>ভারতের নুমালিগড় থেকে ১ লাখ টন ডিজেল আমদানি করবে সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my08h201rob</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:35:00.483Z</news:publication_date>
-      <news:title>Bangladesh to import 100,000 tonnes of diesel from India&#39;s Numaligarh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my08ftukx05</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:35:00.483Z</news:publication_date>
-      <news:title>বড়দিনে বানাতে পারেন চকলেট রাসবেরি মুজ, দেখুন রেসিপি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my08ftukx05</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:35:00.483Z</news:publication_date>
-      <news:title>Chocolate raspberry mousse for Christmas: a step-by-step recipe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my08ejv53oq</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:35:00.483Z</news:publication_date>
-      <news:title>প্রত্যন্ত গ্রামে বহুতল বাড়ি নির্মাণে ঋণ চালুর প্রস্তাব দিলেন অর্থমন্ত্রী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my08ejv53oq</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:35:00.483Z</news:publication_date>
-      <news:title>Finance minister proposes loans for multi-storey housing in rural areas</news:title>
     </news:news>
   </url>
 </urlset>
