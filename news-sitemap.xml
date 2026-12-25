@@ -3520,48 +3520,4 @@
       <news:title>Farmers exempt from source tax on direct paddy sales: NBR</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-offers-7-loans-to-rmg-factories-for-two-months-wages</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:35:00.437Z</news:publication_date>
-      <news:title>পোশাক কারখানাকে দুই মাসের মজুরি দিতে ৭ শতাংশ সুদে ঋণ দেবে বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-offers-7-loans-to-rmg-factories-for-two-months-wages</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:35:00.437Z</news:publication_date>
-      <news:title>Bangladesh Bank offers 7% loans to RMG factories for two months&#39; wages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-sets-up-120m-refinancing-fund-for-cmsme-sector</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:35:00.437Z</news:publication_date>
-      <news:title>সিএমএসএমই খাতে ১২ কোটি ডলারের পুনঃঅর্থায়ন তহবিল গঠন করল বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-sets-up-120m-refinancing-fund-for-cmsme-sector</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:35:00.437Z</news:publication_date>
-      <news:title>BB sets up $120m refinancing fund for CMSME sector</news:title>
-    </news:news>
-  </url>
 </urlset>
