@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/meta-planned-destruction-by-scanning-2-crore-books-why</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:03:07.614Z</news:publication_date>
+      <news:title>২ কোটি বই স্ক্যান করে ধ্বংসের পরিকল্পনা করেছিল মেটা, কেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/meta-planned-destruction-by-scanning-2-crore-books-why</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:03:07.614Z</news:publication_date>
+      <news:title>Meta planned destruction by scanning 2 crore books, why?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/things-to-remember-to-keep-baby-healthy-in-winter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:02:09.836Z</news:publication_date>
+      <news:title>শীতকালে শিশুকে সুস্থ রাখতে যেসব বিষয় মনে রাখবেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/things-to-remember-to-keep-baby-healthy-in-winter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:02:09.836Z</news:publication_date>
+      <news:title>Things to remember to keep baby healthy in winter</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nearly-52-000-borrowers-seek-interest-relief-to-settle-tk-514bn-in-loa</loc>
     <news:news>
       <news:publication>
