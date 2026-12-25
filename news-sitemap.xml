@@ -3344,48 +3344,4 @@
       <news:title>Cenbank seeks banks’ cyberattack loss details, gives two days to report</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my0exw96cse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:38:00.158Z</news:publication_date>
-      <news:title>বাংলাদেশকে প্রায় ৩৮ কোটি ডলার দিচ্ছে বিশ্বব্যাংক, খরচ কোথায় হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my0exw96cse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:38:00.158Z</news:publication_date>
-      <news:title>World Bank approves $378 million for Bangladesh health and digital projects</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my0eva5fbxm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:38:00.158Z</news:publication_date>
-      <news:title>আরও সাইবার হামলার শঙ্কা, ঘরে নগদ অর্থ রাখার পরামর্শ ইউরোপে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my0eva5fbxm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:38:00.158Z</news:publication_date>
-      <news:title>ECB urges Europeans to keep some cash at home as AI-powered cyber attacks on banks double</news:title>
-    </news:news>
-  </url>
 </urlset>
