@@ -273,11 +273,13 @@
       <p>${esc(T(c.text_bn, c.text_en) || "")}</p><div class="pr-camp-meta">${left}${ends}${names.length ? `<span class="pr-camp-tag">${names.map((s) => esc(T(s.name_bn, s.name_en))).join(" · ")}</span>` : ""}</div></div>
       ${names.length ? `<button type="button" class="btn btn-orange" data-order="${esc(names[0].key)}">${T("ফ্রি স্লট নিন →", "Claim a free slot →")}</button>` : ""}</section>`;
   }
+  /* small "View performance insights" button on every package card: jumps to the "Our work & how it performs" section (shown only when there are work samples) */
+  const proofBtn = () => workList().length ? `<a class="pr-insbtn" href="#proof"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>${T("পারফরম্যান্স ইনসাইটস দেখুন", "View performance insights")}</span></a>` : "";
   function cardHtml(s) {
     const free = campFor(s), note = T(s.notice_bn, s.notice_en);
     return `<article class="pr-card${s.popular ? " pop" : ""}"><div class="pr-card-top"><span class="pr-ic" aria-hidden="true">${esc(s.icon || "📣")}</span><span class="pr-badges">${s.popular ? `<span class="pr-badge">${T("জনপ্রিয়", "Popular")}</span>` : ""}${free ? `<span class="pr-badge free">${T("🎁 ফ্রি ক্যাম্পেইন", "🎁 Free campaign")}</span>` : ""}${s.slot_group ? `<span class="pr-badge cal">${T("📅 তারিখ বেছে নিন", "📅 Pick a date")}</span>` : ""}</span></div>
       <h3>${esc(T(s.name_bn, s.name_en))}</h3><p>${esc(T(s.desc_bn, s.desc_en))}</p>${note ? `<p class="pr-cnote">ℹ️ ${esc(note)}</p>` : ""}
-      <div class="pr-pbox on" data-pbox="${esc(s.key)}">${pboxHtml(s)}</div></article>`;
+      <div class="pr-pbox on" data-pbox="${esc(s.key)}">${pboxHtml(s)}</div>${proofBtn()}</article>`;
   }
   const revAllBtn = () => "";
   function gridHtml() {
@@ -774,7 +776,7 @@
     render(true);
   }
   /* the monthly-plans module (pr-subs.js) reuses the order form pieces, the calendar and the payment box from here */
-  window.VOSB_PR = { st, AC, F, T, esc, nd, money, en, fmtD, pill, $, $$, rpc, sb, A, U, CFG, toast, friendly, go, render, jumpTo, prErr, svcs, svcByKey, payBox, liveMethods, fieldHtml, xfHtml, calBlock, refreshCal, validate, datesList, trimDates, grow, leftOf, grp, pad2, loadSlots, heroCard };
+  window.VOSB_PR = { proofBtn, st, AC, F, T, esc, nd, money, en, fmtD, pill, $, $$, rpc, sb, A, U, CFG, toast, friendly, go, render, jumpTo, prErr, svcs, svcByKey, payBox, liveMethods, fieldHtml, xfHtml, calBlock, refreshCal, validate, datesList, trimDates, grow, leftOf, grp, pad2, loadSlots, heroCard };
   whenReady(() => {
     A().onChange(async () => { st.orders = null; st.prof = null; st.o = null; st.done = null; await boot(); if (A().isIn() && st.want) { const k = st.want; st.want = null; go("#order/" + k); } });
     U().onRender(() => { render(true); });

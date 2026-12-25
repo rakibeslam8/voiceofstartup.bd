@@ -105,7 +105,7 @@
       <div class="pr-price"><b>${money(pl.price)}</b><span>${perLabel(pl)}</span></div>
       ${bulkLine(pl)}
       ${save ? `<p class="pr-plan-worth">${T("আলাদা কিনলে", "Bought one by one")} <s>${money(w)}</s> · <b>${T(`${nd(save)}% সাশ্রয়`, `Save ${save}%`)}</b></p>` : ""}
-      <ul class="pr-plan-items">${items}${perks}</ul>${btn}</article>`;
+      <ul class="pr-plan-items">${items}${perks}</ul>${btn}${P().proofBtn ? P().proofBtn() : ""}</article>`;
   }
   /* the REAL number of subscribers this month (paid plan months that start this month), shown only once it reaches the owner's "show from" number */
   function seatLine(c) {

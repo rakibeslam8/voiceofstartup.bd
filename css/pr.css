@@ -715,3 +715,9 @@ html[data-theme="dark"] .pr-seats { background: rgba(255, 117, 34, .16); }
   .pr-hr-chips { gap: 5px; margin-top: 8px; }
   .pr-hr-chips span { font-size: .74rem; padding: 3px 9px; }
 }
+
+/* "View performance insights" button on every package card (25 Dec 2026) */
+.pr-insbtn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin-top: 10px; padding: 10px 14px; border: 1.5px solid var(--orange, #ff7a1a); border-radius: 999px; background: transparent; color: var(--orange-dark, #c2540a); font: 700 .9rem var(--font-body, inherit); text-decoration: none; line-height: 1.2; text-align: center; }
+.pr-insbtn svg { flex: none; }
+.pr-insbtn:hover, .pr-insbtn:focus-visible { background: rgba(255, 122, 26, .09); }
+@media (max-width: 560px) { .pr-insbtn { font-size: .88rem; padding: 10px 12px; } }
