@@ -41,7 +41,9 @@ async function grid(bytes: Uint8Array, fromFrac: number, cols: number, rows: num
 
 /* ---- banner detector: the publisher's strip is a flat-coloured band at the very bottom, about 10% of the height ---- */
 // window = the part of the strip's width that holds only flat background (no text / logo)
-const WIN: Record<string, [number, number]> = { "bdnews24.com": [0.006, 0.04], "thedailystar.net": [0.05, 0.7], "tbsnews.net": [0.6, 0.78] };
+const WIN: Record<string, [number, number]> = { "bdnews24.com": [0.006, 0.04], "thedailystar.net": [0.05, 0.7], "tbsnews.net": [0.6, 0.78], "dhakapost.com": [0.33, 0.55] };
+// allowed band thickness (share of the picture height); Dhaka Post strip is about 15%
+const RANGE: Record<string, [number, number]> = { "dhakapost.com": [0.11, 0.19] };
 const SRC_OF = (site: string) => Object.keys(WIN).find((k) => site === k || site.endsWith("." + k));
 type Det = { crop: number | null; why: string; thick?: number; h?: number; w?: number };
 async function detect(bytes: Uint8Array, site: string): Promise<Det> {
@@ -69,7 +71,8 @@ async function detect(bytes: Uint8Array, site: string): Promise<Det> {
         const ref = rm[H - 3]; let y = H - 3;
         while (y > 0 && rf[y] >= 0.95 && dist(rm[y], ref) <= 10) y--;
         const top = y + 1, thick = H - top, frac = thick / H;
-        if (frac < 0.07 || frac > 0.14) { res = { crop: null, why: `band ${(frac * 100).toFixed(1)}% not 7-14%`, thick: frac, w, h }; return; }
+        const [lo, hi] = RANGE[k] || [0.07, 0.14];
+        if (frac < lo || frac > hi) { res = { crop: null, why: `band ${(frac * 100).toFixed(1)}% not ${Math.round(lo * 100)}-${Math.round(hi * 100)}%`, thick: frac, w, h }; return; }
         const above = Math.max(dist(rm[top - 1], ref), dist(rm[Math.max(0, top - 2)], ref)); if (above < 6 && rf[top - 1] >= 0.9) { res = { crop: null, why: "no edge above band", thick: frac, w, h }; return; }
         res = { crop: Math.floor(((top - 1) * h) / H), why: "ok", thick: frac, w, h };
       });
