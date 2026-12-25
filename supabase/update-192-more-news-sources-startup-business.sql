@@ -1,4 +1,4 @@
--- update-192: five more free news sources (business / economy / tech / jobs / startup only), all allowed by the site's robots.txt (checked 25 Dec 2026).
+-- update-192: five more free news sources (Daily Sun was removed again the same day: it answers 403 to our server, see the end of this file) (business / economy / tech / jobs / startup only), all allowed by the site's robots.txt (checked 25 Dec 2026).
 --   Daily Sun — Business and Sci & Tech   (Google News sitemap, headline + date + keywords, path prefixes /business, /sci-tech)
 --   Dhaka Post — Economy and Jobs & Career (Google News sitemap, headline + date + image, path prefixes /economy, /jobs-career)
 --   Future Startup (Bangladesh startup publication, RSS)
@@ -14,3 +14,6 @@ from (values
   ('futurestartup.com', 'futurestartup-all', 'ফিউচার স্টার্টআপ', 'Future Startup', 'feed', 'futurestartup.com', 'https://futurestartup.com/feed', '', 'founder')
 ) as v(site, section, label_bn, label_en, method, host, feed_url, path_prefix, topic)
 where not exists (select 1 from public.news_sources s where s.section = v.section);
+
+-- Daily Sun answered 403 to our server on the first check (16:30 Dhaka, robots.txt allows it): not worked around, both rows removed again.
+delete from public.news_sources where section in ('dailysun-business', 'dailysun-sci-tech');
