@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/expensive-divorce-in-south-korea-the-businessman-will-have-to-pay-700</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:05:09.107Z</news:publication_date>
+      <news:title>দক্ষিণ কোরিয়ায় ব্যয়বহুল বিবাহবিচ্ছেদ, ব্যবসায়ীকে দিতে হবে ৭০ কোটি ডলার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/expensive-divorce-in-south-korea-the-businessman-will-have-to-pay-700</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:05:09.107Z</news:publication_date>
+      <news:title>Expensive divorce in South Korea, the businessman will have to pay 700 million dollars</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-robot-sparks-unexpected-friendships-among-elderly-in-rural-south-ko</loc>
     <news:news>
       <news:publication>
