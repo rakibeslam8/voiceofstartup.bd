@@ -3080,26 +3080,4 @@
       <news:title>Bangladesh Bank Asks Banks to Account for Cyberattack Losses</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/s-p-downgrades-nvidia-credit-rating-over-huang-scandal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:37:00.145Z</news:publication_date>
-      <news:title>জেনসেন হুয়াং কেলেঙ্কারিতে এনভিডিয়ার ক্রেডিট রেটিং কমাল এসঅ্যান্ডপি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/s-p-downgrades-nvidia-credit-rating-over-huang-scandal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:37:00.145Z</news:publication_date>
-      <news:title>S&amp;P downgrades Nvidia credit rating over Huang scandal</news:title>
-    </news:news>
-  </url>
 </urlset>
