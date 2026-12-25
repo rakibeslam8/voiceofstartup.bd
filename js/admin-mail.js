@@ -261,11 +261,13 @@ window.VOSB_ADMIN_MAIL = function (X) {
   async function viewSend(view) {
     view.innerHTML = head("mail/send") + loadingCard();
     let counts = {}, hist = [];
-    try { [counts, hist] = await Promise.all([rpc("admin_mail_audiences"), rpc("admin_mail_broadcasts")]); } catch (e) { view.innerHTML = head("mail/send") + errorCard(e); return; }
+    let drafts = [];
+    try { [counts, hist, drafts] = await Promise.all([rpc("admin_mail_audiences"), rpc("admin_mail_broadcasts"), rpc("admin_mail_draft_list").catch(() => [])]); } catch (e) { view.innerHTML = head("mail/send") + errorCard(e); return; }
     if (!view.isConnected) return;
     const picked = new Map();
     let outsideN = 0, pasteMem = [];   /* pasted list: outside people + members found in it. ALL of them get a letter e-mail only, no bell (update-199/200) */
     const letters = () => outsideN + pasteMem.filter((m) => !picked.has(m.id)).length;
+    let curDraft = null;   /* id of the saved draft that is open in the form (Save draft updates it) */
     view.innerHTML = head("mail/send") + `<div class="card ml-send"><h2>Send an update</h2>
       <p class="muted" style="margin:0 0 12px">Everyone you choose gets a bell message and a phone alert (if they allowed it). If you tick the box below they also get an e-mail. Only members with a confirmed address and an active account are counted.</p>
       <div class="fld"><label for="ms-aud">Who gets it</label><select class="sel" id="ms-aud">${AUD.map(([k, t]) => `<option value="${k}">${esc(t)}${k === "selected" ? "" : ` — ${fmtN(counts[k] || 0)}`}</option>`).join("")}</select></div>
@@ -274,7 +276,8 @@ window.VOSB_ADMIN_MAIL = function (X) {
         <div id="ms-res" class="ml-res"></div><div id="ms-chips" class="ml-picked"></div>
         <div class="fld" style="margin-top:14px"><label for="ms-paste">Or paste many e-mail addresses <span class="hint">— 100, 500, 1000… one per line or separated by commas</span></label><textarea class="txt" id="ms-paste" rows="4" placeholder="name@example.com, other@example.com, …" spellcheck="false" autocomplete="off"></textarea></div>
         <div class="msg" id="ms-pastesum" aria-live="polite" hidden></div>
-        <div id="ms-out" hidden><div class="fld"><label for="ms-spd">How fast should the pasted addresses go out?</label><select class="sel" id="ms-spd"><option value="normal">Normal — uses the spare room of the day (after invoices, payments and the newsletter's share)</option><option value="fast">Faster — goes out first today; the newsletter waits</option></select></div>
+        <div id="ms-out" hidden><div class="fld"><label for="ms-sj">E-mail subject <span class="hint">— the subject line people see in their inbox. If you leave it empty, the Bangla title is used (then the English title).</span></label><input class="inp" id="ms-sj" maxlength="190" placeholder="e.g. আপনার ব্যবসার জন্য বিনামূল্যে আর্টিকেল প্রকাশের সুযোগ" autocomplete="off"></div>
+          <div class="fld"><label for="ms-spd">How fast should the pasted addresses go out?</label><select class="sel" id="ms-spd"><option value="normal">Normal — uses the spare room of the day (after invoices, payments and the newsletter's share)</option><option value="fast">Faster — goes out first today; the newsletter waits</option></select></div>
           <p class="hint muted" style="margin:-6px 0 12px">Everyone in the pasted list, members too, gets a plain <b>letter e-mail only</b>: no bell, no app notification, no button, your Bangla text if you wrote one (otherwise English), links in the text become clickable, and a small “stop mail from us” link is added. Anyone who bounced, reported spam or pressed stop is left out automatically. Send yourself a test first.</p></div></div>
       <div class="ml-two"><div class="fld"><label for="ms-te">Title (English)</label><input class="inp" id="ms-te" maxlength="160" placeholder="e.g. New: investor matching is live"></div>
         <div class="fld"><label for="ms-tb">Title (বাংলা)</label><input class="inp" id="ms-tb" maxlength="160" placeholder="যেমন: ইনভেস্টর ম্যাচিং চালু হয়েছে"></div></div>
@@ -286,9 +289,11 @@ window.VOSB_ADMIN_MAIL = function (X) {
       <label class="chk" id="ms-emrow" style="margin:4px 0 12px"><input type="checkbox" id="ms-em" checked> <span><b>Also send by e-mail</b> <span class="muted" id="ms-emhint">— uncheck to send only the bell message</span></span></label>
       <div class="msg" id="ms-fc" aria-live="polite" hidden></div>
       <div class="ml-prev" id="ms-prev" aria-live="polite"></div>
-      <div class="acts"><button type="button" class="b b-orange b-lg" id="ms-go">Send update</button><button type="button" class="b b-lg" id="ms-urgent" style="margin-left:8px;background:#c0392b;color:#fff;border:1px solid #c0392b" title="Skips the queue: leaves within about a minute">⚡ Send urgent</button><button type="button" class="b b-line b-lg" id="ms-test" hidden>Send a test to me</button></div>
+      <div class="acts"><button type="button" class="b b-orange b-lg" id="ms-go">Send update</button><button type="button" class="b b-lg" id="ms-urgent" style="margin-left:8px;background:#c0392b;color:#fff;border:1px solid #c0392b" title="Skips the queue: leaves within about a minute">⚡ Send urgent</button><button type="button" class="b b-line b-lg" id="ms-test" hidden>Send a test to me</button><button type="button" class="b b-line b-lg" id="ms-save">Save draft</button></div>
+      <p class="hint muted" id="ms-dcur" style="margin:8px 0 0" hidden></p>
       <p class="hint muted" id="ms-urghint" style="margin:8px 0 0"><b>Urgent</b> skips the whole queue (even invoices) and leaves within about a minute. For up to 100 people. The free sender still stops at its daily limit, and addresses that bounced or asked to stop are never mailed.</p>
       <p class="hint muted" style="margin-top:10px">The free e-mail sender allows about 300 e-mails a day for the whole site, and the last 100 slots are kept for important mail. If a send is bigger than the room that is left, the rest go out by themselves over the next days (a mail waits up to 14 days). Up to 2000 people in one send (1000 chosen members). Pasted addresses get a letter e-mail (no bell) and a “stop mail from us” link; bounced, spam-marked or stopped addresses are skipped for good.</p></div>
+      <div class="card" style="margin-top:16px"><h2>Your drafts</h2><div id="ms-dlist"></div></div>
       <div class="card" style="margin-top:16px"><h2>Updates you sent</h2>${histHtml(hist)}</div>`;
 
     const val = (id) => $("#" + id, view).value;
@@ -351,8 +356,8 @@ window.VOSB_ADMIN_MAIL = function (X) {
     audSel.addEventListener("change", applyAud);
     $("#ms-test", view).addEventListener("click", (e) => busy(e.currentTarget, async () => {
       if (audSel.value === "selected") {
-        if (!(val("ms-te").trim() || val("ms-tb").trim()) || !(val("ms-be").trim() || val("ms-bb").trim())) { toast("Write the title and the message first", "err"); return; }
-        await rpc("admin_outreach_test", { p_title_en: val("ms-te"), p_title_bn: val("ms-tb"), p_body_en: val("ms-be"), p_body_bn: val("ms-bb") });
+        if (!(val("ms-sj").trim() || val("ms-te").trim() || val("ms-tb").trim()) || !(val("ms-be").trim() || val("ms-bb").trim())) { toast("Write the subject and the message first", "err"); return; }
+        await rpc("admin_outreach_test", { p_title_en: val("ms-te"), p_title_bn: val("ms-tb"), p_body_en: val("ms-be"), p_body_bn: val("ms-bb"), p_subject: val("ms-sj") || null });
         toast("Test letter queued to your own address ✓ — it arrives within a minute or two (check the spam folder the first time)", "ok");
         return;
       }
@@ -403,11 +408,53 @@ window.VOSB_ADMIN_MAIL = function (X) {
         box.innerHTML = rows.length ? rows.map((r) => `<div class="ml-hit"><span><b>${esc(r.full_name || "(no name)")}</b><small>${esc(r.email || "")}${r.user_type ? " · " + esc(r.user_type) : ""}</small></span><button type="button" class="b b-line b-sm" data-add="${esc(r.id)}" data-name="${esc(r.full_name || "")}" data-email="${esc(r.email || "")}" ${picked.has(r.id) ? "disabled" : ""}>Add</button></div>`).join("") : `<p class="muted">Nobody found.</p>`;
       } catch (err) { box.innerHTML = `<div class="msg err">${esc(errMsg(err))}</div>`; }
     }, 300));
+    /* ---- saved drafts (update-201): kept on the server, so a draft started on the phone can be finished on the iPad ---- */
+    const draftName = () => (val("ms-sj").trim() || val("ms-te").trim() || val("ms-tb").trim() || "(no title)").slice(0, 120);
+    const drawDrafts = () => {
+      const box = $("#ms-dlist", view);
+      box.innerHTML = drafts.length ? `<div class="ml-rows">${drafts.map((d) => `<div class="ml-row ml-hist"><span class="ml-main"><b>${esc(snip(d.name, 90))}</b><small>${esc(audName((d.data && d.data.aud) || "selected"))} · saved ${esc(fmtDT(d.updated_at))}</small></span>
+        <span class="ml-side"><button type="button" class="b b-line b-sm" data-dopen="${esc(d.id)}">Open</button><button type="button" class="b b-line b-sm" data-ddel="${esc(d.id)}">Delete</button></span></div>`).join("")}</div>`
+        : `<div class="empty"><b>No drafts yet</b>Write your mail and press “Save draft” to keep it here for later.</div>`;
+      const cur = drafts.find((d) => d.id === curDraft), hint = $("#ms-dcur", view);
+      hint.hidden = !cur; hint.textContent = cur ? `Editing the saved draft “${snip(cur.name, 60)}”. “Save draft” updates it.` : "";
+    };
+    const draftData = () => ({ aud: audSel.value, sj: val("ms-sj"), te: val("ms-te"), tb: val("ms-tb"), be: val("ms-be"), bb: val("ms-bb"), ln: val("ms-ln"), lv: val("ms-lv"), em: $("#ms-em", view).checked, spd: val("ms-spd"), paste: paste.value, picked: [...picked].map(([id, p]) => [id, p.name || "", p.email || ""]) });
+    const loadDraft = (d) => {
+      const x = d.data || {};
+      const set = (id, v) => { const el = $("#" + id, view); if (el && v != null) el.value = v; };
+      if ([...audSel.options].some((o) => o.value === x.aud)) audSel.value = x.aud;
+      set("ms-sj", x.sj); set("ms-te", x.te); set("ms-tb", x.tb); set("ms-be", x.be); set("ms-bb", x.bb); set("ms-lv", x.lv); set("ms-spd", x.spd);
+      if (x.ln != null && [...$("#ms-ln", view).options].some((o) => o.value === x.ln)) $("#ms-ln", view).value = x.ln;
+      $("#ms-lo", view).hidden = val("ms-ln") !== "__other";
+      $("#ms-em", view).checked = x.em !== false;
+      picked.clear(); (x.picked || []).forEach(([id, name, email]) => picked.set(id, { name, email })); drawPicked();
+      paste.value = x.paste || ""; outsideN = 0; pasteMem = [];
+      curDraft = d.id; preview(); applyAud(); drawDrafts();
+      if (paste.value.trim()) checkPaste(); else { $("#ms-pastesum", view).hidden = true; $("#ms-out", view).hidden = true; }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+    const dropDraft = async () => { if (curDraft) { try { await rpc("admin_mail_draft_delete", { p_id: curDraft }); } catch (e) { /* the mail is sent; a leftover draft is harmless */ } curDraft = null; } };
+    drawDrafts();
+    $("#ms-save", view).addEventListener("click", (e) => busy(e.currentTarget, async () => {
+      const d = draftData();
+      if (!(d.sj.trim() || d.te.trim() || d.tb.trim() || d.be.trim() || d.bb.trim() || d.paste.trim() || d.picked.length)) { toast("Nothing to save yet", "err"); return; }
+      curDraft = await rpc("admin_mail_draft_save", { p_id: curDraft, p_name: draftName(), p_data: d });
+      drafts = await rpc("admin_mail_draft_list"); drawDrafts();
+      toast("Draft saved ✓ — you can open it later from “Your drafts” (on any device)", "ok");
+    }));
     if (view._mlSend) view.removeEventListener("click", view._mlSend);
     view._mlSend = (e) => {
       const a = e.target.closest("[data-add]");
       if (a) { if (picked.size >= 1000) { toast("At most 1000 chosen members", "err"); return; } picked.set(a.dataset.add, { name: a.dataset.name, email: a.dataset.email }); a.disabled = true; drawPicked(); applyAud(); return; }
       const rm = e.target.closest("[data-rm]"); if (rm) { picked.delete(rm.dataset.rm); drawPicked(); applyAud(); return; }
+      const dop = e.target.closest("[data-dopen]");
+      if (dop) { const d = drafts.find((x) => x.id === dop.dataset.dopen); if (d) loadDraft(d); return; }
+      const ddl = e.target.closest("[data-ddel]");
+      if (ddl) { (async () => {
+        const okd = await modal({ title: "Delete this draft?", body: "It is removed for good. Mails that were already sent are not affected.", ok: "Delete draft", cancel: "Keep it", danger: true });
+        if (!okd) return;
+        try { await rpc("admin_mail_draft_delete", { p_id: ddl.dataset.ddel }); drafts = drafts.filter((x) => x.id !== ddl.dataset.ddel); if (curDraft === ddl.dataset.ddel) curDraft = null; drawDrafts(); toast("Draft deleted", "ok"); } catch (err) { toast(errMsg(err), "err"); }
+      })(); return; }
       const cx = e.target.closest("[data-cancel]");
       if (cx) { (async () => {
         const okc = await modal({ title: "Cancel the e-mails that are still waiting?", body: "Mails already sent stay sent. Everything still waiting from this send is cancelled and nobody gets it later.", ok: "Cancel the waiting e-mails", cancel: "Keep them", danger: true });
@@ -427,10 +474,12 @@ window.VOSB_ADMIN_MAIL = function (X) {
       ? `Urgent ✓ ${fmtN(u.urgent)} e-mail${u.urgent === 1 ? " is" : "s are"} on the way now${u.room != null && u.room < u.urgent ? `. The free sender has only ${fmtN(u.room)} left today, so the rest leave first thing when room frees up` : ""}.`
       : "Sent ✓ (there were no e-mails to rush)";
     const send = (urgent) => async () => {
-      const aud = audSel.value, te = val("ms-te").trim(), tb = val("ms-tb").trim();
-      if (!te && !tb) { toast("Write a title first", "err"); return; }
+      const aud = audSel.value, te = val("ms-te").trim(), tb = val("ms-tb").trim(), sj = val("ms-sj").trim();
+      const lettersOnly = aud === "selected" && picked.size === 0 && letters() > 0;
+      if (!te && !tb && !(lettersOnly && sj)) { toast(lettersOnly ? "Write the e-mail subject first" : "Write a title first", "err"); return; }
       if (aud === "selected" && !picked.size && !letters()) { toast("Pick at least one person or paste some addresses", "err"); return; }
       if (aud === "selected") {
+        if (picked.size && !te && !tb) { toast("Write a title — it is the heading of the bell message for the members you picked", "err"); return; }
         const L = letters(), wantM = $("#ms-em", view).checked, hasBody = !!(val("ms-be").trim() || val("ms-bb").trim());
         if (L && !hasBody) { toast("Write the message too — the pasted addresses get it as a letter", "err"); return; }
         const mails = (wantM ? picked.size : 0) + L;
@@ -443,7 +492,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
         const speedT = urgent ? "" : L ? ($("#ms-spd", view).value === "fast" ? " Faster: they go out first today and the newsletter waits." : " Normal: they use the spare room of each day, so a big list can take several days.") : "";
         const fcT = urgent ? ` It skips the queue and leaves within about a minute (the free sender has ${fmtN(Math.max(0, Number(MS && MS.room) || 0))} left today).` : mails ? " " + window.VOSB_MAIL_FORECAST(MS, mails, fmtN, picked.size > 0) : "";
         const people = picked.size + L;
-        const okS = await modal({ title: `${urgent ? "⚡ Send URGENT to" : "Send to"} ${fmtN(people)} ${people === 1 ? "person" : "people"}?`, body: `“${te || tb}” goes to ${parts.join(" and ")}.${speedT}${fcT} You cannot take it back after it is sent (waiting e-mails can still be cancelled).`, ok: urgent ? "Send urgent now" : "Send now", cancel: "Not yet", danger: !!urgent });
+        const okS = await modal({ title: `${urgent ? "⚡ Send URGENT to" : "Send to"} ${fmtN(people)} ${people === 1 ? "person" : "people"}?`, body: `“${(L && !picked.size && sj) || te || tb}” goes to ${parts.join(" and ")}.${speedT}${fcT} You cannot take it back after it is sent (waiting e-mails can still be cancelled).`, ok: urgent ? "Send urgent now" : "Send now", cancel: "Not yet", danger: !!urgent });
         if (!okS) return;
         let doneM = 0; const bids = [];
         if (picked.size) {
@@ -453,10 +502,11 @@ window.VOSB_ADMIN_MAIL = function (X) {
         let doneL = 0;
         if (L) {
           try {
-            const r2 = await rpc("admin_outreach_send", { p_text: paste.value, p_title_en: te, p_title_bn: tb, p_body_en: val("ms-be"), p_body_bn: val("ms-bb"), p_speed: $("#ms-spd", view).value, p_members: true, p_skip: [...picked.keys()] });
+            const r2 = await rpc("admin_outreach_send", { p_text: paste.value, p_title_en: te, p_title_bn: tb, p_body_en: val("ms-be"), p_body_bn: val("ms-bb"), p_speed: $("#ms-spd", view).value, p_members: true, p_skip: [...picked.keys()], p_subject: sj || null });
             doneL = r2.recipients || 0; if (r2.id) bids.push(r2.id);
           } catch (err) { toast(`${doneM ? fmtN(doneM) + " picked member(s) were sent, but t" : "T"}he pasted addresses were NOT sent: ${errMsg(err)}`, "err"); viewSend(view); return; }
         }
+        await dropDraft();
         if (urgent) {
           try { toast(rushToast(await rush(bids)), "ok"); }
           catch (err) { toast(`Sent, but it could not be rushed: ${errMsg(err)}. It will go out normally.`, "err"); }
@@ -488,6 +538,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
       const ok = await modal({ title: `${urgent ? "⚡ Send URGENT to" : "Send to"} ${fmtN(n)} ${n === 1 ? "person" : "people"}?`, body: `${audName(aud)} will get “${te || tb}”${wantMail ? " by e-mail and in the bell" : " in the bell only"}.${urgent ? ` It skips the queue and leaves within about a minute (the free sender has ${fmtN(Math.max(0, Number(MS && MS.room) || 0))} left today).` : wantMail ? " " + window.VOSB_MAIL_FORECAST(MS, n, fmtN) : ""} You cannot take it back after it is sent (waiting e-mails can still be cancelled in Sent & waiting).`, ok: urgent ? "Send urgent now" : "Send now", cancel: "Not yet", danger: !!urgent });
       if (!ok) return;
       const r = await rpc("admin_mail_send", { p_aud: aud, p_ids: null, p_title_en: te, p_title_bn: tb, p_body_en: val("ms-be"), p_body_bn: val("ms-bb"), p_link: link || null, p_email: wantMail });
+      await dropDraft();
       if (urgent) {
         try { toast(rushToast(await rush([r.id])), "ok"); } catch (err) { toast(`Sent, but it could not be rushed: ${errMsg(err)}. It will go out normally.`, "err"); }
       } else toast(`Sent to ${fmtN(r.recipients)} ${r.recipients === 1 ? "person" : "people"} ✓`, "ok");
