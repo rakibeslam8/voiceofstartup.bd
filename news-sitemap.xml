@@ -3762,48 +3762,4 @@
       <news:title>Finance minister proposes loans for multi-storey housing in rural areas</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-overseas-worker-outflow-falls-35-in-2026-remittances-may</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
-      <news:title>২০২৬ সালে প্রবাসী কর্মী যাওয়া ৩৫% কমেছে, রেমিট্যান্স বাড়তে পারে ১২%: রামরু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-overseas-worker-outflow-falls-35-in-2026-remittances-may</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
-      <news:title>Bangladesh&#39;s overseas worker outflow falls 35% in 2026; remittances may rise 12%: RMMRU</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/roblox-faces-us-lawsuit-over-child-safety-and-parental-controls</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
-      <news:title>শিশুসুরক্ষা ও অভিভাবকীয় নিয়ন্ত্রণ নিয়ে যুক্তরাষ্ট্রে মামলার মুখে রবলক্স</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/roblox-faces-us-lawsuit-over-child-safety-and-parental-controls</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
-      <news:title>Roblox faces US lawsuit over child safety and parental controls</news:title>
-    </news:news>
-  </url>
 </urlset>
