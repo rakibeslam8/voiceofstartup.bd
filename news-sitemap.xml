@@ -3564,26 +3564,4 @@
       <news:title>BB sets up $120m refinancing fund for CMSME sector</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/apex-footwear-receives-top-employers-certification-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:10:00.270Z</news:publication_date>
-      <news:title>এপেক্স ফুটওয়্যার পেল ‘টপ এমপ্লয়ারস সার্টিফিকেশন ২০২৬’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/apex-footwear-receives-top-employers-certification-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:10:00.270Z</news:publication_date>
-      <news:title>Apex Footwear receives Top Employers Certification 2026</news:title>
-    </news:news>
-  </url>
 </urlset>
