@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:43:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:47:09 GMT</lastBuildDate>
+    <item>
+      <title>শীতের সবজিতে দামের দাপট, অধিকাংশই শত টাকার উপরে</title>
+      <link>https://www.voiceofstartup.bd/read/the-price-of-winter-vegetables-is-high-most-of-them-are-above-tk-100</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-price-of-winter-vegetables-is-high-most-of-them-are-above-tk-100</guid>
+      <pubDate>Fri, 25 Dec 2026 10:47:09 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>শীতের পোশাক ছাড়া সকালে বাসা থেকে বের হতে না পারলেও শীতকালীন সবজি দামের গরমে ব্যাগ ভরছে না! ৫০০ টাকা নোটে...</description>
+    </item>
+    <item>
+      <title>ক্যাশিয়ার পদে লোকবল নিয়োগ দেবে সুলতান&#39;স ডাইন</title>
+      <link>https://www.voiceofstartup.bd/read/sultan-s-dine-will-hire-manpower-for-the-post-of-cashier</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/sultan-s-dine-will-hire-manpower-for-the-post-of-cashier</guid>
+      <pubDate>Fri, 25 Dec 2026 10:45:09 GMT</pubDate>
+      <category>সুযোগ ও কাজের তথ্য</category>
+      <description>সুলতান’স ডাইন নিয়োগ বিজ্ঞপ্তি প্রকাশ করেছে। দেশের জনপ্রিয় রেস্তোরাঁটি ক্যাশিয়ার পদে লোকবল নিয়োগের লক্ষ্যে এ বিজ্ঞপ্তি দিয়েছে। গতকাল ২৩ ডিসেম্বর...</description>
+    </item>
     <item>
       <title>নতুনদের ক্যারিয়ার গড়ার সুযোগ দিচ্ছে সাউথইস্ট ব্যাংক</title>
       <link>https://www.voiceofstartup.bd/read/southeast-bank-is-giving-career-opportunities-to-newcomers</link>
@@ -230,22 +246,6 @@
       <pubDate>Thu, 24 Dec 2026 20:32:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ব্যাংকের সুদ মওকুফ সুবিধায় প্রায় ৫২ হাজার ঋণগ্রহীতা ৫১ হাজার ৪৫৮ কোটি টাকার ঋণ নিষ্পত্তির আবেদন করেছেন। এর মধ্যে ২৮ হাজারের বেশি আবেদন নিষ্পত্তি হয়েছে।</description>
-    </item>
-    <item>
-      <title>কাঁচা কাজুবাদামের আমদানি কর দুই-তৃতীয়াংশের বেশি কমাচ্ছে সরকার</title>
-      <link>https://www.voiceofstartup.bd/read/govt-to-cut-tax-on-cashew-imports-by-over-two-thirds</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/govt-to-cut-tax-on-cashew-imports-by-over-two-thirds</guid>
-      <pubDate>Thu, 24 Dec 2026 19:42:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>স্থানীয় প্রক্রিয়াজাতকারীদের প্রতিযোগিতা সক্ষমতা বাড়াতে এবং দেশেই প্রক্রিয়াকরণে উৎসাহ দিতে আমদানি করা কাঁচা কাজুবাদামের ওপর মোট কর প্রায় ২৮ শতাংশ থেকে কমিয়ে প্রায় ৮ শতাংশ করার সিদ্ধান্ত নিয়েছে সরকার।</description>
-    </item>
-    <item>
-      <title>টানা তৃতীয়বার রেমিট্যান্স পুরস্কার পেল ব্র্যাক ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/brac-bank-wins-remittance-award-for-third-consecutive-year</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/brac-bank-wins-remittance-award-for-third-consecutive-year</guid>
-      <pubDate>Thu, 24 Dec 2026 19:41:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ব্যাংকিং চ্যানেলে রেমিট্যান্স প্রবাহ বাড়াতে অবদানের স্বীকৃতি হিসেবে টানা তৃতীয়বারের মতো প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়ের রেমিট্যান্স পুরস্কার পেয়েছে ব্র্যাক ব্যাংক।</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-price-of-winter-vegetables-is-high-most-of-them-are-above-tk-100</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:47:09.661Z</news:publication_date>
+      <news:title>শীতের সবজিতে দামের দাপট, অধিকাংশই শত টাকার উপরে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-price-of-winter-vegetables-is-high-most-of-them-are-above-tk-100</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:47:09.661Z</news:publication_date>
+      <news:title>The price of winter vegetables is high, most of them are above Tk 100</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/sultan-s-dine-will-hire-manpower-for-the-post-of-cashier</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:45:09.511Z</news:publication_date>
+      <news:title>ক্যাশিয়ার পদে লোকবল নিয়োগ দেবে সুলতান&#39;স ডাইন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sultan-s-dine-will-hire-manpower-for-the-post-of-cashier</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:45:09.511Z</news:publication_date>
+      <news:title>Sultan&#39;s Dine to Hire Cashiers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/southeast-bank-is-giving-career-opportunities-to-newcomers</loc>
     <news:news>
       <news:publication>
@@ -19,7 +63,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T10:43:04.736Z</news:publication_date>
-      <news:title>Southeast Bank is giving career opportunities to newcomers</news:title>
+      <news:title>Southeast Bank Offers Entry-Level Career Opportunity</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +85,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T10:42:04.675Z</news:publication_date>
-      <news:title>Dhaka International Trade Fair is starting on January 1</news:title>
+      <news:title>31st Dhaka International Trade Fair Begins January 1</news:title>
     </news:news>
   </url>
   <url>
@@ -63,7 +107,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T10:40:09.840Z</news:publication_date>
-      <news:title>NASA has released a picture of a cluster of stars that looks like a Christmas tree in space</news:title>
+      <news:title>NASA Releases Image of Star Cluster That Looks Like a Christmas Tree</news:title>
     </news:news>
   </url>
   <url>
@@ -85,7 +129,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T10:39:10.224Z</news:publication_date>
-      <news:title>See the Christmas joy of the stars in the picture</news:title>
+      <news:title>In Pictures: Celebrities Celebrate Christmas</news:title>
     </news:news>
   </url>
   <url>
@@ -107,7 +151,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T10:38:06.997Z</news:publication_date>
-      <news:title>Besides job, salary in Honda there are other benefits</news:title>
+      <news:title>Bangladesh Honda Is Hiring, With Benefits Beyond Salary</news:title>
     </news:news>
   </url>
   <url>
