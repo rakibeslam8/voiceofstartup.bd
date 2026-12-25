@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T05:33:06.259Z</news:publication_date>
+      <news:title>তেল স্থিতিশীল কারণ ইরান সহজ হওয়ার আশঙ্কা করছে; ৪০% বার্ষিক লাভের জন্য অশোধিত সেট</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T05:33:06.259Z</news:publication_date>
+      <news:title>Oil steady as Iran fears ease; crude set for 40% annual gain</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/52nd-bcs-notification-in-december-general-or-special</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T05:32:05.900Z</news:publication_date>
+      <news:title>৫২তম বিসিএসের বিজ্ঞপ্তি ডিসেম্বরেই, সাধারণ না বিশেষ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/52nd-bcs-notification-in-december-general-or-special</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T05:32:05.900Z</news:publication_date>
+      <news:title>52nd BCS notification in December, general or special</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/neuralink-s-blindsight-chip-ready-to-restore-people-s-sight-will-work</loc>
     <news:news>
       <news:publication>
