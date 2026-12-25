@@ -568,8 +568,6 @@
         <span class="sp"></span>
         ${ROLE === "owner" ? `<a class="bell-btn" href="#/search" id="searchBtn" title="Search everything" aria-label="Search everything">${svg("search")}</a>` : ""}
         <a class="bell-btn"${ROLE === "owner" ? "" : " hidden"} href="#/alerts" id="alertBell" title="Admin alerts" aria-label="Admin alerts">${svg("bell")}<i id="alertBadge" hidden></i></a>
-        <button type="button" class="inst-btn" data-install hidden title="Install the admin as an app">${svg("dl", "sm")}<span>Install app</span></button>
-        <a class="site-link" href="/" target="_blank" rel="noopener" title="Open the public website">${svg("site", "sm")}<span>View site</span></a>
         <div class="acct" id="acct">
           <button class="acct-btn" id="acctBtn" aria-haspopup="true" aria-expanded="false" aria-label="Account menu"><span class="av">${esc(ini)}</span><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
           <div class="acct-menu" id="acctMenu" role="menu" hidden>
