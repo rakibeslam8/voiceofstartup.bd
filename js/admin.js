@@ -271,7 +271,7 @@
     search: '<circle cx="11" cy="11" r="6.500"/><path d="m20 20-4.200-4.200"/>',
     settings: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.200"/><circle cx="9" cy="17" r="2.200"/>',
     companies: '<path d="M4 20V6.500A1.500 1.500 0 0 1 5.500 5H13a1.500 1.500 0 0 1 1.500 1.500V20"/><path d="M14.500 10H18a2 2 0 0 1 2 2v8"/><path d="M3 20h18M8 9h3M8 12.500h3M8 16h3"/>',
-    mail: '<rect x="3.500" y="5.500" width="17" height="13" rx="2.500"/><path d="m4 7.500 8 6 8-6"/>',
+    mail: '<path d="M21 3.500 10.500 14"/><path d="M21 3.500 14.500 20.500l-4-6.500-6.500-4z"/>',   /* paper plane = Mail center (sending); Subscribers keeps the envelope */
     users: '<circle cx="12" cy="8" r="3.600"/><path d="M4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6"/>',
     out: '<path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M15 8l4 4-4 4M19 12H9"/>',
     dl: '<path d="M12 4v10m0 0 4-4m-4 4-4-4"/><path d="M5 19h14"/>',
@@ -306,7 +306,7 @@
   const NAV_LIMITED = () => (ROLE === "support" ? NAV_SUPPORT : NAV_EDITOR);
   const homeRoute = () => (ROLE === "support" ? "#/help" : ROLE === "editor" ? "#/posts" : "#/today");
   /* ---- menu layout (owner can change it: Admin → Customize menu). One shared order; each page is in the phone bar, the desktop bar, both, or only in "More". ---- */
-  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "mail", t: "Mail center", s: "Mail", ic: "mail" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }, { r: "limits", t: "Free plan guide", s: "Limits", ic: "dashboard" }, { r: "trash", t: "Trash", s: "Trash", ic: "trash" }];   // Trash is always the LAST item of the side menu
+  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "mail", t: "Mail center", s: "Send", ic: "mail" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }, { r: "limits", t: "Free plan guide", s: "Limits", ic: "dashboard" }, { r: "trash", t: "Trash", s: "Trash", ic: "trash" }];   // Trash is always the LAST item of the side menu
   const ALL_OWNER = NAV_OWNER.concat(NAV_EXTRA);
   const iconOf = (n) => svg(n.ic || n.r);
   const NAV_DEF = { order: ALL_OWNER.map((n) => n.r), phone: ["today", "dashboard", "posts", "edit/new", "inbox", "ads", "companies"], desk: ["today", "dashboard", "visitors", "posts", "edit/new", "inbox", "ads", "companies", "comp", "help"] };
