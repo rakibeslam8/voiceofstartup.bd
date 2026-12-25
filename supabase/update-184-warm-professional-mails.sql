@@ -2,7 +2,7 @@
 -- "This is a notice about your VOSB monthly subscription ... Notice: Pro · SUB-...").
 -- 1) Subscription e-mails: one warm, specific text per situation (active / payment received / payment not accepted / ends soon / ended / renewed / set up by the team),
 --    English and Bangla, with the plan, dates and number in a clearly labelled "Your subscription" part. New closed helper _mail_sub_status, used by _mail_compose.
--- 2) The thin or cold written texts of 19 other kinds were rewritten (thanks, a next step, where to get help): order paid / status, company in review / removed / restored / transferred,
+-- 2) The thin or cold written texts of 17 kinds were rewritten (thanks, a next step, where to get help): order paid / status, company in review / removed / restored / transferred,
 --    listing payment confirmed, valuation approved, delete approved, investment proposed / verified / cancelled / status, new company message, comment reply, subscription default texts.
 --    Welcome, competition, reminders, applications, rejections, invoices, admin alerts were already warm and are NOT changed.
 -- Owner-edited texts in Mail center still win. No mail is sent or re-sent by this update (no backfill).
