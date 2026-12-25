@@ -1523,3 +1523,10 @@ button.ml-row:hover, button.ml-row:focus-visible { border-color: var(--orange); 
 .nl-rr .t { flex: none; text-align: right; color: var(--muted); font-size: .85rem; }
 .nl-rr .t small { display: block; color: var(--muted); }
 @media (max-width: 600px) { .nl-rr { flex-direction: column; gap: 2px; } .nl-rr .t { text-align: left; } }
+
+/* logo: same clean style as the public site — no light tile.
+   The top bar is dark in both modes, so it always shows the white-letter logo (like the public footer);
+   the sign-in card keeps the normal logo (the admin has a light page). */
+.topbar .brand img { content: url(/assets/logo-dark.svg?v=1); background: none; border-radius: 0; padding: 0; height: 38px; }
+@media (max-width: 420px) { .topbar .brand img { height: 32px; padding: 0; } }
+@media (max-width: 760px) { .topbar .brand img { padding: 0; } }
