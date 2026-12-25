@@ -4004,26 +4004,4 @@
       <news:title>Bangladesh Bank cuts policy rate by 50 basis points to 9%</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my020f7rj5x</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T11:36:00.196Z</news:publication_date>
-      <news:title>সিস্টেমের ত্রুটিতে গ্রাহকের টাকা খোয়া গেলে ব্যাংককে ক্ষতিপূরণ দিতে হবে: বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my020f7rj5x</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T11:36:00.196Z</news:publication_date>
-      <news:title>Banks must compensate customers for money lost through system failures: Bangladesh Bank</news:title>
-    </news:news>
-  </url>
 </urlset>
