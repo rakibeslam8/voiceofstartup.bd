@@ -1,0 +1,61 @@
+name: Media kit (auto-update from /pr)
+
+# Keeps /media-kit-en.pdf and /media-kit-bn.pdf in step with the PR page by itself.
+# Every hour it reads the public PR data (services + prices, monthly plans, "Our work", stat tiles — the same data /pr shows),
+# and only when something really changed it rebuilds both PDFs and commits them. No secrets are used (public anon key from js/config.js).
+# Run it by hand any time: GitHub -> Actions -> "Media kit (auto-update from /pr)" -> Run workflow (tick "force" to rebuild even if nothing changed).
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild even if nothing changed on /pr"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "tools/media-kit/build.cjs"
+      - "tools/media-kit/sync.cjs"
+      - ".github/workflows/media-kit.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: media-kit
+  cancel-in-progress: false
+
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "20"
+      - name: Read the live PR data
+        id: sync
+        run: node tools/media-kit/sync.cjs
+      - name: Install the PDF browser (only when a rebuild is needed)
+        if: steps.sync.outputs.changed == 'true' || github.event_name == 'push' || inputs.force == true
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Rebuild both PDFs
+        if: steps.sync.outputs.changed == 'true' || github.event_name == 'push' || inputs.force == true
+        run: node tools/media-kit/build.cjs
+      - name: Commit changes
+        run: |
+          git add tools/media-kit/live.json media-kit-en.pdf media-kit-bn.pdf
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git config user.name "VOSB Builder"
+            git config user.email "actions@users.noreply.github.com"
+            git commit -m "Media kit: auto-update from the PR page [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

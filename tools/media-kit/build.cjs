@@ -11,6 +11,7 @@ const ROOT = path.resolve(__dirname, "..", "..");
 /* Rebuilt 24 Dec 2026 from: the live PR page settings (site_settings pr_page / pr_subs), the live service + plan tables, the "Our work" list (Admin → Ads & PR → Our work) and first-party queries (real readers only). Never type a number that is not in a screenshot or a query. */
 const DATA = {
   asOf: "2026-12-24",
+  siteAsOf: "2026-12-24", // date of the first-party reader / newsletter / directory numbers below (not synced) — shown in "How to read these numbers"
   // numbers shown on the PR page (site_settings.pr_page.stats) — reported by the VOSB team from Meta page insights; visitors = owner-reported
   stats: { avgViews: 30000, peakMin: 70000, peakMax: 130000, videoViews: 200000, followers: 15000, visitors: 20000 },
   // the owner's "Our work" list (live on /pr). kind: graphic | reel | article. views = Meta views (articles: page reads reported by VOSB)
@@ -83,11 +84,24 @@ const DATA = {
 };
 /* ================================================================================= */
 
+/* PR facts follow the live site: tools/media-kit/sync.cjs writes live.json (services + prices, plans, intro + rules, "Our work", stat tiles, WhatsApp, Custom plan on/off).
+   It overrides the matching parts of DATA above; the Meta audience page and the first-party reader numbers stay as written above. */
+try {
+  const live = JSON.parse(fs.readFileSync(path.join(__dirname, "live.json"), "utf8"));
+  for (const k of ["stats", "work", "svc", "plans", "plansIntro", "plansRules", "custom", "asOf"]) if (live[k] !== undefined) DATA[k] = live[k];
+  if (live.whatsappDigits) {
+    const d = live.whatsappDigits, loc = d.startsWith("880") ? d.slice(3) : d;
+    DATA.whatsapp = { wa: d, show: "+880 " + loc.slice(0, 4) + "-" + loc.slice(4) };
+  }
+  console.log("live.json merged (as of " + DATA.asOf + ")");
+} catch (e) { if (e.code !== "ENOENT") throw e; console.log("no live.json — using the built-in DATA"); }
+
 const works = DATA.work, posts = works.filter((w) => w.kind !== "article");
 const max = Math.max(...posts.map((p) => p.views)), sum = posts.reduce((a, p) => a + p.views, 0);
 const over70 = posts.filter((p) => p.views >= 70000).length;
 const topReel = Math.max(...posts.filter((p) => p.kind === "reel").map((p) => p.views)), topCard = Math.max(...posts.filter((p) => p.kind === "graphic").map((p) => p.views));
 const SP = Object.fromEntries(DATA.svc.map((s) => [s.k, s]));
+const SVC_SHOWN = DATA.svc.filter((s) => !s.hidden);
 
 const L = {
   en: {
@@ -256,6 +270,14 @@ const M = {
     dir_n: (n) => `আমাদের ডিরেক্টরিতে ${n}টি কোম্পানির প্রোফাইল প্রকাশিত আছে।`,
   },
 };
+/* texts that depend on the live "Our work" list */
+const bnDig = (x) => String(x).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
+M.en.s_total = `Total views (these ${posts.length} posts)`;
+M.bn.s_total = `মোট ভিউ (এই ${bnDig(posts.length)}টি পোস্ট)`;
+const CUST = {
+  en: ["Build your own monthly plan", "Not the right fit? Choose any of our services and how many you need each month. Our team prices exactly what you chose and you pay for 1, 3, 6 or 12 months — longer terms come with a discount. Start at www.voiceofstartup.bd/pr."],
+  bn: ["নিজের মতো করে মাসিক প্ল্যান বানান", "প্যাকেজগুলো না মিললে আমাদের যেকোনো সেবা বেছে নিন, প্রতি মাসে কয়টি লাগবে ঠিক করুন। আপনার বাছাই অনুযায়ী আমাদের টিম দাম ঠিক করে জানাবে; ১, ৩, ৬ বা ১২ মাসের জন্য পেমেন্ট করা যায় — বেশি মাসে ছাড় আছে। শুরু করুন www.voiceofstartup.bd/pr থেকে।"],
+};
 const TOTAL = 7;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
@@ -271,7 +293,7 @@ function html(lang) {
     <div class="em"><span><b>${t.n(e.views)}</b>${t.pv}</span><span><b>${t.n(e.react)}</b>${t.pr}</span><span><b>${t.n(e.com)}</b>${t.pc}</span><span><b>${t.n(e.sh)}</b>${t.ps}</span></div></figcaption></figure>`).join("");
   const dash = "–", nz = (x) => (x == null ? dash : t.n(x));
   const workRows = works.slice().sort((a, b) => (a.date < b.date ? 1 : -1)).map((w) => `<tr><td class="wt">${esc(t["t_" + w.kind])}</td><td>${esc(lang === "bn" ? w.bn : w.en)}</td><td class="nw">${t.date(w.date, { day: "numeric", month: "short", year: "numeric" })}</td><td class="num">${t.n(w.views)}</td><td class="num">${nz(w.react)}</td><td class="num">${nz(w.sh)}</td><td class="nw"><a href="${esc(w.url)}">${esc(t.open)}</a></td></tr>`).join("");
-  const svcRows = DATA.svc.map((r) => { const d = r[lang]; return `<tr><td class="sn">${esc(d[0])}</td><td>${esc(d[1])}</td><td class="pq">${r.price == null ? `<b class="qq">${esc(t.quote)}</b>` : `<b>${taka(r.price)}</b><small>${esc(t.per)}</small>`}</td><td>${esc(d[2])}</td></tr>`; }).join("");
+  const svcRows = SVC_SHOWN.map((r) => { const d = r[lang]; return `<tr><td class="sn">${esc(d[0])}</td><td>${esc(d[1])}</td><td class="pq">${r.price == null ? `<b class="qq">${esc(t.quote)}</b>` : `<b>${taka(r.price)}</b><small>${esc(t.per)}</small>`}</td><td>${esc(d[2])}</td></tr>`; }).join("");
   const A = DATA.aud, hb = (label, v) => `<div class="hb"><span>${esc(label)}</span><div class="bt"><div class="bf hi" style="width:${v}%"></div></div><b>${t.pct(v)}</b></div>`;
   const bnd = (x) => (lang === "bn" ? String(x).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[d]) : x);
   const lab = (k) => bnd(L[lang][k] !== undefined ? L[lang][k] : k);
@@ -284,7 +306,8 @@ function html(lang) {
     <div class="ins">${esc(t.disc(A.nonFollowers))}</div>`;
   const dirHtml = `<div class="logos">${DATA.dir.map(([k, n]) => `<div class="lg"><img src="logos/${k}.png" alt=""><span>${esc(n)}</span></div>`).join("")}</div>`;
   const how = t.how.map((h, i) => `<li><b>${t.n(i + 1)}</b><span>${esc(h)}</span></li>`).join("");
-  const notes = t.notes.map((n) => `<li>${esc(n.replace(/\{ASOF\}/g, asof))}</li>`).join("");
+  const siteAsof = t.date(DATA.siteAsOf || DATA.asOf, { day: "numeric", month: "long", year: "numeric" });
+  const notes = t.notes.map((n) => `<li>${esc(n.replace(/\{ASOF\}/g, siteAsof).replace("20,000+", t.n(S.visitors) + "+").replace("২০,০০০+", t.n(S.visitors) + "+"))}</li>`).join("");
   // plans
   const worth = (p) => p.items.reduce((a, [q, k]) => a + q * (SP[k].price || 0), 0);
   const planHtml = DATA.plans.map((p) => {
@@ -374,6 +397,7 @@ td.pq b{display:block;font-size:11pt;color:var(--t)}td.pq b.qq{font-size:9pt;col
 .contact{margin-top:5mm;background:var(--k);color:#fff;border-radius:3mm;padding:4mm 6mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm}
 .contact h3{color:#fff}.contact a{color:#ffb98c;text-decoration:none}.contact p{font-size:9.5pt;margin-top:1mm}
 /* plans */
+.cust{margin-top:3.5mm;border:1px solid var(--l);border-left:3px solid var(--o);border-radius:2.5mm;padding:2.6mm 4mm;background:var(--os)}.cust b{font-size:11pt;margin-right:2mm}.cust span{font-weight:600;color:var(--od);font-size:9.5pt}.cust p{font-size:9.2pt;color:var(--m);margin-top:.8mm;line-height:1.4}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5mm;margin-top:3mm}
 .plan{position:relative;border:1px solid var(--l);border-top:3px solid var(--o);border-radius:3mm;padding:4mm 4mm 3.5mm}
 .plan.pop{border:1.6px solid var(--o);border-top:3px solid var(--o);background:#fffaf6}
@@ -445,6 +469,7 @@ td.pq b{display:block;font-size:11pt;color:var(--t)}td.pq b.qq{font-size:9pt;col
 <section class="page"><div class="bar-top"></div>
   <h2>${esc(t.plans_h)}</h2><p class="sub">${esc(DATA.plansIntro[lang === "bn" ? 1 : 0])}</p>
   <div class="plans">${planHtml}</div>
+  ${DATA.custom ? `<div class="cust"><b>Custom plan</b><span>${esc(CUST[lang][0])}</span><p>${esc(CUST[lang][1])}</p></div>` : ""}
   <div class="sec"><h3>${esc(t.rules_h)}</h3><ul class="rules">${rules}</ul></div>
   <div class="sec"><h3>${esc(t.why_h)}</h3><div class="why">${t.why(t.compact(S.avgViews), t.compact(S.peakMin) + "–" + t.compact(S.peakMax), t.compact(S.videoViews)).map((w) => `<div><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join("")}</div></div>
   <div class="contact"><div><h3>${esc(t.c_h)}</h3><p>${esc(t.c_mail)}: <a href="mailto:${DATA.email}">${DATA.email}</a></p><p>WhatsApp: <a href="https://wa.me/${DATA.whatsapp.wa}">${DATA.whatsapp.show}</a></p><p>www.voiceofstartup.bd</p></div>
@@ -460,6 +485,22 @@ td.pq b{display:block;font-size:11pt;color:var(--t)}td.pq b.qq{font-size:9pt;col
     fs.writeFileSync(tmp, html(lang));
     const page = await browser.newPage();
     await page.goto("file://" + tmp); await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(400);
+    /* a page that got too full (e.g. many new services) is shrunk to fit; if even that is not enough the build stops, so a broken kit is never published */
+    const fit = await page.evaluate(() => {
+      const res = [];
+      document.querySelectorAll("section.page").forEach((sec, i) => {
+        const kids = [...sec.children].filter((c) => !c.classList.contains("foot") && !c.classList.contains("bar-top"));
+        const foot = sec.querySelector(".foot"), limit = () => foot.getBoundingClientRect().top - 6;
+        const bottom = () => Math.max(...kids.map((c) => c.getBoundingClientRect().bottom));
+        let z = 1;
+        while (bottom() > limit() && z > 0.74) { z = Math.round((z - 0.02) * 100) / 100; kids.forEach((c) => { c.style.zoom = z; }); }
+        res.push({ page: i + 1, zoom: z, ok: bottom() <= limit() });
+      });
+      return res;
+    });
+    fit.filter((f) => f.zoom < 1).forEach((f) => console.log(`${lang} page ${f.page}: shrunk to ${Math.round(f.zoom * 100)}% to fit`));
+    const bad = fit.filter((f) => !f.ok);
+    if (bad.length) throw new Error(`${lang}: page ${bad.map((f) => f.page).join(", ")} does not fit even when shrunk — not publishing a broken kit`);
     const out = path.join(process.env.KIT_OUT || ROOT, `media-kit-${lang}.pdf`);
     await page.pdf({ path: out, format: "A4", printBackground: true, preferCSSPageSize: true });
     await page.close(); fs.unlinkSync(tmp);
