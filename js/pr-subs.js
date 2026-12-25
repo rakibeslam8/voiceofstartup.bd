@@ -480,14 +480,15 @@
   /* the wide "Build your own plan" card under the three plans */
   function customBand() {
     if (!S.ccfg || !S.ccfg.enabled) return "";
-    const { T, esc } = P(), open = custOpen(), alive = custAlive();   // the card text is English in both languages, like the plan names (Pro, Premium)
-    const btn = alive ? `<a class="btn btn-outline" href="#subs">✓ You have this plan — manage</a>`
-      : open ? `<a class="btn btn-outline" href="#subs">View my request</a>`
-      : `<button type="button" class="btn btn-orange" data-sub-act="cust-go">Build my plan</button>`;
-    const li = (t) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(t)}</span></li>`;
-    return `<article class="pr-custom" id="custom-plan"><div class="pr-custom-h"><span class="pr-ic" aria-hidden="true">🧩</span><div><span class="pr-badge">Made for you</span><h3>Custom plan</h3><p>Not the right fit? Design your own monthly plan. Choose any of our services, set how many you need each month, and we will price it for you.</p></div></div>
-      <ul class="pr-plan-items">${li("Every service we offer is available — pick only what your brand needs")}${li("No payment to start: send your selection and our team prepares a monthly price for it")}${li("Your price is shared only after our team approves it — you are notified by e-mail and in the app, with a direct link to pay")}${li("Pay for 1 month, or 3, 6 or 12 months at once with a multi-month discount")}${li("Same benefits as every plan: real calendar scheduling, usage tracking and simple renewal")}</ul>
-      <div class="pr-custom-a"><div class="pr-price q"><b>Priced for your needs</b></div>${btn}</div></article>`;
+    const { T, esc } = P(), open = custOpen(), alive = custAlive();
+    const btn = alive ? `<a class="btn btn-outline" href="#subs">✓ ${T("প্ল্যানটি চালু আছে — দেখুন", "You have this plan — manage")}</a>`
+      : open ? `<a class="btn btn-outline" href="#subs">${T("আমার অনুরোধ দেখুন", "View my request")}</a>`
+      : `<button type="button" class="btn btn-orange" data-sub-act="cust-go">${T("আমার প্ল্যান বানাব", "Build my plan")}</button>`;
+    const li = (bn, en) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(bn, en))}</span></li>`;
+    /* only the plan name stays English in both languages (like Pro, Premium); everything else follows the site language */
+    return `<article class="pr-custom" id="custom-plan"><div class="pr-custom-h"><span class="pr-ic" aria-hidden="true">🧩</span><div><span class="pr-badge">${T("আপনার মতো করে", "Made for you")}</span><h3>Custom plan</h3><p>${T("উপরের প্যাকেজগুলো পছন্দ না হলে নিজের মাসিক প্ল্যান নিজেই সাজিয়ে নিন। আমাদের যেকোনো সেবা বেছে নিন, প্রতি মাসে কয়টি লাগবে ঠিক করুন — বাকিটা আমরা দেখব।", "Not the right fit? Design your own monthly plan. Choose any of our services, set how many you need each month, and we will price it for you.")}</p></div></div>
+      <ul class="pr-plan-items">${li("আমাদের সব সেবা থেকে বেছে নিন — শুধু যেটুকু আপনার ব্র্যান্ডের দরকার", "Every service we offer is available — pick only what your brand needs")}${li("শুরুতে কোনো পেমেন্ট নেই: আপনার বাছাই পাঠান, আমাদের টিম সেটির জন্য মাসিক দাম ঠিক করবে", "No payment to start: send your selection and our team prepares a monthly price for it")}${li("আমাদের টিম অনুমোদন করার পরই দাম আপনাকে জানানো হয় — ই-মেইল ও অ্যাপ নোটিফিকেশনে, পেমেন্টের সরাসরি লিংকসহ", "Your price is shared only after our team approves it — you are notified by e-mail and in the app, with a direct link to pay")}${li("১ মাস, অথবা ৩, ৬ বা ১২ মাস একসাথে পেমেন্ট করুন — একসাথে বেশি মাসে থাকছে ছাড়", "Pay for 1 month, or 3, 6 or 12 months at once with a multi-month discount")}${li("অন্য প্ল্যানের মতোই সব সুবিধা: আসল ক্যালেন্ডারে তারিখ বেছে নেওয়া, ব্যবহারের হিসাব ও সহজ নবায়ন", "Same benefits as every plan: real calendar scheduling, usage tracking and simple renewal")}</ul>
+      <div class="pr-custom-a"><div class="pr-price q"><b>${T("আপনার প্রয়োজন অনুযায়ী দাম", "Priced for your needs")}</b></div>${btn}</div></article>`;
   }
 
   /* ----- a request / quote card inside My subscription ----- */
