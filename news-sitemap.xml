@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/southeast-bank-is-giving-career-opportunities-to-newcomers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:43:04.736Z</news:publication_date>
+      <news:title>নতুনদের ক্যারিয়ার গড়ার সুযোগ দিচ্ছে সাউথইস্ট ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/southeast-bank-is-giving-career-opportunities-to-newcomers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:43:04.736Z</news:publication_date>
+      <news:title>Southeast Bank is giving career opportunities to newcomers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-international-trade-fair-is-starting-on-january-1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:42:04.675Z</news:publication_date>
+      <news:title>১ জানুয়ারি শুরু হচ্ছে ঢাকা আন্তর্জাতিক বাণিজ্য মেলা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-international-trade-fair-is-starting-on-january-1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:42:04.675Z</news:publication_date>
+      <news:title>Dhaka International Trade Fair is starting on January 1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nasa-has-released-a-picture-of-a-cluster-of-stars-that-looks-like-a-ch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:40:09.840Z</news:publication_date>
+      <news:title>মহাকাশে ক্রিসমাস ট্রির মতো দেখতে একগুচ্ছ তারার ছবি প্রকাশ করল নাসা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nasa-has-released-a-picture-of-a-cluster-of-stars-that-looks-like-a-ch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:40:09.840Z</news:publication_date>
+      <news:title>NASA has released a picture of a cluster of stars that looks like a Christmas tree in space</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/see-the-christmas-joy-of-the-stars-in-the-picture</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:39:10.224Z</news:publication_date>
+      <news:title>ছবিতে দেখুন তারকাদের বড়দিনের আনন্দ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/see-the-christmas-joy-of-the-stars-in-the-picture</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:39:10.224Z</news:publication_date>
+      <news:title>See the Christmas joy of the stars in the picture</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/besides-job-salary-in-honda-there-are-other-benefits</loc>
     <news:news>
       <news:publication>
