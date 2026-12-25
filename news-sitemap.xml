@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/diet-or-cardio-for-weight-loss-which-is-more-effective</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:02:09.946Z</news:publication_date>
+      <news:title>ওজন কমাতে ডায়েট না কার্ডিও, কোনটি বেশি কার্যকর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/diet-or-cardio-for-weight-loss-which-is-more-effective</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:02:09.946Z</news:publication_date>
+      <news:title>Diet or cardio for weight loss, which is more effective?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain</loc>
     <news:news>
       <news:publication>
