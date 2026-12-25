@@ -86,6 +86,8 @@
     if (h === "#subs") return { v: "subs" };
     if (h.indexOf("#subscribe/") === 0) return { v: "subscribe", key: decodeURIComponent(h.slice(11)) };
     if (h.indexOf("#subbook/") === 0) return { v: "subbook", key: decodeURIComponent(h.slice(9)) };   // #subbook/<period id>/<service key>
+    if (h === "#custom") return { v: "custom" };   // build your own monthly plan (request a price)
+    if (h.indexOf("#custompay/") === 0) return { v: "custompay", key: decodeURIComponent(h.slice(11)) };   // pay a quoted custom plan
     return { v: "home", anchor: h.slice(1) };
   }
   /* the site CSS has "scroll-behavior: smooth"; a new step/page must open in place, so jump instantly */
@@ -672,7 +674,7 @@
   function grow(t) { (t ? [t] : $$(".pr-form textarea")).forEach((x) => { x.style.height = "auto"; x.style.height = Math.min(x.scrollHeight + 2, 420) + "px"; }); }
   function render(keepScroll) {
     const inn = A().isIn(), r = route();
-    const needLogin = !inn && (r.v === "orders" || r.v === "order" || r.v === "subs" || r.v === "subscribe" || r.v === "subbook");   // only ordering and "My orders" need an account; viewing is open to everyone
+    const needLogin = !inn && (r.v === "orders" || r.v === "order" || r.v === "subs" || r.v === "subscribe" || r.v === "subbook" || r.v === "custom" || r.v === "custompay");   // only ordering and "My orders" need an account; viewing is open to everyone
     document.body.classList.toggle("pr-gate", needLogin);
     document.body.classList.toggle("pr-sub", r.v !== "home");   // phone: no big hero above the order form / My orders
     if (needLogin) { st.orders = null; st.o = null; cta(); return gateCard(); }
@@ -695,7 +697,7 @@
         root.innerHTML = orderHtml(s); grow();
         if (changed && s.slot_group) loadSlots().then(() => { refreshCal(); heroCard(); });   // always show the freshest free dates
       }
-    } else if (r.v === "subs" || r.v === "subscribe" || r.v === "subbook") {
+    } else if (r.v === "subs" || r.v === "subscribe" || r.v === "subbook" || r.v === "custom" || r.v === "custompay") {
       if (window.VOSB_PRSUBS) window.VOSB_PRSUBS.render(r, changed);
       else root.innerHTML = `<div class="ac-skel" aria-hidden="true"></div>`;
     } else {

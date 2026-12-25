@@ -962,7 +962,7 @@ window.VOSB_ADMIN_PR = function (X) {
   const SUB_L = { pending: "Waiting for payment", active: "Active", paused: "Paused", cancelled: "Cancelled" };
   const SUB_PILL = { pending: "pending", active: "verified", paused: "in_progress", cancelled: "cancelled" };
   const subPill = (s) => pill(SUB_PILL[s] || "new", SUB_L[s] || s);
-  const SUB_MODES = [["subs", "Subscribers"], ["pay", "Payments"], ["due", "Renewals"], ["plans", "Plans"], ["set", "Settings"]];
+  const SUB_MODES = [["subs", "Subscribers"], ["pay", "Payments"], ["due", "Renewals"], ["cus", "Custom"], ["plans", "Plans"], ["set", "Settings"]];
   const lines = (t) => String(t || "").split(/\n/).map((x) => x.trim()).filter(Boolean);
   const perkLines = (perks) => (Array.isArray(perks) ? perks : []).map((x) => (x.en || "") + (x.bn ? " | " + x.bn : "")).join("\n");
   /* multi-month discounts of a plan: rows of "months" + "% off" (up to 6) */
@@ -1014,17 +1014,19 @@ window.VOSB_ADMIN_PR = function (X) {
   async function viewSubs(view) {
     bind(view);
     view.innerHTML = head("Subscriptions") + tabs("subs") + loadingCard();
-    let plans, subs, pers, ords, svcs, groups, cfgRow;
+    let plans, subs, pers, ords, svcs, groups, cfgRow, cust, ccfgRow;
     try {
-      [plans, subs, pers, ords, svcs, groups, cfgRow] = await Promise.all([
+      [plans, subs, pers, ords, svcs, groups, cfgRow, cust, ccfgRow] = await Promise.all([
         sb.from("pr_plans").select("*").order("sort").order("created_at"),
         fetchAll(() => sb.from("pr_subscriptions").select("*").order("created_at", { ascending: false }).order("id")),
         fetchAll(() => sb.from("pr_sub_periods").select("*").order("created_at", { ascending: false }).order("id")),
         fetchAll(() => sb.from("pr_orders").select("id,order_no,sub_id,sub_period_id,service_key,service_name_en,qty,status,deleted_at,created_at").not("sub_id", "is", null).order("created_at", { ascending: false }).order("id")),
         sb.from("pr_services").select("key,name_en,icon,price,slot_group,deleted_at").order("sort").order("name_en"),
         sb.from("pr_slot_groups").select("key,name_en,daily_cap,sub_cap").order("sort"),
-        sb.from("site_settings").select("value").eq("key", "pr_subs").maybeSingle()]);
-      plans = must(plans) || []; subs = must(subs) || []; pers = must(pers) || []; ords = must(ords) || []; svcs = must(svcs) || []; groups = must(groups) || []; cfgRow = must(cfgRow);
+        sb.from("site_settings").select("value").eq("key", "pr_subs").maybeSingle(),
+        fetchAll(() => sb.from("pr_custom_plans").select("*").order("created_at", { ascending: false }).order("id")),
+        sb.from("site_settings").select("value").eq("key", "pr_custom").maybeSingle()]);
+      plans = must(plans) || []; subs = must(subs) || []; pers = must(pers) || []; ords = must(ords) || []; svcs = must(svcs) || []; groups = must(groups) || []; cfgRow = must(cfgRow); cust = must(cust) || []; ccfgRow = must(ccfgRow);
     } catch (e) { view.innerHTML = head("Subscriptions") + tabs("subs") + errorCard(e); return; }
     if (!view.isConnected) return;
     attention(true).then(refreshBadges);
@@ -1042,10 +1044,10 @@ window.VOSB_ADMIN_PR = function (X) {
     });
     const planBy = {}; plans.forEach((p) => (planBy[p.id] = p));
     const remindDays = Number(cfg.remind_days) || 5;
-    const st = { m: view._sm || "subs", q: "", s: "all", rm: false };
+    const st = { m: view._sm || "subs", q: "", s: "all", rm: false, cs: "all" };
     const pendingPay = pers.filter((q) => q.pay_status === "pending" && q.status === "open");
     const dueRows = subs.filter((s) => !s.deleted_at && ["active", "paused"].includes(s.status) && !s._due && !s._nxt && s._end && daysBetween(today, s._end) <= remindDays).sort((a, b) => (a._end < b._end ? -1 : 1));
-    const modeCount = { pay: pendingPay.length, due: dueRows.length };
+    const modeCount = { pay: pendingPay.length, due: dueRows.length, cus: cust.filter((c) => !c.deleted_at && c.status === "requested").length };
     view.innerHTML = head("Subscriptions", `<span class="exp-row"><button type="button" class="b b-orange" data-a="sadd">➕ Add a subscriber</button><a class="b b-line" href="/pr#subscription" target="_blank" rel="noopener">Open on /pr ↗</a></span>`) + tabs("subs") + `
       ${on ? "" : `<div class="msg warn"><b>Subscriptions are OFF.</b> Nobody sees the plans on /pr yet. Check your plans and prices first, then switch them on. <button type="button" class="b b-orange b-sm" data-a="turnon" style="margin-left:8px">Turn on now</button></div>`}
       <div class="acts" style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px">${SUB_MODES.map(([k, t]) => `<button type="button" class="b b-sm ${st.m === k ? "b-orange" : "b-line"}" data-a="mode" data-k="${k}">${t}${modeCount[k] ? ` <i class="pr-n">${modeCount[k]}</i>` : ""}</button>`).join("")}</div>
@@ -1106,6 +1108,55 @@ window.VOSB_ADMIN_PR = function (X) {
         el.textContent = `This month: ${real} subscribed on the site + ${man} added by you = ${tot} shown` + (from > 0 ? (tot >= from ? ` — the line is showing on /pr.` : ` — the line stays hidden until ${from}.`) : ` — the line is switched off (0).`);
       } catch (e) { el.textContent = ""; }
     };
+    /* ----- Custom plans: customers pick any services, we price them. The estimate is computed by the database from TODAY's list prices. ----- */
+    const CUS_L = { requested: ["pending", "Needs a price"], quoted: ["in_progress", "Price sent"], accepted: ["verified", "Subscribed"], declined: ["cancelled", "Declined"], cancelled: ["cancelled", "Cancelled by customer"], expired: ["cancelled", "Price expired"] };
+    const ccfg = (ccfgRow && ccfgRow.value) || {};
+    const dayOf = (x) => String(x || "").slice(0, 10);
+    const cerr = (e) => { const m = errMsg(e), map = { price_invalid: "Type the monthly price as a whole number (৳).", bulk_invalid: "Check the multi-month discounts (months 2–24, discount 1–90%, no repeats).", quote_state: "This request can no longer be priced — reload the page." }; const k = (/PR: ([a-z_]+)/.exec(m) || [])[1]; return map[k] || m; };
+    const cItems = (c) => (c.items || []).map((i) => { const sv = svcBy[i.svc] || {}; return `<span>${esc(sv.icon || "📣")} ${esc(i.qty)} × ${esc(sv.name_en || i.svc)}</span>`; }).join(" ");
+    const paintCus = () => {
+      const unpriced = svcs.filter((s) => !s.deleted_at && !(Number(s.price) > 0));
+      const rates = ccfg.rates || {}, ex = Array.isArray(ccfg.exclude) ? ccfg.exclude : ["combo"];
+      const l = cust.filter((c) => (st.rm ? !!c.deleted_at : !c.deleted_at) && (st.cs === "all" || c.status === st.cs));
+      const sel = `<select class="sel" id="cus-s" aria-label="Filter">${[["all", "All"]].concat(Object.keys(CUS_L).map((k) => [k, CUS_L[k][1]])).map(([k, t]) => `<option value="${k}"${st.cs === k ? " selected" : ""}>${esc(t)}</option>`).join("")}</select>`;
+      body.innerHTML = `<div class="msg info"><b>Custom plan.</b> A customer picks any of your services and how many each month, then sends it to you. You send one <b>monthly price</b>; the customer then pays for 1, 3, 6 or 12 months like any plan. Press <b>Price it</b> — the estimate is worked out from today’s prices, so you only check and send.</div>
+        <details class="card" style="margin-bottom:12px"${ccfg.enabled === true ? "" : " open"}><summary><b>Custom plan settings</b> ${ccfg.enabled === true ? `<span class="pill pr-verified">ON</span>` : `<span class="pill pr-cancelled">OFF — customers do not see it</span>`}</summary>
+          <form id="cus-f" novalidate style="margin-top:10px">
+            ${chk("cu-on", "Custom plan is open (the “Build my plan” card shows on /pr)", ccfg.enabled === true)}
+            <div class="pr-three">${fld("cu-vd", "Keep a quoted price for … days", inp("cu-vd", ccfg.valid_days == null ? 7 : ccfg.valid_days, 'inputmode="numeric"'))}${fld("cu-fp", "“Lowest” price = suggestion minus … %", inp("cu-fp", ccfg.floor_pct == null ? 10 : ccfg.floor_pct, 'inputmode="numeric"'), "Only a guide for you — customers never see it.")}</div>
+            ${fld("cu-bk", "Default multi-month discounts", bulkHtml(Array.isArray(ccfg.bulk) ? ccfg.bulk : []), "Pre-filled each time you price a request. You can change them per customer.")}
+            ${fld("cu-ex", "Services customers can NOT pick", `<div class="pr-ex">${svcs.filter((s) => !s.deleted_at).map((s) => `<label class="chk" style="margin:2px 12px 2px 0"><input type="checkbox" data-ex="${esc(s.key)}"${ex.includes(s.key) ? " checked" : ""}> ${esc(s.icon || "📣")} ${esc(s.name_en)}</label>`).join("")}</div>`)}
+            ${unpriced.length ? fld("cu-rt", "Your usual price for services with no list price (৳ each)", `<div class="pr-three">${unpriced.map((s) => `<label class="pr-it-q"><span>${esc(s.icon || "📣")} ${esc(s.name_en)}</span><input class="inp" data-rate="${esc(s.key)}" inputmode="numeric" maxlength="8" value="${esc(rates[s.key] == null ? "" : rates[s.key])}" placeholder="e.g. 4000"></label>`).join("")}</div>`, "These have no list price on /pr. Fill what you normally charge so the estimate can count them. Leave empty to be asked each time (recent real orders are used if there are any).") : ""}
+            <div class="msg err" hidden id="cu-m"></div><div class="acts"><button type="submit" class="b b-orange b-sm">Save settings</button></div></form></details>
+        <div class="acts" style="display:flex;gap:10px;align-items:center;margin:0 0 12px">${sel}<label class="chk" style="margin:0"><input type="checkbox" id="rm"${st.rm ? " checked" : ""}> Show removed</label></div>
+        <div class="rows">${l.length ? l.map((c) => { const b = c.brief || {}, pl = CUS_L[c.status] || ["new", c.status]; return `<div class="row pr-row"><div class="th co-logo">🧩</div><div class="ti"><h3>${esc(c.req_no)} <small>· ${esc(b.brand || "—")} · ${esc(b.name || "")}</small> ${pill(pl[0], pl[1])}</h3>
+          <div class="meta"><span>${esc(c.user_email || "")}</span><span>${esc(b.phone || "")}</span>${b.website ? `<span>${esc(b.website)}</span>` : ""}<span>asked ${esc(fmtDay(dayOf(c.created_at)))}</span></div>
+          <div class="meta pr-use-line">${cItems(c)}</div>
+          ${c.note ? `<div class="meta"><span>“${esc(c.note)}”</span></div>` : ""}
+          ${c.status === "quoted" ? `<div class="meta"><span><b>${esc(bdt(c.monthly_price))}</b> / month</span><span>kept until ${esc(c.valid_until ? fmtDay(dayOf(c.valid_until)) : "—")}</span>${c.quote_note ? `<span>note: ${esc(c.quote_note)}</span>` : ""}</div>` : ""}
+          ${c.status === "accepted" ? `<div class="meta"><span><b>${esc(bdt(c.monthly_price))}</b> / month — now a subscriber (see Subscribers)</span></div>` : ""}
+          ${c.status === "declined" && c.quote_note ? `<div class="meta"><span>our note: ${esc(c.quote_note)}</span></div>` : ""}</div>
+          <div class="acts">${c.deleted_at ? "" : (["requested", "quoted", "expired"].includes(c.status) ? `<button type="button" class="b b-orange b-sm" data-a="cprice" data-id="${esc(c.id)}">${c.status === "requested" ? "Price it" : "Change price"}</button>` : "") + (["requested", "quoted"].includes(c.status) ? `<button type="button" class="b b-line b-sm" data-a="cdecl" data-id="${esc(c.id)}">Decline</button>` : "") + `<button type="button" class="b b-line b-sm" data-a="crem" data-id="${esc(c.id)}">Remove</button>`}</div></div>`; }).join("") : `<div class="empty">No custom plan requests here yet.</div>`}</div>`;
+      $("#cus-s", view).addEventListener("change", (e) => { st.cs = e.target.value; paintCus(); });
+      $("#rm", view).addEventListener("change", (e) => { st.rm = e.target.checked; paintCus(); });
+      const f = $("#cus-f", view); bindBulk(f);
+      f.addEventListener("submit", (e) => {
+        e.preventDefault(); const cm = $("#cu-m", view); cm.hidden = true;
+        busy(e.submitter || $("button[type=submit]", f), async () => {
+          try {
+            const vd = num(val(f, "cu-vd")), fp = num(val(f, "cu-fp"));
+            if (!Number.isInteger(vd) || vd < 1 || vd > 60) throw new Error("Keep a price for … days: a whole number from 1 to 60.");
+            if (!Number.isInteger(fp) || fp < 0 || fp > 50) throw new Error("The “lowest” percent must be from 0 to 50.");
+            const rt = {}; f.querySelectorAll("[data-rate]").forEach((i) => { const n = num(i.value); if (n === null) return; if (!Number.isInteger(n) || n < 1 || n > 99999999) throw new Error("Prices must be whole numbers (৳)."); rt[i.dataset.rate] = n; });
+            const exl = []; f.querySelectorAll("[data-ex]").forEach((i) => { if (i.checked) exl.push(i.dataset.ex); });
+            const value = Object.assign({}, ccfg, { enabled: val(f, "cu-on"), valid_days: vd, floor_pct: fp, bulk: readBulk(f), exclude: exl, rates: Object.assign({}, ccfg.rates || {}, rt) });
+            unpriced.forEach((s) => { if (!(s.key in rt)) delete value.rates[s.key]; });
+            must(await sb.from("site_settings").upsert({ key: "pr_custom", value, updated_at: new Date().toISOString() }, { onConflict: "key" }));
+            toast(value.enabled ? "Saved — the custom plan is live on /pr" : "Saved — the custom plan is hidden on /pr", "ok"); await reload();
+          } catch (er) { cm.hidden = false; cm.textContent = cerr(er); }
+        });
+      });
+    };
     const paintSet = () => {
       body.innerHTML = `<form class="card" id="cf" novalidate><h2>Subscription page settings</h2>
         ${chk("c-on", "Subscriptions are open (plans, the Subscription button and the section show on /pr)", on)}
@@ -1134,7 +1185,7 @@ window.VOSB_ADMIN_PR = function (X) {
         });
       });
     };
-    const paint = () => { view._sm = st.m; ({ subs: paintSubs, pay: paintPay, due: paintDue, plans: paintPlans, set: paintSet })[st.m](); };
+    const paint = () => { view._sm = st.m; ({ subs: paintSubs, pay: paintPay, due: paintDue, cus: paintCus, plans: paintPlans, set: paintSet })[st.m](); };
     paint();
     const byPlan = (id) => plans.find((p) => p.id === id), bySub = (id) => subs.find((s) => s.id === id);
     const rpc = async (name, args) => must(await sb.rpc(name, args));
@@ -1171,6 +1222,58 @@ window.VOSB_ADMIN_PR = function (X) {
     view._h.ptoggle = (b) => busy(b, async () => { const p = byPlan(b.dataset.id); must(await sb.from("pr_plans").update({ active: !p.active, updated_at: new Date().toISOString() }).eq("id", p.id)); toast(p.active ? "Plan turned off" : "Plan turned on", "ok"); await reload(); });
     view._h.prem = (b) => busy(b, async () => { const p = byPlan(b.dataset.id); const n = subs.filter((s) => s.plan_id === p.id && !s.deleted_at && ["pending", "active", "paused"].includes(s.status)).length; if (!(await modal({ title: "Remove this plan?", body: (n ? n + " subscriber(s) keep their plan and their current month. " : "") + "It disappears from /pr and cannot get new subscribers. You can restore it from here or from Trash.", ok: "Remove", danger: true }))) return; must(await sb.from("pr_plans").update({ active: false, deleted_at: new Date().toISOString() }).eq("id", p.id)); await reload(); });
     view._h.pres = (b) => busy(b, async () => { must(await sb.from("pr_plans").update({ deleted_at: null }).eq("id", b.dataset.id)); toast("Restored — it is switched off, turn it on when ready", "ok"); await reload(); });
+    /* custom plan: price it / decline / remove */
+    const byCus = (id) => cust.find((c) => c.id === id);
+    const estHtml = (est) => {
+      const src = { list: "list price", rate: "your usual price", recent: "recent orders", none: "no price yet" };
+      const lines = (est.lines || []).map((l) => `<tr><td>${esc(l.icon || "📣")} ${esc(l.name)}</td><td>${esc(l.qty)}</td><td>${l.unit == null ? `<input class="inp" data-rate="${esc(l.svc)}" inputmode="numeric" maxlength="8" placeholder="৳ each" style="max-width:110px">` : esc(bdt(l.unit))}</td><td><small class="muted">${esc(src[l.source] || l.source)}${l.source === "rate" ? `` : ""}${l.recent_n && l.source !== "recent" ? ` · recent orders avg ${esc(bdt(l.recent_avg))} (${esc(l.recent_n)})` : ""}${l.source === "none" ? `` : ""}</small></td><td style="text-align:right">${l.line == null ? "—" : esc(bdt(l.line))}</td></tr>`).join("");
+      const miss = (est.missing || []).length;
+      const plansL = (est.plans || []).map((p) => `${esc(p.name)} ${esc(bdt(p.price))}${p.ratio ? ` = ${Math.round(p.ratio * 100)}% of list${p.all_priced ? "" : " (some items unpriced)"}` : ""}`).join(" · ");
+      return `<table class="tbl" style="width:100%"><thead><tr><th>Service</th><th>Qty</th><th>Price each</th><th>Based on</th><th style="text-align:right">Total</th></tr></thead><tbody>${lines}</tbody></table>
+        ${miss ? `<div class="msg warn" style="margin:8px 0">Some services have no price yet — type what you would charge in the boxes above and press <b>Recalculate</b>.</div>` : ""}
+        <p class="muted" style="margin:8px 0">Today’s list prices add up to <b>${esc(bdt(est.list_total))}</b>${Number(est.flat_total) ? ` + <b>${esc(bdt(est.flat_total))}</b> for services without a list price` : ""}. Our plans sell at about <b>${Math.round((est.ref_ratio || 1) * 100)}%</b> of list price (${esc(est.ref_basis)}). Your plans now: ${plansL || "—"}.</p>
+        ${est.suggest != null ? `<div class="acts" style="display:flex;flex-wrap:wrap;gap:8px;margin:6px 0"><button type="button" class="b b-line b-sm" data-use="${esc(est.low)}">Lowest ${esc(bdt(est.low))}</button><button type="button" class="b b-orange b-sm" data-use="${esc(est.suggest)}">Suggested ${esc(bdt(est.suggest))}</button><button type="button" class="b b-line b-sm" data-use="${esc(est.high)}">Full list ${esc(bdt(est.high))}</button></div>
+        <p class="muted" style="margin:4px 0">${(est.months || []).map((m) => `${esc(m.months)} months at the suggested price (${esc(m.percent)}% off): <b>${esc(bdt(m.total))}</b>`).join(" · ")}</p>` : ""}`;
+    };
+    view._h.cprice = async (b) => {
+      const c = byCus(b.dataset.id); if (!c) return;
+      let est; try { est = await rpc("admin_custom_estimate", { p_id: c.id, p_rates: null }); } catch (e) { return toast(cerr(e), "err"); }
+      const bk0 = Array.isArray(c.bulk) && c.bulk.length ? c.bulk : (Array.isArray(est.bulk) ? est.bulk : []);
+      const html = `<p style="margin:0 0 8px"><b>${esc(c.req_no)}</b> · ${esc((c.brief || {}).brand || "")} · ${cItems(c)}</p>${c.note ? `<p class="muted" style="margin:0 0 8px">Customer note: “${esc(c.note)}”</p>` : ""}
+        <div id="ce-body">${estHtml(est)}</div><div class="acts" style="margin:6px 0 10px"><button type="button" class="b b-line b-sm" id="ce-re">Recalculate</button></div>
+        <div class="pr-three">${fld("cq-price", "Monthly price to send (৳) *", inp("cq-price", c.status === "quoted" ? c.monthly_price : (est.suggest == null ? "" : est.suggest), 'inputmode="numeric" maxlength="8"'))}${fld("cq-days", "Keep this price for … days", inp("cq-days", est.valid_days || 7, 'inputmode="numeric" maxlength="2"'))}</div>
+        ${fld("cq-bk", "Multi-month discounts", bulkHtml(bk0), "The customer can pay for 1 month, or any of these. Discounts are taken off the monthly price.")}
+        ${fld("cq-note", "Note to the customer (optional)", txt("cq-note", c.quote_note || "", 3, 600))}
+        <label class="chk"><input type="checkbox" id="cq-save"> Remember the prices I typed above for next time</label>`;
+      await dialog({ title: (c.status === "requested" ? "Price " : "Change price of ") + c.req_no, html, wide: true, ok: "Send price to customer",
+        onOpen: (bg) => {
+          bindBulk(bg);
+          const rates = () => { const r = {}; bg.querySelectorAll("#ce-body [data-rate]").forEach((i) => { const n = num(i.value); if (n && Number.isInteger(n) && n > 0) r[i.dataset.rate] = n; }); return r; };
+          bg.addEventListener("click", async (e) => {
+            const u = e.target.closest("[data-use]"); if (u) { e.preventDefault(); bg.querySelector("#cq-price").value = u.dataset.use; return; }
+            if (e.target.closest("#ce-re")) {
+              e.preventDefault(); const keep = rates(), btn = e.target.closest("#ce-re"); btn.disabled = true;
+              try { const e2 = await rpc("admin_custom_estimate", { p_id: c.id, p_rates: keep }); const body = bg.querySelector("#ce-body"); body.innerHTML = estHtml(e2); Object.keys(keep).forEach((k) => { const i = body.querySelector(`[data-rate="${k}"]`); if (i) i.value = keep[k]; }); if (e2.suggest != null && c.status !== "quoted") bg.querySelector("#cq-price").value = e2.suggest; }
+              catch (er) { toast(cerr(er), "err"); } btn.disabled = false;
+            }
+          });
+        },
+        onSave: async (bg) => {
+          const price = num(val(bg, "cq-price")), days = num(val(bg, "cq-days"));
+          if (!Number.isInteger(price) || price < 1 || price > 99999999) throw new Error("Type the monthly price as a whole number (৳).");
+          if (!Number.isInteger(days) || days < 1 || days > 60) throw new Error("Keep the price for 1 to 60 days.");
+          const bulk = readBulk(bg);
+          if (val(bg, "cq-save")) { const r = {}; bg.querySelectorAll("#ce-body [data-rate]").forEach((i) => { const n = num(i.value); if (n && Number.isInteger(n) && n > 0) r[i.dataset.rate] = n; }); if (Object.keys(r).length) must(await sb.from("site_settings").upsert({ key: "pr_custom", value: Object.assign({}, ccfg, { rates: Object.assign({}, ccfg.rates || {}, r) }), updated_at: new Date().toISOString() }, { onConflict: "key" })); }
+          try { await rpc("admin_custom_quote", { p_id: c.id, p: { price, days, bulk, note: val(bg, "cq-note") } }); } catch (er) { throw new Error(cerr(er)); }
+          toast("Price sent — the customer is notified", "ok");
+        } }).then((ok) => ok && reload());
+    };
+    view._h.cdecl = async (b) => {
+      const c = byCus(b.dataset.id); if (!c) return;
+      await dialog({ title: "Decline " + c.req_no, html: `<p class="muted" style="margin:0 0 8px">The customer gets a polite message and can build a new plan. Say what to change (optional).</p>${fld("cd-n", "Note to the customer", txt("cd-n", "", 3, 600))}`, ok: "Decline",
+        onSave: async (bg) => { try { await rpc("admin_custom_decline", { p_id: c.id, p_note: val(bg, "cd-n") }); } catch (er) { throw new Error(cerr(er)); } toast("Declined — the customer is notified", "ok"); } }).then((ok) => ok && reload());
+    };
+    view._h.crem = (b) => busy(b, async () => { const c = byCus(b.dataset.id); if (!(await modal({ title: "Remove this request?", body: c.req_no + " disappears from this list. The customer’s own page is not changed.", ok: "Remove" }))) return; await rpc("admin_custom_set", { p_id: c.id, p: { deleted: true } }); toast("Removed", "ok"); await reload(); });
     /* payments */
     view._h.pverify = (b) => busy(b, async () => { const q = pers.find((x) => x.id === b.dataset.id); if (!(await modal({ title: "Verify this payment?", body: `${bdt(q.price)} · TrxID ${q.trx_id || "—"}. The month starts now and the subscriber is notified.`, ok: "Verify" }))) return; await rpc("admin_sub_verify", { p_period: q.id, p_ok: true, p_note: null }); toast("Verified — subscription is active", "ok"); await reload(); });
     view._h.preject = (b) => { const q = pers.find((x) => x.id === b.dataset.id); dialog({ title: "Reject this payment", ok: "Reject", html: `<p class="muted">${esc(bdt(q.price))} · TrxID ${esc(q.trx_id || "—")}</p>${fld("rj-n", "Reason shown to the subscriber", txt("rj-n", "", 3, 300), "e.g. TrxID not found in bKash — please send it again")}`, onSave: async (bg) => { await rpc("admin_sub_verify", { p_period: q.id, p_ok: false, p_note: val(bg, "rj-n") || null }); } }).then((ok) => ok && (toast("Rejected — the subscriber is told", "ok"), reload())); };
