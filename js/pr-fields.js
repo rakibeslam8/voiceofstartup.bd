@@ -21,7 +21,7 @@
     article_link: ["রেফারেন্স লিংক", "Reference link", "url", "https://", "https://"],
     keywords: ["কিওয়ার্ড (ঐচ্ছিক)", "Keywords (optional)", "text", "কমা দিয়ে লিখুন", "Separate with commas"],
     concept: ["ভিডিওর আইডিয়া / কনসেপ্ট", "Video idea / concept", "textarea", "কী দেখাতে চান, কী বলতে চান", "What to show and say"],
-    footage: ["ফুটেজ", "Footage", "select", "", "", [["vosb", "VOSB শুট করবে", "VOSB shoots it"], ["client", "আমি ফুটেজ দেব", "I provide the footage"], ["mix", "দুটোই", "A mix of both"]]],
+    footage: ["ফুটেজ", "Footage", "select", "", "", [["vosb", "VOSB শুট করবে", "VOSB shoots it", 1], ["client", "আমি ফুটেজ দেব", "I provide the footage"], ["mix", "দুটোই", "A mix of both"]]],
     duration: ["আনুমানিক দৈর্ঘ্য", "Approx. length", "select", "", "", [["15-30s", "১৫–৩০ সেকেন্ড", "15–30 sec"], ["30-60s", "৩০–৬০ সেকেন্ড", "30–60 sec"], ["60-90s", "৬০–৯০ সেকেন্ড", "60–90 sec"]]],
     location: ["লোকেশন", "Location", "text", "যেমন: ঢাকা, গুলশান", "e.g. Dhaka, Gulshan"],
     budget: ["আপনার বাজেট (ঐচ্ছিক)", "Your budget (optional)", "text", "যেমন: ৳২০,০০০", "e.g. ৳20,000"],
