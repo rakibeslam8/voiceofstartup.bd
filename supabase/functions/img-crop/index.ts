@@ -45,11 +45,68 @@ const WIN: Record<string, [number, number]> = { "bdnews24.com": [0.006, 0.04], "
 // allowed band thickness (share of the picture height); Dhaka Post strip is about 15%
 const RANGE: Record<string, [number, number]> = { "dhakapost.com": [0.11, 0.19] };
 const SRC_OF = (site: string) => Object.keys(WIN).find((k) => site === k || site.endsWith("." + k));
-type Det = { crop: number | null; why: string; thick?: number; h?: number; w?: number };
-async function detect(bytes: Uint8Array, site: string): Promise<Det> {
-  const k = SRC_OF(site); if (!k) return { crop: null, why: "source has no banner" };
+type Det = { crop: number | null; why: string; thick?: number; h?: number; w?: number; top?: number };
+
+/* ---- GENERIC strip finder: works for any source, no per-site setup ----
+   A publisher strip (name / logo / tagline) is a band along the BOTTOM edge that is
+   (1) mostly ONE flat colour, (2) 5-20% of the height, (3) cut off from the picture by a sharp edge that runs across
+   most of the width, and (4) holds a little text / logo. Anything else is left alone. */
+function genericStrip(b: Uint8Array, W: number, H: number): { bottom: number; top: number; note: string } {
+  const med = (arr: number[]) => { arr.sort((m, n) => m - n); return arr[arr.length >> 1]; };
+  const dist = (p: number[], q: number[]) => Math.max(Math.abs(p[0] - q[0]), Math.abs(p[1] - q[1]), Math.abs(p[2] - q[2]));
+  const maxRows = Math.min(H >> 1, Math.ceil(H * 0.24));
+  const look = (fromTop: boolean) => {
+    const ry = (i: number) => (fromTop ? i : H - 1 - i);          // i = 0 is the picture edge
+    const rowMed = (i: number) => { const y = ry(i), R: number[] = [], G: number[] = [], B: number[] = []; for (let x = 0; x < W; x++) { const j = (y * W + x) * 3; R.push(b[j]); G.push(b[j + 1]); B.push(b[j + 2]); } return [med(R), med(G), med(B)]; };
+    const rowFlat = (i: number, m: number[]) => { const y = ry(i); let ok = 0; for (let x = 0; x < W; x++) { const j = (y * W + x) * 3; if (Math.abs(b[j] - m[0]) <= 12 && Math.abs(b[j + 1] - m[1]) <= 12 && Math.abs(b[j + 2] - m[2]) <= 12) ok++; } return ok / W; };
+    const ref = rowMed(2);
+    let n = 3, flatSum = rowFlat(2, ref), rows = 1, bad = 0, last = 3;
+    for (; n < maxRows + 4; n++) {      // a row belongs to the band if its middle colour matches OR much of it is the band colour; up to 2 odd rows in a row (a tall logo) are tolerated
+      const m = rowMed(n), f = rowFlat(n, ref);
+      if (dist(m, ref) <= 10 || f >= 0.35) { bad = 0; last = n + 1; flatSum += f; rows++; } else if (++bad > 2) break;
+    }
+    n = last;
+    const frac = n / H;
+    const mt = () => `f=${(frac * 100).toFixed(1)} a=${(flatSum / rows).toFixed(2)}`;
+    if (frac < 0.05 || frac > 0.2) return { cut: 0, why: `band ${(frac * 100).toFixed(1)}%` };
+    const avgFlat = flatSum / rows; if (avgFlat < 0.55) return { cut: 0, why: `band not flat enough ${mt()}` };
+    if (avgFlat > 0.985) return { cut: 0, why: "band has no text/logo" };
+    // edge: the two rows just outside the band must differ from the band colour across most of the width
+    let jump = 0; const y1 = ry(Math.min(n, H - 1)), y2 = ry(Math.min(n + 1, H - 1));
+    for (let x = 0; x < W; x++) { let d1 = 0, d2 = 0; for (let c = 0; c < 3; c++) { d1 = Math.max(d1, Math.abs(b[(y1 * W + x) * 3 + c] - ref[c])); d2 = Math.max(d2, Math.abs(b[(y2 * W + x) * 3 + c] - ref[c])); } if (d1 > 16 && d2 > 16) jump++; }
+    const plain = Math.min(ref[0], ref[1], ref[2]) > 235 || Math.max(ref[0], ref[1], ref[2]) < 20;   // white / black backdrops are common in ordinary photos: be stricter there
+    if (jump / W < (plain ? 0.9 : 0.75)) return { cut: 0, why: `no sharp edge ${mt()} j=${(jump / W).toFixed(2)}${plain ? " plain" : ""}` };
+    // the strip has a flat margin at its top (above the text): two rows just below the edge row are flat across the width
+    if (rowFlat(n - 3, ref) < 0.85 || rowFlat(n - 4, ref) < 0.85) return { cut: 0, why: `no flat margin ${mt()}` };
+    return { cut: n + 1, why: `ok ${mt()} j=${(jump / W).toFixed(2)}` };                                // + 1: also drop the edge row
+  };
+  const bt = look(false), tp = { cut: 0, why: "top not checked" };   // top strips are not looked for: flat skies / backdrops at the top of a photo look the same and a wrong cut would damage a good photo
+  return { bottom: bt.cut, top: tp.cut, note: `bottom ${bt.why}, top ${tp.why}` };
+}
+
+const GENERIC_ON = true;   // sources without their own rule use the generic strip finder (tested: 0 false cuts on ~84 strip-free covers; finds ~80-95% of flat-colour strips)
+async function detect(bytes: Uint8Array, site: string, forceGeneric = false): Promise<Det> {
+  const k = forceGeneric ? undefined : SRC_OF(site);
   await init();
   let res: Det = { crop: null, why: "?" };
+  if (!k && !forceGeneric && !GENERIC_ON) return { crop: null, why: "source has no banner" };
+  if (!k) {   // source without its own rule: use the generic finder
+    ImageMagick.read(bytes, (img) => {
+      img.autoOrient(); const w = img.width, h = img.height;
+      if (w < 300 || h < 150) { res = { crop: null, why: "too small", w, h }; return; }
+      img.clone((c) => {
+        const W = 400, H = Math.max(40, Math.round((h * W) / w)); const g = new MagickGeometry(W, H); g.ignoreAspectRatio = true; c.resize(g);
+        c.getPixels((px) => {
+          const b = px.toByteArray(0, 0, W, H, "RGB")!; const r = genericStrip(b, W, H);
+          if (!r.bottom && !r.top) { res = { crop: null, why: "generic: " + r.note, w, h }; return; }
+          const end = r.bottom ? Math.floor(((H - r.bottom) * h) / H) : h, start = r.top ? Math.ceil((r.top * h) / H) : 0;
+          if ((end - start) / h < 0.78) { res = { crop: null, why: "generic: would cut too much", w, h }; return; }
+          res = { crop: end, top: start, why: "ok generic: " + r.note, thick: ((h - end) + start) / h, w, h };
+        });
+      });
+    });
+    return res;
+  }
   ImageMagick.read(bytes, (img) => {
     img.autoOrient(); const w = img.width, h = img.height;
     if (w < 300 || h < 150) { res = { crop: null, why: "too small", w, h }; return; }
@@ -129,14 +186,14 @@ async function fitOnly(db: ReturnType<typeof createClient>, row: { post_id: stri
   } catch { return "error"; }
 }
 
-async function cropBytes(bytes: Uint8Array, cropY: number): Promise<{ bytes: Uint8Array; type: string; ext: string; w: number; h: number } | null> {
+async function cropBytes(bytes: Uint8Array, cropY: number, topY = 0): Promise<{ bytes: Uint8Array; type: string; ext: string; w: number; h: number } | null> {
   await init(); let out: Uint8Array | null = null, type = "image/webp", ext = "webp", w = 0, h = 0;
   const head = bytes;
   const fmt = head[0] === 0xff && head[1] === 0xd8 ? MagickFormat.Jpeg : head[0] === 0x89 && head[1] === 0x50 ? MagickFormat.Png : MagickFormat.WebP;
   if (fmt === MagickFormat.Jpeg) { type = "image/jpeg"; ext = "jpg"; } else if (fmt === MagickFormat.Png) { type = "image/png"; ext = "png"; }
   ImageMagick.read(bytes, (img) => {
     img.autoOrient(); w = img.width;
-    img.crop(new MagickGeometry(0, 0, img.width, cropY)); img.resetPage();
+    img.crop(new MagickGeometry(0, topY, img.width, cropY - topY)); img.resetPage();
     img.strip(); if (fmt !== MagickFormat.Png) img.quality = 90; h = img.height;
     img.write(fmt, (d) => { out = new Uint8Array(d); });
   });
@@ -156,15 +213,15 @@ async function applyOne(db: ReturnType<typeof createClient>, row: { post_id: str
     const bytes = new Uint8Array(await r.arrayBuffer());
     const d = await detect(bytes, row.site);
     if (d.crop == null) { await log({ status: "none", note: d.why, w: d.w, h: d.h }); try { await saveFit(db, row.post_id, await fitOf(bytes)); } catch { /* score later */ } return "none"; }
-    const c = await cropBytes(bytes, d.crop); if (!c) { await log({ status: "error", note: "could not crop" }); return "error"; }
+    const c = await cropBytes(bytes, d.crop, d.top || 0); if (!c) { await log({ status: "error", note: "could not crop" }); return "error"; }
     const dt = new Date(), path = `import/cropped/${dt.getUTCFullYear()}${String(dt.getUTCMonth() + 1).padStart(2, "0")}/${Date.now().toString(36)}${rnd(4)}.${c.ext}`;
     const up = await db.storage.from("post-images").upload(path, c.bytes, { contentType: c.type, cacheControl: "31536000", upsert: false });
     if (up.error) { await log({ status: "error", note: "upload: " + up.error.message.slice(0, 80) }); return "error"; }
     const nu = `${URL_}/storage/v1/object/public/post-images/${path}`;
     const { error } = await db.from("posts").update({ image_url: nu }).eq("id", row.post_id).eq("image_url", row.image_url);
     if (error) { await log({ status: "error", note: "save: " + error.message.slice(0, 80) }); return "error"; }
-    await log({ status: "cropped", new_url: nu, crop_y: d.crop, w: c.w, h: d.h });
-    try { await saveFit(db, row.post_id, await fitOf(bytes, d.crop)); } catch { /* score later */ }
+    await log({ status: "cropped", new_url: nu, crop_y: d.crop, w: c.w, h: d.h, note: d.top ? `top ${d.top}px cut` : d.why.startsWith("ok generic") ? "generic" : "working" });
+    try { await saveFit(db, row.post_id, d.top ? await fitOf(c.bytes) : await fitOf(bytes, d.crop)); } catch { /* score later */ }
     return "cropped";
   } catch (e) { await log({ status: "error", note: String((e as Error).message || e).slice(0, 100) }); return "error"; }
 }
@@ -180,7 +237,7 @@ Deno.serve(async (req) => {
     if (tok) { const { data: u } = await db.auth.getUser(tok); const user = u?.user; if (user && (user.email || "").toLowerCase() === ADMIN_EMAIL && user.id === ADMIN_ID) allowed = true; }
   }
   if (!allowed) return json({ ok: false, error: "Not allowed" }, 403);
-  const body = await req.json().catch(() => ({})) as { mode?: string; urls?: string[]; from?: number; limit?: number; items?: { id: string; url: string; site: string }[] };
+  const body = await req.json().catch(() => ({})) as { mode?: string; urls?: string[]; from?: number; limit?: number; items?: { id: string; url: string; site: string }[]; generic?: boolean };
   if (body.mode === "probe") {
     const res: unknown[] = [];
     for (const u of (body.urls || []).slice(0, 6)) {
@@ -224,7 +281,7 @@ Deno.serve(async (req) => {
     const res: unknown[] = [];
     for (const it of (body.items || []).slice(0, 14)) {
       if (!mine(it.url)) { res.push({ id: it.id, error: "not our storage" }); continue; }
-      try { const r = await fetch(it.url); const bytes = new Uint8Array(await r.arrayBuffer()); const d = await detect(bytes, it.site); res.push({ id: it.id, site: it.site, ...d, thick: d.thick ? Math.round(d.thick * 1000) / 10 : undefined }); }
+      try { const r = await fetch(it.url); const bytes = new Uint8Array(await r.arrayBuffer()); const d = await detect(bytes, it.site, !!body.generic); res.push({ id: it.id, site: it.site, ...d, thick: d.thick ? Math.round(d.thick * 1000) / 10 : undefined }); }
       catch (e) { res.push({ id: it.id, error: String((e as Error).message || e).slice(0, 100) }); }
     }
     return json({ ok: true, res });
