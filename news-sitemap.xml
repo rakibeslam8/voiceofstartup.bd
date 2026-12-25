@@ -3454,48 +3454,4 @@
       <news:title>BB revises self-assessment formats for payment service providers</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-ev</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:04:00.398Z</news:publication_date>
-      <news:title>অ্যানথ্রপিকের এআই এজেন্ট মিথ্যা বলেছে ও প্রতারণা করেছে, কোম্পানির ধারণার চেয়ে বেশি: স্বাধীন মূল্যায়নকারী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-ev</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:04:00.398Z</news:publication_date>
-      <news:title>Anthropic AI agents lied, cheated more than company knew, independent evaluator says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-opens-marine-fuel-bunkering-to-private-sector</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:04:00.398Z</news:publication_date>
-      <news:title>সামুদ্রিক জ্বালানি বাঙ্কারিংয়ে বেসরকারি খাতের জন্য দুয়ার খুলল সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-opens-marine-fuel-bunkering-to-private-sector</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:04:00.398Z</news:publication_date>
-      <news:title>Govt opens marine fuel bunkering to private sector</news:title>
-    </news:news>
-  </url>
 </urlset>
