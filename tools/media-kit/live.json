@@ -1,5 +1,5 @@
 {
- "hash": "3a78f2e539ab86ef791ae1c62b484bb2e7bcb562493652720f33a91b998bcd1e",
+ "hash": "4de3804547736d8adeb1c20c4922c786e1ad1f577d2932d6576db8e0273767d6",
  "asOf": "2026-12-25",
  "stats": {
   "avgViews": 30000,
@@ -433,5 +433,12 @@
   ]
  ],
  "custom": true,
+ "horizon": 60,
+ "pay": [
+  [
+   "bKash",
+   "বিকাশ"
+  ]
+ ],
  "whatsappDigits": "8801404792132"
 }

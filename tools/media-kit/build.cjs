@@ -88,7 +88,7 @@ const DATA = {
    It overrides the matching parts of DATA above; the Meta audience page and the first-party reader numbers stay as written above. */
 try {
   const live = JSON.parse(fs.readFileSync(path.join(__dirname, "live.json"), "utf8"));
-  for (const k of ["stats", "work", "svc", "plans", "plansIntro", "plansRules", "custom", "asOf"]) if (live[k] !== undefined) DATA[k] = live[k];
+  for (const k of ["stats", "work", "svc", "plans", "plansIntro", "plansRules", "custom", "horizon", "pay", "asOf"]) if (live[k] !== undefined) DATA[k] = live[k];
   if (live.whatsappDigits) {
     const d = live.whatsappDigits, loc = d.startsWith("880") ? d.slice(3) : d;
     DATA.whatsapp = { wa: d, show: "+880 " + loc.slice(0, 4) + "-" + loc.slice(4) };
@@ -278,6 +278,14 @@ const CUST = {
   en: ["Build your own monthly plan", "Not the right fit? Choose any of our services and how many you need each month. Our team prices exactly what you chose and you pay for 1, 3, 6 or 12 months — longer terms come with a discount. Start at www.voiceofstartup.bd/pr."],
   bn: ["নিজের মতো করে মাসিক প্ল্যান বানান", "প্যাকেজগুলো না মিললে আমাদের যেকোনো সেবা বেছে নিন, প্রতি মাসে কয়টি লাগবে ঠিক করুন। আপনার বাছাই অনুযায়ী আমাদের টিম দাম ঠিক করে জানাবে; ১, ৩, ৬ বা ১২ মাসের জন্য পেমেন্ট করা যায় — বেশি মাসে ছাড় আছে। শুরু করুন www.voiceofstartup.bd/pr থেকে।"],
 };
+/* booking steps follow the live calendar horizon and the payment methods that are switched on */
+{
+  const pay = DATA.pay && DATA.pay.length ? DATA.pay : [["bKash", "বিকাশ"]];
+  const payEn = pay.map((x) => x[0]).join(" / "), payBn = pay.map((x) => x[1]).join(" / ");
+  const H = DATA.horizon;
+  M.en.how = ["Pick a service", "Choose a publish date on the booking calendar" + (H ? ` (up to ${H} days ahead)` : ""), "Send your brief", `Pay with ${payEn} — we publish and share the link in “My orders”`];
+  M.bn.how = ["একটি সেবা বেছে নিন", "বুকিং ক্যালেন্ডার থেকে প্রকাশের তারিখ নিন" + (H ? ` (সর্বোচ্চ ${bnDig(H)} দিন আগে পর্যন্ত)` : ""), "আপনার ব্রিফ পাঠান", `${payBn} দিয়ে পেমেন্ট করুন — আমরা প্রকাশ করে “আমার অর্ডার”-এ লিংক দেব`];
+}
 const TOTAL = 7;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 

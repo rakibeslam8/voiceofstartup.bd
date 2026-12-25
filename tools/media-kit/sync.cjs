@@ -8,13 +8,15 @@
  *
  * Not synced (not public, they come from Meta screenshots / private analytics): the Meta audience page, first-party reader counts, top-5 articles.
  *
- * Usage:  node tools/media-kit/sync.cjs
+ * Usage:  node tools/media-kit/sync.cjs            (writes live.json when /pr changed)
+ *         node tools/media-kit/sync.cjs --check    (writes nothing; used by the 5-minute site build to start a kit rebuild at once)
  * Prints "changed=true|false" (and appends it to $GITHUB_OUTPUT). live.json is rewritten only when the facts really changed,
  * so the PDFs are rebuilt (and a commit made) only when something changed on /pr.
  */
 const fs = require("fs"), path = require("path"), vm = require("vm"), crypto = require("crypto");
 const ROOT = path.resolve(__dirname, "..", "..");
 const OUT = path.join(__dirname, "live.json");
+const CHECK = process.argv.includes("--check"); /* only report whether /pr changed; write nothing */
 
 const sandbox = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, "js/config.js"), "utf8"), sandbox);
@@ -29,21 +31,27 @@ async function rpc(name) {
   return r.json();
 }
 
-/* the "how many per day" column is not in the public data: known services keep their caps, new ones get a sensible default */
-const CAP = {
-  article: ["Up to 10 per day", "প্রতিদিন ১০টি পর্যন্ত"], post: ["1 per day", "প্রতিদিন ১টি"], reel: ["1 per day", "প্রতিদিন ১টি"], combo: ["1 per day", "প্রতিদিন ১টি"],
-  funding_listing: ["Apply online", "অনলাইনে আবেদন"],
-};
+const bnDig = (x) => String(x).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
+/* "how many per day" column: the booking caps come from get_pr_slots (the same caps the /pr calendar enforces) */
+function capText(s, groups) {
+  const price = num(s.price), g = s.slot_group && groups && groups[s.slot_group];
+  if (!price) return ["On request", "অনুরোধে"];
+  if (g && g.cap) return g.cap === 1 ? ["1 per day", "প্রতিদিন ১টি"] : [`Up to ${g.cap} per day`, `প্রতিদিন ${bnDig(g.cap)}টি পর্যন্ত`];
+  return s.key === "funding_listing" ? ["Apply online", "অনলাইনে আবেদন"] : ["Order online", "অনলাইনে অর্ডার"];
+}
+const PAY = { bkash: ["bKash", "বিকাশ"], nagad: ["Nagad", "নগদ"], rocket: ["Rocket", "রকেট"], upay: ["Upay", "উপায়"], tap: ["Tap", "ট্যাপ"], cellfin: ["CellFin", "সেলফিন"] };
 const num = (x) => (x == null || x === "" || Number(x) <= 0 ? null : Number(x));
 const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
 
 (async () => {
   const pub = await rpc("get_pr_public"), pl = await rpc("get_pr_plans");
+  let slots = null; try { slots = await rpc("get_pr_slots"); } catch (e) { console.log("get_pr_slots not available — using defaults"); }
+  const groups = (slots && slots.groups) || null;
   const services = (pub && pub.services) || [], plans = (pl && pl.plans) || [], st = (pub && pub.page && pub.page.stats) || {}, cfg = (pl && pl.settings) || {};
   if (!services.length || !plans.length) throw new Error("empty PR data (services " + services.length + ", plans " + plans.length + ") — keeping the old kit");
 
   const svc = services.map((s) => {
-    const price = num(s.price), cap = CAP[s.key] || (price ? ["Book online", "অনলাইনে বুক করুন"] : ["On request", "অনুরোধে"]);
+    const price = num(s.price), cap = capText(s, groups);
     return { k: s.key, price, en: [clean(s.name_en), clean(s.desc_en), cap[0]], bn: [clean(s.name_bn || s.name_en), clean(s.desc_bn || s.desc_en), cap[1]] };
   });
   const have = new Set(svc.map((s) => s.k));
@@ -69,6 +77,8 @@ const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
     plansIntro: [clean(cfg.intro_en), clean(cfg.intro_bn || cfg.intro_en)],
     plansRules: (cfg.rules_en || []).map((r, i) => [clean(r), clean((cfg.rules_bn || [])[i] || r)]),
     custom: !!(pl.custom && pl.custom.enabled),
+    horizon: groups ? Math.max(0, ...Object.values(groups).map((g) => Number(g.horizon) || 0)) || null : null,
+    pay: Object.entries((pub && pub.methods) || {}).filter(([k, v]) => v && v.enabled && PAY[k]).map(([k]) => PAY[k]),
   };
   const wa = String((pub.page && pub.page.whatsapp) || "").replace(/\D/g, "");
   if (wa.length >= 10) out.whatsappDigits = wa;
@@ -76,7 +86,7 @@ const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
   const hash = crypto.createHash("sha256").update(JSON.stringify(out)).digest("hex");
   let old = null; try { old = JSON.parse(fs.readFileSync(OUT, "utf8")); } catch (e) { /* first run */ }
   const changed = !old || old.hash !== hash;
-  if (changed) {
+  if (changed && !CHECK) {
     /* date the kit shows as "as of": the day the PR facts last changed (Dhaka time) */
     const asOf = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Dhaka", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
     fs.writeFileSync(OUT, JSON.stringify(Object.assign({ hash, asOf }, out), null, 1) + "\n");

@@ -55,6 +55,22 @@ jobs:
             echo "No changes."
           fi
 
+      - name: Media kit - if the PR page changed, start the PDF rebuild now (never blocks this chain)
+        if: always()
+        continue-on-error: true
+        run: |
+          out=$(node tools/media-kit/sync.cjs --check) || { echo "$out"; exit 0; }
+          echo "$out"
+          echo "$out" | grep -q "changed=true" || exit 0
+          # do not pile up runs: skip when a kit run is queued/running, or the last one failed less than an hour ago
+          last=$(gh run list --workflow media-kit.yml --limit 1 --json status,conclusion,createdAt --jq '.[0] // empty')
+          if [ -n "$last" ]; then
+            st=$(echo "$last" | jq -r .status); co=$(echo "$last" | jq -r '.conclusion // ""'); at=$(echo "$last" | jq -r .createdAt)
+            if [ "$st" != "completed" ]; then echo "A kit run is already going."; exit 0; fi
+            if [ "$co" = "failure" ] && [ $(( $(date +%s) - $(date -d "$at" +%s) )) -lt 3600 ]; then echo "Last kit run failed less than an hour ago - waiting."; exit 0; fi
+          fi
+          gh workflow run media-kit.yml --ref main -f force=true
+
       - name: Start the weekly backup if it is overdue (no attempt for 8 days, none in the last 6 hours)
         if: always()
         continue-on-error: true
