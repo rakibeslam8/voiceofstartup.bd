@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:36:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:47:00 GMT</lastBuildDate>
+    <item>
+      <title>ইআরএফের নতুন সভাপতি রাশিদুল ইসলাম, সা. সম্পাদক মিজানুর রহমান</title>
+      <link>https://www.voiceofstartup.bd/read/post-my37kjxzjoi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my37kjxzjoi</guid>
+      <pubDate>Fri, 25 Dec 2026 16:47:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আজ রাজধানীর পুরানা পল্টনে সংগঠনের নিজস্ব কার্যালয়ে দ্বিবার্ষিক সভা শেষে ২০২৭-২৮ মেয়াদের পরিচালনা পর্ষদের নির্বাচন অনুষ্ঠিত হয়।</description>
+    </item>
     <item>
       <title>হারানো হাত বা পায়ে রোগী ব্যথা পায় কেন, চিকিৎসা কী</title>
       <link>https://www.voiceofstartup.bd/read/post-my33aajnjy7</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 08:33:03 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>দক্ষিণ কোরিয়ার কাস্টমস সার্ভিস জানিয়েছে, কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহার করে চালানো সন্দেহে একটি সাইবার হামলায় ভ্রমণকারীদের অনলাইন ঘোষণা ব্যবস্থার প্রায় ৮ লাখ ৬০ হাজার মানুষের ব্যক্তিগত তথ্য ফাঁস হয়েছে।</description>
-    </item>
-    <item>
-      <title>লিথিয়াম-আয়ন ব্যাটারি কেন বেশি কার্যকর</title>
-      <link>https://www.voiceofstartup.bd/read/why-are-lithium-ion-batteries-more-efficient</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/why-are-lithium-ion-batteries-more-efficient</guid>
-      <pubDate>Fri, 25 Dec 2026 08:32:09 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>স্মার্টফোন, ল্যাপটপ, ট্যাবলেটসহ নানা ইলেকট্রনিক যন্ত্রে এখন লিথিয়াম-আয়ন ব্যাটারি ব্যবহার করা হয়।</description>
     </item>
   </channel>
 </rss>

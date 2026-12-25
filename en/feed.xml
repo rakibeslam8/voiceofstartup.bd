@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:36:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:47:00 GMT</lastBuildDate>
+    <item>
+      <title>S M Rashidul Islam elected ERF president, Mizanur Rahman general secretary</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-my37kjxzjoi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my37kjxzjoi</guid>
+      <pubDate>Fri, 25 Dec 2026 16:47:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The Economic Reporters Forum held its board election for the 2027-28 term on Friday, following its biennial meeting at its office in Purana Paltan, Dhaka.</description>
+    </item>
     <item>
       <title>Why Amputees Feel Pain in a Limb That Is No Longer There, and How It Is Treated</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my33aajnjy7</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 08:33:03 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>South Korea says suspected AI hack exposes data of 860,000 travellers</description>
-    </item>
-    <item>
-      <title>Why lithium-ion batteries work so well</title>
-      <link>https://www.voiceofstartup.bd/en/read/why-are-lithium-ion-batteries-more-efficient</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/why-are-lithium-ion-batteries-more-efficient</guid>
-      <pubDate>Fri, 25 Dec 2026 08:32:09 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Lithium-ion batteries now power devices from smartphones and laptops to tablets.</description>
     </item>
   </channel>
 </rss>
