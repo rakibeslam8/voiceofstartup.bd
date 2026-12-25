@@ -3322,26 +3322,4 @@
       <news:title>Beximco&#39;s sukuk-funded Teesta Solar earns Tk2,090cr from power sales, pays Tk1,428cr in coupons</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/cenbank-seeks-banks-cyberattack-loss-details-gives-two-days-to-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:03:00.171Z</news:publication_date>
-      <news:title>সাইবার হামলায় ক্ষতির বিবরণ চেয়েছে বাংলাদেশ ব্যাংক, প্রতিবেদন দিতে সময় দুই দিন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/cenbank-seeks-banks-cyberattack-loss-details-gives-two-days-to-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:03:00.171Z</news:publication_date>
-      <news:title>Cenbank seeks banks’ cyberattack loss details, gives two days to report</news:title>
-    </news:news>
-  </url>
 </urlset>
