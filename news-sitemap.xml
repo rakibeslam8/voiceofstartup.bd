@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/household-budgets-strained-as-food-prices-remain-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:34:00.131Z</news:publication_date>
+      <news:title>খাদ্যের দাম বেশি থাকার কারণে পরিবারের বাজেট চাপা পড়ে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/household-budgets-strained-as-food-prices-remain-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:34:00.131Z</news:publication_date>
+      <news:title>Household budgets strained as food prices remain high</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my37kjxzjoi</loc>
     <news:news>
       <news:publication>
@@ -3078,28 +3100,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T19:37:00.145Z</news:publication_date>
       <news:title>S&amp;P downgrades Nvidia credit rating over Huang scandal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/38-more-garment-factories-get-rsc-safety-recognition</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:32:00.221Z</news:publication_date>
-      <news:title>আরও ৩৮ পোশাক কারখানা পেল আরএসসির নিরাপত্তা স্বীকৃতি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/38-more-garment-factories-get-rsc-safety-recognition</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:32:00.221Z</news:publication_date>
-      <news:title>38 more garment factories get RSC safety recognition</news:title>
     </news:news>
   </url>
 </urlset>

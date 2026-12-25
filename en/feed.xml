@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:47:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:34:00 GMT</lastBuildDate>
+    <item>
+      <title>Household budgets strained as food prices remain high</title>
+      <link>https://www.voiceofstartup.bd/en/read/household-budgets-strained-as-food-prices-remain-high</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/household-budgets-strained-as-food-prices-remain-high</guid>
+      <pubDate>Fri, 25 Dec 2026 19:34:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Vegetables, fish and meat continue to strain household budgets.</description>
+    </item>
     <item>
       <title>S M Rashidul Islam elected ERF president, Mizanur Rahman general secretary</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my37kjxzjoi</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 10:32:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The Cabinet Committee on Government Purchase has recommended importing fuel oil from several countries under G2G deals, plus 100,000 tonnes of diesel from India, for January–June 2027.</description>
-    </item>
-    <item>
-      <title>South Korea says suspected AI hack exposes data of 860,000 travellers</title>
-      <link>https://www.voiceofstartup.bd/en/read/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers</guid>
-      <pubDate>Fri, 25 Dec 2026 08:33:03 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>South Korea says suspected AI hack exposes data of 860,000 travellers</description>
     </item>
   </channel>
 </rss>
