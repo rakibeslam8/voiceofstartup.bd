@@ -767,3 +767,7 @@ html[data-theme="dark"] .pr-cstep, .dark .pr-cstep { background: rgba(255, 122, 
 .pr-qchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
 .pr-qchip { padding: 6px 12px; border: 1.5px solid var(--line, #e3e6ee); border-radius: 999px; font-size: .88rem; }
 .pr-qchip em { color: #0a7a3d; font-style: normal; font-weight: 700; }
+
+/* dark mode: the selected service chip must stay orange (the dark card rule above would otherwise paint it like the others) */
+html[data-theme="dark"] .pr-chip[aria-selected="true"] { background: var(--orange); border-color: var(--orange); color: #fff; }
+html[data-theme="dark"] .pr-chip:not([aria-selected="true"]):hover { border-color: var(--orange); color: #ffa066; }
