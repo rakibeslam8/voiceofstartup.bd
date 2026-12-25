@@ -480,14 +480,14 @@
   /* the wide "Build your own plan" card under the three plans */
   function customBand() {
     if (!S.ccfg || !S.ccfg.enabled) return "";
-    const { T } = P(), open = custOpen(), alive = custAlive();
-    const btn = alive ? `<a class="btn btn-outline" href="#subs">✓ ${T("চালু আছে — দেখুন", "You have this — manage")}</a>`
-      : open ? `<a class="btn btn-outline" href="#subs">${T("আমার অনুরোধ দেখুন", "View my request")}</a>`
-      : `<button type="button" class="btn btn-orange" data-sub-act="cust-go">${T("আমার প্ল্যান বানাব", "Build my plan")}</button>`;
-    const li = (bn, en) => `<li class="perk"><i aria-hidden="true">✓</i><span>${T(bn, en)}</span></li>`;
-    return `<article class="pr-custom" id="custom-plan"><div class="pr-custom-h"><span class="pr-ic" aria-hidden="true">🧩</span><div><span class="pr-badge">${T("আপনার মতো করে", "Made for you")}</span><h3>${T("কাস্টম প্ল্যান", "Custom plan")}</h3><p>${T("আমাদের যেকোনো সেবা বেছে নিন — প্রতি মাসে যতগুলো দরকার।", "Choose any of our services and how many you need each month.")}</p></div></div>
-      <ul class="pr-plan-items">${li("আপনার বাছাই অনুযায়ী আমরা মাসিক দাম জানাব — এখন কিছু দিতে হবে না", "We send a monthly price for exactly your pick — nothing to pay now")}${li("এক মাস, অথবা ৩, ৬ বা ১২ মাস একসাথে — যেটা আপনার সুবিধা", "Pay for 1 month, or 3, 6 or 12 months at once — your choice")}${li("অন্য প্ল্যানের মতোই আসল ক্যালেন্ডারে তারিখ বেছে নিন", "Pick dates on the real calendar, like every plan")}</ul>
-      <div class="pr-custom-a"><div class="pr-price q"><b>${T("আপনার জন্য কোটেশন", "A quote made for you")}</b></div>${btn}</div></article>`;
+    const { T, esc } = P(), open = custOpen(), alive = custAlive();   // the card text is English in both languages, like the plan names (Pro, Premium)
+    const btn = alive ? `<a class="btn btn-outline" href="#subs">✓ You have this plan — manage</a>`
+      : open ? `<a class="btn btn-outline" href="#subs">View my request</a>`
+      : `<button type="button" class="btn btn-orange" data-sub-act="cust-go">Build my plan</button>`;
+    const li = (t) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(t)}</span></li>`;
+    return `<article class="pr-custom" id="custom-plan"><div class="pr-custom-h"><span class="pr-ic" aria-hidden="true">🧩</span><div><span class="pr-badge">Made for you</span><h3>Custom plan</h3><p>Not the right fit? Design your own monthly plan. Choose any of our services, set how many you need each month, and we will price it for you.</p></div></div>
+      <ul class="pr-plan-items">${li("Every service we offer is available — pick only what your brand needs")}${li("No payment to start: send your selection and our team prepares a monthly price for it")}${li("Your price is shared only after our team approves it — you are notified by e-mail and in the app, with a direct link to pay")}${li("Pay for 1 month, or 3, 6 or 12 months at once with a multi-month discount")}${li("Same benefits as every plan: real calendar scheduling, usage tracking and simple renewal")}</ul>
+      <div class="pr-custom-a"><div class="pr-price q"><b>Priced for your needs</b></div>${btn}</div></article>`;
   }
 
   /* ----- a request / quote card inside My subscription ----- */
