@@ -218,5 +218,17 @@
     return res.json();
   }
 
-  window.VOSB_API = { configured, normalize, listPosts, listOlder, listByCat, searchPosts, getPost, trackView, trackShare, trackVisit, trackApp, listAds, cachedAds, adImpression, adClick, subscribe, unsubscribe };
+  /* "stop mail from us" link of an outreach e-mail: /unsubscribe?m=<mail id> (update-199) */
+  async function optout(id) {
+    if (!configured) throw new Error("not configured");
+    const res = await fetch(`${base}/rest/v1/rpc/mail_optout`, {
+      method: "POST",
+      headers: headers({ "Content-Type": "application/json" }),
+      body: JSON.stringify({ p_id: id }),
+    });
+    if (!res.ok) throw new Error("optout " + res.status);
+    return res.json();
+  }
+
+  window.VOSB_API = { configured, normalize, listPosts, listOlder, listByCat, searchPosts, getPost, trackView, trackShare, trackVisit, trackApp, listAds, cachedAds, adImpression, adClick, subscribe, unsubscribe, optout };
 })();

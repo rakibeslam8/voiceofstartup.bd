@@ -11,8 +11,8 @@ export type Deps = {
 };
 
 const hex = (D: Deps, h: string) => { const n = parseInt(h.replace("#", ""), 16); return D.rgb(((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255); };
-const isBn = (c: string) => /[\u0980-\u09FF]/.test(c);
-const isLatin = (c: string) => /[\u0000-\u00FF\u2000-\u206F\u2212\u20AC\u2122]/.test(c);
+const isBn = (c: string) => /[ঀ-৿]/.test(c);
+const isLatin = (c: string) => /[\u0000-ÿ -⁯−€™]/.test(c);
 
 type FontSet = { lat: any; bn: any; fallback: boolean };
 
@@ -31,8 +31,8 @@ function runs(F: FontSet, text: string): { t: string; f: any }[] {
   const out: { t: string; f: any }[] = [];
   const push = (t: string, f: any) => { if (!t) return; const last = out[out.length - 1]; if (last && last.f === f) last.t += t; else out.push({ t, f }); };
   for (const ch of Array.from(String(text ?? "").replace(/[\r\n\t]+/g, " "))) {
-    if (isBn(ch) || ((ch === "\u200c" || ch === "\u200d") && out.length && out[out.length - 1].f === F.bn)) { if (F.bn) push(ch, F.bn); else push("?", F.lat); }
-    else if (F.fallback) push(/[\u0020-\u007E\u00A0-\u00FF]/.test(ch) ? ch : "?", F.lat);
+    if (isBn(ch) || ((ch === "‌" || ch === "‍") && out.length && out[out.length - 1].f === F.bn)) { if (F.bn) push(ch, F.bn); else push("?", F.lat); }
+    else if (F.fallback) push(/[ -~ -ÿ]/.test(ch) ? ch : "?", F.lat);
     else if (isLatin(ch)) push(ch, F.lat);
     else push("?", F.lat);
   }

@@ -1268,7 +1268,20 @@
     const box = $("#unsub-box");
     if (!box) return;
     const token = new URLSearchParams(location.search).get("t") || "";
-    const set = (h1, p) => { box.innerHTML = `<p class="eyebrow">${T("নিউজলেটার", "Newsletter")}</p><h1>${h1}</h1><p class="muted">${p}</p><p style="margin-top:24px"><a class="btn btn-green" href="/">${T("হোমে ফিরুন", "Back to home")}</a></p>`; };
+    let eb = T("নিউজলেটার", "Newsletter");
+    const set = (h1, p) => { box.innerHTML = `<p class="eyebrow">${eb}</p><h1>${h1}</h1><p class="muted">${p}</p><p style="margin-top:24px"><a class="btn btn-green" href="/">${T("হোমে ফিরুন", "Back to home")}</a></p>`; };
+    const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i, mid = new URLSearchParams(location.search).get("m") || "";
+    if (!token && UUID.test(mid)) {   /* ?m=<mail id>: "stop mail from us" link of an outreach e-mail */
+      eb = T("ইমেইল", "E-mail");
+      set(T("অপেক্ষা করুন…", "One moment…"), "");
+      try {
+        const ok = await API.optout(mid.toLowerCase());
+        return ok ? set(T("আর ইমেইল পাঠানো হবে না", "We will not e-mail you again"), T("আপনার ঠিকানায় আমাদের পক্ষ থেকে এ ধরনের ইমেইল আর পাঠানো হবে না। অসুবিধার জন্য দুঃখিত।", "You will not get this kind of e-mail from us again. Sorry for the trouble."))
+          : set(T("লিংকটি সঠিক নয়", "This link isn't valid"), T("ইমেইল বন্ধ করতে editor@voiceofstartup.bd-এ লিখুন।", "To stop our e-mails, please write to editor@voiceofstartup.bd."));
+      } catch (e) {
+        return set(T("কিছু ভুল হয়েছে", "Something went wrong"), T("একটু পরে আবার চেষ্টা করুন অথবা editor@voiceofstartup.bd-এ লিখুন।", "Please try again shortly or write to editor@voiceofstartup.bd."));
+      }
+    }
     if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(token)) {
       return set(T("লিংকটি সঠিক নয়", "This link isn't valid"), T("নিউজলেটার থেকে সরে যেতে ইমেইলের ভেতরের “Unsubscribe” লিংকটি ব্যবহার করুন, অথবা editor@voiceofstartup.bd-এ লিখুন।", "Please use the “Unsubscribe” link inside the newsletter email, or write to editor@voiceofstartup.bd."));
     }
