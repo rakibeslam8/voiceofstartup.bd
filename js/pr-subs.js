@@ -481,14 +481,19 @@
   function customBand() {
     if (!S.ccfg || !S.ccfg.enabled) return "";
     const { T, esc } = P(), open = custOpen(), alive = custAlive();
-    const btn = alive ? `<a class="btn btn-outline" href="#subs">✓ ${T("প্ল্যানটি চালু আছে — দেখুন", "You have this plan — manage")}</a>`
-      : open ? `<a class="btn btn-outline" href="#subs">${T("আমার অনুরোধ দেখুন", "View my request")}</a>`
-      : `<button type="button" class="btn btn-orange" data-sub-act="cust-go">${T("আমার প্ল্যান বানাব", "Build my plan")}</button>`;
-    const li = (bn, en) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(bn, en))}</span></li>`;
+    const btn = alive ? `<a class="pr-cbtn ghost" href="#subs">✓ ${T("প্ল্যানটি চালু আছে — দেখুন", "You have this plan — manage")}</a>`
+      : open ? `<a class="pr-cbtn ghost" href="#subs">${T("আমার অনুরোধ দেখুন", "View my request")}</a>`
+      : `<button type="button" class="pr-cbtn" data-sub-act="cust-go">${T("আমার প্ল্যান বানাব", "Build my plan")} <span aria-hidden="true">→</span></button>`;
+    const step = (n, bt, et, bd, ed) => `<li class="pr-cstep"><span class="pr-cstep-n" aria-hidden="true">${P().nd(n)}</span><div><b>${esc(T(bt, et))}</b><p>${esc(T(bd, ed))}</p></div></li>`;
+    const chip = (bn, en) => `<li><i aria-hidden="true">✓</i>${esc(T(bn, en))}</li>`;
     /* only the plan name stays English in both languages (like Pro, Premium); everything else follows the site language */
-    return `<article class="pr-custom" id="custom-plan"><div class="pr-custom-h"><span class="pr-ic" aria-hidden="true">🧩</span><div><span class="pr-badge">${T("আপনার মতো করে", "Made for you")}</span><h3>Custom plan</h3><p>${T("উপরের প্যাকেজগুলো পছন্দ না হলে নিজের মাসিক প্ল্যান নিজেই সাজিয়ে নিন। আমাদের যেকোনো সেবা বেছে নিন, প্রতি মাসে কয়টি লাগবে ঠিক করুন — বাকিটা আমরা দেখব।", "Not the right fit? Design your own monthly plan. Choose any of our services, set how many you need each month, and we will price it for you.")}</p></div></div>
-      <ul class="pr-plan-items">${li("আমাদের সব সেবা থেকে বেছে নিন — শুধু যেটুকু আপনার ব্র্যান্ডের দরকার", "Every service we offer is available — pick only what your brand needs")}${li("শুরুতে কোনো পেমেন্ট নেই: আপনার বাছাই পাঠান, আমাদের টিম সেটির জন্য মাসিক দাম ঠিক করবে", "No payment to start: send your selection and our team prepares a monthly price for it")}${li("আমাদের টিম অনুমোদন করার পরই দাম আপনাকে জানানো হয় — ই-মেইল ও অ্যাপ নোটিফিকেশনে, পেমেন্টের সরাসরি লিংকসহ", "Your price is shared only after our team approves it — you are notified by e-mail and in the app, with a direct link to pay")}${li("১ মাস, অথবা ৩, ৬ বা ১২ মাস একসাথে পেমেন্ট করুন — একসাথে বেশি মাসে থাকছে ছাড়", "Pay for 1 month, or 3, 6 or 12 months at once with a multi-month discount")}${li("অন্য প্ল্যানের মতোই সব সুবিধা: আসল ক্যালেন্ডারে তারিখ বেছে নেওয়া, ব্যবহারের হিসাব ও সহজ নবায়ন", "Same benefits as every plan: real calendar scheduling, usage tracking and simple renewal")}</ul>
-      <div class="pr-custom-a"><div class="pr-price q"><b>${T("আপনার প্রয়োজন অনুযায়ী দাম", "Priced for your needs")}</b></div>${btn}</div></article>`;
+    return `<article class="pr-custom" id="custom-plan">
+      <div class="pr-custom-l"><span class="pr-ic" aria-hidden="true">🧩</span><span class="pr-ckick">${T("আপনার মতো করে", "Made for you")}</span><h3>Custom plan</h3>
+        <p>${T("উপরের প্যাকেজগুলো পছন্দ না হলে নিজের মাসিক প্ল্যান নিজেই সাজিয়ে নিন। আমাদের যেকোনো সেবা বেছে নিন, প্রতি মাসে কয়টি লাগবে ঠিক করুন — বাকিটা আমরা দেখব।", "Not the right fit? Design your own monthly plan. Choose any of our services, set how many you need each month, and we will price it for you.")}</p>
+        <div class="pr-custom-a">${btn}<small>${T("শুরুতে কোনো পেমেন্ট নেই", "No payment to start")}</small></div></div>
+      <div class="pr-custom-r"><h4>${T("কীভাবে কাজ করে", "How it works")}</h4>
+        <ol class="pr-csteps">${step(1, "সেবা বেছে নিন", "Choose your services", "আমাদের সব সেবা থেকে — প্রতি মাসে যতটি দরকার", "Anything we offer, and how many you need each month")}${step(2, "আমরা দাম জানাব", "We send your price", "অনুমোদনের পর ই-মেইল ও অ্যাপে, পেমেন্টের সরাসরি লিংকসহ", "After approval, by e-mail and in the app, with a direct pay link")}${step(3, "পেমেন্ট করে শুরু করুন", "Pay and start", "১ মাস, অথবা ৩, ৬ বা ১২ মাস একসাথে — ছাড়সহ", "1 month, or 3, 6 or 12 months at once — with a discount")}</ol>
+        <ul class="pr-cchips">${chip("আসল ক্যালেন্ডারে তারিখ", "Real calendar dates")}${chip("ব্যবহারের হিসাব", "Usage tracking")}${chip("সহজ নবায়ন", "Simple renewal")}${chip("সব প্ল্যান-সুবিধা", "All plan benefits")}</ul></div></article>`;
   }
 
   /* ----- a request / quote card inside My subscription ----- */
