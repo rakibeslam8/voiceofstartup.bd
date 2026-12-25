@@ -286,7 +286,7 @@ Deno.serve(async (req) => {
 
   const started = Date.now(); let sent = 0, failed = 0, requeued = 0, lastError = "";
   while (Date.now() - started < 45000 && room > 0) {
-    const { data: ids } = await db.from("comp_mail_outbox").select("id").eq("status", "queued").order("created_at").limit(Math.min(20, Number.isFinite(room) ? room : 20));
+    const { data: ids } = await db.from("comp_mail_outbox").select("id").eq("status", "queued").order("lane").order("created_at").limit(Math.min(20, Number.isFinite(room) ? room : 20));
     if (!ids || !ids.length) break;
     // claim: only rows still 'queued' flip to 'sending' (two runs never send the same mail)
     const { data: rows } = await db.from("comp_mail_outbox").update({ status: "sending" }).in("id", ids.map((x) => x.id)).eq("status", "queued").select("*");
