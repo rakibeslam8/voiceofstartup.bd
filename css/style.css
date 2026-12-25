@@ -2350,3 +2350,13 @@ html[data-theme="dark"] .mp-o small { background: #26272b; }
   body:has(#latest) #latest { gap: 14px; }
   #co-grid { gap: 16px; }
 }
+
+/* ===== dark mode: the SELECTED topic chip / page number / star must look selected (25 Dec 2026) =====
+   One big dark-mode rule (`html[data-theme="dark"] :is(... .filter ... .pager button ...)`) has a very high specificity (it lists
+   `.topic-bar .cat-grid .cat-card`), so it painted selected and unselected items the same colours. These rules use an id so they win. */
+html[data-theme="dark"] :is(#filters, .filters) a.filter.active,
+html[data-theme="dark"] :is(#filters, .filters) a.filter[aria-current="page"] { background: var(--orange); border-color: var(--orange); color: #fff; -webkit-text-fill-color: #fff; }
+html[data-theme="dark"] :is(#filters, .filters) a.filter:hover { border-color: var(--orange); color: #ffa066; -webkit-text-fill-color: #ffa066; }
+html[data-theme="dark"] :is(#filters, .filters) a.filter.active:hover { color: #fff; -webkit-text-fill-color: #fff; }
+html[data-theme="dark"] #pager button.on, html[data-theme="dark"] nav.pager button.on { background: var(--orange); border-color: var(--orange); color: #fff; }
+html[data-theme="dark"] #pager button:hover:not(:disabled):not(.on) { border-color: var(--orange); color: #ffa066; }
