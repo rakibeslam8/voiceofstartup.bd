@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-robot-sparks-unexpected-friendships-among-elderly-in-rural-south-ko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:04:07.741Z</news:publication_date>
+      <news:title>এআই রোবট দক্ষিণ কোরিয়ার গ্রামীণ বয়স্কদের মধ্যে অপ্রত্যাশিত বন্ধুত্বের জন্ম দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-robot-sparks-unexpected-friendships-among-elderly-in-rural-south-ko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:04:07.741Z</news:publication_date>
+      <news:title>AI robot sparks unexpected friendships among elderly in rural South Korea</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/facebook-store-s-new-assistant-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:03:04.279Z</news:publication_date>
+      <news:title>ফেসবুক দোকানের নতুন সহকারী এআই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/facebook-store-s-new-assistant-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:03:04.279Z</news:publication_date>
+      <news:title>Facebook Store&#39;s New Assistant AI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/don-t-ignore-the-5-red-flags-when-the-honeymoon-phase-of-a-relationshi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:02:09.376Z</news:publication_date>
+      <news:title>সম্পর্কের হানিমুন পর্ব শেষ হলে যে ৫ ‘রেড ফ্ল্যাগ’ কিছুতেই উপেক্ষা করবেন না</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/don-t-ignore-the-5-red-flags-when-the-honeymoon-phase-of-a-relationshi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:02:09.376Z</news:publication_date>
+      <news:title>Don&#39;t ignore the 5 &#39;red flags&#39; when the honeymoon phase of a relationship is over</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ctg-port-surpasses-last-year-s-container-handling-volume-despite-4-7-f</loc>
     <news:news>
       <news:publication>
@@ -5278,28 +5344,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T09:01:06.130Z</news:publication_date>
       <news:title>&#39;AI Chernobyl could happen&#39;: Google DeepMind researcher quits, urges industry to slow down</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gph-ispat-is-converting-bank-loans-of-tk-10-000-crore-into-bonds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T08:02:08.103Z</news:publication_date>
-      <news:title>১০ হাজার কোটি টাকার ব্যাংকঋণকে বন্ডে রূপান্তর করছে জিপিএইচ ইস্পাত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gph-ispat-is-converting-bank-loans-of-tk-10-000-crore-into-bonds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T08:02:08.103Z</news:publication_date>
-      <news:title>GPH Ispat to convert Tk 10,000 crore bank debt into bonds</news:title>
     </news:news>
   </url>
 </urlset>
