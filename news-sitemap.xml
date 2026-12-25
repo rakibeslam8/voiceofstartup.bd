@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:33:03.379Z</news:publication_date>
+      <news:title>দক্ষিণ কোরিয়া বলেছে যে সন্দেহভাজন এআই হ্যাক ৮৬০,০০০ ভ্রমণকারীর ডেটা প্রকাশ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:33:03.379Z</news:publication_date>
+      <news:title>South Korea says suspected AI hack exposes data of 860,000 travellers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/why-are-lithium-ion-batteries-more-efficient</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:32:09.415Z</news:publication_date>
+      <news:title>লিথিয়াম-আয়ন ব্যাটারি কেন বেশি কার্যকর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/why-are-lithium-ion-batteries-more-efficient</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:32:09.415Z</news:publication_date>
+      <news:title>Why are lithium-ion batteries more efficient?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/expensive-divorce-in-south-korea-the-businessman-will-have-to-pay-700</loc>
     <news:news>
       <news:publication>
