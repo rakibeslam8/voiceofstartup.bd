@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my3152j5tqe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:42:00.207Z</news:publication_date>
+      <news:title>সাইবার ঝুঁকির মধ্যে নিরাপদ ও সচল চট্টগ্রাম বন্দর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my3152j5tqe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:42:00.207Z</news:publication_date>
+      <news:title>Safe and efficient Chattogram port under cyber threat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my316bnkufw</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:41:00.186Z</news:publication_date>
+      <news:title>অনলাইন ব্যাংকিং ও আর্থিক লেনদেনে বড় কোনো নিরাপত্তা সংকট তৈরি হয়নি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my316bnkufw</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:41:00.186Z</news:publication_date>
+      <news:title>There is no major security crisis in online banking and financial transactions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my2yzz24d8m</loc>
     <news:news>
       <news:publication>
@@ -3760,50 +3804,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T14:05:00.173Z</news:publication_date>
       <news:title>Roblox faces US lawsuit over child safety and parental controls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-orders-banks-to-audit-cyberattack-losses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T13:40:00.190Z</news:publication_date>
-      <news:title>সাইবার হামলায় ক্ষতির নিরীক্ষা করতে ব্যাংকগুলোকে বাংলাদেশ ব্যাংকের নির্দেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-orders-banks-to-audit-cyberattack-losses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T13:40:00.190Z</news:publication_date>
-      <news:title>Bangladesh Bank orders banks to audit cyberattack losses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/google-tests-product-ads-inside-ai-generated-responses-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T13:40:00.190Z</news:publication_date>
-      <news:title>এআই-উত্তরের ভেতরে পণ্যের বিজ্ঞাপন পরীক্ষা করছে গুগল: প্রতিবেদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/google-tests-product-ads-inside-ai-generated-responses-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T13:40:00.190Z</news:publication_date>
-      <news:title>Google tests product ads inside AI-generated responses: report</news:title>
     </news:news>
   </url>
 </urlset>
