@@ -448,40 +448,27 @@
 
   /* A top story starred by an admin/editor holds the big card for 20 h (posts.top_pin_until, set by the database);
      after that the normal rule applies again: newest starred article. */
+  const HOME_HIDE = ["opportunity", "lifestyle"];
+  const homePosts = () => POSTS.filter((p) => HOME_HIDE.indexOf(p.cat) < 0);
   const topStory = () => {
     if (postsState !== "ready") return null;
-    const now = Date.now();
+    const now = Date.now(), L = homePosts();
     let pin = null;
-    POSTS.forEach((p) => {
+    L.forEach((p) => {
       const t = p.featured && p.pinUntil ? Date.parse(p.pinUntil) : 0;
       if (t > now && (!pin || t > pin.t)) pin = { t, p };
     });
-    return (pin && pin.p) || POSTS.find((p) => p.featured) || POSTS[0] || null;
+    return (pin && pin.p) || L.find((p) => p.featured) || L[0] || null;
   };
   mount("featured", () => { const f = topStory(); return f ? featuredCard(f) : ""; });
   /* ---------- home: news-portal layout ---------- */
-  /* Opportunities and Lifestyle are a small share of the newest stories (about 15 of 80 a day), so by chance they could stay out of the top of the home page for hours.
-     The page therefore always makes room for them when they have a story from the last 36 hours: one side tile in the top grid, and at least one of each in "Latest news".
-     Everything else stays newest-first, and the list stays in time order. To give another topic the same treatment, add its id to HOME_MIX. */
-  const HOME_MIX = ["opportunity", "lifestyle"], MIX_AGE = 36 * 3600 * 1000;
+  /* Opportunities and Lifestyle stay out of the two top places of the home page (top grid + "Latest news"); they show only in their own topic sections below
+     and on their topic pages. To hide another topic from the top, add its id to HOME_HIDE. */
   const homeSets = () => {
     const f = topStory();
-    const rest = POSTS.filter((p) => !f || p.slug !== f.slug);
-    const tm = (p) => Date.parse(p.date) || 0, fresh = (p) => Date.now() - tm(p) < MIX_AGE, isMix = (p) => HOME_MIX.indexOf(p.cat) >= 0;
-    let side = rest.slice(0, 4);
-    if (!(f && isMix(f)) && !side.some(isMix)) {                 // no such topic in the top grid: the 4th tile goes to the newest one
-      const c = rest.slice(4).find((p) => isMix(p) && fresh(p));
-      if (c) side = rest.slice(0, 3).concat(c);
-    }
-    const feed = rest.filter((p) => side.indexOf(p) < 0).slice(0, 8);
-    HOME_MIX.forEach((cat) => {                                 // at least one of each in the latest list
-      if (feed.some((p) => p.cat === cat)) return;
-      const c = rest.find((p) => p.cat === cat && side.indexOf(p) < 0 && feed.indexOf(p) < 0 && fresh(p));
-      if (!c) return;
-      for (let i = feed.length - 1; i >= 0; i--) if (!isMix(feed[i])) { feed[i] = c; break; }
-    });
-    feed.sort((a, b) => tm(b) - tm(a));
-    const hero = (f ? [f] : []).concat(side);
+    const rest = homePosts().filter((p) => !f || p.slug !== f.slug);
+    const hero = (f ? [f] : []).concat(rest.slice(0, 4));
+    const feed = rest.slice(4, 12);
     return { hero, feed, seen: new Set(hero.concat(feed).map((p) => p.slug)) };
   };
   const coverImg = (p, eager) => `<img src="${esc(p.image)}" alt="${esc(altOf(p) || pick(p.title))}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
