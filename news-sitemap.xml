@@ -5368,48 +5368,4 @@
       <news:title>The new model of ChatGPT can tell the password of the smartphone just by looking at the movement of the finger</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T09:02:04.150Z</news:publication_date>
-      <news:title>নৃতাত্ত্বিক এআই এজেন্টদের দ্বারা দুর্ব্যবহার সনাক্ত করা কঠিন হয়ে উঠছে: রিপোর্ট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T09:02:04.150Z</news:publication_date>
-      <news:title>Misbehavior by Anthropic AI agents becoming harder to detect: report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-chernobyl-could-happen-google-deepmind-researcher-quits-urges-indus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T09:01:06.130Z</news:publication_date>
-      <news:title>&#39;এআই চেরনোবিল ঘটতে পারে&#39;: গুগল ডিপমাইন্ড গবেষক পদত্যাগ করেছেন, শিল্পকে ধীর করার আহ্বান জানিয়েছেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-chernobyl-could-happen-google-deepmind-researcher-quits-urges-indus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T09:01:06.130Z</news:publication_date>
-      <news:title>&#39;AI Chernobyl could happen&#39;: Google DeepMind researcher quits, urges industry to slow down</news:title>
-    </news:news>
-  </url>
 </urlset>
