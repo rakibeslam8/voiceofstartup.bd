@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my45v6tng9i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:35:00.268Z</news:publication_date>
+      <news:title>কেন সকালবেলায়ই সবচেয়ে গাঢ় ঘুম আসে? এড়ানোর উপায় কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my45v6tng9i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:35:00.268Z</news:publication_date>
+      <news:title>Why is the darkest sleep in the morning? What is the way to avoid</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bab-to-hold-first-chairman-election-in-33-years</loc>
     <news:news>
       <news:publication>
@@ -2792,50 +2814,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T09:02:09.599Z</news:publication_date>
       <news:title>Beware of fake APK files on WhatsApp that can empty your bank account</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-are-the-arrangements-in-any-church-in-dhaka-around-christmas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:36:11.349Z</news:publication_date>
-      <news:title>বড়দিন ঘিরে ঢাকার কোন গির্জায় কী আয়োজন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-are-the-arrangements-in-any-church-in-dhaka-around-christmas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:36:11.349Z</news:publication_date>
-      <news:title>Christmas in Dhaka: What&#39;s On at Which Church</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:35:05.886Z</news:publication_date>
-      <news:title>এআই ও সেমিকন্ডাক্টরে ১০ বিলিয়ন ডলার বিনিয়োগ করবে এসকে হাইনিক্স</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:35:05.886Z</news:publication_date>
-      <news:title>SK Hynix says it will invest $10 billion in AI, semiconductors</news:title>
     </news:news>
   </url>
 </urlset>
