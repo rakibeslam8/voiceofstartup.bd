@@ -7,7 +7,7 @@
 const fs = require("fs"), path = require("path"), http = require("http");
 const { ROOT, rpc, todoFrom } = require("./common.cjs");
 const { chromium } = require("playwright");
-const FN = process.env.FN_URL, TOKEN = process.env.BACKUP_TOKEN, DRY = process.env.DRY_OUT, FIX = process.env.EPAPER_FIXTURE, FIXB = process.env.EPAPER_BODIES_FIXTURE;
+const FN = process.env.FN_URL, TOKEN = process.env.BACKUP_TOKEN, DRY = process.env.DRY_OUT, FIX = process.env.EPAPER_FIXTURE, FIXB = process.env.EPAPER_BODIES_FIXTURE, FIXT = process.env.EPAPER_TITLES_FIXTURE;
 if (!DRY && (!FN || !TOKEN)) { console.error("FN_URL and BACKUP_TOKEN are required"); process.exit(1); }
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "application/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".json": "application/json", ".woff2": "font/woff2", ".ico": "image/x-icon", ".webmanifest": "application/manifest+json" };
 
@@ -37,25 +37,35 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
 (async () => {
   let dates = process.argv.slice(2).filter((a) => /^\d{4}-\d{2}-\d{2}$/.test(a));
   // with the upload token the job also sees TODAY'S DRAFT (made ready before 08:00); without it only the public (live) issues
-  if (!dates.length) dates = (FN && TOKEN && !DRY ? (await callJson("a=todo")).dates : todoFrom(await rpc("epaper_list", {}))).slice(0, Number(process.env.MAX || 3));
-  console.log("issues to make:", dates.join(", ") || "none");
+  const MAXN = Number(process.env.MAX || 3);
+  let jobs = dates.map((d) => ({ d, en: false }));   // dates given on the command line: Bangla only (add "en" as an argument for the English edition too)
+  if (dates.length && process.argv.includes("en")) jobs = jobs.concat(dates.map((d) => ({ d, en: true })));
+  if (!dates.length) {
+    const bn = (FN && TOKEN && !DRY ? (await callJson("a=todo")).dates : todoFrom(await rpc("epaper_list", {}))).slice(0, MAXN);
+    const en = FN && TOKEN && !DRY ? (await callJson("a=todo&lang=en")).dates.slice(0, MAXN) : [];
+    jobs = bn.map((d) => ({ d, en: false })).concat(en.map((d) => ({ d, en: true })));
+  }
+  console.log("issues to make:", jobs.map((j) => j.d + (j.en ? " (English)" : "")).join(", ") || "none");
   const { s, port } = await serve();
   const browser = await chromium.launch({ args: ["--no-sandbox"], ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}) });
   let failed = 0;
   try {
-    for (const d of dates) {
+    for (const { d, en } of jobs) {
+      const pre = d + (en ? "-en" : ""), lq = en ? "&lang=en" : "";
       try {
-        const ctx = await browser.newContext({ viewport: { width: 1280, height: 1000 }, deviceScaleFactor: 1.5, locale: "bn-BD", timezoneId: "Asia/Dhaka" });
+        const ctx = await browser.newContext({ viewport: { width: 1280, height: 1000 }, deviceScaleFactor: 1.5, locale: en ? "en-US" : "bn-BD", timezoneId: "Asia/Dhaka" });
         const page = await ctx.newPage();
         if (FN && TOKEN && !DRY && !FIX) {   // the whole issue (also a draft) comes through the edge function and is handed to the reader instead of the public calls
-          const dd = await callJson(`a=data&d=${d}`);
+          const dd = await callJson(`a=data&d=${d}${lq}`);
           await page.route("**/rest/v1/rpc/epaper_get", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify(dd.get) }));
           await page.route("**/rest/v1/rpc/epaper_bodies", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify(dd.bodies || {}) }));
           await page.route("**/rest/v1/rpc/epaper_summaries", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify(dd.sums || {}) }));
+          await page.route("**/rest/v1/rpc/epaper_titles", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify(dd.titles || {}) }));
         }
         if (FIX) await page.route("**/rest/v1/rpc/epaper_get", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIX, "utf8") }));
+        if (FIXT) await page.route("**/rest/v1/rpc/epaper_titles", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIXT, "utf8") }));
         if (FIXB) await page.route("**/rest/v1/rpc/epaper_bodies", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIXB, "utf8") }));
-        await page.goto(`http://127.0.0.1:${port}/epaper.html?d=${d}&pdf=1`, { waitUntil: "networkidle", timeout: 60000 });
+        await page.goto(`http://127.0.0.1:${port}/epaper.html?d=${d}&pdf=1${lq}`, { waitUntil: "networkidle", timeout: 60000 });
         await page.waitForSelector("body.ep-all .ep-pgw .ep-pg", { timeout: 60000 });
         await page.evaluate(() => document.fonts && document.fonts.ready);
         await page.waitForTimeout(1500);
@@ -69,7 +79,7 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
           await page.evaluate(async () => { await Promise.all(Array.from(document.querySelectorAll(".ep-pgw.on img")).map((im) => im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; setTimeout(r, 4000); }))); });
           const buf = await page.locator(".ep-pgw.on .ep-pg").screenshot({ type: "jpeg", quality: 80 });
           shots.push(buf);
-          await up(`${d}-p${i + 1}.jpg`, buf, "image/jpeg");
+          await up(`${pre}-p${i + 1}.jpg`, buf, "image/jpeg");
         }
         // PDF: one sheet of 1000 x 1520 px per page, made from the page pictures (so it looks exactly like the screen; the text is a picture, not selectable).
         // Each picture is shrunk to 1200 px wide first, to keep the file well under the upload limit.
@@ -92,11 +102,11 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
         }
         await pg2.close();
         if (pdf.length > 5.8 * 1024 * 1024) throw new Error("PDF too large: " + pdf.length);
-        await up(`${d}.pdf`, pdf, "application/pdf");
-        await call(`a=done&d=${d}&pdf=1&imgs=${Math.min(n, 8)}`);
-        console.log(`${d}: PDF ${(pdf.length / 1024) | 0} KB + ${Math.min(n, 8)} pictures`);
+        await up(`${pre}.pdf`, pdf, "application/pdf");
+        await call(`a=done&d=${d}&pdf=1&imgs=${Math.min(n, 8)}${lq}`);
+        console.log(`${pre}: PDF ${(pdf.length / 1024) | 0} KB + ${Math.min(n, 8)} pictures`);
         await ctx.close();
-      } catch (e) { failed++; console.error(`${d}: FAILED - ${e.message}`); }
+      } catch (e) { failed++; console.error(`${pre}: FAILED - ${e.message}`); }
     }
     if (process.env.PRUNE === "true") { await call("a=prune"); console.log("old files pruned"); }
   } finally { await browser.close(); s.close(); }

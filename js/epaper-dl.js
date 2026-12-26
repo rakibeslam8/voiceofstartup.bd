@@ -16,7 +16,7 @@
     const e = ed(), key = e.date + ":" + n;
     if (cache.has(key)) return cache.get(key);
     const p = (async () => {
-      const r = await fetch(EP.FILES + e.date + "-p" + n + ".jpg", { cache: "force-cache" });
+      const r = await fetch(EP.FILES + EP.FP(e.date) + "-p" + n + ".jpg", { cache: "force-cache" });
       if (!r.ok) throw new Error("no file");
       const bytes = new Uint8Array(await r.arrayBuffer());
       const url = URL.createObjectURL(new Blob([bytes], { type: "image/jpeg" }));
@@ -33,7 +33,7 @@
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.rel = "noopener";
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 8000);
   }
-  const fname = (what, ext) => "voice-of-startup-" + ed().date + "-" + what + "." + ext;
+  const fname = (what, ext) => "voice-of-startup-" + ed().date + (EP.EN ? "-en-" : "-") + what + "." + ext;
 
   /* ---------- a small PDF writer: one JPEG per sheet ---------- */
   function makePdf(pages) {   // pages: [{ bytes: Uint8Array (JPEG), w, h }]
@@ -89,7 +89,7 @@
     ov.querySelector(".ep-dlg").innerHTML = `<button type="button" class="cx" data-dl="close" aria-label="বন্ধ করুন">✕</button>
       <h2>ডাউনলোড</h2><p class="s">${esc(e.date)} সংখ্যা — পুরো ই-পেপার, বেছে নেওয়া পাতা, অথবা পাতার যেকোনো অংশ।</p>
       ${ready < 1 ? '<p class="dl-warn">এই সংখ্যার ছবি ও পিডিএফ এখনো তৈরি হচ্ছে। কয়েক মিনিট পরে আবার চেষ্টা করুন, অথবা “প্রিন্ট” ব্যবহার করুন।</p>' : ready < n ? `<p class="dl-warn">${esc(bn(ready))}টি পাতার ছবি তৈরি হয়েছে, বাকিগুলো কিছুক্ষণের মধ্যেই হবে।</p>` : ""}
-      <div class="dl-box"><h3>১. পুরো ই-পেপার</h3>${e.pdf ? `<a class="ep-b" href="${esc(EP.FILES + e.date + ".pdf")}" target="_blank" rel="noopener" download>⬇ পুরো পিডিএফ (${esc(bn(n))} পাতা)</a>` : '<span class="dl-mut">পিডিএফ এখনো তৈরি হয়নি</span>'}</div>
+      <div class="dl-box"><h3>১. পুরো ই-পেপার</h3>${e.pdf ? `<a class="ep-b" href="${esc(EP.FILES + EP.FP(e.date) + ".pdf")}" target="_blank" rel="noopener" download>⬇ পুরো পিডিএফ (${esc(bn(n))} পাতা)</a>` : '<span class="dl-mut">পিডিএফ এখনো তৈরি হয়নি</span>'}</div>
       <div class="dl-box"><h3>২. পাতা বেছে নিন</h3><div class="dl-pgs">${pageBtns}</div>
         <div class="dl-row"><button type="button" class="ep-b ln" data-dl="all">সব পাতা</button><button type="button" class="ep-b ln" data-dl="none">কোনোটি নয়</button></div>
         <div class="dl-row"><button type="button" class="ep-b" data-dl="pages-pdf" ${ready < 1 ? "disabled" : ""}>⬇ একটি পিডিএফ</button><button type="button" class="ep-b ln" data-dl="pages-jpg" ${ready < 1 ? "disabled" : ""}>⬇ ছবি (JPG)</button></div></div>

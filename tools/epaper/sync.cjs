@@ -9,6 +9,8 @@ const { rpc, todoFrom } = require("./common.cjs");
   if (process.env.FN_URL && process.env.BACKUP_TOKEN) {
     const r = await fetch(`${process.env.FN_URL}?a=todo`, { method: "POST", headers: { "x-backup-token": process.env.BACKUP_TOKEN } });
     if (r.ok) todo = (await r.json()).dates || []; else console.error(`todo from the edge function failed: HTTP ${r.status} (using the public list)`);
+    const e = await fetch(`${process.env.FN_URL}?a=todo&lang=en`, { method: "POST", headers: { "x-backup-token": process.env.BACKUP_TOKEN } });   // the English edition
+    if (e.ok) todo = todo.concat(((await e.json()).dates || []).map((d) => d + " (English)")); else console.error(`English todo failed: HTTP ${e.status}`);
   }
   const prune = (list || []).some((r) => r.lock && (r.pdf || r.imgs));
   console.log(`issues=${(list || []).length} todo=${todo.join(",") || "-"} prune=${prune}`);

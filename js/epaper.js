@@ -11,8 +11,10 @@
   if (!root) return;
 
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const I18 = window.VOSB_EP_I18N || { en: false, loc: (x) => x, watch() {}, wd: null };
+  const EN_MODE = !!I18.en, loc = I18.loc, LGQ = EN_MODE ? "en" : "bn";   // English edition: English headlines, summaries and article text; all fixed words come from js/epaper-i18n.js
   const BN = "০১২৩৪৫৬৭৮৯";
-  const bn = (v) => String(v).replace(/\d/g, (d) => BN[d]);
+  const bn = (v) => (EN_MODE ? String(v) : String(v).replace(/\d/g, (d) => BN[d]));
   const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
   const safeSlug = (s) => (/^[A-Za-z0-9_-]{1,200}$/.test(s || "") ? s : "");
   const safeImg = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u || "") && u.length <= 600 ? u : "");
@@ -61,6 +63,7 @@
 
   const IS_PDF = new URLSearchParams(location.search).get("pdf") === "1";   // opened by the file job: do not count ad views
 const FILES = base + "/storage/v1/object/public/epaper/";
+const FP = (d) => d + (EN_MODE ? "-en" : "");   // file name stem: 2026-12-26 (Bangla) / 2026-12-26-en (English)
 const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: null, pend: null };
   let ADS = [];
   let current = "";   // date being shown
@@ -70,17 +73,17 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
 
   const L = window.VOSB_EP_LAYOUT;
   const DIMS = {};   // picture address -> { w, h } (read before the pages are made, so every picture can be shown whole, in its own proportions)
-  const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn, dims: DIMS };
+  const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn, dims: DIMS, loc, en: EN_MODE };
   const LOGO = "/assets/ep-logo.png";
   const NAME = "VOICE OF STARTUP BANGLADESH";
   let BODIES = {}, FULL = {}, FULLP = {}, PAGES = [], CONT = {}, ENG = null, ADP = [], BTOK = 0, DIMP = {};
 
   /* ---- ads: bottom of a page, only where a live ad exists (no ad = the news fills the page) ---- */
-  const adLive = (a) => a && /^https?:\/\//i.test(a.link_url || "") && (a.lang === "all" || a.lang === "bn") && (!a.start_at || new Date(a.start_at) <= new Date()) && (!a.end_at || new Date(a.end_at) > new Date()) && (a.kind === "text" ? !!a.headline : !!safeImg(a.image_url));
+  const adLive = (a) => a && /^https?:\/\//i.test(a.link_url || "") && (a.lang === "all" || a.lang === LGQ) && (!a.start_at || new Date(a.start_at) <= new Date()) && (!a.end_at || new Date(a.end_at) > new Date()) && (a.kind === "text" ? !!a.headline : !!safeImg(a.image_url));
   function adBox(a) {
     const attrs = `href="${esc(a.link_url)}" target="_blank" rel="sponsored nofollow noopener" data-adid="${esc(a.id)}"`;
-    if (a.kind === "image") return `<a class="ep-ad" ${attrs} aria-label="${esc(a.headline || "বিজ্ঞাপন")}"><small>বিজ্ঞাপন</small><img src="${esc(safeImg(a.image_url))}" alt="${esc(a.headline || "বিজ্ঞাপন")}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`;
-    return `<a class="ep-ad t" ${attrs}><small>বিজ্ঞাপন</small><b>${esc(a.headline)}</b>${a.body ? `<span>${esc(a.body)}</span>` : ""}<em>${esc(a.cta || "বিস্তারিত দেখুন")} →</em></a>`;
+    if (a.kind === "image") return `<a class="ep-ad" ${attrs} aria-label="${esc(a.headline || loc("বিজ্ঞাপন"))}"><small>${loc("বিজ্ঞাপন")}</small><img src="${esc(safeImg(a.image_url))}" alt="${esc(a.headline || loc("বিজ্ঞাপন"))}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`;
+    return `<a class="ep-ad t" ${attrs}><small>${loc("বিজ্ঞাপন")}</small><b>${esc(a.headline)}</b>${a.body ? `<span>${esc(a.body)}</span>` : ""}<em>${esc(a.cta || loc("বিস্তারিত দেখুন"))} →</em></a>`;
   }
   const BAND_ORDER = [3, 5, 7, 1, 2, 4, 6, 0];   // pages (0 = front page) that get an ad first when the admin has not chosen a page: 4, 6, 8, 2, 3, 5, 7, then the front page last (it is the tightest page; the admin can still pick page 1)
   /* up to 8 live ads. An ad with a page chosen in Admin -> Ads goes there (two on one page share it); the others are spread over the pages
@@ -118,19 +121,19 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       const qs = items.map((it, i) => ({ it, i })).filter((o) => o.it.q).slice(0, 3);
       const p = dparts(issue);
       return `<div class="ep-m1"><div class="mL"><img src="${LOGO}" alt="Voice of Startup Bangladesh" width="92" height="60"></div>
-        <div class="mC"><div class="tag">স্টার্টআপ ও ব্যবসার ডিজিটাল দৈনিক</div>${nameBar(false)}<div class="ep-flag"></div><div class="ep-dl">প্রধান সংস্করণ</div></div>
-        <div class="mR"><div>${esc(WDAY[p.dow])}</div><div>${esc(bn(p.d) + " " + MONTHS[p.m - 1] + ", " + bn(p.y))}</div><div>${esc(banglaDate(issue))}</div><div>বর্ষ ০১ · সংখ্যা ${esc(bn(ed.issue_no || ""))}</div></div></div>
-        <div class="ep-contact"><span>${IC.web}www.voiceofstartup.bd</span><span>${IC.fb}ফেসবুক: Voice of Startup Bangladesh</span><span>${IC.mail}editor@voiceofstartup.bd</span></div>
+        <div class="mC"><div class="tag">${loc("স্টার্টআপ ও ব্যবসার ডিজিটাল দৈনিক")}</div>${nameBar(false)}<div class="ep-flag"></div><div class="ep-dl">${loc("প্রধান সংস্করণ")}</div></div>
+        <div class="mR"><div>${esc(loc(WDAY[p.dow]))}</div><div>${esc(loc(bn(p.d) + " " + MONTHS[p.m - 1] + ", " + bn(p.y)))}</div>${EN_MODE ? "" : `<div>${esc(banglaDate(issue))}</div>`}<div>${loc("বর্ষ ০১ · সংখ্যা")} ${esc(bn(ed.issue_no || ""))}</div></div></div>
+        <div class="ep-contact"><span>${IC.web}www.voiceofstartup.bd</span><span>${IC.fb}${loc("ফেসবুক: Voice of Startup Bangladesh")}</span><span>${IC.mail}editor@voiceofstartup.bd</span></div>
         ${qs.length ? `<div class="ep-qs">${qs.map((o) => { const im = safeImg(o.it.img); return `<div class="ep-q" role="button" tabindex="0" data-pi="0" data-ii="${o.i}" aria-label="${esc(o.it.t)}"><span class="ph"><img src="${esc(im || LOGO)}" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer"${im ? "" : ' style="object-fit:contain;padding:5px"'}></span><h3>${esc(o.it.t)}</h3></div>`; }).join("")}</div>` : ""}`;
     }
-    return `<div class="ep-hd"><div class="pn">পাতা-${esc(bn(pi + 1))}</div><div class="in">${nameBar(false)}<div class="nmc${pg.name.length > 20 ? " sm" : ""}">${esc(pg.name)}</div><div class="dd">${esc(longBn(issue))}</div><img class="lg" src="${LOGO}" alt="" width="46" height="30"></div></div>`;
+    return `<div class="ep-hd"><div class="pn">${EN_MODE ? "Page " : "পাতা-"}${esc(bn(pi + 1))}</div><div class="in">${nameBar(false)}<div class="nmc${pg.name.length > 20 ? " sm" : ""}">${esc(loc(pg.name))}</div><div class="dd">${esc(loc(longBn(issue)))}</div><img class="lg" src="${LOGO}" alt="" width="46" height="30"></div></div>`;
   }
   function shell(ed, pi, bodyHtml, sc) {
     const pg = ed.pages[pi], np = ed.pages.length, ads = ADP[pi] || [];
     const ah = ads.length === 2 ? 290 : ads.length === 1 ? 210 : 0;
     const adHtml = ads.length ? `<div class="ep-ads n${ads.length}" style="--ah:${ah}px">${ads.map(adBox).join("")}</div>` : "";
-    return `<section class="ep-pg" data-p="${pi}"${sc && sc.fs ? ` style="--fs:${sc.fs}px;--lh:${sc.lh}px"` : ""} aria-label="${esc(pg.name)}">${header(pi, pg, ed)}<div class="ep-body">${bodyHtml}</div>${adHtml}
-      <div class="ep-foot"><span>সম্পাদক: VOSB Team · editor@voiceofstartup.bd · ঢাকা, বাংলাদেশ · voiceofstartup.bd/epaper</span><span>পৃষ্ঠা ${esc(bn(pi + 1))} / ${esc(bn(np))}</span></div></section>`;
+    return `<section class="ep-pg" data-p="${pi}"${EN_MODE ? ' lang="en"' : ""}${sc && sc.fs ? ` style="--fs:${sc.fs}px;--lh:${sc.lh}px"` : ""} aria-label="${esc(loc(pg.name))}">${header(pi, pg, ed)}<div class="ep-body">${bodyHtml}</div>${adHtml}
+      <div class="ep-foot"><span>${loc("সম্পাদক: VOSB Team · editor@voiceofstartup.bd · ঢাকা, বাংলাদেশ · voiceofstartup.bd/epaper")}</span><span>${loc("পৃষ্ঠা")} ${esc(bn(pi + 1))} / ${esc(bn(np))}</span></div></section>`;
   }
   const thumbOf = (h) => h.replace(/ data-pi="\d+" data-ii="\d+" tabindex="0" role="button" aria-label="[^"]*"/g, "").replace(/ data-adid="[^"]*"/g, "").replace(/<div class="ep-jump"[^>]*>/g, '<div class="ep-jump">').replace(/ href="[^"]*"/g, "").replace(/<a /g, "<span ").replace(/<\/a>/g, "</span>").replace(/ loading="eager"/g, ' loading="lazy"');
 
@@ -157,7 +160,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   /* saved pages: laying out 8 pages is the slow part, so the result is kept on the device (only the latest issue) */
   const hash = (str) => { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
   function cacheKey(ed) {
-    const parts = [ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q7"];
+    const parts = [LGQ, ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q7"];
     ed.pages.forEach((pg) => { parts.push(pg.name); (pg.items || []).forEach((it) => parts.push(it.id, it.t, it.x, it.s, it.img, it.q ? 1 : 0, (X.sums && X.sums[it.id] || "").length, (BODIES[it.id] || "").length)); });
     parts.push(ed.editorial ? ed.editorial.title + ed.editorial.body : "");
     ADP.forEach((a, i) => (a || []).forEach((x) => parts.push(i, x.id, x.headline, x.image_url)));
@@ -174,7 +177,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const want = Math.min(Math.max(st.pend ? st.pend[0] : st.page, 0), np - 1);
     const dims1 = loadDims(ed, 0, want + 1, 2500);
     try {   // short text for every story (to fill the pages) + the whole text of the front page (so the jump lines have something to carry on with)
-      const [m, f, sm] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 3200 }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1 }).catch(() => null), rpc("epaper_summaries", { p_date: ed.date }).catch(() => null)])
+      const [m, f, sm] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 3200, p_lang: LGQ }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1, p_lang: LGQ }).catch(() => null), rpc("epaper_summaries", { p_date: ed.date, p_lang: LGQ }).catch(() => null)])
       X.sums = sm && typeof sm === "object" && !Array.isArray(sm) ? sm : {};
       if (m && typeof m === "object" && !Array.isArray(m)) BODIES = m;
       if (f && typeof f === "object" && !Array.isArray(f)) { Object.assign(BODIES, f); FULL[0] = f; FULLP[0] = 2; }
@@ -189,7 +192,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     if (!meas) { meas = document.createElement("div"); meas.id = "ep-meas"; meas.className = "ep-meas"; meas.setAttribute("aria-hidden", "true"); document.body.appendChild(meas); }
     meas.innerHTML = ""; const eng = ENG = L.create(X, meas);
     let conts = []; CONT = {};
-    PAGES = ed.pages.map((_, i) => shell(ed, i, '<div class="ep-wait">পাতা তৈরি হচ্ছে…</div>'));
+    PAGES = ed.pages.map((_, i) => shell(ed, i, `<div class="ep-wait">${loc("পাতা তৈরি হচ্ছে…")}</div>`));
     let first; const ready = new Promise((r) => { first = r; });
     st.done = (async () => {
       try {
@@ -198,7 +201,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
           if (tok !== BTOK) break;
           const sk = document.createElement("div"); sk.innerHTML = shell(ed, pi, ""); meas.appendChild(sk);
           const Hb = sk.querySelector(".ep-body").clientHeight; sk.remove();
-          const res = eng.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 ? ed.editorial : null });
+          const res = eng.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 && !EN_MODE ? ed.editorial : null });
           conts = res.conts; conts.forEach((c) => { const u0 = c.units && c.units[0]; CONT[c.pi + ":" + c.ii] = { p: u0 ? u0.pi : 0, h: u0 ? u0.html : "", to: pi }; });
           PAGES[pi] = shell(ed, pi, res.html, res);
           if (pi === want) { first(); if (pi < np - 1) loadDims(ed, want + 1, np, 8000); }
@@ -260,7 +263,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     if (!it) return `<div class="ep-ch"><span>প্রধান সংস্করণ · পৃষ্ঠা ${esc(bn(st.page + 1))}</span><button type="button" class="ep-x" data-act="closeclip" aria-label="বন্ধ করুন">✕</button></div><div class="ep-hint"><b>খবর পড়তে পাতার যেকোনো লেখায় ট্যাপ করুন।</b><br>এখানে পুরো খবর বড় অক্ষরে খুলবে — শেয়ার, ডাউনলোড ও শুনুন সুবিধাসহ।</div>
       <div class="ep-note"><small>ই-পেপার</small><b>প্রতিদিন সকালে নতুন সংখ্যা</b><span>৩০ দিনের সংখ্যা সবার জন্য খোলা। পুরোনো সব সংখ্যা পড়তে বিনামূল্যে সদস্য হোন।</span></div>`;
     const pi = st.sel[0], pgNo = pi + 1;
-    const slug = safeSlug(it.slug), link = slug ? ORIGIN + "/read/" + slug : ORIGIN + "/epaper?d=" + ed.date;
+    const slug = safeSlug(it.slug), link = slug ? ORIGIN + (EN_MODE ? "/en/read/" : "/read/") + slug : ORIGIN + "/epaper?d=" + ed.date;
     const enc = encodeURIComponent(link), ttl = encodeURIComponent(it.t);
     const cover = safeImg(it.img), cont = CONT[pi + ":" + st.sel[1]];
     let ps = L.paras(textOf(it, pi), it.x, X);
@@ -303,24 +306,24 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     return `<div class="ep-ch"><span>প্রধান সংস্করণ · পৃষ্ঠা ${esc(bn(pgNo))}</span><button type="button" class="ep-x" data-act="closeclip" aria-label="বন্ধ করুন">✕</button></div>
       <div class="ep-pills">${pills}</div>
       <div class="ep-tools">${tools}</div>
-      <div class="ep-fs">${cont ? `<button type="button" class="ep-chip" data-act="jump" data-to="${pi + 1}" data-pi="${pi}" data-ii="${st.sel[1]}">বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →</button>` : ""}<button type="button" class="ep-sm" data-act="fs-" aria-label="লেখা ছোট করুন">অ-</button><button type="button" class="ep-sm" data-act="fs+" aria-label="লেখা বড় করুন" style="font-size:1.1rem">অ+</button>
+      <div class="ep-fs">${cont ? `<button type="button" class="ep-chip" data-act="jump" data-to="${pi + 1}" data-pi="${pi}" data-ii="${st.sel[1]}">বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →</button>` : ""}<button type="button" class="ep-sm" data-act="fs-" aria-label="লেখা ছোট করুন">${EN_MODE ? "A-" : "অ-"}</button><button type="button" class="ep-sm" data-act="fs+" aria-label="লেখা বড় করুন" style="font-size:1.1rem">${EN_MODE ? "A+" : "অ+"}</button>
         ${"speechSynthesis" in window ? `<button type="button" class="ep-sm" data-act="listen">${ICON.listen} শুনুন</button>` : ""}</div>
       ${snap ? `<div class="ep-clipbox snapmode"><div class="ep-snapbox" data-act="clipfull" data-w="${snap.w}" data-h="${snap.h}" title="বড় করে দেখুন"><div class="ep-snap" style="width:${snap.w}px;height:${snap.h}px;${esc(snap.vars)}">${snap.html}</div></div>
         <div class="meta"><b>${esc((DESK[it.cat] || "ভিওএসবি ডেস্ক:").replace(/:$/, ""))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
-        ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}
+        ${cvOn ? `<div class="ep-cvnote"><span>${EN_MODE ? "Continued from page " + esc(String(pi + 1)) + " — starts here" : esc(ORD[pi] || bn(pi + 1) + " পাতার") + " পর — এখান থেকে চলছে"}</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}
         <div class="ep-big"><div class="ep-rdh">পড়ার সুবিধার জন্য বড় লেখা</div><div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
-        ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div></div>` : `<div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:calc(var(--hz, 1) * ${FS_H[st.fs]}px)">${esc(it.t)}</h2>
+        ${slug ? `<a class="ep-read" href="${EN_MODE ? "/en/read/" : "/read/"}${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div></div>` : `<div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:calc(var(--hz, 1) * ${FS_H[st.fs]}px)">${esc(it.t)}</h2>
         <div class="meta"><b>${esc((DESK[it.cat] || "ভিওএসবি ডেস্ক:").replace(/:$/, ""))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
         ${cover ? `<img class="cv" src="${esc(cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}
-        ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}<div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
-        ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>`}`;
+        ${cvOn ? `<div class="ep-cvnote"><span>${EN_MODE ? "Continued from page " + esc(String(pi + 1)) + " — starts here" : esc(ORD[pi] || bn(pi + 1) + " পাতার") + " পর — এখান থেকে চলছে"}</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}<div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
+        ${slug ? `<a class="ep-read" href="${EN_MODE ? "/en/read/" : "/read/"}${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>`}`;
   }
   window.addEventListener("resize", () => { try { fitSnap(); } catch (e) {} });
   function paintClip() { const c = document.getElementById("ep-clip"); if (c && st.ed) { const y = c.scrollTop; c.innerHTML = clipHtml(); fitSnap(); c.scrollTop = y; } }
   function ensureFull(pi) {
     if (FULL[pi] || FULLP[pi] === 1 || !st.ed) return;
     FULLP[pi] = 1; const d = st.ed.date;
-    rpc("epaper_bodies", { p_date: d, p_page: pi + 1 }).then((m) => { if (!st.ed || st.ed.date !== d) return; FULL[pi] = m && typeof m === "object" ? m : {}; FULLP[pi] = 2; if (st.sel && st.sel[0] === pi) paintClip(); }).catch(() => { FULLP[pi] = 0; if (st.sel && st.sel[0] === pi) paintClip(); });
+    rpc("epaper_bodies", { p_date: d, p_page: pi + 1, p_lang: LGQ }).then((m) => { if (!st.ed || st.ed.date !== d) return; FULL[pi] = m && typeof m === "object" ? m : {}; FULLP[pi] = 2; if (st.sel && st.sel[0] === pi) paintClip(); }).catch(() => { FULLP[pi] = 0; if (st.sel && st.sel[0] === pi) paintClip(); });
   }
 
   const mailLabel = () => (st.mail ? '✓<span class="hm"> ইমেইলে পাচ্ছেন</span>' : '✉<span class="hm"> ইমেইলে ই-পেপার</span>');
@@ -341,6 +344,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
         <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা"><span class="hm">পরের দিন </span>›</button>
         <select class="ep-sel" id="ep-sel" aria-label="পাতা বেছে নিন">${ed.pages.map((p, i) => `<option value="${i}"${i === st.page ? " selected" : ""}>পাতা ${esc(bn(i + 1))} · ${esc(p.name)}</option>`).join("")}</select>
         <button type="button" class="ep-b ln" data-act="search" aria-label="খুঁজুন">🔍<span class="hm"> খুঁজুন</span></button>
+        <button type="button" class="ep-b ln ep-lang" data-act="eplang" aria-label="${EN_MODE ? "বাংলায় পড়ুন" : "Read in English"}" title="${EN_MODE ? "বাংলায় পড়ুন" : "Read in English"}">${EN_MODE ? "বাংলা" : "EN"}</button>
         <button type="button" class="ep-b ln" data-act="dl" aria-label="ডাউনলোড">⬇<span class="hm"> ডাউনলোড</span></button>
         <button type="button" class="ep-b ln hm" data-act="print">প্রিন্ট</button>
         <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div>
@@ -392,7 +396,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       let k = ""; try { k = (JSON.parse(localStorage.getItem("vosb-ep-last") || "null") || {}).k || ""; } catch (e) {}
       if (k.slice(-ed.date.length - 1) === "-" + ed.date) return;
       const n = Math.min(Math.max(st.pend ? st.pend[0] : st.page, 0), np - 1) + 1;
-      root.innerHTML = `<div class="ep-prev"><img src="${esc(FILES + ed.date + "-p" + n + ".jpg")}" alt="" fetchpriority="high" referrerpolicy="no-referrer"><span class="ep-prevnote">ইন্টারেক্টিভ পাতা তৈরি হচ্ছে…</span></div>`;
+      root.innerHTML = `<div class="ep-prev"><img src="${esc(FILES + FP(ed.date) + "-p" + n + ".jpg")}" alt="" fetchpriority="high" referrerpolicy="no-referrer"><span class="ep-prevnote">ইন্টারেক্টিভ পাতা তৈরি হচ্ছে…</span></div>`;
       const im = root.querySelector(".ep-prev img"); if (im) im.addEventListener("error", () => { const b = im.parentNode; if (b) b.remove(); });
     } catch (e) {}
   }
@@ -411,10 +415,14 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
           `<button type="button" class="ep-b o" data-act="login">লগইন / সাইন-আপ</button> <button type="button" class="ep-b ln" data-act="day" data-d="">আজকের সংখ্যা</button>`);
         current = ed.date; return;
       }
+      if (EN_MODE) {   // English edition: English headline + intro of every story (the stories and their places stay the same); the files are the English ones
+        try { const tt = await rpc("epaper_titles", { p_date: ed.date }); (ed.pages || []).forEach((pg) => (pg.items || []).forEach((it) => { const o = tt && tt[it.id]; if (o && o.t) { it.t = o.t; it.x = o.x || ""; } else { it.x = ""; } })); } catch (e) {}
+        ed.pdf = !!ed.pdf_en; ed.imgs = ed.imgs_en || 0;
+      }
       st.ed = ed; current = ed.date;
       const want = Number(new URLSearchParams(location.search).get("p")) || 1;
       st.page = Math.min(Math.max(want - 1, 0), ed.pages.length - 1); st.sel = null;
-      document.title = "ই-পেপার · " + longBn(ed.date) + " | Voice of Startup Bangladesh";
+      document.title = loc("ই-পেপার ·") + " " + loc(longBn(ed.date)) + " | Voice of Startup Bangladesh";
       previewPaint(ed);
       if (!ADS.length && !st.adsTried) { st.adsTried = true; await loadAds(); }
       if (st.mail === null) mailStatus();
@@ -452,7 +460,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     document.querySelector("#ep-ov .ep-dlg").innerHTML = `<button type="button" class="cx" data-act="closeov" aria-label="বন্ধ করুন">✕</button><h2>আর্কাইভ</h2>
       <p class="s">তারিখ বেছে নিন। শেষ ৩০ দিনের সংখ্যা সবার জন্য খোলা${guest ? "; পুরোনো সংখ্যা (🔒) পড়তে বিনামূল্যে লগইন করুন" : ""}।</p>
       <div class="ep-mon"><button type="button" class="ep-sm" data-act="mon-" ${cur <= lo ? "disabled" : ""} aria-label="আগের মাস">‹</button><span>${esc(MONTHS[m - 1])} ${esc(bn(y))}</span><button type="button" class="ep-sm" data-act="mon+" ${cur >= hi ? "disabled" : ""} aria-label="পরের মাস">›</button></div>
-      <div class="ep-cal">${["র", "সো", "ম", "বু", "বৃ", "শু", "শ"].map((w) => `<span class="w">${w}</span>`).join("")}${cells}</div>
+      <div class="ep-cal">${(I18.wd || ["র", "সো", "ম", "বু", "বৃ", "শু", "শ"]).map((w) => `<span class="w">${w}</span>`).join("")}${cells}</div>
       <p class="s" style="margin:14px 0 0"><a href="/edition/" style="color:var(--orgd);font-weight:700">সব সংখ্যার তালিকা (টেক্সট) →</a></p>`;
   }
   const closeOv = () => { const ov = document.getElementById("ep-ov"); if (ov) ov.classList.remove("on"); };
@@ -524,7 +532,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     if (ed.imgs >= 1 && (!box || box.dataset.d !== ed.date)) {
       if (box) box.remove();
       box = document.createElement("div"); box.id = "ep-pi"; box.className = "ep-pi"; box.dataset.d = ed.date;
-      box.innerHTML = Array.from({ length: Math.min(ed.imgs, 8) }, (_, i) => `<img src="${esc(FILES + ed.date + "-p" + (i + 1) + ".jpg")}" alt="" referrerpolicy="no-referrer">`).join("");
+      box.innerHTML = Array.from({ length: Math.min(ed.imgs, 8) }, (_, i) => `<img src="${esc(FILES + FP(ed.date) + "-p" + (i + 1) + ".jpg")}" alt="" referrerpolicy="no-referrer">`).join("");
       document.body.appendChild(box);
       await Promise.all(Array.from(box.querySelectorAll("img")).map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; setTimeout(r, 8000); }))));
     }
@@ -533,7 +541,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
 
   /* ---- one page as a picture ---- */
   async function saveImage() {
-    const ed = st.ed, n = (st.sel ? st.sel[0] : st.page) + 1, url = FILES + ed.date + "-p" + n + ".jpg", name = "voice-of-startup-" + ed.date + "-page-" + n + ".jpg";
+    const ed = st.ed, n = (st.sel ? st.sel[0] : st.page) + 1, url = FILES + FP(ed.date) + "-p" + n + ".jpg", name = "voice-of-startup-" + ed.date + "-page-" + n + ".jpg";
     try {
       const r = await fetch(url); if (!r.ok) throw new Error("x");
       const a = document.createElement("a"); a.href = URL.createObjectURL(await r.blob()); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
@@ -547,7 +555,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const it = curItem(); if (!it || !("speechSynthesis" in window)) return;
     if (speaking) { stopSpeak(); return; }
     const txt = L.paras(textOf(it, st.sel[0]), it.x, X).map((p) => p.html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'")).join(" ").slice(0, 3500);
-    const u = new SpeechSynthesisUtterance(it.t + "। " + txt); u.lang = "bn-BD"; u.onend = u.onerror = () => { speaking = false; };
+    const u = new SpeechSynthesisUtterance(it.t + "। " + txt); u.lang = EN_MODE ? "en-US" : "bn-BD"; u.onend = u.onerror = () => { speaking = false; };
     speaking = true; window.speechSynthesis.speak(u);
   }
 
@@ -561,7 +569,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
 
   /* ---- events ---- */
   const toast = (msg) => { const t = document.createElement("div"); t.textContent = msg; t.setAttribute("role", "status"); t.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#14110d;color:#fff;padding:12px 20px;border-radius:999px;z-index:2200;font-weight:700"; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); };
-  const shareUrl = () => { const it = curSel(), slug = it ? safeSlug(it.slug) : ""; return slug ? ORIGIN + "/read/" + slug : ORIGIN + "/epaper?d=" + st.ed.date + (st.page ? "&p=" + (st.page + 1) : ""); };
+  const shareUrl = () => { const it = curSel(), slug = it ? safeSlug(it.slug) : ""; return slug ? ORIGIN + (EN_MODE ? "/en/read/" : "/read/") + slug : ORIGIN + "/epaper?d=" + st.ed.date + (st.page ? "&p=" + (st.page + 1) : ""); };
   async function copyLink() {
     const url = shareUrl();
     try { await navigator.clipboard.writeText(url); toast("লিংক কপি হয়েছে"); } catch (e) { window.prompt("লিংক কপি করুন", url); }
@@ -589,6 +597,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       case "mail": return toggleMail();
       case "img": return saveImage();
       case "dl": if (window.VOSB_DL) window.VOSB_DL.open(); return;
+      case "eplang": return switchLang(EN_MODE ? "bn" : "en");
       case "dlstory": if (window.VOSB_DL) window.VOSB_DL.story(t.dataset.k === "pdf" ? "pdf" : "jpg"); return;
       case "share": return share();
       case "closeov": return closeOv();
@@ -625,7 +634,15 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   const hookAuth = () => { try { if (window.VOSB_AUTH && window.VOSB_AUTH.onChange) { let first = true; window.VOSB_AUTH.onChange(() => { if (first) { first = false; return; } st.list = null; st.mail = null; load(current || ""); }); return true; } } catch (e) {} return false; };
   if (!hookAuth()) { let n = 0; const iv = setInterval(() => { if (hookAuth() || ++n > 20) clearInterval(iv); }, 400); }
 
-  window.VOSB_EP = { st, FILES, toast, show };   // the download module (js/epaper-dl.js) reads the open issue through this
+  /* one click: switch the e-paper (and the whole site) between Bangla and English, using the site's own language setting */
+  function switchLang(to) {
+    try { localStorage.setItem("vosb-lang", to); } catch (e) {}
+    const u = new URL(location.href); u.searchParams.delete("lang"); history.replaceState(null, "", u.pathname + (u.search || ""));
+    location.reload();
+  }
+  document.addEventListener("vosb:lang", (e) => { const to = e.detail === "en" ? "en" : "bn"; if (to !== LGQ) location.reload(); });
+  window.VOSB_EP = { st, FILES, FP, EN: EN_MODE, loc, toast, show };
+  if (EN_MODE) I18.watch(document.body);   // the download module (js/epaper-dl.js) reads the open issue through this
   const q = new URLSearchParams(location.search), d0 = q.get("d");
   if (IS_PDF) document.body.classList.add("ep-pdfmode");
   load(isDate(d0) ? d0 : "");

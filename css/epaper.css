@@ -384,3 +384,8 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 .dl-bar .ep-b { min-height: 44px; padding: 0 14px; border: 0; border-radius: 3px; background: #14110d; color: #fff; font-weight: 700; cursor: pointer; font: inherit; }
 .dl-bar .ep-b.ln { background: #fff; color: #14110d; border: 1px solid #c9bea5; }
 @media print { .dl-layer, .dl-bar, #ep-dlov { display: none !important; } }
+
+/* ---- English edition ---- */
+.ep-pg[lang="en"] .ep-tx { hyphens: auto; -webkit-hyphens: auto; }
+.ep-pg[lang="en"] .ep-tx.big { text-align: justify; }
+.ep-lang { font-weight: 800; letter-spacing: .02em; }

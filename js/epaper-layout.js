@@ -9,6 +9,22 @@
 
   /* lines that are not news text: related-link lines, photo credits, "read more" */
   const BOILER = /^(আরও পড়ুন|আরো পড়ুন|আরও দেখুন|বিজ্ঞাপন|ছবি\s*:|ছবি:|সূত্র\s*:|ফাইল ছবি|Read more|Also read|Advertisement|Photo\s*:|Source\s*:)/i;
+  /* English sentences: split after . ? ! when a capital letter / digit / quote follows, but not after "Mr.", "Tk.", "U.S.", initials … */
+  const ABBR = /^(mr|mrs|ms|dr|prof|sr|jr|st|vs|inc|ltd|co|corp|no|nos|md|mt|etc|tk|rs|fig|approx|dept|est|gov|sen|rep|gen|col|lt|capt|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|u\.s|u\.k|u\.n|a\.m|p\.m|e\.g|i\.e)$/i;
+  function splitEn(t) {
+    const w = t.split(/\s+/), out = []; let cur = [];
+    for (let i = 0; i < w.length; i++) {
+      cur.push(w[i]);
+      const nx = w[i + 1]; if (!nx) break;
+      const m = /^(.*?)([.?!]+)(["”’')\]]*)$/.exec(w[i]); if (!m) continue;
+      const core = m[1].replace(/^[("“‘'\[]+/, "");
+      if (m[2] === "." && (ABBR.test(core) || /(^|\.)[A-Za-z]$/.test(core))) continue;
+      if (!/^["“‘'(\[]?[A-Z0-9]/.test(nx)) continue;
+      out.push(cur.join(" ")); cur = [];
+    }
+    if (cur.length) out.push(cur.join(" "));
+    return out;
+  }
   /* ---- text: markdown article -> sentences (units) ---- */
   function parse(md, fallback, X) {
     const esc = X.esc;
@@ -31,13 +47,13 @@
     const units = [];
     paras.forEach((p, pi) => {
       if (p.h) { units.push({ pi, h: true, html: esc(p.t), n: p.t.length }); return; }
-      const sents = p.t.match(/[^।?!]+[।?!]*["”’']?\s*/g) || [p.t];
+      const sents = X.en ? splitEn(p.t) : p.t.match(/[^।?!]+[।?!]*["”’']?\s*/g) || [p.t];
       sents.forEach((s) => {
         const t = s.trim(); if (!t) return;
         let html = esc(t);
         if ((t.match(/\*\*/g) || []).length % 2) html = html.replace(/\*\*/g, "");
         html = html.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*/g, "");
-        if (t.length < 14 && !/[।?!]$/.test(t)) return;
+        if (t.length < 14 && !/[।.?!]$/.test(t)) return;
         if (BOILER.test(t)) return;
         units.push({ pi, h: false, html, n: t.length, open: /[:：—–,;]\s*["”’']?$/.test(t) });
       });
@@ -120,10 +136,10 @@
     const { esc, safeImg, KICK, DESK, srcName, bn } = X;
 
     // text size of the page: one scale for every block, with whole-pixel line heights
-    const BASEFS = 11.2, SAFE = 8;
+    const BASEFS = X.en ? 10.4 : 11.2, SAFE = 8;
     let curFs = BASEFS, curLh = 17;
     function setScale(k) {
-      curFs = Math.round(BASEFS * k * 20) / 20; curLh = Math.round(curFs * 1.5);
+      curFs = Math.round(BASEFS * k * 20) / 20; curLh = Math.round(curFs * (X.en ? 1.44 : 1.5));
       wrap.style.setProperty("--fs", curFs + "px"); wrap.style.setProperty("--lh", curLh + "px");
     }
 
@@ -131,15 +147,15 @@
       o = o || {};
       const shown = cr ? cr.shown : [];
       const left = cr ? cr.rest.length > 0 || !!s.trunc : false;
-      const by = s.cont || s.editorial ? "" : esc(DESK[s.it.cat] || "ভিওএসবি ডেস্ক:");
+      const by = s.cont || s.editorial ? "" : esc(X.loc(DESK[s.it.cat] || "ভিওএসবি ডেস্ক:"));
       let body = shown.length ? render(shown, by, { img: s.img, meas: o.measure, cont: s.cont }) : "";
       let marker = "";
       if (shown.length && cr.rest[0] && cr.rest[0].mid) body = body.replace(/<\/p>$/, " …</p>");   // only the rare very long opening sentence is cut at a word
       if (shown.length && left) {
-        if (s.jump && !s.cont) marker = `<div class="ep-jump" role="button" tabindex="0" data-act="jump" data-to="${s.jump - 1}" data-pi="${s.pi}" data-ii="${s.ii}">এরপর ${esc(bn(s.jump))} এর পাতায়</div>`;
+        if (s.jump && !s.cont) marker = `<div class="ep-jump" role="button" tabindex="0" data-act="jump" data-to="${s.jump - 1}" data-pi="${s.pi}" data-ii="${s.ii}">${X.en ? "Continued on page " + esc(bn(s.jump)) : "এরপর " + esc(bn(s.jump)) + " এর পাতায়"}</div>`;
       }
       const cover = s.img && !s.mid ? safeImg(s.it.img) : "";
-      const kick = s.cont ? `<div class="ep-kk">${esc(ORD[s.from] || bn(s.from + 1) + " পাতার")} পর</div>` : s.editorial ? `<div class="ep-kk">সম্পাদকীয়</div>` : `<div class="ep-kk">${esc(KICK[s.it.cat] || "খবর")} · ভিওএসবি</div>`;
+      const kick = s.cont ? `<div class="ep-kk">${X.en ? "Continued from page " + esc(bn(s.from + 1)) : esc(ORD[s.from] || bn(s.from + 1) + " পাতার") + " পর"}</div>` : s.editorial ? `<div class="ep-kk">${X.loc("সম্পাদকীয়")}</div>` : `<div class="ep-kk">${esc(X.loc(KICK[s.it.cat] || "খবর"))} · ${X.loc("ভিওএসবি")}</div>`;
       const lk = cover ? figLook(cover, s.fr, o.measure) : null;
       const fig = cover ? `<figure class="ep-fig${lk.c}" style="aspect-ratio:${s.fr}${esc(lk.st)}">${o.measure ? "" : `<img src="${esc(cover)}" alt="" loading="${o.eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">`}</figure>` : "";
       const head = `<div class="ep-kh">${kick}<h3 class="${s.hcls}">${esc(s.it.t)}</h3>${s.sf ? `<div class="ep-sf">${s.sf}</div>` : ""}</div>`;
@@ -151,7 +167,7 @@
 
     // a hidden row to measure blocks in (same CSS as the real rows)
     const wrap = document.createElement("div");
-    wrap.className = "ep-pg ep-mwrap";
+    wrap.className = "ep-pg ep-mwrap"; if (X.en) wrap.setAttribute("lang", "en");
     const mrow = document.createElement("div");
     mrow.className = "ep-row";
     wrap.appendChild(mrow); stage.appendChild(wrap);
@@ -278,7 +294,7 @@
       if (!lead && !side && !sideBy && !pf && hasImg && span >= 3 && units.length >= 6 && (wide || v === 0 || v === 3 || v === 2) && false) { mid = true; }   // (the band inside the text is off: the top picture and the small column picture share the space better)
       if (side) cls += "box ";
       if (pq) {   // a highlighted line taken from the story, set in a tinted box inside the text
-        let j = -1; for (let i = 4; i < units.length; i++) { const u = units[i]; if (!u.h && !u.pq && u.n >= 55 && u.n <= 150 && !u.open && /[।?!”’"']$/.test(u.html.replace(/<[^>]+>/g, "")) && (j < 0 || /[০-৯0-9‘“]/.test(u.html) && !/[০-৯0-9‘“]/.test(units[j].html))) { if (j < 0) j = i; else if (/[০-৯0-9‘“]/.test(u.html)) { j = i; break; } } }
+        let j = -1; for (let i = 4; i < units.length; i++) { const u = units[i]; if (!u.h && !u.pq && u.n >= 55 && u.n <= 150 && !u.open && /[।.?!”’"']$/.test(u.html.replace(/<[^>]+>/g, "")) && (j < 0 || /[০-৯0-9‘“]/.test(u.html) && !/[০-৯0-9‘“]/.test(units[j].html))) { if (j < 0) j = i; else if (/[০-৯0-9‘“]/.test(u.html)) { j = i; break; } } }
         if (j > 0) units.splice(3, 0, { pi: 7000 + rank, h: false, pq: true, open: true, html: units[j].html.replace(/<\/?b>/g, ""), n: units[j].n + 24 });
       }
       let ar = dm ? dm.h / dm.w : 0.62; ar = Math.min(span >= 4 ? 0.53 : span === 3 ? 0.8 : 0.95, Math.max(0.42, ar));
@@ -318,7 +334,7 @@
           return s;
         }) });
       });
-      if (!rows.length) { out.html = `<div class="ep-none">এই পাতায় আজ নতুন খবর নেই।</div>`; return out; }
+      if (!rows.length) { out.html = `<div class="ep-none">${X.loc("এই পাতায় আজ নতুন খবর নেই।")}</div>`; return out; }
 
       const dropPic = () => {
         for (let i = rows.length - 1; i >= 0; i--) {

@@ -5,6 +5,7 @@
 // POST ?a=put&name=2026-12-26-p3.jpg     body = the file bytes (JPEG)
 // POST ?a=done&d=2026-12-26&pdf=1&imgs=8 -> remembers in the database which files exist (the reader shows buttons only for those)
 // POST ?a=prune                          -> deletes files of issues older than 31 days (the reader's free window is 30 days)
+// English edition: names 2026-12-26-en.pdf / 2026-12-26-en-p3.jpg, and &lang=en on done / todo / data
 // POST ?a=todo                           -> {dates:[...]} the issues (live ones and today's draft) that still need their files
 // POST ?a=data&d=2026-12-26              -> {get, bodies, sums} the whole issue (also a draft) so the job can make the PDF before 08:00
 // Nothing else can be written: names are checked against a strict pattern, size <= 6 MB, and the first bytes must match the type.
@@ -13,7 +14,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
 const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const BUCKET = "epaper", MAX = 6 * 1024 * 1024;
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
-const NAME = /^(\d{4}-\d{2}-\d{2})(\.pdf|-p[1-8]\.jpg)$/;
+const NAME = /^(\d{4}-\d{2}-\d{2})(-en)?(\.pdf|-p[1-8]\.jpg)$/;
 const dayOk = (d: string) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !isNaN(Date.parse(d + "T00:00:00Z"));
 
 Deno.serve(async (req) => {
@@ -40,19 +41,19 @@ Deno.serve(async (req) => {
     const d = q.get("d") || "";
     if (!dayOk(d)) return json({ ok: false, error: "Bad date" }, 400);
     const imgs = Math.min(8, Math.max(0, parseInt(q.get("imgs") || "0", 10) || 0));
-    const { error } = await db.rpc("_epaper_files_mark", { p_date: d, p_pdf: q.get("pdf") === "1", p_imgs: imgs });
+    const { error } = await db.rpc(q.get("lang") === "en" ? "_epaper_files_mark_en" : "_epaper_files_mark", { p_date: d, p_pdf: q.get("pdf") === "1", p_imgs: imgs });
     if (error) return json({ ok: false, error: error.message }, 500);
     return json({ ok: true });
   }
   if (act === "todo") {
-    const { data, error } = await db.rpc("_epaper_files_todo");
+    const { data, error } = await db.rpc("_epaper_files_todo", { p_lang: q.get("lang") === "en" ? "en" : "bn" });
     if (error) return json({ ok: false, error: error.message }, 500);
     return json({ ok: true, dates: Array.isArray(data) ? data.filter((x: unknown) => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x)) : [] });
   }
   if (act === "data") {
     const d = q.get("d") || "";
     if (!dayOk(d)) return json({ ok: false, error: "Bad date" }, 400);
-    const { data, error } = await db.rpc("_epaper_files_data", { p_date: d });
+    const { data, error } = await db.rpc("_epaper_files_data", { p_date: d, p_lang: q.get("lang") === "en" ? "en" : "bn" });
     if (error) return json({ ok: false, error: error.message }, 500);
     if (!data) return json({ ok: false, error: "No such issue" }, 404);
     return json({ ok: true, ...data });

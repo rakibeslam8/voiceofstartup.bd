@@ -301,6 +301,7 @@
         try { localStorage.setItem("vosb-lang", lang); } catch (e) {}
         if (EN_EDITION && lang === "bn") { location.href = location.pathname.replace(/^\/en/, ""); return; }
         renderAll();
+        try { document.dispatchEvent(new CustomEvent("vosb:lang", { detail: lang })); } catch (e) {}
       };
       prefHandlers.lang = toggleLang;
     }
