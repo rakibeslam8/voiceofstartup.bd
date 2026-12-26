@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my3w7xj9h14</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:05:00.925Z</news:publication_date>
+      <news:title>২০ বছর ধরে সমুদ্রসৈকতে কেন আবর্জনা কুড়াচ্ছেন মুনতাসীর ও তাঁর বন্ধুরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my3w7xj9h14</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:05:00.925Z</news:publication_date>
+      <news:title>Why Muntasir and his friends have been collecting garbage on the beach for 20 years</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my3v6l78k0c</loc>
     <news:news>
       <news:publication>
