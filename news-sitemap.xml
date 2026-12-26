@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/can-banks-undo-decades-of-corporate-lending-dominance-in-a-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:35:00.284Z</news:publication_date>
+      <news:title>ব্যাংকগুলো কি এক বছরে কয়েক দশকের কর্পোরেট ঋণের আধিপত্য ফিরিয়ে আনতে পারে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/can-banks-undo-decades-of-corporate-lending-dominance-in-a-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:35:00.284Z</news:publication_date>
+      <news:title>Can banks undo decades of corporate lending dominance in a year?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my3xbqahxvo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:35:00.284Z</news:publication_date>
+      <news:title>নিয়োগ দেবে ব্যাংক এশিয়া, অনলাইনে আজই আবেদন করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my3xbqahxvo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:35:00.284Z</news:publication_date>
+      <news:title>Bank Asia will be hiring, apply online today</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my3w7xj9h14</loc>
     <news:news>
       <news:publication>
@@ -3166,72 +3210,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T04:40:00.163Z</news:publication_date>
       <news:title>Prime Bank signs deal with Ambala Foundation for digital collection services</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/midland-bank-holds-annual-aml-cft-conference</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T04:39:00.243Z</news:publication_date>
-      <news:title>মিডল্যান্ড ব্যাংকের বার্ষিক এএমএল ও সিএফটি সম্মেলন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/midland-bank-holds-annual-aml-cft-conference</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T04:39:00.243Z</news:publication_date>
-      <news:title>Midland Bank holds annual AML, CFT conference</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/major-recruitment-in-forest-department-post-345</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T04:35:07.295Z</news:publication_date>
-      <news:title>বন অধিদপ্তরে বড় নিয়োগ, পদ ৩৪৫</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/major-recruitment-in-forest-department-post-345</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T04:35:07.295Z</news:publication_date>
-      <news:title>Forest Department to hire 345 staff; apply by 14 January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/smartphone-prices-may-rise-further-next-year-what-are-the-reasons</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T04:34:08.155Z</news:publication_date>
-      <news:title>আগামী বছর স্মার্টফোনের দাম আরও বাড়তে পারে, কারণ কী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/smartphone-prices-may-rise-further-next-year-what-are-the-reasons</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T04:34:08.155Z</news:publication_date>
-      <news:title>Smartphone prices may rise further next year: here is why</news:title>
     </news:news>
   </url>
 </urlset>
