@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:35:00 GMT</lastBuildDate>
+    <item>
+      <title>এশিয়ায় খেলাপি ঋণের হার সবচেয়ে বেশি বাংলাদেশে</title>
+      <link>https://www.voiceofstartup.bd/read/post-my3zfmx8lg9</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my3zfmx8lg9</guid>
+      <pubDate>Sat, 26 Dec 2026 05:35:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এশিয়ার দেশগুলোর মধ্যে বাংলাদেশের খেলাপি ঋণের হার টানা তিন বছর ধরে সবচেয়ে বেশি।</description>
+    </item>
     <item>
       <title>সাগর পাড়ি দিয়ে আফ্রিকা থেকে জলহস্তীর মাদাগাস্কারে যাওয়া নিয়ে রহস্য</title>
       <link>https://www.voiceofstartup.bd/read/post-my3yd2mjlqp</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 10:53:14 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আগামী পাঁচ বছরে দেশে এক কোটি কর্মসংস্থান সৃষ্টির লক্ষ্যে কাজ করছে সরকার। এ লক্ষ্য অর্জনে ক্ষুদ্র, মাঝারি ও কুটির...</description>
-    </item>
-    <item>
-      <title>১৫ ব্যাংকে নজরদারি, নতুন করে পর্যবেক্ষক নিয়োগ দিলো বাংলাদেশ ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/bangladesh-bank-has-appointed-new-observers-to-monitor-15-banks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-bank-has-appointed-new-observers-to-monitor-15-banks</guid>
-      <pubDate>Fri, 25 Dec 2026 10:52:14 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ব্যাংকিং খাতে অনিয়ম-দুর্নীতি বন্ধ, সুশাসন নিশ্চিতকরণ এবং আর্থিক অবস্থার উন্নয়নে নজরদারি বাড়াচ্ছে বাংলাদেশ ব্যাংক। এর অংশ হিসেবে নতুন করে...</description>
     </item>
   </channel>
 </rss>

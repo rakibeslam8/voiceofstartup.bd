@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:35:00 GMT</lastBuildDate>
+    <item>
+      <title>Bangladesh has the highest default rate in Asia</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-my3zfmx8lg9</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my3zfmx8lg9</guid>
+      <pubDate>Sat, 26 Dec 2026 05:35:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh has the highest default rate among Asian countries for three consecutive years.</description>
+    </item>
     <item>
       <title>The mystery of the passage of hippopotamuses from Africa to Madagascar by crossing the sea</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my3yd2mjlqp</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 10:53:14 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The government is working to create 10 million jobs over the next five years, with a focus on growing small, medium and cottage industries.</description>
-    </item>
-    <item>
-      <title>Bangladesh Bank appoints fresh observers to 15 banks</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-has-appointed-new-observers-to-monitor-15-banks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-bank-has-appointed-new-observers-to-monitor-15-banks</guid>
-      <pubDate>Fri, 25 Dec 2026 10:52:14 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh Bank is stepping up oversight to curb irregularities and corruption, ensure good governance and improve banks&#39; financial health, and has appointed new observers to 15 commercial banks.</description>
     </item>
   </channel>
 </rss>
