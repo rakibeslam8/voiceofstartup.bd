@@ -326,7 +326,9 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     rpc("epaper_bodies", { p_date: d, p_page: pi + 1, p_lang: LGQ }).then((m) => { if (!st.ed || st.ed.date !== d) return; FULL[pi] = m && typeof m === "object" ? m : {}; FULLP[pi] = 2; if (st.sel && st.sel[0] === pi) paintClip(); }).catch(() => { FULLP[pi] = 0; if (st.sel && st.sel[0] === pi) paintClip(); });
   }
 
-  const mailLabel = () => (st.mail ? '✓<span class="hm"> ইমেইলে পাচ্ছেন</span>' : '✉<span class="hm"> ইমেইলে ই-পেপার</span>');
+  const EI = { cal: "M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM4 10h16M8 3v4M16 3v4", search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4", dl: "M12 3v11M8 10l4 4 4-4M5 20h14", mail: "M4 6h16v12H4zM4 7l8 6 8-6", ok: "M5 12.500l4.500 4.500L19 7", prev: "M14.500 5l-7 7 7 7", next: "M9.500 5l7 7-7 7" };
+  const ei = (k) => `<svg class="ep-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${EI[k]}"/></svg>`;
+  const mailLabel = () => (st.mail ? ei("ok") + '<span class="hm"> ইমেইলে পাচ্ছেন</span>' : ei("mail") + '<span class="hm"> ইমেইলে ই-পেপার</span>');
 
   /* ---- main paint ---- */
   let ro = null;
@@ -339,15 +341,15 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const ed = st.ed, prev = ed.prev, next = ed.next, np = ed.pages.length;
     const dp = dparts(ed.date), dShort = esc(bn(dp.d) + " " + MONTHS[dp.m - 1]);
     root.innerHTML = `<div class="ep-bar" role="toolbar" aria-label="ই-পেপার">
-        <button type="button" class="ep-b" data-act="day" data-d="${esc(prev || "")}" ${prev ? "" : "disabled"} aria-label="আগের সংখ্যা">‹<span class="hm"> আগের দিন</span></button>
-        <button type="button" class="ep-b o" data-act="archive" aria-label="আর্কাইভ">📅 <span class="hm">${esc(WDAY[dparts(ed.date).dow])}, </span>${esc(bn(dparts(ed.date).d) + " " + MONTHS[dparts(ed.date).m - 1] + " " + bn(dparts(ed.date).y))}</button>
-        <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা"><span class="hm">পরের দিন </span>›</button>
+        <button type="button" class="ep-b" data-act="day" data-d="${esc(prev || "")}" ${prev ? "" : "disabled"} aria-label="আগের সংখ্যা">${ei("prev")}<span class="hm"> আগের দিন</span></button>
+        <button type="button" class="ep-b o" data-act="archive" aria-label="আর্কাইভ">${ei("cal")}<span class="ep-dt"><span class="hm">${esc(WDAY[dparts(ed.date).dow])}, </span>${esc(bn(dparts(ed.date).d) + " " + MONTHS[dparts(ed.date).m - 1] + " " + bn(dparts(ed.date).y))}</span></button>
+        <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা"><span class="hm">পরের দিন </span>${ei("next")}</button>
         <select class="ep-sel" id="ep-sel" aria-label="পাতা বেছে নিন">${ed.pages.map((p, i) => `<option value="${i}"${i === st.page ? " selected" : ""}>পাতা ${esc(bn(i + 1))} · ${esc(p.name)}</option>`).join("")}</select>
-        <button type="button" class="ep-b ln" data-act="search" aria-label="খুঁজুন">🔍<span class="hm"> খুঁজুন</span></button>
+        <div class="ep-bt"><button type="button" class="ep-b ln" data-act="search" aria-label="খুঁজুন">${ei("search")}<span class="hm"> খুঁজুন</span></button>
         <button type="button" class="ep-b ln ep-lang" data-act="eplang" aria-label="${EN_MODE ? "বাংলায় পড়ুন" : "Read in English"}" title="${EN_MODE ? "বাংলায় পড়ুন" : "Read in English"}">${EN_MODE ? "বাংলা" : "EN"}</button>
-        <button type="button" class="ep-b ln" data-act="dl" aria-label="ডাউনলোড">⬇<span class="hm"> ডাউনলোড</span></button>
+        <button type="button" class="ep-b ln" data-act="dl" aria-label="ডাউনলোড">${ei("dl")}<span class="hm"> ডাউনলোড</span></button>
         <button type="button" class="ep-b ln hm" data-act="print">প্রিন্ট</button>
-        <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div>
+        <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div></div>
       <div class="ep-wrap">
         <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${PAGES.map((h, i) => `<div class="ep-th${i === st.page ? " on" : ""}" role="button" tabindex="0" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(ed.pages[i].name)}"><i>${esc(bn(i + 1))}</i><span class="tp">${thumbOf(h)}</span></div>`).join("")}</nav>
         <div class="ep-stagebox" id="ep-stagebox"><button type="button" class="ep-arrow l" data-act="pg-" aria-label="আগের পাতা" ${st.page === 0 ? "disabled" : ""}>‹</button><button type="button" class="ep-arrow r" data-act="pg+" aria-label="পরের পাতা" ${st.page >= np - 1 ? "disabled" : ""}>›</button>

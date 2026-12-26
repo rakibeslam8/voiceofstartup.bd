@@ -149,6 +149,8 @@
     user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6",
     plus: "M12 5v14M5 12h14",
     trophy: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.500 20h7M9.500 17h5v3h-5z",
+    epaper: "M5 4h11a1 1 0 0 1 1 1v14H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1zM17 8h3v9a2 2 0 0 1-2 2M7.500 8h6M7.500 11.500h6M7.500 15h3.500",
+    listco: "M4 20V6.500A1.500 1.500 0 0 1 5.500 5H12a1.500 1.500 0 0 1 1.500 1.500V13M3 20h10M8 9h2.500M8 12.500h2.500M18 14v6M15 17h6",
   };
   /* login state is read from the saved session so the header never flashes the wrong button; js/auth.js takes over after it loads */
   function authStored() { try { const j = JSON.parse(localStorage.getItem("vosb-user-auth") || "null"); return j && j.user ? j.user : null; } catch (e) { return null; } }
@@ -204,6 +206,7 @@
         <section class="st-card"><h2>${T("এক্সপ্লোর", "Explore")}</h2>
           <div class="ab-topics ab-tiles">
             ${PWA.done ? "" : `<button type="button" data-act="install">${abIc("download")}<span>${T("অ্যাপ ইনস্টল", "Install App")}</span></button>`}
+            <a class="ab-ep" href="/epaper">${abIc("epaper")}<span>${T("ই-পেপার", "E-paper")}</span></a>
             <a href="/news?sort=top">${abIc("flame")}<span>${T("সর্বাধিক পঠিত", "Most read")}</span></a>
             <a href="/#subscribe">${abIc("bell")}<span>${T("নিউজলেটার", "Newsletter")}</span></a>
             <button type="button" data-act="share-site">${abIc("share")}<span id="ab-share-l">${T("অ্যাপ শেয়ার", "Share App")}</span></button>
@@ -320,13 +323,13 @@
           <div>
             <h4>${T("এক্সপ্লোর", "Explore")}</h4>
             <ul>${C.categories.map((c) => `<li><a href="/${c.slug}">${ci(c)} ${esc(pick(c))}</a></li>`).join("")}
-            <li><a href="/epaper">${T("📰 ই-পেপার (প্রতিদিন সকাল ৮টায়)", "📰 E-paper (daily at 8 am)")}</a></li>
-            <li><a href="/competition">${T("🏆 জাতীয় স্টার্টআপ প্রতিযোগিতা", "🏆 National Startup Competition")}</a></li>
-            <li><a href="/companies">${T("🏢 কোম্পানি ডিরেক্টরি", "🏢 Company Directory")}</a></li>
-            <li><a href="/list-your-company">${T("কোম্পানি লিস্ট করুন", "List your company")}</a></li>
-            <li><a href="/about">${T("আমাদের সম্পর্কে", "About us")}</a></li>
-            <li><a href="/contact">${T("যোগাযোগ করুন", "Contact us")}</a></li>
-            <li><a href="/careers">${T("ক্যারিয়ার", "Careers")}</a></li></ul>
+            <li><a href="/epaper">${abIc("epaper").replace("<svg ", '<svg class="ci" ')}<span>${T("ই-পেপার", "E-paper")}<small class="ft-note">${T("প্রতিদিন সকাল ৮টায়", "daily at 8 am")}</small></span></a></li>
+            <li><a href="/competition">${abIc("trophy").replace("<svg ", '<svg class="ci" ')}${T("জাতীয় স্টার্টআপ প্রতিযোগিতা", "National Startup Competition")}</a></li>
+            <li><a href="/companies">${abIc("company").replace("<svg ", '<svg class="ci" ')}${T("কোম্পানি ডিরেক্টরি", "Company Directory")}</a></li>
+            <li><a href="/list-your-company">${abIc("listco").replace("<svg ", '<svg class="ci" ')}${T("কোম্পানি লিস্ট করুন", "List your company")}</a></li>
+            <li><a href="/about">${abIc("info").replace("<svg ", '<svg class="ci" ')}${T("আমাদের সম্পর্কে", "About us")}</a></li>
+            <li><a href="/contact">${abIc("mail").replace("<svg ", '<svg class="ci" ')}${T("যোগাযোগ করুন", "Contact us")}</a></li>
+            <li><a href="/careers">${abIc("briefcase").replace("<svg ", '<svg class="ci" ')}${T("ক্যারিয়ার", "Careers")}</a></li></ul>
           </div>
           <div>
             <h4>${T("যোগাযোগ", "Contact")}</h4>
@@ -363,6 +366,7 @@
     guide: "M12 6c-2-1.500-5-2-8-2v13c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v13",
     international: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.500 2.500 3.500 5.500 3.500 9s-1 6.500-3.500 9c-2.500-2.500-3.500-5.500-3.500-9s1-6.500 3.500-9z",
     interview: "M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3M9 21h6",
+    lifestyle: "M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19c2-5 5-8 9-10M5 19v2",
   };
   const ci = (c) => (c && CAT_SVG[c.id] ? `<svg class="ci" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${CAT_SVG[c.id]}"/></svg>` : (c && c.icon) || "");
 
