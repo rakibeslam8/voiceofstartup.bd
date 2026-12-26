@@ -77,6 +77,7 @@
     { href: "/", bn: "হোম", en: "Home" },
     { href: "/news", bn: "সংবাদ", en: "News" },
     { href: "/founder-stories", bn: "ফাউন্ডার স্টোরি", en: "Founder Stories" },
+    { href: "/epaper", bn: "ই-পেপার", en: "E-paper" },
     { href: "/competition", bn: "প্রতিযোগিতা", en: "Competition" },
     { href: "/companies", bn: "কোম্পানি", en: "Companies" },
     { href: "/contact", bn: "যোগাযোগ", en: "Contact" },
@@ -319,6 +320,7 @@
           <div>
             <h4>${T("এক্সপ্লোর", "Explore")}</h4>
             <ul>${C.categories.map((c) => `<li><a href="/${c.slug}">${ci(c)} ${esc(pick(c))}</a></li>`).join("")}
+            <li><a href="/epaper">${T("📰 ই-পেপার (আজকের সংখ্যা)", "📰 E-paper (today's issue)")}</a></li>
             <li><a href="/competition">${T("🏆 জাতীয় স্টার্টআপ প্রতিযোগিতা", "🏆 National Startup Competition")}</a></li>
             <li><a href="/companies">${T("🏢 কোম্পানি ডিরেক্টরি", "🏢 Company Directory")}</a></li>
             <li><a href="/list-your-company">${T("কোম্পানি লিস্ট করুন", "List your company")}</a></li>

@@ -306,7 +306,7 @@
   const NAV_LIMITED = () => (ROLE === "support" ? NAV_SUPPORT : NAV_EDITOR);
   const homeRoute = () => (ROLE === "support" ? "#/help" : ROLE === "editor" ? "#/posts" : "#/today");
   /* ---- menu layout (owner can change it: Admin → Customize menu). One shared order; each page is in the phone bar, the desktop bar, both, or only in "More". ---- */
-  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "mail", t: "Mail center", s: "Send", ic: "mail" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }, { r: "limits", t: "Free plan guide", s: "Limits", ic: "dashboard" }, { r: "trash", t: "Trash", s: "Trash", ic: "trash" }];   // Trash is always the LAST item of the side menu
+  const NAV_EXTRA = [{ r: "push", t: "Push alerts", s: "Push", ic: "bell" }, { r: "mail", t: "Mail center", s: "Send", ic: "mail" }, { r: "epaper", t: "E-paper", s: "Paper", ic: "posts" }, { r: "activity", t: "Activity log", s: "Log", ic: "dashboard" }, { r: "team", t: "Team", s: "Team", ic: "users" }, { r: "backup", t: "Backup", s: "Backup", ic: "dl" }, { r: "limits", t: "Free plan guide", s: "Limits", ic: "dashboard" }, { r: "trash", t: "Trash", s: "Trash", ic: "trash" }];   // Trash is always the LAST item of the side menu
   const ALL_OWNER = NAV_OWNER.concat(NAV_EXTRA);
   const iconOf = (n) => svg(n.ic || n.r);
   const NAV_DEF = { order: ALL_OWNER.map((n) => n.r), phone: ["today", "dashboard", "posts", "edit/new", "inbox", "ads", "companies"], desk: ["today", "dashboard", "visitors", "posts", "edit/new", "inbox", "ads", "companies", "comp", "help"] };
@@ -470,6 +470,8 @@
   /* Company messages (js/admin-chat.js): every conversation between members and company owners, company by company */
   const CM = typeof window.VOSB_ADMIN_CHAT === "function" ? window.VOSB_ADMIN_CHAT({ sb, esc, toast, modal, fmtDT, fmtN, $, $$, tabsHtml: (a) => (CO ? CO.tabsHtml(a) : "") }) : null;
   /* Mail center (js/admin-mail.js): who got which e-mail, send an update to everyone or chosen people, edit the automatic e-mails */
+  /* E-paper desk (js/admin-epaper.js): the daily digital edition — review, edit, hold, go live */
+  const EP = typeof window.VOSB_ADMIN_EPAPER === "function" ? window.VOSB_ADMIN_EPAPER({ sb, esc, toast, modal, fmtDT, fmtN, $, $$ }) : null;
   const ML = typeof window.VOSB_ADMIN_MAIL === "function" ? window.VOSB_ADMIN_MAIL({ sb, esc, toast, modal, fmtDT, fmtN, $, $$ }) : null;
   /* Push notifications (js/admin-push.js): subscribed devices, automatic article alerts, announcements */
   const PU = typeof window.VOSB_ADMIN_PUSH === "function" ? window.VOSB_ADMIN_PUSH({ sb, esc, toast, modal, copyText, fmtDT, fmtD, fmtN, svg, $, $$, fetchAll }) : null;
@@ -602,7 +604,7 @@
   }
 
   function markNav(r) {
-    const base = r.startsWith("mail/") ? "mail" : r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r === "subs" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
+    const base = r.startsWith("mail/") ? "mail" : r.startsWith("epaper/") ? "epaper" : r.startsWith("search") ? "" : r.startsWith("edit") ? "edit/new" : r.startsWith("ads") || r === "pr" || r === "subs" || r.startsWith("pr/") ? "ads" : r === "comp" || r.startsWith("comp/") ? "comp" : r === "help" || r.startsWith("help/") ? "help" : r.startsWith("newsletter") ? "subscribers"
       : (r === "companies" || r.startsWith("companies/") || r.startsWith("company-messages/") || ["payments", "reviews", "interests", "company-settings", "company-coupons", "company-customers", "company-messages", "valuations", "deals"].includes(r)) ? "companies"
       : (r === "users" || r === "deletions" || r === "active" || r === "people-customers") ? "users" : r;
     $$("[data-r]").forEach((a) => a.classList.toggle("on", a.dataset.r === base || (base === "edit/new" && a.dataset.r === "edit/new")));
@@ -634,6 +636,7 @@
       else if (h === "posts") await viewPosts(view);
       else if (h === "settings") viewSettings(view);
       else if (h.startsWith("edit/")) await viewEditor(view, h.slice(5));
+      else if (EP && ROLE === "owner" && EP.handles(h)) await EP.render(h, view);
       else if (ML && ROLE === "owner" && ML.handles(h)) await ML.render(h, view);
       else if (PU && PU.handles(h)) await PU.render(h, view);
       else if (COMP && COMP.handles(h)) await COMP.render(h, view);

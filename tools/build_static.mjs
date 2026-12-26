@@ -256,13 +256,13 @@ function companyPage(c, shell) {
 }
 
 /* ---- sitemap + feeds ---- */
-const STATIC = ["/", "/news", "/competition", "/companies", "/list-your-company", ...cats.map((c) => "/" + c.slug), "/about", "/contact", "/careers", "/privacy-policy", "/terms-of-service", "/cookie-policy", "/refund-policy", "/usage-policy", "/editorial-policy"];
+const STATIC = ["/", "/news", "/epaper", "/competition", "/companies", "/list-your-company", ...cats.map((c) => "/" + c.slug), "/about", "/contact", "/careers", "/privacy-policy", "/terms-of-service", "/cookie-policy", "/refund-policy", "/usage-policy", "/editorial-policy"];
 const day = (iso) => String(iso).slice(0, 10);
 function sitemap(posts, companies) {
   const newest = (list) => (list.length ? day(list.reduce((m, p) => ((p.updated_at || p.publish_at) > m ? (p.updated_at || p.publish_at) : m), list[0].updated_at || list[0].publish_at)) : null);
   const urls = [];
   for (const p of STATIC) {
-    const hub = p === "/" || p === "/news" || cats.some((c) => "/" + c.slug === p);
+    const hub = p === "/" || p === "/news" || p === "/epaper" || cats.some((c) => "/" + c.slug === p);
     const cat = cats.find((c) => "/" + c.slug === p);
     const latest = newest(cat ? posts.filter((x) => x.category === cat.id) : posts);   // each topic page: date of ITS newest article
     urls.push(`  <url>\n    <loc>${ORIGIN}${p === "/" ? "/" : p}</loc>${hub && latest ? `\n    <lastmod>${latest}</lastmod>` : ""}\n    <changefreq>${hub ? "hourly" : "monthly"}</changefreq>\n    <priority>${p === "/" ? "1.0" : hub ? "0.8" : "0.4"}</priority>\n  </url>`);
