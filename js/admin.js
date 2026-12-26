@@ -1984,7 +1984,7 @@
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eeeeea"><tr><td align="center" style="padding:20px 10px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:20px;overflow:hidden">
 <tr><td style="height:6px;line-height:6px;font-size:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td width="50%" style="background:${O};height:6px;font-size:0">&nbsp;</td><td width="30%" style="background:${G};height:6px;font-size:0">&nbsp;</td><td width="20%" style="background:${R};height:6px;font-size:0">&nbsp;</td></tr></table></td></tr>
-<tr><td class="hd" align="center" style="background:${K};padding:26px 24px 20px"><a href="${ORIGIN}/"><img src="${ORIGIN}/assets/email-logo.png" alt="Voice of Startup Bangladesh" width="150" height="auto" style="width:150px;height:auto;border:0;display:block;background:#ffffff;border-radius:12px;margin:0 auto"></a>
+<tr><td class="hd" align="center" style="background:${K};padding:26px 24px 20px"><a href="${ORIGIN}/"><img src="${ORIGIN}/assets/email-logo-dark.png" alt="Voice of Startup Bangladesh" width="170" height="auto" style="width:170px;height:auto;border:0;display:block;margin:0 auto"></a>
 <div style="margin:14px 0 0;font-size:11px;letter-spacing:.1em;color:${O};font-weight:700;text-transform:uppercase">Bangladesh Startup &amp; Business News</div>${date ? `<div style="margin:6px 0 0;font-size:13px;color:#b9b9b4">${esc(date)}</div>` : ""}</td></tr>
 ${heroHtml}
 <tr><td style="height:${heroHtml ? 16 : 22}px;line-height:${heroHtml ? 16 : 22}px;font-size:0">&nbsp;</td></tr>
