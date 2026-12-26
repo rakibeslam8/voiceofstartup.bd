@@ -128,7 +128,7 @@ a.ep-b { text-decoration: none; }
 .ep-bk.v-bx.t4 { --bc: #9a5fc0; --bg: #f6effa; }
 .ep-bk.v-bx .ep-pq { background: #fff; }
 .ep-tx { flex: 1 1 auto; min-height: 0; overflow: hidden; font-size: var(--fs, 11.2px); line-height: var(--lh, 17px); text-align: justify; column-gap: 14px; column-rule: none; column-fill: auto; hyphens: manual; word-break: normal; overflow-wrap: break-word; }
-.ep-row.nat .ep-tx { column-fill: balance; }
+.ep-row.nat .ep-tx, .ep-tx.bal { column-fill: balance; }
 .ep-tx p { margin: 0; text-indent: 11px; }
 .ep-tx p.c { text-indent: 0; }
 .ep-tx h4 { margin: 4px 0 2px; font-size: calc(var(--fs, 11.2px) * 1.1); line-height: 1.35; font-weight: 800; text-align: left; break-after: avoid; }
@@ -137,6 +137,7 @@ a.ep-b { text-decoration: none; }
 .ep-jump { text-align: right; font-weight: 800; font-size: 12px; color: var(--red); margin-top: 3px; break-inside: avoid; cursor: pointer; }
 .ep-jump:hover { text-decoration: underline; }
 .ep-fig.mid { column-span: all; width: auto; margin: 5px 0 6px; }   /* picture inside the text columns */
+.ep-fig.colp { width: 100%; margin: 1px 0 6px; break-inside: avoid; }   /* small picture at the top of a text column */
 .ep-bk.flash { animation: epflash 2.6s ease-out 1; }
 @keyframes epflash { 0%, 70% { outline: 3px solid #d62828; outline-offset: -3px; } 100% { outline: 3px solid transparent; outline-offset: -3px; } }
 .ep-bk.cont { background: #fbf8ef; }

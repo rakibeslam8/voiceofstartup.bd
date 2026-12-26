@@ -61,7 +61,7 @@
     let out = "", cur = -1, open = false, first = true;
     for (let i = 0; i < units.length; i++) {
       const u = units[i];
-      if (u.fig) { if (open) { out += "</p>"; open = false; } if (o.img) out += `<figure class="ep-fig mid" style="aspect-ratio:${u.fr}">${o.meas ? "" : `<img src="${X.esc(u.src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`}</figure>`; cur = -1; continue; }
+      if (u.fig) { if (open) { out += "</p>"; open = false; } if (o.img || u.col) out += `<figure class="ep-fig ${u.col ? "colp" : "mid"}" style="aspect-ratio:${u.fr}">${o.meas ? "" : `<img src="${X.esc(u.src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`}</figure>`; cur = -1; continue; }
       if (u.pq) { if (open) { out += "</p>"; open = false; } out += `<div class="ep-pq">${u.html}</div>`; cur = -1; continue; }
       if (u.h) { if (open) { out += "</p>"; open = false; } out += `<h4>${u.html}</h4>`; cur = -1; continue; }
       if (!open || u.pi !== cur) {
@@ -135,7 +135,7 @@
       const top = !fig ? head : s.sideBy ? `<div class="ep-top${s.flip ? " rt" : ""}">${fig}${head}</div>` : s.pf ? fig + head : head + fig;
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
       const cls = `ep-bk ${s.cls || ""}`;
-      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx" style="column-count:${s.cc || s.span}${s.lh ? `;line-height:${s.editorial ? ((1.6 * (1 + s.lh)).toFixed(3)) : Math.round(curLh * (1 + s.lh)) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}" style="column-count:${s.cc || s.span}${s.lh ? `;line-height:${s.editorial ? ((1.6 * (1 + s.lh)).toFixed(3)) : Math.round(curLh * (1 + s.lh)) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
     }
 
     // a hidden row to measure blocks in (same CSS as the real rows)
@@ -196,7 +196,7 @@
       while (units.length && units[0].h) units.shift();
       const lead = rank === 0, wide = span >= 6;
       const url = safeImg(it.img), dm = url ? X.dims[url] : undefined;
-      const hasImg = !!url && dm !== null && (rank < 2 || rank % 3 === 1);
+      const hasImg = !!url && dm !== null;   // every story that has a picture shows it (whole, never cropped); the page squeezes the size to the space it has
       // look of this story: the page keeps its rhythm (plain, centred, boxed, picture beside the headline, pull-quote)
       const v = lead ? -1 : (pi * 3 + rank) % 5;
       let cls = lead && pi === 0 ? "lead " : lead ? "lead2 v-c " : "", hcls = lead ? (pi === 0 ? "h-xl" : "h-xl2") : wide ? "h-w" : span >= 3 || side ? "h-l" : "h-m";
@@ -206,13 +206,13 @@
         if (v === 1) { cls += "v-c "; pf = true; }
         else if (v === 2 && span >= 2) cls += "v-bx " + TINTS[(pi + rank) % 4] + " ";
         else if (v === 3 && span >= 3 && hasImg) { sideBy = true; }
-        else if (v === 4 && span >= 2) { pq = true; cls += "v-c "; }
+        else if (v === 4 && span >= 2) { pq = !hasImg; cls += "v-c "; }
         if (wide && hasImg && units.length < 6) sideBy = true;
       }
-      if (span >= 3 && !lead && !sideBy && units.length >= 6) pq = true;
+      if (span >= 3 && !lead && !sideBy && !hasImg && units.length >= 6) pq = true;
       // picture set inside the text columns (the text runs across the page above it and carries on below it)
       let mid = false;
-      if (!lead && !side && !sideBy && !pf && hasImg && span >= 3 && units.length >= 6 && (wide || v === 0 || v === 3 || v === 2)) { mid = true; }
+      if (!lead && !side && !sideBy && !pf && hasImg && span >= 3 && units.length >= 6 && (wide || v === 0 || v === 3 || v === 2) && false) { mid = true; }   // (the band inside the text is off: the top picture and the small column picture share the space better)
       if (side) cls += "box ";
       if (pq) {   // a highlighted line taken from the story, set in a tinted box inside the text
         let j = -1; for (let i = 4; i < units.length; i++) { const u = units[i]; if (!u.h && !u.pq && u.n >= 55 && u.n <= 150 && !u.open && /[।?!”’"']$/.test(u.html.replace(/<[^>]+>/g, "")) && (j < 0 || /[০-৯0-9‘“]/.test(u.html) && !/[০-৯0-9‘“]/.test(units[j].html))) { if (j < 0) j = i; else if (/[০-৯0-9‘“]/.test(u.html)) { j = i; break; } } }
@@ -265,14 +265,63 @@
         return false;
       };
 
-      const flatten = () => {
+      // first the pictures of the lower stories get flatter (the whole picture stays, only smaller), in two steps, before any picture is taken away
+      const flatLower = () => {
+        let did = false;
+        rows.forEach((r) => r.blocks.forEach((s) => {
+          if (!s.img || s.mid || s.rank === 0) return;
+          const fr = parseFloat(s.fr), cap = s.span >= 6 ? 3 : s.span >= 3 ? 2.2 : 1.8;
+          if (fr < cap - 0.01) { s.fr = (Math.round(Math.min(cap, fr * 1.5) * 1000) / 1000).toString(); did = true; }
+        }));
+        return did;
+      };
+      // then the picture of a lower story moves INTO its first text column (one column wide, whole, in its own proportions): it costs a third of the height of a band
+      const colPics = () => {
+        let did = false;
+        rows.forEach((r) => r.blocks.forEach((s) => {
+          if (s.rank === 0 || s.cont || s.mid || !s.img || s.span < 2) return;
+          const url = safeImg(s.it.img), dm = url ? X.dims[url] : null;
+          const ar = Math.min(0.85, Math.max(0.55, dm && dm.w ? dm.h / dm.w : 0.65));
+          s.img = false; s.cimg = true;
+          s.units.unshift({ pi: 6000 + s.rank, h: false, fig: true, col: true, open: false, src: url, fr: (Math.round(1000 / ar) / 1000).toString(), html: "", n: 60 });
+          did = true;
+        }));
+        return did;
+      };
+      // then the summaries of the lower stories lose their last sentence or two (the opening, which carries the news, stays), down to 60 %, before a picture goes
+      const trimLower = () => {
+        let did = false;
+        rows.forEach((r) => r.blocks.forEach((s) => {
+          if (s.rank === 0 || s.cont || s.jump || s.mid || !(s.img || s.cimg)) return;
+          const tot = s.units.reduce((a, u) => a + (u.h || u.pq || u.fig ? 0 : u.n), 0);
+          if (!s.n0) s.n0 = tot;
+          if (tot <= Math.max(480, s.n0 * 0.6)) return;
+          let cutn = 0;
+          while (s.units.length > 3 && cutn < s.n0 * 0.12) { const u = s.units.pop(); if (!u.h && !u.pq && !u.fig) cutn += u.n; }
+          while (s.units.length > 3 && (s.units[s.units.length - 1].h || s.units[s.units.length - 1].open || s.units[s.units.length - 1].pq)) s.units.pop();
+          did = true;
+        }));
+        return did;
+      };
+      const flatten = () => {   // the main picture becomes a flatter strip (still whole)
         let did = false;
         rows.forEach((r) => r.blocks.forEach((s) => {
           if (!s.img || s.mid) return;
           const fr = parseFloat(s.fr);
-          if (fr < 3.3) { s.fr = (Math.round(Math.min(3.4, fr * 1.2) * 1000) / 1000).toString(); did = true; }
-          else if (!s.flat) { s.flat = true; s.img = false; did = true; }
+          if (fr < 3.3) { s.fr = (Math.round(Math.min(3.4, fr * 1.25) * 1000) / 1000).toString(); did = true; }
         }));
+        return did;
+      };
+      const dropCol = () => {   // a small column picture goes, bottom rows first
+        for (let i = rows.length - 1; i >= 0; i--) {
+          const bs = rows[i].blocks.filter((s) => s.cimg);
+          if (bs.length) { bs.forEach((s) => { s.cimg = false; s.units = s.units.filter((u) => !u.col); }); return true; }
+        }
+        return false;
+      };
+      const dropLead = () => {   // last of all: the main picture
+        let did = false;
+        rows.forEach((r) => r.blocks.forEach((s) => { if (s.img && !s.mid) { s.img = false; did = true; } }));
         return did;
       };
 
@@ -298,7 +347,7 @@
         return res;
       };
       const KS = [0.9, 0.96, 1.02, 1.08, 1.14];
-      for (let attempt = 0; attempt < 14 && !hs; attempt++) {
+      for (let attempt = 0; attempt < 28 && !hs; attempt++) {
         if (settle(KS[0])) {   // fits at the smallest text size: find the biggest size that still does
           let lo = 0, hi = KS.length - 1;
           while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (settle(KS[mid])) lo = mid; else hi = mid - 1; }
@@ -306,7 +355,7 @@
           if (hs) break;
         }
         // too much text for the page: take pictures away from the bottom rows first, then make the main picture a wide, flat strip, last of all drop it
-        if (!dropPic() && !flatten()) break;
+        if (!flatLower() && !colPics() && !trimLower() && !flatten() && !dropCol() && !dropPic() && !dropLead()) break;
       }
 
       if (!hs) {
@@ -354,12 +403,33 @@
 
       }
 
+      // the picture of a story takes the height its text leaves over (up to its own proportions): small beside a long story, big beside a short one
+      const growPic = (s, R0) => {
+        if (!(s.img || s.cimg) || s.jump || s.mid) return;
+        const all = cut(s.units, s.units.length, 0), R = R0 - SAFE;
+        const cu = s.cimg ? s.units.find((u) => u.col) : null;
+        if (s.cimg && !cu) return;
+        const url = safeImg(s.it.img), dm = url ? X.dims[url] : null, arN = dm && dm.w ? dm.h / dm.w : 0.65;
+        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = 1 / Math.min(s.cimg ? 1.1 : 1, arN);
+        if (!(lowest < cur - 0.02)) return;
+        const set = (f) => { if (cu) cu.fr = String(f); else s.fr = String(f); };
+        s.lh = 0;
+        set(lowest);
+        if (fits0(s, R, all)) return;
+        let lo = lowest, hi = cur;
+        for (let i = 0; i < 5; i++) { const mid = (lo + hi) / 2; set(mid); if (fits0(s, R, all)) hi = mid; else lo = mid; }
+        set(Math.round(hi * 1000) / 1000);
+      };
+
       // 3) fill every block down to the bottom of its row
       let html = "";
       rows.forEach((r, i) => {
         const R = hs[i];
         const cells = r.blocks.map((s) => {
+          growPic(s, R);
           const res = fit(s, R), cr = cut(s.units, res.k, res.w);
+          // text still shorter than the box: even columns look better than one full column and one nearly empty
+          if (!s.jump && res.k === s.units.length && !s.editorial && R - SAFE - natural(s, cr) > 24) s.bal = true;
           if (s.jump && cr.rest.length) {
             let n = 0, kk = 0;
             while (kk < cr.rest.length && n < 1100) { n += cr.rest[kk].n; kk++; }
