@@ -67,6 +67,7 @@
       if (!open || u.pi !== cur) {
         if (open) out += "</p>";
         out += `<p${u.mid || first ? ' class="c"' : ""}>`;
+        if (u.mid && first && o.cont) out += "… ";
         if (first && byline) out += `<b class="by">${byline}</b> `;
         open = true; cur = u.pi; first = false;
       } else out += " ";
@@ -131,7 +132,7 @@
       const shown = cr ? cr.shown : [];
       const left = cr ? cr.rest.length > 0 || !!s.trunc : false;
       const by = s.cont || s.editorial ? "" : esc(DESK[s.it.cat] || "ভিওএসবি ডেস্ক:");
-      let body = shown.length ? render(shown, by, { img: s.img, meas: o.measure }) : "";
+      let body = shown.length ? render(shown, by, { img: s.img, meas: o.measure, cont: s.cont }) : "";
       let marker = "";
       if (shown.length && cr.rest[0] && cr.rest[0].mid) body = body.replace(/<\/p>$/, " …</p>");   // only the rare very long opening sentence is cut at a word
       if (shown.length && left) {
@@ -182,6 +183,12 @@
       // not even the first sentence fits beside the picture: the words matter more than the picture
       if (k === 0 && s.img) { s.img = false; return fit(s, R0); }
       let w = 0;
+      // a story that carries on to the next page runs down to the very bottom of its box, like a printed paper: the last line is cut at a word and the next page goes on from there
+      if (s.jump && k > 0 && k < n && !s.units[k].h && !s.units[k].pq && !s.units[k].fig) {
+        const words = s.units[k].html.split(" ").length; lo = 1; hi = words - 3; let bw = 0;
+        while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(cut(s.units, k, mid))) { bw = mid; lo = mid + 1; } else hi = mid - 1; }
+        if (bw >= 3) w = bw;
+      }
       if (k === 0 && n && !s.units[0].h) {   // last resort: a long opening sentence that fills the whole block — show its first words rather than nothing
         const words = s.units[0].html.split(" ").length; lo = 1; hi = words - 1;
         while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(cut(s.units, 0, mid))) { w = mid; lo = mid + 1; } else hi = mid - 1; }

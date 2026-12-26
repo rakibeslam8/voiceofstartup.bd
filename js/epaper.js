@@ -157,7 +157,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   /* saved pages: laying out 8 pages is the slow part, so the result is kept on the device (only the latest issue) */
   const hash = (str) => { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
   function cacheKey(ed) {
-    const parts = [ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q6"];
+    const parts = [ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q7"];
     ed.pages.forEach((pg) => { parts.push(pg.name); (pg.items || []).forEach((it) => parts.push(it.id, it.t, it.x, it.s, it.img, it.q ? 1 : 0, (X.sums && X.sums[it.id] || "").length, (BODIES[it.id] || "").length)); });
     parts.push(ed.editorial ? ed.editorial.title + ed.editorial.body : "");
     ADP.forEach((a, i) => (a || []).forEach((x) => parts.push(i, x.id, x.headline, x.image_url)));
@@ -199,7 +199,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
           const sk = document.createElement("div"); sk.innerHTML = shell(ed, pi, ""); meas.appendChild(sk);
           const Hb = sk.querySelector(".ep-body").clientHeight; sk.remove();
           const res = eng.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 ? ed.editorial : null });
-          conts = res.conts; conts.forEach((c) => { const u0 = c.units && c.units[0]; CONT[c.pi + ":" + c.ii] = { p: u0 ? u0.pi : 0, h: u0 && !u0.mid ? u0.html : "", to: pi }; });
+          conts = res.conts; conts.forEach((c) => { const u0 = c.units && c.units[0]; CONT[c.pi + ":" + c.ii] = { p: u0 ? u0.pi : 0, h: u0 ? u0.html : "", to: pi }; });
           PAGES[pi] = shell(ed, pi, res.html, res);
           if (pi === want) { first(); if (pi < np - 1) loadDims(ed, want + 1, np, 8000); }
           else if (pi > want && st.painted === tok) fillPage(pi);
