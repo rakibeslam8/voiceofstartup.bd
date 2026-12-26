@@ -2882,26 +2882,4 @@
       <news:title>Policy rate cuts unlikely to push banks to lower lending rates</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/stars-whose-love-marriage-and-divorce-were-discussed-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:02:13.777Z</news:publication_date>
-      <news:title>২০২৬ সালে আলোচনায় ছিল যেসব তারকার প্রেম, বিয়ে ও বিচ্ছেদ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/stars-whose-love-marriage-and-divorce-were-discussed-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:02:13.777Z</news:publication_date>
-      <news:title>The celebrity romances, weddings and break-ups that made headlines in 2026</news:title>
-    </news:news>
-  </url>
 </urlset>
