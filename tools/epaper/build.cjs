@@ -69,6 +69,8 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
         await page.waitForSelector("body.ep-all .ep-pgw .ep-pg", { timeout: 60000 });
         await page.evaluate(() => document.fonts && document.fonts.ready);
         await page.waitForTimeout(1500);
+        // the finished layout (page HTML + jump data) is kept on the server so readers do not have to measure the pages themselves
+        const lay = await page.evaluate(() => { const v = window.VOSB_EP; return v && v.snap ? v.snap() : null; });
         const n = await page.locator(".ep-pgw").count();
         if (n < 1) throw new Error("no pages drawn");
         // page pictures: a photograph of each 1000 x 1520 px newspaper page (1500 x 2280 px)
@@ -103,6 +105,12 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
         await pg2.close();
         if (pdf.length > 5.8 * 1024 * 1024) throw new Error("PDF too large: " + pdf.length);
         await up(`${pre}.pdf`, pdf, "application/pdf");
+        if (lay && Array.isArray(lay.p) && lay.p.length === n) {
+          const txt = JSON.stringify(lay);
+          if (DRY) { fs.mkdirSync(DRY, { recursive: true }); fs.writeFileSync(path.join(DRY, `${pre}-layout.json`), txt); }
+          else { const r = await fetch(`${FN}?a=layout&d=${d}${lq}`, { method: "POST", headers: { "x-backup-token": TOKEN, "content-type": "application/json" }, body: txt }); if (!r.ok) console.error(`${pre}: layout not saved (HTTP ${r.status}); readers will make the pages themselves`); }
+          console.log(`${pre}: layout ${(txt.length / 1024) | 0} KB`);
+        } else console.error(`${pre}: no layout to save`);
         await call(`a=done&d=${d}&pdf=1&imgs=${Math.min(n, 8)}${lq}`);
         console.log(`${pre}: PDF ${(pdf.length / 1024) | 0} KB + ${Math.min(n, 8)} pictures`);
         await ctx.close();

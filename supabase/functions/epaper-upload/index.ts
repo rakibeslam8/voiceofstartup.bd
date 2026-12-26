@@ -4,6 +4,7 @@
 // POST ?a=put&name=2026-12-26.pdf        body = the file bytes (PDF) -> public bucket "epaper"
 // POST ?a=put&name=2026-12-26-p3.jpg     body = the file bytes (JPEG)
 // POST ?a=done&d=2026-12-26&pdf=1&imgs=8 -> remembers in the database which files exist (the reader shows buttons only for those)
+// POST ?a=layout&d=2026-12-26[&lang=en] body = the finished page layout (JSON, <= 1.5 MB) -> database table epaper_layouts (the reader opens at once with it)
 // POST ?a=prune                          -> deletes files of issues older than 31 days (the reader's free window is 30 days)
 // English edition: names 2026-12-26-en.pdf / 2026-12-26-en-p3.jpg, and &lang=en on done / todo / data
 // POST ?a=todo                           -> {dates:[...]} the issues (live ones and today's draft) that still need their files
@@ -42,6 +43,17 @@ Deno.serve(async (req) => {
     if (!dayOk(d)) return json({ ok: false, error: "Bad date" }, 400);
     const imgs = Math.min(8, Math.max(0, parseInt(q.get("imgs") || "0", 10) || 0));
     const { error } = await db.rpc(q.get("lang") === "en" ? "_epaper_files_mark_en" : "_epaper_files_mark", { p_date: d, p_pdf: q.get("pdf") === "1", p_imgs: imgs });
+    if (error) return json({ ok: false, error: error.message }, 500);
+    return json({ ok: true });
+  }
+  if (act === "layout") {
+    const d = q.get("d") || "";
+    if (!dayOk(d)) return json({ ok: false, error: "Bad date" }, 400);
+    const txt = await req.text();
+    if (txt.length < 100 || txt.length > 1500000 || txt[0] !== "{") return json({ ok: false, error: "Bad layout size" }, 400);
+    let payload: unknown;
+    try { payload = JSON.parse(txt); } catch { return json({ ok: false, error: "Bad layout" }, 400); }
+    const { error } = await db.rpc("_epaper_layout_save", { p_date: d, p_lang: q.get("lang") === "en" ? "en" : "bn", p_payload: payload });
     if (error) return json({ ok: false, error: error.message }, 500);
     return json({ ok: true });
   }

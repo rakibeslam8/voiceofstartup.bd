@@ -159,6 +159,18 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   }
   /* saved pages: laying out 8 pages is the slow part, so the result is kept on the device (only the latest issue) */
   const hash = (str) => { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+  /* The finished layout of an issue is also kept on the server (table epaper_layouts, written by the daily file job) so a reader never has to measure
+     8 pages. It is used only when the page maker code is the same (stamp) and the stories, ads and texts it was made from are the same (key). */
+  const layoutStamp = (ed) => [LGQ, ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q7"].join("|");
+  function contentKey(ed) {
+    const parts = [];
+    ed.pages.forEach((pg) => { parts.push(pg.name); (pg.items || []).forEach((it) => parts.push(it.id, it.t, it.x, it.s, it.img, it.q ? 1 : 0)); });
+    parts.push(ed.editorial ? ed.editorial.title + ed.editorial.body : "");
+    ADP.forEach((a, i) => (a || []).forEach((x) => parts.push(i, x.id, x.headline, x.image_url)));
+    return hash(parts.join("\u0001"));
+  }
+  const snapUsable = (lay, ed) => !IS_PDF && lay && typeof lay === "object" && Array.isArray(lay.p) && lay.p.length === ed.pages.length && lay.p.every((h) => typeof h === "string" && h.indexOf("ep-wait") < 0)
+    && lay.c && typeof lay.c === "object" && lay.s === layoutStamp(ed) && lay.k === contentKey(ed);
   function cacheKey(ed) {
     const parts = [LGQ, ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q7"];
     ed.pages.forEach((pg) => { parts.push(pg.name); (pg.items || []).forEach((it) => parts.push(it.id, it.t, it.x, it.s, it.img, it.q ? 1 : 0, (X.sums && X.sums[it.id] || "").length, (BODIES[it.id] || "").length)); });
@@ -174,6 +186,13 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const tok = ++BTOK;
     BODIES = {}; FULL = {}; FULLP = {}; X.sums = {}; st.painted = 0;
     const np = ed.pages.length;
+    assignAds(np);
+    if (st.lay && snapUsable(st.lay, ed)) {   // made by the daily file job: nothing to measure, the pages are shown at once; the texts for the story panel follow in the background
+      PAGES = st.lay.p; CONT = st.lay.c; st.done = Promise.resolve(); st.fromServer = true;
+      await Promise.race([fontsReady(), new Promise((r) => setTimeout(r, 1500))]);   // the page fonts first, so the text does not jump
+      setTimeout(() => bgTexts(ed, tok), 400);
+      return;
+    }
     const want = Math.min(Math.max(st.pend ? st.pend[0] : st.page, 0), np - 1);
     const dims1 = loadDims(ed, 0, want + 1, 2500);
     try {   // short text for every story (to fill the pages) + the whole text of the front page (so the jump lines have something to carry on with)
@@ -182,7 +201,6 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       if (m && typeof m === "object" && !Array.isArray(m)) BODIES = m;
       if (f && typeof f === "object" && !Array.isArray(f)) { Object.assign(BODIES, f); FULL[0] = f; FULLP[0] = 2; }
     } catch (e) {}
-    assignAds(np);
     // the same issue, the same texts, the same ads and the same page maker as last time on this device: show the saved pages at once
     const ckey = cacheKey(ed), hit = cacheGet(ckey);
     if (hit) { PAGES = hit.p; CONT = hit.c; st.done = Promise.resolve(); return; }
@@ -215,6 +233,16 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       }
     })();
     await ready;
+  }
+  // texts needed only when a story is opened (the pages themselves came ready-made from the server)
+  async function bgTexts(ed, tok) {
+    try {
+      const [m, f] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 3200, p_lang: LGQ }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1, p_lang: LGQ }).catch(() => null)]);
+      if (tok !== BTOK || st.ed !== ed) return;
+      if (m && typeof m === "object" && !Array.isArray(m)) BODIES = m;
+      if (f && typeof f === "object" && !Array.isArray(f)) { Object.assign(BODIES, f); FULL[0] = f; FULLP[0] = 2; }
+      if (st.sel) paintClip();
+    } catch (e) {}
   }
   // a page that was made after the screen was drawn: put it in its place and in the thumbnail strip
   function fillPage(i) {
@@ -407,7 +435,11 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     document.body.classList.remove("ep-all");
     stopSpeak();
     try {
-      const ed = await rpc("epaper_get", d ? { p_date: d } : {});
+      st.lay = null; st.fromServer = false;
+      const layP = IS_PDF ? Promise.resolve(null) : rpc("epaper_layout", { p_date: d || null, p_lang: LGQ }).catch(() => null);
+      const adsP = !ADS.length && !st.adsTried ? (st.adsTried = true, loadAds()) : Promise.resolve();
+      const [ed, lay0] = await Promise.all([rpc("epaper_get", d ? { p_date: d } : {}), layP]);
+      st.lay = lay0 && typeof lay0 === "object" ? lay0 : null;
       if (!ed || ed.none) {
         root.innerHTML = stateBox("আজকের ই-পেপার এখনো প্রস্তুত হয়নি", "প্রতিদিন সকালে নতুন সংখ্যা প্রকাশ হয়। একটু পরে আবার দেখুন, অথবা আগের সংখ্যা পড়ুন।", `<button type="button" class="ep-b o" data-act="archive">📅 আর্কাইভ দেখুন</button>`);
         return;
@@ -425,8 +457,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       const want = Number(new URLSearchParams(location.search).get("p")) || 1;
       st.page = Math.min(Math.max(want - 1, 0), ed.pages.length - 1); st.sel = null;
       document.title = loc("ই-পেপার ·") + " " + loc(longBn(ed.date)) + " | Voice of Startup Bangladesh";
-      previewPaint(ed);
-      if (!ADS.length && !st.adsTried) { st.adsTried = true; await loadAds(); }
+      if (!st.lay) previewPaint(ed);
+      await adsP;
       if (st.mail === null) mailStatus();
       if (st.pend) { st.page = Math.min(st.pend[0], ed.pages.length - 1); }
       await buildPages(ed);
@@ -643,7 +675,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     location.reload();
   }
   document.addEventListener("vosb:lang", (e) => { const to = e.detail === "en" ? "en" : "bn"; if (to !== LGQ) location.reload(); });
-  window.VOSB_EP = { st, FILES, FP, EN: EN_MODE, loc, toast, show };
+  window.VOSB_EP = { st, FILES, FP, EN: EN_MODE, loc, toast, show, snap: () => (st.ed && PAGES.length === st.ed.pages.length && !PAGES.some((h) => h.indexOf("ep-wait") >= 0) ? { s: layoutStamp(st.ed), k: contentKey(st.ed), p: PAGES, c: CONT } : null) };
   if (EN_MODE) I18.watch(document.body);   // the download module (js/epaper-dl.js) reads the open issue through this
   const q = new URLSearchParams(location.search), d0 = q.get("d");
   if (IS_PDF) document.body.classList.add("ep-pdfmode");
