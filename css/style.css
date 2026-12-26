@@ -1819,7 +1819,8 @@ html[data-theme="dark"] .page-hero { background: var(--card); }
 .tb-soc .install-btn svg { width: 19px; height: 19px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .install-btn .ib-short { display: none; }
 @media (max-width: 760px) {
-  .tb-soc a[data-s="x"], .tb-soc a[data-s="instagram"] { display: none; }
+  /* the Install button needs the room, so X and Instagram wait; once the app is installed (no button) all five icons come back */
+  .tb-soc:not(.no-install) a[data-s="x"], .tb-soc:not(.no-install) a[data-s="instagram"] { display: none; }
   .install-btn { height: 24px; padding: 0 7px 0 10px; margin-right: 6px; gap: 5px; font-size: .72rem; }
   .install-btn .ib-full { display: none; }
   .install-btn .ib-short { display: inline; }
