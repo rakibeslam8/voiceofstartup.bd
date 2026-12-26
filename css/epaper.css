@@ -55,7 +55,7 @@ a.ep-b { text-decoration: none; }
 /* masthead, page 1 */
 .ep-m1 { flex: none; display: grid; grid-template-columns: 170px minmax(0, 1fr) 170px; align-items: center; gap: 14px; }
 .ep-m1 .mL { display: flex; align-items: center; justify-content: flex-start; }
-.ep-m1 .mL img { width: 128px; height: auto; display: block; }
+.ep-m1 .mL img { width: 92px; height: auto; display: block; }
 .ep-m1 .pr { font-size: 11.5px; line-height: 1.45; font-weight: 700; }
 .ep-m1 .pr span { display: block; font-weight: 500; color: #4a4338; }
 .ep-m1 .mC { text-align: center; }
@@ -83,7 +83,7 @@ a.ep-b { text-decoration: none; }
 .ep-hd { flex: none; display: flex; align-items: stretch; background: #ebe8e0; border-radius: 3px; overflow: hidden; margin: 0 0 4px; min-height: 58px; }
 .ep-hd .pn { flex: none; background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: center; padding: 0 20px; font-weight: 800; font-size: 20px; }
 .ep-hd .in { flex: 1; min-width: 0; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 14px; padding: 6px 12px 6px 16px; }
-.ep-hd .lg { display: block; height: 42px; width: auto; justify-self: end; }
+.ep-hd .lg { display: block; height: 30px; width: auto; justify-self: end; }
 .ep-hd .ep-nm { font-size: 16px; justify-content: flex-start; align-items: center; gap: 9px; }
 .ep-hd .ep-nm span { display: block; line-height: 1; padding-top: 1px; }
 .ep-hd .nmc { font-size: 30px; font-weight: 800; line-height: 1.2; text-align: center; }
