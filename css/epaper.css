@@ -361,3 +361,26 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
   .ep-clipbox.snapmode .ep-big { display: none; }
   .ep-clip.bigon .ep-clipbox.snapmode .ep-big { display: block; padding: 0 6px; }
 }
+
+/* ---- downloads (js/epaper-dl.js) ---- */
+.dl-box { border-top: 1px solid #e3dac6; padding: 14px 0 6px; }
+.dl-box h3 { margin: 0 0 8px; font: 800 1rem var(--font-body, inherit); }
+.dl-mut { color: var(--mut); font-size: .88rem; line-height: 1.5; margin: 0 0 8px; }
+.dl-warn { background: var(--tint); border-left: 4px solid var(--org); padding: 10px 12px; margin: 0 0 12px; font-size: .9rem; line-height: 1.5; }
+.dl-pgs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.dl-pg { position: relative; cursor: pointer; }
+.dl-pg input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.dl-pg span { display: inline-flex; width: 46px; height: 46px; align-items: center; justify-content: center; border: 1.5px solid #c9bea5; border-radius: 6px; font-weight: 800; background: #fff; }
+.dl-pg input:checked + span { background: var(--ink); color: #fff; border-color: var(--ink); }
+.dl-pg input:focus-visible + span { outline: 3px solid var(--org); outline-offset: 2px; }
+.dl-pg.off span { opacity: .35; }
+.dl-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.dl-st { min-height: 1.4em; margin: 8px 0 0; font-weight: 700; color: var(--red); }
+.dl-layer { position: absolute; z-index: 2050; cursor: crosshair; touch-action: none; user-select: none; -webkit-user-select: none; outline: 3px solid var(--org); }
+.dl-layer.thru { pointer-events: none; }
+.dl-rect { position: absolute; border: 2px dashed #fff; outline: 2px solid var(--red); box-shadow: 0 0 0 9999px rgba(20, 17, 13, .5); pointer-events: none; }
+.dl-bar { position: fixed; left: 8px; right: 8px; bottom: 10px; z-index: 2150; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; background: #fff; border: 2px solid var(--ink); border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, .3); font-weight: 700; --ink: #14110d; --red: #c8261c; --org: #ff7522; }
+.dl-bar span { flex: 1 1 200px; font-size: .92rem; }
+.dl-bar .ep-b { min-height: 44px; padding: 0 14px; border: 0; border-radius: 3px; background: #14110d; color: #fff; font-weight: 700; cursor: pointer; font: inherit; }
+.dl-bar .ep-b.ln { background: #fff; color: #14110d; border: 1px solid #c9bea5; }
+@media print { .dl-layer, .dl-bar, #ep-dlov { display: none !important; } }

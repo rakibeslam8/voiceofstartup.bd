@@ -1,12 +1,12 @@
 name: E-paper files (PDF + page pictures)
 
-# Makes the PDF and the 8 page pictures of each ই-পেপার issue (last 30 days) and stores them in the public Supabase bucket "epaper"
+# Makes the PDF and the 8 page pictures of each ই-পেপার issue (last 30 days, and today's draft from about 06:30 so everything is ready before the 08:00 go-live) and stores them in the public Supabase bucket "epaper"
 # through the edge function epaper-upload. Every 20 minutes it first asks the public issue list whether anything is missing; only then
 # it installs the browser (so most runs take seconds). It uses the repository secret BACKUP_TOKEN that the weekly backup already uses.
 # Run it by hand any time: GitHub -> Actions -> "E-paper files" -> Run workflow.
 on:
   schedule:
-    - cron: "7,27,47 * * * *"
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -34,6 +34,8 @@ jobs:
           node-version: "20"
       - name: Which issues need files?
         id: sync
+        env:
+          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
         run: node tools/epaper/sync.cjs
       - name: Install the browser (only when needed)
         if: steps.sync.outputs.todo == 'true' || steps.sync.outputs.prune == 'true'

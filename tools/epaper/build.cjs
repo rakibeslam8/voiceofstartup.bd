@@ -31,11 +31,13 @@ async function up(name, buf, ctype) {
     await new Promise((x) => setTimeout(x, 2000 * i));
   }
 }
+const callJson = async (q) => { const r = await fetch(`${FN}?${q}`, { method: "POST", headers: { "x-backup-token": TOKEN } }); if (!r.ok) throw new Error(`${q}: HTTP ${r.status}`); return r.json(); };
 const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`, { method: "POST", headers: { "x-backup-token": TOKEN } }); if (!r.ok) throw new Error(`${q}: HTTP ${r.status}`); };
 
 (async () => {
   let dates = process.argv.slice(2).filter((a) => /^\d{4}-\d{2}-\d{2}$/.test(a));
-  if (!dates.length) dates = todoFrom(await rpc("epaper_list", {})).slice(0, Number(process.env.MAX || 3));
+  // with the upload token the job also sees TODAY'S DRAFT (made ready before 08:00); without it only the public (live) issues
+  if (!dates.length) dates = (FN && TOKEN && !DRY ? (await callJson("a=todo")).dates : todoFrom(await rpc("epaper_list", {}))).slice(0, Number(process.env.MAX || 3));
   console.log("issues to make:", dates.join(", ") || "none");
   const { s, port } = await serve();
   const browser = await chromium.launch({ args: ["--no-sandbox"], ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}) });
@@ -45,6 +47,12 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
       try {
         const ctx = await browser.newContext({ viewport: { width: 1280, height: 1000 }, deviceScaleFactor: 1.5, locale: "bn-BD", timezoneId: "Asia/Dhaka" });
         const page = await ctx.newPage();
+        if (FN && TOKEN && !DRY && !FIX) {   // the whole issue (also a draft) comes through the edge function and is handed to the reader instead of the public calls
+          const dd = await callJson(`a=data&d=${d}`);
+          await page.route("**/rest/v1/rpc/epaper_get", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify(dd.get) }));
+          await page.route("**/rest/v1/rpc/epaper_bodies", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify(dd.bodies || {}) }));
+          await page.route("**/rest/v1/rpc/epaper_summaries", (r) => r.fulfill({ contentType: "application/json", body: JSON.stringify(dd.sums || {}) }));
+        }
         if (FIX) await page.route("**/rest/v1/rpc/epaper_get", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIX, "utf8") }));
         if (FIXB) await page.route("**/rest/v1/rpc/epaper_bodies", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIXB, "utf8") }));
         await page.goto(`http://127.0.0.1:${port}/epaper.html?d=${d}&pdf=1`, { waitUntil: "networkidle", timeout: 60000 });

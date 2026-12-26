@@ -225,6 +225,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   const CI = {
     share: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8l7.4-4.3M8.3 13.2l7.4 4.3"/></svg>',
     img: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="14" height="14" rx="2"/><circle cx="8" cy="9" r="1.4"/><path d="M3 15l4-4 4 4 3-3 3 3"/><path d="M19 12v7m0 0l-2.5-2.5M19 19l2.5-2.5"/></svg>',
+    pdf: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/><text x="12.5" y="18" font-size="6.5" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">PDF</text></svg>',
     link: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
     print: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><rect x="7" y="14" width="10" height="7"/></svg>',
     full: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
@@ -277,7 +278,9 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const tw = "https://twitter.com/intent/tweet?text=" + ttl + "&url=" + enc;
     const tool = (inner, attrs, label) => `<${attrs.startsWith("href") ? "a" : "button type=\"button\""} class="ep-ic" ${attrs} aria-label="${label}" title="${label}">${inner}</${attrs.startsWith("href") ? "a" : "button"}>`;
     const tools = [
-      ed.imgs >= pgNo ? tool(CI.img, 'data-act="img"', "পাতার ছবি ডাউনলোড") : tool(CI.img, 'data-act="print"', "ডাউনলোড"),
+      ed.imgs >= pgNo ? tool(CI.img, 'data-act="dlstory" data-k="jpg"', "খবরের ছবি ডাউনলোড") : tool(CI.img, 'data-act="print"', "ডাউনলোড"),
+      ed.imgs >= pgNo ? tool(CI.pdf, 'data-act="dlstory" data-k="pdf"', "খবরের পিডিএফ ডাউনলোড") : "",
+      ed.imgs >= pgNo ? tool(CI.full, 'data-act="dl"', "পাতা বা পাতার অংশ ডাউনলোড") : "",
       tool(CI.link, 'data-act="copy"', "লিংক কপি"),
       tool(CI.print, 'data-act="print"', "প্রিন্ট"),
       tool(CI.full, 'data-act="clipfull" data-wide="1"', "বড় পর্দায় দেখুন"),
@@ -288,7 +291,9 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const pill = (inner, attrs, cls) => attrs.startsWith("href") ? `<a class="ep-pill${cls || ""}" ${attrs}>${inner}</a>` : `<button type="button" class="ep-pill${cls || ""}" ${attrs}>${inner}</button>`;
     const pills = [
       cont ? pill(`বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →`, `data-act="jump" data-to="${pi + 1}" data-pi="${pi}" data-ii="${st.sel[1]}"`, " red") : "",
-      ed.imgs >= pgNo ? pill(CI.img + " ডাউনলোড", 'data-act="img"') : pill(CI.print + " ডাউনলোড", 'data-act="print"'),
+      ed.imgs >= pgNo ? pill(CI.img + " খবরের ছবি", 'data-act="dlstory" data-k="jpg"') : pill(CI.print + " ডাউনলোড", 'data-act="print"'),
+      ed.imgs >= pgNo ? pill(CI.print + " খবর পিডিএফ", 'data-act="dlstory" data-k="pdf"') : "",
+      ed.imgs >= pgNo ? pill(CI.img + " পুরো পাতা/অংশ", 'data-act="dl"') : "",
       pill(CI.share + " শেয়ার", 'data-act="share"'),
       pill(CI.fb + " ফেসবুক", `href="https://www.facebook.com/sharer/sharer.php?u=${enc}" target="_blank" rel="noopener noreferrer"`),
       pill(CI.wa + " হোয়াটসঅ্যাপ", `href="https://wa.me/?text=${ttl}%20${enc}" target="_blank" rel="noopener noreferrer"`),
@@ -336,7 +341,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
         <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা"><span class="hm">পরের দিন </span>›</button>
         <select class="ep-sel" id="ep-sel" aria-label="পাতা বেছে নিন">${ed.pages.map((p, i) => `<option value="${i}"${i === st.page ? " selected" : ""}>পাতা ${esc(bn(i + 1))} · ${esc(p.name)}</option>`).join("")}</select>
         <button type="button" class="ep-b ln" data-act="search" aria-label="খুঁজুন">🔍<span class="hm"> খুঁজুন</span></button>
-        ${ed.pdf ? `<a class="ep-b ln" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener" aria-label="পিডিএফ নামান">⬇<span class="hm"> পিডিএফ</span></a>` : ""}
+        <button type="button" class="ep-b ln" data-act="dl" aria-label="ডাউনলোড">⬇<span class="hm"> ডাউনলোড</span></button>
         <button type="button" class="ep-b ln hm" data-act="print">প্রিন্ট</button>
         <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div>
       <div class="ep-wrap">
@@ -583,6 +588,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       case "search": return openSearch();
       case "mail": return toggleMail();
       case "img": return saveImage();
+      case "dl": if (window.VOSB_DL) window.VOSB_DL.open(); return;
+      case "dlstory": if (window.VOSB_DL) window.VOSB_DL.story(t.dataset.k === "pdf" ? "pdf" : "jpg"); return;
       case "share": return share();
       case "closeov": return closeOv();
       case "mon-": st.cal.m--; if (st.cal.m < 1) { st.cal.m = 12; st.cal.y--; } return drawCal();
@@ -618,6 +625,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   const hookAuth = () => { try { if (window.VOSB_AUTH && window.VOSB_AUTH.onChange) { let first = true; window.VOSB_AUTH.onChange(() => { if (first) { first = false; return; } st.list = null; st.mail = null; load(current || ""); }); return true; } } catch (e) {} return false; };
   if (!hookAuth()) { let n = 0; const iv = setInterval(() => { if (hookAuth() || ++n > 20) clearInterval(iv); }, 400); }
 
+  window.VOSB_EP = { st, FILES, toast, show };   // the download module (js/epaper-dl.js) reads the open issue through this
   const q = new URLSearchParams(location.search), d0 = q.get("d");
   if (IS_PDF) document.body.classList.add("ep-pdfmode");
   load(isDate(d0) ? d0 : "");

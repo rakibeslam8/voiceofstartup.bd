@@ -5,6 +5,8 @@
 // POST ?a=put&name=2026-12-26-p3.jpg     body = the file bytes (JPEG)
 // POST ?a=done&d=2026-12-26&pdf=1&imgs=8 -> remembers in the database which files exist (the reader shows buttons only for those)
 // POST ?a=prune                          -> deletes files of issues older than 31 days (the reader's free window is 30 days)
+// POST ?a=todo                           -> {dates:[...]} the issues (live ones and today's draft) that still need their files
+// POST ?a=data&d=2026-12-26              -> {get, bodies, sums} the whole issue (also a draft) so the job can make the PDF before 08:00
 // Nothing else can be written: names are checked against a strict pattern, size <= 6 MB, and the first bytes must match the type.
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
 
@@ -41,6 +43,19 @@ Deno.serve(async (req) => {
     const { error } = await db.rpc("_epaper_files_mark", { p_date: d, p_pdf: q.get("pdf") === "1", p_imgs: imgs });
     if (error) return json({ ok: false, error: error.message }, 500);
     return json({ ok: true });
+  }
+  if (act === "todo") {
+    const { data, error } = await db.rpc("_epaper_files_todo");
+    if (error) return json({ ok: false, error: error.message }, 500);
+    return json({ ok: true, dates: Array.isArray(data) ? data.filter((x: unknown) => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x)) : [] });
+  }
+  if (act === "data") {
+    const d = q.get("d") || "";
+    if (!dayOk(d)) return json({ ok: false, error: "Bad date" }, 400);
+    const { data, error } = await db.rpc("_epaper_files_data", { p_date: d });
+    if (error) return json({ ok: false, error: error.message }, 500);
+    if (!data) return json({ ok: false, error: "No such issue" }, 404);
+    return json({ ok: true, ...data });
   }
   if (act === "prune") {
     const cutoff = new Date(Date.now() - 31 * 86400000).toISOString().slice(0, 10);
