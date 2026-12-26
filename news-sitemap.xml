@@ -2574,48 +2574,4 @@
       <news:title>BSEC approves gold, silver, palm oil for commodity futures trading</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/credence-housing-showcases-50-projects-at-rehab-fair</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:05.264Z</news:publication_date>
-      <news:title>রিহ্যাব ফেয়ারে ৫০ প্রকল্প নিয়ে অংশ নিয়েছে ক্রেডেন্স হাউজিং</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/credence-housing-showcases-50-projects-at-rehab-fair</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:34:05.264Z</news:publication_date>
-      <news:title>Credence Housing showcases 50 projects at REHAB Fair</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/us-plans-45b-in-lng-sales-to-europe-over-next-13-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:32:05.961Z</news:publication_date>
-      <news:title>আগামী ১৩ বছরে ইউরোপে ৪৫ বিলিয়ন ডলারের এলএনজি বিক্রির পরিকল্পনা যুক্তরাষ্ট্রের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/us-plans-45b-in-lng-sales-to-europe-over-next-13-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:32:05.961Z</news:publication_date>
-      <news:title>US plans $45b in LNG sales to Europe over next 13 years</news:title>
-    </news:news>
-  </url>
 </urlset>
