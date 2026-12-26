@@ -2684,26 +2684,4 @@
       <news:title>Bagha mangoes reach European markets</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/important-precautions-for-asthma-patients-in-winter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:02:10.548Z</news:publication_date>
-      <news:title>শীতকালে হাঁপানি রোগীদের যেসব সতর্কতা জরুরি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/important-precautions-for-asthma-patients-in-winter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:02:10.548Z</news:publication_date>
-      <news:title>Winter precautions every asthma patient should take</news:title>
-    </news:news>
-  </url>
 </urlset>
