@@ -324,7 +324,7 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 .ep-tx.big { text-align: left; }
 .ep-wait { padding: 90px 20px; text-align: center; color: #8a7e66; font-size: 1.1rem; }
 /* pictures fill their box */
-.ep-fig.cv img { object-fit: cover; }
+.ep-fig.cv img { object-fit: cover; object-position: 50% 30%; }
 .ep-fig.bl { position: relative; }
 .ep-fig.bl::before { content: ""; position: absolute; inset: -14px; background: var(--bg) center / cover no-repeat; filter: blur(14px) saturate(1.1); transform: translateZ(0); }
 .ep-fig.bl img { position: relative; }

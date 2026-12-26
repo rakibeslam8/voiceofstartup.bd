@@ -109,7 +109,7 @@
     const dm = X.dims && X.dims[url], f = parseFloat(fr);
     if (!(dm && dm.w && dm.h && f > 0)) return { c: "", st: "" };
     const nat = dm.w / dm.h, r = f / nat;
-    if (r >= 0.74 && r <= 1.34) return { c: " cv", st: "" };
+    if (r >= 0.74) return { c: " cv", st: "" };   // box as wide or wider than the picture: crop top/bottom a little more rather than show blurred side bars
     if (r > 0.97 && r < 1.03) return { c: "", st: "" };
     return { c: " bl", st: meas ? "" : `;--bg:url('${url}')` };
   }

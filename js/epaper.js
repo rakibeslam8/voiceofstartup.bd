@@ -82,7 +82,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     if (a.kind === "image") return `<a class="ep-ad" ${attrs} aria-label="${esc(a.headline || "বিজ্ঞাপন")}"><small>বিজ্ঞাপন</small><img src="${esc(safeImg(a.image_url))}" alt="${esc(a.headline || "বিজ্ঞাপন")}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`;
     return `<a class="ep-ad t" ${attrs}><small>বিজ্ঞাপন</small><b>${esc(a.headline)}</b>${a.body ? `<span>${esc(a.body)}</span>` : ""}<em>${esc(a.cta || "বিস্তারিত দেখুন")} →</em></a>`;
   }
-  const BAND_ORDER = [0, 3, 5, 7, 1, 2, 4, 6];   // pages (0 = front page) that get an ad first when the admin has not chosen a page: 1, 4, 6, 8, 2, 3, 5, 7
+  const BAND_ORDER = [3, 5, 7, 1, 2, 4, 6, 0];   // pages (0 = front page) that get an ad first when the admin has not chosen a page: 4, 6, 8, 2, 3, 5, 7, then the front page last (it is the tightest page; the admin can still pick page 1)
   /* up to 8 live ads. An ad with a page chosen in Admin -> Ads goes there (two on one page share it); the others are spread over the pages
      one per page in BAND_ORDER, a second one only when every page already has one. A page without an ad keeps all its room for news. */
   function assignAds(np) {
@@ -157,7 +157,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   /* saved pages: laying out 8 pages is the slow part, so the result is kept on the device (only the latest issue) */
   const hash = (str) => { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
   function cacheKey(ed) {
-    const parts = [ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q2"];
+    const parts = [ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q3"];
     ed.pages.forEach((pg) => { parts.push(pg.name); (pg.items || []).forEach((it) => parts.push(it.id, it.t, it.x, it.s, it.img, it.q ? 1 : 0, (X.sums && X.sums[it.id] || "").length, (BODIES[it.id] || "").length)); });
     parts.push(ed.editorial ? ed.editorial.title + ed.editorial.body : "");
     ADP.forEach((a, i) => (a || []).forEach((x) => parts.push(i, x.id, x.headline, x.image_url)));
