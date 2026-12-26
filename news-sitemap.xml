@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/vasha-foundation-disburses-tk100cr-in-loans-targets-skills-training-fo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:35:07.985Z</news:publication_date>
+      <news:title>ভাশা ফাউন্ডেশন ১০০ কোটি টাকা ঋণ বিতরণ করেছে, ৯,৬০০ জন মহিলার জন্য দক্ষতা প্রশিক্ষণের লক্ষ্য রয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/vasha-foundation-disburses-tk100cr-in-loans-targets-skills-training-fo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:35:07.985Z</news:publication_date>
+      <news:title>VASHA Foundation disburses Tk100cr in loans, targets skills training for 9,600 women</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/50-of-the-ipo-to-repay-the-loan-ban-on-defaulted-loans</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:34:07.239Z</news:publication_date>
+      <news:title>আইপিওর ৫০ শতাংশ দিয়ে ঋণ পরিশোধের সুযোগ, খেলাপি ঋণে নিষেধাজ্ঞা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/50-of-the-ipo-to-repay-the-loan-ban-on-defaulted-loans</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:34:07.239Z</news:publication_date>
+      <news:title>50% of the IPO to repay the loan, ban on defaulted loans</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ncc-bank-recruitment-graduate-application</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:33:03.452Z</news:publication_date>
+      <news:title>এনসিসি ব্যাংকে নিয়োগ, স্নাতকে আবেদন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ncc-bank-recruitment-graduate-application</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:33:03.452Z</news:publication_date>
+      <news:title>NCC Bank Recruitment, Graduate Application</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/this-resort-of-mirsarai-has-the-country-s-first-miyawaki-forest-how-mu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:32:10.007Z</news:publication_date>
+      <news:title>মিরসরাইয়ের এই রিসোর্টে আছে দেশের প্রথম ‘মিয়াওয়াকি ফরেস্ট’, থাকতে খরচ কত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/this-resort-of-mirsarai-has-the-country-s-first-miyawaki-forest-how-mu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:32:10.007Z</news:publication_date>
+      <news:title>This resort of Mirsarai has the country&#39;s first &#39;Miyawaki Forest&#39;, how much does it cost to stay?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/sharif-zaheer-of-ucb-has-been-elected-as-the-new-chairman-of-bab</loc>
     <news:news>
       <news:publication>
@@ -2616,50 +2704,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T13:02:07.042Z</news:publication_date>
       <news:title>New book on how to use AI properly</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/jute-exporters-to-get-cash-incentives-even-if-proceeds-come-from-third</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:33:06.899Z</news:publication_date>
-      <news:title>তৃতীয় দেশ থেকে অর্থ এলেও পাটপণ্য রপ্তানিকারকেরা নগদ প্রণোদনা পাবেন: বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/jute-exporters-to-get-cash-incentives-even-if-proceeds-come-from-third</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:33:06.899Z</news:publication_date>
-      <news:title>Jute exporters to get cash incentives even if proceeds come from third countries: BB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/credence-housing-s-emphasis-on-gaining-the-trust-of-buyers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:32:08.392Z</news:publication_date>
-      <news:title>ক্রেতাদের আস্থা অর্জনে জোর ক্রিডেন্স হাউজিংয়ের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/credence-housing-s-emphasis-on-gaining-the-trust-of-buyers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:32:08.392Z</news:publication_date>
-      <news:title>Credence Housing banks on buyer trust</news:title>
     </news:news>
   </url>
 </urlset>
