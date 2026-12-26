@@ -2370,17 +2370,11 @@ html[data-theme="dark"] #pager button:hover:not(:disabled):not(.on) { border-col
 .tb-b:disabled { opacity: .35; cursor: default; background: rgba(255, 255, 255, .13); }
 .tb-b svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .tb-b.tb-d { background: var(--red, #d8232a); padding: 0 10px; font-size: .78rem; font-weight: 700; }
-.tb-ep .tb-prof.m { display: none; }
-.tb-soc .tb-prof { width: 30px; height: 30px; margin-right: 6px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 50%; }
-.tb-soc .tb-prof svg { fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.tb-soc .tb-prof:hover { background: var(--orange); border-color: var(--orange); }
 @media (min-width: 1200px) { .tb-ep .dtx { display: none; } }
 @media (min-width: 761px) and (max-width: 1199px) { body.ep-tbmode .topbar .date { display: none; } .tb-ep.on { justify-self: start; } }
 @media (max-width: 760px) {
   .tb-ep.on { grid-column: 1 / -1; grid-row: 3; justify-self: stretch; justify-content: space-between; padding: 4px 0 3px; }
   .tb-ep .dtx { display: none; }
-  .tb-ep .tb-prof.m { display: inline-flex; }
-  .tb-soc .tb-prof { display: none; }
   .tb-b.tb-d { padding: 0 12px; }
 }
 body.ep-tbmode .ep-bar.slim { display: none; }
@@ -2390,3 +2384,10 @@ body.ep-tbmode .ep-bar.slim { display: none; }
 @media (min-width: 761px) and (max-width: 1040px) { body.ep-tbmode .tb-brand { display: none; } }
 .tb-b { font-size: 1.1rem; }
 .tb-b[data-act="mail"] { font-size: 1.05rem; }
+
+/* e-paper button in the dark top bar (right side, beside Install App): same look as the Install pill */
+.tb-soc a.epbtn { width: auto; height: 30px; display: inline-flex; align-items: center; padding: 0 14px; margin-right: 8px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 999px; background: transparent; color: #fff; font: 700 .82rem/1 var(--font-body); letter-spacing: .01em; white-space: nowrap; text-decoration: none; transition: background .15s, border-color .15s; flex: none; }
+.tb-soc a.epbtn:hover, .tb-soc a.epbtn:focus-visible, .tb-soc a.epbtn.on { background: var(--orange); border-color: var(--orange); color: #fff; }
+@media (max-width: 760px) { .tb-soc a.epbtn { height: 24px; padding: 0 10px; margin-right: 6px; font-size: .72rem; } }
+@media (max-width: 400px) { .tb-soc:not(.no-install) a[data-s="youtube"] { display: none; } }
+a.au-prefb { text-decoration: none; }

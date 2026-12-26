@@ -77,7 +77,6 @@
     { href: "/", bn: "হোম", en: "Home" },
     { href: "/news", bn: "সংবাদ", en: "News" },
     { href: "/founder-stories", bn: "ফাউন্ডার স্টোরি", en: "Founder Stories" },
-    { href: "/epaper", bn: "ই-পেপার", en: "E-paper" },
     { href: "/competition", bn: "প্রতিযোগিতা", en: "Competition" },
     { href: "/companies", bn: "কোম্পানি", en: "Companies" },
     { href: "/contact", bn: "যোগাযোগ", en: "Contact" },
@@ -269,7 +268,7 @@
         <span class="date">${bnDigits(new Date().toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", lang !== "bn" && window.matchMedia && window.matchMedia("(max-width: 760px)").matches ? { timeZone: "Asia/Dhaka", weekday: "short", year: "numeric", month: "short", day: "numeric" } : { timeZone: "Asia/Dhaka", weekday: "long", year: "numeric", month: "long", day: "numeric" }))}</span>
         ${page === "/epaper" ? `<span class="tb-ep" id="tb-ep" role="toolbar" aria-label="${T("ই-পেপার", "E-paper")}"></span>` : ""}
         <a class="tb-brand" href="/" aria-label="Voice of Startup Bangladesh">Voice of Startup Bangladesh</a>
-        <span class="tb-soc${PWA.done ? " no-install" : ""}">${page === "/epaper" ? `<a class="tb-prof" href="/account" aria-label="${T("আমার প্রোফাইল", "My profile")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6"/></svg></a>` : ""}${installBtn()}${Object.keys(C.social).map((k) => `<a data-s="${k}" href="${C.social[k]}" target="_blank" rel="noopener" aria-label="${LABEL[k]}">${ICON[k].replace(/fill="[^"]*"/g, "").replace(/<defs>.*<\/defs>/, "")}</a>`).join("")}</span>
+        <span class="tb-soc${PWA.done ? " no-install" : ""}"><a class="epbtn${page === "/epaper" ? " on" : ""}" href="/epaper">${T("ই-পেপার", "E-paper")}</a>${installBtn()}${Object.keys(C.social).map((k) => `<a data-s="${k}" href="${C.social[k]}" target="_blank" rel="noopener" aria-label="${LABEL[k]}">${ICON[k].replace(/fill="[^"]*"/g, "").replace(/<defs>.*<\/defs>/, "")}</a>`).join("")}</span>
       </div></div>
       <header class="site-header"><div class="container">
         <a class="brand" href="/" aria-label="Voice of Startup Bangladesh"><img src="/assets/logo.png" alt="Voice of Startup BD logo"></a>
@@ -321,7 +320,7 @@
           <div>
             <h4>${T("এক্সপ্লোর", "Explore")}</h4>
             <ul>${C.categories.map((c) => `<li><a href="/${c.slug}">${ci(c)} ${esc(pick(c))}</a></li>`).join("")}
-            <li><a href="/epaper">${T("📰 ই-পেপার (আজকের সংখ্যা)", "📰 E-paper (today's issue)")}</a></li>
+            <li><a href="/epaper">${T("📰 ই-পেপার (প্রতিদিন সকাল ৮টায়)", "📰 E-paper (daily at 8 am)")}</a></li>
             <li><a href="/competition">${T("🏆 জাতীয় স্টার্টআপ প্রতিযোগিতা", "🏆 National Startup Competition")}</a></li>
             <li><a href="/companies">${T("🏢 কোম্পানি ডিরেক্টরি", "🏢 Company Directory")}</a></li>
             <li><a href="/list-your-company">${T("কোম্পানি লিস্ট করুন", "List your company")}</a></li>
@@ -1377,7 +1376,7 @@
   window.VOSB_UI = { get lang() { return lang; }, T, esc, pick, safeHref, bnDigits, formatDate, formatDateTime, money, $, $$, onRender(fn) { renderers.push(fn); }, refresh };
   (function loadAuth() {
     const s = document.createElement("script");
-    s.src = "/js/auth.js?v=20261223a";
+    s.src = "/js/auth.js?v=20261226a";
     s.onload = () => {
       try { window.VOSB_AUTH && window.VOSB_AUTH.paint(); } catch (e) {}
       if (document.getElementById("article") || /^\/(en\/)?read\//.test(location.pathname)) {   // article pages: likes + comments

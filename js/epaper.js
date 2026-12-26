@@ -322,8 +322,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
         <button type="button" class="tb-b" data-act="search" aria-label="খুঁজুন"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M20 20l-4-4"/></svg></button>
         ${ed.pdf ? `<a class="tb-b" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener" aria-label="পিডিএফ নামান"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.500 11l4.500 4.500 4.500-4.500M5 19.500h14"/></svg></a>` : ""}
         <button type="button" class="tb-b" data-act="print" aria-label="প্রিন্ট"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3.500h10V9"/><rect x="3.500" y="9" width="17" height="8" rx="2"/><rect x="7" y="14" width="10" height="6.500"/></svg></button>
-        <button type="button" class="tb-b" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel().replace(/<span.*$/, "")}</button>
-        <a class="tb-b tb-prof m" href="/account" aria-label="আমার প্রোফাইল"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6"/></svg></a>`;
+        <button type="button" class="tb-b" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel().replace(/<span.*$/, "")}</button>`;
     st.tbHtml = tbHtml; const tb = placeTb();
     root.innerHTML = `<div class="ep-bar${tb ? " slim" : ""}" role="toolbar" aria-label="ই-পেপার">
         <select class="ep-sel" id="ep-sel" aria-label="পাতা বেছে নিন">${ed.pages.map((p, i) => `<option value="${i}"${i === st.page ? " selected" : ""}>পাতা ${esc(bn(i + 1))} · ${esc(p.name)}</option>`).join("")}</select>
