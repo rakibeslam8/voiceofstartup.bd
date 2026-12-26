@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nrbc-bank-opens-customer-care-centre</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:36:02.821Z</news:publication_date>
+      <news:title>এনআরবিসি ব্যাংক কাস্টমার কেয়ার সেন্টার খুলেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nrbc-bank-opens-customer-care-centre</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:36:02.821Z</news:publication_date>
+      <news:title>NRBC Bank opens customer care centre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/experts-urge-shift-to-responsible-pesticide-use</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:35:06.109Z</news:publication_date>
+      <news:title>বিশেষজ্ঞরা দায়ী কীটনাশক ব্যবহারে স্থানান্তরের আহ্বান জানিয়েছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/experts-urge-shift-to-responsible-pesticide-use</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:35:06.109Z</news:publication_date>
+      <news:title>Experts urge shift to responsible pesticide use</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bank-asia-offers-8-5-home-loan-takeover-rate-at-rehab-fair</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:34:03.654Z</news:publication_date>
+      <news:title>ব্যাংক এশিয়া রিহ্যাব ফেয়ারে ৮.৫% হোম লোন টেকওভার রেট অফার করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-offers-8-5-home-loan-takeover-rate-at-rehab-fair</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:34:03.654Z</news:publication_date>
+      <news:title>Bank Asia offers 8.5% home loan takeover rate at REHAB Fair</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/india-summons-samsung-executives-over-alleged-tv-tax-evasion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:33:03.577Z</news:publication_date>
+      <news:title>টিভি ট্যাক্স ফাঁকির অভিযোগে ভারত স্যামসাং নির্বাহীদের তলব করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/india-summons-samsung-executives-over-alleged-tv-tax-evasion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:33:03.577Z</news:publication_date>
+      <news:title>India summons Samsung executives over alleged TV tax evasion</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/housing-companies-look-at-luxury-projects-for-wealthy-customers</loc>
     <news:news>
       <news:publication>
@@ -2550,50 +2638,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T18:02:09.618Z</news:publication_date>
       <news:title>Bangladesh Bank replaces observers at 14 banks, appoints one at Madhumati</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/building-flats-only-for-the-upper-class-will-not-solve-the-housing-pro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:33:10.499Z</news:publication_date>
-      <news:title>শুধু উচ্চবিত্তের জন্য ফ্ল্যাট বানালে আবাসন সমস্যার সমাধান হবে না</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/building-flats-only-for-the-upper-class-will-not-solve-the-housing-pro</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:33:10.499Z</news:publication_date>
-      <news:title>Flats for the affluent alone will not solve housing crisis, ministers tell developers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/suffering-in-income-tax-return-submission-due-to-server-complications</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:32:08.915Z</news:publication_date>
-      <news:title>সার্ভার জটিলতায় আয়কর রিটার্ন জমায় ভোগান্তি, সময় বাড়ানোর দাবি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/suffering-in-income-tax-return-submission-due-to-server-complications</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:32:08.915Z</news:publication_date>
-      <news:title>Server glitches hamper income tax return filing; calls for deadline extension</news:title>
     </news:news>
   </url>
 </urlset>
