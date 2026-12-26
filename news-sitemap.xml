@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/sharif-zaheer-of-ucb-has-been-elected-as-the-new-chairman-of-bab</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:33:06.816Z</news:publication_date>
+      <news:title>বিএবির নতুন চেয়ারম্যান নির্বাচিত হলেন ইউসিবির শরীফ জহির</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sharif-zaheer-of-ucb-has-been-elected-as-the-new-chairman-of-bab</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:33:06.816Z</news:publication_date>
+      <news:title>Sharif Zaheer of UCB has been elected as the new chairman of BAB</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/alia-s-christmas-with-a-red-dress-fun-headband-and-raha</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:32:09.109Z</news:publication_date>
+      <news:title>লাল পোশাক, মজার হেডব্যান্ড আর রাহাকে নিয়ে আলিয়ার বড়দিন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/alia-s-christmas-with-a-red-dress-fun-headband-and-raha</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:32:09.109Z</news:publication_date>
+      <news:title>Alia&#39;s Christmas with a red dress, fun headband and Raha</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/not-learning-how-to-use-ai-would-be-a-big-mistake-says-reid-hoffman</loc>
     <news:news>
       <news:publication>
@@ -2660,50 +2704,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T12:02:09.116Z</news:publication_date>
       <news:title>Vegetables from the Padma chars fill Bagha&#39;s 500-year-old haat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/trust-and-honesty-not-aggressive-marketing-have-been-sel-s-strength-fo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:33:06.743Z</news:publication_date>
-      <news:title>আগ্রাসী বিপণন নয়, আস্থা ও সততাই এসইএলের ৪৩ বছরের শক্তি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/trust-and-honesty-not-aggressive-marketing-have-been-sel-s-strength-fo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:33:06.743Z</news:publication_date>
-      <news:title>Trust and honesty, not aggressive marketing, have powered SEL for 43 years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/elon-musk-is-on-his-way-to-becoming-a-trillion-dollar-owner-again-why</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:32:10.869Z</news:publication_date>
-      <news:title>আবার ট্রিলিয়ন ডলারের মালিক হওয়ার পথে ইলন মাস্ক, কারণ কী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/elon-musk-is-on-his-way-to-becoming-a-trillion-dollar-owner-again-why</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:32:10.869Z</news:publication_date>
-      <news:title>Elon Musk nears trillion-dollar fortune again: why</news:title>
     </news:news>
   </url>
 </urlset>
