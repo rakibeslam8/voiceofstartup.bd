@@ -2530,48 +2530,4 @@
       <news:title>Govt to cut tax on cashew imports by over two-thirds</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brac-bank-wins-remittance-award-for-third-consecutive-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:41:05.924Z</news:publication_date>
-      <news:title>টানা তৃতীয়বার রেমিট্যান্স পুরস্কার পেল ব্র্যাক ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brac-bank-wins-remittance-award-for-third-consecutive-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:41:05.924Z</news:publication_date>
-      <news:title>BRAC Bank wins remittance award for third consecutive year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bsec-approves-gold-silver-palm-oil-for-commodity-futures-trading</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:36:04.854Z</news:publication_date>
-      <news:title>পণ্য ফিউচার ট্রেডিংয়ে সোনা, রুপা ও পাম তেলের অনুমোদন দিল বিএসইসি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bsec-approves-gold-silver-palm-oil-for-commodity-futures-trading</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:36:04.854Z</news:publication_date>
-      <news:title>BSEC approves gold, silver, palm oil for commodity futures trading</news:title>
-    </news:news>
-  </url>
 </urlset>
