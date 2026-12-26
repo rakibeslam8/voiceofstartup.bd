@@ -61,14 +61,16 @@ a.ep-b { text-decoration: none; }
 .ep-m1 .mC { text-align: center; }
 .ep-m1 .tag { font-size: 11.5px; font-weight: 700; letter-spacing: .14em; color: #8a3a06; }
 .ep-nm { display: flex; align-items: center; justify-content: center; gap: 10px; font-family: "EP Bengali", "Noto Serif", Georgia, serif; font-weight: 800; line-height: 1.1; white-space: nowrap; }
-.ep-nm img { display: block; height: 1.5em; width: auto; }
+.ep-nm img { display: block; flex: none; height: 38px; width: auto; }
 .ep-m1 .ep-nm { font-size: 27px; padding: 8px 0 6px; letter-spacing: .005em; }
 .ep-flag { height: 4px; background: linear-gradient(90deg, #ff7522 33.3%, #0b8a4b 33.3% 66.6%, #e8312f 66.6%); }
-.ep-dl { text-align: center; font-size: 13px; font-weight: 700; padding: 5px 0 0; }
+.ep-dl { text-align: center; font-size: 14px; font-weight: 800; padding: 5px 0 0; letter-spacing: .03em; }
 .ep-m1 .mR { font-size: 12px; line-height: 1.5; font-weight: 700; text-align: right; }
 .ep-m1 .mR div { border-bottom: 1px solid #14110d; padding: 0 0 1px; }
 .ep-m1 .mR div:last-child { border: 0; }
 .ep-contact { flex: none; background: #fdeedd; display: flex; justify-content: space-around; gap: 4px 14px; padding: 5px 10px; margin: 7px 0 8px; font-size: 11.5px; font-weight: 500; text-align: center; }
+.ep-contact span { display: inline-flex; align-items: center; gap: 6px; }
+.ep-contact svg { flex: none; display: block; }
 .ep-qs { flex: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 0 10px; }
 .ep-q { display: flex; align-items: center; gap: 9px; background: #fdf2e6; border: 1px solid #f0cfa9; border-radius: 26px; padding: 7px 14px 7px 8px; cursor: pointer; min-width: 0; }
 .ep-q .ph { flex: none; width: 52px; height: 52px; border-radius: 50%; overflow: hidden; background: #e9e4d6 center / cover no-repeat; border: 1.5px solid #fff; box-shadow: 0 0 0 1px #d8c9ad; }
@@ -81,7 +83,8 @@ a.ep-b { text-decoration: none; }
 .ep-hd { flex: none; display: flex; align-items: stretch; background: #ebe8e0; border-radius: 3px; overflow: hidden; margin: 0 0 4px; min-height: 58px; }
 .ep-hd .pn { flex: none; background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: center; padding: 0 20px; font-weight: 800; font-size: 20px; }
 .ep-hd .in { flex: 1; min-width: 0; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 6px 16px; }
-.ep-hd .ep-nm { font-size: 16px; justify-content: flex-start; }
+.ep-hd .ep-nm { font-size: 16px; justify-content: flex-start; align-items: center; gap: 9px; }
+.ep-hd .ep-nm span { display: block; line-height: 1; padding-top: 1px; }
 .ep-hd .nmc { font-size: 30px; font-weight: 800; line-height: 1.2; text-align: center; }
 .ep-hd .nmc.sm { font-size: 23px; }
 .ep-hd .dd { font-size: 11.5px; font-weight: 700; text-align: right; line-height: 1.4; }
@@ -113,7 +116,7 @@ a.ep-b { text-decoration: none; }
 .ep-tx p.c { text-indent: 0; }
 .ep-tx h4 { margin: 4px 0 2px; font-size: 13.2px; line-height: 1.35; font-weight: 800; text-align: left; break-after: avoid; }
 .ep-tx .by { font-weight: 800; color: #a8200f; }
-.ep-more { color: #a63f06; font-weight: 800; }
+.ep-web { text-align: right; font-weight: 700; font-size: 11px; color: #a63f06; margin-top: 3px; break-inside: avoid; }
 .ep-jump { text-align: right; font-weight: 800; font-size: 12px; color: var(--red); margin-top: 3px; break-inside: avoid; }
 .ep-bk.cont { background: #fbf8ef; }
 .ep-bk.edit { background: #fff; }

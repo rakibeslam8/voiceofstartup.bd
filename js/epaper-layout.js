@@ -1,16 +1,19 @@
 /* Voice of Startup Bangladesh — ই-পেপার page maker.
    Turns one issue (pages with stories) and the stories' text into real newspaper pages: a 6-column page, headline + picture + justified text in columns,
-   every page filled down to the bottom. Text that does not fit is cut at a word; on the front page the two biggest stories carry on at the top of page 2
-   ("এরপর ২ এর পাতায়" … "প্রথম পাতার পর"). It measures real text in a hidden box, so it fits whatever font the visitor's device ends up using.
+   every page filled down to the bottom. A story is never cut in the middle of a sentence: it ends at a whole sentence and the leftover height is spread
+   over the lines (vertical justification). The biggest story of each page (two on the front page) carries on at the top of the next page
+   ("এরপর ২ এর পাতায়" … "প্রথম পাতার পর"); other long stories end with a pointer to the full story on the website. It measures real text in a hidden box, so it fits whatever font the visitor's device ends up using.
    Nothing here talks to the network. All text is escaped before it is put into the page. */
 (function () {
   "use strict";
 
+  /* lines that are not news text: related-link lines, photo credits, "read more" */
+  const BOILER = /^(আরও পড়ুন|আরো পড়ুন|আরও দেখুন|বিজ্ঞাপন|ছবি\s*:|ছবি:|সূত্র\s*:|ফাইল ছবি|Read more|Also read|Advertisement|Photo\s*:|Source\s*:)/i;
   /* ---- text: markdown article -> sentences (units) ---- */
   function parse(md, fallback, X) {
     const esc = X.esc;
     const raw = String(md || "").replace(/\r/g, "").trim();
-    const chunks = raw ? raw.split(/\n{2,}/) : [];
+    const chunks = raw ? raw.split(/\n{2,}/).flatMap((c) => (/^\s*[-*•]\s/m.test(c) ? c.split(/\n(?=\s*[-*•]\s)/) : [c])) : [];   // every list item is a line of its own
     const paras = [];
     for (let c of chunks) {
       c = c.trim(); if (!c) continue;
@@ -18,9 +21,10 @@
       let head = false, m;
       if ((m = /^#{1,4}\s+(.+)$/.exec(c))) { head = true; c = m[1]; }
       else if ((m = /^\*\*([^*]+?)\*\*:?\s*$/.exec(c))) { head = true; c = m[1]; }
-      c = c.replace(/!\[[^\]]*\]\([^)]*\)/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/^>\s?/gm, "").replace(/^\s*[-*•]\s+/gm, "• ").replace(/`/g, "");
+      c = c.replace(/!\[[^\]]*\]\([^)]*\)/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/^>\s?/gm, "").replace(/^\s*[-*•]\s+/gm, "").replace(/`/g, "");
       c = c.replace(/\n+/g, " ").replace(/\s+/g, " ").trim();
       if (!c) continue;
+      if (!head && BOILER.test(c)) continue;
       paras.push({ h: head, t: head ? c.replace(/\*/g, "") : c });
     }
     if (!paras.length && fallback) paras.push({ h: false, t: String(fallback).replace(/\s+/g, " ").trim() });
@@ -33,7 +37,8 @@
         let html = esc(t);
         if ((t.match(/\*\*/g) || []).length % 2) html = html.replace(/\*\*/g, "");
         html = html.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*/g, "");
-        units.push({ pi, h: false, html, n: t.length });
+        if (t.length < 14 && !/[।?!]$/.test(t)) return;
+        units.push({ pi, h: false, html, n: t.length, open: /[:：—–,;]\s*["”’']?$/.test(t) });
       });
     });
     return units;
@@ -92,6 +97,7 @@
     }
     return rows;
   }
+  const ORD = ["প্রথম পাতার", "২য় পাতার", "৩য় পাতার", "৪র্থ পাতার", "৫ম পাতার", "৬ষ্ঠ পাতার", "৭ম পাতার", "৮ম পাতার", "৯ম পাতার", "১০ম পাতার"];
   const MH = { 6: 180, 4: 175, 3: 112, 2: 92 };
 
   function create(X, stage) {
@@ -104,16 +110,17 @@
       const by = s.cont || s.editorial ? "" : esc(DESK[s.it.cat] || "ভিওএসবি ডেস্ক:");
       let body = shown.length ? render(shown, by) : "";
       let marker = "";
+      if (shown.length && cr.rest[0] && cr.rest[0].mid) body = body.replace(/<\/p>$/, " …</p>");   // only the rare very long opening sentence is cut at a word
       if (shown.length && left) {
         if (s.jump && !s.cont) marker = `<div class="ep-jump">এরপর ${esc(bn(s.jump))} এর পাতায়</div>`;
-        else body = body.replace(/<\/p>$/, `<span class="ep-more"> …</span></p>`);
+        else marker = `<div class="ep-web">পুরো খবর: voiceofstartup.bd ▸</div>`;
       }
       const cover = s.img ? safeImg(s.it.img) : "";
-      const kick = s.cont ? `<div class="ep-kk">প্রথম পাতার পর</div>` : s.editorial ? `<div class="ep-kk">সম্পাদকীয়</div>` : `<div class="ep-kk">${esc(KICK[s.it.cat] || "খবর")} · ${esc(srcName(s.it.s))}</div>`;
+      const kick = s.cont ? `<div class="ep-kk">${esc(ORD[s.from] || bn(s.from + 1) + " পাতার")} পর</div>` : s.editorial ? `<div class="ep-kk">সম্পাদকীয়</div>` : `<div class="ep-kk">${esc(KICK[s.it.cat] || "খবর")} · ${esc(srcName(s.it.s))}</div>`;
       const fig = cover ? (o.measure ? `<figure class="ep-fig"></figure>` : `<figure class="ep-fig"><img src="${esc(cover)}" alt="" loading="${o.eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer"></figure>`) : "";
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
       const cls = `ep-bk ${s.cls || ""}`;
-      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span};--mh:${s.mh}px"><div class="ep-kh">${kick}<h3 class="${s.hcls}">${esc(s.it.t)}</h3></div>${fig}${shown.length ? `<div class="ep-tx" style="column-count:${s.cc || s.span}">${body}${marker}</div>` : ""}</article>`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span};--mh:${s.mh}px"><div class="ep-kh">${kick}<h3 class="${s.hcls}">${esc(s.it.t)}</h3></div>${fig}${shown.length ? `<div class="ep-tx" style="column-count:${s.cc || s.span}${s.lh ? `;line-height:${((s.editorial ? 1.6 : 1.52) * (1 + s.lh)).toFixed(3)}` : ""}">${body}${marker}</div>` : ""}</article>`;
     }
 
     // a hidden row to measure blocks in (same CSS as the real rows)
@@ -135,28 +142,34 @@
       if (tx && tx.scrollWidth > tx.clientWidth + 1) return false;
       return true;
     }
-    /* the most text that fits a block of height R */
+    /* the most text that fits a block of height R: whole sentences only, then the spare height is spread over the lines */
+    const LH_MAX = 0.24;   // at most +24 % line height
     function fit(s, R) {
       const n = s.units.length;
+      s.lh = 0;
       if (!fits(s, R, cut(s.units, 0, 0))) { if (s.img) { s.img = false; return fit(s, R); } return { k: 0, w: 0 }; }
       let lo = 0, hi = n, k = 0;
       while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, mid, 0))) { k = mid; lo = mid + 1; } else hi = mid - 1; }
-      while (k > 0 && s.units[k - 1].h) k--;
+      // a summary must not end on a sub-head or on a sentence that announces something ("… বলেন:")
+      while (k > 0 && (s.units[k - 1].h || (k < n && s.units[k - 1].open))) k--;
+      // not even the first sentence fits beside the picture: the words matter more than the picture
+      if (k === 0 && s.img) { s.img = false; return fit(s, R); }
       let w = 0;
-      if (k < n && s.units[k].h && k + 1 < n && !s.units[k + 1].h) {   // a sub-head can come along if some words of its first lines fit
-        const words = s.units[k + 1].html.split(" ").length; lo = 3; hi = words - 1; let w2 = 0;
-        while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, k + 1, mid))) { w2 = mid; lo = mid + 1; } else hi = mid - 1; }
-        if (w2) { k += 1; w = w2; }
-      } else if (k < n && !s.units[k].h) {
-        const words = s.units[k].html.split(" ").length;
-        lo = 1; hi = words - 1;
-        while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, k, mid))) { w = mid; lo = mid + 1; } else hi = mid - 1; }
+      if (k === 0 && n && !s.units[0].h) {   // last resort: a long opening sentence that fills the whole block — show its first words rather than nothing
+        const words = s.units[0].html.split(" ").length; lo = 1; hi = words - 1;
+        while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, 0, mid))) { w = mid; lo = mid + 1; } else hi = mid - 1; }
       }
       // the whole story fits: let the picture take the spare height (as much as still lets all the text fit)
       if (k >= n && s.img) {
         const base = s.mh; lo = base; hi = base + 380; let best = base;
         while (lo <= hi) { const mid = (lo + hi) >> 1; s.mh = mid; if (fits(s, R, cut(s.units, n, 0))) { best = mid; lo = mid + 1; } else hi = mid - 1; }
         s.mh = best;
+      }
+      // spread what is left over the lines so the column runs down to the bottom of the row
+      if (k > 0 || w > 0) {
+        const cr = cut(s.units, k, w); lo = 0; hi = Math.round(LH_MAX * 100); let best = 0;
+        while (lo <= hi) { const mid = (lo + hi) >> 1; s.lh = mid / 100; if (fits(s, R, cr)) { best = mid; lo = mid + 1; } else hi = mid - 1; }
+        s.lh = best / 100;
       }
       return { k, w };
     }
@@ -182,7 +195,7 @@
         const per = conts.length >= 3 ? 3 : conts.length;
         for (let i = 0; i < conts.length; i += per) {
           const grp = conts.slice(i, i + per), span = 6 / grp.length;
-          rows.push({ blocks: grp.map((c) => ({ it: c.it, pi: c.pi, ii: c.ii, units: c.units, trunc: c.trunc, span, rank: 5, cap: 1e9, mh: 0, img: false, cls: "cont", hcls: "h-c", cont: true, cc: span })) });
+          rows.push({ blocks: grp.map((c) => ({ it: c.it, pi: c.pi, ii: c.ii, from: c.pi, units: c.units, trunc: c.trunc, span, rank: 5, cap: 1e9, mh: 0, img: false, cls: "cont", hcls: "h-c", cont: true, cc: span })) });
         }
       }
       if (opt.editorial) {
@@ -195,7 +208,7 @@
         rows.push({ blocks: spans.map((span, j) => {
           const o = items.shift();
           const s = spec(o.it, pi, o.ii, span, rank, bodies, ri === 0 && spans.length === 2 && j === 1);
-          if (pi === 0 && opt.canJump && rank < 2) s.jump = 2;
+          if (opt.canJump && rank < (pi === 0 ? 2 : 1)) s.jump = pi + 2;
           rank++;
           return s;
         }) });

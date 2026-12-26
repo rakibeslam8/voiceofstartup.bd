@@ -70,7 +70,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
 
   const L = window.VOSB_EP_LAYOUT;
   const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn };
-  const LOGO = "/assets/email-logo.png";
+  const LOGO = "/assets/ep-logo.png";
   const NAME = "VOICE OF STARTUP BANGLADESH";
   let BODIES = {}, FULL = {}, FULLP = {}, PAGES = [], CONT = {}, ENG = null, ADP = [];
 
@@ -97,19 +97,24 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   }
 
   /* ---- one newspaper page ---- */
-  const nameBar = () => `<div class="ep-nm"><img src="${LOGO}" alt="" width="60" height="41"><span>${NAME}</span></div>`;
+  const nameBar = (withLogo) => `<div class="ep-nm">${withLogo ? `<img src="${LOGO}" alt="" width="58" height="38">` : ""}<span>${NAME}</span></div>`;
+  const IC = {
+    web: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c3 2.8 4.4 6 4.4 9.5s-1.4 6.700-4.400 9.500c-3-2.800-4.400-6-4.400-9.500S9 5.300 12 2.500z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>',
+    fb: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1877f2"/><path d="M13.400 20v-6.800h2.300l.4-2.700h-2.700V8.800c0-.8.300-1.300 1.400-1.300h1.400V5.100c-.3 0-1.100-.1-2.100-.1-2.100 0-3.500 1.300-3.500 3.600v2h-2.300v2.700h2.300V20z" fill="#fff"/></svg>',
+    mail: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="2.500" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 6.500l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>'
+  };
   function header(pi, pg, ed) {
     const issue = ed.date, items = pg.items || [];
     if (pi === 0) {
       const qs = items.map((it, i) => ({ it, i })).filter((o) => o.it.q).slice(0, 3);
       const p = dparts(issue);
       return `<div class="ep-m1"><div class="mL"><img src="${LOGO}" alt="Voice of Startup Bangladesh" width="118" height="82"><div class="pr">মূল্য: বিনামূল্যে<span>ডিজিটাল সংস্করণ</span></div></div>
-        <div class="mC"><div class="tag">স্টার্টআপ ও ব্যবসার ডিজিটাল দৈনিক</div>${nameBar()}<div class="ep-flag"></div><div class="ep-dl">${esc(longEn(issue))}</div></div>
+        <div class="mC"><div class="tag">স্টার্টআপ ও ব্যবসার ডিজিটাল দৈনিক</div>${nameBar(false)}<div class="ep-flag"></div><div class="ep-dl">ঢাকা প্রধান সংস্করণ</div></div>
         <div class="mR"><div>${esc(WDAY[p.dow])}</div><div>${esc(bn(p.d) + " " + MONTHS[p.m - 1] + ", " + bn(p.y))}</div><div>${esc(banglaDate(issue))}</div><div>বর্ষ ০১ · সংখ্যা ${esc(bn(ed.issue_no || ""))}</div></div></div>
-        <div class="ep-contact"><span>www.voiceofstartup.bd</span><span>ফেসবুক: Voice of Startup Bangladesh</span><span>editor@voiceofstartup.bd</span></div>
+        <div class="ep-contact"><span>${IC.web}www.voiceofstartup.bd</span><span>${IC.fb}ফেসবুক: Voice of Startup Bangladesh</span><span>${IC.mail}editor@voiceofstartup.bd</span></div>
         ${qs.length ? `<div class="ep-qs">${qs.map((o) => { const im = safeImg(o.it.img); return `<div class="ep-q" role="button" tabindex="0" data-pi="0" data-ii="${o.i}" aria-label="${esc(o.it.t)}"><span class="ph"><img src="${esc(im || LOGO)}" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer"${im ? "" : ' style="object-fit:contain;padding:5px"'}></span><h3>${esc(o.it.t)}</h3></div>`; }).join("")}</div>` : ""}`;
     }
-    return `<div class="ep-hd"><div class="pn">পাতা-${esc(bn(pi + 1))}</div><div class="in">${nameBar()}<div class="nmc${pg.name.length > 20 ? " sm" : ""}">${esc(pg.name)}</div><div class="dd">${esc(longBn(issue))}</div></div></div>`;
+    return `<div class="ep-hd"><div class="pn">পাতা-${esc(bn(pi + 1))}</div><div class="in">${nameBar(true)}<div class="nmc${pg.name.length > 20 ? " sm" : ""}">${esc(pg.name)}</div><div class="dd">${esc(longBn(issue))}</div></div></div>`;
   }
   function shell(ed, pi, bodyHtml) {
     const pg = ed.pages[pi], np = ed.pages.length, ads = ADP[pi] || [];
@@ -130,7 +135,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   async function buildPages(ed) {
     BODIES = {}; FULL = {}; FULLP = {};
     try {   // short text for every story (to fill the pages) + the whole text of the front page (so the jump lines have something to carry on with)
-      const [m, f] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 2200 }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1 }).catch(() => null)]);
+      const [m, f] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 3200 }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1 }).catch(() => null)]);
       if (m && typeof m === "object" && !Array.isArray(m)) BODIES = m;
       if (f && typeof f === "object" && !Array.isArray(f)) { Object.assign(BODIES, f); FULL[0] = f; FULLP[0] = 2; }
     } catch (e) {}
@@ -143,8 +148,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     for (let pi = 0; pi < np; pi++) {
       const sk = document.createElement("div"); sk.innerHTML = shell(ed, pi, ""); meas.appendChild(sk);
       const Hb = sk.querySelector(".ep-body").clientHeight; sk.remove();
-      const res = ENG.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi === 0 && np > 1, conts: pi === 1 ? conts : [], editorial: pi === np - 1 ? ed.editorial : null });
-      if (pi === 0) { conts = res.conts; conts.forEach((c) => { CONT[c.pi + ":" + c.ii] = 1; }); }
+      const res = ENG.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 ? ed.editorial : null });
+      conts = res.conts; conts.forEach((c) => { CONT[c.pi + ":" + c.ii] = 1; });
       PAGES.push(shell(ed, pi, res.html));
     }
     ENG.destroy(); ENG = null; meas.innerHTML = "";
