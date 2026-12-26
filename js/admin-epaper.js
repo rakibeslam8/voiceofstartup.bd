@@ -95,8 +95,8 @@ window.VOSB_ADMIN_EPAPER = function (X) {
         <div class="fld"><label for="ep-fs">Source name</label><input class="inp" id="ep-fs" maxlength="60" value="${esc(it.s || "")}"></div>
         <div class="fld"><label for="ep-fi">Picture address (https only; leave empty for no picture)</label><input class="inp" id="ep-fi" maxlength="600" value="${esc(it.img || "")}" placeholder="https://…"></div>
         ${it.img && /^https:\/\//.test(it.img) ? `<p><img src="${esc(it.img)}" alt="" style="max-width:220px;max-height:130px;border-radius:6px;border:1px solid #ddd" referrerpolicy="no-referrer"></p>` : ""}
-        ${it.id ? `<div class="fld"><label for="ep-fsum">Printed summary (100–2400 characters; empty = print the article text, cut at sentences)</label>
-          <textarea class="txt" id="ep-fsum" rows="9" maxlength="2400" ${st.sum === null ? "disabled placeholder=\"Loading…\"" : ""}>${esc(st.sum || "")}</textarea>
+        ${it.id ? `<div class="fld"><label for="ep-fsum">Printed summary (100–4000 characters; empty = print the article text, cut at sentences)</label>
+          <textarea class="txt" id="ep-fsum" rows="9" maxlength="4000" ${st.sum === null ? "disabled placeholder=\"Loading…\"" : ""}>${esc(st.sum || "")}</textarea>
           <div class="acts" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="b b-orange b-sm" data-a="sumsave" ${st.sum === null ? "disabled" : ""}>Save summary now</button><span class="muted" id="ep-sumn"></span></div></div>` : `<p class="muted">This story has no linked article, so it has no separate summary.</p>`}
         <div class="acts" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="b b-line b-sm" data-a="editdone">Done</button><span class="muted">Headline, intro, source and picture are saved with “Save changes” at the top.</span></div></div>`;
 
