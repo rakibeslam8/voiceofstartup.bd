@@ -138,6 +138,11 @@ a.ep-b { text-decoration: none; }
 .ep-jump:hover { text-decoration: underline; }
 .ep-fig.mid { column-span: all; width: auto; margin: 5px 0 6px; }   /* picture inside the text columns */
 .ep-fig.colp { width: 100%; margin: 1px 0 6px; break-inside: avoid; }   /* small picture at the top of a text column */
+/* the picture in a text column takes a whole number of text lines (margins included), so the text under it sits on the same line grid as the neighbouring columns */
+.ep-tx { container-type: inline-size; }
+@supports (height: round(down, 10px, 3px)) {
+  .ep-fig.colp { aspect-ratio: auto; height: calc(round(down, calc((100cqw - (var(--cc, 1) - 1) * 14px) / var(--cc, 1) / var(--fr, 1.5) + 7px), var(--tl, var(--lh, 17px))) - 7px); }
+}
 .ep-bk.flash { animation: epflash 2.6s ease-out 1; }
 @keyframes epflash { 0%, 70% { outline: 3px solid #d62828; outline-offset: -3px; } 100% { outline: 3px solid transparent; outline-offset: -3px; } }
 .ep-bk.cont { background: #fbf8ef; }

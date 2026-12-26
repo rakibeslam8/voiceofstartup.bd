@@ -61,7 +61,7 @@
     let out = "", cur = -1, open = false, first = true;
     for (let i = 0; i < units.length; i++) {
       const u = units[i];
-      if (u.fig) { if (open) { out += "</p>"; open = false; } if (o.img || u.col) { const lk = figLook(u.src, u.fr, o.meas); out += `<figure class="ep-fig ${u.col ? "colp" : "mid"}${lk.c}" style="aspect-ratio:${u.fr}${X.esc(lk.st)}">${o.meas ? "" : `<img src="${X.esc(u.src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`}</figure>`; } cur = -1; continue; }
+      if (u.fig) { if (open) { out += "</p>"; open = false; } if (o.img || u.col) { const lk = figLook(u.src, u.fr, o.meas); out += `<figure class="ep-fig ${u.col ? "colp" : "mid"}${lk.c}" style="aspect-ratio:${u.fr};--fr:${u.fr}${X.esc(lk.st)}">${o.meas ? "" : `<img src="${X.esc(u.src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`}</figure>`; } cur = -1; continue; }
       if (u.pq) { if (open) { out += "</p>"; open = false; } out += `<div class="ep-pq">${u.html}</div>`; cur = -1; continue; }
       if (u.h) { if (open) { out += "</p>"; open = false; } out += `<h4>${u.html}</h4>`; cur = -1; continue; }
       if (!open || u.pi !== cur) {
@@ -109,7 +109,7 @@
     const dm = X.dims && X.dims[url], f = parseFloat(fr);
     if (!(dm && dm.w && dm.h && f > 0)) return { c: "", st: "" };
     const nat = dm.w / dm.h, r = f / nat;
-    if (r >= 0.74) return { c: " cv", st: "" };   // box as wide or wider than the picture: crop top/bottom a little more rather than show blurred side bars
+    if (r >= 0.55) return { c: " cv", st: "" };   // box as wide or wider than the picture: crop top/bottom a little more rather than show blurred side bars
     if (r > 0.97 && r < 1.03) return { c: "", st: "" };
     return { c: " bl", st: meas ? "" : `;--bg:url('${url}')` };
   }
@@ -145,7 +145,7 @@
       const top = !fig ? head : s.sideBy ? `<div class="ep-top${s.flip ? " rt" : ""}">${fig}${head}</div>` : s.pf ? fig + head : head + fig;
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
       const cls = `ep-bk ${s.cls || ""}`;
-      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}${s.fz ? " big" : ""}" style="column-count:${s.cc || s.span}${s.fz ? `;font-size:${(curFs * s.fz).toFixed(2)}px` : ""}${s.lh || s.fz ? `;line-height:${s.editorial ? ((1.6 * (1 + (s.lh || 0))).toFixed(3)) : Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0))) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}${s.fz ? " big" : ""}" style="column-count:${s.cc || s.span};--cc:${s.cc || s.span}${s.lh || s.fz ? (s.editorial ? "" : `;--tl:${Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0)))}px`) : ""}${s.fz ? `;font-size:${(curFs * s.fz).toFixed(2)}px` : ""}${s.lh || s.fz ? `;line-height:${s.editorial ? ((1.6 * (1 + (s.lh || 0))).toFixed(3)) : Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0))) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
     }
 
     // a hidden row to measure blocks in (same CSS as the real rows)
@@ -191,8 +191,8 @@
         const cr = cut(s.units, k, w);
         // a short story in a tall box: set it a little bigger (whole story only, never more than +18 %) before the lines are spread
         s.fz = 0;
-        if (k === n && !s.editorial && !s.jump) {
-          let zl = 1, zh = 1.1, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
+        if (k === n && !s.editorial) {
+          let zl = 1, zh = 1.16, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
           for (let i = 0; i < 5; i++) { const zm = (zl + zh) / 2; if (tryz(zm)) { bz = zm; zl = zm; } else zh = zm; }
           s.fz = bz > 1.015 ? Math.round(bz * 1000) / 1000 : 0;
         }
@@ -423,12 +423,13 @@
 
       // the picture of a story takes the height its text leaves over (up to its own proportions): small beside a long story, big beside a short one
       const growPic = (s, R0) => {
-        if (!(s.img || s.cimg) || s.jump || s.mid) return;
+        if (!(s.img || s.cimg) || s.mid) return;
         const all = cut(s.units, s.units.length, 0), R = R0 - SAFE;
+        if (s.jump && !fits0(s, R, all)) return;   // a story that carries on to the next page keeps its picture; one that fits whole may grow its picture
         const cu = s.cimg ? s.units.find((u) => u.col) : null;
         if (s.cimg && !cu) return;
         const url = safeImg(s.it.img), dm = url ? X.dims[url] : null, arN = dm && dm.w ? dm.h / dm.w : 0.65;
-        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = Math.max(0.62, (1 / Math.min(s.cimg ? 1.1 : 1, arN)) / 1.3);
+        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = Math.max(0.55, (1 / Math.min(s.cimg ? 1.1 : 1, arN)) / 1.7);
         if (!(lowest < cur - 0.02)) return;
         const set = (f) => { if (cu) cu.fr = String(f); else s.fr = String(f); };
         s.lh = 0; s.fz = 0;
