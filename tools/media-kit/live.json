@@ -1,6 +1,6 @@
 {
- "hash": "4de3804547736d8adeb1c20c4922c786e1ad1f577d2932d6576db8e0273767d6",
- "asOf": "2026-12-25",
+ "hash": "90b0f69823393a275be1956ae7b7300bdac410b470f24b603c5dc183a402ee69",
+ "asOf": "2026-12-26",
  "stats": {
   "avgViews": 30000,
   "peakMin": 70000,
@@ -338,14 +338,13 @@
     [
      1,
      "reel"
-    ]
-   ],
-   "perks": [
+    ],
     [
-     "1 company listing for funding",
-     "১টি কোম্পানি ফান্ডিংয়ের জন্য ফ্রি লিস্টিং"
+     1,
+     "funding_listing"
     ]
    ],
+   "perks": [],
    "bulk": [
     [
      3,
@@ -386,13 +385,13 @@
     [
      2,
      "top_story"
+    ],
+    [
+     1,
+     "funding_listing"
     ]
    ],
    "perks": [
-    [
-     "1 company listing for funding",
-     "১টি কোম্পানি ফান্ডিংয়ের জন্য ফ্রি লিস্টিং"
-    ],
     [
      "30-day support",
      "৩০ দিন সাপোর্ট"
