@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:10:00 GMT</lastBuildDate>
+    <item>
+      <title>BAB to hold first chairman election in 33 years</title>
+      <link>https://www.voiceofstartup.bd/en/read/bab-to-hold-first-chairman-election-in-33-years</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bab-to-hold-first-chairman-election-in-33-years</guid>
+      <pubDate>Sat, 26 Dec 2026 08:10:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>BAB to hold first chairman election in 33 years</description>
+    </item>
     <item>
       <title>The digital future of old documents and diaries in the AI ​​age</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my44sjqwx44</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 12:35:00 GMT</pubDate>
       <category>Lifestyle</category>
       <description>Once used mainly to pin up a shopping list or an urgent note, fridge magnets have become small keepsakes that showcase local culture and preserve travel memories.</description>
-    </item>
-    <item>
-      <title>Gemini glitch stops users from selecting their preferred AI model</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-my2z16ksixm</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my2z16ksixm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:34:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Many users of Google&#39;s AI chatbot Gemini say a technical glitch is preventing them from using the AI model of their choice.</description>
     </item>
   </channel>
 </rss>

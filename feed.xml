@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:10:00 GMT</lastBuildDate>
+    <item>
+      <title>৩৩ বছরের মধ্যে প্রথম চেয়ারম্যান নির্বাচন করতে যাচ্ছে বিএবি</title>
+      <link>https://www.voiceofstartup.bd/read/bab-to-hold-first-chairman-election-in-33-years</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bab-to-hold-first-chairman-election-in-33-years</guid>
+      <pubDate>Sat, 26 Dec 2026 08:10:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>৩৩ বছরের মধ্যে প্রথম চেয়ারম্যান নির্বাচন করতে যাচ্ছে বিএবি</description>
+    </item>
     <item>
       <title>এআই যুগে পুরোনো দলিল আর ডায়েরির ডিজিটাল ভবিষ্যৎ</title>
       <link>https://www.voiceofstartup.bd/read/post-my44sjqwx44</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 12:35:00 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>ফ্রিজের গায়ে বাজারের ফর্দ বা জরুরি চিরকুট আটকে রাখার চেনা কাজটি ছাড়িয়ে ম্যাগনেট এখন হয়ে উঠেছে দেশীয় সংস্কৃতি তুলে ধরা, ভ্রমণস্মৃতি ধরে রাখার ছোট্ট অনুষঙ্গ।</description>
-    </item>
-    <item>
-      <title>জেমিনাইতে ত্রুটি, ব্যবহার করা যাচ্ছে না পছন্দের এআই মডেল</title>
-      <link>https://www.voiceofstartup.bd/read/post-my2z16ksixm</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my2z16ksixm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:34:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>গুগলের কৃত্রিম বুদ্ধিমত্তাভিত্তিক (এআই) চ্যাটবট জেমিনাইতে কারিগরি ত্রুটির কারণে চাইলেও নিজেদের পছন্দের এআই মডেল ব্যবহার করতে পারছেন না অনেক ব্যবহারকারীরা।</description>
     </item>
   </channel>
 </rss>
