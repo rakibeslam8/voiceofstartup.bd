@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-advances-disability-inclusive-banking-with-adb-support</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:04:03.804Z</news:publication_date>
+      <news:title>প্রাইম ব্যাংক এডিবি সহায়তায় প্রতিবন্ধী-অন্তর্ভুক্ত ব্যাংকিংকে অগ্রসর করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-advances-disability-inclusive-banking-with-adb-support</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:04:03.804Z</news:publication_date>
+      <news:title>Prime Bank advances disability-inclusive banking with ADB support</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ncc-bank-onetruevalue-partner-to-expand-green-financing-for-smes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:03:04.812Z</news:publication_date>
+      <news:title>NCC Bank, OneTrueValue অংশীদার SME-এর জন্য সবুজ অর্থায়ন প্রসারিত করতে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ncc-bank-onetruevalue-partner-to-expand-green-financing-for-smes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:03:04.812Z</news:publication_date>
+      <news:title>NCC Bank, OneTrueValue partner to expand green financing for SMEs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/sbac-bank-holds-induction-programme-for-management-trainee-officers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:02:05.247Z</news:publication_date>
+      <news:title>SBAC ব্যাংক ম্যানেজমেন্ট ট্রেইনি অফিসারদের জন্য ইনডাকশন প্রোগ্রাম করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sbac-bank-holds-induction-programme-for-management-trainee-officers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:02:05.247Z</news:publication_date>
+      <news:title>SBAC Bank holds induction programme for management trainee officers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-s-debt-sustainability-coming-under-pressure</loc>
     <news:news>
       <news:publication>
@@ -2638,50 +2704,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T18:33:04.341Z</news:publication_date>
       <news:title>Robot reporting to sir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/emphasis-should-be-placed-on-customer-centric-business-initiatives-and</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:03:06.322Z</news:publication_date>
-      <news:title>গ্রাহককেন্দ্রিক ব্যবসায়িক উদ্যোগ ও স্থানীয় বিনিয়োগে জোর দিতে হবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/emphasis-should-be-placed-on-customer-centric-business-initiatives-and</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:03:06.322Z</news:publication_date>
-      <news:title>Experts urge customer-focused business and local investment to scale ideas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/observer-change-in-14-banks-of-the-country-new-appointment-in-madhumat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:02:09.618Z</news:publication_date>
-      <news:title>দেশের ১৪ ব্যাংকে পর্যবেক্ষক বদল, মধুমতি ব্যাংকে নতুন নিয়োগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/observer-change-in-14-banks-of-the-country-new-appointment-in-madhumat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:02:09.618Z</news:publication_date>
-      <news:title>Bangladesh Bank replaces observers at 14 banks, appoints one at Madhumati</news:title>
     </news:news>
   </url>
 </urlset>
