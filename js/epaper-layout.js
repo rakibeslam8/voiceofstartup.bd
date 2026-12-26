@@ -1,0 +1,267 @@
+/* Voice of Startup Bangladesh — ই-পেপার page maker.
+   Turns one issue (pages with stories) and the stories' text into real newspaper pages: a 6-column page, headline + picture + justified text in columns,
+   every page filled down to the bottom. Text that does not fit is cut at a word; on the front page the two biggest stories carry on at the top of page 2
+   ("এরপর ২ এর পাতায়" … "প্রথম পাতার পর"). It measures real text in a hidden box, so it fits whatever font the visitor's device ends up using.
+   Nothing here talks to the network. All text is escaped before it is put into the page. */
+(function () {
+  "use strict";
+
+  /* ---- text: markdown article -> sentences (units) ---- */
+  function parse(md, fallback, X) {
+    const esc = X.esc;
+    const raw = String(md || "").replace(/\r/g, "").trim();
+    const chunks = raw ? raw.split(/\n{2,}/) : [];
+    const paras = [];
+    for (let c of chunks) {
+      c = c.trim(); if (!c) continue;
+      if (/^!\[/.test(c) || /^[-*_]{3,}$/.test(c)) continue;
+      let head = false, m;
+      if ((m = /^#{1,4}\s+(.+)$/.exec(c))) { head = true; c = m[1]; }
+      else if ((m = /^\*\*([^*]+?)\*\*:?\s*$/.exec(c))) { head = true; c = m[1]; }
+      c = c.replace(/!\[[^\]]*\]\([^)]*\)/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/^>\s?/gm, "").replace(/^\s*[-*•]\s+/gm, "• ").replace(/`/g, "");
+      c = c.replace(/\n+/g, " ").replace(/\s+/g, " ").trim();
+      if (!c) continue;
+      paras.push({ h: head, t: head ? c.replace(/\*/g, "") : c });
+    }
+    if (!paras.length && fallback) paras.push({ h: false, t: String(fallback).replace(/\s+/g, " ").trim() });
+    const units = [];
+    paras.forEach((p, pi) => {
+      if (p.h) { units.push({ pi, h: true, html: esc(p.t), n: p.t.length }); return; }
+      const sents = p.t.match(/[^।?!]+[।?!]*["”’']?\s*/g) || [p.t];
+      sents.forEach((s) => {
+        const t = s.trim(); if (!t) return;
+        let html = esc(t);
+        if ((t.match(/\*\*/g) || []).length % 2) html = html.replace(/\*\*/g, "");
+        html = html.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*/g, "");
+        units.push({ pi, h: false, html, n: t.length });
+      });
+    });
+    return units;
+  }
+  /* the same text as whole paragraphs (for the full-story view) */
+  function paras(md, fallback, X) {
+    const out = []; let last = -1;
+    parse(md, fallback, X).forEach((u) => {
+      if (u.h) { out.push({ h: true, html: u.html }); last = -1; return; }
+      if (u.pi !== last || !out.length || out[out.length - 1].h) out.push({ h: false, html: u.html });
+      else out[out.length - 1].html += " " + u.html;
+      last = u.pi;
+    });
+    return out;
+  }
+  function render(units, byline) {
+    let out = "", cur = -1, open = false, first = true;
+    for (let i = 0; i < units.length; i++) {
+      const u = units[i];
+      if (u.h) { if (open) { out += "</p>"; open = false; } out += `<h4>${u.html}</h4>`; cur = -1; continue; }
+      if (!open || u.pi !== cur) {
+        if (open) out += "</p>";
+        out += `<p${u.mid || first ? ' class="c"' : ""}>`;
+        if (first && byline) out += `<b class="by">${byline}</b> `;
+        open = true; cur = u.pi; first = false;
+      } else out += " ";
+      out += u.html;
+    }
+    if (open) out += "</p>";
+    return out;
+  }
+  /* first k whole units, then w words of the next one */
+  function cut(units, k, w) {
+    const shown = units.slice(0, k); let rest = units.slice(k);
+    if (w > 0 && rest.length && !rest[0].h) {
+      const u = rest[0], parts = u.html.split(" ");
+      if (w < parts.length) {
+        let h = parts.slice(0, w).join(" "), t = parts.slice(w).join(" ");
+        if ((h.match(/<b>/g) || []).length > (h.match(/<\/b>/g) || []).length) { h += "</b>"; t = "<b>" + t; }
+        shown.push({ pi: u.pi, h: false, html: h, n: h.length, mid: u.mid });
+        rest = [{ pi: u.pi, h: false, html: t, n: t.length, mid: true }].concat(rest.slice(1));
+      }
+    }
+    return { shown, rest };
+  }
+  const upto = (units, chars) => { let n = 0, k = 0; while (k < units.length && n < chars) { n += units[k].n; k++; } while (k > 0 && units[k - 1].h) k--; return k; };
+
+  /* ---- rows: first [4+2], then three or two stories across, one alone at the end ---- */
+  function planRows(n) {
+    const rows = []; let rem = n;
+    if (rem >= 2) { rows.push([4, 2]); rem -= 2; } else if (rem === 1) { rows.push([6]); rem = 0; }
+    while (rem > 0) {
+      if (rem === 1) { rows.push([6]); rem = 0; }
+      else if (rem === 2 || rem === 4) { rows.push([3, 3]); rem -= 2; }
+      else { rows.push([2, 2, 2]); rem -= 3; }
+    }
+    return rows;
+  }
+  const MH = { 6: 180, 4: 175, 3: 112, 2: 92 };
+
+  function create(X, stage) {
+    const { esc, safeImg, KICK, DESK, srcName, bn } = X;
+
+    function blockHtml(s, cr, o) {
+      o = o || {};
+      const shown = cr ? cr.shown : [];
+      const left = cr ? cr.rest.length > 0 || !!s.trunc : false;
+      const by = s.cont || s.editorial ? "" : esc(DESK[s.it.cat] || "ভিওএসবি ডেস্ক:");
+      let body = shown.length ? render(shown, by) : "";
+      let marker = "";
+      if (shown.length && left) {
+        if (s.jump && !s.cont) marker = `<div class="ep-jump">এরপর ${esc(bn(s.jump))} এর পাতায়</div>`;
+        else body = body.replace(/<\/p>$/, `<span class="ep-more"> …</span></p>`);
+      }
+      const cover = s.img ? safeImg(s.it.img) : "";
+      const kick = s.cont ? `<div class="ep-kk">প্রথম পাতার পর</div>` : s.editorial ? `<div class="ep-kk">সম্পাদকীয়</div>` : `<div class="ep-kk">${esc(KICK[s.it.cat] || "খবর")} · ${esc(srcName(s.it.s))}</div>`;
+      const fig = cover ? (o.measure ? `<figure class="ep-fig"></figure>` : `<figure class="ep-fig"><img src="${esc(cover)}" alt="" loading="${o.eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer"></figure>`) : "";
+      const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
+      const cls = `ep-bk ${s.cls || ""}`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span};--mh:${s.mh}px"><div class="ep-kh">${kick}<h3 class="${s.hcls}">${esc(s.it.t)}</h3></div>${fig}${shown.length ? `<div class="ep-tx" style="column-count:${s.cc || s.span}">${body}${marker}</div>` : ""}</article>`;
+    }
+
+    // a hidden row to measure blocks in (same CSS as the real rows)
+    const wrap = document.createElement("div");
+    wrap.className = "ep-pg ep-mwrap";
+    const mrow = document.createElement("div");
+    mrow.className = "ep-row";
+    wrap.appendChild(mrow); stage.appendChild(wrap);
+    function put(s, R, cr) {
+      mrow.style.height = R == null ? "auto" : R + "px";
+      mrow.classList.toggle("nat", R == null);
+      mrow.innerHTML = blockHtml(s, cr, { measure: true });
+      return mrow.firstElementChild;
+    }
+    const natural = (s, cr) => put(s, null, cr).offsetHeight;
+    function fits(s, R, cr) {
+      const el = put(s, R, cr), tx = el.querySelector(".ep-tx");
+      if (el.scrollHeight > el.clientHeight + 1) return false;
+      if (tx && tx.scrollWidth > tx.clientWidth + 1) return false;
+      return true;
+    }
+    /* the most text that fits a block of height R */
+    function fit(s, R) {
+      const n = s.units.length;
+      if (!fits(s, R, cut(s.units, 0, 0))) { if (s.img) { s.img = false; return fit(s, R); } return { k: 0, w: 0 }; }
+      let lo = 0, hi = n, k = 0;
+      while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, mid, 0))) { k = mid; lo = mid + 1; } else hi = mid - 1; }
+      while (k > 0 && s.units[k - 1].h) k--;
+      let w = 0;
+      if (k < n && s.units[k].h && k + 1 < n && !s.units[k + 1].h) {   // a sub-head can come along if some words of its first lines fit
+        const words = s.units[k + 1].html.split(" ").length; lo = 3; hi = words - 1; let w2 = 0;
+        while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, k + 1, mid))) { w2 = mid; lo = mid + 1; } else hi = mid - 1; }
+        if (w2) { k += 1; w = w2; }
+      } else if (k < n && !s.units[k].h) {
+        const words = s.units[k].html.split(" ").length;
+        lo = 1; hi = words - 1;
+        while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, k, mid))) { w = mid; lo = mid + 1; } else hi = mid - 1; }
+      }
+      // the whole story fits: let the picture take the spare height (as much as still lets all the text fit)
+      if (k >= n && s.img) {
+        const base = s.mh; lo = base; hi = base + 380; let best = base;
+        while (lo <= hi) { const mid = (lo + hi) >> 1; s.mh = mid; if (fits(s, R, cut(s.units, n, 0))) { best = mid; lo = mid + 1; } else hi = mid - 1; }
+        s.mh = best;
+      }
+      return { k, w };
+    }
+
+    function spec(it, pi, ii, span, rank, bodies, side) {
+      const units = parse(bodies[it.id], it.x, X);
+      while (units.length && units[0].h) units.shift();
+      const lead = rank === 0, wide = span >= 6;
+      const hcls = lead ? (pi === 0 ? "h-xl" : "h-xl2") : wide ? "h-w" : span >= 3 || side ? "h-l" : "h-m";
+      const wantImg = !!safeImg(it.img) && (rank < 2 || rank % 3 === 1);
+      return { it, pi, ii, span, rank, units, hcls, cap: Math.round(span * (lead ? 380 : 270)), img: wantImg, mh: MH[span] || 100, cc: span, side,
+        cls: (lead && pi === 0 ? "lead " : lead ? "lead2 " : "") + (side ? "box " : "") };
+    }
+
+    /* lay out the stories of one page into Hb pixels; opt.conts = stories carried over from the front page */
+    function body(pg, pi, Hb, bodies, opt) {
+      opt = opt || {};
+      const items = (pg.items || []).map((it, ii) => ({ it, ii }));
+      const out = { html: "", conts: [] };
+      const rows = [];
+      const conts = opt.conts || [];
+      if (conts.length) {
+        const per = conts.length >= 3 ? 3 : conts.length;
+        for (let i = 0; i < conts.length; i += per) {
+          const grp = conts.slice(i, i + per), span = 6 / grp.length;
+          rows.push({ blocks: grp.map((c) => ({ it: c.it, pi: c.pi, ii: c.ii, units: c.units, trunc: c.trunc, span, rank: 5, cap: 1e9, mh: 0, img: false, cls: "cont", hcls: "h-c", cont: true, cc: span })) });
+        }
+      }
+      if (opt.editorial) {
+        const E = opt.editorial, units = parse(String(E.body || ""), "", X);
+        units.push({ pi: 9999, h: false, html: `<i>— ${esc(E.author || "VOSB Team")}</i>`, n: 20 });
+        rows.push({ blocks: [{ it: { t: E.title || "সম্পাদকীয়", cat: "editorial", s: "VOSB", id: "ed" }, pi, ii: null, span: 6, rank: 9, units, hcls: "h-w", cap: 1600, img: false, mh: 0, cls: "edit", editorial: true, cc: 3 }] });
+      }
+      let rank = 0;
+      planRows(items.length).forEach((spans, ri) => {
+        rows.push({ blocks: spans.map((span, j) => {
+          const o = items.shift();
+          const s = spec(o.it, pi, o.ii, span, rank, bodies, ri === 0 && spans.length === 2 && j === 1);
+          if (pi === 0 && opt.canJump && rank < 2) s.jump = 2;
+          rank++;
+          return s;
+        }) });
+      });
+      if (!rows.length) { out.html = `<div class="ep-none">এই পাতায় আজ নতুন খবর নেই।</div>`; return out; }
+
+      // 1) how tall would each row like to be? F = headline + picture, T = text
+      const measure = (f) => {
+        rows.forEach((r) => {
+          r.F = 0; r.T = 0; r.sat = true;
+          r.blocks.forEach((s) => {
+            const h0 = natural(s, null), k = upto(s.units, s.cap * f), hk = k ? natural(s, cut(s.units, k, 0)) : h0;
+            if (k < s.units.length) r.sat = false;
+            r.F = Math.max(r.F, h0); r.T = Math.max(r.T, hk - h0);
+          });
+        });
+      };
+      let f = 1, sumF, sumT, tries = 0;
+      for (;;) {
+        measure(f);
+        sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0);
+        if (sumF + sumT >= Hb || rows.every((r) => r.sat) || f >= 5 || ++tries > 7) break;
+        f *= 1.35;
+      }
+      // too crowded: take pictures away from the bottom rows, then drop the last rows
+      let guard = 0;
+      while (sumF > Hb * 0.66 && guard++ < 40) {
+        let done = false;
+        for (let i = rows.length - 1; i >= 0 && !done; i--) { const r = rows[i]; if (r.blocks.some((s) => s.img)) { r.blocks.forEach((s) => { s.img = false; }); done = true; } }
+        if (!done) { if (rows.length > 1) rows.pop(); else break; }
+        measure(f);
+        sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0);
+      }
+      // 2) share Hb between the rows
+      let hs;
+      const total = sumF + sumT;
+      if (total <= Hb) {
+        const wts = rows.map((r) => (r.sat ? 0 : r.F + r.T)), ws = wts.reduce((a, b) => a + b, 0), extra = Hb - total;
+        hs = rows.map((r, i) => r.F + r.T + (ws ? extra * wts[i] / ws : extra / rows.length));
+      } else {
+        const share = Math.max(0.12, (Hb - sumF) / Math.max(sumT, 1));
+        hs = rows.map((r) => r.F + r.T * share);
+      }
+      let acc = 0;
+      hs = hs.map((h, i) => { const v = i === rows.length - 1 ? Hb - acc : Math.floor(h); acc += v; return v; });
+
+      // 3) fill every block down to the bottom of its row
+      let html = "";
+      rows.forEach((r, i) => {
+        const R = hs[i];
+        const cells = r.blocks.map((s) => {
+          const res = fit(s, R), cr = cut(s.units, res.k, res.w);
+          if (s.jump && cr.rest.length) {
+            let n = 0, kk = 0;
+            while (kk < cr.rest.length && n < 1100) { n += cr.rest[kk].n; kk++; }
+            while (kk > 0 && cr.rest[kk - 1].h) kk--;
+            if (kk > 0) out.conts.push({ it: s.it, pi: s.pi, ii: s.ii, units: cr.rest.slice(0, kk), trunc: kk < cr.rest.length });
+          }
+          return blockHtml(s, cr, { eager: pi === 0 });
+        });
+        html += `<div class="ep-row" style="height:${R}px">${cells.join("")}</div>`;
+      });
+      out.html = html;
+      return out;
+    }
+    return { body, destroy() { wrap.remove(); } };
+  }
+  window.VOSB_EP_LAYOUT = { create, paras };
+})();

@@ -68,158 +68,178 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   const skeleton = () => `<div class="ep-sk" aria-busy="true" aria-label="লোড হচ্ছে"><i class="h"></i><i></i><i class="m"></i><i></i><i class="m"></i><i></i></div>`;
   const stateBox = (h, p, btn) => `<div class="ep-state"><h2>${h}</h2><p>${p}</p>${btn || ""}</div>`;
 
-  /* ---- layout of one page's stories ---- */
-  function cellHtml(it, c, lv, pi, ii, issue) {
-    const slug = safeSlug(it.slug), cover = safeImg(it.img);
-    const img = lv === 1 ? `<img class="ep-img" src="${esc(cover || MOTIF)}" alt="" loading="${pi === 0 ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">` : (lv === 2 && cover ? `<img class="ep-img" src="${esc(cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : "");
-    const desk = DESK[it.cat] || "ভিওএসবি ডেস্ক:";
-    const k = KICK[it.cat] || "";
-    const showEx = lv <= 3 && it.x;
-    return `<article class="ep-cell lv${lv}${st.sel && st.sel[0] === pi && st.sel[1] === ii ? " sel" : ""}" style="--c:${c}" role="button" tabindex="0" data-pi="${pi}" data-ii="${ii}" aria-label="${esc(it.t)}">
-      ${k ? `<div class="ep-k">${esc(k)}</div>` : ""}<h3>${esc(it.t)}</h3>${img}${showEx ? `<p class="ep-ex"><b>${esc(desk)}</b> ${esc(it.x)}</p>` : ""}
-      <div class="ep-src">${esc(srcName(it.s))} <span>· ${esc(timeOf(it.at, issue))}</span></div></article>`;
-  }
-  function gridHtml(items, pi, issue, withIdx) {
-    const out = [];
-    const idxOf = (it) => items.indexOf(it);
-    const rest = items.filter((it) => !it.q || pi !== 0).slice();
-    const lead = rest.shift(), side = rest.shift();
-    if (lead) out.push(cellHtml(lead, side ? 4 : 6, 1, pi, idxOf(lead), issue));
-    if (side) out.push(cellHtml(side, 2, 2, pi, idxOf(side), issue));
-    const pat = [[2, 2, 2, 3], [3, 3, 2, 2]];   // [cols..., lv-by-pattern]
-    let k = 0;
-    while (rest.length) {
-      const three = k % 2 === 0, n = three ? 3 : 2, chunk = rest.splice(0, n);
-      const span = 6 / chunk.length;
-      chunk.forEach((it) => out.push(cellHtml(it, three ? (chunk.length === 3 ? 2 : span) : span, three && chunk.length === 3 ? 3 : 2, pi, idxOf(it), issue)));
-      k++;
-    }
-    return out.join("");
-  }
-  const houseListing = `<a href="/list-your-company"><small>ভিওএসবি সেবা</small><b>আপনার কোম্পানি তালিকাভুক্ত করুন</b><span>কোম্পানি ডিরেক্টরি · voiceofstartup.bd/list-your-company</span></a>`;
-  const housePr = `<a href="/pr"><small>ভিওএসবি সেবা</small><b>আপনার স্টার্টআপের খবর পৌঁছে দিন হাজারো পাঠকের কাছে</b><span>পিআর ও প্রচার · voiceofstartup.bd/pr</span></a>`;
+  const L = window.VOSB_EP_LAYOUT;
+  const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn };
+  const LOGO = "/assets/email-logo.png";
+  const NAME = "VOICE OF STARTUP BANGLADESH";
+  let BODIES = {}, FULL = {}, FULLP = {}, PAGES = [], CONT = {}, ENG = null, ADP = [];
+
+  /* ---- ads: bottom of a page, only where a live ad exists (no ad = the news fills the page) ---- */
   const adLive = (a) => a && /^https?:\/\//i.test(a.link_url || "") && (a.lang === "all" || a.lang === "bn") && (!a.start_at || new Date(a.start_at) <= new Date()) && (!a.end_at || new Date(a.end_at) > new Date()) && (a.kind === "text" ? !!a.headline : !!safeImg(a.image_url));
-  const adFor = (pi) => { const L = ADS.filter(adLive); return L.length ? L[pi % L.length] : null; };
   function adBox(a) {
-    const attrs = `class="ep-ad" href="${esc(a.link_url)}" target="_blank" rel="sponsored nofollow noopener" data-adid="${esc(a.id)}"`;
-    if (a.kind === "image") return `<a ${attrs} aria-label="${esc(a.headline || "বিজ্ঞাপন")}"><small>বিজ্ঞাপন</small><img src="${esc(safeImg(a.image_url))}" alt="${esc(a.headline || "বিজ্ঞাপন")}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`;
-    return `<a ${attrs}><small>বিজ্ঞাপন</small><b>${esc(a.headline)}</b>${a.body ? `<span>${esc(a.body)}</span>` : ""}<em>${esc(a.cta || "বিস্তারিত দেখুন")} →</em></a>`;
+    const attrs = `href="${esc(a.link_url)}" target="_blank" rel="sponsored nofollow noopener" data-adid="${esc(a.id)}"`;
+    if (a.kind === "image") return `<a class="ep-ad" ${attrs} aria-label="${esc(a.headline || "বিজ্ঞাপন")}"><small>বিজ্ঞাপন</small><img src="${esc(safeImg(a.image_url))}" alt="${esc(a.headline || "বিজ্ঞাপন")}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`;
+    return `<a class="ep-ad t" ${attrs}><small>বিজ্ঞাপন</small><b>${esc(a.headline)}</b>${a.body ? `<span>${esc(a.body)}</span>` : ""}<em>${esc(a.cta || "বিস্তারিত দেখুন")} →</em></a>`;
   }
-  const house = (pi) => { const a = adFor(pi || 0); return `<div class="ep-house">${a ? adBox(a) : houseListing}${housePr}</div>`; };
+  const BAND_PAGES = [0, 3, 7, 1, 4, 2, 5, 6];   // front page first, then 4, last, 2 …; two ads per page
+  function assignAds(np) {
+    const live = ADS.filter(adLive); ADP = Array.from({ length: np }, () => []);
+    for (let k = 0; k < BAND_PAGES.length; k++) { const pair = live.slice(2 * k, 2 * k + 2); if (!pair.length) break; if (BAND_PAGES[k] < np) ADP[BAND_PAGES[k]] = pair; }
+  }
   const seenAd = new Set();
   const adPost = (fn, id) => { if (IS_PDF || !/^[0-9a-f-]{36}$/i.test(id || "")) return; try { fetch(base + "/rest/v1/rpc/" + fn, { method: "POST", keepalive: true, headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey, "Content-Type": "application/json" }, body: JSON.stringify({ p_id: id }) }).catch(() => {}); } catch (e) {} };
-  function trackAds(pi) { const a = adFor(pi); if (a && !seenAd.has(a.id)) { seenAd.add(a.id); adPost("ad_impression", a.id); } }
+  function trackAds(pi) { (ADP[pi] || []).forEach((a) => { if (!seenAd.has(a.id)) { seenAd.add(a.id); adPost("ad_impression", a.id); } }); }
   async function loadAds() {
     try {
-      const r = await fetch(base + "/rest/v1/ads?select=id,kind,image_url,link_url,headline,body,cta,lang,priority,start_at,end_at&placement=eq.epaper&order=priority.desc&limit=12", { headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey } });
+      const r = await fetch(base + "/rest/v1/ads?select=id,kind,image_url,link_url,headline,body,cta,lang,priority,start_at,end_at&placement=eq.epaper&order=priority.desc&limit=16", { headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey } });
       if (r.ok) { const j = await r.json(); if (Array.isArray(j)) ADS = j; }
     } catch (e) {}
   }
 
-  function qrSvg() {
-    try {
-      if (typeof window.qrcode !== "function") return "";
-      const q = window.qrcode(0, "M"); q.addData(ORIGIN + "/epaper"); q.make();
-      const n = q.getModuleCount(); let r = "";
-      for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) r += `<rect x="${x}" y="${y}" width="1" height="1"/>`;
-      return `<svg viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges" fill="#14110d" role="img" aria-label="ই-পেপারের QR কোড">${r}</svg>`;
-    } catch (e) { return ""; }
-  }
-
-  function pageHtml(pg, pi, ed) {
-    const issue = ed.date, items = pg.items || [], total = (ed.pages || []).length;
-    let head;
+  /* ---- one newspaper page ---- */
+  const nameBar = () => `<div class="ep-nm"><img src="${LOGO}" alt="" width="60" height="41"><span>${NAME}</span></div>`;
+  function header(pi, pg, ed) {
+    const issue = ed.date, items = pg.items || [];
     if (pi === 0) {
       const qs = items.map((it, i) => ({ it, i })).filter((o) => o.it.q).slice(0, 3);
-      head = `<div class="ep-m-top"><div style="display:flex;align-items:flex-end;gap:1.2cqw"><div class="ep-qr">${qrSvg()}</div><div class="ep-m-price">মূল্য: বিনামূল্যে<span>স্ক্যান করে ডিজিটাল সংস্করণ</span></div></div>
-        <div class="ep-m-tag">স্টার্টআপ ও ব্যবসার ডিজিটাল দৈনিক</div>
-        <div class="ep-m-date"><div>${esc(WDAY[dparts(issue).dow])}</div><div>${esc(bn(dparts(issue).d) + " " + MONTHS[dparts(issue).m - 1] + ", " + bn(dparts(issue).y))}</div><div>${esc(banglaDate(issue))}</div><div>বর্ষ ০১ · সংখ্যা ${esc(bn(ed.issue_no || ""))}</div></div></div>
-        <div class="ep-mast ep-latin">VOICE OF STARTUP BANGLADESH</div><div class="ep-flag"></div><div class="ep-dl ep-latin">${esc(longEn(issue))}</div>
+      const p = dparts(issue);
+      return `<div class="ep-m1"><div class="mL"><img src="${LOGO}" alt="Voice of Startup Bangladesh" width="118" height="82"><div class="pr">মূল্য: বিনামূল্যে<span>ডিজিটাল সংস্করণ</span></div></div>
+        <div class="mC"><div class="tag">স্টার্টআপ ও ব্যবসার ডিজিটাল দৈনিক</div>${nameBar()}<div class="ep-flag"></div><div class="ep-dl">${esc(longEn(issue))}</div></div>
+        <div class="mR"><div>${esc(WDAY[p.dow])}</div><div>${esc(bn(p.d) + " " + MONTHS[p.m - 1] + ", " + bn(p.y))}</div><div>${esc(banglaDate(issue))}</div><div>বর্ষ ০১ · সংখ্যা ${esc(bn(ed.issue_no || ""))}</div></div></div>
         <div class="ep-contact"><span>www.voiceofstartup.bd</span><span>ফেসবুক: Voice of Startup Bangladesh</span><span>editor@voiceofstartup.bd</span></div>
-        ${qs.length ? `<div class="ep-qs">${qs.map((o) => `<div class="ep-q${st.sel && st.sel[0] === 0 && st.sel[1] === o.i ? " sel" : ""}" role="button" tabindex="0" data-pi="0" data-ii="${o.i}"><h3>${esc(o.it.t)}</h3><div class="ep-src">${esc(srcName(o.it.s))} <span>· ${esc(timeOf(o.it.at, issue))}</span></div></div>`).join("")}</div>` : ""}`;
-    } else {
-      head = `<div class="ep-head"><div class="pn">পাতা-${esc(bn(pi + 1))}</div><div class="in"><div class="tt ep-latin">VOICE OF STARTUP BANGLADESH</div><div class="nm ep-serif">${esc(pg.name)}</div><div class="dd">${esc(longBn(issue))}</div></div></div>`;
+        ${qs.length ? `<div class="ep-qs">${qs.map((o) => { const im = safeImg(o.it.img); return `<div class="ep-q" role="button" tabindex="0" data-pi="0" data-ii="${o.i}" aria-label="${esc(o.it.t)}"><span class="ph"><img src="${esc(im || LOGO)}" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer"${im ? "" : ' style="object-fit:contain;padding:5px"'}></span><h3>${esc(o.it.t)}</h3></div>`; }).join("")}</div>` : ""}`;
     }
-    let body = gridHtml(items, pi, issue);
-    if (!items.filter((it) => pi !== 0 || !it.q).length) body = `<div class="ep-none" style="grid-column:1/-1">এই পাতায় আজ নতুন খবর নেই।</div>`;
-    if (pi === 0 && total > 1) {
-      body += `<div class="ep-idx"><h3>আজকের সংখ্যায়</h3><ol>${ed.pages.slice(1).map((p, j) => { const lead = (p.items || [])[0]; return lead ? `<li><button type="button" data-go="${j + 1}"><b>পৃষ্ঠা ${esc(bn(j + 2))} · ${esc(p.name)}</b><br>${esc(lead.t)}</button></li>` : ""; }).join("")}</ol></div>`;
+    return `<div class="ep-hd"><div class="pn">পাতা-${esc(bn(pi + 1))}</div><div class="in">${nameBar()}<div class="nmc${pg.name.length > 20 ? " sm" : ""}">${esc(pg.name)}</div><div class="dd">${esc(longBn(issue))}</div></div></div>`;
+  }
+  function shell(ed, pi, bodyHtml) {
+    const pg = ed.pages[pi], np = ed.pages.length, ads = ADP[pi] || [];
+    const ah = ads.length === 2 ? 290 : ads.length === 1 ? 210 : 0;
+    const adHtml = ads.length ? `<div class="ep-ads n${ads.length}" style="--ah:${ah}px">${ads.map(adBox).join("")}</div>` : "";
+    return `<section class="ep-pg" data-p="${pi}" aria-label="${esc(pg.name)}">${header(pi, pg, ed)}<div class="ep-body">${bodyHtml}</div>${adHtml}
+      <div class="ep-foot"><span>সম্পাদক: VOSB Team · editor@voiceofstartup.bd · ঢাকা, বাংলাদেশ · voiceofstartup.bd/epaper</span><span>পৃষ্ঠা ${esc(bn(pi + 1))} / ${esc(bn(np))}</span></div></section>`;
+  }
+  const thumbOf = (h) => h.replace(/ data-pi="\d+" data-ii="\d+" tabindex="0" role="button" aria-label="[^"]*"/g, "").replace(/ data-adid="[^"]*"/g, "").replace(/ href="[^"]*"/g, "").replace(/<a /g, "<span ").replace(/<\/a>/g, "</span>").replace(/ loading="eager"/g, ' loading="lazy"');
+
+  async function fontsReady() {
+    try {
+      const t = "বাংলা ঢাকা ০১২ ABC", ps = ["400 12px", "700 12px", "800 30px"].map((f) => document.fonts.load(f + ' "EP Bengali"', t));
+      await Promise.race([Promise.all(ps), new Promise((r) => setTimeout(r, 4000))]);
+      await (document.fonts.ready || Promise.resolve());
+    } catch (e) {}
+  }
+  async function buildPages(ed) {
+    BODIES = {}; FULL = {}; FULLP = {};
+    try {   // short text for every story (to fill the pages) + the whole text of the front page (so the jump lines have something to carry on with)
+      const [m, f] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 2200 }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1 }).catch(() => null)]);
+      if (m && typeof m === "object" && !Array.isArray(m)) BODIES = m;
+      if (f && typeof f === "object" && !Array.isArray(f)) { Object.assign(BODIES, f); FULL[0] = f; FULLP[0] = 2; }
+    } catch (e) {}
+    await fontsReady();
+    let meas = document.getElementById("ep-meas");
+    if (!meas) { meas = document.createElement("div"); meas.id = "ep-meas"; meas.className = "ep-meas"; meas.setAttribute("aria-hidden", "true"); document.body.appendChild(meas); }
+    meas.innerHTML = ""; ENG = L.create(X, meas);
+    const np = ed.pages.length; assignAds(np);
+    let conts = []; PAGES = []; CONT = {};
+    for (let pi = 0; pi < np; pi++) {
+      const sk = document.createElement("div"); sk.innerHTML = shell(ed, pi, ""); meas.appendChild(sk);
+      const Hb = sk.querySelector(".ep-body").clientHeight; sk.remove();
+      const res = ENG.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi === 0 && np > 1, conts: pi === 1 ? conts : [], editorial: pi === np - 1 ? ed.editorial : null });
+      if (pi === 0) { conts = res.conts; conts.forEach((c) => { CONT[c.pi + ":" + c.ii] = 1; }); }
+      PAGES.push(shell(ed, pi, res.html));
     }
-    if (pi === total - 1 && ed.editorial) {
-      const E = ed.editorial, paras = String(E.body || "").split(/\n{2,}/).map((s) => s.trim()).filter(Boolean);
-      body = `<div class="ep-edit"><div class="ep-k">সম্পাদকীয়</div><h3>${esc(E.title)}</h3>${paras.map((s) => `<p>${esc(s).replace(/\n/g, "<br>")}</p>`).join("")}<div class="by">${esc(E.author || "VOSB Team")}</div></div>` + body;
-    }
-    return `<section class="ep-page${pi === st.page ? " on" : ""}" data-p="${pi}" aria-label="${esc(pg.name)}">${head}<div class="ep-grid">${body}${house(pi)}</div>
-      <div class="ep-foot"><span>সম্পাদক: VOSB Team · editor@voiceofstartup.bd · ঢাকা, বাংলাদেশ · voiceofstartup.bd/epaper</span><span>পৃষ্ঠা ${esc(bn(pi + 1))} / ${esc(bn(total))}</span></div></section>`;
+    ENG.destroy(); ENG = null; meas.innerHTML = "";
   }
 
-  /* ---- clip panel ---- */
-  const ICON = {
-    link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
-    print: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg>',
-    full: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
-    listen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6l-5 4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>',
-  };
-  function curItem() { const p = st.ed && st.ed.pages[st.sel ? st.sel[0] : st.page]; return p && p.items ? p.items[st.sel ? st.sel[1] : 0] : null; }
-  const FS_B = [14, 16, 18, 20], FS_H = [22, 25, 28, 32];
+  /* ---- clip: one story, readable ---- */
+  const ICON = { listen: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6l-5 4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>' };
+  const curSel = () => { if (!st.ed || !st.sel) return null; const p = st.ed.pages[st.sel[0]]; return p && p.items ? p.items[st.sel[1]] || null : null; };
+  const curItem = curSel;
+  const FS_B = [13.5, 15, 17, 19], FS_H = [20, 23, 26, 30];
+  const textOf = (it, pi) => (FULL[pi] && FULL[pi][it.id]) || BODIES[it.id] || "";
   function clipHtml() {
-    const ed = st.ed, it = st.sel ? ed.pages[st.sel[0]].items[st.sel[1]] : ((ed.pages[st.page] || {}).items || [])[0];
-    const pgNo = (st.sel ? st.sel[0] : st.page) + 1;
-    const slug = it ? safeSlug(it.slug) : "", link = slug ? ORIGIN + "/read/" + slug : ORIGIN + "/epaper?d=" + ed.date;
-    const enc = encodeURIComponent(link), ttl = encodeURIComponent(it ? it.t : "ই-পেপার");
-    const nextP = pgNo < ed.pages.length ? pgNo + 1 : 0;
-    const cover = it ? safeImg(it.img) : "";
-    return `<div class="ep-tools">${nextP ? `<button type="button" class="ep-jump" data-go="${nextP - 1}">পরের পাতা: ${esc(bn(nextP))} →</button>` : `<span class="ep-jump" style="border-color:#c9bea5;color:var(--mut)">শেষের পাতা</span>`}
-      <div class="ep-ico"><button type="button" data-act="copy" aria-label="লিংক কপি">${ICON.link}</button><button type="button" data-act="print" aria-label="প্রিন্ট বা পিডিএফ">${ICON.print}</button><button type="button" data-act="full" aria-label="পূর্ণ পর্দা">${ICON.full}</button>${ed.imgs >= pgNo ? `<button type="button" data-act="img" aria-label="এই পাতা ছবি হিসেবে নামান" title="পাতাটি ছবি হিসেবে নামান"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 9"/></svg></button>` : ""}
-      <a href="https://www.facebook.com/sharer/sharer.php?u=${enc}" target="_blank" rel="noopener noreferrer" aria-label="ফেসবুকে শেয়ার"><span class="ep-dot" style="background:#1877f2">f</span></a>
-      <a href="https://twitter.com/intent/tweet?url=${enc}&text=${ttl}" target="_blank" rel="noopener noreferrer" aria-label="এক্সে শেয়ার"><span class="ep-dot" style="background:#14110d;font-size:13px">X</span></a>
-      <a href="https://wa.me/?text=${ttl}%20${enc}" target="_blank" rel="noopener noreferrer" aria-label="হোয়াটসঅ্যাপে শেয়ার"><span class="ep-dot" style="background:#25d366;font-size:13px">W</span></a></div></div>
-    <div class="ep-card"><div class="row"><button type="button" class="ep-sm" data-act="fs-" aria-label="লেখা ছোট করুন">অ-</button><button type="button" class="ep-sm" data-act="fs+" aria-label="লেখা বড় করুন" style="font-size:1.15rem">অ+</button>
-      ${"speechSynthesis" in window ? `<button type="button" class="ep-sm" data-act="listen" style="display:inline-flex;align-items:center;gap:6px">${ICON.listen} শুনুন</button>` : ""}<span style="flex:1"></span><span style="font-size:.8rem;color:var(--mut)">ঢাকা সংস্করণ · পৃষ্ঠা ${esc(bn(pgNo))}</span></div>
-      ${it ? `<div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:${FS_H[st.fs]}px">${esc(it.t)}</h2>${cover ? `<img src="${esc(cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}
-      <p style="font-size:${FS_B[st.fs]}px">${esc(it.x)}</p>
-      <div class="meta"><b>সূত্র: ${esc(srcName(it.s))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
-      ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>` : `<div class="ep-clipbox"><p>এই পাতার কোনো খবরে ট্যাপ করুন।</p></div>`}</div>
-    <div class="ep-note"><small>ই-পেপার</small><b>প্রতিদিন সকালে নতুন সংখ্যা</b><span>৩০ দিনের সংখ্যা সবার জন্য খোলা। পুরোনো সব সংখ্যা পড়তে বিনামূল্যে সদস্য হোন।</span></div>`;
+    const ed = st.ed, it = curSel();
+    if (!it) return `<div class="ep-ch"><span>প্রধান সংস্করণ · পৃষ্ঠা ${esc(bn(st.page + 1))}</span><button type="button" class="ep-x" data-act="closeclip" aria-label="বন্ধ করুন">✕</button></div><div class="ep-hint"><b>খবর পড়তে পাতার যেকোনো লেখায় ট্যাপ করুন।</b><br>এখানে পুরো খবর বড় অক্ষরে খুলবে — শেয়ার, ডাউনলোড ও শুনুন সুবিধাসহ।</div>
+      <div class="ep-note"><small>ই-পেপার</small><b>প্রতিদিন সকালে নতুন সংখ্যা</b><span>৩০ দিনের সংখ্যা সবার জন্য খোলা। পুরোনো সব সংখ্যা পড়তে বিনামূল্যে সদস্য হোন।</span></div>`;
+    const pi = st.sel[0], pgNo = pi + 1;
+    const slug = safeSlug(it.slug), link = slug ? ORIGIN + "/read/" + slug : ORIGIN + "/epaper?d=" + ed.date;
+    const enc = encodeURIComponent(link), ttl = encodeURIComponent(it.t);
+    const cover = safeImg(it.img), cont = CONT[pi + ":" + st.sel[1]];
+    const ps = L.paras(textOf(it, pi), it.x, X), desk = esc(DESK[it.cat] || "ভিওএসবি ডেস্ক:");
+    const loading = !FULL[pi] && FULLP[pi] === 1;
+    const ct = ps.map((p, i) => p.h ? `<h4>${p.html}</h4>` : `<p>${i === 0 ? `<b class="by">${desk}</b> ` : ""}${p.html}</p>`).join("");
+    return `<div class="ep-ch"><span>প্রধান সংস্করণ · পৃষ্ঠা ${esc(bn(pgNo))}</span><button type="button" class="ep-x" data-act="closeclip" aria-label="বন্ধ করুন">✕</button></div>
+      <div class="ep-chips">${cont ? `<button type="button" class="ep-chip" data-go="${pi + 1}">বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →</button>` : ""}
+        ${ed.imgs >= pgNo ? `<button type="button" class="ep-chip g" data-act="img">ডাউনলোড</button>` : `<button type="button" class="ep-chip g" data-act="print">ডাউনলোড</button>`}
+        <button type="button" class="ep-chip g" data-act="share">শেয়ার</button>
+        <a class="ep-chip g" href="https://www.facebook.com/sharer/sharer.php?u=${enc}" target="_blank" rel="noopener noreferrer">ফেসবুক</a>
+        <a class="ep-chip g" href="https://wa.me/?text=${ttl}%20${enc}" target="_blank" rel="noopener noreferrer">হোয়াটসঅ্যাপ</a>
+        <button type="button" class="ep-chip g" data-act="copy">লিংক</button></div>
+      <div class="ep-fs"><button type="button" class="ep-sm" data-act="fs-" aria-label="লেখা ছোট করুন">অ-</button><button type="button" class="ep-sm" data-act="fs+" aria-label="লেখা বড় করুন" style="font-size:1.1rem">অ+</button>
+        ${"speechSynthesis" in window ? `<button type="button" class="ep-sm" data-act="listen">${ICON.listen} শুনুন</button>` : ""}</div>
+      <div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:${FS_H[st.fs]}px">${esc(it.t)}</h2>
+        <div class="meta"><b>সূত্র: ${esc(srcName(it.s))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
+        ${cover ? `<img class="cv" src="${esc(cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}
+        <div class="ct" style="font-size:${FS_B[st.fs]}px">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
+        ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>`;
   }
-  function paintClip() { const c = document.getElementById("ep-clip"); if (c && st.ed) { c.innerHTML = `<button type="button" class="ep-x" data-act="closeclip" aria-label="বন্ধ করুন">✕</button>` + clipHtml(); } }
+  function paintClip() { const c = document.getElementById("ep-clip"); if (c && st.ed) { const y = c.scrollTop; c.innerHTML = clipHtml(); c.scrollTop = y; } }
+  function ensureFull(pi) {
+    if (FULL[pi] || FULLP[pi] === 1 || !st.ed) return;
+    FULLP[pi] = 1; const d = st.ed.date;
+    rpc("epaper_bodies", { p_date: d, p_page: pi + 1 }).then((m) => { if (!st.ed || st.ed.date !== d) return; FULL[pi] = m && typeof m === "object" ? m : {}; FULLP[pi] = 2; if (st.sel && st.sel[0] === pi) paintClip(); }).catch(() => { FULLP[pi] = 0; if (st.sel && st.sel[0] === pi) paintClip(); });
+  }
+
+  const mailLabel = () => (st.mail ? '✓<span class="hm"> ইমেইলে পাচ্ছেন</span>' : '✉<span class="hm"> ইমেইলে ই-পেপার</span>');
 
   /* ---- main paint ---- */
+  let ro = null;
+  function fitScale() {
+    const b = document.getElementById("ep-stagebox"); if (!b) return;
+    const s = IS_PDF ? 1 : Math.min(1.6, Math.max(0.2, b.clientWidth / 1000));
+    b.style.setProperty("--s", s.toFixed(4));
+  }
   function paint() {
-    const ed = st.ed;
-    const prev = ed.prev, next = ed.next, np = ed.pages.length;
+    const ed = st.ed, prev = ed.prev, next = ed.next, np = ed.pages.length;
     root.innerHTML = `<div class="ep-bar" role="toolbar" aria-label="ই-পেপার">
-        <button type="button" class="ep-b" data-act="day" data-d="${esc(prev || "")}" ${prev ? "" : "disabled"} aria-label="আগের সংখ্যা">‹ আগের দিন</button>
-        <span class="ep-date">${esc(longBn(ed.date))}</span>
-        <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা">পরের দিন ›</button>
-        <button type="button" class="ep-b o" data-act="archive">📅 আর্কাইভ</button>
-        <button type="button" class="ep-b ln" data-act="search">🔍 খুঁজুন</button>
-        ${ed.pdf ? `<a class="ep-b ln" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener">⬇ পিডিএফ</a>` : ""}
-        <button type="button" class="ep-b ln" data-act="print">প্রিন্ট</button>
-        <button type="button" class="ep-b ln" data-act="mail">${st.mail ? "✓ ইমেইলে পাচ্ছেন" : "✉ ইমেইলে ই-পেপার"}</button></div>
+        <button type="button" class="ep-b" data-act="day" data-d="${esc(prev || "")}" ${prev ? "" : "disabled"} aria-label="আগের সংখ্যা">‹<span class="hm"> আগের দিন</span></button>
+        <button type="button" class="ep-b o" data-act="archive" aria-label="আর্কাইভ">📅 <span class="hm">${esc(WDAY[dparts(ed.date).dow])}, </span>${esc(bn(dparts(ed.date).d) + " " + MONTHS[dparts(ed.date).m - 1] + " " + bn(dparts(ed.date).y))}</button>
+        <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা"><span class="hm">পরের দিন </span>›</button>
+        <select class="ep-sel" id="ep-sel" aria-label="পাতা বেছে নিন">${ed.pages.map((p, i) => `<option value="${i}"${i === st.page ? " selected" : ""}>পাতা ${esc(bn(i + 1))} · ${esc(p.name)}</option>`).join("")}</select>
+        <button type="button" class="ep-b ln" data-act="search" aria-label="খুঁজুন">🔍<span class="hm"> খুঁজুন</span></button>
+        ${ed.pdf ? `<a class="ep-b ln" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener" aria-label="পিডিএফ নামান">⬇<span class="hm"> পিডিএফ</span></a>` : ""}
+        <button type="button" class="ep-b ln hm" data-act="print">প্রিন্ট</button>
+        <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div>
       <div class="ep-wrap">
-        <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${ed.pages.map((p, i) => `<button type="button" class="ep-th${i === st.page ? " on" : ""}" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(p.name)}"><span class="ti"><i>${esc(bn(i + 1))}</i>${esc(p.name)}<small>${esc(bn((p.items || []).length))}টি খবর</small></span></button>`).join("")}</nav>
-        <div class="ep-stage"><button type="button" class="ep-arrow l" data-act="pg-" aria-label="আগের পাতা" ${st.page === 0 ? "disabled" : ""}>‹</button><button type="button" class="ep-arrow r" data-act="pg+" aria-label="পরের পাতা" ${st.page >= np - 1 ? "disabled" : ""}>›</button>
-          <div class="ep-sheet" id="ep-sheet" aria-live="polite">${ed.pages.map((p, i) => pageHtml(p, i, ed)).join("")}</div></div>
+        <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${PAGES.map((h, i) => `<div class="ep-th${i === st.page ? " on" : ""}" role="button" tabindex="0" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(ed.pages[i].name)}"><i>${esc(bn(i + 1))}</i><span class="tp">${thumbOf(h)}</span></div>`).join("")}</nav>
+        <div class="ep-stagebox" id="ep-stagebox"><button type="button" class="ep-arrow l" data-act="pg-" aria-label="আগের পাতা" ${st.page === 0 ? "disabled" : ""}>‹</button><button type="button" class="ep-arrow r" data-act="pg+" aria-label="পরের পাতা" ${st.page >= np - 1 ? "disabled" : ""}>›</button>
+          <div id="ep-sheet" aria-live="polite">${PAGES.map((h, i) => `<div class="ep-pgw${i === st.page ? " on" : ""}" data-p="${i}">${h}</div>`).join("")}</div>
+          <div class="ep-pgno" id="ep-pgno">পৃষ্ঠা ${esc(bn(st.page + 1))} / ${esc(bn(np))}</div></div>
         <aside class="ep-clip" id="ep-clip" aria-label="নির্বাচিত খবর"></aside></div>`;
+    fitScale();
+    const b = document.getElementById("ep-stagebox");
+    if (ro) ro.disconnect();
+    if ("ResizeObserver" in window && b) { ro = new ResizeObserver(fitScale); ro.observe(b); }
     paintClip();
   }
   function show(pi, scroll) {
     st.page = Math.max(0, Math.min(st.ed.pages.length - 1, pi)); st.sel = null;
-    root.querySelectorAll(".ep-page").forEach((e) => e.classList.toggle("on", Number(e.dataset.p) === st.page));
-    root.querySelectorAll(".ep-th").forEach((e, i) => e.classList.toggle("on", i === st.page));
-    root.querySelectorAll(".ep-cell.sel,.ep-q.sel").forEach((e) => e.classList.remove("sel"));
-    const l = root.querySelector(".ep-arrow.l"), r = root.querySelector(".ep-arrow.r");
+    root.querySelectorAll(".ep-pgw").forEach((e) => e.classList.toggle("on", Number(e.dataset.p) === st.page));
+    root.querySelectorAll(".ep-th").forEach((e) => e.classList.toggle("on", Number(e.dataset.go) === st.page));
+    root.querySelectorAll(".ep-pgw .sel").forEach((e) => e.classList.remove("sel"));
+    const l = root.querySelector(".ep-arrow.l"), r = root.querySelector(".ep-arrow.r"), sel = document.getElementById("ep-sel"), no = document.getElementById("ep-pgno");
     if (l) l.disabled = st.page === 0; if (r) r.disabled = st.page >= st.ed.pages.length - 1;
+    if (sel) sel.value = String(st.page);
+    if (no) no.textContent = "পৃষ্ঠা " + bn(st.page + 1) + " / " + bn(st.ed.pages.length);
+    const c = document.getElementById("ep-clip"); if (c) c.classList.remove("open");
     paintClip(); urlSync(); trackAds(st.page);
-    if (scroll) { const s = document.getElementById("ep-sheet"); if (s) { const y = s.getBoundingClientRect().top + window.scrollY - 70; if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" }); } }
+    if (scroll) { const s = document.getElementById("ep-stagebox"); if (s) { const y = s.getBoundingClientRect().top + window.scrollY - 60; if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" }); } }
   }
   function pick(pi, ii) {
     st.sel = [pi, ii];
-    root.querySelectorAll(".ep-cell.sel,.ep-q.sel").forEach((e) => e.classList.remove("sel"));
-    const el = root.querySelector(`.ep-page[data-p="${pi}"] [data-pi="${pi}"][data-ii="${ii}"]`); if (el) el.classList.add("sel");
-    paintClip();
-    if (window.matchMedia("(max-width:900px)").matches) { const c = document.getElementById("ep-clip"); if (c) { c.classList.add("open"); c.scrollTop = 0; const x = c.querySelector(".ep-x"); if (x) x.focus(); } }
+    root.querySelectorAll(".ep-pgw .sel").forEach((e) => e.classList.remove("sel"));
+    root.querySelectorAll(`.ep-pgw [data-pi="${pi}"][data-ii="${ii}"]`).forEach((e) => e.classList.add("sel"));
+    paintClip(); ensureFull(pi);
+    const c = document.getElementById("ep-clip"); if (c) { c.scrollTop = 0; if (window.matchMedia("(max-width:1180px)").matches) { c.classList.add("open"); const x = c.querySelector(".ep-x"); if (x) x.focus(); } }
   }
   function urlSync() { try { const u = new URL(location.href); u.searchParams.set("d", st.ed.date); st.page ? u.searchParams.set("p", String(st.page + 1)) : u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + u.search); } catch (e) {} }
 
@@ -245,7 +265,9 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       if (!ADS.length && !st.adsTried) { st.adsTried = true; await loadAds(); }
       if (st.mail === null) mailStatus();
       if (st.pend) { st.page = Math.min(st.pend[0], ed.pages.length - 1); }
+      await buildPages(ed);
       paint(); urlSync(); trackAds(st.page);
+      document.body.classList.add("ep-ready");
       if (st.pend) { const [pp, ii] = st.pend; st.pend = null; if (ed.pages[pp] && ed.pages[pp].items[ii]) pick(pp, ii); }
     } catch (e) {
       root.innerHTML = stateBox("ই-পেপার খোলা যায়নি", "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।", `<button type="button" class="ep-b o" data-act="retry">আবার চেষ্টা করুন</button>`);
@@ -328,20 +350,34 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   }
 
   /* ---- e-mail edition (members who ask for it) ---- */
-  async function mailStatus() { const A = window.VOSB_AUTH; if (!(A && A.isIn && A.isIn())) { st.mail = false; return; } try { st.mail = !!(await rpc("epaper_mail_get", {})); } catch (e) { st.mail = false; } const b = root.querySelector('[data-act="mail"]'); if (b) b.textContent = st.mail ? "✓ ইমেইলে পাচ্ছেন" : "✉ ইমেইলে ই-পেপার"; }
+  async function mailStatus() { const A = window.VOSB_AUTH; if (!(A && A.isIn && A.isIn())) { st.mail = false; return; } try { st.mail = !!(await rpc("epaper_mail_get", {})); } catch (e) { st.mail = false; } const b = root.querySelector('[data-act="mail"]'); if (b) b.innerHTML = mailLabel(); }
   async function toggleMail() {
     const A = window.VOSB_AUTH;
     if (!(A && A.isIn && A.isIn())) { const u = A && A.requireLogin ? await A.requireLogin("ইমেইলে ই-পেপার পেতে লগইন করুন", "Sign in to get the e-paper by e-mail") : null; if (!u) return; await mailStatus(); }
     try {
       const on = !st.mail; st.mail = !!(await rpc("epaper_mail_set", { p_on: on }));
-      const b = root.querySelector('[data-act="mail"]'); if (b) b.textContent = st.mail ? "✓ ইমেইলে পাচ্ছেন" : "✉ ইমেইলে ই-পেপার";
+      const b = root.querySelector('[data-act="mail"]'); if (b) b.innerHTML = mailLabel();
       toast(st.mail ? "প্রতিদিন সকালে ই-পেপার ইমেইলে পাবেন" : "ইমেইল বন্ধ করা হয়েছে");
     } catch (e) { toast("এখন হচ্ছে না, একটু পরে চেষ্টা করুন"); }
   }
 
+  /* ---- print: the finished page pictures when they exist (they print exactly like the screen), else the live pages ---- */
+  async function printIssue() {
+    const ed = st.ed; if (!ed) return window.print();
+    let box = document.getElementById("ep-pi");
+    if (ed.imgs >= 1 && (!box || box.dataset.d !== ed.date)) {
+      if (box) box.remove();
+      box = document.createElement("div"); box.id = "ep-pi"; box.className = "ep-pi"; box.dataset.d = ed.date;
+      box.innerHTML = Array.from({ length: Math.min(ed.imgs, 8) }, (_, i) => `<img src="${esc(FILES + ed.date + "-p" + (i + 1) + ".jpg")}" alt="" referrerpolicy="no-referrer">`).join("");
+      document.body.appendChild(box);
+      await Promise.all(Array.from(box.querySelectorAll("img")).map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; setTimeout(r, 8000); }))));
+    }
+    window.print();
+  }
+
   /* ---- one page as a picture ---- */
   async function saveImage() {
-    const ed = st.ed, n = st.page + 1, url = FILES + ed.date + "-p" + n + ".jpg", name = "voice-of-startup-" + ed.date + "-page-" + n + ".jpg";
+    const ed = st.ed, n = (st.sel ? st.sel[0] : st.page) + 1, url = FILES + ed.date + "-p" + n + ".jpg", name = "voice-of-startup-" + ed.date + "-page-" + n + ".jpg";
     try {
       const r = await fetch(url); if (!r.ok) throw new Error("x");
       const a = document.createElement("a"); a.href = URL.createObjectURL(await r.blob()); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
@@ -354,23 +390,30 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   function speak() {
     const it = curItem(); if (!it || !("speechSynthesis" in window)) return;
     if (speaking) { stopSpeak(); return; }
-    const u = new SpeechSynthesisUtterance(it.t + "। " + (it.x || "")); u.lang = "bn-BD"; u.onend = u.onerror = () => { speaking = false; };
+    const txt = L.paras(textOf(it, st.sel[0]), it.x, X).map((p) => p.html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'")).join(" ").slice(0, 3500);
+    const u = new SpeechSynthesisUtterance(it.t + "। " + txt); u.lang = "bn-BD"; u.onend = u.onerror = () => { speaking = false; };
     speaking = true; window.speechSynthesis.speak(u);
   }
 
-  /* a cover picture that fails to load: lead pictures fall back to the drawn motif, others are removed */
+  /* a picture that fails to load: show the logo instead, so the page keeps its shape */
   root.addEventListener("error", (e) => {
     const im = e.target;
-    if (!im || im.tagName !== "IMG" || !im.classList.contains("ep-img") && !im.closest(".ep-clipbox")) return;
-    if (im.classList.contains("ep-img") && im.closest(".lv1") && im.src !== MOTIF) { im.src = MOTIF; return; }
-    im.remove();
+    if (!im || im.tagName !== "IMG" || im.getAttribute("src") === LOGO) return;
+    if (im.closest(".ep-fig,.ep-q")) { im.src = LOGO; im.style.objectFit = "contain"; im.style.padding = "12px"; return; }
+    if (im.classList.contains("cv")) im.remove();
   }, true);
 
   /* ---- events ---- */
-  const toast = (msg) => { const t = document.createElement("div"); t.textContent = msg; t.setAttribute("role", "status"); t.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#14110d;color:#fff;padding:12px 20px;border-radius:999px;z-index:120;font-weight:700"; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); };
+  const toast = (msg) => { const t = document.createElement("div"); t.textContent = msg; t.setAttribute("role", "status"); t.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#14110d;color:#fff;padding:12px 20px;border-radius:999px;z-index:2200;font-weight:700"; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); };
+  const shareUrl = () => { const it = curSel(), slug = it ? safeSlug(it.slug) : ""; return slug ? ORIGIN + "/read/" + slug : ORIGIN + "/epaper?d=" + st.ed.date + (st.page ? "&p=" + (st.page + 1) : ""); };
   async function copyLink() {
-    const url = ORIGIN + "/epaper?d=" + st.ed.date + (st.page ? "&p=" + (st.page + 1) : "");
+    const url = shareUrl();
     try { await navigator.clipboard.writeText(url); toast("লিংক কপি হয়েছে"); } catch (e) { window.prompt("লিংক কপি করুন", url); }
+  }
+  async function share() {
+    const it = curSel(), url = shareUrl();
+    try { if (navigator.share) { await navigator.share({ title: it ? it.t : "ই-পেপার", url }); return; } } catch (e) { return; }
+    copyLink();
   }
   document.addEventListener("click", (e) => {
     const ad = e.target.closest("[data-adid]"); if (ad) { adPost("ad_click", ad.dataset.adid); return; }
@@ -387,12 +430,12 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       case "search": return openSearch();
       case "mail": return toggleMail();
       case "img": return saveImage();
+      case "share": return share();
       case "closeov": return closeOv();
       case "mon-": st.cal.m--; if (st.cal.m < 1) { st.cal.m = 12; st.cal.y--; } return drawCal();
       case "mon+": st.cal.m++; if (st.cal.m > 12) { st.cal.m = 1; st.cal.y++; } return drawCal();
-      case "print": return window.print();
+      case "print": return printIssue();
       case "copy": return copyLink();
-      case "full": { const s = document.getElementById("ep-sheet"); try { if (document.fullscreenElement) document.exitFullscreen(); else if (s && s.requestFullscreen) s.requestFullscreen(); } catch (x) {} return; }
       case "fs-": st.fs = Math.max(0, st.fs - 1); return paintClip();
       case "fs+": st.fs = Math.min(3, st.fs + 1); return paintClip();
       case "listen": return speak();
@@ -401,13 +444,18 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       case "login": return login(current);
     }
   });
+  document.addEventListener("change", (e) => { if (e.target && e.target.id === "ep-sel") show(Number(e.target.value) || 0, true); });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") { closeOv(); const c = document.getElementById("ep-clip"); if (c) c.classList.remove("open"); return; }
     const t = e.target;
-    if ((e.key === "Enter" || e.key === " ") && t && t.matches && t.matches(".ep-cell,.ep-q")) { e.preventDefault(); pick(Number(t.dataset.pi), Number(t.dataset.ii)); return; }
+    if ((e.key === "Enter" || e.key === " ") && t && t.matches && t.matches(".ep-bk,.ep-q,.ep-th")) { e.preventDefault(); if (t.dataset.go != null && t.dataset.go !== "") show(Number(t.dataset.go), true); else pick(Number(t.dataset.pi), Number(t.dataset.ii)); return; }
     if (!st.ed || (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === "ArrowLeft") show(st.page - 1, true); else if (e.key === "ArrowRight") show(st.page + 1, true);
   });
+  /* swipe sideways on the page (phones) to turn it */
+  let tx0 = null, ty0 = 0;
+  root.addEventListener("touchstart", (e) => { if (e.touches.length !== 1 || !e.target.closest(".ep-pgw")) { tx0 = null; return; } tx0 = e.touches[0].clientX; ty0 = e.touches[0].clientY; }, { passive: true });
+  root.addEventListener("touchend", (e) => { if (tx0 == null || !st.ed) return; const t = e.changedTouches[0], dx = t.clientX - tx0, dy = t.clientY - ty0; tx0 = null; if (Math.abs(dx) > 70 && Math.abs(dy) < 45) show(st.page + (dx < 0 ? 1 : -1), false); }, { passive: true });
   const ovEl = document.createElement("div"); ovEl.id = "ep-ov"; ovEl.className = "ep-ov"; ovEl.setAttribute("role", "dialog"); ovEl.setAttribute("aria-modal", "true"); ovEl.setAttribute("aria-label", "আর্কাইভ"); ovEl.innerHTML = '<div class="ep-dlg"></div>';
   ovEl.addEventListener("click", (e) => { if (e.target === ovEl) closeOv(); });
   document.body.appendChild(ovEl);
@@ -416,5 +464,6 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   if (!hookAuth()) { let n = 0; const iv = setInterval(() => { if (hookAuth() || ++n > 20) clearInterval(iv); }, 400); }
 
   const q = new URLSearchParams(location.search), d0 = q.get("d");
+  if (IS_PDF) document.body.classList.add("ep-pdfmode");
   load(isDate(d0) ? d0 : "");
 })();

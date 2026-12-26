@@ -282,6 +282,7 @@ function editionShell(shell, o) {
     .replace(/<meta name="twitter:description" content="[^"]*">/, () => `<meta name="twitter:description" content="${esc(o.desc)}">`)
     .replace(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>\s*/g, "")
     .replace(/<script src="\/js\/vendor\/qrcode\.js[^"]*"><\/script>\s*/, "")
+    .replace(/<script src="\/js\/epaper-layout\.js[^"]*"><\/script>\s*/, "")
     .replace(/<script src="\/js\/epaper\.js[^"]*"><\/script>\s*/, "")
     .replace('<body data-page="epaper">', '<body data-page="edition">');
   return h.replace("</head>", () => `  <script type="application/ld+json" id="ld-edition">${JSON.stringify(o.ld).replace(/</g, "\\u003c")}</script>\n</head>`);
