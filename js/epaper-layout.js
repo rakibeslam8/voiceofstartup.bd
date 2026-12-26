@@ -161,11 +161,12 @@
     const LH_MAX = 0.24;   // at most +24 % line height
     function fit(s, R0) {
       const R = R0 - SAFE, n = s.units.length;
-      const fits = (s_, R_, cr_) => fits0(s_, R_, cr_) && fits0(s_, R_ + SAFE, cr_);
+      const fits = (cr_) => fits0(s, R, cr_);
       s.lh = 0;
-      if (!fits(s, R, cut(s.units, 0, 0))) { if (s.img) { s.img = false; return fit(s, R0); } return { k: 0, w: 0 }; }
+      if (!fits(cut(s.units, 0, 0))) { if (s.img) { s.img = false; return fit(s, R0); } return { k: 0, w: 0 }; }
       let lo = 0, hi = n, k = 0;
-      while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, mid, 0))) { k = mid; lo = mid + 1; } else hi = mid - 1; }
+      if (fits(cut(s.units, n, 0))) k = n;   // the usual case: the whole text fits
+      else while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(cut(s.units, mid, 0))) { k = mid; lo = mid + 1; } else hi = mid - 1; }
       // a summary must not end on a sub-head or on a sentence that announces something ("… বলেন:")
       while (k > 0 && (s.units[k - 1].h || (k < n && s.units[k - 1].open))) k--;
       // not even the first sentence fits beside the picture: the words matter more than the picture
@@ -173,13 +174,16 @@
       let w = 0;
       if (k === 0 && n && !s.units[0].h) {   // last resort: a long opening sentence that fills the whole block — show its first words rather than nothing
         const words = s.units[0].html.split(" ").length; lo = 1; hi = words - 1;
-        while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, 0, mid))) { w = mid; lo = mid + 1; } else hi = mid - 1; }
+        while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(cut(s.units, 0, mid))) { w = mid; lo = mid + 1; } else hi = mid - 1; }
       }
-      // spread what is left over the lines so the column runs down to the bottom of the row
+      // spread what is left over the lines so the column runs down to the bottom of the row (whole-pixel line heights: only a few steps to try)
       if (k > 0 || w > 0) {
-        const cr = cut(s.units, k, w); lo = 0; hi = Math.round(LH_MAX * 100); let best = 0;
-        while (lo <= hi) { const mid = (lo + hi) >> 1; s.lh = mid / 100; if (fits(s, R, cr)) { best = mid; lo = mid + 1; } else hi = mid - 1; }
-        s.lh = best / 100;
+        const cr = cut(s.units, k, w), maxPx = Math.round(curLh * (1 + LH_MAX));
+        lo = curLh + 1; hi = maxPx; let best = curLh;
+        while (lo <= hi) { const mid = (lo + hi) >> 1; s.lh = (mid - 0.4) / curLh - 1; if (fits(cr)) { best = mid; lo = mid + 1; } else hi = mid - 1; }
+        s.lh = best > curLh ? (best - 0.4) / curLh - 1 : 0;
+        // the printed box is a little taller than the safe one: it must fit there too (breaks that must stay together can lay out differently)
+        while (s.lh > 0 && !fits0(s, R0, cr)) { best--; s.lh = best > curLh ? (best - 0.4) / curLh - 1 : 0; }
       }
       return { k, w };
     }
@@ -277,13 +281,13 @@
       const flexRow = (r) => r.blocks.some((s) => s.jump);
       let hs = null;
       // one try at text scale k: how tall must each row be? (rows of balanced columns first, then the same text in fixed-height columns, the way it is printed)
-      const settle = (k) => {
+      const settle = (k, verify) => {
         setScale(k);
         let lmin = 0;
         const nat = rows.map((r) => {
           if (flexRow(r)) { lmin = Math.max(lmin, Math.max.apply(null, r.blocks.map((s) => natural(s, cut(s.units, Math.min(2, s.units.length), 0)))) + 70); return 0; }
           let h = Math.ceil(Math.max.apply(null, r.blocks.map((s) => natural(s, cut(s.units, s.units.length, 0))))) + SAFE;
-          for (let g = 0; g < 30 && !r.blocks.every((s) => { s.lh = 0; const all = cut(s.units, s.units.length, 0); return fits0(s, h - SAFE, all) && fits0(s, h, all); }); g++) h += 4;
+          for (let g = 0; verify && g < 30 && !r.blocks.every((s) => { s.lh = 0; const all = cut(s.units, s.units.length, 0); return fits0(s, h - SAFE, all) && fits0(s, h, all); }); g++) h += 4;
           return h;
         });
         const fixed = nat.reduce((a, b) => a + b, 0), hasFlex = rows.some(flexRow);
@@ -293,12 +297,12 @@
         res[res.length - 1] += Hb - res.reduce((a, b) => a + b, 0);
         return res;
       };
-      const KS = []; for (let k = 0.9; k <= 1.1401; k += 0.02) KS.push(Math.round(k * 100) / 100);
+      const KS = [0.9, 0.96, 1.02, 1.08, 1.14];
       for (let attempt = 0; attempt < 14 && !hs; attempt++) {
         if (settle(KS[0])) {   // fits at the smallest text size: find the biggest size that still does
           let lo = 0, hi = KS.length - 1;
           while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (settle(KS[mid])) lo = mid; else hi = mid - 1; }
-          hs = settle(KS[lo]);
+          for (; lo >= 0 && !hs; lo--) hs = settle(KS[lo], true);   // the chosen size is checked in fixed-height columns; one size smaller if not
           if (hs) break;
         }
         // too much text for the page: take pictures away from the bottom rows first, then make the main picture a wide, flat strip, last of all drop it

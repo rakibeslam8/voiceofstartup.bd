@@ -166,6 +166,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       const res = ENG.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 ? ed.editorial : null });
       conts = res.conts; conts.forEach((c) => { const u0 = c.units && c.units[0]; CONT[c.pi + ":" + c.ii] = { p: u0 ? u0.pi : 0, h: u0 && !u0.mid ? u0.html : "", to: pi }; });
       PAGES.push(shell(ed, pi, res.html, res));
+      await new Promise((r) => setTimeout(r, 0));   // let the browser breathe between pages (slow tablets must not look frozen)
     }
     ENG.destroy(); ENG = null; meas.innerHTML = "";
   }
