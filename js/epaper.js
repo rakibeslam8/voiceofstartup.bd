@@ -145,9 +145,10 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     return Promise.race([Promise.all(jobs), new Promise((ok) => setTimeout(ok, 6000))]);
   }
   async function buildPages(ed) {
-    BODIES = {}; FULL = {}; FULLP = {};
+    BODIES = {}; FULL = {}; FULLP = {}; X.sums = {};
     try {   // short text for every story (to fill the pages) + the whole text of the front page (so the jump lines have something to carry on with)
-      const [m, f] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 3200 }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1 }).catch(() => null)]);
+      const [m, f, sm] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 3200 }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1 }).catch(() => null), rpc("epaper_summaries", { p_date: ed.date }).catch(() => null)]);
+      X.sums = sm && typeof sm === "object" && !Array.isArray(sm) ? sm : {};
       if (m && typeof m === "object" && !Array.isArray(m)) BODIES = m;
       if (f && typeof f === "object" && !Array.isArray(f)) { Object.assign(BODIES, f); FULL[0] = f; FULLP[0] = 2; }
     } catch (e) {}

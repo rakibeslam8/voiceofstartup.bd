@@ -173,7 +173,9 @@
 
     const TINTS = ["t1", "t2", "t3", "t4"];
     function spec(it, pi, ii, span, rank, bodies, side) {
-      const units = parse(bodies[it.id], it.x, X);
+      // below the lead stories the page prints the hand-written summary (written each morning); no summary yet = the article text, cut at sentences
+      const sm = X.sums && X.sums[it.id], useSum = !!sm && !side && rank >= (pi === 0 ? 2 : 1);
+      const units = parse(useSum ? sm : bodies[it.id], it.x, X);
       while (units.length && units[0].h) units.shift();
       const lead = rank === 0, wide = span >= 6;
       const url = safeImg(it.img), dm = url ? X.dims[url] : undefined;
@@ -197,7 +199,7 @@
         if (j > 0) units.splice(3, 0, { pi: 7000 + rank, h: false, pq: true, open: true, html: units[j].html.replace(/<\/?b>/g, ""), n: units[j].n + 24 });
       }
       let ar = dm ? dm.h / dm.w : 0.62; ar = Math.min(span >= 4 ? 0.53 : span === 3 ? 0.8 : 0.95, Math.max(0.42, ar));
-      return { it, pi, ii, span, rank, units, hcls, cap: Math.round(span * (lead ? 380 : 270)), img: hasImg, fr: (Math.round(1000 / ar) / 1000).toString(), cc: span, side, sf, pf, sideBy, flip: pi % 2 === 1,
+      return { it, pi, ii, span, rank, units, trunc: useSum, hcls, cap: Math.round(span * (lead ? 380 : 270)), img: hasImg, fr: (Math.round(1000 / ar) / 1000).toString(), cc: span, side, sf, pf, sideBy, flip: pi % 2 === 1,
         cls };
     }
 
