@@ -145,7 +145,7 @@
       const top = !fig ? head : s.sideBy ? `<div class="ep-top${s.flip ? " rt" : ""}">${fig}${head}</div>` : s.pf ? fig + head : head + fig;
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
       const cls = `ep-bk ${s.cls || ""}`;
-      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}${s.fz ? " big" : ""}" style="column-count:${s.cc || s.span};--cc:${s.cc || s.span}${s.lh || s.fz ? (s.editorial ? "" : `;--tl:${Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0)))}px`) : ""}${s.fz ? `;font-size:${(curFs * s.fz).toFixed(2)}px` : ""}${s.lh || s.fz ? `;line-height:${s.editorial ? ((1.6 * (1 + (s.lh || 0))).toFixed(3)) : Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0))) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}${s.fz ? " big" : ""}" style="column-count:${s.cc || s.span};--cc:${s.cc || s.span}${s.ws != null ? `;word-spacing:${s.ws}em;letter-spacing:${s.ls || 0}em` : ""}${s.lh || s.fz ? (s.editorial ? "" : `;--tl:${Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0)))}px`) : ""}${s.fz ? `;font-size:${(curFs * s.fz).toFixed(2)}px` : ""}${s.lh || s.fz ? `;line-height:${s.editorial ? ((1.6 * (1 + (s.lh || 0))).toFixed(3)) : Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0))) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
     }
 
     // a hidden row to measure blocks in (same CSS as the real rows)
@@ -204,6 +204,36 @@
         while (s.lh > 0 && !fits0(s, R0, cr)) { best--; s.lh = best > baseLh ? (best - 0.4) / baseLh - 1 : 0; }
       }
       return { k, w };
+    }
+
+    /* all the columns of a story should end on the same line, like a printed page: when the last column comes out shorter, nudge the word spacing by a hair
+       (the lines wrap a little differently) and keep the first setting that makes the columns equal and still fits */
+    const WS_TRY = [[-0.085, 0], [-0.035, 0], [-0.06, 0.01], [-0.06, -0.01], [-0.105, 0], [-0.01, 0], [-0.085, 0.015], [-0.035, -0.015], [0.01, 0], [-0.06, 0.02], [-0.06, -0.02], [-0.12, 0.01]];   // [word spacing, letter spacing] in em
+    function colSpread(tx) {
+      const cc = parseInt(getComputedStyle(tx).columnCount, 10) || 1; if (cc < 2) return 0;
+      const r = tx.getBoundingClientRect(), colw = r.width / cc, bots = new Array(cc).fill(0);
+      const wk = document.createTreeWalker(tx, NodeFilter.SHOW_TEXT); let n;
+      while ((n = wk.nextNode())) {
+        if (!n.nodeValue.trim()) continue;
+        const rg = document.createRange(); rg.selectNodeContents(n);
+        for (const q of rg.getClientRects()) { if (q.height < 3) continue; const c = Math.min(cc - 1, Math.max(0, Math.floor((q.left + q.width / 2 - r.left) / colw))); if (q.bottom > bots[c]) bots[c] = q.bottom; }
+      }
+      const used = bots.filter((b) => b > 0); return used.length < 2 ? 0 : Math.max(...used) - Math.min(...used);
+    }
+    function evenCols(s, R, cr) {
+      if ((s.jump && cr.rest.length) || s.editorial || (s.cc || s.span) < 2) return;
+      s.ws = null; s.ls = null;
+      const tx0 = put(s, R, cr).querySelector(".ep-tx"); if (!tx0) return;
+      const lh = parseFloat(getComputedStyle(tx0).lineHeight) || curLh, tol = lh * 0.5;
+      let best = colSpread(tx0), bw = null;
+      if (best < tol || best > lh * 2.2) return;   // already level, or the gap is a matter of layout (picture column, very short text), not of one line
+      for (const w of WS_TRY) {
+        s.ws = w[0]; s.ls = w[1]; if (!fits0(s, R, cr)) continue;
+        const sp = colSpread(mrow.querySelector(".ep-tx"));
+        if (sp < tol) return;
+        if (sp < best) { best = sp; bw = w; }
+      }
+      s.ws = bw ? bw[0] : null; s.ls = bw ? bw[1] : null;
     }
 
     const TINTS = ["t1", "t2", "t3", "t4"];
@@ -455,6 +485,7 @@
             while (kk > 0 && cr.rest[kk - 1].h) kk--;
             if (kk > 0) out.conts.push({ it: s.it, pi: s.pi, ii: s.ii, units: cr.rest.slice(0, kk).filter((u) => !u.pq && !u.fig), trunc: kk < cr.rest.length });
           }
+          evenCols(s, R - SAFE, cr);
           return blockHtml(s, cr, { eager: pi === 0 });
         });
         html += `<div class="ep-row" style="height:${R}px">${cells.join("")}</div>`;

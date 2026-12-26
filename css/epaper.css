@@ -129,7 +129,7 @@ a.ep-b { text-decoration: none; }
 .ep-bk.v-bx .ep-pq { background: #fff; }
 .ep-tx { flex: 1 1 auto; min-height: 0; overflow: hidden; font-size: var(--fs, 11.2px); line-height: var(--lh, 17px); text-align: justify; column-gap: 14px; column-rule: none; column-fill: balance; hyphens: manual; word-break: normal; overflow-wrap: break-word; }
 .ep-row.nat .ep-tx, .ep-tx.bal { column-fill: balance; }
-.ep-tx p { margin: 0; text-indent: 11px; }
+.ep-tx p { margin: 0; text-indent: 11px; orphans: 1; widows: 1; }
 .ep-tx p.c { text-indent: 0; }
 .ep-tx h4 { margin: 0; font-size: calc(var(--fs, 11.2px) * 1.08); line-height: var(--lh, 17px); font-weight: 800; text-align: left; break-after: avoid; }
 .ep-tx .by { font-weight: 800; color: #a8200f; }
