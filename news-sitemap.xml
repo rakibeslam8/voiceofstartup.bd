@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/duty-cut-higher-imports-push-date-prices-down-ahead-of-ramadan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:36:00.234Z</news:publication_date>
+      <news:title>শুল্ক কাটা, উচ্চ আমদানি রমজানের আগে খেজুরের দাম কমিয়ে দেয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/duty-cut-higher-imports-push-date-prices-down-ahead-of-ramadan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:36:00.234Z</news:publication_date>
+      <news:title>Duty cut, higher imports push date prices down ahead of Ramadan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my3qv0ez7ir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:36:00.234Z</news:publication_date>
+      <news:title>জেলা পর্যায়ে চাকরি দেবে ডেল্টা লাইফ ইন্স্যুরেন্স</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my3qv0ez7ir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:36:00.234Z</news:publication_date>
+      <news:title>Delta Life Insurance will provide jobs at the district level</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/household-budgets-strained-as-food-prices-remain-high</loc>
     <news:news>
       <news:publication>
