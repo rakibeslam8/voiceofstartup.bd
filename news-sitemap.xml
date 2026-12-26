@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my3rxlp1mdp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:06:00.146Z</news:publication_date>
+      <news:title>আর্থিক বিষয়ে ইতিবাচক খবর আসার সম্ভাবনা আছে কোন রাশির জাতকের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my3rxlp1mdp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:06:00.146Z</news:publication_date>
+      <news:title>There is a possibility of positive news in financial matters for any zodiac sign</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/duty-cut-higher-imports-push-date-prices-down-ahead-of-ramadan</loc>
     <news:news>
       <news:publication>
