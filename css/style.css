@@ -2379,3 +2379,12 @@ a.au-prefb { text-decoration: none; }
 .au-dd a.au-prefb { display: flex; align-items: center; gap: 4px; width: 100%; padding: 10px 12px; }
 .au-dd a.au-prefb > span:first-child { width: 1.4em; }
 .au-dd a.au-prefb em { margin-left: auto; padding-left: 10px; white-space: nowrap; }
+
+/* English menu: the words are longer than the Bangla ones, so the menu is set a little smaller and tighter (same look as the Bangla menu) */
+@media (min-width: 761px) {
+  html[lang="en"] .nav { gap: 0; }
+  html[lang="en"] .nav a, html[lang="en"] .nav-dd > summary { font-size: .86rem; padding: 8px 9px; letter-spacing: 0; white-space: nowrap; }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  html[lang="en"] .nav a, html[lang="en"] .nav-dd > summary { font-size: .82rem; padding: 8px 6px; }
+}
