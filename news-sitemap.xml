@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my41kso5wk3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:34:00.171Z</news:publication_date>
+      <news:title>আজকের পত্রিকায় নিয়োগ বিজ্ঞপ্তি, দ্রুত আবেদন করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my41kso5wk3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:34:00.171Z</news:publication_date>
+      <news:title>Job circular in today&#39;s newspaper, apply fast</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my40i8yb822</loc>
     <news:news>
       <news:publication>
@@ -2968,94 +2990,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T07:02:07.071Z</news:publication_date>
       <news:title>Gaur Pal&#39;s sweets, as well known as Bagha itself</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-can-you-keep-your-mind-calm-by-cooking</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:37:15.698Z</news:publication_date>
-      <news:title>রান্না করেও মন শান্ত রাখতে পারেন, কীভাবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-can-you-keep-your-mind-calm-by-cooking</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:37:15.698Z</news:publication_date>
-      <news:title>How cooking can help calm a restless mind</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/crowne-plaza-dhaka-airport-to-host-christmas-new-year-celebrations</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:36:08.273Z</news:publication_date>
-      <news:title>বড়দিন ও নববর্ষে উৎসবের আয়োজন ক্রাউন প্লাজা ঢাকা এয়ারপোর্টে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/crowne-plaza-dhaka-airport-to-host-christmas-new-year-celebrations</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:36:08.273Z</news:publication_date>
-      <news:title>Crowne Plaza Dhaka Airport to host Christmas, New Year celebrations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tie-up-talks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:33:03.865Z</news:publication_date>
-      <news:title>টয়োটার সঙ্গে জোটের আলোচনার খবরে নিসানের শেয়ারদর দুই বছরে সর্বোচ্চ বাড়ল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tie-up-talks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:33:03.865Z</news:publication_date>
-      <news:title>Nissan shares surge most in 2 years on reports of Toyota tie-up talks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/kuakata-tourism-struggles-as-christmas-bookings-drop</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:32:10.342Z</news:publication_date>
-      <news:title>বড়দিনের বুকিং কমে যাওয়ায় কুয়াকাটার পর্যটন খাতে মন্দা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/kuakata-tourism-struggles-as-christmas-bookings-drop</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:32:10.342Z</news:publication_date>
-      <news:title>Kuakata tourism struggles as Christmas bookings drop</news:title>
     </news:news>
   </url>
 </urlset>
