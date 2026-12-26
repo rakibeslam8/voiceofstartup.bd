@@ -47,17 +47,20 @@
   function paras(md, fallback, X) {
     const out = []; let last = -1;
     parse(md, fallback, X).forEach((u) => {
-      if (u.h) { out.push({ h: true, html: u.html }); last = -1; return; }
-      if (u.pi !== last || !out.length || out[out.length - 1].h) out.push({ h: false, html: u.html });
+      if (u.h) { out.push({ h: true, html: u.html, pi: u.pi }); last = -1; return; }
+      if (u.pi !== last || !out.length || out[out.length - 1].h) out.push({ h: false, html: u.html, pi: u.pi });
       else out[out.length - 1].html += " " + u.html;
       last = u.pi;
     });
     return out;
   }
-  function render(units, byline) {
+  let X = null;
+  function render(units, byline, o) {
+    o = o || {};
     let out = "", cur = -1, open = false, first = true;
     for (let i = 0; i < units.length; i++) {
       const u = units[i];
+      if (u.fig) { if (open) { out += "</p>"; open = false; } if (o.img) out += `<figure class="ep-fig mid" style="aspect-ratio:${u.fr}">${o.meas ? "" : `<img src="${X.esc(u.src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`}</figure>`; cur = -1; continue; }
       if (u.pq) { if (open) { out += "</p>"; open = false; } out += `<div class="ep-pq">${u.html}</div>`; cur = -1; continue; }
       if (u.h) { if (open) { out += "</p>"; open = false; } out += `<h4>${u.html}</h4>`; cur = -1; continue; }
       if (!open || u.pi !== cur) {
@@ -74,7 +77,7 @@
   /* first k whole units, then w words of the next one */
   function cut(units, k, w) {
     const shown = units.slice(0, k); let rest = units.slice(k);
-    if (w > 0 && rest.length && !rest[0].h && !rest[0].pq) {
+    if (w > 0 && rest.length && !rest[0].h && !rest[0].pq && !rest[0].fig) {
       const u = rest[0], parts = u.html.split(" ");
       if (w < parts.length) {
         let h = parts.slice(0, w).join(" "), t = parts.slice(w).join(" ");
@@ -101,7 +104,8 @@
   const ORD = ["প্রথম পাতার", "২য় পাতার", "৩য় পাতার", "৪র্থ পাতার", "৫ম পাতার", "৬ষ্ঠ পাতার", "৭ম পাতার", "৮ম পাতার", "৯ম পাতার", "১০ম পাতার"];
   const MH = { 6: 180, 4: 175, 3: 112, 2: 92 };
 
-  function create(X, stage) {
+  function create(X0, stage) {
+    X = X0;
     const { esc, safeImg, KICK, DESK, srcName, bn } = X;
 
     function blockHtml(s, cr, o) {
@@ -109,14 +113,13 @@
       const shown = cr ? cr.shown : [];
       const left = cr ? cr.rest.length > 0 || !!s.trunc : false;
       const by = s.cont || s.editorial ? "" : esc(DESK[s.it.cat] || "ভিওএসবি ডেস্ক:");
-      let body = shown.length ? render(shown, by) : "";
+      let body = shown.length ? render(shown, by, { img: s.img, meas: o.measure }) : "";
       let marker = "";
       if (shown.length && cr.rest[0] && cr.rest[0].mid) body = body.replace(/<\/p>$/, " …</p>");   // only the rare very long opening sentence is cut at a word
       if (shown.length && left) {
-        if (s.jump && !s.cont) marker = `<div class="ep-jump">এরপর ${esc(bn(s.jump))} এর পাতায়</div>`;
-        else marker = `<div class="ep-web">পুরো খবর: voiceofstartup.bd ▸</div>`;
+        if (s.jump && !s.cont) marker = `<div class="ep-jump" role="button" tabindex="0" data-act="jump" data-to="${s.jump - 1}" data-pi="${s.pi}" data-ii="${s.ii}">এরপর ${esc(bn(s.jump))} এর পাতায়</div>`;
       }
-      const cover = s.img ? safeImg(s.it.img) : "";
+      const cover = s.img && !s.mid ? safeImg(s.it.img) : "";
       const kick = s.cont ? `<div class="ep-kk">${esc(ORD[s.from] || bn(s.from + 1) + " পাতার")} পর</div>` : s.editorial ? `<div class="ep-kk">সম্পাদকীয়</div>` : `<div class="ep-kk">${esc(KICK[s.it.cat] || "খবর")} · ${esc(srcName(s.it.s))}</div>`;
       const fig = cover ? `<figure class="ep-fig" style="aspect-ratio:${s.fr}">${o.measure ? "" : `<img src="${esc(cover)}" alt="" loading="${o.eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">`}</figure>` : "";
       const head = `<div class="ep-kh">${kick}<h3 class="${s.hcls}">${esc(s.it.t)}</h3>${s.sf ? `<div class="ep-sf">${s.sf}</div>` : ""}</div>`;
@@ -190,16 +193,22 @@
         else if (v === 2 && span >= 2) cls += "v-bx " + TINTS[(pi + rank) % 4] + " ";
         else if (v === 3 && span >= 3 && hasImg) { sideBy = true; }
         else if (v === 4 && span >= 2) { pq = true; cls += "v-c "; }
-        if (wide && hasImg) sideBy = true;
+        if (wide && hasImg && units.length < 6) sideBy = true;
       }
       if (span >= 3 && !lead && !sideBy && units.length >= 6) pq = true;
+      // picture set inside the text columns (the text runs across the page above it and carries on below it)
+      let mid = false;
+      if (!lead && !side && !sideBy && !pf && hasImg && span >= 3 && units.length >= 6 && (wide || v === 0 || v === 3 || v === 2)) { mid = true; }
       if (side) cls += "box ";
       if (pq) {   // a highlighted line taken from the story, set in a tinted box inside the text
         let j = -1; for (let i = 4; i < units.length; i++) { const u = units[i]; if (!u.h && !u.pq && u.n >= 55 && u.n <= 150 && !u.open && /[।?!”’"']$/.test(u.html.replace(/<[^>]+>/g, "")) && (j < 0 || /[০-৯0-9‘“]/.test(u.html) && !/[০-৯0-9‘“]/.test(units[j].html))) { if (j < 0) j = i; else if (/[০-৯0-9‘“]/.test(u.html)) { j = i; break; } } }
         if (j > 0) units.splice(3, 0, { pi: 7000 + rank, h: false, pq: true, open: true, html: units[j].html.replace(/<\/?b>/g, ""), n: units[j].n + 24 });
       }
       let ar = dm ? dm.h / dm.w : 0.62; ar = Math.min(span >= 4 ? 0.53 : span === 3 ? 0.8 : 0.95, Math.max(0.42, ar));
-      return { it, pi, ii, span, rank, units, trunc: useSum, hcls, cap: Math.round(span * (lead ? 380 : 270)), img: hasImg, fr: (Math.round(1000 / ar) / 1000).toString(), cc: span, side, sf, pf, sideBy, flip: pi % 2 === 1,
+      if (mid) ar = Math.min(ar, 0.6);
+      const fr = (Math.round(1000 / ar) / 1000).toString();
+      if (mid) units.splice(Math.min(units.length - 3, pq ? 4 : 3), 0, { pi: 8000 + rank, h: false, fig: true, open: true, src: url, fr, html: "", n: Math.round(span * 120) });
+      return { it, pi, ii, span, rank, units, trunc: useSum, hcls, cap: Math.round(span * (lead ? 380 : 270)), img: hasImg, mid, fr, cc: span, side, sf, pf, sideBy, flip: pi % 2 === 1,
         cls };
     }
 
@@ -292,7 +301,7 @@
             let n = 0, kk = 0;
             while (kk < cr.rest.length && n < 1100) { n += cr.rest[kk].n; kk++; }
             while (kk > 0 && cr.rest[kk - 1].h) kk--;
-            if (kk > 0) out.conts.push({ it: s.it, pi: s.pi, ii: s.ii, units: cr.rest.slice(0, kk).filter((u) => !u.pq), trunc: kk < cr.rest.length });
+            if (kk > 0) out.conts.push({ it: s.it, pi: s.pi, ii: s.ii, units: cr.rest.slice(0, kk).filter((u) => !u.pq && !u.fig), trunc: kk < cr.rest.length });
           }
           return blockHtml(s, cr, { eager: pi === 0 });
         });

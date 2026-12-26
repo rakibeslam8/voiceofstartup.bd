@@ -134,7 +134,11 @@ a.ep-b { text-decoration: none; }
 .ep-tx h4 { margin: 4px 0 2px; font-size: 13.2px; line-height: 1.35; font-weight: 800; text-align: left; break-after: avoid; }
 .ep-tx .by { font-weight: 800; color: #a8200f; }
 .ep-web { text-align: right; font-weight: 700; font-size: 11px; color: #a63f06; margin-top: 3px; break-inside: avoid; }
-.ep-jump { text-align: right; font-weight: 800; font-size: 12px; color: var(--red); margin-top: 3px; break-inside: avoid; }
+.ep-jump { text-align: right; font-weight: 800; font-size: 12px; color: var(--red); margin-top: 3px; break-inside: avoid; cursor: pointer; }
+.ep-jump:hover { text-decoration: underline; }
+.ep-fig.mid { column-span: all; width: auto; margin: 5px 0 6px; }   /* picture inside the text columns */
+.ep-bk.flash { animation: epflash 2.6s ease-out 1; }
+@keyframes epflash { 0%, 70% { outline: 3px solid #d62828; outline-offset: -3px; } 100% { outline: 3px solid transparent; outline-offset: -3px; } }
 .ep-bk.cont { background: #fbf8ef; }
 .ep-bk.edit { background: #fff; }
 .ep-bk.edit .ep-tx { font-size: 13.2px; line-height: 1.6; }
@@ -278,3 +282,6 @@ body.ep-pdfmode .ep-stagebox { width: 1000px; }
 /* the full-screen story view must sit above the site header and bottom bar, so the page area may not trap it in its own layer */
 body[data-page="epaper"] main { isolation: auto; overflow: visible; }
 body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { display: none; }
+
+.ep-cvnote { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 2px 0 10px; padding: 7px 10px; background: #fbf8ef; border-left: 4px solid var(--red); font-size: 13px; font-weight: 700; }
+.ep-cvnote button { font: inherit; font-weight: 700; color: var(--red); background: none; border: 1px solid var(--red); border-radius: 999px; padding: 3px 10px; cursor: pointer; }

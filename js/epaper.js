@@ -124,7 +124,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     return `<section class="ep-pg" data-p="${pi}" aria-label="${esc(pg.name)}">${header(pi, pg, ed)}<div class="ep-body">${bodyHtml}</div>${adHtml}
       <div class="ep-foot"><span>সম্পাদক: VOSB Team · editor@voiceofstartup.bd · ঢাকা, বাংলাদেশ · voiceofstartup.bd/epaper</span><span>পৃষ্ঠা ${esc(bn(pi + 1))} / ${esc(bn(np))}</span></div></section>`;
   }
-  const thumbOf = (h) => h.replace(/ data-pi="\d+" data-ii="\d+" tabindex="0" role="button" aria-label="[^"]*"/g, "").replace(/ data-adid="[^"]*"/g, "").replace(/ href="[^"]*"/g, "").replace(/<a /g, "<span ").replace(/<\/a>/g, "</span>").replace(/ loading="eager"/g, ' loading="lazy"');
+  const thumbOf = (h) => h.replace(/ data-pi="\d+" data-ii="\d+" tabindex="0" role="button" aria-label="[^"]*"/g, "").replace(/ data-adid="[^"]*"/g, "").replace(/<div class="ep-jump"[^>]*>/g, '<div class="ep-jump">').replace(/ href="[^"]*"/g, "").replace(/<a /g, "<span ").replace(/<\/a>/g, "</span>").replace(/ loading="eager"/g, ' loading="lazy"');
 
   async function fontsReady() {
     try {
@@ -162,7 +162,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       const sk = document.createElement("div"); sk.innerHTML = shell(ed, pi, ""); meas.appendChild(sk);
       const Hb = sk.querySelector(".ep-body").clientHeight; sk.remove();
       const res = ENG.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 ? ed.editorial : null });
-      conts = res.conts; conts.forEach((c) => { CONT[c.pi + ":" + c.ii] = 1; });
+      conts = res.conts; conts.forEach((c) => { const u0 = c.units && c.units[0]; CONT[c.pi + ":" + c.ii] = { p: u0 ? u0.pi : 0, h: u0 && !u0.mid ? u0.html : "", to: pi }; });
       PAGES.push(shell(ed, pi, res.html));
     }
     ENG.destroy(); ENG = null; meas.innerHTML = "";
@@ -172,6 +172,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   const ICON = { listen: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6l-5 4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>' };
   const curSel = () => { if (!st.ed || !st.sel) return null; const p = st.ed.pages[st.sel[0]]; return p && p.items ? p.items[st.sel[1]] || null : null; };
   const curItem = curSel;
+  const ORD = ["প্রথম পাতার", "২য় পাতার", "৩য় পাতার", "৪র্থ পাতার", "৫ম পাতার", "৬ষ্ঠ পাতার", "৭ম পাতার", "৮ম পাতার", "৯ম পাতার", "১০ম পাতার"];
   const FS_B = [13.5, 15, 17, 19], FS_H = [20, 23, 26, 30];
   const textOf = (it, pi) => (FULL[pi] && FULL[pi][it.id]) || BODIES[it.id] || "";
   function clipHtml() {
@@ -182,11 +183,19 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const slug = safeSlug(it.slug), link = slug ? ORIGIN + "/read/" + slug : ORIGIN + "/epaper?d=" + ed.date;
     const enc = encodeURIComponent(link), ttl = encodeURIComponent(it.t);
     const cover = safeImg(it.img), cont = CONT[pi + ":" + st.sel[1]];
-    const ps = L.paras(textOf(it, pi), it.x, X), desk = esc(DESK[it.cat] || "ভিওএসবি ডেস্ক:");
+    let ps = L.paras(textOf(it, pi), it.x, X);
+    const cvOn = !!(cont && st.cv);
+    if (cvOn) {   // opened from "এরপর … পাতায়": show the part that carries on, not the whole story
+      let at = -1, cut = 0;
+      if (cont.h) ps.some((p, i) => { const x = p.html.indexOf(cont.h); if (x >= 0) { at = i; cut = x; return true; } return false; });
+      if (at < 0) at = Math.max(0, ps.findIndex((p) => p.pi >= cont.p));
+      ps = ps.slice(at).map((p, i) => (i === 0 && cut ? { h: p.h, html: p.html.slice(cut), pi: p.pi } : p));
+    }
+    const desk = esc(DESK[it.cat] || "ভিওএসবি ডেস্ক:");
     const loading = !FULL[pi] && FULLP[pi] === 1;
-    const ct = ps.map((p, i) => p.h ? `<h4>${p.html}</h4>` : `<p>${i === 0 ? `<b class="by">${desk}</b> ` : ""}${p.html}</p>`).join("");
+    const ct = ps.map((p, i) => p.h ? `<h4>${p.html}</h4>` : `<p>${i === 0 && !cvOn ? `<b class="by">${desk}</b> ` : ""}${p.html}</p>`).join("");
     return `<div class="ep-ch"><span>প্রধান সংস্করণ · পৃষ্ঠা ${esc(bn(pgNo))}</span><button type="button" class="ep-x" data-act="closeclip" aria-label="বন্ধ করুন">✕</button></div>
-      <div class="ep-chips">${cont ? `<button type="button" class="ep-chip" data-go="${pi + 1}">বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →</button>` : ""}
+      <div class="ep-chips">${cont ? `<button type="button" class="ep-chip" data-act="jump" data-to="${pi + 1}" data-pi="${pi}" data-ii="${st.sel[1]}">বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →</button>` : ""}
         ${ed.imgs >= pgNo ? `<button type="button" class="ep-chip g" data-act="img">ডাউনলোড</button>` : `<button type="button" class="ep-chip g" data-act="print">ডাউনলোড</button>`}
         <button type="button" class="ep-chip g" data-act="share">শেয়ার</button>
         <a class="ep-chip g" href="https://www.facebook.com/sharer/sharer.php?u=${enc}" target="_blank" rel="noopener noreferrer">ফেসবুক</a>
@@ -197,7 +206,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       <div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:${FS_H[st.fs]}px">${esc(it.t)}</h2>
         <div class="meta"><b>সূত্র: ${esc(srcName(it.s))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
         ${cover ? `<img class="cv" src="${esc(cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}
-        <div class="ct" style="font-size:${FS_B[st.fs]}px">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
+        ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}<div class="ct" style="font-size:${FS_B[st.fs]}px">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
         ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>`;
   }
   function paintClip() { const c = document.getElementById("ep-clip"); if (c && st.ed) { const y = c.scrollTop; c.innerHTML = clipHtml(); c.scrollTop = y; } }
@@ -240,7 +249,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     paintClip();
   }
   function show(pi, scroll) {
-    st.page = Math.max(0, Math.min(st.ed.pages.length - 1, pi)); st.sel = null;
+    st.page = Math.max(0, Math.min(st.ed.pages.length - 1, pi)); st.sel = null; st.cv = false;
     root.querySelectorAll(".ep-pgw").forEach((e) => e.classList.toggle("on", Number(e.dataset.p) === st.page));
     root.querySelectorAll(".ep-th").forEach((e) => e.classList.toggle("on", Number(e.dataset.go) === st.page));
     root.querySelectorAll(".ep-pgw .sel").forEach((e) => e.classList.remove("sel"));
@@ -252,8 +261,13 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     paintClip(); urlSync(); trackAds(st.page);
     if (scroll) { const s = document.getElementById("ep-stagebox"); if (s) { const y = s.getBoundingClientRect().top + window.scrollY - 60; if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" }); } }
   }
-  function pick(pi, ii) {
-    st.sel = [pi, ii];
+  function jumpTo(to, pi, ii) {   // "এরপর N এর পাতায়": open that page and the part of the story that carries on there
+    show(to, true); pick(pi, ii, true);
+    const el = root.querySelector(`.ep-pgw[data-p="${st.page}"] .ep-bk.cont[data-pi="${pi}"][data-ii="${ii}"]`);
+    if (el) { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+  }
+  function pick(pi, ii, cv) {
+    st.sel = [pi, ii]; st.cv = !!cv;
     root.querySelectorAll(".ep-pgw .sel").forEach((e) => e.classList.remove("sel"));
     root.querySelectorAll(`.ep-pgw [data-pi="${pi}"][data-ii="${ii}"]`).forEach((e) => e.classList.add("sel"));
     paintClip(); ensureFull(pi);
@@ -438,9 +452,11 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const t = e.target.closest("[data-act],[data-go],[data-pi],[data-ad],[data-sp]"); if (!t || !root.contains(t) && !t.closest("#ep-ov")) return;
     if (t.dataset.sp != null) return openHit(t.dataset.sd || "", Number(t.dataset.sp), Number(t.dataset.si));
     if (t.dataset.ad) return goDate(t.dataset.ad);
+    if (t.dataset.act === "jump") { e.preventDefault(); return jumpTo(Number(t.dataset.to), Number(t.dataset.pi), Number(t.dataset.ii)); }
     if (t.dataset.go != null && t.dataset.go !== "") return show(Number(t.dataset.go), true);
-    if (t.dataset.pi != null) return pick(Number(t.dataset.pi), Number(t.dataset.ii));
+    if (t.dataset.pi != null) return pick(Number(t.dataset.pi), Number(t.dataset.ii), t.classList.contains("cont"));
     switch (t.dataset.act) {
+      case "fullstory": st.cv = false; paintClip(); { const c = document.getElementById("ep-clip"); if (c) c.scrollTop = 0; } return;
       case "pg-": return show(st.page - 1, true);
       case "pg+": return show(st.page + 1, true);
       case "day": { const d = t.dataset.d; const u = new URL(location.href); u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + (d ? "?d=" + encodeURIComponent(d) : "")); load(d || ""); window.scrollTo({ top: 0 }); return; }
@@ -466,7 +482,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") { closeOv(); const c = document.getElementById("ep-clip"); if (c) c.classList.remove("open"); return; }
     const t = e.target;
-    if ((e.key === "Enter" || e.key === " ") && t && t.matches && t.matches(".ep-bk,.ep-q,.ep-th")) { e.preventDefault(); if (t.dataset.go != null && t.dataset.go !== "") show(Number(t.dataset.go), true); else pick(Number(t.dataset.pi), Number(t.dataset.ii)); return; }
+    if ((e.key === "Enter" || e.key === " ") && t && t.matches && t.matches(".ep-bk,.ep-q,.ep-th,.ep-jump")) { e.preventDefault(); if (t.dataset.act === "jump") jumpTo(Number(t.dataset.to), Number(t.dataset.pi), Number(t.dataset.ii)); else if (t.dataset.go != null && t.dataset.go !== "") show(Number(t.dataset.go), true); else pick(Number(t.dataset.pi), Number(t.dataset.ii)); return; }
     if (!st.ed || (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === "ArrowLeft") show(st.page - 1, true); else if (e.key === "ArrowRight") show(st.page + 1, true);
   });
