@@ -39,10 +39,10 @@ window.VOSB_ADMIN_EPAPER = function (X) {
         ${t ? `<p>${statePill(t)} &nbsp; ${esc(String(t.stories))} stories${t.n ? " · issue " + esc(String(t.n)) : ""}</p>
           <div class="acts" style="display:flex;gap:10px;flex-wrap:wrap"><a class="b b-orange" href="#/epaper/${esc(t.id)}">Review &amp; edit today's issue</a>
           ${t.status === "live" ? `<button class="b b-line" data-act="unlive" data-id="${esc(t.id)}">Take down</button>` : `<button class="b b-line" data-act="live" data-id="${esc(t.id)}">Go live now</button>`}</div>`
-          : `<p class="muted">Today's issue has not been built yet. It is built automatically from 6:00 am (Dhaka) and goes live at 6:30 am unless you put it on hold.</p>
+          : `<p class="muted">Today's issue has not been built yet. It is built automatically at 7:00 am (Dhaka) and goes live at 8:00 am unless you put it on hold.</p>
           <button class="b b-orange" data-act="build" data-d="${esc(today)}">Build today's issue now</button>`}
         ${t && t.status === "live" ? `<p>${filesPill(t)} &nbsp; ${t.announced ? `<span class="pill live">Members told ✓</span>` : `<span class="pill draft">Not announced</span>`}</p>` : ""}
-        <p class="hint muted" style="margin-top:14px">How it works: every morning the desk picks the best stories into 8 pages. A draft goes live by itself at 6:30 am unless it is on hold. Open an issue to change pages or stories.</p>
+        <p class="hint muted" style="margin-top:14px">How it works: every morning the desk picks the best stories into 8 pages. A draft goes live by itself at 8:00 am unless it is on hold. Open an issue to change pages or stories.</p>
       </div>
       <div class="card"><h2 style="margin-top:0">When an issue goes live</h2>
         <label class="chk" style="display:flex;gap:8px;align-items:center;margin:8px 0"><input type="checkbox" id="ep-cpush" ${cfg.push !== false ? "checked" : ""}> Send a push notification to everyone who allowed notifications</label>
@@ -103,7 +103,7 @@ window.VOSB_ADMIN_EPAPER = function (X) {
     function draw() {
       const live = st.ed.status === "live";
       view.innerHTML = `<div class="page-h"><h1>${esc(dayLabel(st.ed.date))}</h1><a class="b b-line" href="#/epaper">← All issues</a></div>
-        <div class="card"><p>${live ? `<span class="pill live">Live</span>` : st.hold ? `<span class="pill top">On hold</span>` : `<span class="pill sched">Draft · goes live automatically at 6:30 am</span>`}
+        <div class="card"><p>${live ? `<span class="pill live">Live</span>` : st.hold ? `<span class="pill top">On hold</span>` : `<span class="pill sched">Draft · goes live automatically at 8:00 am</span>`}
           ${st.ed.issue_no ? ` &nbsp; Issue ${esc(String(st.ed.issue_no))}` : ` &nbsp; <span class="muted">Issue ${esc(String(st.ed.next_issue || ""))} when it goes live</span>`}</p>
           <label class="chk" style="display:flex;gap:8px;align-items:center;margin:8px 0"><input type="checkbox" id="ep-hold" ${st.hold ? "checked" : ""}> Don't go live automatically (I will press “Go live” myself)</label>
           <div class="acts" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">

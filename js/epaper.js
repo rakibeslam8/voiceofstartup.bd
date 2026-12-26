@@ -82,17 +82,25 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     if (a.kind === "image") return `<a class="ep-ad" ${attrs} aria-label="${esc(a.headline || "বিজ্ঞাপন")}"><small>বিজ্ঞাপন</small><img src="${esc(safeImg(a.image_url))}" alt="${esc(a.headline || "বিজ্ঞাপন")}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`;
     return `<a class="ep-ad t" ${attrs}><small>বিজ্ঞাপন</small><b>${esc(a.headline)}</b>${a.body ? `<span>${esc(a.body)}</span>` : ""}<em>${esc(a.cta || "বিস্তারিত দেখুন")} →</em></a>`;
   }
-  const BAND_PAGES = [0, 3, 7, 1, 4, 2, 5, 6];   // front page first, then 4, last, 2 …; two ads per page
+  const BAND_ORDER = [0, 3, 5, 7, 1, 2, 4, 6];   // pages (0 = front page) that get an ad first when the admin has not chosen a page: 1, 4, 6, 8, 2, 3, 5, 7
+  /* up to 8 live ads. An ad with a page chosen in Admin -> Ads goes there (two on one page share it); the others are spread over the pages
+     one per page in BAND_ORDER, a second one only when every page already has one. A page without an ad keeps all its room for news. */
   function assignAds(np) {
-    const live = ADS.filter(adLive); ADP = Array.from({ length: np }, () => []);
-    for (let k = 0; k < BAND_PAGES.length; k++) { const pair = live.slice(2 * k, 2 * k + 2); if (!pair.length) break; if (BAND_PAGES[k] < np) ADP[BAND_PAGES[k]] = pair; }
+    const live = ADS.filter(adLive).slice(0, 8); ADP = Array.from({ length: np }, () => []);
+    const auto = [];
+    live.forEach((a) => { const k = Number(a.epaper_page) - 1; if (k >= 0 && k < np && ADP[k].length < 2) ADP[k].push(a); else auto.push(a); });
+    auto.forEach((a) => {
+      const order = BAND_ORDER.filter((k) => k < np);
+      const k = order.find((x) => !ADP[x].length) ?? order.find((x) => ADP[x].length < 2);
+      if (k !== undefined) ADP[k].push(a);
+    });
   }
   const seenAd = new Set();
   const adPost = (fn, id) => { if (IS_PDF || !/^[0-9a-f-]{36}$/i.test(id || "")) return; try { fetch(base + "/rest/v1/rpc/" + fn, { method: "POST", keepalive: true, headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey, "Content-Type": "application/json" }, body: JSON.stringify({ p_id: id }) }).catch(() => {}); } catch (e) {} };
   function trackAds(pi) { (ADP[pi] || []).forEach((a) => { if (!seenAd.has(a.id)) { seenAd.add(a.id); adPost("ad_impression", a.id); } }); }
   async function loadAds() {
     try {
-      const r = await fetch(base + "/rest/v1/ads?select=id,kind,image_url,link_url,headline,body,cta,lang,priority,start_at,end_at&placement=eq.epaper&order=priority.desc&limit=16", { headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey } });
+      const r = await fetch(base + "/rest/v1/ads?select=id,kind,image_url,link_url,headline,body,cta,lang,priority,start_at,end_at,epaper_page&placement=eq.epaper&order=priority.desc&limit=16", { headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey } });
       if (r.ok) { const j = await r.json(); if (Array.isArray(j)) ADS = j; }
     } catch (e) {}
   }

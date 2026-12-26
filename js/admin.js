@@ -1717,7 +1717,7 @@
     in_article:    { t: "Inside articles", icon: "📖", d: "Between paragraphs of an article (after the 3rd block; long articles get a second one). Never right after a heading.", size: "Best size: 800 × 450 px" },
     after_article: { t: "After the article (below share buttons)", icon: "⬇️", d: "At the end of every article, after the share buttons — readers see it when they finish.", size: "Best size: 970 × 250 px" },
     footer:        { t: "Footer banner — every page", icon: "🔚", d: "A banner above the footer on every page.", size: "Best size: 970 × 250 px" },
-    epaper:        { t: "E-paper — bottom of every page", icon: "🗞️", d: "In the e-paper (and in its PDF and page pictures): a box at the bottom of each of the 8 pages. If you run several e-paper ads, they take turns page by page.", size: "Best size: 800 × 300 px (wide) or a text ad" },
+    epaper:        { t: "E-paper — banner at the bottom of a page", icon: "🗞️", d: "In the e-paper (and in its PDF and page pictures): a banner at the bottom of a page, like a newspaper ad. You can run up to 8 e-paper ads. Pick the page below, or leave it on Automatic and the ads are spread over the pages (page 1, 4, 6, 8, 2 …). A page with no ad uses that space for more news. Two ads on the same page share it side by side.", size: "Best size: 2000 × 420 px (wide banner, printed 1000 × 210 on the page). Two ads on one page print about 495 × 290 each, so the picture sits inside the box with blank edges." },
   };
   let ads = [], adsLoaded = false;
   /* Central Trash: other admin modules call these. binOk() = "the trash bin is set up in the database" (so delete texts can say "moved to Trash");
@@ -1762,7 +1762,7 @@
         <div class="row" data-id="${a.id}">
           <div class="th">${a.kind === "image" && a.image_url ? `<img src="${esc(a.image_url)}" alt="" loading="lazy">` : "📣"}</div>
           <div class="ti"><h3>${esc(a.name)}</h3>
-            <div class="meta">${adPill(a)}<span>${PLACES[a.placement].icon} ${esc(PLACES[a.placement].t)}</span><span>${a.lang === "all" ? "All languages" : a.lang === "bn" ? "বাংলা only" : "English only"}</span>
+            <div class="meta">${adPill(a)}<span>${PLACES[a.placement].icon} ${esc(PLACES[a.placement].t)}${a.placement === "epaper" ? (a.epaper_page ? " · page " + a.epaper_page : " · automatic page") : ""}</span><span>${a.lang === "all" ? "All languages" : a.lang === "bn" ? "বাংলা only" : "English only"}</span>
               <span>👁 <span class="stat">${fmtN(a.impressions)}</span> shown</span><span>🖱 <span class="stat">${fmtN(a.clicks)}</span> clicks</span><span>CTR <span class="stat">${ctr(a)}</span></span>
               ${a.start_at || a.end_at ? `<span>🗓 ${a.start_at ? esc(fmtD(a.start_at)) : "now"} → ${a.end_at ? esc(fmtD(a.end_at)) : "no end"}</span>` : ""}</div></div>
           <div class="acts"><a class="b b-line b-sm" href="#/ads/${a.id}">Edit</a>
@@ -1809,7 +1809,7 @@
   }
   async function viewAdEditor(view, idOrNew) {
     const isNew = idOrNew === "new";
-    let a = { name: "", placement: "popup", kind: "image", image_url: "", link_url: "", headline: "", body: "", cta: "", lang: "all", category: "", is_active: true, start_at: "", end_at: "", priority: 5, freq_hours: 12 };
+    let a = { name: "", placement: "popup", kind: "image", image_url: "", link_url: "", headline: "", body: "", cta: "", lang: "all", category: "", is_active: true, start_at: "", end_at: "", priority: 5, freq_hours: 12, epaper_page: null };
     if (!isNew) {
       view.innerHTML = `<div class="card"><p class="muted">Loading…</p></div>`;
       const { data, error } = await sb.from("ads").select("*").eq("id", idOrNew).maybeSingle();
@@ -1825,6 +1825,7 @@
         <div class="card">
           <div class="fld"><label for="a-name">Ad name <span class="hint">(only you see this)</span></label><input class="inp" id="a-name" maxlength="80" placeholder="e.g. Summit sponsor — November"></div>
           <div class="fld"><label for="a-place">Where should it appear?</label><select class="sel" id="a-place">${Object.keys(PLACES).map((k) => `<option value="${k}">${PLACES[k].icon} ${esc(PLACES[k].t)}</option>`).join("")}</select><span class="hint" id="a-place-h"></span></div>
+          <div class="fld" id="a-epage-box" hidden><label for="a-epage">Which e-paper page?</label><select class="sel" id="a-epage"><option value="">Automatic (spread over the pages)</option>${[1, 2, 3, 4, 5, 6, 7, 8].map((n) => `<option value="${n}">Page ${n}</option>`).join("")}</select><span class="hint">Page 1 is the front page. Two ads on the same page share it.</span></div>
           <div class="fld"><label>Ad type</label><div class="seg" id="a-kind"><button type="button" data-k="image">🖼 Image</button><button type="button" data-k="text">📝 Text</button></div></div>
           <div id="a-img-box" class="fld"><label>Ad image</label><div class="cover-box" id="a-cover"></div><span class="hint" id="a-size"></span></div>
           <div class="fld"><label for="a-head">Headline <span class="hint" id="a-head-h"></span></label><input class="inp" id="a-head" maxlength="90"></div>
@@ -1852,13 +1853,14 @@
       a.cta = $a("a-cta").value.trim(); a.link_url = $a("a-link").value.trim(); a.lang = $a("a-lang").value; a.category = $a("a-cat").value;
       a.is_active = $a("a-active").checked; a.start_at = $a("a-start").value; a.end_at = $a("a-end").value;
       a.priority = Math.min(10, Math.max(1, parseInt($a("a-pri").value, 10) || 5)); a.freq_hours = +$a("a-freq").value;
+      a.epaper_page = a.placement === "epaper" ? (parseInt($a("a-epage").value, 10) || null) : null;
     };
     const sync = () => {
       const pl = PLACES[a.placement];
       $a("a-place-h").textContent = pl.d; $a("a-size").textContent = pl.size;
       $$("#a-kind button").forEach((b) => b.classList.toggle("on", b.dataset.k === a.kind));
       $a("a-img-box").hidden = a.kind !== "image"; $a("a-text-box").hidden = a.kind !== "text";
-      $a("a-freq-box").hidden = a.placement !== "popup";
+      $a("a-freq-box").hidden = a.placement !== "popup"; $a("a-epage-box").hidden = a.placement !== "epaper";
       $a("a-head-h").textContent = a.kind === "image" ? "(optional — used as the image description)" : "(required)";
       $a("a-prev").innerHTML = adPreview(a);
       $a("a-pill").innerHTML = isNew && !a.id ? `<span class="pill draft">NEW</span>` : adPill(Object.assign({}, a, { start_at: a.start_at ? fromLocalInput(a.start_at) : null, end_at: a.end_at ? fromLocalInput(a.end_at) : null }));
@@ -1884,10 +1886,10 @@
 
     $a("a-name").value = a.name; $a("a-place").value = a.placement; $a("a-head").value = a.headline; $a("a-body").value = a.body; $a("a-cta").value = a.cta;
     $a("a-link").value = a.link_url; $a("a-lang").value = a.lang; $a("a-cat").value = a.category; $a("a-active").checked = a.is_active;
-    $a("a-start").value = a.start_at; $a("a-end").value = a.end_at; $a("a-pri").value = a.priority; $a("a-freq").value = String(a.freq_hours);
+    $a("a-start").value = a.start_at; $a("a-end").value = a.end_at; $a("a-pri").value = a.priority; $a("a-freq").value = String(a.freq_hours); $a("a-epage").value = a.epaper_page ? String(a.epaper_page) : "";
     if (![...$a("a-freq").options].some((o) => o.value === String(a.freq_hours))) $a("a-freq").insertAdjacentHTML("beforeend", `<option value="${a.freq_hours}">Once every ${a.freq_hours} hours</option>`), $a("a-freq").value = String(a.freq_hours);
     $("#a-kind").onclick = (e) => { const b = e.target.closest("[data-k]"); if (!b) return; read(); a.kind = b.dataset.k; sync(); };
-    ["a-name", "a-place", "a-head", "a-body", "a-cta", "a-link", "a-lang", "a-cat", "a-active", "a-start", "a-end", "a-pri", "a-freq"].forEach((id) => { $a(id).addEventListener("input", () => { read(); sync(); }); $a(id).addEventListener("change", () => { read(); sync(); }); });
+    ["a-name", "a-place", "a-head", "a-body", "a-cta", "a-link", "a-lang", "a-cat", "a-active", "a-start", "a-end", "a-pri", "a-freq", "a-epage"].forEach((id) => { $a(id).addEventListener("input", () => { read(); sync(); }); $a(id).addEventListener("change", () => { read(); sync(); }); });
     cover(); sync();
 
     $a("a-save").onclick = async () => {
@@ -1899,7 +1901,7 @@
       if (a.kind === "text" && !a.headline) return toast("Write a headline for the text ad", "err");
       if (a.start_at && a.end_at && fromLocalInput(a.end_at) <= fromLocalInput(a.start_at)) return toast("The end must be after the start", "err");
       const row = { name: a.name, placement: a.placement, kind: a.kind, image_url: a.kind === "image" ? a.image_url : (a.image_url || null), link_url: a.link_url, headline: a.headline, body: a.kind === "text" ? a.body : "", cta: a.kind === "text" ? a.cta : "",
-        lang: a.lang, category: a.category || null, is_active: a.is_active, start_at: a.start_at ? fromLocalInput(a.start_at) : null, end_at: a.end_at ? fromLocalInput(a.end_at) : null, priority: a.priority, freq_hours: a.freq_hours };
+        lang: a.lang, category: a.category || null, is_active: a.is_active, start_at: a.start_at ? fromLocalInput(a.start_at) : null, end_at: a.end_at ? fromLocalInput(a.end_at) : null, priority: a.priority, freq_hours: a.freq_hours, epaper_page: a.placement === "epaper" ? a.epaper_page : null };
       saving = true; $a("a-save").disabled = true;
       const r = a.id ? await sb.from("ads").update(row).eq("id", a.id).select("id").single() : await sb.from("ads").insert(row).select("id").single();
       saving = false; $a("a-save").disabled = false;
