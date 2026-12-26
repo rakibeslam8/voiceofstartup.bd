@@ -255,10 +255,103 @@ function companyPage(c, shell) {
   return h.replace(/<script src="\/js\/companies\.js[^"]*"><\/script>/, (m) => m);
 }
 
+
+/* ---- e-paper: one plain-text page per issue (headlines + links only) so Google can find every issue; the live paper stays at /epaper ----
+   /edition/<date>   headlines of the 8 pages, each linking to the article on this site.  /edition/   list of all issues.
+   Issues older than 30 days are locked in the paper for guests, but these text pages stay (they only hold headlines and links). */
+const EP_FILES = SB_URL + "/storage/v1/object/public/epaper/";
+async function sbRpc(name, args) {
+  try {
+    const res = await fetch(`${SB_URL}/rest/v1/rpc/${name}`, { method: "POST", headers: { apikey: SB_KEY, Authorization: "Bearer " + SB_KEY, "Content-Type": "application/json" }, body: JSON.stringify(args || {}) });
+    if (!res.ok) return null;
+    return await res.json();
+  } catch (e) { return null; }
+}
+const bnDate = (d) => new Intl.DateTimeFormat("bn-BD", { timeZone: "Asia/Dhaka", weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date(d + "T06:00:00+06:00"));
+const bnNum = (n) => Number(n).toLocaleString("bn-BD");
+function editionShell(shell, o) {
+  let h = shell.replace(/<main>[\s\S]*<\/main>/, () => o.body);
+  h = h.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(o.title)}</title>`)
+    .replace(/<meta name="description" content="[^"]*">/, () => `<meta name="description" content="${esc(o.desc)}">`)
+    .replace(/<meta name="robots" content="[^"]*">/, () => `<meta name="robots" content="index, follow, max-image-preview:large">`)
+    .replace(/<link rel="canonical" href="[^"]*">/, () => `<link rel="canonical" href="${o.url}">`)
+    .replace(/<meta property="og:title" content="[^"]*">/, () => `<meta property="og:title" content="${esc(o.title)}">`)
+    .replace(/<meta property="og:description" content="[^"]*">/, () => `<meta property="og:description" content="${esc(o.desc)}">`)
+    .replace(/<meta property="og:url" content="[^"]*">/, () => `<meta property="og:url" content="${o.url}">`)
+    .replace(/<meta name="twitter:title" content="[^"]*">/, () => `<meta name="twitter:title" content="${esc(o.title)}">`)
+    .replace(/<meta name="twitter:description" content="[^"]*">/, () => `<meta name="twitter:description" content="${esc(o.desc)}">`)
+    .replace(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>\s*/g, "")
+    .replace(/<script src="\/js\/vendor\/qrcode\.js[^"]*"><\/script>\s*/, "")
+    .replace(/<script src="\/js\/epaper\.js[^"]*"><\/script>\s*/, "")
+    .replace('<body data-page="epaper">', '<body data-page="edition">');
+  return h.replace("</head>", () => `  <script type="application/ld+json" id="ld-edition">${JSON.stringify(o.ld).replace(/</g, "\\u003c")}</script>\n</head>`);
+}
+function editionPage(ed, shell) {
+  const d = ed.date, url = `${ORIGIN}/edition/${d}`;
+  const pages = (ed.pages || []).map((p) => ({ n: p.n, name: String(p.name || ""), items: (p.items || []).filter((it) => it && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(it.slug || "") && trim(it.t)) })).filter((p) => p.items.length);
+  const all = pages.flatMap((p) => p.items);
+  const lead = all[0];
+  const title = `ই-পেপার ${bnDate(d)} — ${lead ? clip(lead.t, 60) : "আজকের সংখ্যা"} | VOSB`;
+  const desc = clip(`ভয়েস অব স্টার্টআপ বাংলাদেশ ই-পেপার, ${bnDate(d)}: ` + all.slice(0, 4).map((x) => x.t).join(" · "), 158);
+  const ld = { "@context": "https://schema.org", "@type": "CollectionPage", url, name: `ই-পেপার — ${bnDate(d)}`, inLanguage: "bn", datePublished: d, isPartOf: { "@type": "WebSite", name: "Voice of Startup Bangladesh", url: ORIGIN + "/" },
+    mainEntity: { "@type": "ItemList", numberOfItems: all.length, itemListElement: all.slice(0, 100).map((x, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/read/${x.slug}`, name: clip(x.t, 110) })) } };
+  const sec = pages.map((p) => `<section class="ed-pg"><h2>পাতা ${bnNum(p.n)} · ${esc(p.name)}</h2><ul>${p.items.map((x) => `<li><a href="/read/${x.slug}">${esc(x.t)}</a>${x.s ? ` <span class="ed-src">— ${esc(x.s)}</span>` : ""}</li>`).join("")}</ul></section>`).join("");
+  const pdf = ed.pdf ? `<a class="btn btn-outline" href="${EP_FILES}${d}.pdf" rel="noopener">⬇ পিডিএফ</a>` : "";
+  const body = `<main>
+    <section class="section"><div class="container ed-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/epaper">ই-পেপার</a><span aria-hidden="true">›</span><a href="/edition/">সব সংখ্যা</a><span aria-hidden="true">›</span><span aria-current="page">${esc(d)}</span></nav>
+      <h1>ই-পেপার · ${esc(bnDate(d))}${ed.issue_no ? ` · সংখ্যা ${bnNum(ed.issue_no)}` : ""}</h1>
+      <p class="ed-note">এটি এই সংখ্যার শিরোনামের তালিকা। ছবিসহ পূর্ণ পাতা দেখতে ই-পেপার খুলুন।</p>
+      <p class="ed-acts"><a class="btn btn-orange" href="/epaper?d=${esc(d)}">ই-পেপারে পড়ুন →</a> ${pdf}</p>
+      ${sec}
+      <p class="ed-note"><a href="/edition/">← সব সংখ্যার তালিকা</a></p>
+    </div></section>
+  </main>`;
+  return editionShell(shell, { title, desc, url, ld, body });
+}
+function editionIndex(dates, shell) {
+  const url = `${ORIGIN}/edition/`;
+  const title = "ই-পেপার আর্কাইভ — সব সংখ্যা | Voice of Startup Bangladesh";
+  const desc = "ভয়েস অব স্টার্টআপ বাংলাদেশ ই-পেপারের প্রতিটি সংখ্যার শিরোনামের তালিকা — তারিখ ধরে খুঁজে নিন।";
+  const ld = { "@context": "https://schema.org", "@type": "CollectionPage", url, name: "ই-পেপার আর্কাইভ", inLanguage: "bn", isPartOf: { "@type": "WebSite", name: "Voice of Startup Bangladesh", url: ORIGIN + "/" } };
+  const body = `<main>
+    <section class="section"><div class="container ed-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/epaper">ই-পেপার</a><span aria-hidden="true">›</span><span aria-current="page">সব সংখ্যা</span></nav>
+      <h1>ই-পেপার আর্কাইভ</h1>
+      <p class="ed-note">প্রতিদিনের সংখ্যার শিরোনামের তালিকা। পূর্ণ পাতা দেখতে <a href="/epaper">ই-পেপার</a> খুলুন।</p>
+      <ul class="ed-days">${dates.map((d) => `<li><a href="/edition/${d}">${esc(bnDate(d))}</a></li>`).join("")}</ul>
+    </div></section>
+  </main>`;
+  return editionShell(shell, { title, desc, url, ld, body });
+}
+/* returns the list of issue dates that have a page (new ones are written; old ones are never deleted) */
+async function buildEditions() {
+  const list = await sbRpc("epaper_list", {});
+  if (!Array.isArray(list)) { console.warn("E-paper list not readable — edition pages left as they are."); return null; }
+  const shell = fs.readFileSync(path.join(ROOT, "epaper.html"), "utf8");
+  const dir = path.join(ROOT, "edition");
+  const have = new Set(fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => /^\d{4}-\d{2}-\d{2}\.html$/.test(f)).map((f) => f.slice(0, 10)) : []);
+  const recent = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
+  let n = 0;
+  for (const r of list.slice(0, 40)) {
+    const d = r && r.d;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d || "") || r.lock) continue;
+    if (have.has(d) && d < recent) continue;              // old issue already has its page
+    const ed = await sbRpc("epaper_get", { p_date: d });
+    if (!ed || ed.locked || !Array.isArray(ed.pages) || !ed.pages.length) continue;
+    const html = editionPage({ ...ed, date: d }, shell);
+    if (write(`edition/${d}.html`, html)) n++;
+    have.add(d);
+  }
+  const dates = [...have].sort().reverse();
+  if (dates.length) { if (write("edition/index.html", editionIndex(dates, shell))) n++; }
+  return { dates, changed: n };
+}
+
 /* ---- sitemap + feeds ---- */
 const STATIC = ["/", "/news", "/epaper", "/competition", "/companies", "/list-your-company", ...cats.map((c) => "/" + c.slug), "/about", "/contact", "/careers", "/privacy-policy", "/terms-of-service", "/cookie-policy", "/refund-policy", "/usage-policy", "/editorial-policy"];
 const day = (iso) => String(iso).slice(0, 10);
-function sitemap(posts, companies) {
+function sitemap(posts, companies, editions) {
   const newest = (list) => (list.length ? day(list.reduce((m, p) => ((p.updated_at || p.publish_at) > m ? (p.updated_at || p.publish_at) : m), list[0].updated_at || list[0].publish_at)) : null);
   const urls = [];
   for (const p of STATIC) {
@@ -278,6 +371,10 @@ function sitemap(posts, companies) {
   for (const c of companies || []) {
     const image = c.logo_url ? `\n    <image:image><image:loc>${esc(c.logo_url)}</image:loc></image:image>` : "";
     urls.push(`  <url>\n    <loc>${ORIGIN}/company/${c.slug}</loc>\n    <lastmod>${day(c.published_at || new Date().toISOString())}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>${image}\n  </url>`);
+  }
+  if (editions && editions.length) {
+    urls.push(`  <url>\n    <loc>${ORIGIN}/edition/</loc>\n    <lastmod>${editions[0]}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.5</priority>\n  </url>`);
+    for (const d of editions) urls.push(`  <url>\n    <loc>${ORIGIN}/edition/${d}</loc>\n    <lastmod>${d}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`);
   }
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join("\n")}\n</urlset>\n`;
 }
@@ -371,8 +468,10 @@ function injectHeadlines(posts) {
     const cd = path.join(ROOT, "company");
     if (fs.existsSync(cd)) for (const f of fs.readdirSync(cd)) if (f.endsWith(".html") && !keepCo.has(`company/${f}`)) { fs.unlinkSync(path.join(cd, f)); changed++; }
   }
+  let editions = null;
+  try { const eb = await buildEditions(); if (eb) { editions = eb.dates; changed += eb.changed; } } catch (e) { console.warn("E-paper pages skipped:", e.message); }
   changed += injectHeadlines(posts);
-  if (write("sitemap.xml", sitemap(posts, companies))) changed++;
+  if (write("sitemap.xml", sitemap(posts, companies, editions))) changed++;
   if (write("news-sitemap.xml", newsSitemap(posts))) changed++;
   if (write("feed.xml", feed(posts, "bn"))) changed++;
   if (write("en/feed.xml", feed(posts, "en"))) changed++;

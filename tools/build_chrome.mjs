@@ -145,7 +145,7 @@ function processPage(file, { root }) {
 const STANDALONE = ["admin.html", "restore.html"];
 const rootPages = fs.readdirSync(ROOT).filter((f) => f.endsWith(".html") && ![...STANDALONE, "article.html"].includes(f)).map((f) => path.join(ROOT, f));
 rootPages.forEach((f) => processPage(f, { root: true }));
-for (const d of ["read", "en/read", "company"]) {
+for (const d of ["read", "en/read", "company", "edition"]) {
   const dir = path.join(ROOT, d);
   if (fs.existsSync(dir)) fs.readdirSync(dir).filter((f) => f.endsWith(".html")).forEach((f) => processPage(path.join(dir, f), { root: false }));
 }
@@ -185,7 +185,7 @@ function ensureSecurityMeta(file) {
   if (s !== before) { fs.writeFileSync(file, s); console.log("security meta", path.relative(ROOT, file)); }
 }
 for (const f of fs.readdirSync(ROOT).filter((f) => f.endsWith(".html") && !STANDALONE.includes(f))) ensureSecurityMeta(path.join(ROOT, f));
-for (const d of ["read", "en/read", "company"]) {
+for (const d of ["read", "en/read", "company", "edition"]) {
   const dir = path.join(ROOT, d);
   if (fs.existsSync(dir)) fs.readdirSync(dir).filter((f) => f.endsWith(".html")).forEach((f) => ensureSecurityMeta(path.join(dir, f)));
 }

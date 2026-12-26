@@ -59,7 +59,10 @@
     return res.json();
   }
 
-  const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null };
+  const IS_PDF = new URLSearchParams(location.search).get("pdf") === "1";   // opened by the file job: do not count ad views
+const FILES = base + "/storage/v1/object/public/epaper/";
+const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: null, pend: null };
+  let ADS = [];
   let current = "";   // date being shown
 
   const skeleton = () => `<div class="ep-sk" aria-busy="true" aria-label="লোড হচ্ছে"><i class="h"></i><i></i><i class="m"></i><i></i><i class="m"></i><i></i></div>`;
@@ -93,7 +96,25 @@
     }
     return out.join("");
   }
-  const house = () => `<div class="ep-house"><a href="/list-your-company"><small>ভিওএসবি সেবা</small><b>আপনার কোম্পানি তালিকাভুক্ত করুন</b><span>ভিওএসবি কোম্পানি ডিরেক্টরি · voiceofstartup.bd/list-your-company</span></a><a href="/pr"><small>ভিওএসবি সেবা</small><b>আপনার স্টার্টআপের খবর পৌঁছে দিন হাজারো পাঠকের কাছে</b><span>পিআর ও প্রচার · voiceofstartup.bd/pr</span></a></div>`;
+  const houseListing = `<a href="/list-your-company"><small>ভিওএসবি সেবা</small><b>আপনার কোম্পানি তালিকাভুক্ত করুন</b><span>কোম্পানি ডিরেক্টরি · voiceofstartup.bd/list-your-company</span></a>`;
+  const housePr = `<a href="/pr"><small>ভিওএসবি সেবা</small><b>আপনার স্টার্টআপের খবর পৌঁছে দিন হাজারো পাঠকের কাছে</b><span>পিআর ও প্রচার · voiceofstartup.bd/pr</span></a>`;
+  const adLive = (a) => a && /^https?:\/\//i.test(a.link_url || "") && (a.lang === "all" || a.lang === "bn") && (!a.start_at || new Date(a.start_at) <= new Date()) && (!a.end_at || new Date(a.end_at) > new Date()) && (a.kind === "text" ? !!a.headline : !!safeImg(a.image_url));
+  const adFor = (pi) => { const L = ADS.filter(adLive); return L.length ? L[pi % L.length] : null; };
+  function adBox(a) {
+    const attrs = `class="ep-ad" href="${esc(a.link_url)}" target="_blank" rel="sponsored nofollow noopener" data-adid="${esc(a.id)}"`;
+    if (a.kind === "image") return `<a ${attrs} aria-label="${esc(a.headline || "বিজ্ঞাপন")}"><small>বিজ্ঞাপন</small><img src="${esc(safeImg(a.image_url))}" alt="${esc(a.headline || "বিজ্ঞাপন")}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`;
+    return `<a ${attrs}><small>বিজ্ঞাপন</small><b>${esc(a.headline)}</b>${a.body ? `<span>${esc(a.body)}</span>` : ""}<em>${esc(a.cta || "বিস্তারিত দেখুন")} →</em></a>`;
+  }
+  const house = (pi) => { const a = adFor(pi || 0); return `<div class="ep-house">${a ? adBox(a) : houseListing}${housePr}</div>`; };
+  const seenAd = new Set();
+  const adPost = (fn, id) => { if (IS_PDF || !/^[0-9a-f-]{36}$/i.test(id || "")) return; try { fetch(base + "/rest/v1/rpc/" + fn, { method: "POST", keepalive: true, headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey, "Content-Type": "application/json" }, body: JSON.stringify({ p_id: id }) }).catch(() => {}); } catch (e) {} };
+  function trackAds(pi) { const a = adFor(pi); if (a && !seenAd.has(a.id)) { seenAd.add(a.id); adPost("ad_impression", a.id); } }
+  async function loadAds() {
+    try {
+      const r = await fetch(base + "/rest/v1/ads?select=id,kind,image_url,link_url,headline,body,cta,lang,priority,start_at,end_at&placement=eq.epaper&order=priority.desc&limit=12", { headers: { apikey: S.anonKey, Authorization: "Bearer " + S.anonKey } });
+      if (r.ok) { const j = await r.json(); if (Array.isArray(j)) ADS = j; }
+    } catch (e) {}
+  }
 
   function qrSvg() {
     try {
@@ -128,7 +149,7 @@
       const E = ed.editorial, paras = String(E.body || "").split(/\n{2,}/).map((s) => s.trim()).filter(Boolean);
       body = `<div class="ep-edit"><div class="ep-k">সম্পাদকীয়</div><h3>${esc(E.title)}</h3>${paras.map((s) => `<p>${esc(s).replace(/\n/g, "<br>")}</p>`).join("")}<div class="by">${esc(E.author || "VOSB Team")}</div></div>` + body;
     }
-    return `<section class="ep-page${pi === st.page ? " on" : ""}" data-p="${pi}" aria-label="${esc(pg.name)}">${head}<div class="ep-grid">${body}${house()}</div>
+    return `<section class="ep-page${pi === st.page ? " on" : ""}" data-p="${pi}" aria-label="${esc(pg.name)}">${head}<div class="ep-grid">${body}${house(pi)}</div>
       <div class="ep-foot"><span>সম্পাদক: VOSB Team · editor@voiceofstartup.bd · ঢাকা, বাংলাদেশ · voiceofstartup.bd/epaper</span><span>পৃষ্ঠা ${esc(bn(pi + 1))} / ${esc(bn(total))}</span></div></section>`;
   }
 
@@ -149,7 +170,7 @@
     const nextP = pgNo < ed.pages.length ? pgNo + 1 : 0;
     const cover = it ? safeImg(it.img) : "";
     return `<div class="ep-tools">${nextP ? `<button type="button" class="ep-jump" data-go="${nextP - 1}">পরের পাতা: ${esc(bn(nextP))} →</button>` : `<span class="ep-jump" style="border-color:#c9bea5;color:var(--mut)">শেষের পাতা</span>`}
-      <div class="ep-ico"><button type="button" data-act="copy" aria-label="লিংক কপি">${ICON.link}</button><button type="button" data-act="print" aria-label="প্রিন্ট বা পিডিএফ">${ICON.print}</button><button type="button" data-act="full" aria-label="পূর্ণ পর্দা">${ICON.full}</button>
+      <div class="ep-ico"><button type="button" data-act="copy" aria-label="লিংক কপি">${ICON.link}</button><button type="button" data-act="print" aria-label="প্রিন্ট বা পিডিএফ">${ICON.print}</button><button type="button" data-act="full" aria-label="পূর্ণ পর্দা">${ICON.full}</button>${ed.imgs >= pgNo ? `<button type="button" data-act="img" aria-label="এই পাতা ছবি হিসেবে নামান" title="পাতাটি ছবি হিসেবে নামান"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 9"/></svg></button>` : ""}
       <a href="https://www.facebook.com/sharer/sharer.php?u=${enc}" target="_blank" rel="noopener noreferrer" aria-label="ফেসবুকে শেয়ার"><span class="ep-dot" style="background:#1877f2">f</span></a>
       <a href="https://twitter.com/intent/tweet?url=${enc}&text=${ttl}" target="_blank" rel="noopener noreferrer" aria-label="এক্সে শেয়ার"><span class="ep-dot" style="background:#14110d;font-size:13px">X</span></a>
       <a href="https://wa.me/?text=${ttl}%20${enc}" target="_blank" rel="noopener noreferrer" aria-label="হোয়াটসঅ্যাপে শেয়ার"><span class="ep-dot" style="background:#25d366;font-size:13px">W</span></a></div></div>
@@ -172,7 +193,10 @@
         <span class="ep-date">${esc(longBn(ed.date))}</span>
         <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা">পরের দিন ›</button>
         <button type="button" class="ep-b o" data-act="archive">📅 আর্কাইভ</button>
-        <button type="button" class="ep-b ln" data-act="print">প্রিন্ট / পিডিএফ</button></div>
+        <button type="button" class="ep-b ln" data-act="search">🔍 খুঁজুন</button>
+        ${ed.pdf ? `<a class="ep-b ln" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener">⬇ পিডিএফ</a>` : ""}
+        <button type="button" class="ep-b ln" data-act="print">প্রিন্ট</button>
+        <button type="button" class="ep-b ln" data-act="mail">${st.mail ? "✓ ইমেইলে পাচ্ছেন" : "✉ ইমেইলে ই-পেপার"}</button></div>
       <div class="ep-wrap">
         <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${ed.pages.map((p, i) => `<button type="button" class="ep-th${i === st.page ? " on" : ""}" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(p.name)}"><span class="ti"><i>${esc(bn(i + 1))}</i>${esc(p.name)}<small>${esc(bn((p.items || []).length))}টি খবর</small></span></button>`).join("")}</nav>
         <div class="ep-stage"><button type="button" class="ep-arrow l" data-act="pg-" aria-label="আগের পাতা" ${st.page === 0 ? "disabled" : ""}>‹</button><button type="button" class="ep-arrow r" data-act="pg+" aria-label="পরের পাতা" ${st.page >= np - 1 ? "disabled" : ""}>›</button>
@@ -187,7 +211,7 @@
     root.querySelectorAll(".ep-cell.sel,.ep-q.sel").forEach((e) => e.classList.remove("sel"));
     const l = root.querySelector(".ep-arrow.l"), r = root.querySelector(".ep-arrow.r");
     if (l) l.disabled = st.page === 0; if (r) r.disabled = st.page >= st.ed.pages.length - 1;
-    paintClip(); urlSync();
+    paintClip(); urlSync(); trackAds(st.page);
     if (scroll) { const s = document.getElementById("ep-sheet"); if (s) { const y = s.getBoundingClientRect().top + window.scrollY - 70; if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" }); } }
   }
   function pick(pi, ii) {
@@ -218,7 +242,11 @@
       const want = Number(new URLSearchParams(location.search).get("p")) || 1;
       st.page = Math.min(Math.max(want - 1, 0), ed.pages.length - 1); st.sel = null;
       document.title = "ই-পেপার · " + longBn(ed.date) + " | Voice of Startup Bangladesh";
-      paint(); urlSync();
+      if (!ADS.length && !st.adsTried) { st.adsTried = true; await loadAds(); }
+      if (st.mail === null) mailStatus();
+      if (st.pend) { st.page = Math.min(st.pend[0], ed.pages.length - 1); }
+      paint(); urlSync(); trackAds(st.page);
+      if (st.pend) { const [pp, ii] = st.pend; st.pend = null; if (ed.pages[pp] && ed.pages[pp].items[ii]) pick(pp, ii); }
     } catch (e) {
       root.innerHTML = stateBox("ই-পেপার খোলা যায়নি", "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।", `<button type="button" class="ep-b o" data-act="retry">আবার চেষ্টা করুন</button>`);
     }
@@ -247,7 +275,8 @@
     document.querySelector("#ep-ov .ep-dlg").innerHTML = `<button type="button" class="cx" data-act="closeov" aria-label="বন্ধ করুন">✕</button><h2>আর্কাইভ</h2>
       <p class="s">তারিখ বেছে নিন। শেষ ৩০ দিনের সংখ্যা সবার জন্য খোলা${guest ? "; পুরোনো সংখ্যা (🔒) পড়তে বিনামূল্যে লগইন করুন" : ""}।</p>
       <div class="ep-mon"><button type="button" class="ep-sm" data-act="mon-" ${cur <= lo ? "disabled" : ""} aria-label="আগের মাস">‹</button><span>${esc(MONTHS[m - 1])} ${esc(bn(y))}</span><button type="button" class="ep-sm" data-act="mon+" ${cur >= hi ? "disabled" : ""} aria-label="পরের মাস">›</button></div>
-      <div class="ep-cal">${["র", "সো", "ম", "বু", "বৃ", "শু", "শ"].map((w) => `<span class="w">${w}</span>`).join("")}${cells}</div>`;
+      <div class="ep-cal">${["র", "সো", "ম", "বু", "বৃ", "শু", "শ"].map((w) => `<span class="w">${w}</span>`).join("")}${cells}</div>
+      <p class="s" style="margin:14px 0 0"><a href="/edition/" style="color:var(--orgd);font-weight:700">সব সংখ্যার তালিকা (টেক্সট) →</a></p>`;
   }
   const closeOv = () => { const ov = document.getElementById("ep-ov"); if (ov) ov.classList.remove("on"); };
   function goDate(d) {
@@ -262,6 +291,61 @@
     if (!A || !A.requireLogin) { location.href = "/account"; return; }
     const u = await A.requireLogin("পুরোনো সংখ্যা পড়তে লগইন করুন", "Sign in to read older issues");
     if (u) { st.list = null; load(d || current); }
+  }
+
+  /* ---- search (this issue at once, all issues through the database) ---- */
+  const norm = (s) => String(s || "").toLowerCase();
+  let searchT = 0, searchSeq = 0;
+  function openSearch() {
+    const ov = document.getElementById("ep-ov"); ov.classList.add("on");
+    ov.querySelector(".ep-dlg").innerHTML = `<button type="button" class="cx" data-act="closeov" aria-label="বন্ধ করুন">✕</button><h2>খুঁজুন</h2>
+      <p class="s">শিরোনাম বা খবরের শব্দ লিখুন। প্রথমে এই সংখ্যায়, তারপর সব সংখ্যায় খোঁজা হবে।</p>
+      <input class="ep-in" id="ep-q" type="search" maxlength="60" placeholder="যেমন: ফান্ডিং, বিকাশ, আইপিও" autocomplete="off" aria-label="খোঁজার শব্দ">
+      <div id="ep-res" class="ep-res" aria-live="polite"></div>`;
+    const inp = document.getElementById("ep-q"); inp.focus();
+    inp.addEventListener("input", () => { clearTimeout(searchT); searchT = setTimeout(() => runSearch(inp.value.trim()), 350); });
+  }
+  async function runSearch(q) {
+    const box = document.getElementById("ep-res"); if (!box) return;
+    const seq = ++searchSeq;
+    if (q.length < 2) { box.innerHTML = ""; return; }
+    const nq = norm(q), here = [];
+    if (st.ed) st.ed.pages.forEach((p, pi) => (p.items || []).forEach((it, ii) => { if (norm(it.t).includes(nq) || norm(it.x).includes(nq)) here.push({ pi, ii, t: it.t, s: it.s }); }));
+    const row = (attrs, t, meta) => `<button type="button" class="ep-hit" ${attrs}><b>${esc(t)}</b><span>${esc(meta)}</span></button>`;
+    const part1 = `<h3>এই সংখ্যায়${here.length ? " (" + esc(bn(here.length)) + ")" : ""}</h3>` + (here.length ? here.slice(0, 20).map((o) => row(`data-sp="${o.pi}" data-si="${o.ii}"`, o.t, "পাতা " + bn(o.pi + 1) + " · " + srcName(o.s))).join("") : `<p class="s">এই সংখ্যায় কিছু পাওয়া যায়নি।</p>`);
+    box.innerHTML = part1 + `<h3>সব সংখ্যায়</h3><p class="s">খুঁজছি…</p>`;
+    try {
+      const r = await rpc("epaper_search", { p_q: q });
+      if (seq !== searchSeq) return;
+      const rest = (r || []).filter((x) => !(st.ed && x.d === st.ed.date));
+      box.innerHTML = part1 + `<h3>অন্য সংখ্যায়${rest.length ? " (" + esc(bn(rest.length)) + ")" : ""}</h3>` + (rest.length ? rest.map((x) => row(`data-sd="${esc(x.d)}" data-sp="${Number(x.p) - 1}" data-si="${Number(x.i)}"`, x.t, longBn(x.d) + " · পাতা " + bn(x.p) + " · " + srcName(x.s))).join("") : `<p class="s">অন্য সংখ্যায় কিছু পাওয়া যায়নি।</p>`);
+    } catch (e) { if (seq === searchSeq) box.innerHTML = part1 + `<p class="s">সব সংখ্যায় খোঁজা এখন যাচ্ছে না। একটু পরে আবার চেষ্টা করুন।</p>`; }
+  }
+  function openHit(d, pi, ii) {
+    closeOv();
+    if (d && st.ed && d !== st.ed.date) { st.pend = [pi, ii]; const u = new URL(location.href); u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + "?d=" + encodeURIComponent(d)); load(d); window.scrollTo({ top: 0 }); return; }
+    show(pi, true); pick(pi, ii);
+  }
+
+  /* ---- e-mail edition (members who ask for it) ---- */
+  async function mailStatus() { const A = window.VOSB_AUTH; if (!(A && A.isIn && A.isIn())) { st.mail = false; return; } try { st.mail = !!(await rpc("epaper_mail_get", {})); } catch (e) { st.mail = false; } const b = root.querySelector('[data-act="mail"]'); if (b) b.textContent = st.mail ? "✓ ইমেইলে পাচ্ছেন" : "✉ ইমেইলে ই-পেপার"; }
+  async function toggleMail() {
+    const A = window.VOSB_AUTH;
+    if (!(A && A.isIn && A.isIn())) { const u = A && A.requireLogin ? await A.requireLogin("ইমেইলে ই-পেপার পেতে লগইন করুন", "Sign in to get the e-paper by e-mail") : null; if (!u) return; await mailStatus(); }
+    try {
+      const on = !st.mail; st.mail = !!(await rpc("epaper_mail_set", { p_on: on }));
+      const b = root.querySelector('[data-act="mail"]'); if (b) b.textContent = st.mail ? "✓ ইমেইলে পাচ্ছেন" : "✉ ইমেইলে ই-পেপার";
+      toast(st.mail ? "প্রতিদিন সকালে ই-পেপার ইমেইলে পাবেন" : "ইমেইল বন্ধ করা হয়েছে");
+    } catch (e) { toast("এখন হচ্ছে না, একটু পরে চেষ্টা করুন"); }
+  }
+
+  /* ---- one page as a picture ---- */
+  async function saveImage() {
+    const ed = st.ed, n = st.page + 1, url = FILES + ed.date + "-p" + n + ".jpg", name = "voice-of-startup-" + ed.date + "-page-" + n + ".jpg";
+    try {
+      const r = await fetch(url); if (!r.ok) throw new Error("x");
+      const a = document.createElement("a"); a.href = URL.createObjectURL(await r.blob()); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    } catch (e) { window.open(url, "_blank", "noopener"); }
   }
 
   /* ---- speech (browser built-in, free) ---- */
@@ -289,7 +373,9 @@
     try { await navigator.clipboard.writeText(url); toast("লিংক কপি হয়েছে"); } catch (e) { window.prompt("লিংক কপি করুন", url); }
   }
   document.addEventListener("click", (e) => {
-    const t = e.target.closest("[data-act],[data-go],[data-pi],[data-ad]"); if (!t || !root.contains(t) && !t.closest("#ep-ov")) return;
+    const ad = e.target.closest("[data-adid]"); if (ad) { adPost("ad_click", ad.dataset.adid); return; }
+    const t = e.target.closest("[data-act],[data-go],[data-pi],[data-ad],[data-sp]"); if (!t || !root.contains(t) && !t.closest("#ep-ov")) return;
+    if (t.dataset.sp != null) return openHit(t.dataset.sd || "", Number(t.dataset.sp), Number(t.dataset.si));
     if (t.dataset.ad) return goDate(t.dataset.ad);
     if (t.dataset.go != null && t.dataset.go !== "") return show(Number(t.dataset.go), true);
     if (t.dataset.pi != null) return pick(Number(t.dataset.pi), Number(t.dataset.ii));
@@ -298,6 +384,9 @@
       case "pg+": return show(st.page + 1, true);
       case "day": { const d = t.dataset.d; const u = new URL(location.href); u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + (d ? "?d=" + encodeURIComponent(d) : "")); load(d || ""); window.scrollTo({ top: 0 }); return; }
       case "archive": return openArchive();
+      case "search": return openSearch();
+      case "mail": return toggleMail();
+      case "img": return saveImage();
       case "closeov": return closeOv();
       case "mon-": st.cal.m--; if (st.cal.m < 1) { st.cal.m = 12; st.cal.y--; } return drawCal();
       case "mon+": st.cal.m++; if (st.cal.m > 12) { st.cal.m = 1; st.cal.y++; } return drawCal();
@@ -323,7 +412,7 @@
   ovEl.addEventListener("click", (e) => { if (e.target === ovEl) closeOv(); });
   document.body.appendChild(ovEl);
   /* signed in / out: reload so the 30-day rule is applied for the new state */
-  const hookAuth = () => { try { if (window.VOSB_AUTH && window.VOSB_AUTH.onChange) { let first = true; window.VOSB_AUTH.onChange(() => { if (first) { first = false; return; } st.list = null; load(current || ""); }); return true; } } catch (e) {} return false; };
+  const hookAuth = () => { try { if (window.VOSB_AUTH && window.VOSB_AUTH.onChange) { let first = true; window.VOSB_AUTH.onChange(() => { if (first) { first = false; return; } st.list = null; st.mail = null; load(current || ""); }); return true; } } catch (e) {} return false; };
   if (!hookAuth()) { let n = 0; const iv = setInterval(() => { if (hookAuth() || ++n > 20) clearInterval(iv); }, 400); }
 
   const q = new URLSearchParams(location.search), d0 = q.get("d");

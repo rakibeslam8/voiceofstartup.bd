@@ -24,12 +24,14 @@ window.VOSB_ADMIN_EPAPER = function (X) {
   const errorCard = (e) => `<div class="card"><div class="msg err">${esc(errMsg(e))}</div></div>`;
   const statePill = (r) => r.status === "live" ? `<span class="pill live">Live</span>` : r.hold ? `<span class="pill top">On hold</span>` : `<span class="pill sched">Draft · goes live automatically</span>`;
 
+  const filesPill = (r) => r.status !== "live" ? "" : r.pdf && r.imgs >= 8 ? `<span class="pill live">PDF + pictures ready</span>` : `<span class="pill sched">PDF being made (≈ 20 min)</span>`;
+
   /* ============================== list ============================== */
   async function viewList(view) {
     view.innerHTML = `<div class="page-h"><h1>E-paper</h1><a class="b b-line" href="/epaper" target="_blank" rel="noopener">Open public page ↗</a></div>${loadingCard()}`;
     let o;
     try { o = await rpc("admin_epaper_overview"); } catch (e) { view.innerHTML = `<div class="page-h"><h1>E-paper</h1></div>${errorCard(e)}`; return; }
-    const rows = (o && o.rows) || [], today = (o && o.today) || "";
+    const rows = (o && o.rows) || [], today = (o && o.today) || "", cfg = (o && o.cfg) || {};
     const t = rows.find((r) => r.d === today);
     view.innerHTML = `<div class="page-h"><h1>E-paper</h1><a class="b b-line" href="/epaper" target="_blank" rel="noopener">Open public page ↗</a></div>
       <div class="card">
@@ -39,15 +41,25 @@ window.VOSB_ADMIN_EPAPER = function (X) {
           ${t.status === "live" ? `<button class="b b-line" data-act="unlive" data-id="${esc(t.id)}">Take down</button>` : `<button class="b b-line" data-act="live" data-id="${esc(t.id)}">Go live now</button>`}</div>`
           : `<p class="muted">Today's issue has not been built yet. It is built automatically from 6:00 am (Dhaka) and goes live at 6:30 am unless you put it on hold.</p>
           <button class="b b-orange" data-act="build" data-d="${esc(today)}">Build today's issue now</button>`}
+        ${t && t.status === "live" ? `<p>${filesPill(t)} &nbsp; ${t.announced ? `<span class="pill live">Members told ✓</span>` : `<span class="pill draft">Not announced</span>`}</p>` : ""}
         <p class="hint muted" style="margin-top:14px">How it works: every morning the desk picks the best stories into 8 pages. A draft goes live by itself at 6:30 am unless it is on hold. Open an issue to change pages or stories.</p>
       </div>
+      <div class="card"><h2 style="margin-top:0">When an issue goes live</h2>
+        <label class="chk" style="display:flex;gap:8px;align-items:center;margin:8px 0"><input type="checkbox" id="ep-cpush" ${cfg.push !== false ? "checked" : ""}> Send a push notification to everyone who allowed notifications</label>
+        <label class="chk" style="display:flex;gap:8px;align-items:center;margin:8px 0"><input type="checkbox" id="ep-cmail" ${cfg.mail !== false ? "checked" : ""}> E-mail the issue to members who asked for it (${esc(String(o.mail_members || 0))} member${Number(o.mail_members) === 1 ? "" : "s"} so far)</label>
+        <p class="hint muted">Only today's issue is announced, and only once. Members choose the e-mail themselves with the “ইমেইলে ই-পেপার” button on the public page, so no one gets mail they did not ask for.</p></div>
       <div class="card"><h2 style="margin-top:0">Build an older issue</h2>
         <div class="fld"><label for="ep-bd">Date</label><input class="inp" id="ep-bd" type="date" max="${esc(today)}" value="${esc(today)}"></div>
         <button class="b b-line" data-act="build-pick">Build for this date</button>
         <p class="hint muted">Uses the stories published on that day. If an issue already exists for the date, it is kept unless you rebuild it from its edit page.</p></div>
       <div class="card"><h2 style="margin-top:0">All issues</h2>
-        ${rows.length ? `<div class="ml-rows">${rows.map((r) => `<a class="ml-row" href="#/epaper/${esc(r.id)}"><span><b>${esc(dayLabel(r.d))}</b><br><span class="muted">${r.n ? "Issue " + esc(String(r.n)) + " · " : ""}${esc(String(r.stories))} stories</span></span><span>${statePill(r)}</span></a>`).join("")}</div>` : `<p class="muted">No issues yet.</p>`}
+        ${rows.length ? `<div class="ml-rows">${rows.map((r) => `<a class="ml-row" href="#/epaper/${esc(r.id)}"><span><b>${esc(dayLabel(r.d))}</b><br><span class="muted">${r.n ? "Issue " + esc(String(r.n)) + " · " : ""}${esc(String(r.stories))} stories</span></span><span>${statePill(r)} ${filesPill(r)}</span></a>`).join("")}</div>` : `<p class="muted">No issues yet.</p>`}
       </div>`;
+    view.onchange = (e) => {
+      if (e.target.id !== "ep-cpush" && e.target.id !== "ep-cmail") return;
+      const push = ($("#ep-cpush", view) || {}).checked, mail = ($("#ep-cmail", view) || {}).checked;
+      busy(null, async () => { await rpc("admin_epaper_cfg_set", { p_push: !!push, p_mail: !!mail }); toast("Saved ✓", "ok"); });
+    };
     view.onclick = async (e) => {
       const b = e.target.closest("[data-act]"); if (!b) return;
       const act = b.dataset.act;

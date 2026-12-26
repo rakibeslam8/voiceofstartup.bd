@@ -1717,6 +1717,7 @@
     in_article:    { t: "Inside articles", icon: "📖", d: "Between paragraphs of an article (after the 3rd block; long articles get a second one). Never right after a heading.", size: "Best size: 800 × 450 px" },
     after_article: { t: "After the article (below share buttons)", icon: "⬇️", d: "At the end of every article, after the share buttons — readers see it when they finish.", size: "Best size: 970 × 250 px" },
     footer:        { t: "Footer banner — every page", icon: "🔚", d: "A banner above the footer on every page.", size: "Best size: 970 × 250 px" },
+    epaper:        { t: "E-paper — bottom of every page", icon: "🗞️", d: "In the e-paper (and in its PDF and page pictures): a box at the bottom of each of the 8 pages. If you run several e-paper ads, they take turns page by page.", size: "Best size: 800 × 300 px (wide) or a text ad" },
   };
   let ads = [], adsLoaded = false;
   /* Central Trash: other admin modules call these. binOk() = "the trash bin is set up in the database" (so delete texts can say "moved to Trash");
