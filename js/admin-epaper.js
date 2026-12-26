@@ -79,7 +79,7 @@ window.VOSB_ADMIN_EPAPER = function (X) {
     let ed;
     try { ed = await rpc("admin_epaper_get", { p_id: id }); } catch (e) { view.innerHTML = `<div class="page-h"><h1>E-paper issue</h1><a class="b b-line" href="#/epaper">← All issues</a></div>${errorCard(e)}`; return; }
     if (!ed || !ed.pages) { view.innerHTML = `<div class="page-h"><h1>E-paper issue</h1><a class="b b-line" href="#/epaper">← All issues</a></div><div class="card"><p class="muted">Issue not found.</p></div>`; return; }
-    const st = { ed, pages: JSON.parse(JSON.stringify(ed.pages)), editorial: ed.editorial ? { title: ed.editorial.title || "", body: ed.editorial.body || "", author: ed.editorial.author || "VOSB Team" } : { title: "", body: "", author: "VOSB Team" }, hold: !!ed.hold, open: 0, dirty: false };
+    const st = { ed, pages: JSON.parse(JSON.stringify(ed.pages)), editorial: ed.editorial ? { title: ed.editorial.title || "", body: ed.editorial.body || "", author: ed.editorial.author || "VOSB Team" } : { title: "", body: "", author: "VOSB Team" }, hold: !!ed.hold, open: 0, dirty: false, edit: null, sum: null };
     const mark = () => { st.dirty = true; const s = $("#ep-save", view); if (s) s.textContent = "Save changes ●"; };
 
     const storyRow = (it, pi, ii, n) => `<div class="ml-row" style="align-items:flex-start;gap:10px"><div style="flex:1;min-width:0"><b>${esc(it.t)}</b><br><span class="muted">${esc(it.s || "")}${it.q ? " · short card" : ""}</span></div>
@@ -87,7 +87,18 @@ window.VOSB_ADMIN_EPAPER = function (X) {
         <button class="b b-line b-sm" data-a="up" data-pi="${pi}" data-ii="${ii}" ${ii === 0 ? "disabled" : ""} aria-label="Move up">↑</button>
         <button class="b b-line b-sm" data-a="down" data-pi="${pi}" data-ii="${ii}" ${ii === n - 1 ? "disabled" : ""} aria-label="Move down">↓</button>
         <select class="sel" data-a="move" data-pi="${pi}" data-ii="${ii}" aria-label="Move to page" style="max-width:130px"><option value="">Move to…</option>${st.pages.map((p, k) => k === pi ? "" : `<option value="${k}">Page ${k + 1}</option>`).join("")}</select>
-        <button class="b b-line b-sm" data-a="del" data-pi="${pi}" data-ii="${ii}" aria-label="Remove story">✕</button></div></div>`;
+        <button class="b b-line b-sm" data-a="edit" data-pi="${pi}" data-ii="${ii}" aria-label="Edit story">✎ Edit</button>
+        <button class="b b-line b-sm" data-a="del" data-pi="${pi}" data-ii="${ii}" aria-label="Remove story">✕</button></div></div>${st.edit && st.edit.pi === pi && st.edit.ii === ii ? editBox(it) : ""}`;
+    const editBox = (it) => `<div class="card" style="margin:6px 0 12px;background:#faf8f2">
+        <div class="fld"><label for="ep-ft">Headline (max 220)</label><input class="inp" id="ep-ft" maxlength="220" value="${esc(it.t || "")}"></div>
+        <div class="fld"><label for="ep-fx">Short intro under the headline (optional, max 420)</label><textarea class="txt" id="ep-fx" rows="3" maxlength="420">${esc(it.x || "")}</textarea></div>
+        <div class="fld"><label for="ep-fs">Source name</label><input class="inp" id="ep-fs" maxlength="60" value="${esc(it.s || "")}"></div>
+        <div class="fld"><label for="ep-fi">Picture address (https only; leave empty for no picture)</label><input class="inp" id="ep-fi" maxlength="600" value="${esc(it.img || "")}" placeholder="https://…"></div>
+        ${it.img && /^https:\/\//.test(it.img) ? `<p><img src="${esc(it.img)}" alt="" style="max-width:220px;max-height:130px;border-radius:6px;border:1px solid #ddd" referrerpolicy="no-referrer"></p>` : ""}
+        ${it.id ? `<div class="fld"><label for="ep-fsum">Printed summary (100–2400 characters; empty = print the article text, cut at sentences)</label>
+          <textarea class="txt" id="ep-fsum" rows="9" maxlength="2400" ${st.sum === null ? "disabled placeholder=\"Loading…\"" : ""}>${esc(st.sum || "")}</textarea>
+          <div class="acts" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="b b-orange b-sm" data-a="sumsave" ${st.sum === null ? "disabled" : ""}>Save summary now</button><span class="muted" id="ep-sumn"></span></div></div>` : `<p class="muted">This story has no linked article, so it has no separate summary.</p>`}
+        <div class="acts" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="b b-line b-sm" data-a="editdone">Done</button><span class="muted">Headline, intro, source and picture are saved with “Save changes” at the top.</span></div></div>`;
 
     function draw() {
       const live = st.ed.status === "live";
@@ -99,6 +110,7 @@ window.VOSB_ADMIN_EPAPER = function (X) {
             <button class="b b-orange" id="ep-save">${st.dirty ? "Save changes ●" : "Save changes"}</button>
             ${live ? `<button class="b b-line" id="ep-unlive">Take down</button>` : `<button class="b b-line" id="ep-live">Save &amp; go live now</button>`}
             <a class="b b-line" href="/epaper?d=${esc(st.ed.date)}" target="_blank" rel="noopener">Preview ↗</a>
+            <button class="b b-line" id="ep-remake">Remake PDF &amp; page pictures</button>
             <button class="b b-line" id="ep-rebuild">Rebuild from scratch</button></div></div>
         ${st.pages.map((p, pi) => `<div class="card" style="padding:0"><button type="button" class="ml-row" data-a="toggle" data-pi="${pi}" style="border:0;border-radius:inherit"><span><b>Page ${pi + 1}</b> · ${esc(p.name)}</span><span class="muted">${esc(String((p.items || []).length))} stories ${st.open === pi ? "▲" : "▼"}</span></button>
           ${st.open === pi ? `<div style="padding:0 16px 16px"><div class="fld"><label for="ep-nm">Page name</label><input class="inp" id="ep-nm" maxlength="60" value="${esc(p.name)}"></div>
@@ -115,6 +127,14 @@ window.VOSB_ADMIN_EPAPER = function (X) {
       const g = (s) => $(s, view);
       const nm = g("#ep-nm"); if (nm && st.pages[st.open]) st.pages[st.open].name = nm.value.trim().slice(0, 60) || st.pages[st.open].name;
       const t = g("#ep-et"), b = g("#ep-eb"), a = g("#ep-ea"), h = g("#ep-hold");
+      if (st.edit && st.pages[st.edit.pi] && st.pages[st.edit.pi].items[st.edit.ii]) {
+        const it = st.pages[st.edit.pi].items[st.edit.ii], ft = g("#ep-ft"), fx = g("#ep-fx"), fsr = g("#ep-fs"), fi = g("#ep-fi"), fm = g("#ep-fsum");
+        if (ft) { const v = ft.value.trim().slice(0, 220); if (v) it.t = v; }
+        if (fx) it.x = fx.value.trim().slice(0, 420);
+        if (fsr) it.s = fsr.value.trim().slice(0, 60) || "VOSB";
+        if (fi) { const v = fi.value.trim(); if (!v) delete it.img; else if (/^https:\/\/[^\s"<>]{3,590}$/.test(v)) it.img = v; }
+        if (fm && !fm.disabled) st.sum = fm.value;
+      }
       if (t) st.editorial.title = t.value; if (b) st.editorial.body = b.value; if (a) st.editorial.author = a.value; if (h) st.hold = h.checked;
     };
     const payload = () => { grab(); return { p_id: id, p_pages: st.pages.map((p, i) => ({ n: i + 1, name: p.name, items: p.items || [] })), p_editorial: st.editorial.title.trim() && st.editorial.body.trim() ? st.editorial : null, p_hold: st.hold }; };
@@ -123,6 +143,7 @@ window.VOSB_ADMIN_EPAPER = function (X) {
     draw();
     view.oninput = (e) => {
       if (e.target.id === "ep-q") { clearTimeout(view._t); const q = e.target.value; view._t = setTimeout(() => search(q), 300); return; }
+      if (e.target.id === "ep-fsum") { st.sum = e.target.value; return; }
       mark();
     };
     view.onchange = (e) => {
@@ -130,7 +151,7 @@ window.VOSB_ADMIN_EPAPER = function (X) {
       if (el.id === "ep-hold") { grab(); mark(); return; }
       if (el.dataset && el.dataset.a === "move" && el.value !== "") {
         grab(); const pi = +el.dataset.pi, ii = +el.dataset.ii, to = +el.value;
-        const [it] = st.pages[pi].items.splice(ii, 1); st.pages[to].items = (st.pages[to].items || []).concat([it]); mark(); draw();
+        st.edit = null; const [it] = st.pages[pi].items.splice(ii, 1); st.pages[to].items = (st.pages[to].items || []).concat([it]); mark(); draw();
       }
     };
     async function search(q) {
@@ -143,17 +164,32 @@ window.VOSB_ADMIN_EPAPER = function (X) {
       } catch (e) { box.innerHTML = `<div class="msg err">${esc(errMsg(e))}</div>`; }
     }
     view.onclick = async (e) => {
-      const b = e.target.closest("button[data-a],#ep-save,#ep-live,#ep-unlive,#ep-rebuild"); if (!b) return;
+      const b = e.target.closest("button[data-a],#ep-save,#ep-live,#ep-unlive,#ep-rebuild,#ep-remake"); if (!b) return;
       const a = b.dataset.a, pi = +b.dataset.pi, ii = +b.dataset.ii;
       if (b.id === "ep-save") return busy(b, async () => { await save(); toast("Saved ✓", "ok"); draw(); });
       if (b.id === "ep-live") return busy(b, async () => { await save(); await rpc("admin_epaper_live", { p_id: id }); toast("Issue is live ✓", "ok"); viewEdit(view, id); });
       if (b.id === "ep-unlive") { if (!(await modal({ title: "Take down this issue?", body: "It will disappear from the public e-paper and stay as a draft on hold.", ok: "Take down", danger: true }))) return; return busy(b, async () => { await rpc("admin_epaper_unlive", { p_id: id }); toast("Taken down", "ok"); viewEdit(view, id); }); }
+      if (b.id === "ep-remake") return busy(b, async () => { await rpc("admin_epaper_files_remake", { p_id: id }); toast("Done — the PDF and page pictures will be remade within about 20 minutes", "ok"); });
       if (b.id === "ep-rebuild") { if (!(await modal({ title: "Rebuild from scratch?", body: "Your changes to this issue will be replaced by a fresh automatic pick (it goes on hold). Only do this if you want to start again.", ok: "Rebuild", danger: true }))) return; return busy(b, async () => { await rpc("admin_epaper_build", { p_date: st.ed.date, p_force: true }); toast("Rebuilt ✓", "ok"); const o = await rpc("admin_epaper_overview"); const r = ((o && o.rows) || []).find((x) => x.d === st.ed.date); if (r) location.hash = "#/epaper/" + r.id; viewEdit(view, r ? r.id : id); }); }
       grab();
-      if (a === "toggle") { st.open = st.open === pi ? -1 : pi; return draw(); }
-      if (a === "up" || a === "down") { const arr = st.pages[pi].items, j = a === "up" ? ii - 1 : ii + 1; [arr[ii], arr[j]] = [arr[j], arr[ii]]; mark(); return draw(); }
-      if (a === "del") { st.pages[pi].items.splice(ii, 1); mark(); return draw(); }
-      if (a === "pup" || a === "pdown") { const j = a === "pup" ? pi - 1 : pi + 1; [st.pages[pi], st.pages[j]] = [st.pages[j], st.pages[pi]]; st.open = j; mark(); return draw(); }
+      if (a === "toggle") { st.edit = null; st.open = st.open === pi ? -1 : pi; return draw(); }
+      if (a === "up" || a === "down") { st.edit = null; const arr = st.pages[pi].items, j = a === "up" ? ii - 1 : ii + 1; [arr[ii], arr[j]] = [arr[j], arr[ii]]; mark(); return draw(); }
+      if (a === "del") { st.edit = null; st.pages[pi].items.splice(ii, 1); mark(); return draw(); }
+      if (a === "edit") {
+        if (st.edit && st.edit.pi === pi && st.edit.ii === ii) { st.edit = null; return draw(); }
+        st.edit = { pi, ii }; st.sum = null; draw();
+        const it = st.pages[pi].items[ii];
+        if (it && it.id) { try { const r = await rpc("admin_epaper_summary_get", { p_post: it.id }); if (st.edit && st.edit.pi === pi && st.edit.ii === ii) { st.sum = (r && r.summary) || ""; draw(); } } catch (e) { toast(errMsg(e), "err"); st.sum = ""; draw(); } }
+        return;
+      }
+      if (a === "editdone") { st.edit = null; return draw(); }
+      if (a === "sumsave") {
+        const it = st.edit && st.pages[st.edit.pi].items[st.edit.ii]; if (!it || !it.id) return;
+        const txt = (st.sum || "").trim();
+        if (!txt && !(await modal({ title: "Remove the printed summary?", body: "The page will print the article text (cut at sentences) instead.", ok: "Remove", danger: true }))) return;
+        return busy(b, async () => { await rpc("admin_epaper_summary_set", { p_post: it.id, p_text: txt }); toast(txt ? "Summary saved ✓ (files will be remade)" : "Summary removed ✓", "ok"); });
+      }
+      if (a === "pup" || a === "pdown") { st.edit = null; const j = a === "pup" ? pi - 1 : pi + 1; [st.pages[pi], st.pages[j]] = [st.pages[j], st.pages[pi]]; st.open = j; mark(); return draw(); }
       if (a === "add") {
         const hit = (view._hits || [])[+b.dataset.i]; if (!hit) return;
         if (st.pages.some((p) => (p.items || []).some((x) => x.id === hit.id))) return toast("That story is already in this issue", "err");
