@@ -108,13 +108,13 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     if (pi === 0) {
       const qs = items.map((it, i) => ({ it, i })).filter((o) => o.it.q).slice(0, 3);
       const p = dparts(issue);
-      return `<div class="ep-m1"><div class="mL"><img src="${LOGO}" alt="Voice of Startup Bangladesh" width="118" height="82"><div class="pr">মূল্য: বিনামূল্যে<span>ডিজিটাল সংস্করণ</span></div></div>
-        <div class="mC"><div class="tag">স্টার্টআপ ও ব্যবসার ডিজিটাল দৈনিক</div>${nameBar(false)}<div class="ep-flag"></div><div class="ep-dl">ঢাকা প্রধান সংস্করণ</div></div>
+      return `<div class="ep-m1"><div class="mL"><img src="${LOGO}" alt="Voice of Startup Bangladesh" width="128" height="83"></div>
+        <div class="mC"><div class="tag">স্টার্টআপ ও ব্যবসার ডিজিটাল দৈনিক</div>${nameBar(false)}<div class="ep-flag"></div><div class="ep-dl">প্রধান সংস্করণ</div></div>
         <div class="mR"><div>${esc(WDAY[p.dow])}</div><div>${esc(bn(p.d) + " " + MONTHS[p.m - 1] + ", " + bn(p.y))}</div><div>${esc(banglaDate(issue))}</div><div>বর্ষ ০১ · সংখ্যা ${esc(bn(ed.issue_no || ""))}</div></div></div>
         <div class="ep-contact"><span>${IC.web}www.voiceofstartup.bd</span><span>${IC.fb}ফেসবুক: Voice of Startup Bangladesh</span><span>${IC.mail}editor@voiceofstartup.bd</span></div>
         ${qs.length ? `<div class="ep-qs">${qs.map((o) => { const im = safeImg(o.it.img); return `<div class="ep-q" role="button" tabindex="0" data-pi="0" data-ii="${o.i}" aria-label="${esc(o.it.t)}"><span class="ph"><img src="${esc(im || LOGO)}" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer"${im ? "" : ' style="object-fit:contain;padding:5px"'}></span><h3>${esc(o.it.t)}</h3></div>`; }).join("")}</div>` : ""}`;
     }
-    return `<div class="ep-hd"><div class="pn">পাতা-${esc(bn(pi + 1))}</div><div class="in">${nameBar(true)}<div class="nmc${pg.name.length > 20 ? " sm" : ""}">${esc(pg.name)}</div><div class="dd">${esc(longBn(issue))}</div></div></div>`;
+    return `<div class="ep-hd"><div class="pn">পাতা-${esc(bn(pi + 1))}</div><div class="in">${nameBar(false)}<div class="nmc${pg.name.length > 20 ? " sm" : ""}">${esc(pg.name)}</div><div class="dd">${esc(longBn(issue))}</div><img class="lg" src="${LOGO}" alt="" width="58" height="38"></div></div>`;
   }
   function shell(ed, pi, bodyHtml) {
     const pg = ed.pages[pi], np = ed.pages.length, ads = ADP[pi] || [];
