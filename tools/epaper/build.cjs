@@ -48,7 +48,7 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
         if (FIX) await page.route("**/rest/v1/rpc/epaper_get", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIX, "utf8") }));
         if (FIXB) await page.route("**/rest/v1/rpc/epaper_bodies", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIXB, "utf8") }));
         await page.goto(`http://127.0.0.1:${port}/epaper.html?d=${d}&pdf=1`, { waitUntil: "networkidle", timeout: 60000 });
-        await page.waitForSelector("body.ep-ready .ep-pgw .ep-pg", { timeout: 60000 });
+        await page.waitForSelector("body.ep-all .ep-pgw .ep-pg", { timeout: 60000 });
         await page.evaluate(() => document.fonts && document.fonts.ready);
         await page.waitForTimeout(1500);
         const n = await page.locator(".ep-pgw").count();

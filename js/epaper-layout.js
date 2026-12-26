@@ -61,7 +61,7 @@
     let out = "", cur = -1, open = false, first = true;
     for (let i = 0; i < units.length; i++) {
       const u = units[i];
-      if (u.fig) { if (open) { out += "</p>"; open = false; } if (o.img || u.col) out += `<figure class="ep-fig ${u.col ? "colp" : "mid"}" style="aspect-ratio:${u.fr}">${o.meas ? "" : `<img src="${X.esc(u.src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`}</figure>`; cur = -1; continue; }
+      if (u.fig) { if (open) { out += "</p>"; open = false; } if (o.img || u.col) { const lk = figLook(u.src, u.fr, o.meas); out += `<figure class="ep-fig ${u.col ? "colp" : "mid"}${lk.c}" style="aspect-ratio:${u.fr}${X.esc(lk.st)}">${o.meas ? "" : `<img src="${X.esc(u.src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`}</figure>`; } cur = -1; continue; }
       if (u.pq) { if (open) { out += "</p>"; open = false; } out += `<div class="ep-pq">${u.html}</div>`; cur = -1; continue; }
       if (u.h) { if (open) { out += "</p>"; open = false; } out += `<h4>${u.html}</h4>`; cur = -1; continue; }
       if (!open || u.pi !== cur) {
@@ -104,6 +104,15 @@
   }
   const ORD = ["প্রথম পাতার", "২য় পাতার", "৩য় পাতার", "৪র্থ পাতার", "৫ম পাতার", "৬ষ্ঠ পাতার", "৭ম পাতার", "৮ম পাতার", "৯ম পাতার", "১০ম পাতার"];
   const MH = { 6: 180, 4: 175, 3: 112, 2: 92 };
+  /* a picture fills its box: nearly the same proportions = cropped a little (no bars at the sides); very different = shown whole over a blurred copy of itself */
+  function figLook(url, fr, meas) {
+    const dm = X.dims && X.dims[url], f = parseFloat(fr);
+    if (!(dm && dm.w && dm.h && f > 0)) return { c: "", st: "" };
+    const nat = dm.w / dm.h, r = f / nat;
+    if (r >= 0.82 && r <= 1.22) return { c: " cv", st: "" };
+    if (r > 0.97 && r < 1.03) return { c: "", st: "" };
+    return { c: " bl", st: meas ? "" : `;--bg:url('${url}')` };
+  }
 
   function create(X0, stage) {
     X = X0;
@@ -129,8 +138,9 @@
         if (s.jump && !s.cont) marker = `<div class="ep-jump" role="button" tabindex="0" data-act="jump" data-to="${s.jump - 1}" data-pi="${s.pi}" data-ii="${s.ii}">এরপর ${esc(bn(s.jump))} এর পাতায়</div>`;
       }
       const cover = s.img && !s.mid ? safeImg(s.it.img) : "";
-      const kick = s.cont ? `<div class="ep-kk">${esc(ORD[s.from] || bn(s.from + 1) + " পাতার")} পর</div>` : s.editorial ? `<div class="ep-kk">সম্পাদকীয়</div>` : `<div class="ep-kk">${esc(KICK[s.it.cat] || "খবর")} · ${esc(srcName(s.it.s))}</div>`;
-      const fig = cover ? `<figure class="ep-fig" style="aspect-ratio:${s.fr}">${o.measure ? "" : `<img src="${esc(cover)}" alt="" loading="${o.eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">`}</figure>` : "";
+      const kick = s.cont ? `<div class="ep-kk">${esc(ORD[s.from] || bn(s.from + 1) + " পাতার")} পর</div>` : s.editorial ? `<div class="ep-kk">সম্পাদকীয়</div>` : `<div class="ep-kk">${esc(KICK[s.it.cat] || "খবর")} · ভিওএসবি</div>`;
+      const lk = cover ? figLook(cover, s.fr, o.measure) : null;
+      const fig = cover ? `<figure class="ep-fig${lk.c}" style="aspect-ratio:${s.fr}${esc(lk.st)}">${o.measure ? "" : `<img src="${esc(cover)}" alt="" loading="${o.eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">`}</figure>` : "";
       const head = `<div class="ep-kh">${kick}<h3 class="${s.hcls}">${esc(s.it.t)}</h3>${s.sf ? `<div class="ep-sf">${s.sf}</div>` : ""}</div>`;
       const top = !fig ? head : s.sideBy ? `<div class="ep-top${s.flip ? " rt" : ""}">${fig}${head}</div>` : s.pf ? fig + head : head + fig;
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
@@ -158,7 +168,7 @@
       return true;
     }
     /* the most text that fits a block of height R: whole sentences only, then the spare height is spread over the lines */
-    const LH_MAX = 0.24;   // at most +24 % line height
+    const LH_MAX = 0.1;   // at most +10 % line height (more looks airy)
     function fit(s, R0) {
       const R = R0 - SAFE, n = s.units.length;
       const fits = (cr_) => fits0(s, R, cr_);
@@ -182,7 +192,7 @@
         // a short story in a tall box: set it a little bigger (whole story only, never more than +18 %) before the lines are spread
         s.fz = 0;
         if (k === n && !s.editorial && !s.jump) {
-          let zl = 1, zh = 1.18, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
+          let zl = 1, zh = 1.22, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
           for (let i = 0; i < 5; i++) { const zm = (zl + zh) / 2; if (tryz(zm)) { bz = zm; zl = zm; } else zh = zm; }
           s.fz = bz > 1.015 ? Math.round(bz * 1000) / 1000 : 0;
         }

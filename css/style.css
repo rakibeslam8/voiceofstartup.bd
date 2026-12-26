@@ -2361,3 +2361,32 @@ html[data-theme="dark"] :is(#filters, .filters) a.filter:hover { border-color: v
 html[data-theme="dark"] :is(#filters, .filters) a.filter.active:hover { color: #fff; -webkit-text-fill-color: #fff; }
 html[data-theme="dark"] #pager button.on, html[data-theme="dark"] nav.pager button.on { background: var(--orange); border-color: var(--orange); color: #fff; }
 html[data-theme="dark"] #pager button:hover:not(:disabled):not(.on) { border-color: var(--orange); color: #ffa066; }
+
+/* ===== e-paper page: its day / search / pdf / print / mail buttons sit in the dark top bar, next to the date and the install button ===== */
+.tb-ep { display: none; }
+.tb-ep.on { display: flex; grid-column: 1; grid-row: 1; justify-self: end; align-items: center; gap: 4px; }
+.tb-b { flex: none; min-width: 30px; height: 30px; padding: 0 6px; border: 0; border-radius: 999px; background: rgba(255, 255, 255, .13); color: #fff; font: 700 1.1rem/1 inherit; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; cursor: pointer; }
+.tb-b:hover, .tb-b:focus-visible { background: var(--orange); color: #fff; }
+.tb-b:disabled { opacity: .35; cursor: default; background: rgba(255, 255, 255, .13); }
+.tb-b svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tb-b.tb-d { background: var(--red, #d8232a); padding: 0 10px; font-size: .78rem; font-weight: 700; }
+.tb-ep .tb-prof.m { display: none; }
+.tb-soc .tb-prof { width: 30px; height: 30px; margin-right: 6px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 50%; }
+.tb-soc .tb-prof svg { fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tb-soc .tb-prof:hover { background: var(--orange); border-color: var(--orange); }
+@media (min-width: 1200px) { .tb-ep .dtx { display: none; } }
+@media (min-width: 761px) and (max-width: 1199px) { body.ep-tbmode .topbar .date { display: none; } .tb-ep.on { justify-self: start; } }
+@media (max-width: 760px) {
+  .tb-ep.on { grid-column: 1 / -1; grid-row: 3; justify-self: stretch; justify-content: space-between; padding: 4px 0 3px; }
+  .tb-ep .dtx { display: none; }
+  .tb-ep .tb-prof.m { display: inline-flex; }
+  .tb-soc .tb-prof { display: none; }
+  .tb-b.tb-d { padding: 0 12px; }
+}
+body.ep-tbmode .ep-bar.slim { display: none; }
+@media (max-width: 900px) { body.ep-tbmode .ep-bar.slim { display: flex; } }
+@media (min-width: 761px) { body.ep-tbmode .topbar .date, body.ep-tbmode .tb-brand, body.ep-tbmode .tb-soc { grid-row: 1; } }
+@media (min-width: 761px) and (max-width: 1199px) { body.ep-tbmode .tb-brand { font-size: .88rem; letter-spacing: .01em; } }
+@media (min-width: 761px) and (max-width: 1040px) { body.ep-tbmode .tb-brand { display: none; } }
+.tb-b { font-size: 1.1rem; }
+.tb-b[data-act="mail"] { font-size: 1.05rem; }

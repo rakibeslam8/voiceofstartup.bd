@@ -73,7 +73,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn, dims: DIMS };
   const LOGO = "/assets/ep-logo.png";
   const NAME = "VOICE OF STARTUP BANGLADESH";
-  let BODIES = {}, FULL = {}, FULLP = {}, PAGES = [], CONT = {}, ENG = null, ADP = [];
+  let BODIES = {}, FULL = {}, FULLP = {}, PAGES = [], CONT = {}, ENG = null, ADP = [], BTOK = 0, DIMP = {};
 
   /* ---- ads: bottom of a page, only where a live ad exists (no ad = the news fills the page) ---- */
   const adLive = (a) => a && /^https?:\/\//i.test(a.link_url || "") && (a.lang === "all" || a.lang === "bn") && (!a.start_at || new Date(a.start_at) <= new Date()) && (!a.end_at || new Date(a.end_at) > new Date()) && (a.kind === "text" ? !!a.headline : !!safeImg(a.image_url));
@@ -135,40 +135,81 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       await (document.fonts.ready || Promise.resolve());
     } catch (e) {}
   }
-  /* look at every cover picture first (at most ~6 s): its real proportions decide how tall it is on the page; a picture that cannot be loaded is left out */
-  function loadDims(ed) {
-    const urls = []; (ed.pages || []).forEach((pg) => (pg.items || []).forEach((it) => { const u = safeImg(it.img); if (u && !(u in DIMS) && urls.indexOf(u) < 0) urls.push(u); }));
-    const jobs = urls.map((u) => new Promise((ok) => {
+  /* look at the cover pictures of some pages (at most ~ms): their real proportions decide how tall they are on the page; a picture that cannot be loaded is left out */
+  function loadDims(ed, from, to, ms) {
+    const urls = []; (ed.pages || []).slice(from, to).forEach((pg) => (pg.items || []).forEach((it) => { const u = safeImg(it.img); if (u && !(u in DIMS) && urls.indexOf(u) < 0) urls.push(u); }));
+    const jobs = urls.map((u) => DIMP[u] || (DIMP[u] = new Promise((ok) => {
       const im = new Image(); im.referrerPolicy = "no-referrer"; im.decoding = "async";
       im.onload = () => { DIMS[u] = im.naturalWidth > 0 && im.naturalHeight > 0 ? { w: im.naturalWidth, h: im.naturalHeight } : null; ok(); };
       im.onerror = () => { DIMS[u] = null; ok(); };
       im.src = u;
-    }));
-    return Promise.race([Promise.all(jobs), new Promise((ok) => setTimeout(ok, 6000))]);
+    })));
+    return Promise.race([Promise.all(jobs), new Promise((ok) => setTimeout(ok, ms || 6000))]);
   }
+  /* saved pages: laying out 8 pages is the slow part, so the result is kept on the device (only the latest issue) */
+  const hash = (str) => { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+  function cacheKey(ed) {
+    const parts = [ed.date, String(ed.issue_no || ""), L.create.toString().length, shell.toString().length, header.toString().length, "q1"];
+    ed.pages.forEach((pg) => { parts.push(pg.name); (pg.items || []).forEach((it) => parts.push(it.id, it.t, it.x, it.s, it.img, it.q ? 1 : 0, (X.sums && X.sums[it.id] || "").length, (BODIES[it.id] || "").length)); });
+    parts.push(ed.editorial ? ed.editorial.title + ed.editorial.body : "");
+    ADP.forEach((a, i) => (a || []).forEach((x) => parts.push(i, x.id, x.headline, x.image_url)));
+    return "vosb-ep-" + hash(parts.join("\u0001")) + "-" + ed.date;
+  }
+  function cacheGet(k) { try { const j = JSON.parse(localStorage.getItem("vosb-ep-last") || "null"); return j && j.k === k && Array.isArray(j.d.p) && j.d.p.length ? j.d : null; } catch (e) { return null; } }
+  function cachePut(k, d) { try { localStorage.setItem("vosb-ep-last", JSON.stringify({ k, d })); } catch (e) { try { localStorage.removeItem("vosb-ep-last"); } catch (e2) {} } }
+  /* The pages are made one after the other. As soon as the page the reader wants is ready it is shown; the others fill in behind it
+     (a slow tablet must not look frozen while 8 pages are laid out). `st.done` resolves when every page is ready. */
   async function buildPages(ed) {
-    BODIES = {}; FULL = {}; FULLP = {}; X.sums = {};
+    const tok = ++BTOK;
+    BODIES = {}; FULL = {}; FULLP = {}; X.sums = {}; st.painted = 0;
+    const np = ed.pages.length;
+    const want = Math.min(Math.max(st.pend ? st.pend[0] : st.page, 0), np - 1);
+    const dims1 = loadDims(ed, 0, want + 1, 2500);
     try {   // short text for every story (to fill the pages) + the whole text of the front page (so the jump lines have something to carry on with)
-      const [m, f, sm] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 3200 }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1 }).catch(() => null), rpc("epaper_summaries", { p_date: ed.date }).catch(() => null)]);
+      const [m, f, sm] = await Promise.all([rpc("epaper_bodies", { p_date: ed.date, p_max: 3200 }), rpc("epaper_bodies", { p_date: ed.date, p_page: 1 }).catch(() => null), rpc("epaper_summaries", { p_date: ed.date }).catch(() => null)])
       X.sums = sm && typeof sm === "object" && !Array.isArray(sm) ? sm : {};
       if (m && typeof m === "object" && !Array.isArray(m)) BODIES = m;
       if (f && typeof f === "object" && !Array.isArray(f)) { Object.assign(BODIES, f); FULL[0] = f; FULLP[0] = 2; }
     } catch (e) {}
-    await Promise.all([fontsReady(), loadDims(ed)]);
+    assignAds(np);
+    // the same issue, the same texts, the same ads and the same page maker as last time on this device: show the saved pages at once
+    const ckey = cacheKey(ed), hit = cacheGet(ckey);
+    if (hit) { PAGES = hit.p; CONT = hit.c; st.done = Promise.resolve(); return; }
+    await Promise.all([fontsReady(), dims1]);
+    if (tok !== BTOK) return;
     let meas = document.getElementById("ep-meas");
     if (!meas) { meas = document.createElement("div"); meas.id = "ep-meas"; meas.className = "ep-meas"; meas.setAttribute("aria-hidden", "true"); document.body.appendChild(meas); }
-    meas.innerHTML = ""; ENG = L.create(X, meas);
-    const np = ed.pages.length; assignAds(np);
-    let conts = []; PAGES = []; CONT = {};
-    for (let pi = 0; pi < np; pi++) {
-      const sk = document.createElement("div"); sk.innerHTML = shell(ed, pi, ""); meas.appendChild(sk);
-      const Hb = sk.querySelector(".ep-body").clientHeight; sk.remove();
-      const res = ENG.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 ? ed.editorial : null });
-      conts = res.conts; conts.forEach((c) => { const u0 = c.units && c.units[0]; CONT[c.pi + ":" + c.ii] = { p: u0 ? u0.pi : 0, h: u0 && !u0.mid ? u0.html : "", to: pi }; });
-      PAGES.push(shell(ed, pi, res.html, res));
-      await new Promise((r) => setTimeout(r, 0));   // let the browser breathe between pages (slow tablets must not look frozen)
-    }
-    ENG.destroy(); ENG = null; meas.innerHTML = "";
+    meas.innerHTML = ""; const eng = ENG = L.create(X, meas);
+    let conts = []; CONT = {};
+    PAGES = ed.pages.map((_, i) => shell(ed, i, '<div class="ep-wait">পাতা তৈরি হচ্ছে…</div>'));
+    let first; const ready = new Promise((r) => { first = r; });
+    st.done = (async () => {
+      try {
+        for (let pi = 0; pi < np && tok === BTOK; pi++) {
+          if (pi > want) await loadDims(ed, pi, pi + 1, 4000);   // the pictures of later pages were asked for while the first page was shown
+          if (tok !== BTOK) break;
+          const sk = document.createElement("div"); sk.innerHTML = shell(ed, pi, ""); meas.appendChild(sk);
+          const Hb = sk.querySelector(".ep-body").clientHeight; sk.remove();
+          const res = eng.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 ? ed.editorial : null });
+          conts = res.conts; conts.forEach((c) => { const u0 = c.units && c.units[0]; CONT[c.pi + ":" + c.ii] = { p: u0 ? u0.pi : 0, h: u0 && !u0.mid ? u0.html : "", to: pi }; });
+          PAGES[pi] = shell(ed, pi, res.html, res);
+          if (pi === want) { first(); if (pi < np - 1) loadDims(ed, want + 1, np, 8000); }
+          else if (pi > want && st.painted === tok) fillPage(pi);
+          await new Promise((r) => setTimeout(r, 0));   // let the browser breathe between pages
+        }
+        if (tok === BTOK && !PAGES.some((h) => h.indexOf("ep-wait") > 0)) cachePut(ckey, { p: PAGES, c: CONT });
+      } finally {
+        if (tok === BTOK) { eng.destroy(); if (ENG === eng) ENG = null; meas.innerHTML = ""; }
+        first();
+      }
+    })();
+    await ready;
+  }
+  // a page that was made after the screen was drawn: put it in its place and in the thumbnail strip
+  function fillPage(i) {
+    const w = root.querySelector(`.ep-pgw[data-p="${i}"]`), t = root.querySelector(`.ep-th[data-go="${i}"] .tp`);
+    if (w) w.innerHTML = PAGES[i];
+    if (t) t.innerHTML = thumbOf(PAGES[i]);
   }
 
   /* ---- clip: one story, readable ---- */
@@ -240,11 +281,11 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       <div class="ep-fs">${cont ? `<button type="button" class="ep-chip" data-act="jump" data-to="${pi + 1}" data-pi="${pi}" data-ii="${st.sel[1]}">বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →</button>` : ""}<button type="button" class="ep-sm" data-act="fs-" aria-label="লেখা ছোট করুন">অ-</button><button type="button" class="ep-sm" data-act="fs+" aria-label="লেখা বড় করুন" style="font-size:1.1rem">অ+</button>
         ${"speechSynthesis" in window ? `<button type="button" class="ep-sm" data-act="listen">${ICON.listen} শুনুন</button>` : ""}</div>
       ${snap ? `<div class="ep-clipbox snapmode"><div class="ep-snapbox" data-act="clipfull" data-w="${snap.w}" data-h="${snap.h}" title="বড় করে দেখুন"><div class="ep-snap" style="width:${snap.w}px;height:${snap.h}px;${esc(snap.vars)}">${snap.html}</div></div>
-        <div class="meta"><b>সূত্র: ${esc(srcName(it.s))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
+        <div class="meta"><b>${esc((DESK[it.cat] || "ভিওএসবি ডেস্ক:").replace(/:$/, ""))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
         ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}
         <div class="ep-rdh">পড়ার সুবিধার জন্য বড় লেখা</div><div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
         ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>` : `<div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:calc(var(--hz, 1) * ${FS_H[st.fs]}px)">${esc(it.t)}</h2>
-        <div class="meta"><b>সূত্র: ${esc(srcName(it.s))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
+        <div class="meta"><b>${esc((DESK[it.cat] || "ভিওএসবি ডেস্ক:").replace(/:$/, ""))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
         ${cover ? `<img class="cv" src="${esc(cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}
         ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}<div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
         ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>`}`;
@@ -265,17 +306,28 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const s = IS_PDF ? 1 : Math.min(1.6, Math.max(0.2, b.clientWidth / 1000));
     b.style.setProperty("--s", s.toFixed(4));
   }
+  function placeTb() {
+    const tb = document.getElementById("tb-ep");
+    if (tb && st.tbHtml) { tb.innerHTML = st.tbHtml; tb.classList.add("on"); document.body.classList.add("ep-tbmode"); }
+    else if (!tb && st.tbHtml && !st.tbWait) { st.tbWait = 1; setTimeout(placeTb, 600); setTimeout(placeTb, 1800); }
+    return tb;
+  }
   function paint() {
     const ed = st.ed, prev = ed.prev, next = ed.next, np = ed.pages.length;
-    root.innerHTML = `<div class="ep-bar" role="toolbar" aria-label="ই-পেপার">
-        <button type="button" class="ep-b" data-act="day" data-d="${esc(prev || "")}" ${prev ? "" : "disabled"} aria-label="আগের সংখ্যা">‹<span class="hm"> আগের দিন</span></button>
-        <button type="button" class="ep-b o" data-act="archive" aria-label="আর্কাইভ">📅 <span class="hm">${esc(WDAY[dparts(ed.date).dow])}, </span>${esc(bn(dparts(ed.date).d) + " " + MONTHS[dparts(ed.date).m - 1] + " " + bn(dparts(ed.date).y))}</button>
-        <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা"><span class="hm">পরের দিন </span>›</button>
+    const dp = dparts(ed.date), dShort = esc(bn(dp.d) + " " + MONTHS[dp.m - 1]);
+    // the day / search / pdf / print / mail buttons live in the dark bar at the very top of the site (next to the date and the install button)
+    const tbHtml = `<button type="button" class="tb-b" data-act="day" data-d="${esc(prev || "")}" ${prev ? "" : "disabled"} aria-label="আগের সংখ্যা">‹</button>
+        <button type="button" class="tb-b tb-d" data-act="archive" aria-label="আর্কাইভ — তারিখ বেছে নিন"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15" rx="2"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg><span class="dtx">${esc(WDAY[dp.dow])}, ${dShort}</span></button>
+        <button type="button" class="tb-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা">›</button>
+        <button type="button" class="tb-b" data-act="search" aria-label="খুঁজুন"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M20 20l-4-4"/></svg></button>
+        ${ed.pdf ? `<a class="tb-b" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener" aria-label="পিডিএফ নামান"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.500 11l4.500 4.500 4.500-4.500M5 19.500h14"/></svg></a>` : ""}
+        <button type="button" class="tb-b" data-act="print" aria-label="প্রিন্ট"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3.500h10V9"/><rect x="3.500" y="9" width="17" height="8" rx="2"/><rect x="7" y="14" width="10" height="6.500"/></svg></button>
+        <button type="button" class="tb-b" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel().replace(/<span.*$/, "")}</button>
+        <a class="tb-b tb-prof m" href="/account" aria-label="আমার প্রোফাইল"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6"/></svg></a>`;
+    st.tbHtml = tbHtml; const tb = placeTb();
+    root.innerHTML = `<div class="ep-bar${tb ? " slim" : ""}" role="toolbar" aria-label="ই-পেপার">
         <select class="ep-sel" id="ep-sel" aria-label="পাতা বেছে নিন">${ed.pages.map((p, i) => `<option value="${i}"${i === st.page ? " selected" : ""}>পাতা ${esc(bn(i + 1))} · ${esc(p.name)}</option>`).join("")}</select>
-        <button type="button" class="ep-b ln" data-act="search" aria-label="খুঁজুন">🔍<span class="hm"> খুঁজুন</span></button>
-        ${ed.pdf ? `<a class="ep-b ln" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener" aria-label="পিডিএফ নামান">⬇<span class="hm"> পিডিএফ</span></a>` : ""}
-        <button type="button" class="ep-b ln hm" data-act="print">প্রিন্ট</button>
-        <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div>
+      </div>
       <div class="ep-wrap">
         <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${PAGES.map((h, i) => `<div class="ep-th${i === st.page ? " on" : ""}" role="button" tabindex="0" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(ed.pages[i].name)}"><i>${esc(bn(i + 1))}</i><span class="tp">${thumbOf(h)}</span></div>`).join("")}</nav>
         <div class="ep-stagebox" id="ep-stagebox"><button type="button" class="ep-arrow l" data-act="pg-" aria-label="আগের পাতা" ${st.page === 0 ? "disabled" : ""}>‹</button><button type="button" class="ep-arrow r" data-act="pg+" aria-label="পরের পাতা" ${st.page >= np - 1 ? "disabled" : ""}>›</button>
@@ -318,6 +370,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   /* ---- loading ---- */
   async function load(d) {
     root.innerHTML = skeleton();
+    document.body.classList.remove("ep-all");
     stopSpeak();
     try {
       const ed = await rpc("epaper_get", d ? { p_date: d } : {});
@@ -338,8 +391,9 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       if (st.mail === null) mailStatus();
       if (st.pend) { st.page = Math.min(st.pend[0], ed.pages.length - 1); }
       await buildPages(ed);
-      paint(); urlSync(); trackAds(st.page);
+      paint(); st.painted = BTOK; urlSync(); trackAds(st.page);
       document.body.classList.add("ep-ready");
+      Promise.resolve(st.done).then(() => { if (st.ed === ed) document.body.classList.add("ep-all"); }, () => {});
       if (st.pend) { const [pp, ii] = st.pend; st.pend = null; if (ed.pages[pp] && ed.pages[pp].items[ii]) pick(pp, ii); }
     } catch (e) {
       root.innerHTML = stateBox("ই-পেপার খোলা যায়নি", "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।", `<button type="button" class="ep-b o" data-act="retry">আবার চেষ্টা করুন</button>`);
@@ -422,7 +476,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   }
 
   /* ---- e-mail edition (members who ask for it) ---- */
-  async function mailStatus() { const A = window.VOSB_AUTH; if (!(A && A.isIn && A.isIn())) { st.mail = false; return; } try { st.mail = !!(await rpc("epaper_mail_get", {})); } catch (e) { st.mail = false; } const b = root.querySelector('[data-act="mail"]'); if (b) b.innerHTML = mailLabel(); }
+  async function mailStatus() { const A = window.VOSB_AUTH; if (!(A && A.isIn && A.isIn())) { st.mail = false; return; } try { st.mail = !!(await rpc("epaper_mail_get", {})); } catch (e) { st.mail = false; } const b = document.querySelector('#tb-ep [data-act="mail"]'); if (b) b.innerHTML = mailLabel().replace(/<span.*$/, ""); }
   async function toggleMail() {
     const A = window.VOSB_AUTH;
     if (!(A && A.isIn && A.isIn())) { const u = A && A.requireLogin ? await A.requireLogin("ইমেইলে ই-পেপার পেতে লগইন করুন", "Sign in to get the e-paper by e-mail") : null; if (!u) return; await mailStatus(); }
@@ -436,6 +490,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   /* ---- print: the finished page pictures when they exist (they print exactly like the screen), else the live pages ---- */
   async function printIssue() {
     const ed = st.ed; if (!ed) return window.print();
+    try { await st.done; } catch (e) {}
     let box = document.getElementById("ep-pi");
     if (ed.imgs >= 1 && (!box || box.dataset.d !== ed.date)) {
       if (box) box.remove();

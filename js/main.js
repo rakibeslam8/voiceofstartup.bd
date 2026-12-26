@@ -267,8 +267,9 @@
       top.innerHTML = `
       <div class="topbar"><div class="container">
         <span class="date">${bnDigits(new Date().toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", lang !== "bn" && window.matchMedia && window.matchMedia("(max-width: 760px)").matches ? { timeZone: "Asia/Dhaka", weekday: "short", year: "numeric", month: "short", day: "numeric" } : { timeZone: "Asia/Dhaka", weekday: "long", year: "numeric", month: "long", day: "numeric" }))}</span>
+        ${page === "/epaper" ? `<span class="tb-ep" id="tb-ep" role="toolbar" aria-label="${T("ই-পেপার", "E-paper")}"></span>` : ""}
         <a class="tb-brand" href="/" aria-label="Voice of Startup Bangladesh">Voice of Startup Bangladesh</a>
-        <span class="tb-soc${PWA.done ? " no-install" : ""}">${installBtn()}${Object.keys(C.social).map((k) => `<a data-s="${k}" href="${C.social[k]}" target="_blank" rel="noopener" aria-label="${LABEL[k]}">${ICON[k].replace(/fill="[^"]*"/g, "").replace(/<defs>.*<\/defs>/, "")}</a>`).join("")}</span>
+        <span class="tb-soc${PWA.done ? " no-install" : ""}">${page === "/epaper" ? `<a class="tb-prof" href="/account" aria-label="${T("আমার প্রোফাইল", "My profile")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.7-4 3.700-6 7.500-6s6.800 2 7.500 6"/></svg></a>` : ""}${installBtn()}${Object.keys(C.social).map((k) => `<a data-s="${k}" href="${C.social[k]}" target="_blank" rel="noopener" aria-label="${LABEL[k]}">${ICON[k].replace(/fill="[^"]*"/g, "").replace(/<defs>.*<\/defs>/, "")}</a>`).join("")}</span>
       </div></div>
       <header class="site-header"><div class="container">
         <a class="brand" href="/" aria-label="Voice of Startup Bangladesh"><img src="/assets/logo.png" alt="Voice of Startup BD logo"></a>
