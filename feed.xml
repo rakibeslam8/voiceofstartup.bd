@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:32:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:02:12 GMT</lastBuildDate>
+    <item>
+      <title>কৃত্রিম বুদ্ধিমত্তা নিয়ে ড্যাফোডিলে এআই বিল্ডার্স কংগ্রেস অনুষ্ঠিত</title>
+      <link>https://www.voiceofstartup.bd/read/ai-builders-congress-held-at-daffodil-on-artificial-intelligence</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-builders-congress-held-at-daffodil-on-artificial-intelligence</guid>
+      <pubDate>Sat, 26 Dec 2026 15:02:12 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটিতে অনুষ্ঠিত হয়েছে ‘আন্তর্জাতিক এআই বিল্ডার্স কংগ্রেস ২০২৬’।</description>
+    </item>
     <item>
       <title>দায়িত্বশীল কীটনাশক ব্যবস্থাপনায় জাতীয় উদ্যোগের আহ্বান বিশেষজ্ঞদের</title>
       <link>https://www.voiceofstartup.bd/read/experts-call-for-a-national-shift-towards-responsible-pesticide-manage</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 26 Dec 2026 08:05:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আমেরিকান চেম্বার অব কমার্স ইন বাংলাদেশ (অ্যামচ্যাম) দুই দশকের বেশি সময় পর বিজনেস অ্যাওয়ার্ড পুনরায় চালু করেছে। ২০২৭ সালের পুরস্কারের জন্য পাঁচটি বিভাগে মনোনয়ন নেওয়া হচ্ছে।</description>
-    </item>
-    <item>
-      <title>হ্যাকারদের হাত থেকে ব্যক্তিগত তথ্য রক্ষার সহজ উপায়</title>
-      <link>https://www.voiceofstartup.bd/read/simple-steps-to-keep-personal-information-safe-from-hackers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/simple-steps-to-keep-personal-information-safe-from-hackers</guid>
-      <pubDate>Sat, 26 Dec 2026 07:45:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>কৃত্রিম বুদ্ধিমত্তার ব্যবহারে সাইবার হামলা আরও পরিশীলিত হচ্ছে। বিশেষজ্ঞরা যেসব সহজ পদক্ষেপের পরামর্শ দিচ্ছেন, তা জানা থাকলে ঝুঁকি অনেকটা কমানো সম্ভব।</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-builders-congress-held-at-daffodil-on-artificial-intelligence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:02:12.590Z</news:publication_date>
+      <news:title>কৃত্রিম বুদ্ধিমত্তা নিয়ে ড্যাফোডিলে এআই বিল্ডার্স কংগ্রেস অনুষ্ঠিত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-builders-congress-held-at-daffodil-on-artificial-intelligence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:02:12.590Z</news:publication_date>
+      <news:title>AI Builders Congress held at Daffodil on Artificial Intelligence</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/experts-call-for-a-national-shift-towards-responsible-pesticide-manage</loc>
     <news:news>
       <news:publication>
@@ -2528,116 +2550,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T15:32:09.783Z</news:publication_date>
       <news:title>Munim Rana becomes first Bangladeshi to bounce radio signal off the Moon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/unilever-bangladesh-chattogram-city-corporation-and-ypsa-advance-inclu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:06:07.100Z</news:publication_date>
-      <news:title>চট্টগ্রামে অংশগ্রহণমূলক প্লাস্টিক বর্জ্য ব্যবস্থাপনা এগিয়ে নিচ্ছে ইউনিলিভার বাংলাদেশ, সিটি করপোরেশন ও ওয়াইপিএসএ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/unilever-bangladesh-chattogram-city-corporation-and-ypsa-advance-inclu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:06:07.100Z</news:publication_date>
-      <news:title>Unilever Bangladesh, Chattogram City Corporation and YPSA advance inclusive plastic waste management in Chattogram</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-ships-first-ever-consignment-of-brown-eggs-to-bhutan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:05:06.815Z</news:publication_date>
-      <news:title>প্রথমবারের মতো ভুটানে বাদামি ডিম রপ্তানি করল বাংলাদেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-ships-first-ever-consignment-of-brown-eggs-to-bhutan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:05:06.815Z</news:publication_date>
-      <news:title>Bangladesh ships first-ever consignment of brown eggs to Bhutan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-moves-closer-to-its-first-commodity-derivatives-exchange</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:04:03.762Z</news:publication_date>
-      <news:title>পণ্য ডেরিভেটিভ বাজারের দিকে এক ধাপ এগোল বাংলাদেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-moves-closer-to-its-first-commodity-derivatives-exchange</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:04:03.762Z</news:publication_date>
-      <news:title>Bangladesh moves closer to its first commodity derivatives exchange</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-sets-murabahah-rules-bars-deal-renewal-on-same-goods</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:03:08.647Z</news:publication_date>
-      <news:title>মুরাবাহা বিনিয়োগে বিধিমালা দিল বাংলাদেশ ব্যাংক, একই পণ্যে চুক্তি নবায়নে নিষেধাজ্ঞা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-sets-murabahah-rules-bars-deal-renewal-on-same-goods</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:03:08.647Z</news:publication_date>
-      <news:title>BB sets Murabahah rules, bars deal renewal on same goods</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tk-17-000-wage-is-not-suitable-for-the-living-of-garment-workers-deman</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:02:09.445Z</news:publication_date>
-      <news:title>১৭ হাজার টাকা মজুরি পোশাকশ্রমিকদের জীবনযাপনের উপযোগী হয়নি, যৌক্তিক করার দাবি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tk-17-000-wage-is-not-suitable-for-the-living-of-garment-workers-deman</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:02:09.445Z</news:publication_date>
-      <news:title>Tk 17,000 wage not enough for garment workers to live on, labour bodies say</news:title>
     </news:news>
   </url>
 </urlset>
