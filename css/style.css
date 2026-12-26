@@ -2376,3 +2376,6 @@ html[data-theme="dark"] #pager button:hover:not(:disabled):not(.on) { border-col
 }
 @media (max-width: 400px) { .tb-soc:not(.no-install) a[data-s="youtube"] { display: none; } }
 a.au-prefb { text-decoration: none; }
+.au-dd a.au-prefb { display: flex; align-items: center; gap: 4px; width: 100%; padding: 10px 12px; }
+.au-dd a.au-prefb > span:first-child { width: 1.4em; }
+.au-dd a.au-prefb em { margin-left: auto; padding-left: 10px; white-space: nowrap; }
