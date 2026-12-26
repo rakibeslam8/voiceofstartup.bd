@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:05:00 GMT</lastBuildDate>
+    <item>
+      <title>সাগর পাড়ি দিয়ে আফ্রিকা থেকে জলহস্তীর মাদাগাস্কারে যাওয়া নিয়ে রহস্য</title>
+      <link>https://www.voiceofstartup.bd/read/post-my3yd2mjlqp</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my3yd2mjlqp</guid>
+      <pubDate>Sat, 26 Dec 2026 05:05:00 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>জলহস্তীগুলো আফ্রিকা মহাদেশ থেকে শত শত কিলোমিটার উত্তাল সমুদ্র পাড়ি দিয়ে কীভাবে মাদাগাস্কারে পৌঁছেছিল, তা এখনো বিজ্ঞানীদের অজানা।</description>
+    </item>
     <item>
       <title>ব্যাংকগুলো কি এক বছরে কয়েক দশকের কর্পোরেট ঋণের আধিপত্য ফিরিয়ে আনতে পারে?</title>
       <link>https://www.voiceofstartup.bd/read/can-banks-undo-decades-of-corporate-lending-dominance-in-a-year</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 10:52:14 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ব্যাংকিং খাতে অনিয়ম-দুর্নীতি বন্ধ, সুশাসন নিশ্চিতকরণ এবং আর্থিক অবস্থার উন্নয়নে নজরদারি বাড়াচ্ছে বাংলাদেশ ব্যাংক। এর অংশ হিসেবে নতুন করে...</description>
-    </item>
-    <item>
-      <title>কনটেইনার হ্যান্ডলিংয়ে নতুন রেকর্ড গড়েছে চট্টগ্রাম বন্দর</title>
-      <link>https://www.voiceofstartup.bd/read/chattogram-port-sets-a-new-record-in-container-handling</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/chattogram-port-sets-a-new-record-in-container-handling</guid>
-      <pubDate>Fri, 25 Dec 2026 10:51:16 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>চট্টগ্রাম বন্দরে বছরজুড়েই নানা দাবিতে আন্দোলন, কর্মবিরতি ও অপারেশনাল অচলাবস্থার ঘটনা ঘটেছে। এরমধ্যেও কনটেইনার হ্যান্ডলিংয়ে নতুন মাইলফলক স্পর্শ করেছে...</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:05:00 GMT</lastBuildDate>
+    <item>
+      <title>The mystery of the passage of hippopotamuses from Africa to Madagascar by crossing the sea</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-my3yd2mjlqp</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my3yd2mjlqp</guid>
+      <pubDate>Sat, 26 Dec 2026 05:05:00 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Scientists still don&#39;t know how the hippos crossed hundreds of kilometers of turbulent seas from the African continent to reach Madagascar.</description>
+    </item>
     <item>
       <title>Can banks undo decades of corporate lending dominance in a year?</title>
       <link>https://www.voiceofstartup.bd/en/read/can-banks-undo-decades-of-corporate-lending-dominance-in-a-year</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 10:52:14 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bangladesh Bank is stepping up oversight to curb irregularities and corruption, ensure good governance and improve banks&#39; financial health, and has appointed new observers to 15 commercial banks.</description>
-    </item>
-    <item>
-      <title>Chattogram Port sets new container-handling record</title>
-      <link>https://www.voiceofstartup.bd/en/read/chattogram-port-sets-a-new-record-in-container-handling</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/chattogram-port-sets-a-new-record-in-container-handling</guid>
-      <pubDate>Fri, 25 Dec 2026 10:51:16 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Despite protests, work stoppages and operational disruptions throughout the year, Chattogram Port has reached a new container-handling milestone.</description>
     </item>
   </channel>
 </rss>

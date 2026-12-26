@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my3yd2mjlqp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T05:05:00.231Z</news:publication_date>
+      <news:title>সাগর পাড়ি দিয়ে আফ্রিকা থেকে জলহস্তীর মাদাগাস্কারে যাওয়া নিয়ে রহস্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my3yd2mjlqp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T05:05:00.231Z</news:publication_date>
+      <news:title>The mystery of the passage of hippopotamuses from Africa to Madagascar by crossing the sea</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/can-banks-undo-decades-of-corporate-lending-dominance-in-a-year</loc>
     <news:news>
       <news:publication>
@@ -3012,94 +3034,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T06:02:08.503Z</news:publication_date>
       <news:title>Once an international trading hub, the 500-year-old Bagha haat sold elephants and horses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/oil-falls-on-trump-comments-ruling-out-immediate-iran-action</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T05:05:06.231Z</news:publication_date>
-      <news:title>ইরানে তাৎক্ষণিক পদক্ষেপ নেই, ট্রাম্পের মন্তব্যে তেলের দাম কমেছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/oil-falls-on-trump-comments-ruling-out-immediate-iran-action</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T05:05:06.231Z</news:publication_date>
-      <news:title>Oil falls on Trump comments ruling out immediate Iran action</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/this-week-after-two-rounds-of-decline-the-price-of-gold-increased-reac</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T05:04:11.523Z</news:publication_date>
-      <news:title>চলতি সপ্তাহে দুই দফা কমার পর বাড়ল সোনার দাম, ভরি ২ লাখ ২ হাজার টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/this-week-after-two-rounds-of-decline-the-price-of-gold-increased-reac</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T05:04:11.523Z</news:publication_date>
-      <news:title>Gold price rises after two cuts this week, 22-carat bhari at Tk 2.02 lakh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/saudi-arabia-and-ifc-are-interested-in-trying-to-sell-the-combined-isl</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T05:03:16.728Z</news:publication_date>
-      <news:title>সম্মিলিত ইসলামী ব্যাংক বিক্রির চেষ্টা, আগ্রহী সৌদি আরব ও আইএফসি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/saudi-arabia-and-ifc-are-interested-in-trying-to-sell-the-combined-isl</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T05:03:16.728Z</news:publication_date>
-      <news:title>Government seeks buyer for Sammilito Islami Bank; Saudi Arabia and IFC show interest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/meta-launched-muse-network-to-enable-communication-between-ai-agents</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T05:02:08.425Z</news:publication_date>
-      <news:title>এআই এজেন্টগুলোর মধ্যে যোগাযােগের সুযোগ দিতে মিউজ নেটওয়ার্ক চালু করল মেটা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/meta-launched-muse-network-to-enable-communication-between-ai-agents</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T05:02:08.425Z</news:publication_date>
-      <news:title>Meta launches Muse Network to let AI agents talk to each other</news:title>
     </news:news>
   </url>
 </urlset>
