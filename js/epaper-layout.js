@@ -58,6 +58,7 @@
     let out = "", cur = -1, open = false, first = true;
     for (let i = 0; i < units.length; i++) {
       const u = units[i];
+      if (u.pq) { if (open) { out += "</p>"; open = false; } out += `<div class="ep-pq">${u.html}</div>`; cur = -1; continue; }
       if (u.h) { if (open) { out += "</p>"; open = false; } out += `<h4>${u.html}</h4>`; cur = -1; continue; }
       if (!open || u.pi !== cur) {
         if (open) out += "</p>";
@@ -73,7 +74,7 @@
   /* first k whole units, then w words of the next one */
   function cut(units, k, w) {
     const shown = units.slice(0, k); let rest = units.slice(k);
-    if (w > 0 && rest.length && !rest[0].h) {
+    if (w > 0 && rest.length && !rest[0].h && !rest[0].pq) {
       const u = rest[0], parts = u.html.split(" ");
       if (w < parts.length) {
         let h = parts.slice(0, w).join(" "), t = parts.slice(w).join(" ");
@@ -117,10 +118,12 @@
       }
       const cover = s.img ? safeImg(s.it.img) : "";
       const kick = s.cont ? `<div class="ep-kk">${esc(ORD[s.from] || bn(s.from + 1) + " পাতার")} পর</div>` : s.editorial ? `<div class="ep-kk">সম্পাদকীয়</div>` : `<div class="ep-kk">${esc(KICK[s.it.cat] || "খবর")} · ${esc(srcName(s.it.s))}</div>`;
-      const fig = cover ? (o.measure ? `<figure class="ep-fig"></figure>` : `<figure class="ep-fig"><img src="${esc(cover)}" alt="" loading="${o.eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer"></figure>`) : "";
+      const fig = cover ? `<figure class="ep-fig" style="aspect-ratio:${s.fr}">${o.measure ? "" : `<img src="${esc(cover)}" alt="" loading="${o.eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">`}</figure>` : "";
+      const head = `<div class="ep-kh">${kick}<h3 class="${s.hcls}">${esc(s.it.t)}</h3>${s.sf ? `<div class="ep-sf">${s.sf}</div>` : ""}</div>`;
+      const top = !fig ? head : s.sideBy ? `<div class="ep-top${s.flip ? " rt" : ""}">${fig}${head}</div>` : s.pf ? fig + head : head + fig;
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
       const cls = `ep-bk ${s.cls || ""}`;
-      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span};--mh:${s.mh}px"><div class="ep-kh">${kick}<h3 class="${s.hcls}">${esc(s.it.t)}</h3></div>${fig}${shown.length ? `<div class="ep-tx" style="column-count:${s.cc || s.span}${s.lh ? `;line-height:${((s.editorial ? 1.6 : 1.52) * (1 + s.lh)).toFixed(3)}` : ""}">${body}${marker}</div>` : ""}</article>`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx" style="column-count:${s.cc || s.span}${s.lh ? `;line-height:${((s.editorial ? 1.6 : 1.52) * (1 + s.lh)).toFixed(3)}` : ""}">${body}${marker}</div>` : ""}</article>`;
     }
 
     // a hidden row to measure blocks in (same CSS as the real rows)
@@ -159,12 +162,6 @@
         const words = s.units[0].html.split(" ").length; lo = 1; hi = words - 1;
         while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, 0, mid))) { w = mid; lo = mid + 1; } else hi = mid - 1; }
       }
-      // the whole story fits: let the picture take the spare height (as much as still lets all the text fit)
-      if (k >= n && s.img) {
-        const base = s.mh; lo = base; hi = base + 380; let best = base;
-        while (lo <= hi) { const mid = (lo + hi) >> 1; s.mh = mid; if (fits(s, R, cut(s.units, n, 0))) { best = mid; lo = mid + 1; } else hi = mid - 1; }
-        s.mh = best;
-      }
       // spread what is left over the lines so the column runs down to the bottom of the row
       if (k > 0 || w > 0) {
         const cr = cut(s.units, k, w); lo = 0; hi = Math.round(LH_MAX * 100); let best = 0;
@@ -174,14 +171,34 @@
       return { k, w };
     }
 
+    const TINTS = ["t1", "t2", "t3", "t4"];
     function spec(it, pi, ii, span, rank, bodies, side) {
       const units = parse(bodies[it.id], it.x, X);
       while (units.length && units[0].h) units.shift();
       const lead = rank === 0, wide = span >= 6;
-      const hcls = lead ? (pi === 0 ? "h-xl" : "h-xl2") : wide ? "h-w" : span >= 3 || side ? "h-l" : "h-m";
-      const wantImg = !!safeImg(it.img) && (rank < 2 || rank % 3 === 1);
-      return { it, pi, ii, span, rank, units, hcls, cap: Math.round(span * (lead ? 380 : 270)), img: wantImg, mh: MH[span] || 100, cc: span, side,
-        cls: (lead && pi === 0 ? "lead " : lead ? "lead2 " : "") + (side ? "box " : "") };
+      const url = safeImg(it.img), dm = url ? X.dims[url] : undefined;
+      const hasImg = !!url && dm !== null && (rank < 2 || rank % 3 === 1);
+      // look of this story: the page keeps its rhythm (plain, centred, boxed, picture beside the headline, pull-quote)
+      const v = lead ? -1 : (pi * 3 + rank) % 5;
+      let cls = lead && pi === 0 ? "lead " : lead ? "lead2 v-c " : "", hcls = lead ? (pi === 0 ? "h-xl" : "h-xl2") : wide ? "h-w" : span >= 3 || side ? "h-l" : "h-m";
+      let sideBy = false, pf = false, pq = false, sf = "";
+      if (lead && span >= 4 && units.length > 2 && units[0].n <= 170 && !units[0].open) sf = units.shift().html;
+      if (!lead && !side) {
+        if (v === 1) { cls += "v-c "; pf = true; }
+        else if (v === 2 && span >= 2) cls += "v-bx " + TINTS[(pi + rank) % 4] + " ";
+        else if (v === 3 && span >= 3 && hasImg) { sideBy = true; }
+        else if (v === 4 && span >= 2) { pq = true; cls += "v-c "; }
+        if (wide && hasImg) sideBy = true;
+      }
+      if (span >= 3 && !lead && !sideBy && units.length >= 6) pq = true;
+      if (side) cls += "box ";
+      if (pq) {   // a highlighted line taken from the story, set in a tinted box inside the text
+        let j = -1; for (let i = 4; i < units.length; i++) { const u = units[i]; if (!u.h && !u.pq && u.n >= 55 && u.n <= 150 && !u.open && /[।?!”’"']$/.test(u.html.replace(/<[^>]+>/g, "")) && (j < 0 || /[০-৯0-9‘“]/.test(u.html) && !/[০-৯0-9‘“]/.test(units[j].html))) { if (j < 0) j = i; else if (/[০-৯0-9‘“]/.test(u.html)) { j = i; break; } } }
+        if (j > 0) units.splice(3, 0, { pi: 7000 + rank, h: false, pq: true, open: true, html: units[j].html.replace(/<\/?b>/g, ""), n: units[j].n + 24 });
+      }
+      let ar = dm ? dm.h / dm.w : 0.62; ar = Math.min(span >= 4 ? 0.53 : span === 3 ? 0.8 : 0.95, Math.max(0.42, ar));
+      return { it, pi, ii, span, rank, units, hcls, cap: Math.round(span * (lead ? 380 : 270)), img: hasImg, fr: (Math.round(1000 / ar) / 1000).toString(), cc: span, side, sf, pf, sideBy, flip: pi % 2 === 1,
+        cls };
     }
 
     /* lay out the stories of one page into Hb pixels; opt.conts = stories carried over from the front page */
@@ -218,29 +235,36 @@
       // 1) how tall would each row like to be? F = headline + picture, T = text
       const measure = (f) => {
         rows.forEach((r) => {
-          r.F = 0; r.T = 0; r.sat = true;
+          r.F = 0; r.T = 0; r.M = 0; r.sat = true;
           r.blocks.forEach((s) => {
             const h0 = natural(s, null), k = upto(s.units, s.cap * f), hk = k ? natural(s, cut(s.units, k, 0)) : h0;
+            let k1 = 0; while (k1 < s.units.length && s.units[k1].h) k1++;
+            const hm = k1 < s.units.length ? natural(s, cut(s.units, Math.min(k1 + 1, k || 1), 0)) : h0;   // room for the opening sentence at least
             if (k < s.units.length) r.sat = false;
-            r.F = Math.max(r.F, h0); r.T = Math.max(r.T, hk - h0);
+            r.F = Math.max(r.F, h0); r.T = Math.max(r.T, hk - h0); r.M = Math.max(r.M, Math.min(hm - h0, hk - h0));
           });
         });
       };
-      let f = 1, sumF, sumT, tries = 0;
+      let f = 1, sumF, sumT, sumM, tries = 0;
       for (;;) {
         measure(f);
-        sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0);
+        sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0); sumM = rows.reduce((a, r) => a + r.M, 0);
         if (sumF + sumT >= Hb || rows.every((r) => r.sat) || f >= 5 || ++tries > 7) break;
         f *= 1.35;
       }
-      // too crowded: take pictures away from the bottom rows, then drop the last rows
+      // too crowded (the text must keep at least a quarter of the page): take pictures away from the bottom rows first; the main picture of the page stays
       let guard = 0;
-      while (sumF > Hb * 0.66 && guard++ < 40) {
-        let done = false;
-        for (let i = rows.length - 1; i >= 0 && !done; i--) { const r = rows[i]; if (r.blocks.some((s) => s.img)) { r.blocks.forEach((s) => { s.img = false; }); done = true; } }
-        if (!done) { if (rows.length > 1) rows.pop(); else break; }
+      const dropPic = () => {
+        for (let i = rows.length - 1; i >= 0; i--) {
+          const bs = rows[i].blocks.filter((s) => s.img && s.rank > 0);
+          if (bs.length) { bs.forEach((s) => { s.img = false; }); return true; }
+        }
+        return false;
+      };
+      while ((sumF + sumM > Hb * 0.8 || sumF > Hb * 0.66) && guard++ < 40) {
+        if (!dropPic()) { if (rows.length > 1 && sumF > Hb * 0.9) rows.pop(); else break; }
         measure(f);
-        sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0);
+        sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0); sumM = rows.reduce((a, r) => a + r.M, 0);
       }
       // 2) share Hb between the rows
       let hs;
@@ -249,8 +273,9 @@
         const wts = rows.map((r) => (r.sat ? 0 : r.F + r.T)), ws = wts.reduce((a, b) => a + b, 0), extra = Hb - total;
         hs = rows.map((r, i) => r.F + r.T + (ws ? extra * wts[i] / ws : extra / rows.length));
       } else {
-        const share = Math.max(0.12, (Hb - sumF) / Math.max(sumT, 1));
-        hs = rows.map((r) => r.F + r.T * share);
+        const spare = Hb - sumF - sumM;   // every row keeps room for its opening sentence; the rest is shared by need
+        if (spare >= 0) { const sh = Math.min(1, spare / Math.max(sumT - sumM, 1)); hs = rows.map((r) => r.F + r.M + (r.T - r.M) * sh); }
+        else { const share = Math.max(0.12, (Hb - sumF) / Math.max(sumT, 1)); hs = rows.map((r) => r.F + r.T * share); }
       }
       let acc = 0;
       hs = hs.map((h, i) => { const v = i === rows.length - 1 ? Hb - acc : Math.floor(h); acc += v; return v; });
@@ -265,7 +290,7 @@
             let n = 0, kk = 0;
             while (kk < cr.rest.length && n < 1100) { n += cr.rest[kk].n; kk++; }
             while (kk > 0 && cr.rest[kk - 1].h) kk--;
-            if (kk > 0) out.conts.push({ it: s.it, pi: s.pi, ii: s.ii, units: cr.rest.slice(0, kk), trunc: kk < cr.rest.length });
+            if (kk > 0) out.conts.push({ it: s.it, pi: s.pi, ii: s.ii, units: cr.rest.slice(0, kk).filter((u) => !u.pq), trunc: kk < cr.rest.length });
           }
           return blockHtml(s, cr, { eager: pi === 0 });
         });

@@ -109,8 +109,24 @@ a.ep-b { text-decoration: none; }
 .h-l { font-size: 22px; }
 .h-m { font-size: 17.5px; line-height: 1.3; }
 .h-c { font-size: 16px; line-height: 1.3; }
-.ep-fig { flex: 0 0 var(--mh, 100px); height: var(--mh, 100px); margin: 3px 0 6px; background: #e9e4d6; overflow: hidden; }
-.ep-fig img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ep-fig { flex: none; width: 100%; margin: 3px 0 6px; background: #ece7da; overflow: hidden; }
+.ep-fig img { display: block; width: 100%; height: 100%; object-fit: contain; }   /* the whole picture, in its own proportions */
+.ep-top { flex: none; display: flex; gap: 10px; align-items: flex-start; }
+.ep-top .ep-fig { flex: 0 0 55%; width: 55%; margin: 3px 0 4px; }
+.ep-top .ep-kh { flex: 1 1 0; min-width: 0; }
+.ep-top.rt { flex-direction: row-reverse; }
+.ep-sf { margin: 4px 0 6px; padding: 6px 10px; background: #dfeaf5; font-weight: 700; font-size: 14px; line-height: 1.45; text-align: center; }
+.ep-bk.lead .ep-sf { background: #e6eef7; font-size: 15px; }
+.ep-pq { break-inside: avoid; margin: 5px 0 6px; padding: 7px 9px 8px; background: #efe3f6; border-bottom: 3px solid #8a4fb5; text-align: center; font-weight: 800; font-size: 14px; line-height: 1.4; text-indent: 0; }
+.v-c .ep-kh, .v-c .ep-kk { text-align: center; }
+.v-c .ep-pq { background: #e3f1ea; border-bottom-color: #2f8f64; }
+.ep-bk.v-bx { border: 1.5px solid var(--bc); border-radius: 10px; background: var(--bg); margin: 4px 5px; }
+.ep-bk.v-bx:first-child { border-left-color: var(--bc); }
+.ep-bk.v-bx.t1 { --bc: #3a9ca0; --bg: #eef8f8; }
+.ep-bk.v-bx.t2 { --bc: #e0903a; --bg: #fdf3e6; }
+.ep-bk.v-bx.t3 { --bc: #4a86c8; --bg: #eef4fb; }
+.ep-bk.v-bx.t4 { --bc: #9a5fc0; --bg: #f6effa; }
+.ep-bk.v-bx .ep-pq { background: #fff; }
 .ep-tx { flex: 1 1 auto; min-height: 0; overflow: hidden; font-size: 12.2px; line-height: 1.52; text-align: justify; column-gap: 14px; column-rule: none; column-fill: auto; hyphens: manual; word-break: normal; overflow-wrap: break-word; }
 .ep-row.nat .ep-tx { column-fill: balance; }
 .ep-tx p { margin: 0; text-indent: 11px; }

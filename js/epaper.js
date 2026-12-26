@@ -69,7 +69,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   const stateBox = (h, p, btn) => `<div class="ep-state"><h2>${h}</h2><p>${p}</p>${btn || ""}</div>`;
 
   const L = window.VOSB_EP_LAYOUT;
-  const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn };
+  const DIMS = {};   // picture address -> { w, h } (read before the pages are made, so every picture can be shown whole, in its own proportions)
+  const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn, dims: DIMS };
   const LOGO = "/assets/ep-logo.png";
   const NAME = "VOICE OF STARTUP BANGLADESH";
   let BODIES = {}, FULL = {}, FULLP = {}, PAGES = [], CONT = {}, ENG = null, ADP = [];
@@ -132,6 +133,17 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       await (document.fonts.ready || Promise.resolve());
     } catch (e) {}
   }
+  /* look at every cover picture first (at most ~6 s): its real proportions decide how tall it is on the page; a picture that cannot be loaded is left out */
+  function loadDims(ed) {
+    const urls = []; (ed.pages || []).forEach((pg) => (pg.items || []).forEach((it) => { const u = safeImg(it.img); if (u && !(u in DIMS) && urls.indexOf(u) < 0) urls.push(u); }));
+    const jobs = urls.map((u) => new Promise((ok) => {
+      const im = new Image(); im.referrerPolicy = "no-referrer"; im.decoding = "async";
+      im.onload = () => { DIMS[u] = im.naturalWidth > 0 && im.naturalHeight > 0 ? { w: im.naturalWidth, h: im.naturalHeight } : null; ok(); };
+      im.onerror = () => { DIMS[u] = null; ok(); };
+      im.src = u;
+    }));
+    return Promise.race([Promise.all(jobs), new Promise((ok) => setTimeout(ok, 6000))]);
+  }
   async function buildPages(ed) {
     BODIES = {}; FULL = {}; FULLP = {};
     try {   // short text for every story (to fill the pages) + the whole text of the front page (so the jump lines have something to carry on with)
@@ -139,7 +151,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       if (m && typeof m === "object" && !Array.isArray(m)) BODIES = m;
       if (f && typeof f === "object" && !Array.isArray(f)) { Object.assign(BODIES, f); FULL[0] = f; FULLP[0] = 2; }
     } catch (e) {}
-    await fontsReady();
+    await Promise.all([fontsReady(), loadDims(ed)]);
     let meas = document.getElementById("ep-meas");
     if (!meas) { meas = document.createElement("div"); meas.id = "ep-meas"; meas.className = "ep-meas"; meas.setAttribute("aria-hidden", "true"); document.body.appendChild(meas); }
     meas.innerHTML = ""; ENG = L.create(X, meas);
