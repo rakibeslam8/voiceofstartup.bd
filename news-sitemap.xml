@@ -2662,48 +2662,4 @@
       <news:title>Credence Housing banks on buyer trust</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-effective-are-home-remedies-to-reduce-cough</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:04:08.011Z</news:publication_date>
-      <news:title>কাশি কমাতে ঘরোয়া টোটকা কতটা কার্যকর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-effective-are-home-remedies-to-reduce-cough</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:04:08.011Z</news:publication_date>
-      <news:title>How effective are home remedies for easing a cough?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-500-year-old-market-of-baghar-is-rich-in-padma-s-fodder-vegetables</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:02:09.116Z</news:publication_date>
-      <news:title>পদ্মার চরের সবজিতে সমৃদ্ধ বাঘার ৫০০ বছরের পুরোনো হাট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-500-year-old-market-of-baghar-is-rich-in-padma-s-fodder-vegetables</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:02:09.116Z</news:publication_date>
-      <news:title>Vegetables from the Padma chars fill Bagha&#39;s 500-year-old haat</news:title>
-    </news:news>
-  </url>
 </urlset>
