@@ -2728,26 +2728,4 @@
       <news:title>Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/acc-sought-release-of-663-s-alam-bank-accounts-what-do-the-rules-allow</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:07:06.188Z</news:publication_date>
-      <news:title>এস আলমের ৬৬৩ ব্যাংক হিসাব ছাড়ের আবেদন দুদকের: নিয়ম কী বলে?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/acc-sought-release-of-663-s-alam-bank-accounts-what-do-the-rules-allow</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:07:06.188Z</news:publication_date>
-      <news:title>ACC sought release of 663 S Alam bank accounts. What do the rules allow?</news:title>
-    </news:news>
-  </url>
 </urlset>
