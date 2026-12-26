@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my44sjqwx44</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:05:00.183Z</news:publication_date>
+      <news:title>এআই যুগে পুরোনো দলিল আর ডায়েরির ডিজিটাল ভবিষ্যৎ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my44sjqwx44</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:05:00.183Z</news:publication_date>
+      <news:title>The digital future of old documents and diaries in the AI ​​age</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my44tt0sp9c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:05:00.183Z</news:publication_date>
+      <news:title>৯৫ শতাংশ কম দামে মেলে কৃত্রিম হীরা, চীনের দাপটে বদলে যাচ্ছে হীরার বিশ্ববাজার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my44tt0sp9c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:05:00.183Z</news:publication_date>
+      <news:title>95 percent lower price of synthetic diamonds, the global diamond market is changing under the influence of China</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/amcham-business-award-returns-after-22-years-nominations-open</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:05:00.183Z</news:publication_date>
+      <news:title>AmCham বিজনেস অ্যাওয়ার্ড ২২ বছর পর ফেরত, মনোনয়ন খোলা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/amcham-business-award-returns-after-22-years-nominations-open</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:05:00.183Z</news:publication_date>
+      <news:title>AmCham Business Award returns after 22 years, nominations open</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/simple-steps-to-keep-personal-information-safe-from-hackers</loc>
     <news:news>
       <news:publication>
@@ -2836,50 +2902,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T08:12:00.000Z</news:publication_date>
       <news:title>Built by expatriate entrepreneurs, &#39;Teltrips&#39; is for Bangladeshi travellers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bagha-market-is-worth-thousands-of-crores-of-rupees-a-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:05:10.944Z</news:publication_date>
-      <news:title>বাঘা হাটে বছরে হাজার কোটি টাকার কারবার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bagha-market-is-worth-thousands-of-crores-of-rupees-a-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:05:10.944Z</news:publication_date>
-      <news:title>Bagha Haat Does Tk 1,000 Crore in Business a Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/even-if-the-policy-interest-rate-is-reduced-there-is-no-pressure-to-re</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:03:04.509Z</news:publication_date>
-      <news:title>নীতি সুদহার কমলেও ঋণের সুদহার কমানোর চাপ তৈরি হচ্ছে না</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/even-if-the-policy-interest-rate-is-reduced-there-is-no-pressure-to-re</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:03:04.509Z</news:publication_date>
-      <news:title>Policy rate cuts unlikely to push banks to lower lending rates</news:title>
     </news:news>
   </url>
 </urlset>
