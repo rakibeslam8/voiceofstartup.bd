@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:31:12 GMT</lastBuildDate>
+    <item>
+      <title>এআই ব্যবহার না শেখা বড় ভুল হবে, মনে করেন রিড হফম্যান</title>
+      <link>https://www.voiceofstartup.bd/read/not-learning-how-to-use-ai-would-be-a-big-mistake-says-reid-hoffman</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/not-learning-how-to-use-ai-would-be-a-big-mistake-says-reid-hoffman</guid>
+      <pubDate>Sat, 26 Dec 2026 11:31:12 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>কৃত্রিম বুদ্ধিমত্তার বিরোধিতা করাকে সামাজিকভাবে জনপ্রিয় একটি প্রবণতা হিসেবে দেখছেন তরুণদের একাংশ।</description>
+    </item>
     <item>
       <title>দুর্নীতি দমন কমিশনে কনস্টেবলসহ ৪০ পদে নিয়োগে বিজ্ঞপ্তি</title>
       <link>https://www.voiceofstartup.bd/read/anti-corruption-commission-recruitment-notification-for-40-posts-inclu</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 26 Dec 2026 03:06:00 GMT</pubDate>
       <category>সুযোগ ও কাজের তথ্য</category>
       <description>আড়ং নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ করেছে। পোশাক প্রস্তুতকারক ও বিপণন প্রতিষ্ঠানটির ই-কমার্স (টেম্পোরারি) বিভাগ অ্যাসিস্ট্যান্ট পদে জনবল নিয়োগের লক্ষ্যে এ...</description>
-    </item>
-    <item>
-      <title>ওয়ালটনে জব সার্কুলার, ভাতা-বিমাসহ রয়েছে প্রভিডেন্ট ফান্ড</title>
-      <link>https://www.voiceofstartup.bd/read/post-my3t2qco184</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my3t2qco184</guid>
-      <pubDate>Sat, 26 Dec 2026 02:35:00 GMT</pubDate>
-      <category>সুযোগ ও কাজের তথ্য</category>
-      <description>ওয়ালটন হাই-টেক ইন্ডাস্ট্রিজ পিএলসি নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ করেছে। প্রতিষ্ঠানটি বিজনেস কোঅর্ডিনেটর টু ডিরেক্টর পদে জনবল নিয়োগের লক্ষ্যে এ বিজ্ঞপ্তি...</description>
     </item>
   </channel>
 </rss>

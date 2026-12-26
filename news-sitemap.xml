@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/not-learning-how-to-use-ai-would-be-a-big-mistake-says-reid-hoffman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:31:12.420Z</news:publication_date>
+      <news:title>এআই ব্যবহার না শেখা বড় ভুল হবে, মনে করেন রিড হফম্যান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/not-learning-how-to-use-ai-would-be-a-big-mistake-says-reid-hoffman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:31:12.420Z</news:publication_date>
+      <news:title>Not learning how to use AI would be a big mistake, says Reid Hoffman</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/anti-corruption-commission-recruitment-notification-for-40-posts-inclu</loc>
     <news:news>
       <news:publication>
