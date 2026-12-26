@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/housing-companies-look-at-luxury-projects-for-wealthy-customers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:02:10.017Z</news:publication_date>
+      <news:title>ধনী গ্রাহকের জন্য বিলাসী প্রকল্পে নজর আবাসন কোম্পানিগুলোর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/housing-companies-look-at-luxury-projects-for-wealthy-customers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:02:10.017Z</news:publication_date>
+      <news:title>Housing companies look at luxury projects for wealthy customers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/1-lakh-35-thousand-applications-for-4-thousand-800-seats-in-freelancin</loc>
     <news:news>
       <news:publication>
