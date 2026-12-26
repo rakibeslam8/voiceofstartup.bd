@@ -321,3 +321,4 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 .ep-clipbox.snapmode .meta { justify-content: center; }
 .ep-rdh { margin: 6px 0 8px; padding-top: 10px; border-top: 1px solid #e3dccb; text-align: center; font-size: .78rem; font-weight: 700; color: #8a7e66; letter-spacing: .02em; }
 .ep-clipbox.snapmode .ct { text-align: left; }
+.ep-tx.big { text-align: left; }

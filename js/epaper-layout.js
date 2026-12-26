@@ -135,7 +135,7 @@
       const top = !fig ? head : s.sideBy ? `<div class="ep-top${s.flip ? " rt" : ""}">${fig}${head}</div>` : s.pf ? fig + head : head + fig;
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
       const cls = `ep-bk ${s.cls || ""}`;
-      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}" style="column-count:${s.cc || s.span}${s.lh ? `;line-height:${s.editorial ? ((1.6 * (1 + s.lh)).toFixed(3)) : Math.round(curLh * (1 + s.lh)) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}${s.fz ? " big" : ""}" style="column-count:${s.cc || s.span}${s.fz ? `;font-size:${(curFs * s.fz).toFixed(2)}px` : ""}${s.lh || s.fz ? `;line-height:${s.editorial ? ((1.6 * (1 + (s.lh || 0))).toFixed(3)) : Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0))) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
     }
 
     // a hidden row to measure blocks in (same CSS as the real rows)
@@ -162,7 +162,7 @@
     function fit(s, R0) {
       const R = R0 - SAFE, n = s.units.length;
       const fits = (cr_) => fits0(s, R, cr_);
-      s.lh = 0;
+      s.lh = 0; s.fz = 0;
       if (!fits(cut(s.units, 0, 0))) { if (s.img) { s.img = false; return fit(s, R0); } return { k: 0, w: 0 }; }
       let lo = 0, hi = n, k = 0;
       if (fits(cut(s.units, n, 0))) k = n;   // the usual case: the whole text fits
@@ -178,12 +178,20 @@
       }
       // spread what is left over the lines so the column runs down to the bottom of the row (whole-pixel line heights: only a few steps to try)
       if (k > 0 || w > 0) {
-        const cr = cut(s.units, k, w), maxPx = Math.round(curLh * (1 + LH_MAX));
-        lo = curLh + 1; hi = maxPx; let best = curLh;
-        while (lo <= hi) { const mid = (lo + hi) >> 1; s.lh = (mid - 0.4) / curLh - 1; if (fits(cr)) { best = mid; lo = mid + 1; } else hi = mid - 1; }
-        s.lh = best > curLh ? (best - 0.4) / curLh - 1 : 0;
+        const cr = cut(s.units, k, w);
+        // a short story in a tall box: set it a little bigger (whole story only, never more than +18 %) before the lines are spread
+        s.fz = 0;
+        if (k === n && !s.editorial && !s.jump) {
+          let zl = 1, zh = 1.18, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
+          for (let i = 0; i < 5; i++) { const zm = (zl + zh) / 2; if (tryz(zm)) { bz = zm; zl = zm; } else zh = zm; }
+          s.fz = bz > 1.015 ? Math.round(bz * 1000) / 1000 : 0;
+        }
+        const baseLh = Math.round(curLh * (s.fz || 1)), maxPx = Math.round(baseLh * (1 + LH_MAX));
+        lo = baseLh + 1; hi = maxPx; let best = baseLh;
+        while (lo <= hi) { const mid = (lo + hi) >> 1; s.lh = (mid - 0.4) / baseLh - 1; if (fits(cr)) { best = mid; lo = mid + 1; } else hi = mid - 1; }
+        s.lh = best > baseLh ? (best - 0.4) / baseLh - 1 : 0;
         // the printed box is a little taller than the safe one: it must fit there too (breaks that must stay together can lay out differently)
-        while (s.lh > 0 && !fits0(s, R0, cr)) { best--; s.lh = best > curLh ? (best - 0.4) / curLh - 1 : 0; }
+        while (s.lh > 0 && !fits0(s, R0, cr)) { best--; s.lh = best > baseLh ? (best - 0.4) / baseLh - 1 : 0; }
       }
       return { k, w };
     }
@@ -336,7 +344,7 @@
         const nat = rows.map((r) => {
           if (flexRow(r)) { lmin = Math.max(lmin, Math.max.apply(null, r.blocks.map((s) => natural(s, cut(s.units, Math.min(2, s.units.length), 0)))) + 70); return 0; }
           let h = Math.ceil(Math.max.apply(null, r.blocks.map((s) => natural(s, cut(s.units, s.units.length, 0))))) + SAFE;
-          for (let g = 0; verify && g < 30 && !r.blocks.every((s) => { s.lh = 0; const all = cut(s.units, s.units.length, 0); return fits0(s, h - SAFE, all) && fits0(s, h, all); }); g++) h += 4;
+          for (let g = 0; verify && g < 30 && !r.blocks.every((s) => { s.lh = 0; s.fz = 0; const all = cut(s.units, s.units.length, 0); return fits0(s, h - SAFE, all) && fits0(s, h, all); }); g++) h += 4;
           return h;
         });
         const fixed = nat.reduce((a, b) => a + b, 0), hasFlex = rows.some(flexRow);
@@ -413,7 +421,7 @@
         const cur = parseFloat(cu ? cu.fr : s.fr), lowest = 1 / Math.min(s.cimg ? 1.1 : 1, arN);
         if (!(lowest < cur - 0.02)) return;
         const set = (f) => { if (cu) cu.fr = String(f); else s.fr = String(f); };
-        s.lh = 0;
+        s.lh = 0; s.fz = 0;
         set(lowest);
         if (fits0(s, R, all)) return;
         let lo = lowest, hi = cur;
