@@ -52,10 +52,12 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
         const n = await page.locator(".ep-page").count();
         if (n < 1) throw new Error("no pages drawn");
         // page pictures (screen look)
+        const shots = [];
         for (let i = 0; i < Math.min(n, 8); i++) {
           await page.evaluate((k) => { const b = document.querySelector(`.ep-th[data-go="${k}"]`); if (b) b.click(); }, i);
           await page.waitForTimeout(500);
           const buf = await page.locator(".ep-page.on").screenshot({ type: "jpeg", quality: 80 });
+          shots.push(buf);
           await up(`${d}-p${i + 1}.jpg`, buf, "image/jpeg");
         }
         // PDF (print look, all pages)
@@ -73,7 +75,32 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
           });
         });
         await page.waitForTimeout(300);
-        const pdf = await page.pdf({ width: "210mm", height: "380mm", printBackground: true, preferCSSPageSize: true });
+        // Chrome writes web pictures into a PDF almost uncompressed, which makes it huge: shrink every cover to at most 700 px wide (JPEG) first.
+        await page.evaluate(async () => {
+          const imgs = Array.from(document.querySelectorAll(".ep-page img")).filter((im) => im.src && !im.src.startsWith("data:"));
+          await Promise.all(imgs.map(async (im) => {
+            try {
+              const r = await fetch(im.src, { mode: "cors" }); if (!r.ok) return;
+              const bm = await createImageBitmap(await r.blob());
+              const k = Math.min(1, 700 / bm.width), c = document.createElement("canvas");
+              c.width = Math.max(1, Math.round(bm.width * k)); c.height = Math.max(1, Math.round(bm.height * k));
+              c.getContext("2d").drawImage(bm, 0, 0, c.width, c.height);
+              im.removeAttribute("srcset"); im.src = c.toDataURL("image/jpeg", 0.72);
+              await im.decode().catch(() => {});
+            } catch (e) { /* keep the original picture */ }
+          }));
+        });
+        await page.waitForTimeout(300);
+        let pdf = await page.pdf({ width: "210mm", height: "380mm", printBackground: true, preferCSSPageSize: true });
+        if (pdf.length > 5.5 * 1024 * 1024) {
+          // still too big for the upload limit: make the PDF from the page pictures instead (same look, text not selectable)
+          const pg2 = await ctx.newPage();
+          const html = shots.map((b) => `<img src="data:image/jpeg;base64,${b.toString("base64")}" style="display:block;width:210mm;height:379mm;object-fit:contain;object-position:top;break-after:page">`).join("");
+          await pg2.setContent(`<html><head><style>@page{size:210mm 380mm;margin:0}</style></head><body style="margin:0">${html}</body></html>`);
+          pdf = await pg2.pdf({ width: "210mm", height: "380mm", preferCSSPageSize: true, printBackground: true });
+          await pg2.close();
+          console.log(d + ": PDF rebuilt from pictures (too large)");
+        }
         await up(`${d}.pdf`, pdf, "application/pdf");
         await call(`a=done&d=${d}&pdf=1&imgs=${Math.min(n, 8)}`);
         console.log(`${d}: PDF ${(pdf.length / 1024) | 0} KB + ${Math.min(n, 8)} pictures`);
