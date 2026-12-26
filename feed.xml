@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:33:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:02:05 GMT</lastBuildDate>
+    <item>
+      <title>ফ্রিল্যান্সিং প্রশিক্ষণে ৪ হাজার ৮০০ আসনে আবেদন ১ লাখ ৩৫ হাজার</title>
+      <link>https://www.voiceofstartup.bd/read/1-lakh-35-thousand-applications-for-4-thousand-800-seats-in-freelancin</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/1-lakh-35-thousand-applications-for-4-thousand-800-seats-in-freelancin</guid>
+      <pubDate>Sat, 26 Dec 2026 16:02:05 GMT</pubDate>
+      <category>সুযোগ ও কাজের তথ্য</category>
+      <description>দেশের ৬৪ জেলায় একযোগে অনুষ্ঠিত হয়েছে যুব উন্নয়ন অধিদপ্তরের ফ্রিল্যান্সিং প্রশিক্ষণ কর্মসূচির নবম ব্যাচের লিখিত ভর্তি পরীক্ষা।</description>
+    </item>
     <item>
       <title>বাড়ির নিরাপত্তার বাইরেও অ্যামাজনের রিং ক্যামেরার পাঁচ বিস্ময়কর ব্যবহার</title>
       <link>https://www.voiceofstartup.bd/read/five-surprising-ways-to-use-amazon-s-ring-cameras-beyond-home-security</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 26 Dec 2026 08:10:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বেসরকারি ব্যাংকমালিকদের সংগঠন বাংলাদেশ অ্যাসোসিয়েশন অব ব্যাংকসের (বিএবি) ৩৩ বছরের ইতিহাসে এই প্রথম চেয়ারম্যান পদে ভোট হচ্ছে।</description>
-    </item>
-    <item>
-      <title>এআই যুগে পুরোনো দলিল আর ডায়েরির ডিজিটাল ভবিষ্যৎ</title>
-      <link>https://www.voiceofstartup.bd/read/post-my44sjqwx44</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my44sjqwx44</guid>
-      <pubDate>Sat, 26 Dec 2026 08:05:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>দুপুরবেলা চিলেকোঠার পুরোনো ট্রাংক খুলে দাদার হাতে লেখা একটা ডায়েরি পেলেন মেঘলা (ছদ্মনাম)। ফোনের ক্যামেরা ধরলেন, যদি লেখাটা নিজে নিজে টাইপ হয়ে যেত!</description>
     </item>
   </channel>
 </rss>

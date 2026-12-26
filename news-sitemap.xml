@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/1-lakh-35-thousand-applications-for-4-thousand-800-seats-in-freelancin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T16:02:05.420Z</news:publication_date>
+      <news:title>ফ্রিল্যান্সিং প্রশিক্ষণে ৪ হাজার ৮০০ আসনে আবেদন ১ লাখ ৩৫ হাজার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/1-lakh-35-thousand-applications-for-4-thousand-800-seats-in-freelancin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T16:02:05.420Z</news:publication_date>
+      <news:title>1 lakh 35 thousand applications for 4 thousand 800 seats in freelancing training</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/five-surprising-ways-to-use-amazon-s-ring-cameras-beyond-home-security</loc>
     <news:news>
       <news:publication>
