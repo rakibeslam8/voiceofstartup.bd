@@ -265,10 +265,9 @@
     if (top) {
       top.innerHTML = `
       <div class="topbar"><div class="container">
-        <span class="date">${bnDigits(new Date().toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", lang !== "bn" && window.matchMedia && window.matchMedia("(max-width: 760px)").matches ? { timeZone: "Asia/Dhaka", weekday: "short", year: "numeric", month: "short", day: "numeric" } : { timeZone: "Asia/Dhaka", weekday: "long", year: "numeric", month: "long", day: "numeric" }))}</span>
-        ${page === "/epaper" ? `<span class="tb-ep" id="tb-ep" role="toolbar" aria-label="${T("ই-পেপার", "E-paper")}"></span>` : ""}
+        <span class="tb-left"><span class="date">${bnDigits(new Date().toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", lang !== "bn" && window.matchMedia && window.matchMedia("(max-width: 760px)").matches ? { timeZone: "Asia/Dhaka", weekday: "short", year: "numeric", month: "short", day: "numeric" } : { timeZone: "Asia/Dhaka", weekday: "long", year: "numeric", month: "long", day: "numeric" }))}</span><a class="epbtn eb-l${page === "/epaper" ? " on" : ""}" href="/epaper">${T("ই-পেপার", "E-paper")}</a></span>
         <a class="tb-brand" href="/" aria-label="Voice of Startup Bangladesh">Voice of Startup Bangladesh</a>
-        <span class="tb-soc${PWA.done ? " no-install" : ""}"><a class="epbtn${page === "/epaper" ? " on" : ""}" href="/epaper">${T("ই-পেপার", "E-paper")}</a>${installBtn()}${Object.keys(C.social).map((k) => `<a data-s="${k}" href="${C.social[k]}" target="_blank" rel="noopener" aria-label="${LABEL[k]}">${ICON[k].replace(/fill="[^"]*"/g, "").replace(/<defs>.*<\/defs>/, "")}</a>`).join("")}</span>
+        <span class="tb-soc${PWA.done ? " no-install" : ""}"><a class="epbtn eb-r${page === "/epaper" ? " on" : ""}" href="/epaper">${T("ই-পেপার", "E-paper")}</a>${installBtn()}${Object.keys(C.social).map((k) => `<a data-s="${k}" href="${C.social[k]}" target="_blank" rel="noopener" aria-label="${LABEL[k]}">${ICON[k].replace(/fill="[^"]*"/g, "").replace(/<defs>.*<\/defs>/, "")}</a>`).join("")}</span>
       </div></div>
       <header class="site-header"><div class="container">
         <a class="brand" href="/" aria-label="Voice of Startup Bangladesh"><img src="/assets/logo.png" alt="Voice of Startup BD logo"></a>

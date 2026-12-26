@@ -306,27 +306,18 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const s = IS_PDF ? 1 : Math.min(1.6, Math.max(0.2, b.clientWidth / 1000));
     b.style.setProperty("--s", s.toFixed(4));
   }
-  function placeTb() {
-    const tb = document.getElementById("tb-ep");
-    if (tb && st.tbHtml) { tb.innerHTML = st.tbHtml; tb.classList.add("on"); document.body.classList.add("ep-tbmode"); }
-    else if (!tb && st.tbHtml && !st.tbWait) { st.tbWait = 1; setTimeout(placeTb, 600); setTimeout(placeTb, 1800); }
-    return tb;
-  }
   function paint() {
     const ed = st.ed, prev = ed.prev, next = ed.next, np = ed.pages.length;
     const dp = dparts(ed.date), dShort = esc(bn(dp.d) + " " + MONTHS[dp.m - 1]);
-    // the day / search / pdf / print / mail buttons live in the dark bar at the very top of the site (next to the date and the install button)
-    const tbHtml = `<button type="button" class="tb-b" data-act="day" data-d="${esc(prev || "")}" ${prev ? "" : "disabled"} aria-label="আগের সংখ্যা">‹</button>
-        <button type="button" class="tb-b tb-d" data-act="archive" aria-label="আর্কাইভ — তারিখ বেছে নিন"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15" rx="2"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg><span class="dtx">${esc(WDAY[dp.dow])}, ${dShort}</span></button>
-        <button type="button" class="tb-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা">›</button>
-        <button type="button" class="tb-b" data-act="search" aria-label="খুঁজুন"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M20 20l-4-4"/></svg></button>
-        ${ed.pdf ? `<a class="tb-b" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener" aria-label="পিডিএফ নামান"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.500 11l4.500 4.500 4.500-4.500M5 19.500h14"/></svg></a>` : ""}
-        <button type="button" class="tb-b" data-act="print" aria-label="প্রিন্ট"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3.500h10V9"/><rect x="3.500" y="9" width="17" height="8" rx="2"/><rect x="7" y="14" width="10" height="6.500"/></svg></button>
-        <button type="button" class="tb-b" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel().replace(/<span.*$/, "")}</button>`;
-    st.tbHtml = tbHtml; const tb = placeTb();
-    root.innerHTML = `<div class="ep-bar${tb ? " slim" : ""}" role="toolbar" aria-label="ই-পেপার">
+    root.innerHTML = `<div class="ep-bar" role="toolbar" aria-label="ই-পেপার">
+        <button type="button" class="ep-b" data-act="day" data-d="${esc(prev || "")}" ${prev ? "" : "disabled"} aria-label="আগের সংখ্যা">‹<span class="hm"> আগের দিন</span></button>
+        <button type="button" class="ep-b o" data-act="archive" aria-label="আর্কাইভ">📅 <span class="hm">${esc(WDAY[dparts(ed.date).dow])}, </span>${esc(bn(dparts(ed.date).d) + " " + MONTHS[dparts(ed.date).m - 1] + " " + bn(dparts(ed.date).y))}</button>
+        <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা"><span class="hm">পরের দিন </span>›</button>
         <select class="ep-sel" id="ep-sel" aria-label="পাতা বেছে নিন">${ed.pages.map((p, i) => `<option value="${i}"${i === st.page ? " selected" : ""}>পাতা ${esc(bn(i + 1))} · ${esc(p.name)}</option>`).join("")}</select>
-      </div>
+        <button type="button" class="ep-b ln" data-act="search" aria-label="খুঁজুন">🔍<span class="hm"> খুঁজুন</span></button>
+        ${ed.pdf ? `<a class="ep-b ln" href="${esc(FILES + ed.date + ".pdf")}" target="_blank" rel="noopener" aria-label="পিডিএফ নামান">⬇<span class="hm"> পিডিএফ</span></a>` : ""}
+        <button type="button" class="ep-b ln hm" data-act="print">প্রিন্ট</button>
+        <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div>
       <div class="ep-wrap">
         <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${PAGES.map((h, i) => `<div class="ep-th${i === st.page ? " on" : ""}" role="button" tabindex="0" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(ed.pages[i].name)}"><i>${esc(bn(i + 1))}</i><span class="tp">${thumbOf(h)}</span></div>`).join("")}</nav>
         <div class="ep-stagebox" id="ep-stagebox"><button type="button" class="ep-arrow l" data-act="pg-" aria-label="আগের পাতা" ${st.page === 0 ? "disabled" : ""}>‹</button><button type="button" class="ep-arrow r" data-act="pg+" aria-label="পরের পাতা" ${st.page >= np - 1 ? "disabled" : ""}>›</button>
@@ -367,6 +358,18 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   function urlSync() { try { const u = new URL(location.href); u.searchParams.set("d", st.ed.date); st.page ? u.searchParams.set("p", String(st.page + 1)) : u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + u.search); } catch (e) {} }
 
   /* ---- loading ---- */
+  /* While the interactive pages are being laid out (a few seconds the first time on a device), show the page picture the server already made,
+     so the reader sees the paper at once instead of an empty box. Skipped when the saved layout of this day is on the device (it opens at once anyway). */
+  function previewPaint(ed) {
+    try {
+      const np = ed.pages.length; if (!(ed.imgs >= np) || IS_PDF) return;
+      let k = ""; try { k = (JSON.parse(localStorage.getItem("vosb-ep-last") || "null") || {}).k || ""; } catch (e) {}
+      if (k.slice(-ed.date.length - 1) === "-" + ed.date) return;
+      const n = Math.min(Math.max(st.pend ? st.pend[0] : st.page, 0), np - 1) + 1;
+      root.innerHTML = `<div class="ep-prev"><img src="${esc(FILES + ed.date + "-p" + n + ".jpg")}" alt="" fetchpriority="high" referrerpolicy="no-referrer"><span class="ep-prevnote">ইন্টারেক্টিভ পাতা তৈরি হচ্ছে…</span></div>`;
+      const im = root.querySelector(".ep-prev img"); if (im) im.addEventListener("error", () => { const b = im.parentNode; if (b) b.remove(); });
+    } catch (e) {}
+  }
   async function load(d) {
     root.innerHTML = skeleton();
     document.body.classList.remove("ep-all");
@@ -386,6 +389,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       const want = Number(new URLSearchParams(location.search).get("p")) || 1;
       st.page = Math.min(Math.max(want - 1, 0), ed.pages.length - 1); st.sel = null;
       document.title = "ই-পেপার · " + longBn(ed.date) + " | Voice of Startup Bangladesh";
+      previewPaint(ed);
       if (!ADS.length && !st.adsTried) { st.adsTried = true; await loadAds(); }
       if (st.mail === null) mailStatus();
       if (st.pend) { st.page = Math.min(st.pend[0], ed.pages.length - 1); }
@@ -475,7 +479,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   }
 
   /* ---- e-mail edition (members who ask for it) ---- */
-  async function mailStatus() { const A = window.VOSB_AUTH; if (!(A && A.isIn && A.isIn())) { st.mail = false; return; } try { st.mail = !!(await rpc("epaper_mail_get", {})); } catch (e) { st.mail = false; } const b = document.querySelector('#tb-ep [data-act="mail"]'); if (b) b.innerHTML = mailLabel().replace(/<span.*$/, ""); }
+  async function mailStatus() { const A = window.VOSB_AUTH; if (!(A && A.isIn && A.isIn())) { st.mail = false; return; } try { st.mail = !!(await rpc("epaper_mail_get", {})); } catch (e) { st.mail = false; } const b = document.querySelector('.ep-bar [data-act="mail"]'); if (b) b.innerHTML = mailLabel(); }
   async function toggleMail() {
     const A = window.VOSB_AUTH;
     if (!(A && A.isIn && A.isIn())) { const u = A && A.requireLogin ? await A.requireLogin("ইমেইলে ই-পেপার পেতে লগইন করুন", "Sign in to get the e-paper by e-mail") : null; if (!u) return; await mailStatus(); }

@@ -331,3 +331,8 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 .ep-snapbox .ep-fig.bl::before { display: block; }
 .ep-th .ep-fig.bl::before { display: none; }
 .ep-tx { word-spacing: -0.06em; text-wrap: pretty; }
+
+/* page picture shown while the interactive pages are being made */
+.ep-prev { position: relative; max-width: 1000px; margin: 0 auto; background: var(--paper, #fff); border: 1px solid #d3c8b0; }
+.ep-prev img { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 1520; }
+.ep-prevnote { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); padding: 7px 14px; border-radius: 999px; background: rgba(20, 17, 13, .82); color: #fff; font-size: .82rem; font-weight: 700; white-space: nowrap; }
