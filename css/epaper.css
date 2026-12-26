@@ -127,11 +127,11 @@ a.ep-b { text-decoration: none; }
 .ep-bk.v-bx.t3 { --bc: #4a86c8; --bg: #eef4fb; }
 .ep-bk.v-bx.t4 { --bc: #9a5fc0; --bg: #f6effa; }
 .ep-bk.v-bx .ep-pq { background: #fff; }
-.ep-tx { flex: 1 1 auto; min-height: 0; overflow: hidden; font-size: var(--fs, 11.2px); line-height: var(--lh, 17px); text-align: justify; column-gap: 14px; column-rule: none; column-fill: auto; hyphens: manual; word-break: normal; overflow-wrap: break-word; }
+.ep-tx { flex: 1 1 auto; min-height: 0; overflow: hidden; font-size: var(--fs, 11.2px); line-height: var(--lh, 17px); text-align: justify; column-gap: 14px; column-rule: none; column-fill: balance; hyphens: manual; word-break: normal; overflow-wrap: break-word; }
 .ep-row.nat .ep-tx, .ep-tx.bal { column-fill: balance; }
 .ep-tx p { margin: 0; text-indent: 11px; }
 .ep-tx p.c { text-indent: 0; }
-.ep-tx h4 { margin: 4px 0 2px; font-size: calc(var(--fs, 11.2px) * 1.1); line-height: 1.35; font-weight: 800; text-align: left; break-after: avoid; }
+.ep-tx h4 { margin: 0; font-size: calc(var(--fs, 11.2px) * 1.08); line-height: var(--lh, 17px); font-weight: 800; text-align: left; break-after: avoid; }
 .ep-tx .by { font-weight: 800; color: #a8200f; }
 .ep-web { text-align: right; font-weight: 700; font-size: 11px; color: #a63f06; margin-top: 3px; break-inside: avoid; }
 .ep-jump { text-align: right; font-weight: 800; font-size: 12px; color: var(--red); margin-top: 3px; break-inside: avoid; cursor: pointer; }

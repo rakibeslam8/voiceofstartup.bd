@@ -109,7 +109,7 @@
     const dm = X.dims && X.dims[url], f = parseFloat(fr);
     if (!(dm && dm.w && dm.h && f > 0)) return { c: "", st: "" };
     const nat = dm.w / dm.h, r = f / nat;
-    if (r >= 0.82 && r <= 1.22) return { c: " cv", st: "" };
+    if (r >= 0.74 && r <= 1.34) return { c: " cv", st: "" };
     if (r > 0.97 && r < 1.03) return { c: "", st: "" };
     return { c: " bl", st: meas ? "" : `;--bg:url('${url}')` };
   }
@@ -168,7 +168,7 @@
       return true;
     }
     /* the most text that fits a block of height R: whole sentences only, then the spare height is spread over the lines */
-    const LH_MAX = 0.1;   // at most +10 % line height (more looks airy)
+    const LH_MAX = 0.08;   // at most +10 % line height (more looks airy)
     function fit(s, R0) {
       const R = R0 - SAFE, n = s.units.length;
       const fits = (cr_) => fits0(s, R, cr_);
@@ -192,7 +192,7 @@
         // a short story in a tall box: set it a little bigger (whole story only, never more than +18 %) before the lines are spread
         s.fz = 0;
         if (k === n && !s.editorial && !s.jump) {
-          let zl = 1, zh = 1.22, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
+          let zl = 1, zh = 1.1, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
           for (let i = 0; i < 5; i++) { const zm = (zl + zh) / 2; if (tryz(zm)) { bz = zm; zl = zm; } else zh = zm; }
           s.fz = bz > 1.015 ? Math.round(bz * 1000) / 1000 : 0;
         }
@@ -428,7 +428,7 @@
         const cu = s.cimg ? s.units.find((u) => u.col) : null;
         if (s.cimg && !cu) return;
         const url = safeImg(s.it.img), dm = url ? X.dims[url] : null, arN = dm && dm.w ? dm.h / dm.w : 0.65;
-        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = 1 / Math.min(s.cimg ? 1.1 : 1, arN);
+        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = Math.max(0.62, (1 / Math.min(s.cimg ? 1.1 : 1, arN)) / 1.3);
         if (!(lowest < cur - 0.02)) return;
         const set = (f) => { if (cu) cu.fr = String(f); else s.fr = String(f); };
         s.lh = 0; s.fz = 0;
