@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/five-surprising-ways-to-use-amazon-s-ring-cameras-beyond-home-security</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:33:03.642Z</news:publication_date>
+      <news:title>বাড়ির নিরাপত্তার বাইরে অ্যামাজনের রিং ক্যামেরা ব্যবহার করার পাঁচটি আশ্চর্যজনক উপায়: প্রতিবেদন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/five-surprising-ways-to-use-amazon-s-ring-cameras-beyond-home-security</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:33:03.642Z</news:publication_date>
+      <news:title>Five surprising ways to use Amazon&#39;s Ring cameras beyond home security: report</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/smart-glasses-battery-life-depends-on-the-feature-preference-cameras-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:32:06.821Z</news:publication_date>
+      <news:title>স্মার্ট চশমার ব্যাটারি লাইফ বৈশিষ্ট্য পছন্দ, ক্যামেরা এবং প্রদর্শনের উপর নির্ভর করে: প্রতিবেদন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/smart-glasses-battery-life-depends-on-the-feature-preference-cameras-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:32:06.821Z</news:publication_date>
+      <news:title>Smart glasses&#39; battery life depends on the feature preference, cameras and displays: report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-builders-congress-held-at-daffodil-on-artificial-intelligence</loc>
     <news:news>
       <news:publication>
@@ -2528,28 +2572,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T16:32:06.552Z</news:publication_date>
       <news:title>Trump praises Air India for buying Boeing aircraft</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/munim-rana-was-the-first-bangladeshi-to-send-a-radio-signal-to-the-moo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:32:09.783Z</news:publication_date>
-      <news:title>প্রথম বাংলাদেশি হিসেবে চাঁদে বেতারসংকেত পাঠালেন মুনীম রানা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/munim-rana-was-the-first-bangladeshi-to-send-a-radio-signal-to-the-moo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:32:09.783Z</news:publication_date>
-      <news:title>Munim Rana becomes first Bangladeshi to bounce radio signal off the Moon</news:title>
     </news:news>
   </url>
 </urlset>

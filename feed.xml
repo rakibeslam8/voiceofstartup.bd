@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:02:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:33:03 GMT</lastBuildDate>
+    <item>
+      <title>বাড়ির নিরাপত্তার বাইরে অ্যামাজনের রিং ক্যামেরা ব্যবহার করার পাঁচটি আশ্চর্যজনক উপায়: প্রতিবেদন</title>
+      <link>https://www.voiceofstartup.bd/read/five-surprising-ways-to-use-amazon-s-ring-cameras-beyond-home-security</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/five-surprising-ways-to-use-amazon-s-ring-cameras-beyond-home-security</guid>
+      <pubDate>Sat, 26 Dec 2026 15:33:03 GMT</pubDate>
+      <category>আন্তর্জাতিক স্টার্টআপ</category>
+      <description>বাড়ির নিরাপত্তার বাইরে অ্যামাজনের রিং ক্যামেরা ব্যবহার করার পাঁচটি আশ্চর্যজনক উপায়: প্রতিবেদন</description>
+    </item>
+    <item>
+      <title>স্মার্ট চশমার ব্যাটারি লাইফ বৈশিষ্ট্য পছন্দ, ক্যামেরা এবং প্রদর্শনের উপর নির্ভর করে: প্রতিবেদন</title>
+      <link>https://www.voiceofstartup.bd/read/smart-glasses-battery-life-depends-on-the-feature-preference-cameras-a</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/smart-glasses-battery-life-depends-on-the-feature-preference-cameras-a</guid>
+      <pubDate>Sat, 26 Dec 2026 15:32:06 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>স্মার্ট চশমার ব্যাটারি লাইফ বৈশিষ্ট্য পছন্দ, ক্যামেরা এবং প্রদর্শনের উপর নির্ভর করে: প্রতিবেদন</description>
+    </item>
     <item>
       <title>কৃত্রিম বুদ্ধিমত্তা নিয়ে ড্যাফোডিলে এআই বিল্ডার্স কংগ্রেস অনুষ্ঠিত</title>
       <link>https://www.voiceofstartup.bd/read/ai-builders-congress-held-at-daffodil-on-artificial-intelligence</link>
@@ -230,22 +246,6 @@
       <pubDate>Sat, 26 Dec 2026 08:05:00 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>দুপুরবেলা চিলেকোঠার পুরোনো ট্রাংক খুলে দাদার হাতে লেখা একটা ডায়েরি পেলেন মেঘলা (ছদ্মনাম)। ফোনের ক্যামেরা ধরলেন, যদি লেখাটা নিজে নিজে টাইপ হয়ে যেত!</description>
-    </item>
-    <item>
-      <title>৯৫ শতাংশ কম দামে মেলে কৃত্রিম হীরা, চীনের দাপটে বদলে যাচ্ছে হীরার বিশ্ববাজার</title>
-      <link>https://www.voiceofstartup.bd/read/post-my44tt0sp9c</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my44tt0sp9c</guid>
-      <pubDate>Sat, 26 Dec 2026 08:05:00 GMT</pubDate>
-      <category>আন্তর্জাতিক স্টার্টআপ</category>
-      <description>বৈদ্যুতিক গাড়ির মতো শিল্পে চীনের ব্যাপক উৎপাদন সক্ষমতা যেভাবে বিশ্ববাজারে পণ্যের দাম কমিয়ে দিয়েছে, হীরার বাজারেও একই প্রবণতা দেখা যাচ্ছে।</description>
-    </item>
-    <item>
-      <title>২২ বছর পর ফিরছে অ্যামচ্যাম বিজনেস অ্যাওয়ার্ড, মনোনয়ন শুরু</title>
-      <link>https://www.voiceofstartup.bd/read/amcham-business-award-returns-after-22-years-nominations-open</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/amcham-business-award-returns-after-22-years-nominations-open</guid>
-      <pubDate>Sat, 26 Dec 2026 08:05:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আমেরিকান চেম্বার অব কমার্স ইন বাংলাদেশ (অ্যামচ্যাম) দুই দশকের বেশি সময় পর বিজনেস অ্যাওয়ার্ড পুনরায় চালু করেছে। ২০২৭ সালের পুরস্কারের জন্য পাঁচটি বিভাগে মনোনয়ন নেওয়া হচ্ছে।</description>
     </item>
   </channel>
 </rss>
