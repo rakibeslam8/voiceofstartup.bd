@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:04:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:05:06 GMT</lastBuildDate>
+    <item>
+      <title>২০২২ সাল থেকে ডলার সেরা বছরের দিকে যাচ্ছে</title>
+      <link>https://www.voiceofstartup.bd/read/dollar-heads-for-best-year-since-2022</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dollar-heads-for-best-year-since-2022</guid>
+      <pubDate>Sat, 26 Dec 2026 18:05:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বৃহস্পতিবার পাতলা ছুটির বাণিজ্যে ইউরোর বিপরীতে মার্কিন ডলার পিছলে যায় কিন্তু ২০২২ সালের পর থেকে সবচেয়ে শক্তিশালী বছরের জন্য সূচকটি রয়ে গেছে, আরও ফেডারেল রিজার্ভের সুদের হার বৃদ্ধির প্রত্যাশায় উজ্জীবিত হয়েছে, যখন ওয়াশিংটন এবং বেইজিং তাদের বাণিজ্য যুদ্ধবিরতি বাড়ানোর পরে চীনা ইউয়ান লাভ করেছে।</description>
+    </item>
     <item>
       <title>প্রাইম ব্যাংক এডিবি সহায়তায় প্রতিবন্ধী-অন্তর্ভুক্ত ব্যাংকিংকে অগ্রসর করেছে</title>
       <link>https://www.voiceofstartup.bd/read/prime-bank-advances-disability-inclusive-banking-with-adb-support</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 26 Dec 2026 11:03:04 GMT</pubDate>
       <category>সুযোগ ও কাজের তথ্য</category>
       <description>দুর্নীতি দমন কমিশনের কনস্টেবল ও অফিস সহায়ক পদে ৪০টি শূন্য পদে অনলাইনে আবেদন আহ্বান করা হয়েছে।</description>
-    </item>
-    <item>
-      <title>ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্টে চাকরিতে যুক্ত শতাধিক ডিপ্লোমা শিক্ষার্থী</title>
-      <link>https://www.voiceofstartup.bd/read/hundreds-of-diploma-students-are-employed-in-industrial-attachment</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/hundreds-of-diploma-students-are-employed-in-industrial-attachment</guid>
-      <pubDate>Sat, 26 Dec 2026 11:02:06 GMT</pubDate>
-      <category>সুযোগ ও কাজের তথ্য</category>
-      <description>ঢাকায় ‘ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্ট ২০২৬’ অনুষ্ঠানে ৬০০ পলিটেকনিক শিক্ষার্থী বাস্তব কর্মমুখী অভিজ্ঞতা অর্জন করেন।</description>
     </item>
   </channel>
 </rss>
