@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my4a5gwqrxx</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:34:00.171Z</news:publication_date>
+      <news:title>এই ৬ ধরনের খাবার হাড়–সন্ধির জন্য অস্বাস্থ্যকর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my4a5gwqrxx</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:34:00.171Z</news:publication_date>
+      <news:title>These 6 types of food are unhealthy for bones and joints</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my4943zdfh2</loc>
     <news:news>
       <news:publication>
@@ -2660,50 +2682,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T11:02:09.212Z</news:publication_date>
       <news:title>Jaggery worth Tk 70 lakh traded in three hours</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/imports-from-the-us-on-the-rise-those-from-india-decline</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T10:34:08.056Z</news:publication_date>
-      <news:title>যুক্তরাষ্ট্র থেকে আমদানি বাড়ছে, কমছে ভারত থেকে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/imports-from-the-us-on-the-rise-those-from-india-decline</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T10:34:08.056Z</news:publication_date>
-      <news:title>Imports from the US on the rise, those from India decline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/customers-want-low-interest-home-loans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T10:33:06.666Z</news:publication_date>
-      <news:title>স্বল্প সুদে গৃহঋণ চান গ্রাহকেরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/customers-want-low-interest-home-loans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T10:33:06.666Z</news:publication_date>
-      <news:title>Homebuyers seek low-interest housing loans</news:title>
     </news:news>
   </url>
 </urlset>
