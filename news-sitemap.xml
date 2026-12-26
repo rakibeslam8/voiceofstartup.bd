@@ -2618,26 +2618,4 @@
       <news:title>US plans $45b in LNG sales to Europe over next 13 years</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/governor-urges-financing-to-prevent-rmg-factory-closures-banks-cautiou</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:04:07.055Z</news:publication_date>
-      <news:title>বন্ধ পোশাক কারখানা সচল রাখতে অর্থায়নের আহ্বান গভর্নরের, সতর্ক অবস্থানে ব্যাংকগুলো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/governor-urges-financing-to-prevent-rmg-factory-closures-banks-cautiou</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T19:04:07.055Z</news:publication_date>
-      <news:title>Governor urges financing to prevent RMG factory closures; banks cautious</news:title>
-    </news:news>
-  </url>
 </urlset>
