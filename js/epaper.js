@@ -117,11 +117,11 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     }
     return `<div class="ep-hd"><div class="pn">পাতা-${esc(bn(pi + 1))}</div><div class="in">${nameBar(false)}<div class="nmc${pg.name.length > 20 ? " sm" : ""}">${esc(pg.name)}</div><div class="dd">${esc(longBn(issue))}</div><img class="lg" src="${LOGO}" alt="" width="46" height="30"></div></div>`;
   }
-  function shell(ed, pi, bodyHtml) {
+  function shell(ed, pi, bodyHtml, sc) {
     const pg = ed.pages[pi], np = ed.pages.length, ads = ADP[pi] || [];
     const ah = ads.length === 2 ? 290 : ads.length === 1 ? 210 : 0;
     const adHtml = ads.length ? `<div class="ep-ads n${ads.length}" style="--ah:${ah}px">${ads.map(adBox).join("")}</div>` : "";
-    return `<section class="ep-pg" data-p="${pi}" aria-label="${esc(pg.name)}">${header(pi, pg, ed)}<div class="ep-body">${bodyHtml}</div>${adHtml}
+    return `<section class="ep-pg" data-p="${pi}"${sc && sc.fs ? ` style="--fs:${sc.fs}px;--lh:${sc.lh}px"` : ""} aria-label="${esc(pg.name)}">${header(pi, pg, ed)}<div class="ep-body">${bodyHtml}</div>${adHtml}
       <div class="ep-foot"><span>সম্পাদক: VOSB Team · editor@voiceofstartup.bd · ঢাকা, বাংলাদেশ · voiceofstartup.bd/epaper</span><span>পৃষ্ঠা ${esc(bn(pi + 1))} / ${esc(bn(np))}</span></div></section>`;
   }
   const thumbOf = (h) => h.replace(/ data-pi="\d+" data-ii="\d+" tabindex="0" role="button" aria-label="[^"]*"/g, "").replace(/ data-adid="[^"]*"/g, "").replace(/<div class="ep-jump"[^>]*>/g, '<div class="ep-jump">').replace(/ href="[^"]*"/g, "").replace(/<a /g, "<span ").replace(/<\/a>/g, "</span>").replace(/ loading="eager"/g, ' loading="lazy"');
@@ -129,6 +129,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   async function fontsReady() {
     try {
       const t = "বাংলা ঢাকা ০১২ ABC", ps = ["400 12px", "700 12px", "800 30px"].map((f) => document.fonts.load(f + ' "EP Bengali"', t));
+      // the Bengali digits have a font of their own: it must be here before the text is measured, or numbers in headlines are measured too narrow
+      ["400 12px", "700 12px", "800 30px"].forEach((f) => ps.push(document.fonts.load(f + ' "VOSB Digits"', "০১২৩৪৫৬৭৮৯")));
       await Promise.race([Promise.all(ps), new Promise((r) => setTimeout(r, 4000))]);
       await (document.fonts.ready || Promise.resolve());
     } catch (e) {}
@@ -163,7 +165,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       const Hb = sk.querySelector(".ep-body").clientHeight; sk.remove();
       const res = ENG.body(ed.pages[pi], pi, Hb, BODIES, { canJump: pi < np - 1, conts, editorial: pi === np - 1 ? ed.editorial : null });
       conts = res.conts; conts.forEach((c) => { const u0 = c.units && c.units[0]; CONT[c.pi + ":" + c.ii] = { p: u0 ? u0.pi : 0, h: u0 && !u0.mid ? u0.html : "", to: pi }; });
-      PAGES.push(shell(ed, pi, res.html));
+      PAGES.push(shell(ed, pi, res.html, res));
     }
     ENG.destroy(); ENG = null; meas.innerHTML = "";
   }

@@ -38,6 +38,7 @@
         if ((t.match(/\*\*/g) || []).length % 2) html = html.replace(/\*\*/g, "");
         html = html.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*/g, "");
         if (t.length < 14 && !/[।?!]$/.test(t)) return;
+        if (BOILER.test(t)) return;
         units.push({ pi, h: false, html, n: t.length, open: /[:：—–,;]\s*["”’']?$/.test(t) });
       });
     });
@@ -108,6 +109,14 @@
     X = X0;
     const { esc, safeImg, KICK, DESK, srcName, bn } = X;
 
+    // text size of the page: one scale for every block, with whole-pixel line heights
+    const BASEFS = 11.2, SAFE = 8;
+    let curFs = BASEFS, curLh = 17;
+    function setScale(k) {
+      curFs = Math.round(BASEFS * k * 20) / 20; curLh = Math.round(curFs * 1.5);
+      wrap.style.setProperty("--fs", curFs + "px"); wrap.style.setProperty("--lh", curLh + "px");
+    }
+
     function blockHtml(s, cr, o) {
       o = o || {};
       const shown = cr ? cr.shown : [];
@@ -126,7 +135,7 @@
       const top = !fig ? head : s.sideBy ? `<div class="ep-top${s.flip ? " rt" : ""}">${fig}${head}</div>` : s.pf ? fig + head : head + fig;
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
       const cls = `ep-bk ${s.cls || ""}`;
-      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx" style="column-count:${s.cc || s.span}${s.lh ? `;line-height:${((s.editorial ? 1.6 : 1.52) * (1 + s.lh)).toFixed(3)}` : ""}">${body}${marker}</div>` : ""}</article>`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx" style="column-count:${s.cc || s.span}${s.lh ? `;line-height:${s.editorial ? ((1.6 * (1 + s.lh)).toFixed(3)) : Math.round(curLh * (1 + s.lh)) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
     }
 
     // a hidden row to measure blocks in (same CSS as the real rows)
@@ -142,7 +151,7 @@
       return mrow.firstElementChild;
     }
     const natural = (s, cr) => put(s, null, cr).offsetHeight;
-    function fits(s, R, cr) {
+    function fits0(s, R, cr) {
       const el = put(s, R, cr), tx = el.querySelector(".ep-tx");
       if (el.scrollHeight > el.clientHeight + 1) return false;
       if (tx && tx.scrollWidth > tx.clientWidth + 1) return false;
@@ -150,16 +159,17 @@
     }
     /* the most text that fits a block of height R: whole sentences only, then the spare height is spread over the lines */
     const LH_MAX = 0.24;   // at most +24 % line height
-    function fit(s, R) {
-      const n = s.units.length;
+    function fit(s, R0) {
+      const R = R0 - SAFE, n = s.units.length;
+      const fits = (s_, R_, cr_) => fits0(s_, R_, cr_) && fits0(s_, R_ + SAFE, cr_);
       s.lh = 0;
-      if (!fits(s, R, cut(s.units, 0, 0))) { if (s.img) { s.img = false; return fit(s, R); } return { k: 0, w: 0 }; }
+      if (!fits(s, R, cut(s.units, 0, 0))) { if (s.img) { s.img = false; return fit(s, R0); } return { k: 0, w: 0 }; }
       let lo = 0, hi = n, k = 0;
       while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits(s, R, cut(s.units, mid, 0))) { k = mid; lo = mid + 1; } else hi = mid - 1; }
       // a summary must not end on a sub-head or on a sentence that announces something ("… বলেন:")
       while (k > 0 && (s.units[k - 1].h || (k < n && s.units[k - 1].open))) k--;
       // not even the first sentence fits beside the picture: the words matter more than the picture
-      if (k === 0 && s.img) { s.img = false; return fit(s, R); }
+      if (k === 0 && s.img) { s.img = false; return fit(s, R0); }
       let w = 0;
       if (k === 0 && n && !s.units[0].h) {   // last resort: a long opening sentence that fills the whole block — show its first words rather than nothing
         const words = s.units[0].html.split(" ").length; lo = 1; hi = words - 1;
@@ -243,28 +253,6 @@
       });
       if (!rows.length) { out.html = `<div class="ep-none">এই পাতায় আজ নতুন খবর নেই।</div>`; return out; }
 
-      // 1) how tall would each row like to be? F = headline + picture, T = text
-      const measure = (f) => {
-        rows.forEach((r) => {
-          r.F = 0; r.T = 0; r.M = 0; r.sat = true;
-          r.blocks.forEach((s) => {
-            const h0 = natural(s, null), k = upto(s.units, s.cap * f), hk = k ? natural(s, cut(s.units, k, 0)) : h0;
-            let k1 = 0; while (k1 < s.units.length && s.units[k1].h) k1++;
-            const hm = k1 < s.units.length ? natural(s, cut(s.units, Math.min(k1 + 1, k || 1), 0)) : h0;   // room for the opening sentence at least
-            if (k < s.units.length) r.sat = false;
-            r.F = Math.max(r.F, h0); r.T = Math.max(r.T, hk - h0); r.M = Math.max(r.M, Math.min(hm - h0, hk - h0));
-          });
-        });
-      };
-      let f = 1, sumF, sumT, sumM, tries = 0;
-      for (;;) {
-        measure(f);
-        sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0); sumM = rows.reduce((a, r) => a + r.M, 0);
-        if (sumF + sumT >= Hb || rows.every((r) => r.sat) || f >= 5 || ++tries > 7) break;
-        f *= 1.35;
-      }
-      // too crowded (the text must keep at least a quarter of the page): take pictures away from the bottom rows first; the main picture of the page stays
-      let guard = 0;
       const dropPic = () => {
         for (let i = rows.length - 1; i >= 0; i--) {
           const bs = rows[i].blocks.filter((s) => s.img && s.rank > 0);
@@ -272,24 +260,95 @@
         }
         return false;
       };
-      while ((sumF + sumM > Hb * 0.8 || sumF > Hb * 0.66) && guard++ < 40) {
-        if (!dropPic()) { if (rows.length > 1 && sumF > Hb * 0.9) rows.pop(); else break; }
-        measure(f);
-        sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0); sumM = rows.reduce((a, r) => a + r.M, 0);
+
+      const flatten = () => {
+        let did = false;
+        rows.forEach((r) => r.blocks.forEach((s) => {
+          if (!s.img || s.mid) return;
+          const fr = parseFloat(s.fr);
+          if (fr < 3.3) { s.fr = (Math.round(Math.min(3.4, fr * 1.2) * 1000) / 1000).toString(); did = true; }
+          else if (!s.flat) { s.flat = true; s.img = false; did = true; }
+        }));
+        return did;
+      };
+
+      // A) the way a newspaper is made: every story is printed COMPLETE and each row is as tall as its text needs.
+      //    The story that carries on next page ("এরপর ... পাতায়") takes all the height that is left. Text size: the biggest (up to +14 %) at which this works.
+      const flexRow = (r) => r.blocks.some((s) => s.jump);
+      let hs = null;
+      // one try at text scale k: how tall must each row be? (rows of balanced columns first, then the same text in fixed-height columns, the way it is printed)
+      const settle = (k) => {
+        setScale(k);
+        let lmin = 0;
+        const nat = rows.map((r) => {
+          if (flexRow(r)) { lmin = Math.max(lmin, Math.max.apply(null, r.blocks.map((s) => natural(s, cut(s.units, Math.min(2, s.units.length), 0)))) + 70); return 0; }
+          let h = Math.ceil(Math.max.apply(null, r.blocks.map((s) => natural(s, cut(s.units, s.units.length, 0))))) + SAFE;
+          for (let g = 0; g < 30 && !r.blocks.every((s) => { s.lh = 0; const all = cut(s.units, s.units.length, 0); return fits0(s, h - SAFE, all) && fits0(s, h, all); }); g++) h += 4;
+          return h;
+        });
+        const fixed = nat.reduce((a, b) => a + b, 0), hasFlex = rows.some(flexRow);
+        if (fixed + lmin > Hb) return null;
+        const slack = Hb - fixed;
+        const res = rows.map((r, i) => (flexRow(r) ? slack : nat[i] + (hasFlex ? 0 : Math.floor(slack * nat[i] / Math.max(fixed, 1)))));
+        res[res.length - 1] += Hb - res.reduce((a, b) => a + b, 0);
+        return res;
+      };
+      const KS = []; for (let k = 0.9; k <= 1.1401; k += 0.02) KS.push(Math.round(k * 100) / 100);
+      for (let attempt = 0; attempt < 14 && !hs; attempt++) {
+        if (settle(KS[0])) {   // fits at the smallest text size: find the biggest size that still does
+          let lo = 0, hi = KS.length - 1;
+          while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (settle(KS[mid])) lo = mid; else hi = mid - 1; }
+          hs = settle(KS[lo]);
+          if (hs) break;
+        }
+        // too much text for the page: take pictures away from the bottom rows first, then make the main picture a wide, flat strip, last of all drop it
+        if (!dropPic() && !flatten()) break;
       }
-      // 2) share Hb between the rows
-      let hs;
-      const total = sumF + sumT;
-      if (total <= Hb) {
-        const wts = rows.map((r) => (r.sat ? 0 : r.F + r.T)), ws = wts.reduce((a, b) => a + b, 0), extra = Hb - total;
-        hs = rows.map((r, i) => r.F + r.T + (ws ? extra * wts[i] / ws : extra / rows.length));
-      } else {
-        const spare = Hb - sumF - sumM;   // every row keeps room for its opening sentence; the rest is shared by need
-        if (spare >= 0) { const sh = Math.min(1, spare / Math.max(sumT - sumM, 1)); hs = rows.map((r) => r.F + r.M + (r.T - r.M) * sh); }
-        else { const share = Math.max(0.12, (Hb - sumF) / Math.max(sumT, 1)); hs = rows.map((r) => r.F + r.T * share); }
+
+      if (!hs) {
+        // B) more text than the page can hold: smaller text, then the longest stories are cut at whole sentences
+        setScale(0.94);
+        // how tall would each row like to be? F = headline + picture, T = text
+        const measure = (f) => {
+          rows.forEach((r) => {
+            r.F = 0; r.T = 0; r.M = 0; r.sat = true;
+            r.blocks.forEach((s) => {
+              const h0 = natural(s, null), k = upto(s.units, s.cap * f), hk = k ? natural(s, cut(s.units, k, 0)) : h0;
+              let k1 = 0; while (k1 < s.units.length && s.units[k1].h) k1++;
+              const hm = k1 < s.units.length ? natural(s, cut(s.units, Math.min(k1 + 1, k || 1), 0)) : h0;   // room for the opening sentence at least
+              if (k < s.units.length) r.sat = false;
+              r.F = Math.max(r.F, h0); r.T = Math.max(r.T, hk - h0); r.M = Math.max(r.M, Math.min(hm - h0, hk - h0));
+            });
+          });
+        };
+        let f = 1, sumF, sumT, sumM, tries = 0;
+        for (;;) {
+          measure(f);
+          sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0); sumM = rows.reduce((a, r) => a + r.M, 0);
+          if (sumF + sumT >= Hb || rows.every((r) => r.sat) || f >= 5 || ++tries > 7) break;
+          f *= 1.35;
+        }
+        // too crowded (the text must keep at least a quarter of the page): take pictures away from the bottom rows first; the main picture of the page stays
+        let guard = 0;
+        while ((sumF + sumM > Hb * 0.8 || sumF > Hb * 0.66) && guard++ < 40) {
+          if (!dropPic()) { if (rows.length > 1 && sumF > Hb * 0.9) rows.pop(); else break; }
+          measure(f);
+          sumF = rows.reduce((a, r) => a + r.F, 0); sumT = rows.reduce((a, r) => a + r.T, 0); sumM = rows.reduce((a, r) => a + r.M, 0);
+        }
+        // share Hb between the rows
+        const total = sumF + sumT;
+        if (total <= Hb) {
+          const wts = rows.map((r) => (r.sat ? 0 : r.F + r.T)), ws = wts.reduce((a, b) => a + b, 0), extra = Hb - total;
+          hs = rows.map((r, i) => r.F + r.T + (ws ? extra * wts[i] / ws : extra / rows.length));
+        } else {
+          const spare = Hb - sumF - sumM;   // every row keeps room for its opening sentence; the rest is shared by need
+          if (spare >= 0) { const sh = Math.min(1, spare / Math.max(sumT - sumM, 1)); hs = rows.map((r) => r.F + r.M + (r.T - r.M) * sh); }
+          else { const share = Math.max(0.12, (Hb - sumF) / Math.max(sumT, 1)); hs = rows.map((r) => r.F + r.T * share); }
+        }
+        let acc = 0;
+        hs = hs.map((h, i) => { const v = i === rows.length - 1 ? Hb - acc : Math.floor(h); acc += v; return v; });
+
       }
-      let acc = 0;
-      hs = hs.map((h, i) => { const v = i === rows.length - 1 ? Hb - acc : Math.floor(h); acc += v; return v; });
 
       // 3) fill every block down to the bottom of its row
       let html = "";
@@ -307,7 +366,7 @@
         });
         html += `<div class="ep-row" style="height:${R}px">${cells.join("")}</div>`;
       });
-      out.html = html;
+      out.html = html; out.fs = curFs; out.lh = curLh;
       return out;
     }
     return { body, destroy() { wrap.remove(); } };
