@@ -187,6 +187,23 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   const ORD = ["প্রথম পাতার", "২য় পাতার", "৩য় পাতার", "৪র্থ পাতার", "৫ম পাতার", "৬ষ্ঠ পাতার", "৭ম পাতার", "৮ম পাতার", "৯ম পাতার", "১০ম পাতার"];
   const FS_B = [13.5, 15, 17, 19], FS_H = [20, 23, 26, 30];
   const textOf = (it, pi) => (FULL[pi] && FULL[pi][it.id]) || BODIES[it.id] || "";
+  /* the story exactly as it is printed on the page (picture, headline, columns), enlarged to the width of the reader panel — like a newspaper site shows a clipping */
+  function snapOf(pi, ii, cvOn) {
+    const els = [...root.querySelectorAll(`.ep-pgw .ep-bk[data-pi="${pi}"][data-ii="${ii}"]`)];
+    const el = els.find((e) => e.classList.contains("cont") === !!cvOn) || (cvOn ? null : els[0]);
+    if (!el) return null;
+    const sp = /span (\d)/.exec(el.getAttribute("style") || ""), row = el.parentElement;
+    const w = el.offsetWidth || (sp ? Number(sp[1]) * 160 : 0), h = el.offsetHeight || (row ? parseInt(row.style.height, 10) : 0);
+    if (!(w > 100 && h > 40)) return null;
+    const pg = el.closest(".ep-pg"), v = pg ? (pg.getAttribute("style") || "").match(/--(?:fs|lh):[^;]+/g) : null;
+    return { w, h, vars: v ? v.join(";") : "", html: thumbOf(el.outerHTML).replace(/ class="ep-bk ([^"]*)"/, (m, c) => ` class="ep-bk ${c.replace(/\b(sel|flash)\b/g, "")}"`) };
+  }
+  function fitSnap() {
+    const c = document.getElementById("ep-clip"), b = c && c.querySelector(".ep-snapbox"); if (!b) return;
+    const w = Number(b.dataset.w), h = Number(b.dataset.h), P = b.clientWidth; if (!(w > 0 && P > 0)) return;
+    const k = Math.min(3, P / w);
+    b.firstElementChild.style.transform = "scale(" + k.toFixed(4) + ")"; b.style.height = Math.ceil(h * k) + "px";
+  }
   function clipHtml() {
     const ed = st.ed, it = curSel();
     if (!it) return `<div class="ep-ch"><span>প্রধান সংস্করণ · পৃষ্ঠা ${esc(bn(st.page + 1))}</span><button type="button" class="ep-x" data-act="closeclip" aria-label="বন্ধ করুন">✕</button></div><div class="ep-hint"><b>খবর পড়তে পাতার যেকোনো লেখায় ট্যাপ করুন।</b><br>এখানে পুরো খবর বড় অক্ষরে খুলবে — শেয়ার, ডাউনলোড ও শুনুন সুবিধাসহ।</div>
@@ -206,6 +223,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const desk = esc(DESK[it.cat] || "ভিওএসবি ডেস্ক:");
     const loading = !FULL[pi] && FULLP[pi] === 1;
     const ct = ps.map((p, i) => p.h ? `<h4>${p.html}</h4>` : `<p>${i === 0 && !cvOn ? `<b class="by">${desk}</b> ` : ""}${p.html}</p>`).join("");
+    const snap = snapOf(pi, st.sel[1], cvOn);
     const tw = "https://twitter.com/intent/tweet?text=" + ttl + "&url=" + enc;
     const tool = (inner, attrs, label) => `<${attrs.startsWith("href") ? "a" : "button type=\"button\""} class="ep-ic" ${attrs} aria-label="${label}" title="${label}">${inner}</${attrs.startsWith("href") ? "a" : "button"}>`;
     const tools = [
@@ -221,13 +239,17 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       <div class="ep-tools">${tools}</div>
       <div class="ep-fs">${cont ? `<button type="button" class="ep-chip" data-act="jump" data-to="${pi + 1}" data-pi="${pi}" data-ii="${st.sel[1]}">বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →</button>` : ""}<button type="button" class="ep-sm" data-act="fs-" aria-label="লেখা ছোট করুন">অ-</button><button type="button" class="ep-sm" data-act="fs+" aria-label="লেখা বড় করুন" style="font-size:1.1rem">অ+</button>
         ${"speechSynthesis" in window ? `<button type="button" class="ep-sm" data-act="listen">${ICON.listen} শুনুন</button>` : ""}</div>
-      <div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:calc(var(--hz, 1) * ${FS_H[st.fs]}px)">${esc(it.t)}</h2>
+      ${snap ? `<div class="ep-clipbox snapmode"><div class="ep-snapbox" data-act="clipfull" data-w="${snap.w}" data-h="${snap.h}" title="বড় করে দেখুন"><div class="ep-snap" style="width:${snap.w}px;height:${snap.h}px;${esc(snap.vars)}">${snap.html}</div></div>
+        <div class="meta"><b>সূত্র: ${esc(srcName(it.s))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
+        ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}
+        <div class="ep-rdh">পড়ার সুবিধার জন্য বড় লেখা</div><div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
+        ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>` : `<div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:calc(var(--hz, 1) * ${FS_H[st.fs]}px)">${esc(it.t)}</h2>
         <div class="meta"><b>সূত্র: ${esc(srcName(it.s))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
         ${cover ? `<img class="cv" src="${esc(cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}
         ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}<div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
-        ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>`;
+        ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>`}`;
   }
-  function paintClip() { const c = document.getElementById("ep-clip"); if (c && st.ed) { const y = c.scrollTop; c.innerHTML = clipHtml(); c.scrollTop = y; } }
+  function paintClip() { const c = document.getElementById("ep-clip"); if (c && st.ed) { const y = c.scrollTop; c.innerHTML = clipHtml(); fitSnap(); c.scrollTop = y; } }
   function ensureFull(pi) {
     if (FULL[pi] || FULLP[pi] === 1 || !st.ed) return;
     FULLP[pi] = 1; const d = st.ed.date;
@@ -491,8 +513,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       case "fs-": st.fs = Math.max(0, st.fs - 1); return paintClip();
       case "fs+": st.fs = Math.min(3, st.fs + 1); return paintClip();
       case "listen": return speak();
-      case "closeclip": { const c = document.getElementById("ep-clip"); if (c) { if (c.classList.contains("full")) c.classList.remove("full"); else c.classList.remove("open"); } return; }
-      case "clipfull": { const c = document.getElementById("ep-clip"); if (c) { c.classList.add("full"); c.scrollTop = 0; } return; }
+      case "closeclip": { const c = document.getElementById("ep-clip"); if (c) { if (c.classList.contains("full")) { c.classList.remove("full"); fitSnap(); } else c.classList.remove("open"); } return; }
+      case "clipfull": { const c = document.getElementById("ep-clip"); if (c) { c.classList.add("full"); c.scrollTop = 0; fitSnap(); } return; }
       case "retry": return load(current || new URLSearchParams(location.search).get("d") || "");
       case "login": return login(current);
     }

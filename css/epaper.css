@@ -26,7 +26,7 @@ a.ep-b { text-decoration: none; }
 .ep-sel { min-height: 44px; border-radius: 3px; border: 0; background: var(--ink); color: #fff; font: inherit; font-weight: 700; padding: 0 12px; display: none; }
 
 /* ---- reader: rail | page | clip ---- */
-.ep-wrap { display: grid; grid-template-columns: 128px minmax(0, 1fr) 360px; gap: 18px; align-items: start; }
+.ep-wrap { display: grid; grid-template-columns: 120px minmax(0, 1fr) 430px; gap: 16px; align-items: start; }
 .ep-rail { display: flex; flex-direction: column; gap: 12px; position: sticky; top: 10px; max-height: calc(100vh - 20px); overflow: auto; padding-right: 4px; }
 .ep-rail h2 { margin: 0; background: var(--red); color: #fff; text-align: center; font-size: .95rem; padding: 10px 6px; }
 .ep-th { display: block; width: 100%; padding: 0; border: 3px solid transparent; background: transparent; position: relative; flex: none; }
@@ -311,3 +311,13 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 @media (max-width: 1180px) { .ep-clip { background: #fff; } .ep-ic[data-act="clipfull"] { display: none; } }
 @media (max-width: 600px) { .ep-ic { width: 40px; height: 40px; } .ep-clipbox { padding: 12px 14px 22px; } }
 @media (max-width: 600px) { .ep-clipbox .ct { column-count: 1; } .ep-clip.full .ep-clipbox .ct { column-count: 1; } }
+/* ---- reader panel: the story exactly as printed (a scaled copy of its block on the page) ---- */
+.ep-clipbox.snapmode { padding-top: 6px; }
+.ep-snapbox { position: relative; width: 100%; overflow: hidden; background: #fff; border: 1px solid #d9d2c0; border-radius: 4px; cursor: zoom-in; margin: 4px 0 12px; }
+.ep-clip.full .ep-snapbox { cursor: default; max-width: 1100px; margin-left: auto; margin-right: auto; }
+.ep-snap { position: absolute; left: 0; top: 0; transform-origin: 0 0; background: #fff; color: #14110d; font-family: "EP Bengali", "Noto Serif Bengali", "Noto Serif", Georgia, serif; overflow: hidden; pointer-events: none; }
+.ep-snap * { box-sizing: border-box; }
+.ep-snap > .ep-bk { width: 100%; height: 100%; margin: 0; cursor: default; outline: 0; box-shadow: none; }
+.ep-clipbox.snapmode .meta { justify-content: center; }
+.ep-rdh { margin: 6px 0 8px; padding-top: 10px; border-top: 1px solid #e3dccb; text-align: center; font-size: .78rem; font-weight: 700; color: #8a7e66; letter-spacing: .02em; }
+.ep-clipbox.snapmode .ct { text-align: left; }
