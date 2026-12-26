@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/import-export-via-benapole-to-remain-suspended-for-two-days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:05:12.513Z</news:publication_date>
+      <news:title>বেনাপোল দিয়ে আমদানি-রপ্তানি বন্ধ থাকবে দুই দিন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/import-export-via-benapole-to-remain-suspended-for-two-days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:05:12.513Z</news:publication_date>
+      <news:title>Import-export via Benapole to remain suspended for two days</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/there-is-an-opportunity-to-sit-for-the-exam-but-antu-is-afraid-of-the</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:03:11.256Z</news:publication_date>
+      <news:title>পরীক্ষায় বসার সুযোগ মিলছে, তবু মামলার আতঙ্কে অন্তু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/there-is-an-opportunity-to-sit-for-the-exam-but-antu-is-afraid-of-the</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:03:11.256Z</news:publication_date>
+      <news:title>There is an opportunity to sit for the exam, but Antu is afraid of the case</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dhaka-airport-restricts-visitor-entry-amid-heightened-security</loc>
     <news:news>
       <news:publication>
@@ -2616,72 +2660,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T14:32:09.468Z</news:publication_date>
       <news:title>Auto Expo under way in Dhaka, with young visitors drawn to electric cars and motorcycles</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/future-workforce-depends-on-quality-education-says-dialogue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:06:07.331Z</news:publication_date>
-      <news:title>মানসম্মত শিক্ষার ওপরই নির্ভর করছে ভবিষ্যৎ কর্মশক্তি: সংলাপে বক্তারা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/future-workforce-depends-on-quality-education-says-dialogue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:06:07.331Z</news:publication_date>
-      <news:title>Future workforce depends on quality education, says dialogue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/why-buying-an-affordable-smartphone-is-becoming-harder</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:05:06.762Z</news:publication_date>
-      <news:title>সাশ্রয়ী দামে স্মার্টফোন কেনা কেন কঠিন হয়ে উঠছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/why-buying-an-affordable-smartphone-is-becoming-harder</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:05:06.762Z</news:publication_date>
-      <news:title>Why buying an affordable smartphone is becoming harder</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tiger-mangoes-are-being-exported-to-europe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:03:11.966Z</news:publication_date>
-      <news:title>বাঘার আম রপ্তানি হচ্ছে ইউরোপে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tiger-mangoes-are-being-exported-to-europe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:03:11.966Z</news:publication_date>
-      <news:title>Bagha mangoes reach European markets</news:title>
     </news:news>
   </url>
 </urlset>
