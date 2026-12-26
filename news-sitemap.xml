@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my46xpwn3y5</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:05:00.146Z</news:publication_date>
+      <news:title>বাংলাদেশের এলপিজি সরবরাহের নিরাপত্তা জোরদার করবে ‘ওমেরা প্রাইড’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my46xpwn3y5</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:05:00.146Z</news:publication_date>
+      <news:title>&#39;Omera Pride&#39; will strengthen the security of LPG supply in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my46yyszokj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:05:00.146Z</news:publication_date>
+      <news:title>নিয়োগ দেবে এনসিসি ব্যাংক, আবেদন শেষ ২ জানুয়ারি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my46yyszokj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:05:00.146Z</news:publication_date>
+      <news:title>NCC Bank will recruit, application deadline is January 2</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my45v6tng9i</loc>
     <news:news>
       <news:publication>
@@ -2704,116 +2748,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T09:07:06.188Z</news:publication_date>
       <news:title>ACC sought release of 663 S Alam bank accounts. What do the rules allow?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/digital-banking-to-remain-partly-restricted-until-full-cyber-clearance</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:06:07.265Z</news:publication_date>
-      <news:title>পূর্ণ সাইবার ছাড়পত্র না মেলা পর্যন্ত ডিজিটাল ব্যাংকিংয়ে আংশিক নিষেধাজ্ঞা থাকবে: বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/digital-banking-to-remain-partly-restricted-until-full-cyber-clearance</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:06:07.265Z</news:publication_date>
-      <news:title>Digital banking to remain partly restricted until full cyber clearance: BB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bsec-chairman-masud-khan-got-the-rank-of-senior-secretary</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:05:09.609Z</news:publication_date>
-      <news:title>সিনিয়র সচিবের পদমর্যাদা পেলেন বিএসইসির চেয়ারম্যান মাসুদ খান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bsec-chairman-masud-khan-got-the-rank-of-senior-secretary</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:05:09.609Z</news:publication_date>
-      <news:title>BSEC Chairman Masud Khan given senior secretary rank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/angan-seeks-comfort</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:04:10.005Z</news:publication_date>
-      <news:title>স্বাচ্ছন্দ্যের খোঁজে অঙ্গন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/angan-seeks-comfort</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:04:10.005Z</news:publication_date>
-      <news:title>Angan Developments focuses on comfort and trust</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/animal-testing-and-slaughtering-matching-fresh-fish-and-meat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:03:10.395Z</news:publication_date>
-      <news:title>পশু পরীক্ষা করে জবাই, মেলে তরতাজা মাছ-মাংস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/animal-testing-and-slaughtering-matching-fresh-fish-and-meat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:03:10.395Z</news:publication_date>
-      <news:title>Animals checked before slaughter, fresh fish and meat on sale at Bagha Bazar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/beware-of-fake-apk-files-on-whatsapp-money-can-be-stolen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:02:09.599Z</news:publication_date>
-      <news:title>হোয়াটসঅ্যাপে ভুয়া এপিকে ফাইল থেকে সাবধান, চুরি হতে পারে অর্থ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/beware-of-fake-apk-files-on-whatsapp-money-can-be-stolen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:02:09.599Z</news:publication_date>
-      <news:title>Beware of fake APK files on WhatsApp that can empty your bank account</news:title>
     </news:news>
   </url>
 </urlset>
