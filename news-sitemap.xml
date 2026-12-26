@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/anti-corruption-commission-recruitment-notification-for-40-posts-inclu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:03:04.998Z</news:publication_date>
+      <news:title>দুর্নীতি দমন কমিশনে কনস্টেবলসহ ৪০ পদে নিয়োগে বিজ্ঞপ্তি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/anti-corruption-commission-recruitment-notification-for-40-posts-inclu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:03:04.998Z</news:publication_date>
+      <news:title>Anti-corruption commission recruitment notification for 40 posts including constables</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/hundreds-of-diploma-students-are-employed-in-industrial-attachment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:02:06.471Z</news:publication_date>
+      <news:title>ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্টে চাকরিতে যুক্ত শতাধিক ডিপ্লোমা শিক্ষার্থী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/hundreds-of-diploma-students-are-employed-in-industrial-attachment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:02:06.471Z</news:publication_date>
+      <news:title>Hundreds of diploma students are employed in industrial attachment</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my4a5gwqrxx</loc>
     <news:news>
       <news:publication>
@@ -2638,50 +2682,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T11:32:10.869Z</news:publication_date>
       <news:title>Elon Musk nears trillion-dollar fortune again: why</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/400-ready-plots-in-new-dhara-satellite-city</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:03:04.417Z</news:publication_date>
-      <news:title>নতুনধরা স্যাটেলাইট সিটিতে ৪০০ রেডি প্লট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/400-ready-plots-in-new-dhara-satellite-city</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:03:04.417Z</news:publication_date>
-      <news:title>400 ready plots available at Natundhara Satellite City</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/jaggery-worth-tk-70-lakh-traded-in-three-hours</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:02:09.212Z</news:publication_date>
-      <news:title>তিন ঘণ্টায় ৭০ লাখ টাকার গুড় কেনাবেচা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/jaggery-worth-tk-70-lakh-traded-in-three-hours</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:02:09.212Z</news:publication_date>
-      <news:title>Jaggery worth Tk 70 lakh traded in three hours</news:title>
     </news:news>
   </url>
 </urlset>
