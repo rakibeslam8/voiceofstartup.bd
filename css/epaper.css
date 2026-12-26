@@ -286,3 +286,28 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 
 .ep-cvnote { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 2px 0 10px; padding: 7px 10px; background: #fbf8ef; border-left: 4px solid var(--red); font-size: 13px; font-weight: 700; }
 .ep-cvnote button { font: inherit; font-weight: 700; color: var(--red); background: none; border: 1px solid var(--red); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+
+/* ---- story reader panel, in the style of a newspaper site: icon toolbar, big centred headline, whole picture, text in columns ---- */
+.ep-clip { background: #fff; }
+.ep-tools { display: flex; align-items: center; justify-content: flex-end; gap: 4px; flex-wrap: wrap; padding: 8px 10px; background: #f4f3f0; border-bottom: 1px solid #e0ddd5; }
+.ep-ic { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-left: 1px solid #e3e0d8; background: transparent; color: #14110d; cursor: pointer; text-decoration: none; border-radius: 4px; }
+.ep-ic:first-child { border-left: 0; }
+.ep-ic:hover { background: #e9e6df; }
+.ep-clip .ep-fs { padding: 8px 14px 0; background: #fff; }
+.ep-clipbox { margin: 0; border: 0; border-radius: 0; padding: 14px 18px 24px; background: #fff; }
+.ep-clipbox .k { text-align: center; }
+.ep-clipbox h2 { color: var(--ink); text-align: center; margin: 6px 0 8px; }
+.ep-clipbox .meta { justify-content: center; }
+.ep-clipbox img.cv { max-height: none; height: auto; object-fit: contain; border-radius: 0; margin: 4px 0 14px; background: transparent; }
+.ep-clipbox .ct .by { color: var(--ink); }
+.ep-clipbox .ct p { text-indent: 0; }
+.ep-clip.full { display: block; position: fixed; inset: 0; z-index: 2000; max-height: none; max-width: none; margin: 0; border: 0; background: #fff; --hz: 1.55; --bz: 1.12; }
+.ep-clip.full .ep-x { display: block; }
+.ep-clip.full .ep-clipbox { max-width: 1180px; margin: 0 auto; padding: 22px 28px 40px; }
+.ep-clip.full .ep-clipbox .ct { column-count: 2; column-gap: 28px; column-rule: 1px solid #d9d9d9; line-height: 1.75; }
+.ep-clip.full .ep-clipbox img.cv { max-height: 70vh; margin-left: auto; margin-right: auto; }
+.ep-clip.full .ep-tools, .ep-clip.full .ep-fs { max-width: 1180px; margin: 0 auto; }
+.ep-clip.full .ep-ch { position: sticky; }
+@media (max-width: 1180px) { .ep-clip { background: #fff; } .ep-ic[data-act="clipfull"] { display: none; } }
+@media (max-width: 600px) { .ep-ic { width: 40px; height: 40px; } .ep-clipbox { padding: 12px 14px 22px; } }
+@media (max-width: 600px) { .ep-clipbox .ct { column-count: 1; } .ep-clip.full .ep-clipbox .ct { column-count: 1; } }
