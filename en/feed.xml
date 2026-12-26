@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:04:00 GMT</lastBuildDate>
+    <item>
+      <title>This restaurant, which has been operating for 300 years in a 436-year-old building, cooks in a wood-fired oven</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-my40i8yb822</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my40i8yb822</guid>
+      <pubDate>Sat, 26 Dec 2026 06:04:00 GMT</pubDate>
+      <category>Lifestyle</category>
+      <description>The restaurant building is older. Evidence of the building&#39;s existence dates back to 1590. During its 300-year history, the restaurant was originally owned by two families.</description>
+    </item>
     <item>
       <title>Bangladesh has Asia&#39;s highest bad-loan ratio for a third straight year</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my3zfmx8lg9</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 25 Dec 2026 10:59:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Concern is growing over the transparency and reliability of listed companies&#39; financial reporting, as auditors find discrepancies in profits and losses, asset values, payables and receivables, revenue and inventory.</description>
-    </item>
-    <item>
-      <title>Government aims to create 10 million jobs in five years: Commerce minister</title>
-      <link>https://www.voiceofstartup.bd/en/read/government-s-goal-to-create-10-million-jobs-in-5-years-minister-of-com</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/government-s-goal-to-create-10-million-jobs-in-5-years-minister-of-com</guid>
-      <pubDate>Fri, 25 Dec 2026 10:53:14 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The government is working to create 10 million jobs over the next five years, with a focus on growing small, medium and cottage industries.</description>
     </item>
   </channel>
 </rss>

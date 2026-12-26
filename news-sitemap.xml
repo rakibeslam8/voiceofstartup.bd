@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my40i8yb822</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:04:00.182Z</news:publication_date>
+      <news:title>৪৩৬ বছরের পুরোনো ভবনে ৩০০ বছর ধরে চালু এই রেস্তোরাঁ, রান্না হয় কাঠের চুলায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my40i8yb822</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:04:00.182Z</news:publication_date>
+      <news:title>This restaurant, which has been operating for 300 years in a 436-year-old building, cooks in a wood-fired oven</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my3zfmx8lg9</loc>
     <news:news>
       <news:publication>
@@ -3034,28 +3056,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T06:32:10.342Z</news:publication_date>
       <news:title>Kuakata tourism struggles as Christmas bookings drop</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/once-the-international-trade-center-was-a-500-year-old-tiger-hut-where</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:02:08.503Z</news:publication_date>
-      <news:title>একসময় আন্তর্জাতিক বাণিজ্যকেন্দ্র ছিল ৫০০ বছরের বাঘা হাট, বিক্রি হতো হাতি-ঘোড়া</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/once-the-international-trade-center-was-a-500-year-old-tiger-hut-where</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:02:08.503Z</news:publication_date>
-      <news:title>Once an international trading hub, the 500-year-old Bagha haat sold elephants and horses</news:title>
     </news:news>
   </url>
 </urlset>
