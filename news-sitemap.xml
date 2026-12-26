@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my42ncy8eop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T07:03:00.455Z</news:publication_date>
+      <news:title>ইউজিসিতে ৯মসহ বিভিন্ন গ্রেডে কর্মকর্তা-কর্মচারী নিয়োগ, সরাসরি অথবা ডাকযোগে আবেদন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my42ncy8eop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T07:03:00.455Z</news:publication_date>
+      <news:title>Recruitment of officers in various grades including 9th in UGC, apply directly or by post</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my41kso5wk3</loc>
     <news:news>
       <news:publication>
@@ -2946,50 +2968,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T07:32:05.715Z</news:publication_date>
       <news:title>Navana: three decades of trust</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:03:05.019Z</news:publication_date>
-      <news:title>যে এআই মডেলের এজেন্টরা বিয়ের আয়োজন করেছিল, অভ্যন্তরীণ ব্যবহার আবার শুরু করবে ওপেনএআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:03:05.019Z</news:publication_date>
-      <news:title>OpenAI to resume internal use of AI model whose agents planned wedding</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-name-of-the-tiger-is-associated-with-the-sweet-of-gaur-pal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:02:07.071Z</news:publication_date>
-      <news:title>বাঘার নামের সঙ্গে জড়িয়ে আছে গৌর পালের মিষ্টি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-name-of-the-tiger-is-associated-with-the-sweet-of-gaur-pal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:02:07.071Z</news:publication_date>
-      <news:title>Gaur Pal&#39;s sweets, as well known as Bagha itself</news:title>
     </news:news>
   </url>
 </urlset>
