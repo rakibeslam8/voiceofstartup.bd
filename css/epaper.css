@@ -341,3 +341,23 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 .ep-prev { position: relative; max-width: 1000px; margin: 0 auto; background: var(--paper, #fff); border: 1px solid #d3c8b0; }
 .ep-prev img { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 1520; }
 .ep-prevnote { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); padding: 7px 14px; border-radius: 999px; background: rgba(20, 17, 13, .82); color: #fff; font-size: .82rem; font-weight: 700; white-space: nowrap; }
+
+/* phone: the story panel works like a newspaper site's clipping view — a row of pill buttons, then the story exactly as printed, full width */
+.ep-pills { display: none; }
+@media (max-width: 600px) {
+  .ep-clip { background: #fff; }
+  .ep-ch { background: #fff; color: #6b6a66; border-bottom: 1px solid #e6e4de; padding: 16px 16px 14px; font-size: 1.02rem; }
+  .ep-ch .ep-x { font-size: 1.7rem; line-height: 1; padding: 4px 8px; }
+  .ep-pills { display: flex; gap: 10px; padding: 12px 14px; overflow-x: auto; scrollbar-width: none; background: #fff; border-bottom: 1px solid #e6e4de; -webkit-overflow-scrolling: touch; }
+  .ep-pills::-webkit-scrollbar { display: none; }
+  .ep-pill { flex: none; min-height: 48px; padding: 0 18px; border: 1.5px solid #d6d3cc; border-radius: 999px; background: #fff; color: #14110d; font: 600 1rem var(--font-body, inherit); display: inline-flex; align-items: center; gap: 8px; text-decoration: none; cursor: pointer; white-space: nowrap; }
+  .ep-pill svg { width: 22px; height: 22px; flex: none; }
+  .ep-pill.red { border-color: #c8261d; color: #c8261d; background: #fff; }
+  .ep-clip .ep-tools { display: none; }
+  .ep-clip .ep-fs { display: none; }
+  .ep-clip.bigon .ep-fs { display: flex; }
+  .ep-clipbox.snapmode { padding: 8px 8px 24px; }
+  .ep-clipbox.snapmode .ep-snapbox { border: 0; margin: 0 0 8px; border-radius: 0; }
+  .ep-clipbox.snapmode .ep-big { display: none; }
+  .ep-clip.bigon .ep-clipbox.snapmode .ep-big { display: block; padding: 0 6px; }
+}

@@ -223,6 +223,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   /* ---- clip: one story, readable ---- */
   const ICON = { listen: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6l-5 4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>' };
   const CI = {
+    share: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8l7.4-4.3M8.3 13.2l7.4 4.3"/></svg>',
     img: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="14" height="14" rx="2"/><circle cx="8" cy="9" r="1.4"/><path d="M3 15l4-4 4 4 3-3 3 3"/><path d="M19 12v7m0 0l-2.5-2.5M19 19l2.5-2.5"/></svg>',
     link: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
     print: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><rect x="7" y="14" width="10" height="7"/></svg>',
@@ -284,20 +285,32 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       tool(CI.x, `href="${tw}" target="_blank" rel="noopener noreferrer"`, "এক্সে শেয়ার"),
       tool(CI.wa, `href="https://wa.me/?text=${ttl}%20${enc}" target="_blank" rel="noopener noreferrer"`, "হোয়াটসঅ্যাপে শেয়ার"),
     ].join("");
+    const pill = (inner, attrs, cls) => attrs.startsWith("href") ? `<a class="ep-pill${cls || ""}" ${attrs}>${inner}</a>` : `<button type="button" class="ep-pill${cls || ""}" ${attrs}>${inner}</button>`;
+    const pills = [
+      cont ? pill(`বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →`, `data-act="jump" data-to="${pi + 1}" data-pi="${pi}" data-ii="${st.sel[1]}"`, " red") : "",
+      ed.imgs >= pgNo ? pill(CI.img + " ডাউনলোড", 'data-act="img"') : pill(CI.print + " ডাউনলোড", 'data-act="print"'),
+      pill(CI.share + " শেয়ার", 'data-act="share"'),
+      pill(CI.fb + " ফেসবুক", `href="https://www.facebook.com/sharer/sharer.php?u=${enc}" target="_blank" rel="noopener noreferrer"`),
+      pill(CI.wa + " হোয়াটসঅ্যাপ", `href="https://wa.me/?text=${ttl}%20${enc}" target="_blank" rel="noopener noreferrer"`),
+      pill(CI.link + " লিংক", 'data-act="copy"'),
+      snap ? pill("অ বড় অক্ষরে পড়ুন", 'data-act="bigtext"') : "",
+    ].join("");
     return `<div class="ep-ch"><span>প্রধান সংস্করণ · পৃষ্ঠা ${esc(bn(pgNo))}</span><button type="button" class="ep-x" data-act="closeclip" aria-label="বন্ধ করুন">✕</button></div>
+      <div class="ep-pills">${pills}</div>
       <div class="ep-tools">${tools}</div>
       <div class="ep-fs">${cont ? `<button type="button" class="ep-chip" data-act="jump" data-to="${pi + 1}" data-pi="${pi}" data-ii="${st.sel[1]}">বাকি অংশ: পৃষ্ঠা ${esc(bn(pi + 2))} →</button>` : ""}<button type="button" class="ep-sm" data-act="fs-" aria-label="লেখা ছোট করুন">অ-</button><button type="button" class="ep-sm" data-act="fs+" aria-label="লেখা বড় করুন" style="font-size:1.1rem">অ+</button>
         ${"speechSynthesis" in window ? `<button type="button" class="ep-sm" data-act="listen">${ICON.listen} শুনুন</button>` : ""}</div>
       ${snap ? `<div class="ep-clipbox snapmode"><div class="ep-snapbox" data-act="clipfull" data-w="${snap.w}" data-h="${snap.h}" title="বড় করে দেখুন"><div class="ep-snap" style="width:${snap.w}px;height:${snap.h}px;${esc(snap.vars)}">${snap.html}</div></div>
         <div class="meta"><b>${esc((DESK[it.cat] || "ভিওএসবি ডেস্ক:").replace(/:$/, ""))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
         ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}
-        <div class="ep-rdh">পড়ার সুবিধার জন্য বড় লেখা</div><div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
-        ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>` : `<div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:calc(var(--hz, 1) * ${FS_H[st.fs]}px)">${esc(it.t)}</h2>
+        <div class="ep-big"><div class="ep-rdh">পড়ার সুবিধার জন্য বড় লেখা</div><div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
+        ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div></div>` : `<div class="ep-clipbox"><div class="k">${esc(KICK[it.cat] || "খবর")}</div><h2 style="font-size:calc(var(--hz, 1) * ${FS_H[st.fs]}px)">${esc(it.t)}</h2>
         <div class="meta"><b>${esc((DESK[it.cat] || "ভিওএসবি ডেস্ক:").replace(/:$/, ""))}</b><span>· ${esc(timeOf(it.at, ed.date))}</span><span class="v">যাচাইকৃত সূত্র</span></div>
         ${cover ? `<img class="cv" src="${esc(cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}
         ${cvOn ? `<div class="ep-cvnote"><span>${esc(ORD[pi] || bn(pi + 1) + " পাতার")} পর — এখান থেকে চলছে</span><button type="button" data-act="fullstory">শুরু থেকে পড়ুন</button></div>` : ""}<div class="ct" style="font-size:calc(var(--bz, 1) * ${FS_B[st.fs]}px)">${ct}</div>${loading ? `<p class="ld">পুরো খবর আনা হচ্ছে…</p>` : ""}
         ${slug ? `<a class="ep-read" href="/read/${esc(slug)}">পূর্ণ খবর পড়ুন →</a>` : ""}</div>`}`;
   }
+  window.addEventListener("resize", () => { try { fitSnap(); } catch (e) {} });
   function paintClip() { const c = document.getElementById("ep-clip"); if (c && st.ed) { const y = c.scrollTop; c.innerHTML = clipHtml(); fitSnap(); c.scrollTop = y; } }
   function ensureFull(pi) {
     if (FULL[pi] || FULLP[pi] === 1 || !st.ed) return;
@@ -361,7 +374,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     root.querySelectorAll(".ep-pgw .sel").forEach((e) => e.classList.remove("sel"));
     root.querySelectorAll(`.ep-pgw [data-pi="${pi}"][data-ii="${ii}"]`).forEach((e) => e.classList.add("sel"));
     paintClip(); ensureFull(pi);
-    const c = document.getElementById("ep-clip"); if (c) { c.scrollTop = 0; if (window.matchMedia("(max-width:1180px)").matches) { c.classList.add("open"); const x = c.querySelector(".ep-x"); if (x) x.focus(); } }
+    const c = document.getElementById("ep-clip"); if (c) { c.scrollTop = 0; if (window.matchMedia("(max-width:1180px)").matches) { c.classList.add("open"); fitSnap(); const x = c.querySelector(".ep-x"); if (x) x.focus(); } }
   }
   function urlSync() { try { const u = new URL(location.href); u.searchParams.set("d", st.ed.date); st.page ? u.searchParams.set("p", String(st.page + 1)) : u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + u.search); } catch (e) {} }
 
@@ -579,6 +592,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       case "fs-": st.fs = Math.max(0, st.fs - 1); return paintClip();
       case "fs+": st.fs = Math.min(3, st.fs + 1); return paintClip();
       case "listen": return speak();
+      case "bigtext": { const c = document.getElementById("ep-clip"); if (c) { c.classList.toggle("bigon"); if (c.classList.contains("bigon")) { const b = c.querySelector(".ep-big"); if (b) b.scrollIntoView({ block: "start", behavior: "smooth" }); } } return; }
       case "closeclip": { const c = document.getElementById("ep-clip"); if (c) { if (c.classList.contains("full")) { c.classList.remove("full"); fitSnap(); } else c.classList.remove("open"); } return; }
       case "clipfull": { const c = document.getElementById("ep-clip"); if (c) { c.classList.add("full"); c.scrollTop = 0; fitSnap(); } return; }
       case "retry": return load(current || new URLSearchParams(location.search).get("d") || "");
