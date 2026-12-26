@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/amcham-brings-back-business-awards-after-20-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:34:00.373Z</news:publication_date>
+      <news:title>AmCham ২০ বছর পর ব্যবসায়িক পুরস্কার ফিরিয়ে আনে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/amcham-brings-back-business-awards-after-20-years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:34:00.373Z</news:publication_date>
+      <news:title>AmCham brings back business awards after 20 years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my480bpuad4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:34:00.373Z</news:publication_date>
+      <news:title>দুই দশক পর আবার অ্যামচেম বিজনেস অ্যাওয়ার্ড, পাঁচ শ্রেণিতে পুরস্কার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my480bpuad4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:34:00.373Z</news:publication_date>
+      <news:title>AmChem Business Award again after two decades, awards in five categories</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my46xpwn3y5</loc>
     <news:news>
       <news:publication>
@@ -2660,28 +2704,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T10:03:05.800Z</news:publication_date>
       <news:title>&#39;Rokkhini&#39; app launched to protect women</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/50th-bcs-non-cadre-result-today</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:34:07.414Z</news:publication_date>
-      <news:title>৫০তম বিসিএসের নন-ক্যাডার ফল আজ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/50th-bcs-non-cadre-result-today</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:34:07.414Z</news:publication_date>
-      <news:title>50th BCS non-cadre results out today</news:title>
     </news:news>
   </url>
 </urlset>
