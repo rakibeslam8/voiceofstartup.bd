@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/haier-plans-tk200cr-more-investment-in-bangladesh-to-expand-manufactur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:32:07.243Z</news:publication_date>
+      <news:title>উৎপাদন ক্ষমতা বাড়ানোর জন্য হায়ার বাংলাদেশে আরও ২০০ কোটি টাকা বিনিয়োগের পরিকল্পনা করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/haier-plans-tk200cr-more-investment-in-bangladesh-to-expand-manufactur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:32:07.243Z</news:publication_date>
+      <news:title>Haier plans Tk200cr more investment in Bangladesh to expand manufacturing capacity</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/dollar-heads-for-best-year-since-2022</loc>
     <news:news>
       <news:publication>
@@ -2660,72 +2682,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T18:37:08.544Z</news:publication_date>
       <news:title>Investors stayed on the sidelines in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/parliamentary-body-forms-panel-to-assess-banking-woes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:35:08.095Z</news:publication_date>
-      <news:title>ব্যাংকিং খাতের সমস্যা নিরূপণে পাঁচ সদস্যের প্যানেল গঠন সংসদীয় কমিটির</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/parliamentary-body-forms-panel-to-assess-banking-woes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:35:08.095Z</news:publication_date>
-      <news:title>Parliamentary body forms panel to assess banking woes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/banned-restricted-pesticides-still-in-circulation-in-4-districts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:34:04.828Z</news:publication_date>
-      <news:title>চার জেলায় এখনো বাজারে নিষিদ্ধ ও সীমিত ব্যবহারের কীটনাশক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/banned-restricted-pesticides-still-in-circulation-in-4-districts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:34:04.828Z</news:publication_date>
-      <news:title>Banned, restricted pesticides still in circulation in 4 districts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/robot-reporting-to-sir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:33:04.341Z</news:publication_date>
-      <news:title>সাংগঠনিক ছকে এআই এজেন্ট: কার কাছে জবাব দেবে ‘রোবট’?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/robot-reporting-to-sir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:33:04.341Z</news:publication_date>
-      <news:title>Robot reporting to sir</news:title>
     </news:news>
   </url>
 </urlset>
