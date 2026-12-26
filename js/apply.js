@@ -395,6 +395,14 @@
     const a = done ? Number(done.amount) : net(), base = done ? Number(done.base_amount || done.amount) : fee(), cpn = done ? done.coupon_code : st.pay.applied && st.pay.applied.coupon, off = base - a;
     return `<div class="pay-head"><div class="pay-brand"><span class="pay-vosb">VOSB</span><span>${T("কোম্পানি লিস্টিং ফি", "Company listing fee")}</span></div><div class="pay-amt">${cpn && off > 0 ? `<s class="pay-was">${money(base)}</s> ` : ""}${a > 0 ? money(a) : T("বিনামূল্যে", "Free")}<small>${cpn && off > 0 ? T(`কুপন ${esc(cpn)} · ছাড় ${money(off)}`, `Coupon ${esc(cpn)} · you save ${money(off)}`) : T("একবারের ফি · চিরকালের জন্য", "one-time · forever")}</small></div>${sub || ""}</div>`;
   };
+  /* a Pro / Premium plan's free listing: the database finds the plan and takes the one free listing itself, no code needed */
+  function subFreeBox() {
+    const P = st.pay, sf = P.sub;
+    if (!sf || !sf.available) return "";
+    const nm = T(sf.plan_bn || sf.plan_en, sf.plan_en || sf.plan_bn);
+    return `<div class="ac-note pay-subfree"><b>🎁 ${T("আপনার " + esc(nm) + " প্ল্যানে ১টি লিস্টিং ফ্রি", "1 free listing with your " + esc(nm) + " plan")}</b> ${T("কোনো পেমেন্ট বা কোড লাগবে না।", "No payment or code needed.")}
+      <div class="ap-nav"><button class="btn btn-orange" type="button" data-pay="sub-free"${P.cbusy ? " disabled" : ""}>${P.cbusy ? T("প্রক্রিয়া হচ্ছে…", "Working…") : T("ফ্রি লিস্টিং ব্যবহার করুন →", "Use my free listing →")}</button></div></div>`;
+  }
   function couponBox() {
     const P = st.pay, ap = P.applied;
     return `<div class="pay-cpn"><label for="pay-cpn">${T("কুপন কোড আছে?", "Have a coupon code?")}</label><div class="pay-cpn-r"><input id="pay-cpn" maxlength="30" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="${T("কোড লিখুন", "Enter code")}" value="${esc(ap ? ap.coupon : P.cpn)}"${ap ? " readonly" : ""}>
@@ -412,10 +420,11 @@
     }
     if (pr) { sentView(el, pr); return; }
     const P = st.pay;
+    if (P.sub === undefined) { P.sub = null; rpc("listing_sub_free").then((r) => { P.sub = r && r.available ? r : false; if (st.step === "pay" && $("#ap-body")) payView($("#ap-body")); }).catch(() => { P.sub = false; }); }
     const last = st.pays[0];
     const rejected = last && last.status === "rejected" ? `<div class="ac-note bad"><b>${T("আগের পেমেন্ট গৃহীত হয়নি", "Your previous payment was not accepted")}</b>${last.note ? ": " + esc(last.note) : ""}. ${T("সঠিক ট্রানজেকশন আইডি দিয়ে আবার চেষ্টা করুন।", "Please try again with the correct Transaction ID.")}</div>` : "";
     if (P.screen === "A") {
-      el.innerHTML = `<div class="ac-card pay-card">${payHead()}${rejected}${couponBox()}${net() <= 0 ? `<div class="ac-note"><b>${T("কুপনে সম্পূর্ণ ফি মওকুফ!", "This coupon covers the whole fee!")}</b> ${T("কোনো পেমেন্ট লাগবে না।", "No payment is needed.")}</div><div class="ap-nav"><button class="btn btn-outline" type="button" data-step="docs">← ${T("পেছনে", "Back")}</button><button class="btn btn-orange" type="button" data-pay="cpn-free"${P.cbusy ? " disabled" : ""}>${P.cbusy ? T("প্রক্রিয়া হচ্ছে…", "Working…") : T("কুপন ব্যবহার করে এগিয়ে যান →", "Use coupon & continue →")}</button></div></div>` : ""}${net() <= 0 ? "" : `<h3 class="pay-h">${T("পেমেন্ট পদ্ধতি বেছে নিন", "Choose a payment method")}</h3>
+      el.innerHTML = `<div class="ac-card pay-card">${payHead()}${rejected}${subFreeBox()}${couponBox()}${net() <= 0 ? `<div class="ac-note"><b>${T("কুপনে সম্পূর্ণ ফি মওকুফ!", "This coupon covers the whole fee!")}</b> ${T("কোনো পেমেন্ট লাগবে না।", "No payment is needed.")}</div><div class="ap-nav"><button class="btn btn-outline" type="button" data-step="docs">← ${T("পেছনে", "Back")}</button><button class="btn btn-orange" type="button" data-pay="cpn-free"${P.cbusy ? " disabled" : ""}>${P.cbusy ? T("প্রক্রিয়া হচ্ছে…", "Working…") : T("কুপন ব্যবহার করে এগিয়ে যান →", "Use coupon & continue →")}</button></div></div>` : ""}${net() <= 0 ? "" : `<h3 class="pay-h">${T("পেমেন্ট পদ্ধতি বেছে নিন", "Choose a payment method")}</h3>
         <div class="pay-methods" role="radiogroup">${(CFG().payMethods || []).map((m) => { const on = !!methodInfo(m.id).enabled; return `<button type="button" role="radio" aria-checked="${on && P.method === m.id}" class="pay-m ${on ? "on" : "off"} ${on && P.method === m.id ? "sel" : ""}" data-pm="${m.id}" ${on ? "" : "disabled"} style="--pc:${m.color}"><span class="pay-mlogo">${esc(m.name)}</span><span class="pay-mtxt">${on ? T("এখন চালু", "Available now") : T("শীঘ্রই আসছে", "Coming soon")}</span></button>`; }).join("")}</div>
         <div class="ap-nav"><button class="btn btn-outline" type="button" data-step="docs">← ${T("পেছনে", "Back")}</button><button class="btn btn-orange" type="button" data-pay="toB">${T("পরবর্তী →", "Next →")}</button></div></div>`}`;
     } else if (P.screen === "B") {
@@ -456,6 +465,12 @@
       try { const r = await rpc("listing_quote", { p_code: code }); if (r && r.coupon && !r.coupon_error) { P.applied = r; P.cmsg = ""; } else { P.applied = null; P.cmsg = r && CERR[r.coupon_error] ? T(CERR[r.coupon_error][0], CERR[r.coupon_error][1]) : T("কুপন কোডটি সঠিক নয়।", "This coupon code is not valid."); } }
       catch (e) { P.applied = null; P.cmsg = payErr(e); }
       P.cbusy = false; return payView($("#ap-body"));
+    }
+    if (a === "sub-free") {
+      P.cbusy = true; payView($("#ap-body"));
+      try { await rpc("apply_listing_free", { p_company: st.id, p_coupon: "" }); P.cbusy = false; P.sub = undefined; await reloadParts(); toast(T("প্ল্যানের ফ্রি লিস্টিং প্রয়োগ হয়েছে ✓", "Free listing from your plan applied ✓"), "ok"); render(); }
+      catch (e) { P.cbusy = false; P.sub = undefined; P.cmsg = payErr(e); payView($("#ap-body")); }
+      return;
     }
     if (a === "cpn-off") { P.applied = null; P.cpn = ""; P.cmsg = ""; return payView($("#ap-body")); }
     if (a === "cpn-free") {
