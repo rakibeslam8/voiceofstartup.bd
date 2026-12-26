@@ -2574,26 +2574,4 @@
       <news:title>Server glitches hamper income tax return filing; calls for deadline extension</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/trump-praised-air-india-for-buying-boeing-aircraft</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:32:06.552Z</news:publication_date>
-      <news:title>বোয়িংয়ের উড়োজাহাজ কেনায় এয়ার ইন্ডিয়ার প্রশংসা করলেন ট্রাম্প</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/trump-praised-air-india-for-buying-boeing-aircraft</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:32:06.552Z</news:publication_date>
-      <news:title>Trump praises Air India for buying Boeing aircraft</news:title>
-    </news:news>
-  </url>
 </urlset>
