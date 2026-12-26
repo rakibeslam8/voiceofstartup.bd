@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-debt-sustainability-coming-under-pressure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:41:06.775Z</news:publication_date>
+      <news:title>চাপে পড়ছে বাংলাদেশের ঋণ টেকসই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-debt-sustainability-coming-under-pressure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:41:06.775Z</news:publication_date>
+      <news:title>Bangladesh’s debt sustainability coming under pressure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bean-farming-transforms-two-moulvibazar-villages</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:40:07.166Z</news:publication_date>
+      <news:title>শিম চাষে রূপান্তরিত হয়েছে মৌলভীবাজারের দুটি গ্রাম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bean-farming-transforms-two-moulvibazar-villages</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:40:07.166Z</news:publication_date>
+      <news:title>Bean farming transforms two Moulvibazar villages</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nrbc-bank-opens-customer-care-centre</loc>
     <news:news>
       <news:publication>
