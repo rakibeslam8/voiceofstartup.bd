@@ -145,7 +145,7 @@
       const top = !fig ? head : s.sideBy ? `<div class="ep-top${s.flip ? " rt" : ""}">${fig}${head}</div>` : s.pf ? fig + head : head + fig;
       const attrs = s.ii != null ? ` data-pi="${s.pi}" data-ii="${s.ii}" tabindex="0" role="button" aria-label="${esc(s.it.t)}"` : "";
       const cls = `ep-bk ${s.cls || ""}`;
-      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}${s.fz ? " big" : ""}" style="column-count:${s.cc || s.span};--cc:${s.cc || s.span}${s.ws != null ? `;word-spacing:${s.ws}em;letter-spacing:${s.ls || 0}em` : ""}${s.lh || s.fz ? (s.editorial ? "" : `;--tl:${Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0)))}px`) : ""}${s.fz ? `;font-size:${(curFs * s.fz).toFixed(2)}px` : ""}${s.lh || s.fz ? `;line-height:${s.editorial ? ((1.6 * (1 + (s.lh || 0))).toFixed(3)) : Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0))) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
+      return `<article class="${cls}"${attrs} style="grid-column:span ${s.span}">${top}${shown.length ? `<div class="ep-tx${s.bal ? " bal" : ""}${s.fz ? " big" : ""}" style="column-count:${s.cc || s.span};--cc:${s.cc || s.span}${s.ws != null ? `;word-spacing:${s.ws}em;letter-spacing:${s.ls || 0}em` : ""}${s.lh || s.fz ? (s.editorial ? "" : `;--tl:${Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0)))}px`) : ""}${s.fz || s.fn ? `;font-size:${(curFs * (s.fz || 1) * (s.fn || 1)).toFixed(2)}px` : ""}${s.lh || s.fz ? `;line-height:${s.editorial ? ((1.6 * (1 + (s.lh || 0))).toFixed(3)) : Math.round(Math.round(curLh * (s.fz || 1)) * (1 + (s.lh || 0))) + "px"}` : ""}">${body}${marker}</div>` : ""}</article>`;
     }
 
     // a hidden row to measure blocks in (same CSS as the real rows)
@@ -208,7 +208,9 @@
 
     /* all the columns of a story should end on the same line, like a printed page: when the last column comes out shorter, nudge the word spacing by a hair
        (the lines wrap a little differently) and keep the first setting that makes the columns equal and still fits */
-    const WS_TRY = [[-0.085, 0], [-0.035, 0], [-0.06, 0.01], [-0.06, -0.01], [-0.105, 0], [-0.01, 0], [-0.085, 0.015], [-0.035, -0.015], [0.01, 0], [-0.06, 0.02], [-0.06, -0.02], [-0.12, 0.01]];   // [word spacing, letter spacing] in em
+    const WS_TRY = [[-0.085, 0, 1], [-0.035, 0, 1], [-0.06, 0.01, 1], [-0.06, -0.01, 1], [-0.105, 0, 1], [-0.01, 0, 1], [-0.085, 0.015, 1], [-0.035, -0.015, 1], [0.01, 0, 1], [-0.06, 0.02, 1], [-0.06, -0.02, 1], [-0.12, 0.01, 1],
+      /* then the type itself gets a hair smaller or bigger (1.5-4.5 %), which changes the number of lines */
+      [-0.06, 0, 0.985], [-0.06, 0, 1.015], [-0.06, 0, 0.97], [-0.06, 0, 1.03], [-0.085, 0, 0.955], [-0.035, 0, 1.045], [-0.1, 0, 0.94], [0, 0, 1.06]];   // [word spacing em, letter spacing em, type size factor]
     function colSpread(tx) {
       const cc = parseInt(getComputedStyle(tx).columnCount, 10) || 1; if (cc < 2) return 0;
       const r = tx.getBoundingClientRect(), colw = r.width / cc, bots = new Array(cc).fill(0);
@@ -222,18 +224,24 @@
     }
     function evenCols(s, R, cr) {
       if ((s.jump && cr.rest.length) || s.editorial || (s.cc || s.span) < 2) return;
-      s.ws = null; s.ls = null;
+      s.ws = null; s.ls = null; s.fn = 0;
       const tx0 = put(s, R, cr).querySelector(".ep-tx"); if (!tx0) return;
       const lh = parseFloat(getComputedStyle(tx0).lineHeight) || curLh, tol = lh * 0.5;
-      let best = colSpread(tx0), bw = null;
-      if (best < tol || best > lh * 2.2) return;   // already level, or the gap is a matter of layout (picture column, very short text), not of one line
-      for (const w of WS_TRY) {
-        s.ws = w[0]; s.ls = w[1]; if (!fits0(s, R, cr)) continue;
+      let best = colSpread(tx0);
+      const cu = s.cimg ? s.units.find((u) => u.col) : null, fr0 = cu ? parseFloat(cu.fr) : 0;
+      if (best < tol || best > lh * (cu ? 12 : 6.5)) return;   // already level, or the gap is a matter of layout (very short text), not of a line or two
+      let bw = null, bf = fr0;
+      const FRS = cu ? [1.09, 1.18, 1.3, 1.45, 0.92, 0.85, 0.78] : [];   // a picture in a text column: a line more or less of picture moves the end of the text columns
+      const cands = [...FRS.map((m) => [null, null, 1, m]), ...WS_TRY.map((w) => [w[0], w[1], w[2], 1])];
+      for (const w of cands) {
+        s.ws = w[0]; s.ls = w[1]; s.fn = w[2] === 1 ? 0 : w[2]; if (cu) cu.fr = String(Math.round(fr0 * w[3] * 1000) / 1000);
+        if (!fits0(s, R, cr)) continue;
         const sp = colSpread(mrow.querySelector(".ep-tx"));
         if (sp < tol) return;
         if (sp < best) { best = sp; bw = w; }
       }
-      s.ws = bw ? bw[0] : null; s.ls = bw ? bw[1] : null;
+      if (bw) { s.ws = bw[0]; s.ls = bw[1]; s.fn = bw[2] === 1 ? 0 : bw[2]; if (cu) cu.fr = String(Math.round(fr0 * bw[3] * 1000) / 1000); }
+      else { s.ws = null; s.ls = null; s.fn = 0; if (cu) cu.fr = String(fr0); }
     }
 
     const TINTS = ["t1", "t2", "t3", "t4"];
@@ -394,7 +402,7 @@
         res[res.length - 1] += Hb - res.reduce((a, b) => a + b, 0);
         return res;
       };
-      const KS = [0.9, 0.96, 1.02, 1.08, 1.14];
+      const KS = [0.84, 0.9, 0.96, 1.02, 1.08, 1.14];
       for (let attempt = 0; attempt < 28 && !hs; attempt++) {
         if (settle(KS[0])) {   // fits at the smallest text size: find the biggest size that still does
           let lo = 0, hi = KS.length - 1;
