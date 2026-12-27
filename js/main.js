@@ -1429,7 +1429,25 @@
     let back = false;
     try { const n = performance.getEntriesByType("navigation")[0]; back = !!n && n.type === "back_forward"; } catch (e) {}
     const want = back ? (read()[id()] || null) : null;
-    if (!want || !(want.y > 40) || Date.now() - want.t > 6 * 3600 * 1000) { armed = true; return; }
+    if (!want || !(want.y > 40) || Date.now() - want.t > 6 * 3600 * 1000) {
+      armed = true;
+      /* a normal visit (tapping a link, typing the address) always starts at the top: some browsers keep the old page's scroll position or a saved one,
+         so for the first 3 seconds the page is put back at the top, until the reader touches or scrolls it themselves */
+      try {
+        const nt = performance.getEntriesByType("navigation")[0];
+        if (!back && !location.hash && !location.search && (!nt || nt.type === "navigate")) {
+          const t1 = Date.now(), de = document.documentElement;
+          const top = () => { if ((window.pageYOffset || 0) > 0) { const o = de.style.scrollBehavior; de.style.scrollBehavior = "auto"; window.scrollTo(0, 0); de.style.scrollBehavior = o; } };
+          const ev = ["wheel", "touchstart", "keydown", "mousedown"];
+          let g = 0;
+          const end = () => { clearInterval(g); ev.forEach((e) => window.removeEventListener(e, end, true)); };
+          ev.forEach((e) => window.addEventListener(e, end, { capture: true, passive: true }));
+          top(); g = setInterval(() => { if (Date.now() - t1 > 3000) end(); else top(); }, 60);
+          window.addEventListener("pageshow", () => { if (Date.now() - t1 < 3000) top(); });
+        }
+      } catch (e) {}
+      return;
+    }
     try { history.scrollRestoration = "manual"; } catch (e) {}
     const y = want.y, t0 = Date.now();
     let done = false, lastFix = 0, iv, ro, mo;
