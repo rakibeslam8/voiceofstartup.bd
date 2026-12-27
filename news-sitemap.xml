@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/awami-league-s-vandalism-violence-is-affecting-business-and-commerce-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:02:12.450Z</news:publication_date>
+      <news:title>দক্ষিণাঞ্চলে আওয়ামী লীগের নাশকতা–সহিংসতায় ক্ষতিগ্রস্ত হচ্ছে ব্যবসা–বাণিজ্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/awami-league-s-vandalism-violence-is-affecting-business-and-commerce-i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:02:12.450Z</news:publication_date>
+      <news:title>Awami League&#39;s vandalism-violence is affecting business and commerce in the southern region</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/brac-ngo-will-recruit-for-the-post-of-associate-officer</loc>
     <news:news>
       <news:publication>
@@ -2506,28 +2528,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T04:02:11.086Z</news:publication_date>
       <news:title>Christmas Around the World in 12 Pictures</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/maradona-s-famous-hand-of-god-ball-costs-tk-42-crore-the-auction-discu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:03:08.142Z</news:publication_date>
-      <news:title>ম্যারাডোনার ‘হ্যান্ড অব গড’খ্যাত বলের দাম ৪২ কোটি টাকা, ২০২৬ সালের আলোচিত যত নিলাম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/maradona-s-famous-hand-of-god-ball-costs-tk-42-crore-the-auction-discu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:03:08.142Z</news:publication_date>
-      <news:title>Maradona&#39;s &#39;Hand of God&#39; ball sells for Tk 42 crore: the record-breaking auctions of 2026</news:title>
     </news:news>
   </url>
 </urlset>
