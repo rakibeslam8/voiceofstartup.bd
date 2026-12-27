@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/brac-ngo-will-recruit-for-the-post-of-associate-officer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T02:35:07.906Z</news:publication_date>
+      <news:title>অ্যাসোসিয়েট অফিসার পদে নিয়োগ দেবে ব্র্যাক এনজিও</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brac-ngo-will-recruit-for-the-post-of-associate-officer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T02:35:07.906Z</news:publication_date>
+      <news:title>BRAC NGO will recruit for the post of Associate Officer</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/scientists-have-detected-the-first-radio-signal-from-aliens</loc>
     <news:news>
       <news:publication>
