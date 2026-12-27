@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/why-smartphone-users-may-face-bigger-more-frequent-system-updates-repo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:34:00.173Z</news:publication_date>
+      <news:title>কেন স্মার্টফোন ব্যবহারকারীরা বড়, আরো ঘন ঘন সিস্টেম আপডেটের সম্মুখীন হতে পারে: রিপোর্ট</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/why-smartphone-users-may-face-bigger-more-frequent-system-updates-repo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:34:00.173Z</news:publication_date>
+      <news:title>Why smartphone users may face bigger, more frequent system updates: report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my63iumc1jz</loc>
     <news:news>
       <news:publication>
