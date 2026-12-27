@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:05:00 GMT</lastBuildDate>
+    <item>
+      <title>ঢাকার বাজারে স্কিপ নেটিং সুবিধা নিলেন ১৪০৭ বিনিয়োগকারী, ২৫ কোটি টাকার লেনদেন</title>
+      <link>https://www.voiceofstartup.bd/read/post-my63iumc1jz</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my63iumc1jz</guid>
+      <pubDate>Sun, 27 Dec 2026 17:05:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ঢাকার বাজারে আজ ২৭টি কোম্পানির শেয়ার কেনাবেচায় এই সুবিধা চালু হয়। প্রথম দিনে সবচেয়ে বেশি এ সুবিধা ব্যবহৃত হয়েছে স্কয়ার ফার্মার শেয়ারে।</description>
+    </item>
     <item>
       <title>২০২৫ সালে মালদ্বীপ থেকে পাঠানো রেমিট্যান্সের ৬৯ শতাংশই গেছে বাংলাদেশে</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-receives-69-of-maldives-outward-remittances-in-2025</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 10:48:00 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>বিশ্বের বিভিন্ন দেশের মিডিয়ায় সংবাদ প্রচারের সুযোগ করে দিতে আন্তর্জাতিক জনসংযোগ (পিআর) সেবা চালু করেছে টাইমস পিআর।</description>
-    </item>
-    <item>
-      <title>বেশির ভাগ ব্যাংকে ডিজিটাল সেবা চালু; পুরোপুরি সচল বিকাশ ও নগদ</title>
-      <link>https://www.voiceofstartup.bd/read/most-banks-restore-digital-banking-services-bkash-nagad-fully-operatio</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/most-banks-restore-digital-banking-services-bkash-nagad-fully-operatio</guid>
-      <pubDate>Sun, 27 Dec 2026 10:48:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আজ বেশির ভাগ ব্যাংকের অ্যাপভিত্তিক সেবা পুরোপুরি সচল হয়েছে। এর মধ্যে রয়েছে ডাচ্-বাংলা ব্যাংকের নেক্সাসপে, সিটি ব্যাংকের সিটিটাচ, ব্র্যাক ব্যাংকের আস্থা, ইসলামী ব্যাংকের সেলফিন ও ইস্টার্ন ব্যাংকের ইবিএল স্কাইব্যাংকিং।</description>
     </item>
   </channel>
 </rss>
