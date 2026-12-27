@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/n-risers-internship-program-will-hire-cash-2-days-off-per-week</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:03:16.010Z</news:publication_date>
+      <news:title>এন-রাইজার্স ইন্টার্নশিপ প্রোগ্রামে নিয়োগ দেবে নগদ, সপ্তাহে ২দিন ছুটি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/n-risers-internship-program-will-hire-cash-2-days-off-per-week</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:03:16.010Z</news:publication_date>
+      <news:title>N-Risers Internship Program will hire cash, 2 days off per week</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/9-skills-that-will-come-in-handy-to-stay-ahead-at-work-in-2027</loc>
     <news:news>
       <news:publication>
