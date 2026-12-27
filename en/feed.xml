@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:02:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:32:04 GMT</lastBuildDate>
+    <item>
+      <title>SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</title>
+      <link>https://www.voiceofstartup.bd/en/read/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies</guid>
+      <pubDate>Sun, 27 Dec 2026 05:32:04 GMT</pubDate>
+      <category>International Startups</category>
+      <description>SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</description>
+    </item>
     <item>
       <title>AI is providing solutions, increasing the risk of mistakes, who is responsible</title>
       <link>https://www.voiceofstartup.bd/en/read/ai-is-providing-solutions-increasing-the-risk-of-mistakes-who-is-respo</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 26 Dec 2026 14:32:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>They made the call at a roundtable organised by English daily The Financial Express</description>
-    </item>
-    <item>
-      <title>Import-export via Benapole to remain suspended for two days</title>
-      <link>https://www.voiceofstartup.bd/en/read/import-export-via-benapole-to-remain-suspended-for-two-days</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/import-export-via-benapole-to-remain-suspended-for-two-days</guid>
-      <pubDate>Sat, 26 Dec 2026 14:05:12 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The C&amp;F Agents Association announces the closure for 27-28 December, citing the prevailing situation in the country.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:32:04.060Z</news:publication_date>
+      <news:title>SK Hynix HBM4E চিপ উৎপাদন শুরু করে কারণ Samsung প্রতিদ্বন্দ্বিতা তীব্রতর হচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:32:04.060Z</news:publication_date>
+      <news:title>SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-is-providing-solutions-increasing-the-risk-of-mistakes-who-is-respo</loc>
     <news:news>
       <news:publication>
@@ -2528,50 +2550,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T06:02:09.946Z</news:publication_date>
       <news:title>Diet or cardio: which works better for weight loss?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:33:06.259Z</news:publication_date>
-      <news:title>ইরান নিয়ে উদ্বেগ কমায় তেলের দাম স্থিতিশীল, বছরে বাড়ছে ৪০ শতাংশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/oil-steady-as-iran-fears-ease-crude-set-for-40-annual-gain</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:33:06.259Z</news:publication_date>
-      <news:title>Oil steady as Iran fears ease; crude set for 40% annual gain</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/52nd-bcs-notification-in-december-general-or-special</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:32:05.900Z</news:publication_date>
-      <news:title>৫২তম বিসিএসের বিজ্ঞপ্তি ডিসেম্বরেই, সাধারণ না বিশেষ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/52nd-bcs-notification-in-december-general-or-special</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:32:05.900Z</news:publication_date>
-      <news:title>52nd BCS circular to be published by December; general or special exam undecided</news:title>
     </news:news>
   </url>
 </urlset>
