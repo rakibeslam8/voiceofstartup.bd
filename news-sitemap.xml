@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/a-look-at-aula-s-g7-g7-pro-v2-and-a700-gaming-headsets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:36:00.139Z</news:publication_date>
+      <news:title>A look at Aula&#39;s G7, G7 Pro V2, and A700 gaming headsets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/a-look-at-aula-s-g7-g7-pro-v2-and-a700-gaming-headsets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:36:00.139Z</news:publication_date>
+      <news:title>A look at Aula&#39;s G7, G7 Pro V2, and A700 gaming headsets</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my5y5xgu0ry</loc>
     <news:news>
       <news:publication>
