@@ -2618,26 +2618,4 @@
       <news:title>Gemini glitch stops users from selecting their preferred AI model</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my2xxcvsml5</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:05:00.454Z</news:publication_date>
-      <news:title>হোয়াটসঅ্যাপে যুক্ত হচ্ছে কোয়ান্টাম কম্পিউটার–প্রতিরোধী শক্তিশালী নিরাপত্তাব্যবস্থা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my2xxcvsml5</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:05:00.454Z</news:publication_date>
-      <news:title>WhatsApp adds quantum-resistant protection to its encryption</news:title>
-    </news:news>
-  </url>
 </urlset>
