@@ -1530,3 +1530,7 @@ button.ml-row:hover, button.ml-row:focus-visible { border-color: var(--orange); 
 .topbar .brand img { content: url(/assets/logo-dark.svg?v=1); background: none; border-radius: 0; padding: 0; height: 38px; }
 @media (max-width: 420px) { .topbar .brand img { height: 32px; padding: 0; } }
 @media (max-width: 760px) { .topbar .brand img { padding: 0; } }
+
+/* long lists: rows off screen are not painted; "Show more" row */
+#rows > .row, #view .rows > .row { content-visibility: auto; contain-intrinsic-size: auto 92px; }
+.more-row { display: flex; justify-content: center; padding: 6px 0 12px; }

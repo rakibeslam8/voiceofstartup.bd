@@ -539,7 +539,8 @@
   async function refreshAlerts() {
     try {
       const r = await sb.rpc("my_notifications", { p_limit: 100 }); if (r.error || !r.data) return;
-      const n = (r.data.items || []).filter((x) => x.for_admin && !x.read_at).length, b = $("#alertBadge");
+      const adm = (r.data.items || []).filter((x) => x.for_admin); window.VOSB_ALERT_ITEMS = { items: adm, at: Date.now() };   // the Alerts page opens from this copy at once
+      const n = adm.filter((x) => !x.read_at).length, b = $("#alertBadge");
       if (b) { b.hidden = !n; b.textContent = n > 99 ? "99+" : String(n); }
       try { const bell = $("#alertBell"); if (bell) bell.classList.toggle("has", !!n); } catch (e) {}
       try { if (n && navigator.setAppBadge) navigator.setAppBadge(n); else if (!n && navigator.clearAppBadge) navigator.clearAppBadge(); } catch (e) {}   // number on the installed app's icon
@@ -960,12 +961,20 @@
   async function refreshList() { await loadPosts(true); router(); }
 
   async function viewPosts(view) {
+    /* Fast list: shown at once from the copy already in memory (or the newest 120 articles on the first visit); the full list is read quietly behind it.
+       Only 40 rows are drawn at a time (more load as you scroll or press "Show more"), so 1,700+ articles no longer freeze phones and tablets. */
+    const wasLoaded = postsLoaded;
     view.innerHTML = `<div class="page-h"><h1>Articles</h1><a class="b b-orange" href="#/edit/new">✍️ Write new article</a></div><div class="card"><p class="muted">Loading…</p></div>`;
-    await loadPosts(true);
+    if (!wasLoaded) {
+      const r = await sb.from("posts").select(LIST_COLS).order("publish_at", { ascending: false }).order("id").range(0, 119);
+      if (r.error) throw r.error;
+      posts = r.data || [];
+    }
     if (!view.isConnected) return;
     const f = { q: "", st: "all", cat: "all", sort: "new" };
+    let shown = 40, io = null;
     view.innerHTML = `
-      <div class="page-h"><h1>Articles <span class="muted" style="font-size:1rem">(${posts.length})</span></h1><span style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="b b-line" id="fixtr" title="Translate a missing English or Bangla version (title, summary, text) and picture captions that were left in the other language">🌐 Repair translations</button><a class="b b-orange" href="#/edit/new">✍️ Write new article</a></span></div>
+      <div class="page-h"><h1>Articles <span class="muted" style="font-size:1rem" id="pcount">(${posts.length}${wasLoaded ? "" : "+"})</span></h1><span style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="b b-line" id="fixtr" title="Translate a missing English or Bangla version (title, summary, text) and picture captions that were left in the other language">🌐 Repair translations</button><a class="b b-orange" href="#/edit/new">✍️ Write new article</a></span></div>
       <div class="filters">
         <input class="inp" id="q" type="search" placeholder="Search title…" aria-label="Search">
         <select class="sel" id="st" aria-label="Status"><option value="all">All status</option><option value="live">Live</option><option value="sched">Scheduled</option><option value="draft">Drafts</option></select>
@@ -973,16 +982,29 @@
         <select class="sel" id="so" aria-label="Sort by"><option value="new">Sort: Newest first</option><option value="old">Sort: Oldest first</option><option value="views">Sort: Most read</option><option value="shares">Sort: Most shared</option></select>
       </div>
       <div class="rows" id="rows"></div>`;
-    const draw = () => {
+    const tOf = (p) => p._t || (p._t = Date.parse(p.publish_at) || 0);
+    const sOf = (p) => p._s || (p._s = (p.title_bn + " " + p.title_en + " " + p.slug).toLowerCase());
+    const draw = (keep) => {
       const q = f.q.toLowerCase();
-      const items = posts.filter((p) => (f.st === "all" || stateOf(p) === f.st) && (f.cat === "all" || p.category === f.cat) && (!q || (p.title_bn + " " + p.title_en + " " + p.slug).toLowerCase().includes(q)));
+      const items = posts.filter((p) => (f.st === "all" || stateOf(p) === f.st) && (f.cat === "all" || p.category === f.cat) && (!q || sOf(p).includes(q)));
       if (f.sort === "views") items.sort((a, b) => Number(b.views || 0) - Number(a.views || 0));
       else if (f.sort === "shares") items.sort((a, b) => Number(b.shares || 0) - Number(a.shares || 0));
-      else if (f.sort === "old") items.sort((a, b) => new Date(a.publish_at) - new Date(b.publish_at));
-      else items.sort((a, b) => new Date(b.publish_at) - new Date(a.publish_at));
-      $("#rows").innerHTML = items.length ? items.map(rowHtml).join("") : `<div class="card empty"><b>${posts.length ? "No matching articles" : "No articles yet"}</b>${posts.length ? "Try a different search or filter." : "Click “Write new article” to publish your first one."}</div>`;
+      else if (f.sort === "old") items.sort((a, b) => tOf(a) - tOf(b));
+      else items.sort((a, b) => tOf(b) - tOf(a));
+      if (!keep) shown = 40;
+      if (io) { io.disconnect(); io = null; }
+      const box = $("#rows"); if (!box) return;
+      const n = Math.min(shown, items.length);
+      box.innerHTML = items.length ? items.slice(0, n).map(rowHtml).join("") + (n < items.length ? `<div class="more-row" id="more"><button type="button" class="b b-line" id="moreb">Show more (${items.length - n} left)</button></div>` : "") : `<div class="card empty"><b>${posts.length ? "No matching articles" : "No articles yet"}</b>${posts.length ? "Try a different search or filter." : "Click “Write new article” to publish your first one."}</div>`;
+      const mb = $("#moreb");
+      if (mb) {
+        const more = () => { shown += 40; draw(true); };
+        mb.onclick = more;
+        try { io = new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) more(); }, { rootMargin: "600px 0px" }); io.observe($("#more")); } catch (e) {}
+      }
     };
-    $("#q").oninput = (e) => { f.q = e.target.value; draw(); };
+    let qt = 0;
+    $("#q").oninput = (e) => { f.q = e.target.value; clearTimeout(qt); qt = setTimeout(() => draw(), 140); };
     $("#st").onchange = (e) => { f.st = e.target.value; draw(); };
     $("#ct").onchange = (e) => { f.cat = e.target.value; draw(); };
     $("#so").onchange = (e) => { f.sort = e.target.value; draw(); };
@@ -1046,6 +1068,8 @@
     $("#fixtr").onclick = fixTranslations; const trgo = $("#trgo"); if (trgo) trgo.onclick = fixTranslations;
     draw();
     wireRows($("#rows"));
+    // read the full list quietly, then update the count and the rows (keeps the filters and how far you scrolled)
+    loadPosts(true).then(() => { if (!view.isConnected || !$("#rows")) return; const c = $("#pcount"); if (c) c.textContent = "(" + posts.length + ")"; draw(true); }).catch(() => {});
   }
 
   /* ---------------- editor ---------------- */
