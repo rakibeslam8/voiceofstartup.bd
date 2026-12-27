@@ -1,6 +1,6 @@
 {
- "hash": "90b0f69823393a275be1956ae7b7300bdac410b470f24b603c5dc183a402ee69",
- "asOf": "2026-12-26",
+ "hash": "51faa6d40373a4ae0218c932a95c7e0a5722828d20338a4be4b6d9c0e2061d60",
+ "asOf": "2026-12-27",
  "stats": {
   "avgViews": 30000,
   "peakMin": 70000,
@@ -392,6 +392,10 @@
     ]
    ],
    "perks": [
+    [
+     "E-paper coverage: your articles are also printed in the VOSB e-paper",
+     "ই-পেপারে কভারেজ — আপনার আর্টিকেল ভিওএসবি ই-পেপারেও ছাপা হবে"
+    ],
     [
      "30-day support",
      "৩০ দিন সাপোর্ট"
