@@ -501,6 +501,8 @@ html[data-theme="dark"] .pr-use { background: #1b1b1f; border-color: var(--line)
 .pr-card.pr-plan .pr-price span { font-size: .85rem; }
 .pr-card.pr-plan .pr-plan-tag { display: block; -webkit-line-clamp: unset; flex: 0 0 auto; }
 .pr-card.pr-plan .pr-plan-items { margin: 6px 0 14px; }
+/* text lines in a plan card keep their own height; only the tick list takes the spare room (no gap between the discount line and the 'bought one by one' line) */
+.pr-card.pr-plan > p { flex: 0 0 auto; }
 .pr-card.pr-plan .btn { width: 100%; justify-content: center; padding: 13px 16px; font-size: 1rem; }
 @media (max-width: 560px) { .pr-card.pr-plan { padding: 16px; } .pr-card.pr-plan .pr-plan-items li { font-size: .95rem; } }
 
