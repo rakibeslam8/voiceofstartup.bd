@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/real-estate-fair-offers-buyers-deals-developers-hope</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:12:00.194Z</news:publication_date>
+      <news:title>রিয়েল এস্টেট মেলা ক্রেতাদের ডিল অফার করে, ডেভেলপাররা আশা করেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/real-estate-fair-offers-buyers-deals-developers-hope</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:12:00.194Z</news:publication_date>
+      <news:title>Real estate fair offers buyers deals, developers hope</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/megadeals-to-drive-global-m-a-surge-into-2027-bankers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:12:00.194Z</news:publication_date>
+      <news:title>২০২৭-এ বিশ্বব্যাপী M&amp;A-এর উত্থান চালাতে মেগাডিল: ব্যাঙ্কার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/megadeals-to-drive-global-m-a-surge-into-2027-bankers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:12:00.194Z</news:publication_date>
+      <news:title>Megadeals to drive global M&amp;A surge into 2027: bankers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/faisal-elected-president-of-power-producers-assoc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:12:00.194Z</news:publication_date>
+      <news:title>বিদ্যুৎ উৎপাদনকারী সমিতির সভাপতি নির্বাচিত হয়েছেন ফয়সাল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/faisal-elected-president-of-power-producers-assoc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:12:00.194Z</news:publication_date>
+      <news:title>Faisal elected president of power producers’ assoc</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/lighter-vessel-crunch-holds-up-cargo-at-ctg-port</loc>
     <news:news>
       <news:publication>
