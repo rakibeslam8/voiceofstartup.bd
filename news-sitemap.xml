@@ -3102,26 +3102,4 @@
       <news:title>Delta Life Insurance to hire district-level development officers</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/household-budgets-strained-as-food-prices-remain-high</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T19:34:00.131Z</news:publication_date>
-      <news:title>শীতেও সবজি, মাছ ও মাংসের চড়া দামে চাপে সংসারের বাজেট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/household-budgets-strained-as-food-prices-remain-high</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T19:34:00.131Z</news:publication_date>
-      <news:title>Household budgets strained as food prices remain high</news:title>
-    </news:news>
-  </url>
 </urlset>
