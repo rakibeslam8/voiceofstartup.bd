@@ -2728,48 +2728,4 @@
       <news:title>Why lithium-ion batteries work so well</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/expensive-divorce-in-south-korea-the-businessman-will-have-to-pay-700</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:05:09.107Z</news:publication_date>
-      <news:title>দক্ষিণ কোরিয়ায় ব্যয়বহুল বিবাহবিচ্ছেদ, ব্যবসায়ীকে দিতে হবে ৭০ কোটি ডলার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/expensive-divorce-in-south-korea-the-businessman-will-have-to-pay-700</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:05:09.107Z</news:publication_date>
-      <news:title>SK Group chairman ordered to pay $706 million in South Korea&#39;s costliest divorce</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-robot-sparks-unexpected-friendships-among-elderly-in-rural-south-ko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:04:07.741Z</news:publication_date>
-      <news:title>এআই পুতুল-রোবটের সুবাদে দক্ষিণ কোরিয়ার গ্রামীণ প্রবীণদের মধ্যে অপ্রত্যাশিত বন্ধুত্ব</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-robot-sparks-unexpected-friendships-among-elderly-in-rural-south-ko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:04:07.741Z</news:publication_date>
-      <news:title>AI robot sparks unexpected friendships among elderly in rural South Korea</news:title>
-    </news:news>
-  </url>
 </urlset>
