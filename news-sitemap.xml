@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my5pnvu88qs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
+      <news:title>ওয়েবসাইটেই মিলবে আন্তর্জাতিক জনসংযোগ সেবা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5pnvu88qs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
+      <news:title>Times PR launches international PR services online</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/most-banks-restore-digital-banking-services-bkash-nagad-fully-operatio</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
+      <news:title>বেশির ভাগ ব্যাংকে ডিজিটাল সেবা চালু; পুরোপুরি সচল বিকাশ ও নগদ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/most-banks-restore-digital-banking-services-bkash-nagad-fully-operatio</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
+      <news:title>Most banks restore digital banking services; bKash, Nagad fully operational</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my5plaqb13y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
+      <news:title>ডার্ক চকলেট কি সত্যিই বয়স বাড়ার গতি কমাতে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5plaqb13y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
+      <news:title>Can dark chocolate really slow ageing?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my5pp5kckp9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
+      <news:title>ইলিশের সন্ধানে আর জেলের নিরাপত্তায়—সাগরে স্যাটেলাইট ও এআই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5pp5kckp9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
+      <news:title>Satellites and AI at sea to find hilsa and keep fishers safe</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/coinbase-says-a-bug-allowed-hackers-to-take-corporate-cash</loc>
     <news:news>
       <news:publication>
@@ -8,7 +96,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-27T10:10:00.315Z</news:publication_date>
-      <news:title>কয়েনবেস বলেছে যে একটি বাগ হ্যাকারদের কর্পোরেট নগদ নিতে অনুমতি দিয়েছে</news:title>
+      <news:title>বাগের সুযোগে কয়েনবেসের কর্পোরেট তহবিল হাতিয়ে নিয়েছে হ্যাকাররা</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +129,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
-      <news:title>Recruitment of 236 Lecturers of 46th BCS Education Cadre</news:title>
+      <news:title>236 lecturers of 46th BCS education cadre get postings</news:title>
     </news:news>
   </url>
   <url>
@@ -2726,72 +2814,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T10:49:06.684Z</news:publication_date>
       <news:title>BSEC bars scrip netting for margin accounts and Z-category shares</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-price-of-winter-vegetables-is-high-most-of-them-are-above-tk-100</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:47:09.661Z</news:publication_date>
-      <news:title>শীতের সবজিতে দামের দাপট, অধিকাংশই শত টাকার উপরে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-price-of-winter-vegetables-is-high-most-of-them-are-above-tk-100</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:47:09.661Z</news:publication_date>
-      <news:title>Winter vegetable prices soar, most above Tk 100 a kg</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/sultan-s-dine-will-hire-manpower-for-the-post-of-cashier</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:45:09.511Z</news:publication_date>
-      <news:title>ক্যাশিয়ার পদে লোকবল নিয়োগ দেবে সুলতান&#39;স ডাইন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/sultan-s-dine-will-hire-manpower-for-the-post-of-cashier</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:45:09.511Z</news:publication_date>
-      <news:title>Sultan&#39;s Dine to Hire Cashiers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/southeast-bank-is-giving-career-opportunities-to-newcomers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:43:04.736Z</news:publication_date>
-      <news:title>নতুনদের ক্যারিয়ার গড়ার সুযোগ দিচ্ছে সাউথইস্ট ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/southeast-bank-is-giving-career-opportunities-to-newcomers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:43:04.736Z</news:publication_date>
-      <news:title>Southeast Bank Offers Entry-Level Career Opportunity</news:title>
     </news:news>
   </url>
 </urlset>
