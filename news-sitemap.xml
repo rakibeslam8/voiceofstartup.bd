@@ -2530,48 +2530,4 @@
       <news:title>Maradona&#39;s &#39;Hand of God&#39; ball sells for Tk 42 crore: the record-breaking auctions of 2026</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-will-take-150-ad-application-time-extended</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:02:05.959Z</news:publication_date>
-      <news:title>বাংলাদেশ ব্যাংক নেবে ১৫০ এডি, আবেদনের সময় বাড়ল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-will-take-150-ad-application-time-extended</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:02:05.959Z</news:publication_date>
-      <news:title>Bangladesh Bank to hire 150 assistant directors; application deadline extended</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/only-radish-papaya-potato-under-tk-50</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:01:06.875Z</news:publication_date>
-      <news:title>৫০ টাকার নিচে শুধু মুলা পেঁপে আলু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/only-radish-papaya-potato-under-tk-50</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:01:06.875Z</news:publication_date>
-      <news:title>Only radish, papaya and potato sell below Tk 50</news:title>
-    </news:news>
-  </url>
 </urlset>
