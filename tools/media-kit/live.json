@@ -1,5 +1,5 @@
 {
- "hash": "2eb9ff487bff1857f793af20cdd79e64130f18835daadd68093b33214e7a232d",
+ "hash": "ba7ce7bcd98d755be88bc0ce48086aa598c5747581421163a5d3b6e457f32ec0",
  "asOf": "2026-12-27",
  "stats": {
   "avgViews": 30000,
@@ -433,8 +433,8 @@
  ],
  "plansRules": [
   [
-   "Book your items within the month; unused items expire when the month ends.",
-   "মাসের মধ্যে আইটেমগুলো বুক করুন; মেয়াদ শেষে বাকি আইটেম বাতিল হয়।"
+   "Book your items within each month; unused items expire when that month ends (with a 3, 6 or 12-month pack every month has its own items). We remind you before they expire.",
+   "প্রতি মাসের মধ্যে আইটেমগুলো বুক করুন; মাস শেষে বাকি আইটেম বাতিল হয় (৩, ৬ বা ১২ মাস একসাথে নিলেও প্রতি মাসের আইটেম আলাদা)। বাতিলের আগে আমরা জানিয়ে দেব।"
   ],
   [
    "Pick publish dates yourself on the calendar — it shows the real free days.",
