@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-receives-69-of-maldives-outward-remittances-in-2025</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:35:00.217Z</news:publication_date>
+      <news:title>২০২৫ সালে মালদ্বীপের বহির্মুখী রেমিটেন্সের ৬৯% বাংলাদেশ পেয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-receives-69-of-maldives-outward-remittances-in-2025</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:35:00.217Z</news:publication_date>
+      <news:title>Bangladesh receives 69% of Maldives&#39; outward remittances in 2025</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/tk753cr-losses-raise-going-concern-concerns-for-bangladesh-services</loc>
     <news:news>
       <news:publication>
