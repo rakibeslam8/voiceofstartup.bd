@@ -304,9 +304,8 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 
 /* ---- story reader panel, in the style of a newspaper site: icon toolbar, big centred headline, whole picture, text in columns ---- */
 .ep-clip { background: #fff; }
-.ep-tools { display: flex; align-items: center; justify-content: flex-end; gap: 4px; flex-wrap: wrap; padding: 8px 10px; background: #f4f3f0; border-bottom: 1px solid #e0ddd5; }
-.ep-ic { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-left: 1px solid #e3e0d8; background: transparent; color: #14110d; cursor: pointer; text-decoration: none; border-radius: 4px; }
-.ep-ic:first-child { border-left: 0; }
+.ep-tools { display: flex; align-items: center; justify-content: space-between; gap: 2px; flex-wrap: nowrap; padding: 8px 10px; background: #f4f3f0; border-bottom: 1px solid #e0ddd5; }
+.ep-ic { width: 40px; height: 40px; flex: none; display: inline-flex; align-items: center; justify-content: center; border: 0; background: transparent; color: #14110d; cursor: pointer; text-decoration: none; border-radius: 4px; }
 .ep-ic:hover { background: #e9e6df; }
 .ep-clip .ep-fs { padding: 8px 14px 0; background: #fff; }
 .ep-clipbox { margin: 0; border: 0; border-radius: 0; padding: 14px 18px 24px; background: #fff; }
@@ -340,11 +339,6 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 .ep-wait { padding: 90px 20px; text-align: center; color: #8a7e66; font-size: 1.1rem; }
 /* pictures fill their box */
 .ep-fig.cv img { object-fit: cover; object-position: 50% 30%; }
-.ep-fig.bl { position: relative; }
-.ep-fig.bl::before { content: ""; position: absolute; inset: -14px; background: var(--bg) center / cover no-repeat; filter: blur(14px) saturate(1.1); transform: translateZ(0); }
-.ep-fig.bl img { position: relative; }
-.ep-snapbox .ep-fig.bl::before { display: block; }
-.ep-th .ep-fig.bl::before { display: none; }
 .ep-tx { word-spacing: -0.06em; text-wrap: pretty; }
 
 /* page picture shown while the interactive pages are being made */
@@ -413,3 +407,14 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 .ep-img .ep-bk:focus-visible, .ep-img .ep-jump:focus-visible, .ep-img .ep-ad:focus-visible { outline: 3px solid #1a73e8; outline-offset: -3px; }
 .ep-th .tp .ep-timg { display: block; width: 100%; height: 100%; object-fit: cover; }
 .ep-snap > .ep-crop { width: 100%; height: 100%; background-repeat: no-repeat; }
+
+/* tablet + desktop toolbar: same clean line-icon style as the phone (every button icon + label, one calm look) */
+@media (min-width: 601px) {
+  .ep-bar { gap: 10px; }
+  .ep-b { min-height: 46px; padding: 0 16px; border-radius: 12px; gap: 9px; font-size: .95rem; }
+  .ep-b .ep-i { width: 1.25em; height: 1.25em; }
+  .ep-bar > .ep-b[data-act="day"] { background: #fff; color: var(--ink); border: 1px solid #c9bea5; }
+  .ep-bar > .ep-b[data-act="day"]:not(:disabled):hover, .ep-b.ln:hover { background: #f4efe3; }
+  .ep-b.o { box-shadow: 0 2px 8px rgba(200, 40, 30, .25); }
+}
+@media (max-width: 600px) { .ep-lang .ep-i { display: none; } }

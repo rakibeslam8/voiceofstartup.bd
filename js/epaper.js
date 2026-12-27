@@ -317,6 +317,10 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     fb: '<svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="11" fill="#1877f2"/><path fill="#fff" d="M13.4 20v-7h2.3l.4-2.8h-2.7V8.4c0-.8.3-1.3 1.4-1.3h1.4V4.6c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v2.1H8.3V13h2.3v7z"/></svg>',
     x: '<svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="11" fill="#14110d"/><path fill="#fff" d="M16.9 6.5h2.1l-4.6 5.2 5.4 7.1h-4.2l-3.3-4.4-3.8 4.4H6.4l4.9-5.6L6.1 6.5h4.3l3 4 3.5-4zm-.7 11.1h1.2L9.5 7.7H8.2z"/></svg>',
     wa: '<svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="11" fill="#25d366"/><path fill="#fff" d="M12 5.2a6.8 6.8 0 0 0-5.8 10.3L5.2 19l3.6-.9A6.8 6.8 0 1 0 12 5.2zm3.7 9.6c-.2.5-1 .9-1.4 1-.4 0-.8.2-2.7-.6-2.3-.9-3.7-3.2-3.8-3.4-.1-.1-.9-1.2-.9-2.3s.6-1.6.8-1.9c.2-.2.4-.3.5-.3h.4c.1 0 .3 0 .4.3l.6 1.5c.1.1.1.3 0 .4l-.3.4c-.1.1-.2.3-.1.4.1.2.6 1 1.3 1.6.9.8 1.6 1 1.8 1.1.2.1.3.1.4-.1l.6-.7c.1-.2.3-.2.5-.1l1.4.7c.2.1.3.2.4.3 0 .2 0 .6-.2 1.1z"/></svg>',
+    cropm: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"/></svg>',
+    fbm: '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M13.4 21v-8h2.7l.5-3.2h-3.2V7.7c0-.9.3-1.5 1.600-1.500h1.700V3.300c-.3 0-1.300-.1-2.500-.1-2.500 0-4.100 1.500-4.100 4.200v2.400H7.300V13h2.800v8z"/></svg>',
+    xm: '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.800 3h3l-6.600 7.500L22 21h-6.100l-4.800-6.300L5.600 21h-3l7-8L2 3h6.200l4.300 5.700zm-1.100 16.200h1.700L7.400 4.700H5.600z"/></svg>',
+    wam: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.500-1.200A9 9 0 1 0 12 3z"/><path d="M8.800 8.500c.2-.6.8-.7 1.100-.2l.7 1.300c.2.400 0 .7-.3 1 .5 1 1.300 1.800 2.400 2.300.3-.3.600-.7 1-.5l1.300.7c.5.3.4.9-.2 1.400-.8.700-2.200.6-3.700-.2-1.700-.9-3-2.300-3.400-3.800-.2-.8-.1-1.500.1-2z"/></svg>',
   };
   const curSel = () => { if (!st.ed || !st.sel) return null; const p = st.ed.pages[st.sel[0]]; return p && p.items ? p.items[st.sel[1]] || null : null; };
   const curItem = curSel;
@@ -371,13 +375,13 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const tools = [
       ed.imgs >= pgNo ? tool(CI.img, 'data-act="dlstory" data-k="jpg"', "খবরের ছবি ডাউনলোড") : tool(CI.img, 'data-act="print"', "ডাউনলোড"),
       ed.imgs >= pgNo ? tool(CI.pdf, 'data-act="dlstory" data-k="pdf"', "খবরের পিডিএফ ডাউনলোড") : "",
-      ed.imgs >= pgNo ? tool(CI.full, 'data-act="dl"', "পাতা বা পাতার অংশ ডাউনলোড") : "",
+      ed.imgs >= pgNo ? tool(CI.cropm, 'data-act="dl"', "পাতা বা পাতার অংশ ডাউনলোড") : "",
       tool(CI.link, 'data-act="copy"', "লিংক কপি"),
       tool(CI.print, 'data-act="print"', "প্রিন্ট"),
       tool(CI.full, 'data-act="clipfull" data-wide="1"', "বড় পর্দায় দেখুন"),
-      tool(CI.fb, `href="https://www.facebook.com/sharer/sharer.php?u=${enc}" target="_blank" rel="noopener noreferrer"`, "ফেসবুকে শেয়ার"),
-      tool(CI.x, `href="${tw}" target="_blank" rel="noopener noreferrer"`, "এক্সে শেয়ার"),
-      tool(CI.wa, `href="https://wa.me/?text=${ttl}%20${enc}" target="_blank" rel="noopener noreferrer"`, "হোয়াটসঅ্যাপে শেয়ার"),
+      tool(CI.fbm, `href="https://www.facebook.com/sharer/sharer.php?u=${enc}" target="_blank" rel="noopener noreferrer"`, "ফেসবুকে শেয়ার"),
+      tool(CI.xm, `href="${tw}" target="_blank" rel="noopener noreferrer"`, "এক্সে শেয়ার"),
+      tool(CI.wam, `href="https://wa.me/?text=${ttl}%20${enc}" target="_blank" rel="noopener noreferrer"`, "হোয়াটসঅ্যাপে শেয়ার"),
     ].join("");
     const pill = (inner, attrs, cls) => attrs.startsWith("href") ? `<a class="ep-pill${cls || ""}" ${attrs}>${inner}</a>` : `<button type="button" class="ep-pill${cls || ""}" ${attrs}>${inner}</button>`;
     const pills = [
@@ -414,7 +418,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     rpc("epaper_bodies", { p_date: d, p_page: pi + 1, p_lang: LGQ }).then((m) => { if (!st.ed || st.ed.date !== d) return; FULL[pi] = m && typeof m === "object" ? m : {}; FULLP[pi] = 2; if (st.sel && st.sel[0] === pi) paintClip(); }).catch(() => { FULLP[pi] = 0; if (st.sel && st.sel[0] === pi) paintClip(); });
   }
 
-  const EI = { cal: "M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM4 10h16M8 3v4M16 3v4", search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4", dl: "M12 3v11M8 10l4 4 4-4M5 20h14", mail: "M4 6h16v12H4zM4 7l8 6 8-6", ok: "M5 12.500l4.500 4.500L19 7", prev: "M14.500 5l-7 7 7 7", next: "M9.500 5l7 7-7 7" };
+  const EI = { cal: "M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM4 10h16M8 3v4M16 3v4", search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4", dl: "M12 3v11M8 10l4 4 4-4M5 20h14", mail: "M4 6h16v12H4zM4 7l8 6 8-6", ok: "M5 12.500l4.500 4.500L19 7", print: "M7 9V3h10v6M5 9h14a2 2 0 0 1 2 2v5h-4M7 16H3v-5a2 2 0 0 1 2-2M7 14h10v7H7z", globe: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.600 2.500 3.800 5.500 3.800 9s-1.200 6.500-3.800 9c-2.600-2.500-3.800-5.500-3.800-9S9.400 5.500 12 3z", prev: "M14.500 5l-7 7 7 7", next: "M9.500 5l7 7-7 7" };
   const ei = (k) => `<svg class="ep-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${EI[k]}"/></svg>`;
   const mailLabel = () => (st.mail ? ei("ok") + '<span class="hm"> ইমেইলে পাচ্ছেন</span>' : ei("mail") + '<span class="hm"> ইমেইলে ই-পেপার</span>');
 
@@ -434,9 +438,9 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
         <button type="button" class="ep-b" data-act="day" data-d="${esc(next || "")}" ${next ? "" : "disabled"} aria-label="পরের সংখ্যা"><span class="hm">পরের দিন </span>${ei("next")}</button>
         <select class="ep-sel" id="ep-sel" aria-label="পাতা বেছে নিন">${ed.pages.map((p, i) => `<option value="${i}"${i === st.page ? " selected" : ""}>পাতা ${esc(bn(i + 1))} · ${esc(p.name)}</option>`).join("")}</select>
         <div class="ep-bt"><button type="button" class="ep-b ln" data-act="search" aria-label="খুঁজুন">${ei("search")}<span class="hm"> খুঁজুন</span></button>
-        <button type="button" class="ep-b ln ep-lang" data-act="eplang" aria-label="${EN_MODE ? "বাংলায় পড়ুন" : "Read in English"}" title="${EN_MODE ? "বাংলায় পড়ুন" : "Read in English"}">${EN_MODE ? "বাংলা" : "EN"}</button>
+        <button type="button" class="ep-b ln ep-lang" data-act="eplang" aria-label="${EN_MODE ? "বাংলায় পড়ুন" : "Read in English"}" title="${EN_MODE ? "বাংলায় পড়ুন" : "Read in English"}">${ei("globe")}<span>${EN_MODE ? "বাংলা" : "EN"}</span></button>
         <button type="button" class="ep-b ln" data-act="dl" aria-label="ডাউনলোড">${ei("dl")}<span class="hm"> ডাউনলোড</span></button>
-        <button type="button" class="ep-b ln hm" data-act="print">প্রিন্ট</button>
+        <button type="button" class="ep-b ln hm" data-act="print">${ei("print")}<span> প্রিন্ট</span></button>
         <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div></div>
       <div class="ep-wrap">
         <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${PAGES.map((h, i) => `<div class="ep-th${i === st.page ? " on" : ""}" role="button" tabindex="0" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(ed.pages[i].name)}"><i>${esc(bn(i + 1))}</i><span class="tp">${st.img ? `<img class="ep-timg" src="${esc(st.lay.t[i])}" alt="" draggable="false">` : i === st.page ? railOf(h) : ""}</span></div>`).join("")}</nav>

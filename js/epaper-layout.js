@@ -121,15 +121,10 @@
   }
   const ORD = ["প্রথম পাতার", "২য় পাতার", "৩য় পাতার", "৪র্থ পাতার", "৫ম পাতার", "৬ষ্ঠ পাতার", "৭ম পাতার", "৮ম পাতার", "৯ম পাতার", "১০ম পাতার"];
   const MH = { 6: 180, 4: 175, 3: 112, 2: 92 };
-  /* a picture fills its box: nearly the same proportions = cropped a little (no bars at the sides); very different = shown whole over a blurred copy of itself */
-  function figLook(url, fr, meas) {
-    const dm = X.dims && X.dims[url], f = parseFloat(fr);
-    if (!(dm && dm.w && dm.h && f > 0)) return { c: "", st: "" };
-    const nat = dm.w / dm.h, r = f / nat;
-    if (r >= 0.55) return { c: " cv", st: "" };   // box as wide or wider than the picture: crop top/bottom a little more rather than show blurred side bars
-    if (r > 0.97 && r < 1.03) return { c: "", st: "" };
-    return { c: " bl", st: meas ? "" : `;--bg:url('${url}')` };
-  }
+  /* a picture fills its box by cropping a little (never a blurred copy behind it): the page maker keeps every box close to the picture's own shape (see minFr), so the crop stays small */
+  function figLook() { return { c: " cv", st: "" }; }
+  /* the tallest a box may be for a picture: its width/height never goes below 0.8x the picture's own, so at most about a fifth of the sides is cropped */
+  function minFr(url) { const dm = url && X.dims && X.dims[url]; return dm && dm.w && dm.h ? 0.8 * dm.w / dm.h : 0.5; }
 
   function create(X0, stage) {
     X = X0;
@@ -185,7 +180,7 @@
       return true;
     }
     /* the most text that fits a block of height R: whole sentences only, then the spare height is spread over the lines */
-    const LH_MAX = 0.08;   // at most +10 % line height (more looks airy)
+    const LH_MAX = 0.12;   // at most +10 % line height (more looks airy)
     function fit(s, R0) {
       const R = R0 - SAFE, n = s.units.length;
       const fits = (cr_) => fits0(s, R, cr_);
@@ -215,8 +210,8 @@
         // a short story in a tall box: set it a little bigger (whole story only, never more than +18 %) before the lines are spread
         s.fz = 0;
         if (k === n && !s.editorial) {
-          let zl = 1, zh = 1.16, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
-          for (let i = 0; i < 5; i++) { const zm = (zl + zh) / 2; if (tryz(zm)) { bz = zm; zl = zm; } else zh = zm; }
+          let zl = 1, zh = 1.3, bz = 1; const tryz = (z) => { s.fz = z; return fits(cr) && fits0(s, R0, cr); };
+          for (let i = 0; i < 6; i++) { const zm = (zl + zh) / 2; if (tryz(zm)) { bz = zm; zl = zm; } else zh = zm; }
           s.fz = bz > 1.015 ? Math.round(bz * 1000) / 1000 : 0;
         }
         const baseLh = Math.round(curLh * (s.fz || 1)), maxPx = Math.round(baseLh * (1 + LH_MAX));
@@ -262,13 +257,13 @@
         cands = cands.concat(grid);
       }
       for (const w of cands) {
-        s.ws = w[0]; s.ls = w[1]; s.fn = w[2] === 1 ? 0 : w[2]; if (cu) cu.fr = String(Math.round(fr0 * w[3] * 1000) / 1000);
+        s.ws = w[0]; s.ls = w[1]; s.fn = w[2] === 1 ? 0 : w[2]; if (cu) cu.fr = String(Math.round(Math.max(fr0 * w[3], Math.min(fr0, minFr(cu.src))) * 1000) / 1000);
         if (!fits0(s, R, cr)) continue;
         const sp = colSpread(mrow.querySelector(".ep-tx"));
         if (sp < tol) return;
         if (sp < best) { best = sp; bw = w; }
       }
-      if (bw) { s.ws = bw[0]; s.ls = bw[1]; s.fn = bw[2] === 1 ? 0 : bw[2]; if (cu) cu.fr = String(Math.round(fr0 * bw[3] * 1000) / 1000); }
+      if (bw) { s.ws = bw[0]; s.ls = bw[1]; s.fn = bw[2] === 1 ? 0 : bw[2]; if (cu) cu.fr = String(Math.round(Math.max(fr0 * bw[3], Math.min(fr0, minFr(cu.src))) * 1000) / 1000); }
       else { s.ws = null; s.ls = null; s.fn = 0; if (cu) cu.fr = String(fr0); }
     }
 
@@ -501,7 +496,7 @@
         const cu = s.cimg ? s.units.find((u) => u.col) : null;
         if (s.cimg && !cu) return;
         const url = safeImg(s.it.img), dm = url ? X.dims[url] : null, arN = dm && dm.w ? dm.h / dm.w : 0.65;
-        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = Math.max(X.deep ? 0.3 : 0.5, (1 / Math.min(s.cimg ? 1.1 : 1, arN)) / (X.deep ? 5 : 1.7));
+        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = Math.max(0.5, minFr(url));
         if (!(lowest < cur - 0.02)) return;
         const set = (f) => { if (cu) cu.fr = String(f); else s.fr = String(f); };
         s.lh = 0; s.fz = 0;
