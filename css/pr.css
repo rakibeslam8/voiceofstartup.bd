@@ -476,6 +476,7 @@ html[data-theme="dark"] .pr-stat-ic { background: rgba(255,117,34,.16); }
 .pr-meter span { display: block; height: 100%; background: var(--orange); border-radius: 6px; }
 .pr-use-act { text-align: right; }
 .pr-subcard .pr-dates { margin: 10px 0 0; }
+.pr-subcard .pr-mnote { margin: 4px 0 0; font-size: .86rem; line-height: 1.5; color: var(--muted); }
 .pr-sub-orders { margin-top: 12px; border-top: 1px dashed var(--line); padding-top: 10px; }
 .pr-sub-orders summary { cursor: pointer; font-weight: 700; }
 .pr-sub-o { padding: 10px 0; border-bottom: 1px solid var(--line); display: grid; gap: 6px; }

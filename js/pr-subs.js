@@ -231,6 +231,8 @@
     const p = P(), { T, esc, money, nd, fmtD, pill, F } = p, s = subState(sub), br = sub.brief || {};
     const remind = Number((S.cfg || {}).remind_days) || 5;
     const left = s.cur ? dl(s.today, s.cur.end) : null;
+    const mo = s.cur && s.cur.monthly && Number(s.cur.m_of) > 1 ? s.cur : null; /* monthly pack: this month's own window */
+    const mleft = mo ? dl(s.today, mo.m_end) : null, mlast = mo ? Number(mo.m_idx) >= Number(mo.m_of) - 1 : false;
     const plan = (S.plans || []).find((x) => x.key === sub.plan_key) || (sub.plan_key === "custom" ? { key: "custom", price: sub.price, bulk: sub.bulk || [] } : null);
     const price = plan ? plan.price : sub.price;
     const rmList = plan ? [1].concat((plan.bulk || []).map((b) => Number(b.months)).sort((x, y) => x - y)) : [1];
@@ -239,7 +241,7 @@
     const orders = sub.orders || [];
     const perks = ((s.cur || s.nxt || {}).perks || []);
     return `<article class="ac-card pr-ord pr-subcard" id="s-${esc(sub.id)}"><header><div><b class="pr-ono">${esc(sub.sub_no)}</b><h3>${esc(T(sub.plan_name_bn, sub.plan_name_en))}</h3><p class="muted">${esc(br.brand || "")}${br.brand ? " · " : ""}${esc(p.U().formatDate(sub.created_at))}</p></div><div class="ac-pills">${pill(statePill(sub, s))}</div></header>
-      ${s.cur ? `<p class="pr-dates">📅 ${T("চলমান মাস", "Current month")}: <b>${esc(fmtD(s.cur.start, false))}</b> → <b>${esc(fmtD(s.cur.end, false))}</b>${Number(s.cur.months) > 1 ? ` · ${esc(mTxt(Number(s.cur.months)))}` : ""} · ${left === 0 ? T("আজ শেষ", "ends today") : T(`${nd(left)} দিন বাকি`, `${left} day${left === 1 ? "" : "s"} left`)}</p><div class="pr-uses">${useRows(sub, s.cur)}</div>` : ""}
+      ${s.cur ? `<p class="pr-dates">📅 ${mo ? T(`${nd(Number(mo.m_idx) + 1)}/${nd(Number(mo.m_of))} নং মাস`, `Month ${Number(mo.m_idx) + 1} of ${mo.m_of}`) : T("চলমান মাস", "Current month")}: <b>${esc(fmtD(mo ? mo.m_start : s.cur.start, false))}</b> → <b>${esc(fmtD(mo ? mo.m_end : s.cur.end, false))}</b>${!mo && Number(s.cur.months) > 1 ? ` · ${esc(mTxt(Number(s.cur.months)))}` : ""} · ${(mo ? mleft : left) === 0 ? T("আজ শেষ", "ends today") : T(`${nd(mo ? mleft : left)} দিন বাকি`, `${mo ? mleft : left} day${(mo ? mleft : left) === 1 ? "" : "s"} left`)}</p>${mo ? `<p class="pr-mnote">${T(`এই মাসের বাকি আইটেম ${fmtD(mo.m_end, false)} তারিখে বাতিল হবে${mlast ? "" : "; পরের মাসে নতুন করে আইটেম পাবেন"}। পুরো প্যাকের মেয়াদ ${fmtD(s.cur.end, false)} পর্যন্ত।`, `Unused items of this month expire on ${fmtD(mo.m_end, false)}${mlast ? "" : "; next month starts with a fresh set"}. Your pack runs until ${fmtD(s.cur.end, false)}.`)}</p>` : ""}<div class="pr-uses">${useRows(sub, s.cur)}</div>` : ""}
       ${perks.length ? `<ul class="pr-plan-items pr-perks">${perks.map((x) => `<li class="perk"><i aria-hidden="true">✓</i><span>${esc(T(x.bn, x.en))}</span></li>`).join("")}</ul>` : ""}
       ${s.nxt ? `<div class="ac-note">✓ ${T("পরের মাস নবায়ন হয়েছে — শুরু", "Next month is paid — starts")} <b>${esc(fmtD(s.nxt.start, false))}</b></div>` : ""}
       ${s.expired && !s.due && sub.status !== "cancelled" ? `<div class="ac-note bad"><b>${T("মেয়াদ শেষ", "This month has ended")}</b> (${esc(fmtD(s.lastEnd, false))}) — ${T("বাকি আইটেম আর বুক করা যাবে না। নবায়ন করুন।", "unused items can no longer be booked. Renew to continue.")}</div>` : ""}
@@ -314,7 +316,7 @@
           <div class="ac-note pr-notice">ℹ️ ${T("এই প্ল্যানে প্রতি মাসে যা পাবেন:", "What you get every month:")}<ul class="pr-plan-items">${items}</ul></div>
           ${monthsPicker(pl, o)}
           <fieldset><legend>${T("১. আপনার তথ্য", "1. About you")}</legend><div class="ac-grid2">${p.F.CORE.map((k) => p.fieldHtml(k, "plan")).join("")}</div></fieldset>
-          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি প্রতি মাসে নিজে নবায়ন করতে হবে এবং মাসের শেষে বাকি আইটেম বাতিল হয়। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand that I renew myself each month, and that unused items expire when the month ends. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
+          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি প্রতি মাসে নিজে নবায়ন করতে হবে এবং প্রতি মাসের শেষে বাকি আইটেম বাতিল হয় (একসাথে কয়েক মাস নিলেও প্রতি মাসের আইটেম আলাদা)। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand that I renew myself each month, and that unused items expire when each month ends (with a multi-month pack every month has its own items). <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
         </form>
         <aside class="pr-sum ac-card" aria-label="${T("প্ল্যান সারাংশ", "Plan summary")}">
           <h3>${T("প্ল্যান সারাংশ", "Plan summary")}</h3>
@@ -628,7 +630,7 @@
           <div class="ac-note pr-notice">ℹ️ ${T("প্রতি মাসে যা পাবেন:", "What you get every month:")}<ul class="pr-plan-items">${itemsLi(vp)}</ul></div>
           ${c.quote_note ? `<div class="ac-note"><b>${T("VOSB-এর নোট", "Note from VOSB")}:</b> ${esc(c.quote_note)}</div>` : ""}
           ${monthsPicker(vp, o)}
-          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি প্রতি মেয়াদ শেষে নিজে নবায়ন করতে হবে এবং মেয়াদ শেষে বাকি আইটেম বাতিল হয়। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand that I renew myself when each period ends, and that unused items expire at the end. <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
+          <label class="pr-agree"><input type="checkbox" id="pr-agree" ${o.agree ? "checked" : ""}><span>${T(`আমি জানি প্রতি মেয়াদ শেষে নিজে নবায়ন করতে হবে এবং প্রতি মাসের শেষে বাকি আইটেম বাতিল হয় (একসাথে কয়েক মাস নিলেও প্রতি মাসের আইটেম আলাদা)। <a href="/refund-policy" target="_blank" rel="noopener">রিফান্ড নীতি</a>`, `I understand that I renew myself when each period ends, and that unused items expire when each month ends (with a multi-month pack every month has its own items). <a href="/refund-policy" target="_blank" rel="noopener">Refund policy</a>`)}</span></label>
         </form>
         <aside class="pr-sum ac-card" aria-label="${T("প্ল্যান সারাংশ", "Plan summary")}">
           <h3>${T("প্ল্যান সারাংশ", "Plan summary")}</h3>
