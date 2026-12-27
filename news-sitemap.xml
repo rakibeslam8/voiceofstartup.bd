@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-aims-to-be-among-the-top-50-in-the-global-investment-compet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T07:37:05.991Z</news:publication_date>
+      <news:title>বৈশ্বিক বিনিয়োগ প্রতিযোগিতায় শীর্ষ ৫০-এ আসার লক্ষ্য বাংলাদেশের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-aims-to-be-among-the-top-50-in-the-global-investment-compet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T07:37:05.991Z</news:publication_date>
+      <news:title>Bangladesh aims to be among the top 50 in the global investment competition</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/mutual-trust-bank-will-hire-manpower-in-dhaka</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T07:36:05.821Z</news:publication_date>
+      <news:title>ঢাকায় জনবল নিয়োগ দেবে মিউচুয়াল ট্রাস্ট ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/mutual-trust-bank-will-hire-manpower-in-dhaka</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T07:36:05.821Z</news:publication_date>
+      <news:title>Mutual Trust Bank will hire manpower in Dhaka</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/anwar-landmark-showcases-projects-at-rehab-fair-2026</loc>
     <news:news>
       <news:publication>
