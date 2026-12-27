@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/do-people-who-use-social-media-more-often-suffer-from-loneliness</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:32:15.108Z</news:publication_date>
+      <news:title>যাঁরা বেশি সামাজিক যোগাযোগমাধ্যম ব্যবহার করেন, তাঁরা কি বেশি একাকিত্বে ভোগেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/do-people-who-use-social-media-more-often-suffer-from-loneliness</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:32:15.108Z</news:publication_date>
+      <news:title>Do people who use social media more often suffer from loneliness?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/coast-foundation-hsc-pass-job-outside-dhaka-if-permanent-salary-is-tk</loc>
     <news:news>
       <news:publication>
