@@ -480,7 +480,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     paintClip(); ensureFull(pi);
     const c = document.getElementById("ep-clip"); if (c) { c.scrollTop = 0; if (window.matchMedia("(max-width:1180px)").matches) { c.classList.add("open"); fitSnap(); const x = c.querySelector(".ep-x"); if (x) x.focus(); } }
   }
-  function urlSync() { try { const u = new URL(location.href); u.searchParams.set("d", st.ed.date); st.page ? u.searchParams.set("p", String(st.page + 1)) : u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + u.search); } catch (e) {} }
+  function urlSync() { try { const u = new URL(location.href); u.searchParams.set("d", st.ed.date); u.searchParams.delete("s"); st.page ? u.searchParams.set("p", String(st.page + 1)) : u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + u.search); } catch (e) {} }
 
   /* ---- loading ---- */
   /* While the interactive pages are being laid out (a few seconds the first time on a device), show the page picture the server already made,
@@ -519,7 +519,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
         ed.pdf = !!ed.pdf_en; ed.imgs = ed.imgs_en || 0;
       }
       st.ed = ed; current = ed.date;
-      const want = Number(new URLSearchParams(location.search).get("p")) || 1;
+      const qs = new URLSearchParams(location.search), want = Number(qs.get("p")) || 1, sg = safeSlug(qs.get("s") || "");
+      if (sg && !st.pend) { for (let a = 0; a < ed.pages.length && !st.pend; a++) { const ix = (ed.pages[a].items || []).findIndex((o) => o.slug === sg); if (ix >= 0) st.pend = [a, ix]; } }
       st.page = Math.min(Math.max(want - 1, 0), ed.pages.length - 1); st.sel = null;
       document.title = loc("ই-পেপার ·") + " " + loc(longBn(ed.date)) + " | Voice of Startup Bangladesh";
       if (!st.lay) previewPaint(ed);
@@ -669,7 +670,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
 
   /* ---- events ---- */
   const toast = (msg) => { const t = document.createElement("div"); t.textContent = msg; t.setAttribute("role", "status"); t.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#14110d;color:#fff;padding:12px 20px;border-radius:999px;z-index:2200;font-weight:700"; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); };
-  const shareUrl = () => { const it = curSel(), slug = it ? safeSlug(it.slug) : ""; return slug ? ORIGIN + (EN_MODE ? "/en/read/" : "/read/") + slug : ORIGIN + "/epaper?d=" + st.ed.date + (st.page ? "&p=" + (st.page + 1) : ""); };
+  /* link to the NEWSPAPER (issue date + page + the story), not to the website article: opening it shows this page with the story selected */
+  const shareUrl = () => { const it = curSel(), slug = it ? safeSlug(it.slug) : "", pg = st.sel ? st.sel[0] : st.page; return ORIGIN + "/epaper?d=" + st.ed.date + (pg ? "&p=" + (pg + 1) : "") + (slug ? "&s=" + slug : ""); };
   async function copyLink() {
     const url = shareUrl();
     try { await navigator.clipboard.writeText(url); toast("লিংক কপি হয়েছে"); } catch (e) { window.prompt("লিংক কপি করুন", url); }
