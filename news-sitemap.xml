@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/jobs-in-dhaka-ahchaniya-mission-application-deadline-is-january-11</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T01:32:06.551Z</news:publication_date>
+      <news:title>ঢাকা আহ্‌ছানিয়া মিশনে চাকরি, আবেদন শেষ ১১ জানুয়ারি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/jobs-in-dhaka-ahchaniya-mission-application-deadline-is-january-11</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T01:32:06.551Z</news:publication_date>
+      <news:title>Jobs in Dhaka Ahchaniya Mission, application deadline is January 11</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/haier-plans-tk200cr-more-investment-in-bangladesh-to-expand-manufactur</loc>
     <news:news>
       <news:publication>
