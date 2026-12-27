@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
+      <news:title>অস্ট্রেলিয়ায় অনলাইন স্টোরে সাইবার হামলা, ঝুঁকিতে ১৮ হাজার গ্রাহক: ইলেকট্রোলাক্স</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
+      <news:title>Electrolux says cyberattack on Australian online stores may impact 18,000 customers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my5z8j1g01q</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
+      <news:title>ভূমিকম্প-সহনশীল সবুজ ভবন নির্মাণে জোর, আবাসন খাতে পিপিপির সম্ভাবনা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5z8j1g01q</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
+      <news:title>REHAB Fair seminars stress earthquake-resilient green buildings, PPP potential in real estate</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-in-bangladesh-resume-online-services</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
+      <news:title>অনলাইন সেবা চালু করছে দেশের ব্যাংকগুলো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-in-bangladesh-resume-online-services</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
+      <news:title>Banks in Bangladesh resume online services</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/a-look-at-aula-s-g7-g7-pro-v2-and-a700-gaming-headsets</loc>
     <news:news>
       <news:publication>
@@ -8,7 +74,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-27T15:36:00.139Z</news:publication_date>
-      <news:title>A look at Aula&#39;s G7, G7 Pro V2, and A700 gaming headsets</news:title>
+      <news:title>Aula-র তিন গেমিং হেডসেট: G7, G7 Pro V2 ও A700 যাচাই</news:title>
     </news:news>
   </url>
   <url>
@@ -122,6 +188,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5rszu714j</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:35:00.187Z</news:publication_date>
+      <news:title>Robotic surgery begins in Bangladesh&#39;s operating theatres</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my5rqhsi9lg</loc>
     <news:news>
       <news:publication>
@@ -152,6 +229,17 @@
       </news:publication>
       <news:publication_date>2026-12-27T14:03:00.169Z</news:publication_date>
       <news:title>রিহ্যাব মেলা ২০২৬ : আশিয়ান সিটির বিশেষ মূল্য ছাড়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5qnuonnko</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:03:00.169Z</news:publication_date>
+      <news:title>REHAB Fair 2026: Ashian City offers special discounts</news:title>
     </news:news>
   </url>
   <url>
