@@ -9,22 +9,45 @@
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const BN = "০১২৩৪৫৬৭৮৯", bn = (n) => String(n).replace(/\d/g, (d) => BN[d]);
   const ed = () => EP.st.ed;
-  const cache = new Map();   // page number -> { bytes, img, w, h }
+  const bcache = new Map();   // "date:page" -> promise of { bytes, w, h, hq }: the JPEG bytes only (cheap to keep)
+  let last = null;            // the one page picture that is decoded right now (a 3000 x 4560 picture is big, so only one is kept)
 
-  /* ---------- loading the page pictures ---------- */
-  async function loadPage(n) {
-    const e = ed(), key = e.date + ":" + n;
-    if (cache.has(key)) return cache.get(key);
+  /* ---------- loading the page pictures ----------
+     Downloads use the HIGH-QUALITY picture (<date>-hq-p1..8.jpg, 3000 x 4560 px) made by the daily file job. If it is not there (an issue made before this
+     existed, or the job has not finished) the normal 1500 x 2280 px picture is used instead, so a download never fails because of it. */
+  function jpegSize(b) {   // width and height from the JPEG header (so the PDF writer does not have to decode the picture)
+    let i = 2;
+    while (i + 9 < b.length) {
+      if (b[i] !== 0xff) { i++; continue; }
+      const m = b[i + 1];
+      if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return { h: (b[i + 5] << 8) | b[i + 6], w: (b[i + 7] << 8) | b[i + 8] };
+      i += 2 + ((b[i + 2] << 8) | b[i + 3]);
+    }
+    return null;
+  }
+  function loadBytes(n) {
+    const e = ed(), key = e.date + (EP.EN ? "en" : "") + ":" + n;
+    if (bcache.has(key)) return bcache.get(key);
     const p = (async () => {
-      const r = await fetch(EP.FILES + EP.FP(e.date) + "-p" + n + ".jpg", { cache: "force-cache" });
+      let r = null, hq = true;
+      try { r = await fetch(EP.FILES + EP.FP(e.date) + "-hq-p" + n + ".jpg"); } catch (x) { r = null; }
+      if (!r || !r.ok) { hq = false; r = await fetch(EP.FILES + EP.FP(e.date) + "-p" + n + ".jpg", { cache: "force-cache" }); }
       if (!r.ok) throw new Error("no file");
-      const bytes = new Uint8Array(await r.arrayBuffer());
-      const url = URL.createObjectURL(new Blob([bytes], { type: "image/jpeg" }));
-      const img = new Image(); img.src = url; await img.decode();
-      return { bytes, img, w: img.naturalWidth, h: img.naturalHeight, url };
+      const bytes = new Uint8Array(await r.arrayBuffer()), d = jpegSize(bytes);
+      if (!d || !d.w || !d.h) throw new Error("bad picture");
+      return { bytes, w: d.w, h: d.h, hq, key };
     })();
-    cache.set(key, p); p.catch(() => cache.delete(key));
+    bcache.set(key, p); p.catch(() => bcache.delete(key));
     return p;
+  }
+  async function loadPage(n) {   // bytes + a decoded picture (for cut-outs)
+    const b = await loadBytes(n);
+    if (last && last.key === b.key) return { ...b, img: last.img };
+    if (last) URL.revokeObjectURL(last.url);
+    const url = URL.createObjectURL(new Blob([b.bytes], { type: "image/jpeg" }));
+    const img = new Image(); img.src = url; await img.decode();
+    last = { key: b.key, img, url };
+    return { ...b, img };
   }
   const have = (n) => ed() && ed().imgs >= n;
 
@@ -61,11 +84,11 @@
 
   /* a cut-out of a page picture (fractions 0..1 of the page) as JPEG bytes */
   async function cropJpeg(n, fx, fy, fw, fh) {
-    const pg = await loadPage(n), sx = Math.max(0, Math.round(fx * pg.w)), sy = Math.max(0, Math.round(fy * pg.h));
+    const pg = await loadPage(n); pg.w = pg.img.naturalWidth; pg.h = pg.img.naturalHeight; const sx = Math.max(0, Math.round(fx * pg.w)), sy = Math.max(0, Math.round(fy * pg.h));
     const sw = Math.max(8, Math.min(pg.w - sx, Math.round(fw * pg.w))), sh = Math.max(8, Math.min(pg.h - sy, Math.round(fh * pg.h)));
     const c = document.createElement("canvas"); c.width = sw; c.height = sh;
     const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, sw, sh); x.drawImage(pg.img, sx, sy, sw, sh, 0, 0, sw, sh);
-    const blob = await new Promise((r) => c.toBlob(r, "image/jpeg", 0.93));
+    const blob = await new Promise((r) => c.toBlob(r, "image/jpeg", 0.95));
     if (!blob) throw new Error("crop");
     return { blob, bytes: new Uint8Array(await blob.arrayBuffer()), w: sw, h: sh };
   }
@@ -89,7 +112,7 @@
     ov.querySelector(".ep-dlg").innerHTML = `<button type="button" class="cx" data-dl="close" aria-label="বন্ধ করুন">✕</button>
       <h2>ডাউনলোড</h2><p class="s">${esc(e.date)} সংখ্যা — পুরো ই-পেপার, বেছে নেওয়া পাতা, অথবা পাতার যেকোনো অংশ।</p>
       ${ready < 1 ? '<p class="dl-warn">এই সংখ্যার ছবি ও পিডিএফ এখনো তৈরি হচ্ছে। কয়েক মিনিট পরে আবার চেষ্টা করুন, অথবা “প্রিন্ট” ব্যবহার করুন।</p>' : ready < n ? `<p class="dl-warn">${esc(bn(ready))}টি পাতার ছবি তৈরি হয়েছে, বাকিগুলো কিছুক্ষণের মধ্যেই হবে।</p>` : ""}
-      <div class="dl-box"><h3>১. পুরো ই-পেপার</h3>${e.pdf ? `<a class="ep-b" href="${esc(EP.FILES + EP.FP(e.date) + ".pdf")}" target="_blank" rel="noopener" download>⬇ পুরো পিডিএফ (${esc(bn(n))} পাতা)</a>` : '<span class="dl-mut">পিডিএফ এখনো তৈরি হয়নি</span>'}</div>
+      <div class="dl-box"><h3>১. পুরো ই-পেপার</h3>${ready >= 1 ? `<div class="dl-row"><button type="button" class="ep-b" data-dl="full">⬇ পুরো পিডিএফ — সেরা মান (${esc(bn(ready))} পাতা)</button></div>` : ""}${e.pdf ? `<div class="dl-row"><a class="ep-b ln" href="${esc(EP.FILES + EP.FP(e.date) + ".pdf")}" target="_blank" rel="noopener" download>⬇ হালকা পিডিএফ (ছোট ফাইল)</a></div>` : '<span class="dl-mut">পিডিএফ এখনো তৈরি হয়নি</span>'}</div>
       <div class="dl-box"><h3>২. পাতা বেছে নিন</h3><div class="dl-pgs">${pageBtns}</div>
         <div class="dl-row"><button type="button" class="ep-b ln" data-dl="all">সব পাতা</button><button type="button" class="ep-b ln" data-dl="none">কোনোটি নয়</button></div>
         <div class="dl-row"><button type="button" class="ep-b" data-dl="pages-pdf" ${ready < 1 ? "disabled" : ""}>⬇ একটি পিডিএফ</button><button type="button" class="ep-b ln" data-dl="pages-jpg" ${ready < 1 ? "disabled" : ""}>⬇ ছবি (JPG)</button></div></div>
@@ -104,16 +127,17 @@
     if (a === "close") return close();
     if (a === "all" || a === "none") { ov.querySelectorAll(".dl-pg input:not(:disabled)").forEach((i) => { i.checked = a === "all"; }); return; }
     if (a === "part") { close(); return startPart(EP.st.page + 1); }
-    if (a === "pages-pdf" || a === "pages-jpg") {
-      const ns = [...ov.querySelectorAll(".dl-pg input:checked")].map((i) => Number(i.value));
+    if (a === "full" || a === "pages-pdf" || a === "pages-jpg") {
+      const ready = Math.min(ed().imgs || 0, ed().pages.length);
+      const ns = a === "full" ? Array.from({ length: ready }, (_, i) => i + 1) : [...ov.querySelectorAll(".dl-pg input:checked")].map((i) => Number(i.value));
       if (!ns.length) return say("কমপক্ষে একটি পাতা বেছে নিন।");
-      if (busy) return; busy = true; say("তৈরি হচ্ছে…");
+      if (busy) return; busy = true; say(a === "full" ? "সেরা মানের পিডিএফ তৈরি হচ্ছে — ফাইল বড়, একটু সময় লাগবে…" : "তৈরি হচ্ছে…");
       try {
-        if (a === "pages-pdf") {
-          const pgs = []; for (const n of ns) pgs.push(await loadPage(n));
+        if (a === "pages-pdf" || a === "full") {
+          const pgs = []; for (const n of ns) pgs.push(await loadBytes(n));
           save(makePdf(pgs), fname(ns.length === ed().pages.length ? "full" : "pages-" + ns.join("-"), "pdf"));
         } else {
-          for (const n of ns) { const p = await loadPage(n); save(new Blob([p.bytes], { type: "image/jpeg" }), fname("page-" + n, "jpg")); await new Promise((r) => setTimeout(r, 350)); }
+          for (const n of ns) { const p = await loadBytes(n); save(new Blob([p.bytes], { type: "image/jpeg" }), fname("page-" + n, "jpg")); await new Promise((r) => setTimeout(r, 350)); }
         }
         say("হয়েছে ✓");
       } catch (er) { say("এখন নামানো গেল না। একটু পরে আবার চেষ্টা করুন।"); }
@@ -164,25 +188,44 @@
   }
 
   /* ---------- one story (the block as printed on its page) ---------- */
+  function storyBox(pi, ii) {   // where the story sits on the open page, as fractions 0..1 of the page (null if it is not on screen)
+    const n = pi + 1, g = pageRect(n), els = [...document.querySelectorAll('.ep-pgw[data-p="' + pi + '"] .ep-bk[data-pi="' + pi + '"][data-ii="' + ii + '"]')];
+    if (!g || !els.length) return null;
+    const el = els.find((x) => !x.classList.contains("cont")) || els[0], r = el.getBoundingClientRect();
+    if (!(r.width > 20 && r.height > 20)) return null;
+    const pad = 4;   // a few pixels around, so the rule lines are not cut
+    const fx = Math.max(0, (r.left - g.left - pad) / g.width), fy = Math.max(0, (r.top - g.top - pad) / g.height);
+    return [fx, fy, Math.min(1 - fx, (r.width + pad * 2) / g.width), Math.min(1 - fy, (r.height + pad * 2) / g.height)];
+  }
   async function story(kind) {
     const e = ed(), s = EP.st.sel; if (!e || !s) return EP.toast("আগে একটি খবর বেছে নিন");
     const pi = s[0], ii = s[1], n = pi + 1;
     if (!have(n)) return EP.toast("এই পাতার ছবি এখনো তৈরি হয়নি");
     if (EP.st.page !== pi) EP.show(pi, false);
     await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
-    const g = pageRect(n), els = [...document.querySelectorAll('.ep-pgw[data-p="' + pi + '"] .ep-bk[data-pi="' + pi + '"][data-ii="' + ii + '"]')];
-    if (!g || !els.length) return EP.toast("এই খবরের অংশ পাওয়া যায়নি");
-    const el = els.find((x) => !x.classList.contains("cont")) || els[0], r = el.getBoundingClientRect();
-    if (!(r.width > 20 && r.height > 20)) return EP.toast("এই খবরের অংশ পাওয়া যায়নি");
-    const pad = 4;   // a few pixels around, so the rule lines are not cut
-    const fx = Math.max(0, (r.left - g.left - pad) / g.width), fy = Math.max(0, (r.top - g.top - pad) / g.height);
-    const fw = Math.min(1 - fx, (r.width + pad * 2) / g.width), fh = Math.min(1 - fy, (r.height + pad * 2) / g.height);
+    const f = storyBox(pi, ii); if (!f) return EP.toast("এই খবরের অংশ পাওয়া যায়নি");
     try {
-      const c = await cropJpeg(n, fx, fy, fw, fh);
+      const c = await cropJpeg(n, f[0], f[1], f[2], f[3]);
       save(kind === "pdf" ? makePdf([c]) : c.blob, fname("page-" + n + "-story", kind === "pdf" ? "pdf" : "jpg")); EP.toast("নামছে ✓");
     } catch (er) { EP.toast("এখন হচ্ছে না, একটু পরে চেষ্টা করুন"); }
   }
 
-  window.VOSB_DL = { open: openDialog, story, part: () => startPart(EP.st.page + 1), have };
+  /* ---------- share the story as a high-quality PICTURE (phones: the share sheet takes the file; WhatsApp, Facebook, Messenger… get the sharp picture) ----------
+     The picture is made in advance, as soon as a story is opened, because the phone only allows sharing straight after a tap. */
+  let shF = null;
+  const shKey = () => { const s = EP.st.sel; return s && ed() ? ed().date + (EP.EN ? "en" : "") + ":" + s[0] + ":" + s[1] : ""; };
+  async function prep() {
+    const key = shKey(), s = EP.st.sel; if (!key || !s || (shF && shF.key === key) || typeof File !== "function" || !have(s[0] + 1) || EP.st.page !== s[0]) return;
+    shF = { key, file: null };
+    try {
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+      const f = storyBox(s[0], s[1]); if (!f) { shF = null; return; }
+      const c = await cropJpeg(s[0] + 1, f[0], f[1], f[2], f[3]);
+      if (shF && shF.key === key) shF.file = new File([c.blob], fname("page-" + (s[0] + 1) + "-story", "jpg"), { type: "image/jpeg" });
+    } catch (er) { shF = null; }
+  }
+  const shareFile = () => (shF && shF.key === shKey() ? shF.file : null);
+
+  window.VOSB_DL = { open: openDialog, story, prep, shareFile, part: () => startPart(EP.st.page + 1), have };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") { close(); if (layer) endPart(); } });
 })();

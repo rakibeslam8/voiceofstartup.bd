@@ -96,6 +96,26 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
           }));
           await up(`${pre}-p${i + 1}.jpg`, buf, "image/jpeg");
         }
+        // HIGH-QUALITY page pictures (3000 x 4560 px) used only when a reader downloads a page, a part of a page, a story or the whole paper as a PDF.
+        // The reading view keeps the lighter 1500 px pictures. A failure here never stops the issue: the download then falls back to the normal pictures.
+        let hq = 0;
+        try {
+          const cdp = await ctx.newCDPSession(page);
+          for (let i = 0; i < Math.min(n, 8); i++) {
+            await page.evaluate((k) => { document.querySelectorAll(".ep-pgw").forEach((w, j) => w.classList.toggle("on", j === k)); }, i);
+            await page.waitForTimeout(500);
+            await page.evaluate(async () => { await Promise.all(Array.from(document.querySelectorAll(".ep-pgw.on img")).map((im) => im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; setTimeout(r, 4000); }))); });
+            let big = null;
+            const box = await page.evaluate(() => { const r = document.querySelector(".ep-pgw.on .ep-pg").getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, width: r.width, height: r.height }; });
+            for (const q of [90, 82, 74]) {   // a photograph of the page at 3 pixels per page pixel (3000 x 4560)
+              const r = await cdp.send("Page.captureScreenshot", { format: "jpeg", quality: q, captureBeyondViewport: true, clip: { x: box.x, y: box.y, width: box.width, height: box.height, scale: 3 } });
+              big = Buffer.from(r.data, "base64"); if (big.length <= 5.7 * 1024 * 1024) break;
+            }
+            if (big.length > 5.9 * 1024 * 1024) throw new Error("hq page " + (i + 1) + " too large: " + big.length);
+            await up(`${pre}-hq-p${i + 1}.jpg`, big, "image/jpeg"); hq++;
+            if (DRY && i === 0) console.log(`${pre}: hq page 1 = ${(big.length / 1024) | 0} KB`);
+          }
+        } catch (e) { console.error(`${pre}: high-quality pictures not complete (${hq} of ${Math.min(n, 8)}): ${e.message}`); }
         // PDF: one sheet of 1000 x 1520 px per page, made from the page pictures (so it looks exactly like the screen; the text is a picture, not selectable).
         // Each picture is shrunk to 1200 px wide first, to keep the file well under the upload limit.
         const pg2 = await ctx.newPage();

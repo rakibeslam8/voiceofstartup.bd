@@ -478,6 +478,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     root.querySelectorAll(".ep-pgw .sel").forEach((e) => e.classList.remove("sel"));
     root.querySelectorAll(`.ep-pgw [data-pi="${pi}"][data-ii="${ii}"]`).forEach((e) => e.classList.add("sel"));
     paintClip(); ensureFull(pi);
+    if (window.VOSB_DL && window.VOSB_DL.prep && window.matchMedia("(max-width:600px)").matches) setTimeout(() => window.VOSB_DL.prep(), 250);
     const c = document.getElementById("ep-clip"); if (c) { c.scrollTop = 0; if (window.matchMedia("(max-width:1180px)").matches) { c.classList.add("open"); fitSnap(); const x = c.querySelector(".ep-x"); if (x) x.focus(); } }
   }
   function urlSync() { try { const u = new URL(location.href); u.searchParams.set("d", st.ed.date); u.searchParams.delete("s"); st.page ? u.searchParams.set("p", String(st.page + 1)) : u.searchParams.delete("p"); history.replaceState(null, "", u.pathname + u.search); } catch (e) {} }
@@ -632,9 +633,15 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     if (ed.imgs >= 1 && (!box || box.dataset.d !== ed.date)) {
       if (box) box.remove();
       box = document.createElement("div"); box.id = "ep-pi"; box.className = "ep-pi"; box.dataset.d = ed.date;
-      box.innerHTML = Array.from({ length: Math.min(ed.imgs, 8) }, (_, i) => `<img src="${esc(FILES + FP(ed.date) + "-p" + (i + 1) + ".jpg")}" alt="" referrerpolicy="no-referrer">`).join("");
+      box.innerHTML = "";
+      const base = FILES + FP(ed.date), loads = [];
+      for (let i = 0; i < Math.min(ed.imgs, 8); i++) {   // print uses the high-quality picture (3000 px wide); if it is missing, the normal one
+        const im = new Image(); im.alt = ""; im.referrerPolicy = "no-referrer"; let again = false;
+        loads.push(new Promise((r) => { im.onload = () => r(); im.onerror = () => { if (!again) { again = true; im.src = base + "-p" + (i + 1) + ".jpg"; } else r(); }; setTimeout(r, 30000); }));
+        im.src = base + "-hq-p" + (i + 1) + ".jpg"; box.appendChild(im);
+      }
       document.body.appendChild(box);
-      await Promise.all(Array.from(box.querySelectorAll("img")).map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; setTimeout(r, 8000); }))));
+      await Promise.all(loads);
     }
     root.querySelectorAll(".ep-pgw").forEach((w) => wakePics(w));
     window.print();
@@ -642,9 +649,11 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
 
   /* ---- one page as a picture ---- */
   async function saveImage() {
-    const ed = st.ed, n = (st.sel ? st.sel[0] : st.page) + 1, url = FILES + FP(ed.date) + "-p" + n + ".jpg", name = "voice-of-startup-" + ed.date + "-page-" + n + ".jpg";
+    const ed = st.ed, n = (st.sel ? st.sel[0] : st.page) + 1, base = FILES + FP(ed.date), name = "voice-of-startup-" + ed.date + "-page-" + n + ".jpg";
+    let url = base + "-p" + n + ".jpg";
     try {
-      const r = await fetch(url); if (!r.ok) throw new Error("x");
+      let r = null; try { r = await fetch(base + "-hq-p" + n + ".jpg"); } catch (x) { r = null; }   // the high-quality picture (3000 px wide) when it exists
+      if (r && r.ok) url = base + "-hq-p" + n + ".jpg"; else { r = await fetch(url); if (!r.ok) throw new Error("x"); }
       const a = document.createElement("a"); a.href = URL.createObjectURL(await r.blob()); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     } catch (e) { window.open(url, "_blank", "noopener"); }
   }
@@ -677,8 +686,12 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     try { await navigator.clipboard.writeText(url); toast("লিংক কপি হয়েছে"); } catch (e) { window.prompt("লিংক কপি করুন", url); }
   }
   async function share() {
-    const it = curSel(), url = shareUrl();
-    try { if (navigator.share) { await navigator.share({ title: it ? it.t : "ই-পেপার", url }); return; } } catch (e) { return; }
+    const it = curSel(), url = shareUrl(), title = it ? it.t : "ই-পেপার";
+    try {   // the high-quality picture of the story (made in advance, see epaper-dl.js), with the newspaper link in the text
+      const f = window.VOSB_DL && window.VOSB_DL.shareFile ? window.VOSB_DL.shareFile() : null;
+      if (f && navigator.canShare && navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], title, text: title + "\n" + url }); return; }
+    } catch (e) { if (e && e.name === "AbortError") return; }
+    try { if (navigator.share) { await navigator.share({ title, url }); return; } } catch (e) { return; }
     copyLink();
   }
   document.addEventListener("click", (e) => {

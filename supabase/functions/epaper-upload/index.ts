@@ -3,6 +3,7 @@
 // (the same repository secret the weekly backup already uses; checked against the database vault with backup_token_ok).
 // POST ?a=put&name=2026-12-26.pdf        body = the file bytes (PDF) -> public bucket "epaper"
 // POST ?a=put&name=2026-12-26-p3.jpg     body = the file bytes (JPEG)
+// POST ?a=put&name=2026-12-26-hq-p3.jpg  body = the file bytes (JPEG, 3000 x 4560 px, used only for downloads)
 // POST ?a=done&d=2026-12-26&pdf=1&imgs=8 -> remembers in the database which files exist (the reader shows buttons only for those)
 // POST ?a=layout&d=2026-12-26[&lang=en] body = the finished page layout (JSON, <= 1.5 MB) -> database table epaper_layouts (the reader opens at once with it)
 // POST ?a=prune                          -> deletes files of issues older than 31 days (the reader's free window is 30 days)
@@ -15,7 +16,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
 const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const BUCKET = "epaper", MAX = 6 * 1024 * 1024;
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
-const NAME = /^(\d{4}-\d{2}-\d{2})(-en)?(\.pdf|-p[1-8]\.jpg)$/;
+const NAME = /^(\d{4}-\d{2}-\d{2})(-en)?(\.pdf|-p[1-8]\.jpg|-hq-p[1-8]\.jpg)$/;
 const dayOk = (d: string) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !isNaN(Date.parse(d + "T00:00:00Z"));
 
 Deno.serve(async (req) => {
