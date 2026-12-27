@@ -2574,48 +2574,4 @@
       <news:title>No major security crisis in online banking and financial transactions, says finance minister</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my2yzz24d8m</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:35:00.164Z</news:publication_date>
-      <news:title>দেশীয় মোটিফের ফ্রিজ ম্যাগনেট কোথায় পাবেন, দাম কেমন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my2yzz24d8m</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:35:00.164Z</news:publication_date>
-      <news:title>Fridge magnets with local motifs: where to buy them and what they cost</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my2z16ksixm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:34:00.160Z</news:publication_date>
-      <news:title>জেমিনাইতে ত্রুটি, ব্যবহার করা যাচ্ছে না পছন্দের এআই মডেল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my2z16ksixm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:34:00.160Z</news:publication_date>
-      <news:title>Gemini glitch stops users from selecting their preferred AI model</news:title>
-    </news:news>
-  </url>
 </urlset>
