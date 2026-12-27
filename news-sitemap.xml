@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my5mjxsiq71</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:11:00.207Z</news:publication_date>
+      <news:title>বন্দরের ৮৫ শতাংশ জায়গাজুড়ে কনটেইনার, নতুন বছরে বাড়তি মাশুলের শঙ্কা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5mjxsiq71</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:11:00.207Z</news:publication_date>
+      <news:title>Containers occupy 85 percent of the port&#39;s space, fearing increased tolls in the new year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-gdp-to-reach-1tn-by-2041-but-global-ranking-to-fall-to-38</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:11:00.207Z</news:publication_date>
+      <news:title>২০৪১ সালের মধ্যে বাংলাদেশের জিডিপি ১ ট্রিলিয়ন ডলারে পৌঁছাবে, তবে বৈশ্বিক র‌্যাঙ্কিং ৩৮ তম স্থানে নেমে আসবে: সিইবিআর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-gdp-to-reach-1tn-by-2041-but-global-ranking-to-fall-to-38</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:11:00.207Z</news:publication_date>
+      <news:title>Bangladesh&#39;s GDP to reach $1tn by 2041, but global ranking to fall to 38th: CEBR</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/step-footwear-celebrates-its-12th-anniversary</loc>
     <news:news>
       <news:publication>
