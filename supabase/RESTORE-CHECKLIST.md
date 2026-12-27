@@ -1,7 +1,7 @@
 # If Supabase is lost — what is where, and what is NOT in the weekly backup
 
 ## In the weekly encrypted backup (Admin → Backup, open at /restore with your key file)
-- **Database copy** (`vosb-backup-DATE.enc.json`): every table's rows (articles, companies, orders, payments, members, subscribers, CRM, audit log, visitor/page-view logs, push subscriptions …), member accounts incl. password hashes, and
+- **Database copy** (`vosb-backup-DATE.enc.json`; since 27 Dec 2026 it is made of ~200 small encrypted parts that /restore joins for you, older copies are one piece and still open): every table's rows (articles, companies, orders, payments, members, subscribers, CRM, audit log, visitor/page-view logs, push subscriptions …), member accounts incl. password hashes, and
   - `schema_sql` → button "Database structure (schema.sql)": tables, functions, security rules (RLS), triggers, grants, scheduled jobs (pg_cron), storage buckets.
   - `secrets` → button "Secrets (JSON)": database-vault secrets (web-push keys `vapid_private`/`vapid_public`, cron secrets, `backup_token`) and the edge-function secrets (e-mail provider key, MAIL_FROM, …).
 - **Pictures & files ZIP** (`vosb-files-DATE-pN.enc`, split into parts of at most 60 MB — open every part): every file in every storage bucket.
