@@ -477,6 +477,8 @@ html[data-theme="dark"] .pr-stat-ic { background: rgba(255,117,34,.16); }
 .pr-use-act { text-align: right; }
 .pr-subcard .pr-dates { margin: 10px 0 0; }
 .pr-subcard .pr-mnote { margin: 4px 0 0; font-size: .86rem; line-height: 1.5; color: var(--muted); }
+.pr-subcard .pr-pack { display: grid; gap: 3px; margin: 8px 0 0; font-size: .86rem; line-height: 1.5; color: var(--muted); }
+.pr-subcard .pr-pack b { color: var(--text); font-weight: 700; }
 .pr-sub-orders { margin-top: 12px; border-top: 1px dashed var(--line); padding-top: 10px; }
 .pr-sub-orders summary { cursor: pointer; font-weight: 700; }
 .pr-sub-o { padding: 10px 0; border-bottom: 1px solid var(--line); display: grid; gap: 6px; }
