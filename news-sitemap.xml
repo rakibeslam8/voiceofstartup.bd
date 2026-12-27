@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/lighter-vessel-crunch-holds-up-cargo-at-ctg-port</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:07:00.272Z</news:publication_date>
+      <news:title>লাইটার ভেসেল ক্রাঞ্চ সিটিজি বন্দরে কার্গো ধরে রাখে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/lighter-vessel-crunch-holds-up-cargo-at-ctg-port</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:07:00.272Z</news:publication_date>
+      <news:title>Lighter vessel crunch holds up cargo at Ctg port</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/tourist-hotspots-miss-out-on-peak-season-amid-tensions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:07:00.272Z</news:publication_date>
+      <news:title>ট্যুরিস্ট হটস্পটগুলি উত্তেজনার মধ্যে পিক সিজন মিস করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tourist-hotspots-miss-out-on-peak-season-amid-tensions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:07:00.272Z</news:publication_date>
+      <news:title>Tourist hotspots miss out on peak season amid tensions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/fixing-bottlenecks-to-a-5b-pharma-export-goal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:07:00.272Z</news:publication_date>
+      <news:title>$৫ বিলিয়ন ফার্মা রপ্তানির লক্ষ্যে বাধা দূর করা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/fixing-bottlenecks-to-a-5b-pharma-export-goal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:07:00.272Z</news:publication_date>
+      <news:title>Fixing bottlenecks to a $5b pharma export goal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/inflation-cuts-old-age-allowance-s-real-value-by-35-tk700-now-worth-tk</loc>
     <news:news>
       <news:publication>
