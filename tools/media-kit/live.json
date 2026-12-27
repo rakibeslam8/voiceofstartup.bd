@@ -1,5 +1,5 @@
 {
- "hash": "51faa6d40373a4ae0218c932a95c7e0a5722828d20338a4be4b6d9c0e2061d60",
+ "hash": "2eb9ff487bff1857f793af20cdd79e64130f18835daadd68093b33214e7a232d",
  "asOf": "2026-12-27",
  "stats": {
   "avgViews": 30000,
@@ -305,7 +305,12 @@
      "post"
     ]
    ],
-   "perks": [],
+   "perks": [
+    [
+     "E-paper coverage: your articles are also printed in the VOSB e-paper",
+     "ই-পেপারে কভারেজ — আপনার আর্টিকেল ভিওএসবি ই-পেপারেও ছাপা হবে"
+    ]
+   ],
    "bulk": [
     [
      3,
@@ -344,7 +349,12 @@
      "funding_listing"
     ]
    ],
-   "perks": [],
+   "perks": [
+    [
+     "E-paper coverage: your articles are also printed in the VOSB e-paper",
+     "ই-পেপারে কভারেজ — আপনার আর্টিকেল ভিওএসবি ই-পেপারেও ছাপা হবে"
+    ]
+   ],
    "bulk": [
     [
      3,
