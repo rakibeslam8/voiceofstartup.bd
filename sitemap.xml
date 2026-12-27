@@ -34929,8 +34929,14 @@
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/edition/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/edition/2026-12-27</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
