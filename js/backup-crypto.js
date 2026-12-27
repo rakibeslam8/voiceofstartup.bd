@@ -27,21 +27,42 @@
     return new Uint8Array(await new Response(ds.readable).arrayBuffer());
   }
 
-  async function unwrapAes(env, keyFile) {
-    if (env.kid && keyFile.kid && env.kid !== keyFile.kid) throw new Error("This backup was locked with a different key (" + env.kid + "). Use the key file with that ID — yours is " + keyFile.kid + ".");
+  async function privOf(keyFile) {
     var jwk = { kty: "RSA", n: keyFile.jwk.n, e: keyFile.jwk.e, d: keyFile.jwk.d, p: keyFile.jwk.p, q: keyFile.jwk.q, dp: keyFile.jwk.dp, dq: keyFile.jwk.dq, qi: keyFile.jwk.qi, alg: "RSA-OAEP-256", ext: false, key_ops: ["decrypt"] };
-    var priv = await crypto.subtle.importKey("jwk", jwk, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["decrypt"]);
+    return crypto.subtle.importKey("jwk", jwk, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["decrypt"]);
+  }
+  async function unwrapAes(env, keyFile, priv) {
+    if (env.kid && keyFile.kid && env.kid !== keyFile.kid) throw new Error("This backup was locked with a different key (" + env.kid + "). Use the key file with that ID — yours is " + keyFile.kid + ".");
+    priv = priv || await privOf(keyFile);
     var raw;
     try { raw = await crypto.subtle.decrypt({ name: "RSA-OAEP" }, priv, b64d(env.wrapped_key)); } catch (e) { throw new Error("The key file could not open this backup. Make sure it is the key you created in Admin → Backup."); }
     return crypto.subtle.importKey("raw", raw, { name: "AES-GCM" }, false, ["decrypt"]);
   }
+  async function openPiece(piece, kid, keyFile, priv) {
+    var aes = await unwrapAes({ kid: kid, wrapped_key: piece.wrapped_key }, keyFile, priv), plain;
+    try { plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64d(piece.iv) }, aes, b64d(piece.data)); } catch (e) { throw new Error("The backup file is damaged (it failed its integrity check)."); }
+    return JSON.parse(td.decode(await gunzip(new Uint8Array(plain))));
+  }
 
-  /* env = parsed *.enc.json ; keyFile = parsed private key file → backup object { created, counts, errors, data:{table:[rows]} } */
+  /* env = parsed *.enc.json ; keyFile = parsed private key file → backup object { created, counts, errors, data:{table:[rows]} }
+     Two shapes: the original single piece (env.data) and, since 27 Dec 2026, env.parts = many small encrypted pieces that are joined here. */
   async function decrypt(env, keyFile) {
     if (!env || env.format !== "vosb-backup-enc") throw new Error("That is not an encrypted VOSB backup file.");
-    var aes = await unwrapAes(env, keyFile), plain;
-    try { plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64d(env.iv) }, aes, b64d(env.data)); } catch (e) { throw new Error("The backup file is damaged (it failed its integrity check)."); }
-    return JSON.parse(td.decode(await gunzip(new Uint8Array(plain))));
+    if (Array.isArray(env.parts)) {
+      var priv = await privOf(keyFile);
+      var out = { format: "vosb-backup", version: 2, created: env.created, project: env.project || {}, data: {}, counts: env.counts || {}, errors: env.errors || {}, schema_sql: "", secrets: null };
+      Object.keys(env.counts || {}).forEach(function (t) { out.data[t] = []; });
+      for (var i = 0; i < env.parts.length; i++) {
+        var piece = await openPiece(env.parts[i], env.kid, keyFile, priv);
+        Object.keys(piece.data || {}).forEach(function (t) { out.data[t] = (out.data[t] || []).concat(piece.data[t]); });
+        if (piece.schema_sql !== undefined) out.schema_sql = piece.schema_sql;
+        if (piece.secrets) out.secrets = piece.secrets;
+        if (piece.meta_errors) Object.keys(piece.meta_errors).forEach(function (k) { out.errors[k] = piece.meta_errors[k]; });
+      }
+      Object.keys(out.data).forEach(function (t) { out.counts[t] = out.data[t].length; });
+      return out;
+    }
+    return openPiece(env, env.kid, keyFile);
   }
   /* pictures & files: meta = parsed *.meta.json, bytes = ArrayBuffer of the matching *.enc → ArrayBuffer of the .zip */
   async function decryptFiles(meta, bytes, keyFile) {

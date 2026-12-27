@@ -1,7 +1,7 @@
 name: Weekly encrypted backup
 
 # Every Sunday (and on demand: Actions -> "Weekly encrypted backup" -> Run workflow) this asks the Supabase function
-# "backup-export" for an ENCRYPTED copy of the database AND of all uploaded pictures/files, and keeps them on the "backups" branch
+# "backup-export" function (page by page, each page encrypted there) for an ENCRYPTED copy of the database AND of all uploaded pictures/files, and keeps them on the "backups" branch
 # (data: newest 12 copies, pictures & files: newest 2 copies; each pictures copy is split into parts of at most 60 MB because GitHub refuses files over 100 MB).
 # Everything is unreadable without the private key file the owner downloaded from Admin -> Backup.
 # Download them any time, without logging in, from https://www.voiceofstartup.bd/restore
@@ -45,14 +45,13 @@ jobs:
         env:
           BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
         run: |
-          code=$(curl -sS --max-time 420 --retry 1 --retry-delay 10 -o backup.json -w '%{http_code}' -X POST -H "x-backup-token: $BACKUP_TOKEN" -H "content-type: application/json" -d '{}' "$FN_URL")
-          echo "HTTP $code, $(wc -c < backup.json) bytes"
-          if [ "$code" != "200" ]; then echo "::error::backup-export answered HTTP $code"; head -c 400 backup.json; echo; exit 1; fi
+          # taken in small steps: tools/backup_db.mjs asks the function for one encrypted page at a time and collects the parts into backup.json
+          node tools/backup_db.mjs
           node -e '
             const e = JSON.parse(require("fs").readFileSync("backup.json", "utf8"));
-            if (e.format !== "vosb-backup-enc" || !e.wrapped_key || !e.iv || !e.data) { console.error("Not a valid encrypted backup:", e.error || "unknown"); process.exit(1); }
-            if (e.failed && e.failed.length) { require("fs").writeFileSync("skipped.txt", e.failed.join(", ")); }
-            console.log("OK:", e.rows, "rows,", e.tables, "tables, key", e.kid, e.failed && e.failed.length ? "SKIPPED: " + e.failed.join(",") : "");
+            const okParts = Array.isArray(e.parts) && e.parts.length > 0 && e.parts.every((p) => p.wrapped_key && p.iv && p.data);
+            if (e.format !== "vosb-backup-enc" || !(okParts || (e.wrapped_key && e.iv && e.data))) { console.error("Not a valid encrypted backup"); process.exit(1); }
+            console.log("OK:", e.rows, "rows,", e.tables, "tables,", (e.parts || []).length, "parts, key", e.kid, e.failed && e.failed.length ? "SKIPPED: " + e.failed.join(",") : "");
           '
 
       - name: Export pictures and files (encrypted)
