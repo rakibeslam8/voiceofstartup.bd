@@ -330,6 +330,12 @@
         rows.push({ blocks: [{ it: { t: E.title || "সম্পাদকীয়", cat: "editorial", s: "VOSB", id: "ed" }, pi, ii: null, span: 6, rank: 9, units, hcls: "h-w", cap: 1600, img: false, mh: 0, cls: "edit", editorial: true, cc: 3 }] });
       }
       let rank = 0;
+      // below the first row, stories with about the same amount of text share a row (a short story next to a long one leaves a blank under its text)
+      if (items.length > 3) {
+        const tl = (o) => { const sm = X.sums && X.sums[o.it.id]; return (sm ? sm.length : (bodies[o.it.id] || "").length) || (o.it.x || "").length; };
+        const rest = items.splice(2).map((o) => ({ o, n: tl(o) })).sort((a, b) => b.n - a.n).map((z) => z.o);
+        items.push(...rest);
+      }
       planRows(items.length).forEach((spans, ri) => {
         rows.push({ blocks: spans.map((span, j) => {
           const o = items.shift();
@@ -495,7 +501,7 @@
         const cu = s.cimg ? s.units.find((u) => u.col) : null;
         if (s.cimg && !cu) return;
         const url = safeImg(s.it.img), dm = url ? X.dims[url] : null, arN = dm && dm.w ? dm.h / dm.w : 0.65;
-        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = Math.max(0.55, (1 / Math.min(s.cimg ? 1.1 : 1, arN)) / 1.7);
+        const cur = parseFloat(cu ? cu.fr : s.fr), lowest = Math.max(X.deep ? 0.3 : 0.5, (1 / Math.min(s.cimg ? 1.1 : 1, arN)) / (X.deep ? 5 : 1.7));
         if (!(lowest < cur - 0.02)) return;
         const set = (f) => { if (cu) cu.fr = String(f); else s.fr = String(f); };
         s.lh = 0; s.fz = 0;
