@@ -476,9 +476,44 @@ html[data-theme="dark"] .pr-stat-ic { background: rgba(255,117,34,.16); }
 .pr-meter span { display: block; height: 100%; background: var(--orange); border-radius: 6px; }
 .pr-use-act { text-align: right; }
 .pr-subcard .pr-dates { margin: 10px 0 0; }
-.pr-subcard .pr-mnote { margin: 4px 0 0; font-size: .86rem; line-height: 1.5; color: var(--muted); }
-.pr-subcard .pr-pack { display: grid; gap: 3px; margin: 8px 0 0; font-size: .86rem; line-height: 1.5; color: var(--muted); }
-.pr-subcard .pr-pack b { color: var(--text); font-weight: 700; }
+/* monthly pack: month steps, expiry banner, whole-pack summary */
+.pr-mp { display: grid; gap: 12px; margin: 14px 0 4px; }
+.pr-mp-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 8px; }
+.pr-mp-step { position: relative; display: grid; gap: 2px; align-content: start; min-width: 0; padding: 10px 10px 9px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--card); }
+.pr-mp-step b { font: 800 .9rem/1.25 var(--font-head); }
+.pr-mp-step small { font-size: .76rem; line-height: 1.35; color: var(--muted); overflow-wrap: anywhere; }
+.pr-mp-tag { position: absolute; top: 8px; right: 9px; font: 800 .66rem/1 var(--font-body); letter-spacing: .03em; color: var(--muted); }
+.pr-mp-step.done { background: transparent; border-style: dashed; }
+.pr-mp-step.done b { color: var(--muted); font-weight: 700; }
+.pr-mp-step.done .pr-mp-tag { color: var(--green); font-size: .85rem; }
+.pr-mp-step.now { border-color: var(--orange); background: var(--orange-soft); box-shadow: 0 0 0 3px rgba(255, 117, 34, .15); }
+.pr-mp-step.now b { color: var(--orange-dark); }
+.pr-mp-step.now .pr-mp-tag { color: #fff; background: var(--orange); padding: 3px 7px; border-radius: 999px; top: 7px; right: 7px; }
+.pr-mp-ticks { display: flex; gap: 4px; }
+.pr-mp-ticks i { flex: 1; height: 8px; border-radius: 999px; background: var(--line); }
+.pr-mp-ticks i.done { background: var(--green); } .pr-mp-ticks i.now { background: var(--orange); }
+.pr-mp-cap { margin: 0; font-size: .9rem; color: var(--muted); }
+.pr-mp-note { display: flex; gap: 10px; align-items: flex-start; padding: 11px 13px; border-radius: 14px; background: var(--orange-soft); border: 1px solid rgba(255, 117, 34, .25); font-size: .9rem; line-height: 1.55; }
+.pr-mp-note > i { font-style: normal; font-size: 1.15rem; line-height: 1.4; }
+.pr-mp-note b { font-weight: 800; }
+.pr-mp-next { display: block; margin-top: 3px; color: var(--muted); font-size: .86rem; }
+.pr-mp-h { margin: 4px 0 0; font: 800 .8rem var(--font-head); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.pr-mp-pack { margin-top: 14px; padding: 14px 15px 15px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); display: grid; gap: 12px; }
+.pr-mp-pack h4 { margin: 0; font: 800 .95rem var(--font-head); }
+.pr-mp-rows { display: grid; gap: 14px 26px; grid-template-columns: minmax(0, 1fr); }
+.pr-mp-row { display: grid; gap: 6px; min-width: 0; }
+.pr-mp-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-weight: 700; font-size: .92rem; }
+.pr-mp-top b { font: 800 .86rem var(--font-body); color: var(--muted); white-space: nowrap; }
+.pr-mp-bar { display: flex; height: 11px; border-radius: 999px; overflow: hidden; background: var(--line); }
+.pr-mp-bar i { display: block; height: 100%; }
+.pr-mp-bar i.u { background: var(--green); }
+.pr-mp-bar i.x { background: repeating-linear-gradient(135deg, #b9b9b9 0 3px, #dcdcdc 3px 6px); }
+html[data-theme="dark"] .pr-mp-bar i.x { background: repeating-linear-gradient(135deg, #5a5b61 0 3px, #3a3b40 3px 6px); }
+.pr-mp-leg { display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: .82rem; color: var(--muted); }
+.pr-mp-leg span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; background: var(--line); vertical-align: baseline; }
+.pr-mp-leg .u::before { background: var(--green); } .pr-mp-leg .x::before { background: #aaa; }
+@media (min-width: 700px) { .pr-mp-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pr-mp-step { padding: 12px 14px 11px; } .pr-mp-step b { font-size: 1rem; } .pr-mp-step small { font-size: .82rem; } }
+@media (max-width: 420px) { .pr-mp-steps { gap: 6px; } .pr-mp-step { padding: 9px 8px 8px; border-radius: 12px; } .pr-mp-step b { font-size: .84rem; } .pr-mp-step small { font-size: .72rem; } }
 .pr-sub-orders { margin-top: 12px; border-top: 1px dashed var(--line); padding-top: 10px; }
 .pr-sub-orders summary { cursor: pointer; font-weight: 700; }
 .pr-sub-o { padding: 10px 0; border-bottom: 1px solid var(--line); display: grid; gap: 6px; }
