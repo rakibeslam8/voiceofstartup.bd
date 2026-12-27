@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-is-providing-solutions-increasing-the-risk-of-mistakes-who-is-respo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:02:16.089Z</news:publication_date>
+      <news:title>এআই সমাধান দিচ্ছে, ভুলের আশঙ্কাও বাড়াচ্ছে, দায় কার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-is-providing-solutions-increasing-the-risk-of-mistakes-who-is-respo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:02:16.089Z</news:publication_date>
+      <news:title>AI is providing solutions, increasing the risk of mistakes, who is responsible</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/n-risers-internship-program-will-hire-cash-2-days-off-per-week</loc>
     <news:news>
       <news:publication>
@@ -2572,28 +2594,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T05:03:08.375Z</news:publication_date>
       <news:title>Neuralink&#39;s Blindsight chip, built to restore sight, ready for human implant, says Musk</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/48-thousand-applications-in-10-banks-to-get-rid-of-debt-under-special</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:02:08.376Z</news:publication_date>
-      <news:title>বিশেষ সুবিধায় ঋণমুক্ত হতে ১০ ব্যাংকে ৪৮ হাজার আবেদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/48-thousand-applications-in-10-banks-to-get-rid-of-debt-under-special</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:02:08.376Z</news:publication_date>
-      <news:title>48,000 borrowers apply at 10 state banks for special debt-exit facility</news:title>
     </news:news>
   </url>
 </urlset>
