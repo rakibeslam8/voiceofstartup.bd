@@ -374,7 +374,8 @@
   let bellT = 0;
   function bellTick() { if (user && !document.hidden && Date.now() - bellT > 60000) { bellT = Date.now(); loadNotifs(); } }
   document.addEventListener("visibilitychange", bellTick); setInterval(bellTick, 120000);
-  function closeNotifs() { const p = document.getElementById("au-np"); if (p) p.remove(); document.documentElement.classList.remove("np-open"); document.removeEventListener("keydown", npKey); }
+  const tickers = (st) => document.querySelectorAll(".ticker-track").forEach((t) => { t.style.animationPlayState = st; });   // the moving news strip rests while the panel is open (touches only the strip, not the whole page)
+  function closeNotifs() { const p = document.getElementById("au-np"); if (p) { p.style.display = "none"; p.remove(); tickers(""); } document.removeEventListener("keydown", npKey); }
   function npKey(e) { if (e.key === "Escape") closeNotifs(); }
   async function openNotifs() {
     closeNotifs(); const wasLoaded = notif.loaded;   // not loaded yet: open the panel at once with a loading line (no silent wait after the tap), then fill it
@@ -382,7 +383,12 @@
     const allBtn = () => notif.unread ? `<button type="button" data-npall>${T("সব পড়া হয়েছে", "Mark all read")}</button>` : "";
     const p = document.createElement("div"); p.id = "au-np"; p.className = "au-np"; p.setAttribute("role", "dialog"); p.setAttribute("aria-label", T("নোটিফিকেশন", "Notifications"));
     p.innerHTML = `<div class="au-np-bg" data-npclose></div><div class="au-np-box"><div class="au-np-h"><b>🔔 ${T("নোটিফিকেশন", "Notifications")}</b><span>${wasLoaded ? allBtn() : ""}<button type="button" class="au-npx" data-npclose aria-label="${T("বন্ধ", "Close")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span></div><div class="au-push" data-push-strip hidden></div><div class="au-np-l">${wasLoaded ? listHtml(12) : `<p class="au-ne">${T("লোড হচ্ছে…", "Loading…")}</p>`}</div></div>`;
-    document.documentElement.classList.add("np-open"); document.body.appendChild(p); document.addEventListener("keydown", npKey);
+    tickers("paused"); document.body.appendChild(p); document.addEventListener("keydown", npKey);
+    /* close on the finger lifting (touchend) so the first tap always works and no 'ghost' tap reaches the page behind; mouse and keyboard use the normal click */
+    let tx = 0, ty = 0, tm = false;
+    p.addEventListener("touchstart", (e) => { const t = e.touches[0]; tx = t.clientX; ty = t.clientY; tm = false; }, { passive: true });
+    p.addEventListener("touchmove", (e) => { const t = e.touches[0]; if (Math.abs(t.clientX - tx) > 10 || Math.abs(t.clientY - ty) > 10) tm = true; }, { passive: true });
+    p.addEventListener("touchend", (e) => { if (!tm && e.target.closest && e.target.closest("[data-npclose]")) { e.preventDefault(); closeNotifs(); } });
     if (wasLoaded && notif.items.length > 12) setTimeout(() => { const l = p.querySelector(".au-np-l"); if (l && p.isConnected && l.children.length <= 12) l.innerHTML = listHtml(); }, 350);   // the first rows show at once, the rest follow
     if (wasLoaded) {   // opened from the saved copy: refresh quietly and redraw only if something changed
       const sig = () => notif.items.map((n) => n.id + (n.read_at ? "r" : "u")).join(",") + "|" + notif.unread, before = sig();
