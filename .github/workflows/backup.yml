@@ -45,12 +45,13 @@ jobs:
         env:
           BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
         run: |
-          code=$(curl -sS --max-time 240 --retry 2 --retry-delay 10 -o backup.json -w '%{http_code}' -X POST -H "x-backup-token: $BACKUP_TOKEN" -H "content-type: application/json" -d '{}' "$FN_URL")
+          code=$(curl -sS --max-time 420 --retry 1 --retry-delay 10 -o backup.json -w '%{http_code}' -X POST -H "x-backup-token: $BACKUP_TOKEN" -H "content-type: application/json" -d '{}' "$FN_URL")
           echo "HTTP $code, $(wc -c < backup.json) bytes"
           if [ "$code" != "200" ]; then echo "::error::backup-export answered HTTP $code"; head -c 400 backup.json; echo; exit 1; fi
           node -e '
             const e = JSON.parse(require("fs").readFileSync("backup.json", "utf8"));
-            if (e.format !== "vosb-backup-enc" || !e.wrapped_key || !e.iv || !e.data) { console.error("Not a valid encrypted backup"); process.exit(1); }
+            if (e.format !== "vosb-backup-enc" || !e.wrapped_key || !e.iv || !e.data) { console.error("Not a valid encrypted backup:", e.error || "unknown"); process.exit(1); }
+            if (e.failed && e.failed.length) { require("fs").writeFileSync("skipped.txt", e.failed.join(", ")); }
             console.log("OK:", e.rows, "rows,", e.tables, "tables, key", e.kid, e.failed && e.failed.length ? "SKIPPED: " + e.failed.join(",") : "");
           '
 
@@ -100,4 +101,10 @@ jobs:
         if: steps.files.outcome == 'failure'
         run: |
           echo "::error::The database backup was saved, but the pictures-and-files backup FAILED. See the 'Export pictures and files' step."
+          exit 1
+
+      - name: Report tables that were skipped
+        if: always() && hashFiles('skipped.txt') != ''
+        run: |
+          echo "::error::The backup was saved, but these tables could not be read and are NOT in it: $(cat skipped.txt)"
           exit 1
