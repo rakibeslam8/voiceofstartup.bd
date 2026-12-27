@@ -71,6 +71,22 @@ jobs:
           fi
           gh workflow run media-kit.yml --ref main -f force=true
 
+      - name: E-paper - start the file job when an issue still needs its PDF / pictures / layout (GitHub's own timer for that job is unreliable)
+        if: always()
+        continue-on-error: true
+        env:
+          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
+          FN_URL: https://hpanuojuazdqolgkafqg.supabase.co/functions/v1/epaper-upload
+        run: |
+          [ -n "$BACKUP_TOKEN" ] || { echo "No BACKUP_TOKEN secret - skipping."; exit 0; }
+          export GITHUB_OUTPUT=$(mktemp)
+          node tools/epaper/sync.cjs || exit 0
+          grep -q "^todo=true" "$GITHUB_OUTPUT" || { echo "E-paper files are fine."; exit 0; }
+          st=$(gh run list --workflow epaper-files.yml --limit 1 --json status --jq '.[0].status // "completed"')
+          if [ "$st" != "completed" ]; then echo "A file job is already queued/running."; exit 0; fi
+          echo "An e-paper issue needs files - starting the file job."
+          gh workflow run epaper-files.yml --ref main
+
       - name: Start the weekly backup if it is overdue (no attempt for 8 days, none in the last 6 hours)
         if: always()
         continue-on-error: true
