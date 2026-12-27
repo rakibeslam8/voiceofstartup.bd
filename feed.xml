@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:03:00 GMT</lastBuildDate>
+    <item>
+      <title>আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে</title>
+      <link>https://www.voiceofstartup.bd/read/post-my65nzqg2l9</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my65nzqg2l9</guid>
+      <pubDate>Sun, 27 Dec 2026 18:03:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>পাঁচ বছর পরপর নিবন্ধন নবায়ন করতে হবে। মালিক, পরিচালক ও শেয়ারধারীদের বিস্তারিত তথ্য দিতে হবে। অনিয়মে নিবন্ধন স্থগিত বা বাতিল করতে পারবে কর্তৃপক্ষ।</description>
+    </item>
     <item>
       <title>এআইয়ের কারণে স্মার্টফোনে আরও বড় ও ঘন ঘন সিস্টেম আপডেটের আশঙ্কা</title>
       <link>https://www.voiceofstartup.bd/read/why-smartphone-users-may-face-bigger-more-frequent-system-updates-repo</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 11:49:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>চট্টগ্রাম বন্দরের ইয়ার্ডে কনটেইনার ধারণক্ষমতার প্রায় ৮২ শতাংশ জায়গা দখল করে আছে ডেলিভারি না নেওয়া এফসিএল কনটেইনার। এতে বন্দরের স্বাভাবিক...</description>
-    </item>
-    <item>
-      <title>চট্টগ্রাম বন্দরের ইয়ার্ড ৮০ শতাংশ ভরা, জটের কারণে জাহাজে সারচার্জের শঙ্কা</title>
-      <link>https://www.voiceofstartup.bd/read/ctg-port-yard-occupancy-reaches-80-congestion-threatens-vessel-surchar</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ctg-port-yard-occupancy-reaches-80-congestion-threatens-vessel-surchar</guid>
-      <pubDate>Sun, 27 Dec 2026 11:49:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>কনটেইনার দ্রুত খালাস ও পড়ে থাকা ১০ হাজার কনটেইনার নিলামের আহ্বান চট্টগ্রাম চেম্বারের। ১ জানুয়ারি থেকে জরিমানাসহ স্পেস রেন্ট আরোপের সতর্কতা বন্দর কর্তৃপক্ষের।</description>
     </item>
   </channel>
 </rss>

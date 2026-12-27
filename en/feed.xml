@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:03:00 GMT</lastBuildDate>
+    <item>
+      <title>New registration system is coming in import-export</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-my65nzqg2l9</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my65nzqg2l9</guid>
+      <pubDate>Sun, 27 Dec 2026 18:03:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Registration has to be renewed every five years. Details of owners, directors and shareholders should be given. Authorities can suspend or cancel the registration for irregularities.</description>
+    </item>
     <item>
       <title>Why smartphone users may face bigger, more frequent system updates: report</title>
       <link>https://www.voiceofstartup.bd/en/read/why-smartphone-users-may-face-bigger-more-frequent-system-updates-repo</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 11:49:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Undelivered full-container-load boxes occupy about 82% of the container yard capacity at Chattogram Port, hampering normal operations, the Chittagong Chamber of Commerce and Industry said.</description>
-    </item>
-    <item>
-      <title>Ctg Port yard occupancy reaches 80%, congestion threatens vessel surcharges</title>
-      <link>https://www.voiceofstartup.bd/en/read/ctg-port-yard-occupancy-reaches-80-congestion-threatens-vessel-surchar</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ctg-port-yard-occupancy-reaches-80-congestion-threatens-vessel-surchar</guid>
-      <pubDate>Sun, 27 Dec 2026 11:49:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>CCCI urges faster container clearance and auction of 10,000 uncleared boxes, while CPA warns of penal space rent from 1 January.</description>
     </item>
   </channel>
 </rss>
