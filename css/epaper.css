@@ -45,6 +45,10 @@ a.ep-b { text-decoration: none; }
 .ep-arrow:disabled { display: none; }
 .ep-pgw { display: none; position: relative; width: calc(1000px * var(--s)); height: calc(1520px * var(--s)); margin: 0 auto; background: #fff; box-shadow: 0 10px 30px rgba(20, 17, 13, .16); overflow: hidden; }
 .ep-pgw.on { display: block; }
+/* every page is laid out once in the background (class w), so turning a page is only a switch; hidden pages are not drawn */
+#ep-sheet { position: relative; }
+.ep-pgw.w:not(.on) { display: block; position: absolute; left: 0; right: 0; top: 0; visibility: hidden; pointer-events: none; }
+.ep-th .ep-fig { background: #d9d1bd; }
 .ep-pgno { text-align: center; margin: 10px 0 0; font-weight: 700; color: var(--mut); }
 
 /* ---- one newspaper page (always 1000 x 1520, scaled by --s) ---- */
@@ -261,7 +265,7 @@ a.ep-b { text-decoration: none; }
   .ep { padding: 0; }
   .ep-wrap { display: block; }
   .ep-stagebox { width: auto; }
-  .ep-pgw, .ep-pgw.on { display: block; width: auto; height: auto; box-shadow: none; break-after: page; page-break-after: always; overflow: visible; margin: 0; }
+  .ep-pgw, .ep-pgw.on, .ep-pgw.w:not(.on) { display: block; position: relative; visibility: visible; pointer-events: auto; width: auto; height: auto; box-shadow: none; break-after: page; page-break-after: always; overflow: visible; margin: 0; }
   .ep-pgw:last-child { break-after: auto; page-break-after: auto; }
   .ep-pgw .ep-pg { position: relative; transform: none; zoom: .69; }
   .ep-pi { display: block; }
@@ -395,3 +399,17 @@ body[data-page="epaper"] main::before, body[data-page="epaper"] main::after { di
 .ep-pg[lang="en"] .ep-tx { hyphens: auto; -webkit-hyphens: auto; }
 .ep-pg[lang="en"] .ep-tx.big { text-align: justify; }
 .ep-lang { font-weight: 800; letter-spacing: .02em; }
+
+/* ---- picture mode: the finished page photograph with clickable areas on top ---- */
+.ep-pg.ep-img { padding: 0; display: block; background: #fff; }
+.ep-pg.ep-img .ep-pimg { display: block; width: 1000px; height: 1520px; max-width: none; user-select: none; -webkit-user-select: none; -webkit-user-drag: none; }
+.ep-img .ep-bk, .ep-img .ep-jump, .ep-img .ep-ad { position: absolute; display: block; padding: 0; margin: 0; border: 0; background: transparent; overflow: visible; -webkit-tap-highlight-color: rgba(232, 93, 4, .18); }
+.ep-img .ep-ad { min-height: 0; }
+.ep-img .ep-bk:hover { background: rgba(232, 93, 4, .05); }
+.ep-img .ep-bk.sel { outline: 3px solid var(--org); outline-offset: -3px; background: rgba(232, 93, 4, .07); }
+.ep-img .ep-bk.cont { background: transparent; }
+.ep-img .ep-bk.cont.sel { background: rgba(232, 93, 4, .07); }
+.ep-img .ep-jump:hover { background: rgba(200, 30, 30, .08); text-decoration: none; }
+.ep-img .ep-bk:focus-visible, .ep-img .ep-jump:focus-visible, .ep-img .ep-ad:focus-visible { outline: 3px solid #1a73e8; outline-offset: -3px; }
+.ep-th .tp .ep-timg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ep-snap > .ep-crop { width: 100%; height: 100%; background-repeat: no-repeat; }

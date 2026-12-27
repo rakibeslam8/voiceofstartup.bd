@@ -73,7 +73,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
 
   const L = window.VOSB_EP_LAYOUT;
   const DIMS = {};   // picture address -> { w, h } (read before the pages are made, so every picture can be shown whole, in its own proportions)
-  const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn, dims: DIMS, loc, en: EN_MODE };
+  const X = { esc, safeImg, safeSlug, KICK, DESK, srcName, bn, dims: DIMS, loc, en: EN_MODE, deep: IS_PDF };
   const LOGO = "/assets/ep-logo.png";
   const NAME = "VOICE OF STARTUP BANGLADESH";
   let BODIES = {}, FULL = {}, FULLP = {}, PAGES = [], CONT = {}, ENG = null, ADP = [], BTOK = 0, DIMP = {};
@@ -137,6 +137,54 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   }
   const thumbOf = (h) => h.replace(/ data-pi="\d+" data-ii="\d+" tabindex="0" role="button" aria-label="[^"]*"/g, "").replace(/ data-adid="[^"]*"/g, "").replace(/<div class="ep-jump"[^>]*>/g, '<div class="ep-jump">').replace(/ href="[^"]*"/g, "").replace(/<a /g, "<span ").replace(/<\/a>/g, "</span>").replace(/ loading="eager"/g, ' loading="lazy"');
 
+  /* ---- picture mode: the daily file job photographs every finished page (the same picture that is in the PDF) and stores where each story / jump line / link sits on it.
+     The reader then shows that picture with clickable areas on top: every device sees exactly the same typesetting, and there is no text to lay out. ---- */
+  const imgModeOk = (lay, ed) => !IS_PDF && !st.noImg && lay && lay.i === 1 && typeof lay.v === "string" && /^[0-9A-Za-z_-]{3,40}$/.test(lay.v) && Array.isArray(lay.h) && lay.h.length === ed.pages.length
+    && Array.isArray(lay.t) && lay.t.length === ed.pages.length && lay.t.every((u) => typeof u === "string" && /^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(u) && u.length < 60000)
+    && ed.imgs >= ed.pages.length && lay.k === contentKey(ed);
+  const nn = (v) => { v = Math.round(Number(v)); return isFinite(v) ? Math.max(-50, Math.min(1600, v)) : 0; };
+  const hrefOk = (u) => typeof u === "string" && /^(https?:\/\/|mailto:)/i.test(u) && u.length < 600;
+  function pageImg(ed, pi) {
+    const L2 = st.lay, nm = (ed.pages[pi] && ed.pages[pi].name) || "";
+    const src = FILES + FP(ed.date) + "-p" + (pi + 1) + ".jpg?v=" + encodeURIComponent(L2.v);
+    let hs = "";
+    (L2.h[pi] || []).forEach((h) => {
+      if (!Array.isArray(h)) return;
+      const t = h[0];
+      if (t === 0 || t === 1) {
+        const p0 = nn(h[1]), i0 = nn(h[2]), it = ed.pages[p0] && ed.pages[p0].items[i0]; if (!it) return;
+        const geo = `left:${nn(h[4])}px;top:${nn(h[5])}px;width:${nn(h[6])}px;height:${nn(h[7])}px`;
+        if (t === 0) hs += `<div class="ep-bk${h[3] ? " cont" : ""}" data-pi="${p0}" data-ii="${i0}" tabindex="0" role="button" aria-label="${esc(loc(it.t))}" style="${geo}"></div>`;
+        else hs += `<div class="ep-jump" data-act="jump" data-to="${nn(h[3])}" data-pi="${p0}" data-ii="${i0}" tabindex="0" role="button" aria-label="${esc(loc("পরের পাতায়"))}" style="${geo}"></div>`;
+      } else if (t === 2 && hrefOk(h[1])) {
+        const ad = /^[0-9a-f-]{36}$/i.test(h[2] || "") ? ` data-adid="${esc(h[2])}"` : "";
+        hs += `<a class="ep-ad" href="${esc(h[1])}" target="_blank" rel="sponsored nofollow noopener"${ad} aria-label="${esc(loc("লিংক"))}" style="left:${nn(h[3])}px;top:${nn(h[4])}px;width:${nn(h[5])}px;height:${nn(h[6])}px"></a>`;
+      }
+    });
+    return `<section class="ep-pg ep-img" data-p="${pi}"${EN_MODE ? ' lang="en"' : ""}><img src="${esc(src)}" class="ep-pimg" width="1000" height="1520" alt="${esc(loc(nm))}" decoding="async" draggable="false"${pi === st.page ? ' fetchpriority="high"' : ""}>${hs}</section>`;
+  }
+  /* ---- speed helpers (tablets / desktop): the thumbnail strip has no pictures, other pages load their pictures one by one after the open page, and every page is laid out once in the background so turning a page is only a switch ---- */
+  const railOf = (h) => thumbOf(h).replace(/<img [^>]*src="https?:[^>]*>/g, "");
+  const lazyPics = (h) => IS_PDF ? h : h.replace(/<img src="(https?:\/\/[^"]+)"/g, '<img data-ls="$1"');
+  function wakePics(el) { if (el) el.querySelectorAll("img[data-ls]").forEach((im) => { im.src = im.getAttribute("data-ls"); im.removeAttribute("data-ls"); }); }
+  const wakePage = (i) => wakePics(root.querySelector('.ep-pgw[data-p="' + i + '"]'));
+  let warmT = 0;
+  function warmUp(tok) {   // after the open page is drawn: rail thumbnails, then the other pages' pictures and layout, one at a time
+    if (IS_PDF) return; clearTimeout(warmT);
+    const np = PAGES.length, cur = st.page, order = []; for (let d = 0; d < np; d++) { [cur + d, cur - d].forEach((i) => { if (i >= 0 && i < np && !order.includes(i)) order.push(i); }); }
+    if (st.img) { order.splice(0, order.length, ...order.filter((i) => Math.abs(i - cur) <= 1)); }   // picture mode: only the pages next to the open one are fetched
+    let k = 0;
+    const step = () => {
+      if (tok !== BTOK || !st.ed) return;
+      if (k >= order.length) return;
+      const i = order[k++], w = root.querySelector('.ep-pgw[data-p="' + i + '"]'), t = root.querySelector('.ep-th[data-go="' + i + '"] .tp');
+      if (!st.img && t && !t.firstChild && PAGES[i].indexOf("ep-wait") < 0) t.innerHTML = railOf(PAGES[i]);
+      if (w && PAGES[i].indexOf("ep-wait") < 0) { wakePics(w); if (!st.img) w.classList.add("w"); }
+      warmT = setTimeout(step, 220);
+    };
+    warmT = setTimeout(step, 600);
+  }
+
   async function fontsReady() {
     try {
       const t = "বাংলা ঢাকা ০১২ ABC", ps = ["400 12px", "700 12px", "800 30px"].map((f) => document.fonts.load(f + ' "EP Bengali"', t));
@@ -187,6 +235,12 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     BODIES = {}; FULL = {}; FULLP = {}; X.sums = {}; st.painted = 0;
     const np = ed.pages.length;
     assignAds(np);
+    st.img = false;
+    if (st.lay && imgModeOk(st.lay, ed)) {   // the finished page pictures + clickable areas (made by the daily file job): nothing to measure, no fonts to wait for
+      st.img = true; PAGES = ed.pages.map((_, i) => pageImg(ed, i)); CONT = st.lay.c && typeof st.lay.c === "object" ? st.lay.c : {}; st.done = Promise.resolve(); st.fromServer = true;
+      setTimeout(() => bgTexts(ed, tok), 1500);
+      return;
+    }
     if (st.lay && snapUsable(st.lay, ed)) {   // made by the daily file job: nothing to measure, the pages are shown at once; the texts for the story panel follow in the background
       PAGES = st.lay.p; CONT = st.lay.c; st.done = Promise.resolve(); st.fromServer = true;
       await Promise.race([fontsReady(), new Promise((r) => setTimeout(r, 1500))]);   // the page fonts first, so the text does not jump
@@ -247,8 +301,8 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   // a page that was made after the screen was drawn: put it in its place and in the thumbnail strip
   function fillPage(i) {
     const w = root.querySelector(`.ep-pgw[data-p="${i}"]`), t = root.querySelector(`.ep-th[data-go="${i}"] .tp`);
-    if (w) w.innerHTML = PAGES[i];
-    if (t) t.innerHTML = thumbOf(PAGES[i]);
+    if (w) { w.innerHTML = i === st.page ? PAGES[i] : lazyPics(PAGES[i]); if (i !== st.page && !IS_PDF) w.classList.add("w"); }
+    if (t) t.innerHTML = railOf(PAGES[i]);
   }
 
   /* ---- clip: one story, readable ---- */
@@ -274,11 +328,17 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
     const els = [...root.querySelectorAll(`.ep-pgw .ep-bk[data-pi="${pi}"][data-ii="${ii}"]`)];
     const el = els.find((e) => e.classList.contains("cont") === !!cvOn) || (cvOn ? null : els[0]);
     if (!el) return null;
+    wakePics(el.closest(".ep-pgw"));
+    if (st.img) {
+      const w = el.offsetWidth, h = el.offsetHeight, im = el.closest(".ep-pgw").querySelector(".ep-pimg"), u = im && (im.getAttribute("src") || "");
+      if (!(w > 20 && h > 20 && u)) return null;
+      return { w, h, vars: "", html: `<div class="ep-crop" style="background-image:url('${esc(u)}');background-size:1000px 1520px;background-position:-${el.offsetLeft}px -${el.offsetTop}px"></div>` };
+    }
     const sp = /span (\d)/.exec(el.getAttribute("style") || ""), row = el.parentElement;
     const w = el.offsetWidth || (sp ? Number(sp[1]) * 160 : 0), h = el.offsetHeight || (row ? parseInt(row.style.height, 10) : 0);
     if (!(w > 100 && h > 40)) return null;
     const pg = el.closest(".ep-pg"), v = pg ? (pg.getAttribute("style") || "").match(/--(?:fs|lh):[^;]+/g) : null;
-    return { w, h, vars: v ? v.join(";") : "", html: thumbOf(el.outerHTML).replace(/ class="ep-bk ([^"]*)"/, (m, c) => ` class="ep-bk ${c.replace(/\b(sel|flash)\b/g, "")}"`) };
+    return { w, h, vars: v ? v.join(";") : "", html: thumbOf(el.outerHTML).replace(/ loading="lazy"/g, ' loading="eager"').replace(/ class="ep-bk ([^"]*)"/, (m, c) => ` class="ep-bk ${c.replace(/\b(sel|flash)\b/g, "")}"`) };
   }
   function fitSnap() {
     const c = document.getElementById("ep-clip"), b = c && c.querySelector(".ep-snapbox"); if (!b) return;
@@ -379,9 +439,9 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
         <button type="button" class="ep-b ln hm" data-act="print">প্রিন্ট</button>
         <button type="button" class="ep-b ln" data-act="mail" aria-label="ইমেইলে ই-পেপার">${mailLabel()}</button></div></div>
       <div class="ep-wrap">
-        <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${PAGES.map((h, i) => `<div class="ep-th${i === st.page ? " on" : ""}" role="button" tabindex="0" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(ed.pages[i].name)}"><i>${esc(bn(i + 1))}</i><span class="tp">${thumbOf(h)}</span></div>`).join("")}</nav>
+        <nav class="ep-rail" aria-label="সকল পাতা"><h2>সকল পাতা</h2>${PAGES.map((h, i) => `<div class="ep-th${i === st.page ? " on" : ""}" role="button" tabindex="0" data-go="${i}" aria-label="পৃষ্ঠা ${esc(bn(i + 1))}: ${esc(ed.pages[i].name)}"><i>${esc(bn(i + 1))}</i><span class="tp">${st.img ? `<img class="ep-timg" src="${esc(st.lay.t[i])}" alt="" draggable="false">` : i === st.page ? railOf(h) : ""}</span></div>`).join("")}</nav>
         <div class="ep-stagebox" id="ep-stagebox"><button type="button" class="ep-arrow l" data-act="pg-" aria-label="আগের পাতা" ${st.page === 0 ? "disabled" : ""}>‹</button><button type="button" class="ep-arrow r" data-act="pg+" aria-label="পরের পাতা" ${st.page >= np - 1 ? "disabled" : ""}>›</button>
-          <div id="ep-sheet" aria-live="polite">${PAGES.map((h, i) => `<div class="ep-pgw${i === st.page ? " on" : ""}" data-p="${i}">${h}</div>`).join("")}</div>
+          <div id="ep-sheet" aria-live="polite">${PAGES.map((h, i) => `<div class="ep-pgw${i === st.page ? " on" : ""}" data-p="${i}">${i === st.page ? h : lazyPics(h)}</div>`).join("")}</div>
           <div class="ep-pgno" id="ep-pgno">পৃষ্ঠা ${esc(bn(st.page + 1))} / ${esc(bn(np))}</div></div>
         <aside class="ep-clip" id="ep-clip" aria-label="নির্বাচিত খবর"></aside></div>`;
     fitScale();
@@ -392,6 +452,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   }
   function show(pi, scroll) {
     st.page = Math.max(0, Math.min(st.ed.pages.length - 1, pi)); st.sel = null; st.cv = false;
+    wakePage(st.page); if (st.img) { wakePage(st.page + 1); wakePage(st.page - 1); }
     root.querySelectorAll(".ep-pgw").forEach((e) => e.classList.toggle("on", Number(e.dataset.p) === st.page));
     root.querySelectorAll(".ep-th").forEach((e) => e.classList.toggle("on", Number(e.dataset.go) === st.page));
     root.querySelectorAll(".ep-pgw .sel").forEach((e) => e.classList.remove("sel"));
@@ -462,7 +523,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       if (st.mail === null) mailStatus();
       if (st.pend) { st.page = Math.min(st.pend[0], ed.pages.length - 1); }
       await buildPages(ed);
-      paint(); st.painted = BTOK; urlSync(); trackAds(st.page);
+      paint(); st.painted = BTOK; urlSync(); trackAds(st.page); warmUp(BTOK);
       document.body.classList.add("ep-ready");
       Promise.resolve(st.done).then(() => { if (st.ed === ed) document.body.classList.add("ep-all"); }, () => {});
       if (st.pend) { const [pp, ii] = st.pend; st.pend = null; if (ed.pages[pp] && ed.pages[pp].items[ii]) pick(pp, ii); }
@@ -570,6 +631,7 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
       document.body.appendChild(box);
       await Promise.all(Array.from(box.querySelectorAll("img")).map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; setTimeout(r, 8000); }))));
     }
+    root.querySelectorAll(".ep-pgw").forEach((w) => wakePics(w));
     window.print();
   }
 
@@ -667,6 +729,9 @@ const st = { ed: null, list: null, page: 0, sel: null, fs: 1, cal: null, mail: n
   /* signed in / out: reload so the 30-day rule is applied for the new state */
   const hookAuth = () => { try { if (window.VOSB_AUTH && window.VOSB_AUTH.onChange) { let first = true; window.VOSB_AUTH.onChange(() => { if (first) { first = false; return; } st.list = null; st.mail = null; load(current || ""); }); return true; } } catch (e) {} return false; };
   if (!hookAuth()) { let n = 0; const iv = setInterval(() => { if (hookAuth() || ++n > 20) clearInterval(iv); }, 400); }
+
+  /* if a page picture cannot be fetched, go back to the interactive pages (made on the device) */
+  root.addEventListener("error", (e) => { const t = e.target; if (t && t.classList && t.classList.contains("ep-pimg") && !st.noImg && st.img) { st.noImg = true; load(current || ""); } }, true);
 
   /* one click: switch the e-paper (and the whole site) between Bangla and English, using the site's own language setting */
   function switchLang(to) {

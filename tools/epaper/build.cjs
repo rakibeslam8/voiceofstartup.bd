@@ -64,6 +64,10 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
         }
         if (FIX) await page.route("**/rest/v1/rpc/epaper_get", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIX, "utf8") }));
         if (FIXT) await page.route("**/rest/v1/rpc/epaper_titles", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIXT, "utf8") }));
+        // test hooks (never set in the real job): a stand-in picture for every storage picture, summaries and ads from files
+        if (process.env.EPAPER_IMG_FIXTURE) await page.route("**/storage/v1/object/public/post-images/**", (r) => r.fulfill({ contentType: "image/jpeg", body: fs.readFileSync(process.env.EPAPER_IMG_FIXTURE) }));
+        if (process.env.EPAPER_SUMS_FIXTURE) await page.route("**/rest/v1/rpc/epaper_summaries", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(process.env.EPAPER_SUMS_FIXTURE, "utf8") }));
+        if (process.env.EPAPER_ADS_FIXTURE) await page.route("**/rest/v1/ads*", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(process.env.EPAPER_ADS_FIXTURE, "utf8") }));
         if (FIXB) await page.route("**/rest/v1/rpc/epaper_bodies", (r) => r.fulfill({ contentType: "application/json", body: fs.readFileSync(FIXB, "utf8") }));
         await page.goto(`http://127.0.0.1:${port}/epaper.html?d=${d}&pdf=1${lq}`, { waitUntil: "networkidle", timeout: 60000 });
         await page.waitForSelector("body.ep-all .ep-pgw .ep-pg", { timeout: 60000 });
@@ -74,13 +78,22 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
         const n = await page.locator(".ep-pgw").count();
         if (n < 1) throw new Error("no pages drawn");
         // page pictures: a photograph of each 1000 x 1520 px newspaper page (1500 x 2280 px)
-        const shots = [];
+        const shots = [], hots = [];
         for (let i = 0; i < Math.min(n, 8); i++) {
           await page.evaluate((k) => { document.querySelectorAll(".ep-pgw").forEach((w, j) => w.classList.toggle("on", j === k)); }, i);
           await page.waitForTimeout(400);
           await page.evaluate(async () => { await Promise.all(Array.from(document.querySelectorAll(".ep-pgw.on img")).map((im) => im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; setTimeout(r, 4000); }))); });
           const buf = await page.locator(".ep-pgw.on .ep-pg").screenshot({ type: "jpeg", quality: 80 });
           shots.push(buf);
+          // where every story, jump line and link sits on this page (1000 x 1520 px): the reader puts clickable areas over the picture
+          hots.push(await page.evaluate(() => {
+            const pg = document.querySelector(".ep-pgw.on .ep-pg"), o = pg.getBoundingClientRect(), out = [];
+            const R = (e) => { const r = e.getBoundingClientRect(); return [Math.round(r.left - o.left), Math.round(r.top - o.top), Math.round(r.width), Math.round(r.height)]; };
+            pg.querySelectorAll(".ep-bk[data-pi]").forEach((e) => out.push([0, +e.dataset.pi, +e.dataset.ii, e.classList.contains("cont") ? 1 : 0, ...R(e)]));
+            pg.querySelectorAll(".ep-jump[data-act='jump']").forEach((e) => out.push([1, +e.dataset.pi, +e.dataset.ii, +e.dataset.to, ...R(e)]));
+            pg.querySelectorAll("a[href]").forEach((e) => { if (!e.closest(".ep-bk")) out.push([2, e.getAttribute("href"), e.dataset.adid || "", ...R(e)]); });
+            return out;
+          }));
           await up(`${pre}-p${i + 1}.jpg`, buf, "image/jpeg");
         }
         // PDF: one sheet of 1000 x 1520 px per page, made from the page pictures (so it looks exactly like the screen; the text is a picture, not selectable).
@@ -102,10 +115,18 @@ const call = async (q) => { if (DRY) return; const r = await fetch(`${FN}?${q}`,
           pdf = await pg2.pdf({ width: "1000px", height: "1520px", preferCSSPageSize: true, printBackground: true });
           if (pdf.length <= 5.5 * 1024 * 1024) break;
         }
+        // small thumbnails (about 200 px wide) for the strip beside the page: kept inside the layout record, so no new files are needed
+        const thumbs = await pg2.evaluate(async (list) => Promise.all(list.map(async (u) => {
+          const im = new Image(); im.src = u; await im.decode();
+          const c = document.createElement("canvas"); c.width = 200; c.height = Math.round(200 * im.naturalHeight / im.naturalWidth);
+          const g = c.getContext("2d"); g.imageSmoothingQuality = "high"; g.drawImage(im, 0, 0, c.width, c.height);
+          return c.toDataURL("image/jpeg", 0.62);
+        })), urls);
         await pg2.close();
         if (pdf.length > 5.8 * 1024 * 1024) throw new Error("PDF too large: " + pdf.length);
         await up(`${pre}.pdf`, pdf, "application/pdf");
         if (lay && Array.isArray(lay.p) && lay.p.length === n) {
+          if (n <= 8 && hots.length === n && thumbs.length === n) { lay.i = 1; lay.v = Date.now().toString(36); lay.h = hots; lay.t = thumbs; }   // picture mode data
           const txt = JSON.stringify(lay);
           if (DRY) { fs.mkdirSync(DRY, { recursive: true }); fs.writeFileSync(path.join(DRY, `${pre}-layout.json`), txt); }
           else { const r = await fetch(`${FN}?a=layout&d=${d}${lq}`, { method: "POST", headers: { "x-backup-token": TOKEN, "content-type": "application/json" }, body: txt }); if (!r.ok) console.error(`${pre}: layout not saved (HTTP ${r.status}); readers will make the pages themselves`); }

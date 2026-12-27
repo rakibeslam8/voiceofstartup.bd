@@ -255,7 +255,12 @@
       if (best < tol || best > lh * (cu ? 12 : 6.5)) return;   // already level, or the gap is a matter of layout (very short text), not of a line or two
       let bw = null, bf = fr0;
       const FRS = cu ? [1.09, 1.18, 1.3, 1.45, 0.92, 0.85, 0.78] : [];   // a picture in a text column: a line more or less of picture moves the end of the text columns
-      const cands = [...FRS.map((m) => [null, null, 1, m]), ...WS_TRY.map((w) => [w[0], w[1], w[2], 1])];
+      let cands = [...FRS.map((m) => [null, null, 1, m]), ...WS_TRY.map((w) => [w[0], w[1], w[2], 1])];
+      // the daily file job (X.deep) has time: it also tries a fine grid of word spacing x letter spacing x type size, so more blocks end level
+      if (X.deep) {
+        const grid = []; for (const f of [1, 0.985, 1.015, 0.97, 1.03, 0.955, 1.045, 0.94, 1.06]) for (const w of [-0.06, -0.085, -0.035, -0.11, -0.01, 0.02]) for (const l of [0, 0.012, -0.012, 0.024]) grid.push([w, l, f, 1]);
+        cands = cands.concat(grid);
+      }
       for (const w of cands) {
         s.ws = w[0]; s.ls = w[1]; s.fn = w[2] === 1 ? 0 : w[2]; if (cu) cu.fr = String(Math.round(fr0 * w[3] * 1000) / 1000);
         if (!fits0(s, R, cr)) continue;
