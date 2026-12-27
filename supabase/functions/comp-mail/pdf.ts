@@ -12,7 +12,7 @@ export type Deps = {
 
 const hex = (D: Deps, h: string) => { const n = parseInt(h.replace("#", ""), 16); return D.rgb(((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255); };
 const isBn = (c: string) => /[ঀ-৿]/.test(c);
-const isLatin = (c: string) => /[\u0000-ÿ -⁯−€™]/.test(c);
+const isLatin = (c: string) => /[\u0000-\u00ff\u2000-\u206f\u2212\u20ac\u2122]/.test(c);
 
 type FontSet = { lat: any; bn: any; fallback: boolean };
 
@@ -31,8 +31,8 @@ function runs(F: FontSet, text: string): { t: string; f: any }[] {
   const out: { t: string; f: any }[] = [];
   const push = (t: string, f: any) => { if (!t) return; const last = out[out.length - 1]; if (last && last.f === f) last.t += t; else out.push({ t, f }); };
   for (const ch of Array.from(String(text ?? "").replace(/[\r\n\t]+/g, " "))) {
-    if (isBn(ch) || ((ch === "‌" || ch === "‍") && out.length && out[out.length - 1].f === F.bn)) { if (F.bn) push(ch, F.bn); else push("?", F.lat); }
-    else if (F.fallback) push(/[ -~ -ÿ]/.test(ch) ? ch : "?", F.lat);
+    if (isBn(ch) || ((ch === "\u200c" || ch === "\u200d") && out.length && out[out.length - 1].f === F.bn)) { if (F.bn) push(ch, F.bn); else push("?", F.lat); }
+    else if (F.fallback) push(/[ -~\u00a0-\u00ff]/.test(ch) ? ch : "?", F.lat);
     else if (isLatin(ch)) push(ch, F.lat);
     else push("?", F.lat);
   }
@@ -84,10 +84,11 @@ export async function invoicePdf(D: Deps, inv: InvoiceData): Promise<Uint8Array>
   y -= 54;
   page.drawLine({ start: { x: M, y }, end: { x: W - M, y }, thickness: 2, color: ORANGE });
   y -= 24;
-  put(page, R, "Date of payment", M, y, 8.5, MUTE); put(page, B, fdate(inv.paid_at), M, y - 13, 11, INK);
+  const free = Number(inv.total || 0) <= 0; // coupon covered everything: no "paid" wording
+  put(page, R, free ? "Date" : "Date of payment", M, y, 8.5, MUTE); put(page, B, fdate(inv.paid_at), M, y - 13, 11, INK);
   // PAID stamp
   const sx = W - M - 70; page.drawRectangle({ x: sx, y: y - 22, width: 70, height: 30, borderColor: GREEN, borderWidth: 2, color: undefined, opacity: 0, borderOpacity: 1 });
-  put(page, B, "PAID", sx + 35, y - 12, 15, GREEN, "c", 2);
+  put(page, B, free ? "FREE" : "PAID", sx + 35, y - 12, 15, GREEN, "c", 2);
   y -= 46;
 
   // billed to / issued by
@@ -118,12 +119,12 @@ export async function invoicePdf(D: Deps, inv: InvoiceData): Promise<Uint8Array>
   row("Subtotal", bdt(inv.subtotal));
   if (Number(inv.discount || 0) > 0) row(inv.discount_note ? `Discount (${inv.discount_note})` : "Discount", "- " + bdt(inv.discount));
   y -= 10; page.drawRectangle({ x: ax - 250, y: y - 9, width: 250, height: 28, color: SOFT }); page.drawLine({ start: { x: ax - 250, y: y + 19 }, end: { x: ax, y: y + 19 }, thickness: 1.6, color: ORANGE });
-  put(page, B, "Total paid", ax - 140, y + 1, 11.5, INK, "r"); put(page, B, bdt(inv.total), ax - 10, y + 1, 13, INK, "r"); y -= 44;
+  put(page, B, free ? "Total to pay" : "Total paid", ax - 140, y + 1, 11.5, INK, "r"); put(page, B, bdt(inv.total), ax - 10, y + 1, 13, INK, "r"); y -= 44;
 
   // payment details
-  const pay = [["Payment method", inv.method ? (METHODS[String(inv.method).toLowerCase()] || inv.method) : ""], ["Transaction ID", inv.trx_id || ""], ["Paid on", fdate(inv.paid_at)], ["Reference", inv.ref_no || ""]].filter((x) => x[1]);
+  const pay = [["Payment method", inv.method ? (METHODS[String(inv.method).toLowerCase()] || inv.method) : ""], ["Transaction ID", inv.trx_id || ""], [free ? "Confirmed on" : "Paid on", fdate(inv.paid_at)], ["Reference", inv.ref_no || ""]].filter((x) => x[1]);
   if (pay.length) {
-    put(page, R, "PAYMENT DETAILS", M, y, 8, MUTE, "l", 1.2); y -= 15;
+    put(page, R, free ? "ORDER DETAILS" : "PAYMENT DETAILS", M, y, 8, MUTE, "l", 1.2); y -= 15;
     for (const [k, v] of pay) { put(page, R, k, M, y, 9.5, MUTE); put(page, B, v, M + 110, y, 10, INK, "l", 0, W - 2 * M - 110); y -= 15; }
   }
   y -= 14;

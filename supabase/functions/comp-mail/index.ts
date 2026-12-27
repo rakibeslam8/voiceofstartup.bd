@@ -151,13 +151,13 @@ function invoiceHtml(inv: Inv): string {
     return `<tr><td ${td("")}>${esc(l.d || "")}${sub ? `<div style="font-size:12px;color:#777;margin-top:3px;line-height:1.5">${esc(sub)}</div>` : ""}</td><td align="center" ${td("white-space:nowrap")}>${esc(q)}</td><td align="right" ${td("white-space:nowrap;font-weight:700")}>${bdt(l.a)}</td></tr>`;
   }).join("");
   const tot = (label: string, val: string, strong = false) => `<tr><td colspan="2" align="right" style="padding:${strong ? "12px" : "6px"} 10px;${F};font-size:${strong ? 15 : 13}px;color:${strong ? "#111" : "#555"};${strong ? "font-weight:700;background:#fff5ee;border-top:2px solid #ff7522;" : ""}">${label}</td><td align="right" style="padding:${strong ? "12px" : "6px"} 10px;${F};font-size:${strong ? 16 : 13}px;white-space:nowrap;color:#111;font-weight:${strong ? 800 : 600};${strong ? "background:#fff5ee;border-top:2px solid #ff7522;" : ""}">${val}</td></tr>`;
-  const disc = Number(inv.discount || 0);
-  const pay = [["Payment method", inv.method ? (METHODS[String(inv.method).toLowerCase()] || inv.method) : ""], ["Transaction ID", inv.trx_id || ""], ["Paid on", fdate(inv.paid_at)], ["Reference", inv.ref_no || ""]].filter((x) => x[1]);
+  const disc = Number(inv.discount || 0), free = Number(inv.total || 0) <= 0; // coupon covered everything: no "paid" wording
+  const pay = [["Payment method", inv.method ? (METHODS[String(inv.method).toLowerCase()] || inv.method) : ""], ["Transaction ID", inv.trx_id || ""], [free ? "Confirmed on" : "Paid on", fdate(inv.paid_at)], ["Reference", inv.ref_no || ""]].filter((x) => x[1]);
   const kv = (k: string, v: string) => `<tr><td style="padding:3px 0;${F};font-size:13px;color:#777;width:42%;vertical-align:top">${esc(k)}</td><td style="padding:3px 0;${F};font-size:13px;color:#111;font-weight:600;vertical-align:top;word-break:break-word">${esc(v)}</td></tr>`;
   return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;border:1px solid #e3e3e3;border-radius:10px;border-collapse:separate;margin:6px 0 18px">
   <tr><td style="padding:16px 16px 12px;border-bottom:1px solid #eee"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
     <td style="${F}"><div style="font-size:11px;letter-spacing:.14em;color:#d9570c;font-weight:700">INVOICE</div><div style="font-size:18px;font-weight:800;color:#111;margin-top:2px">${esc(inv.invoice_no)}</div><div style="font-size:12px;color:#777;margin-top:2px">${esc(fdate(inv.paid_at))}</div></td>
-    <td align="right" valign="top"><span style="display:inline-block;${F};font-size:12px;font-weight:800;letter-spacing:.08em;color:#137a3a;border:2px solid #137a3a;border-radius:6px;padding:4px 10px">PAID</span></td>
+    <td align="right" valign="top"><span style="display:inline-block;${F};font-size:12px;font-weight:800;letter-spacing:.08em;color:#137a3a;border:2px solid #137a3a;border-radius:6px;padding:4px 10px">${free ? "FREE" : "PAID"}</span></td>
   </tr></table></td></tr>
   <tr><td style="padding:14px 16px 6px"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
     <td width="50%" valign="top" style="${F};padding-right:10px"><div style="font-size:11px;letter-spacing:.1em;color:#777;text-transform:uppercase;margin-bottom:4px">Billed to</div><div style="font-size:14px;color:#111;font-weight:700;line-height:1.4">${esc(inv.bill_name || "")}</div>${inv.bill_org ? `<div style="font-size:13px;color:#333;line-height:1.4">${esc(inv.bill_org)}</div>` : ""}<div style="font-size:13px;color:#555;line-height:1.4;word-break:break-all">${esc(inv.bill_email || "")}</div></td>
@@ -168,9 +168,9 @@ function invoiceHtml(inv: Inv): string {
     ${rows}
     ${tot("Subtotal", bdt(inv.subtotal))}
     ${disc > 0 ? tot(esc(inv.discount_note ? `Discount (${inv.discount_note})` : "Discount"), "− " + bdt(disc)) : ""}
-    ${tot("Total paid", bdt(inv.total), true)}
+    ${tot(free ? "Total to pay" : "Total paid", bdt(inv.total), true)}
   </table></td></tr>
-  ${pay.length ? `<tr><td style="padding:14px 16px 14px"><div style="font-size:11px;letter-spacing:.1em;color:#777;text-transform:uppercase;margin-bottom:4px;${F}">Payment details</div><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">${pay.map((x) => kv(x[0], x[1])).join("")}</table></td></tr>` : ""}
+  ${pay.length ? `<tr><td style="padding:14px 16px 14px"><div style="font-size:11px;letter-spacing:.1em;color:#777;text-transform:uppercase;margin-bottom:4px;${F}">${free ? "Order details" : "Payment details"}</div><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">${pay.map((x) => kv(x[0], x[1])).join("")}</table></td></tr>` : ""}
 </table>`;
 }
 
@@ -185,7 +185,7 @@ function invoicePage(m: { subject_en?: string | null; body_en?: string | null; l
   ${SIG_HTML}
   <p style="margin:22px 0 6px"><a href="${esc(safeLink(m.link || null, L.link))}" style="background:#ff7522;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;display:inline-block">${esc(invBtn(m.link || null))}</a></p>
   ${relatedHtml(relatedFor(m.kind, m.link), m.link || L.link)}
-  <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${L.footEn}</p></div>`;
+  <p style="margin:22px 0 0;font-size:12px;color:#888;line-height:1.5">${Number(inv.total || 0) <= 0 ? "You are receiving this invoice because of an order on voiceofstartup.bd. Please keep it as your record of the order." : L.footEn}</p></div>`;
 }
 
 // ---- PDF support (loaded on first use; never blocks the other e-mails) ----

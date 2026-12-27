@@ -254,7 +254,7 @@ window.VOSB_ADMIN_PR = function (X) {
     const fl = (id, label, inner, hint) => `<div class="mo-f"><label for="${id}">${esc(label)}</label>${inner}${hint ? `<small class="mo-hint">${hint}</small>` : ""}</div>`;
     const stat = (k, v) => `<div class="mo-st"><small>${k}</small><b>${v}</b></div>`;
     const html = `<header class="mo-head"><div class="mo-ic">${esc((o.service_icon) || "📣")}</div><div class="mo-ht"><b>${esc(o.service_name_en)}${o.qty > 1 ? " × " + o.qty : ""}</b><span>${esc(o.order_no)} · ${esc(fmtDT(o.created_at))}</span></div>
-        <div class="mo-pills">${pill(o.status, ORD_L[o.status] || o.status)}${pill(o.pay_status, PAY_L[o.pay_status] || o.pay_status)}</div></header>
+        <div class="mo-pills">${pill(o.status, ORD_L[o.status] || o.status)}${pill(o.pay_status, o.pay_status === "verified" && o.kind !== "quote" && o.amount != null && Number(o.amount) === 0 ? "No charge" : (PAY_L[o.pay_status] || o.pay_status))}</div></header>
       <div class="mo-strip">${stat(quote ? "Price" : "Amount", quote ? "Not set" : esc(bdt(o.amount)))}${stat("Buyer", `<span class="mo-em">${esc(o.user_email || "—")}</span>`)}${o.coupon_code ? stat("Coupon", `${esc(o.coupon_code)} <span class="muted">−${esc(bdt(o.discount))}</span>`) : ""}${o.trx_id ? stat("bKash TrxID", `<span class="co-trx">${esc(o.trx_id)}</span> <button type="button" class="b b-ghost b-sm" data-copyv="${esc(o.trx_id)}" aria-label="Copy TrxID">⧉</button><span class="mo-sm">from ${esc(o.sender_msisdn || "")}</span>`) : ""}</div>
       <div class="mo-grid">
         <div class="mo-col">
