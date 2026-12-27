@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:42:00 GMT</lastBuildDate>
+    <item>
+      <title>তেল স্থির</title>
+      <link>https://www.voiceofstartup.bd/read/oil-steady</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/oil-steady</guid>
+      <pubDate>Sun, 27 Dec 2026 20:42:00 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে তাৎক্ষণিক সামরিক পদক্ষেপ বাতিল করার পরে, মধ্যপ্রাচ্যের সরবরাহে আরও বাধার বিষয়ে উদ্বেগ হ্রাস করার পরে বৃহস্পতিবার তেল সমতল স্থির হয়, যদিও বাজারটি এই বছর কমপক্ষে ৪০ শতাংশ লাভের পথে ছিল।</description>
+    </item>
     <item>
       <title>টোকিওতে মূল মুদ্রাস্ফীতি ডিসেম্বরে ত্বরান্বিত হয়</title>
       <link>https://www.voiceofstartup.bd/read/core-inflation-in-tokyo-accelerates-in-dec</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 13:49:00 GMT</pubDate>
       <category>মার্কেট ইনসাইট</category>
       <description>আন্তঃব্যাংক লেনদেনে ডলারের ভারিত গড় বিনিময় হার আগের দিনের ১২৪.৯১ টাকা থেকে বেড়ে আজ ১২৫.৩৪ টাকায় উঠেছে।</description>
-    </item>
-    <item>
-      <title>পাবনা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে শিক্ষকসহ বিভিন্ন পদে চাকরি, পদ ১৩</title>
-      <link>https://www.voiceofstartup.bd/read/post-my5uy7mbf5w</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my5uy7mbf5w</guid>
-      <pubDate>Sun, 27 Dec 2026 13:49:00 GMT</pubDate>
-      <category>সুযোগ ও কাজের তথ্য</category>
-      <description>পাবনা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে সাত ধরনের পদে ১৩ জন নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশিত হয়েছে।</description>
     </item>
   </channel>
 </rss>
