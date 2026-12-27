@@ -364,8 +364,11 @@
   const ago = (d) => { const m = Math.max(1, Math.round((Date.now() - new Date(d)) / 60000)); const nd = (n) => (UI().bnDigits ? UI().bnDigits(String(n)) : n); return m < 60 ? T(nd(m) + " মিনিট আগে", m + "m ago") : m < 1440 ? T(nd(Math.round(m / 60)) + " ঘণ্টা আগে", Math.round(m / 60) + "h ago") : T(nd(Math.round(m / 1440)) + " দিন আগে", Math.round(m / 1440) + "d ago"); };
   async function loadNotifs() {
     if (!user) { notif = { unread: 0, items: [], loaded: false }; return; }
-    try { const r = await rpcR("my_notifications", { p_limit: 60, p_news: true }); if (!r.error && r.data) { notif = { unread: r.data.unread || 0, items: r.data.items || [], loaded: true }; paintBell(); } } catch (e) {}
+    try { const r = await rpcR("my_notifications", { p_limit: 60, p_news: true }); if (!r.error && r.data) { notif = { unread: r.data.unread || 0, items: r.data.items || [], loaded: true }; paintBell(); try { sessionStorage.setItem(NK, JSON.stringify({ u: user.id, unread: notif.unread, items: notif.items.slice(0, 40) })); } catch (x) {} } } catch (e) {}
   }
+  /* the site is many pages: keep the last list for this tab so the bell opens at once on every page (a fresh copy loads behind it) */
+  const NK = "vosb-notif";
+  try { const c = user && JSON.parse(sessionStorage.getItem(NK) || "null"); if (c && c.u === user.id && Array.isArray(c.items)) notif = { unread: c.unread || 0, items: c.items, loaded: true }; } catch (e) {}
   function paintBell() { document.querySelectorAll("[data-bell]").forEach((b) => { const n = notif.unread; b.querySelector(".au-dot").textContent = n > 9 ? "9+" : String(n); b.querySelector(".au-dot").hidden = !n; b.setAttribute("aria-label", T("নোটিফিকেশন", "Notifications") + (n ? " (" + n + ")" : "")); }); }
   /* keep the bell fresh: new articles are pushed to phones every few minutes, so the bell re-checks when the tab comes back and every 2 minutes while it is open */
   let bellT = 0;
@@ -380,6 +383,10 @@
     const p = document.createElement("div"); p.id = "au-np"; p.className = "au-np"; p.setAttribute("role", "dialog"); p.setAttribute("aria-label", T("নোটিফিকেশন", "Notifications"));
     p.innerHTML = `<div class="au-np-bg" data-npclose></div><div class="au-np-box"><div class="au-np-h"><b>🔔 ${T("নোটিফিকেশন", "Notifications")}</b><span>${wasLoaded ? allBtn() : ""}<button type="button" class="au-npx" data-npclose aria-label="${T("বন্ধ", "Close")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span></div><div class="au-push" data-push-strip hidden></div><div class="au-np-l">${wasLoaded ? listHtml() : `<p class="au-ne">${T("লোড হচ্ছে…", "Loading…")}</p>`}</div></div>`;
     document.body.appendChild(p); document.addEventListener("keydown", npKey);
+    if (wasLoaded) {   // opened from the saved copy: refresh quietly and redraw only if something changed
+      const sig = () => notif.items.map((n) => n.id + (n.read_at ? "r" : "u")).join(",") + "|" + notif.unread, before = sig();
+      loadNotifs().then(() => { if (!p.isConnected || sig() === before) return; const l = p.querySelector(".au-np-l"); if (l) l.innerHTML = listHtml(); const sp = p.querySelector(".au-np-h > span"); if (sp && !sp.querySelector("[data-npall]")) sp.insertAdjacentHTML("afterbegin", allBtn()); }).catch(() => {});
+    }
     if (!wasLoaded) { await loadNotifs(); if (!p.isConnected) return; const l = p.querySelector(".au-np-l"); if (l) l.innerHTML = listHtml(); const sp = p.querySelector(".au-np-h > span"); if (sp) sp.insertAdjacentHTML("afterbegin", allBtn()); }
   }
   document.addEventListener("click", async (e) => {
@@ -447,5 +454,5 @@
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") ping(); });
   paint();
   if (user) { setTimeout(() => { ping(); loadNotifs(); try { if (!sessionStorage.getItem("vosb-prof")) { sessionStorage.setItem("vosb-prof", "1"); profile(); } } catch (e) { profile(); } }, 900); }
-  onChange((u) => { if (u) { loadNotifs(); profile(true); ping(); } else { notif = { unread: 0, items: [], loaded: false }; try { localStorage.removeItem(AVK); sessionStorage.removeItem("vosb-prof"); } catch (e) {} } });
+  onChange((u) => { if (u) { loadNotifs(); profile(true); ping(); } else { notif = { unread: 0, items: [], loaded: false }; try { sessionStorage.removeItem(NK); localStorage.removeItem(AVK); sessionStorage.removeItem("vosb-prof"); } catch (e) {} } });
 })();
