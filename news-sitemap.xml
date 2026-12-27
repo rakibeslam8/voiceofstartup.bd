@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/coinbase-says-a-bug-allowed-hackers-to-take-corporate-cash</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:10:00.315Z</news:publication_date>
+      <news:title>কয়েনবেস বলেছে যে একটি বাগ হ্যাকারদের কর্পোরেট নগদ নিতে অনুমতি দিয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/coinbase-says-a-bug-allowed-hackers-to-take-corporate-cash</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:10:00.315Z</news:publication_date>
+      <news:title>Coinbase says a bug allowed hackers to take corporate cash</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my5oipkmnh9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
+      <news:title>৪৬তম বিসিএস শিক্ষা ক্যাডারের ২৩৬ প্রভাষকের পদায়ন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5oipkmnh9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
+      <news:title>Recruitment of 236 Lecturers of 46th BCS Education Cadre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my5ok0e4kyr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
+      <news:title>ফ্যামিলি কার্ডে উপকারভোগী বাছাইয়ে ভুল ৩–৪ শতাংশ: সমাজকল্যাণসচিব</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my5ok0e4kyr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
+      <news:title>3-4 percent error in selection of beneficiaries in family cards: Social Welfare Secretary</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/old-age-allowance-rises-but-buys-9-less-than-five-years-ago-sanem</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
+      <news:title>বার্ধক্য ভাতা বেড়েছে, কিন্তু পাঁচ বছরের তুলনায় ৯% কম কিনেছে: SANEM</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/old-age-allowance-rises-but-buys-9-less-than-five-years-ago-sanem</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
+      <news:title>Old-age allowance rises, but buys 9% less than five years ago: SANEM</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my5mjxsiq71</loc>
     <news:news>
       <news:publication>
