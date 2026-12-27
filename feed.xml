@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <item>
+      <title>মুদ্রাস্ফীতি বার্ধক্য ভাতার প্রকৃত মূল্য ৩৫% কমিয়েছে, ৭০০ টাকা এখন মূল্য ৪৫৩ টাকা: সানেম</title>
+      <link>https://www.voiceofstartup.bd/read/inflation-cuts-old-age-allowance-s-real-value-by-35-tk700-now-worth-tk</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/inflation-cuts-old-age-allowance-s-real-value-by-35-tk700-now-worth-tk</guid>
+      <pubDate>Sun, 27 Dec 2026 19:03:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিশেষজ্ঞরা মুদ্রাস্ফীতি-সংযুক্ত সুবিধা, আরও ভালো লক্ষ্য নির্ধারণ এবং সমন্বিত সামাজিক সুরক্ষার আহ্বান জানিয়েছেন।</description>
+    </item>
     <item>
       <title>আমদানি-রপ্তানিতে নতুন নিবন্ধনব্যবস্থা আসছে</title>
       <link>https://www.voiceofstartup.bd/read/post-my65nzqg2l9</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 11:49:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>গবেষণায় দেখা গেছে, প্রতিটি পরিবারের খাদ্যবাজেটে গড়ে মাসিক ঘাটতি ৮,০৩০ টাকা। সবচেয়ে দরিদ্র পরিবারগুলোর খাদ্য গ্রহণ সুপারিশকৃত মাত্রার অনেক নিচে।</description>
-    </item>
-    <item>
-      <title>ধারণক্ষমতার ৮২ শতাংশই এফসিএল কনটেইনার, দ্রুত ডেলিভারির আহ্বান চেম্বারের</title>
-      <link>https://www.voiceofstartup.bd/read/post-my5ruaxw1bv</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my5ruaxw1bv</guid>
-      <pubDate>Sun, 27 Dec 2026 11:49:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>চট্টগ্রাম বন্দরের ইয়ার্ডে কনটেইনার ধারণক্ষমতার প্রায় ৮২ শতাংশ জায়গা দখল করে আছে ডেলিভারি না নেওয়া এফসিএল কনটেইনার। এতে বন্দরের স্বাভাবিক...</description>
     </item>
   </channel>
 </rss>

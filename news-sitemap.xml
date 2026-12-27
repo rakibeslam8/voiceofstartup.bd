@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/inflation-cuts-old-age-allowance-s-real-value-by-35-tk700-now-worth-tk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:03:00.388Z</news:publication_date>
+      <news:title>মুদ্রাস্ফীতি বার্ধক্য ভাতার প্রকৃত মূল্য ৩৫% কমিয়েছে, ৭০০ টাকা এখন মূল্য ৪৫৩ টাকা: সানেম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/inflation-cuts-old-age-allowance-s-real-value-by-35-tk700-now-worth-tk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:03:00.388Z</news:publication_date>
+      <news:title>Inflation cuts old age allowance&#39;s real value by 35%, Tk700 now worth Tk453: Sanem</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my65nzqg2l9</loc>
     <news:news>
       <news:publication>
