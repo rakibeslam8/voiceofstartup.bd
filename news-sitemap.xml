@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/firm-dollar-keeps-gold-under-pressure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:36:04.055Z</news:publication_date>
+      <news:title>দৃঢ় ডলার স্বর্ণকে চাপে রাখে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/firm-dollar-keeps-gold-under-pressure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:36:04.055Z</news:publication_date>
+      <news:title>Firm dollar keeps gold under pressure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/china-plans-to-boost-spending-next-year-to-prop-up-economy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:35:03.998Z</news:publication_date>
+      <news:title>চীন আগামী বছর অর্থনীতিকে চাঙ্গা করতে ব্যয় বাড়ানোর পরিকল্পনা করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/china-plans-to-boost-spending-next-year-to-prop-up-economy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:35:03.998Z</news:publication_date>
+      <news:title>China plans to boost spending next year to prop up economy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/us-bank-regulators-shelve-long-awaited-liquidity-rules</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:33:06.152Z</news:publication_date>
+      <news:title>ইউএস ব্যাঙ্ক নিয়ন্ত্রকেরা দীর্ঘ প্রতীক্ষিত তারল্য বিধি বাতিল করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-bank-regulators-shelve-long-awaited-liquidity-rules</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:33:06.152Z</news:publication_date>
+      <news:title>US bank regulators shelve long-awaited liquidity rules</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/rehab-fair-draws-crowds-but-buyers-stay-cautious</loc>
     <news:news>
       <news:publication>
