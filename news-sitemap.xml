@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-eases-rules-to-help-banks-clean-up-books</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:02:07.743Z</news:publication_date>
+      <news:title>BB ব্যাঙ্কগুলিকে বই পরিষ্কার করতে সাহায্য করার জন্য নিয়মগুলি সহজ করে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-eases-rules-to-help-banks-clean-up-books</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:02:07.743Z</news:publication_date>
+      <news:title>BB eases rules to help banks clean up books</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/samsung-s-new-gaming-display-to-push-oled-refresh-rates-beyond-1-000hz</loc>
     <news:news>
       <news:publication>

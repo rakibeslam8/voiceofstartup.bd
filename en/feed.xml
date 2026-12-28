@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:02:07 GMT</lastBuildDate>
+    <item>
+      <title>BB eases rules to help banks clean up books</title>
+      <link>https://www.voiceofstartup.bd/en/read/bb-eases-rules-to-help-banks-clean-up-books</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bb-eases-rules-to-help-banks-clean-up-books</guid>
+      <pubDate>Mon, 28 Dec 2026 21:02:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>With heavy defaults continuing to hurt the country’s image and rating, the Bangladesh Bank (BB) has eased a loan write-off rule to cut bad loans and help commercial lenders clean up their balance sheets before the year ends.</description>
+    </item>
     <item>
       <title>Samsung&#39;s new gaming display to push OLED refresh rates beyond 1,000Hz: report</title>
       <link>https://www.voiceofstartup.bd/en/read/samsung-s-new-gaming-display-to-push-oled-refresh-rates-beyond-1-000hz</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 11:06:07 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The stock market&#39;s IPO drought of more than two and a half years is set to end, as the Bangladesh Securities and Exchange Commission (BSEC) has approved initial public offerings (IPOs) of three companies.</description>
-    </item>
-    <item>
-      <title>BSEC approves IPOs of Confidence Power, Alliance Finance, Brain Station</title>
-      <link>https://www.voiceofstartup.bd/en/read/bsec-approves-ipos-of-confidence-power-alliance-finance-brain-station</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bsec-approves-ipos-of-confidence-power-alliance-finance-brain-station</guid>
-      <pubDate>Mon, 28 Dec 2026 11:05:09 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Confidence Power and Energy seeks Tk400 crore through book-building, while Alliance Finance and Brain Station plan to raise Tk34.65 crore and Tk5 crore, respectively.</description>
     </item>
   </channel>
 </rss>

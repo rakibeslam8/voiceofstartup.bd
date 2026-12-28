@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:02:07 GMT</lastBuildDate>
+    <item>
+      <title>BB ব্যাঙ্কগুলিকে বই পরিষ্কার করতে সাহায্য করার জন্য নিয়মগুলি সহজ করে৷</title>
+      <link>https://www.voiceofstartup.bd/read/bb-eases-rules-to-help-banks-clean-up-books</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bb-eases-rules-to-help-banks-clean-up-books</guid>
+      <pubDate>Mon, 28 Dec 2026 21:02:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>দেশের ভাবমূর্তি এবং রেটিংকে ক্রমাগত ক্ষতিগ্রস্ত করার কারণে, বাংলাদেশ ব্যাংক (বিবি) খারাপ ঋণ কমাতে এবং বাণিজ্যিক ঋণদাতাদের বছর শেষ হওয়ার আগে তাদের ব্যালেন্স শীট পরিষ্কার করতে সহায়তা করার জন্য একটি ঋণ বাতিল করার নিয়ম শিথিল করেছে।</description>
+    </item>
     <item>
       <title>১,০০০ হার্টজ ছাড়াচ্ছে স্যামসাংয়ের নতুন গেমিং ডিসপ্লে, OLED-এ প্রথম</title>
       <link>https://www.voiceofstartup.bd/read/samsung-s-new-gaming-display-to-push-oled-refresh-rates-beyond-1-000hz</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 11:06:07 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>দীর্ঘ আড়াই বছরের বেশি সময়ের আইপিও খরা কাটতে যাচ্ছে দেশের শেয়ারবাজারে। নতুন করে তিনটি কোম্পানির প্রাথমিক গণপ্রস্তাব বা আইপিও...</description>
-    </item>
-    <item>
-      <title>কনফিডেন্স পাওয়ার, অ্যালায়েন্স ফাইন্যান্স ও ব্রেইন স্টেশনের আইপিও অনুমোদন বিএসইসির</title>
-      <link>https://www.voiceofstartup.bd/read/bsec-approves-ipos-of-confidence-power-alliance-finance-brain-station</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bsec-approves-ipos-of-confidence-power-alliance-finance-brain-station</guid>
-      <pubDate>Mon, 28 Dec 2026 11:05:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বুক-বিল্ডিংয়ের মাধ্যমে কনফিডেন্স পাওয়ার অ্যান্ড এনার্জি ৪০০ কোটি টাকা তুলতে চায়; অ্যালায়েন্স ফাইন্যান্স ও ব্রেইন স্টেশন তুলতে চায় যথাক্রমে ৩৪ কোটি ৬৫ লাখ ও ৫ কোটি টাকা।</description>
     </item>
   </channel>
 </rss>
