@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/singapore-charges-megaspeed-with-financial-crimes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
+      <news:title>সিঙ্গাপুর মেগাস্পিডকে আর্থিক অপরাধের জন্য অভিযুক্ত করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/singapore-charges-megaspeed-with-financial-crimes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
+      <news:title>Singapore charges Megaspeed with financial crimes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
+      <news:title>চীনের চিপ অ্যাক্সেস রোধে মার্কিন বিল হিসাবে স্টক দ্বিধাগ্রস্ত ছায়া ফেলেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
+      <news:title>Stocks hesitant as US bill to curb China&#39;s chip access casts shadow</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/tech-firms-turn-to-high-seas-to-set-up-data-centers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:38:00.219Z</news:publication_date>
+      <news:title>প্রযুক্তি সংস্থাগুলি ডেটা সেন্টার স্থাপনের জন্য উচ্চ সমুদ্রের দিকে ফিরে যায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tech-firms-turn-to-high-seas-to-set-up-data-centers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:38:00.219Z</news:publication_date>
+      <news:title>Tech firms turn to high seas to set up data centers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</loc>
     <news:news>
       <news:publication>
