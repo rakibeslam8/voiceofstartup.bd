@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/brac-university-computer-club-holds-national-innovation-challenge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:06:00.375Z</news:publication_date>
+      <news:title>ব্র্যাক ইউনিভার্সিটি কম্পিউটার ক্লাব জাতীয় উদ্ভাবন চ্যালেঞ্জ ধারণ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brac-university-computer-club-holds-national-innovation-challenge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:06:00.375Z</news:publication_date>
+      <news:title>BRAC University computer club holds national innovation challenge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my6zphw1haj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:06:00.375Z</news:publication_date>
+      <news:title>জীবন বীমা করপোরেশনে বেতন–ভাতা ও বোনাস নিয়মে পরিবর্তন, পরিবর্তনগুলো কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my6zphw1haj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:06:00.375Z</news:publication_date>
+      <news:title>Changes in salary and bonus rules in Life Insurance Corporation, what are the changes?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my6ylpslr5q</loc>
     <news:news>
       <news:publication>
@@ -3364,28 +3408,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T08:35:00.268Z</news:publication_date>
       <news:title>Why does the deepest sleep come in the morning, and how can you beat it?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bab-to-hold-first-chairman-election-in-33-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T08:10:00.178Z</news:publication_date>
-      <news:title>৩৩ বছরে প্রথমবার চেয়ারম্যান পদে ভোটে যাচ্ছে বিএবি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bab-to-hold-first-chairman-election-in-33-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T08:10:00.178Z</news:publication_date>
-      <news:title>BAB to hold first chairman election in 33 years</news:title>
     </news:news>
   </url>
 </urlset>
