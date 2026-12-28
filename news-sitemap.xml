@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/elon-musk-s-wealth-increased-the-most-in-2026-how-much-did-it-increase</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:32:07.459Z</news:publication_date>
+      <news:title>২০২৬ সালে ইলন মাস্কের সম্পদ সবচেয়ে বেশি বেড়েছে, বাড়ল কত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/elon-musk-s-wealth-increased-the-most-in-2026-how-much-did-it-increase</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:32:07.459Z</news:publication_date>
+      <news:title>Elon Musk&#39;s wealth increased the most in 2026, how much did it increase?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge</loc>
     <news:news>
       <news:publication>
@@ -3540,50 +3562,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T17:35:06.109Z</news:publication_date>
       <news:title>Experts urge shift to responsible pesticide use</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-asia-offers-8-5-home-loan-takeover-rate-at-rehab-fair</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:34:03.654Z</news:publication_date>
-      <news:title>রিহ্যাব ফেয়ারে ৮.৫ শতাংশ সুদে হোম লোন টেকওভার সুবিধা দিচ্ছে ব্যাংক এশিয়া</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-offers-8-5-home-loan-takeover-rate-at-rehab-fair</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:34:03.654Z</news:publication_date>
-      <news:title>Bank Asia offers 8.5% home loan takeover rate at REHAB Fair</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/india-summons-samsung-executives-over-alleged-tv-tax-evasion</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:33:03.577Z</news:publication_date>
-      <news:title>টিভির কর ফাঁকির অভিযোগে স্যামসাংয়ের শীর্ষ নির্বাহীদের তলব করেছে ভারত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/india-summons-samsung-executives-over-alleged-tv-tax-evasion</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:33:03.577Z</news:publication_date>
-      <news:title>India summons Samsung executives over alleged TV tax evasion</news:title>
     </news:news>
   </url>
 </urlset>
