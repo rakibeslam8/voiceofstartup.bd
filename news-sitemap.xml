@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cash-dollar-sells-for-tk131-80-on-open-market-tk6-40-above-bank-rate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:32:05.610Z</news:publication_date>
+      <news:title>নগদ ডলার খোলা বাজারে ১৩১.৮০ টাকায় বিক্রি হয়, ব্যাংক রেট ৬.৪০ টাকা বেশি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cash-dollar-sells-for-tk131-80-on-open-market-tk6-40-above-bank-rate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:32:05.610Z</news:publication_date>
+      <news:title>Cash dollar sells for Tk131.80 on open market, Tk6.40 above bank rate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/former-openai-anthropic-researchers-detail-effort-to-lower-safety-stan</loc>
     <news:news>
       <news:publication>
