@@ -3542,26 +3542,4 @@
       <news:title>135,000 apply for 4,800 places in freelancing training programme</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/five-surprising-ways-to-use-amazon-s-ring-cameras-beyond-home-security</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T15:33:03.642Z</news:publication_date>
-      <news:title>বাড়ির নিরাপত্তার বাইরেও অ্যামাজনের রিং ক্যামেরার পাঁচ বিস্ময়কর ব্যবহার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/five-surprising-ways-to-use-amazon-s-ring-cameras-beyond-home-security</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T15:33:03.642Z</news:publication_date>
-      <news:title>Five surprising ways to use Amazon&#39;s Ring cameras beyond home security: report</news:title>
-    </news:news>
-  </url>
 </urlset>
