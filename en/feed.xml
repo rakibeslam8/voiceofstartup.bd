@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:34:00 GMT</lastBuildDate>
+    <item>
+      <title>Hackers breached Samsung Electronics&#39; systems by infiltrating vendor, MP says</title>
+      <link>https://www.voiceofstartup.bd/en/read/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp</guid>
+      <pubDate>Mon, 28 Dec 2026 02:34:00 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Member of Parliament Kim Hyung-yun said hackers are increasingly targeting companies that do business with major conglomerates to bypass the bigger companies&#39; security safeguards.</description>
+    </item>
     <item>
       <title>World’s second-largest zipper maker SBS begins export from Mirsarai factory</title>
       <link>https://www.voiceofstartup.bd/en/read/world-s-second-largest-zipper-maker-sbs-begins-export-from-mirsarai-fa</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 14:48:00 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>AI chatbots frequently abandon initially safe medical advice when users challenge their recommendations, according to a study published in the journal Science.</description>
-    </item>
-    <item>
-      <title>TETON&#39;s portable ECG secures two APICTA awards in Jakarta</title>
-      <link>https://www.voiceofstartup.bd/en/read/teton-s-portable-ecg-secures-two-apicta-awards-in-jakarta</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/teton-s-portable-ecg-secures-two-apicta-awards-in-jakarta</guid>
-      <pubDate>Sun, 27 Dec 2026 14:48:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>A portable electrocardiogram (ECG) device developed by Dhaka-based technology company TETON has won champion titles in two categories at the 2026 Asia Pacific ICT Alliance (APICTA) Awards in Jakarta, Indonesia.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:34:00.247Z</news:publication_date>
+      <news:title>হ্যাকাররা বিক্রেতার অনুপ্রবেশ করে স্যামসাং ইলেকট্রনিক্সের সিস্টেম লঙ্ঘন করেছে, এমপি বলেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:34:00.247Z</news:publication_date>
+      <news:title>Hackers breached Samsung Electronics&#39; systems by infiltrating vendor, MP says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/world-s-second-largest-zipper-maker-sbs-begins-export-from-mirsarai-fa</loc>
     <news:news>
       <news:publication>
@@ -3276,72 +3298,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T03:06:00.427Z</news:publication_date>
       <news:title>Aarong hiring e-commerce assistants, no experience required; apply by January 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my3t2qco184</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:35:00.130Z</news:publication_date>
-      <news:title>ওয়ালটনে জব সার্কুলার, ভাতা-বিমাসহ রয়েছে প্রভিডেন্ট ফান্ড</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my3t2qco184</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:35:00.130Z</news:publication_date>
-      <news:title>Walton seeks Business Coordinator to Director; provident fund, insurance and allowances offered</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my3t07ilb1w</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:35:00.130Z</news:publication_date>
-      <news:title>বুধ গ্রহে কি সত্যিই প্রাণের উপস্থিতি থাকা সম্ভব</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my3t07ilb1w</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:35:00.130Z</news:publication_date>
-      <news:title>Could there really be life on Mercury?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my3t1ej3jeg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:35:00.130Z</news:publication_date>
-      <news:title>প্রশ্নবিদ্ধ কার্যক্রম থেকে বেরিয়ে আসতে পারবে কি বিএবি, আজ নির্বাচন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my3t1ej3jeg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:35:00.130Z</news:publication_date>
-      <news:title>BAB votes today: can the association shake off its questionable record?</news:title>
     </news:news>
   </url>
 </urlset>
