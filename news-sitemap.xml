@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/former-openai-anthropic-researchers-detail-effort-to-lower-safety-stan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:02:08.345Z</news:publication_date>
+      <news:title>প্রাক্তন ওপেনএআই, নৃতাত্ত্বিক গবেষকরা নিরাপত্তার মান কমানোর বিস্তারিত প্রচেষ্টা, আদালতের নথিগুলি দেখায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/former-openai-anthropic-researchers-detail-effort-to-lower-safety-stan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:02:08.345Z</news:publication_date>
+      <news:title>Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/elon-musk-s-wealth-increased-the-most-in-2026-how-much-did-it-increase</loc>
     <news:news>
       <news:publication>
