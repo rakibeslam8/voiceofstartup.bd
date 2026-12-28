@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/aci-declares-20-dividend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:04:03.880Z</news:publication_date>
+      <news:title>ACI ২০% লভ্যাংশ ঘোষণা করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/aci-declares-20-dividend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:04:03.880Z</news:publication_date>
+      <news:title>ACI declares 20% dividend</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/sbac-bank-opens-15-new-agent-banking-outlets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:03:03.026Z</news:publication_date>
+      <news:title>SBAC ব্যাংক ১৫টি নতুন এজেন্ট ব্যাংকিং আউটলেট খুলেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sbac-bank-opens-15-new-agent-banking-outlets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:03:03.026Z</news:publication_date>
+      <news:title>SBAC Bank opens 15 new agent banking outlets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/city-bank-friendship-partner-to-bring-healthcare-to-remote-char-commun</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:02:06.460Z</news:publication_date>
+      <news:title>সিটি ব্যাংক, প্রত্যন্ত চর সম্প্রদায়ের স্বাস্থ্যসেবা নিয়ে আসার জন্য বন্ধুত্বের অংশীদার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/city-bank-friendship-partner-to-bring-healthcare-to-remote-char-commun</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:02:06.460Z</news:publication_date>
+      <news:title>City Bank, Friendship partner to bring healthcare to remote char communities</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/rising-wages-fail-to-ease-food-worries-pprc-survey-finds</loc>
     <news:news>
       <news:publication>
