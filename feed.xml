@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:39:00 GMT</lastBuildDate>
+    <item>
+      <title>আয়ের সঙ্গে জীবনযাত্রার মিল আছে কি না, যে ৮টি বিষয় দেখেন কর কর্মকর্তারা</title>
+      <link>https://www.voiceofstartup.bd/read/post-my6nydxscqk</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my6nydxscqk</guid>
+      <pubDate>Mon, 28 Dec 2026 02:39:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ভুল তথ্য দিয়েছেন কি না, কর ঠিকমতো দিয়েছেন কি না, তা যাচাই–বাছাই করতে এক লাখ করদাতার রিটার্ন নিরীক্ষার উদ্যোগ নিয়েছে এনবিআর।</description>
+    </item>
     <item>
       <title>হ্যাকাররা বিক্রেতার অনুপ্রবেশ করে স্যামসাং ইলেকট্রনিক্সের সিস্টেম লঙ্ঘন করেছে, এমপি বলেছেন</title>
       <link>https://www.voiceofstartup.bd/read/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 14:48:00 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>ব্লকচেইন অ্যান্ড এআই অলিম্পিয়াড বাংলাদেশ (বিসিওএলবিডি) হংকংয়ে অনুষ্ঠিত ইমার্জিং টেকনোলজিস অলিম্পিয়াড (ইটিও) ২০২৬-সহ জাতীয় ও আন্তর্জাতিক প্রতিযোগিতায় সাফল্যের জন্য তরুণ উদ্ভাবকদের সম্মাননা দিয়েছে।</description>
-    </item>
-    <item>
-      <title>চাপের মুখে নিরাপদ চিকিৎসা পরামর্শ থেকে সরে আসে এআই চ্যাটবট: গবেষণা</title>
-      <link>https://www.voiceofstartup.bd/read/ai-chatbots-abandon-safe-medical-advice-under-pressure-research</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-chatbots-abandon-safe-medical-advice-under-pressure-research</guid>
-      <pubDate>Sun, 27 Dec 2026 14:48:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>ব্যবহারকারীরা সুপারিশ নিয়ে প্রশ্ন তুললে এআই চ্যাটবট প্রায়ই শুরুতে দেওয়া নিরাপদ চিকিৎসা পরামর্শ থেকে সরে আসে বলে জার্নাল সায়েন্সে প্রকাশিত এক গবেষণায় উঠে এসেছে।</description>
     </item>
   </channel>
 </rss>

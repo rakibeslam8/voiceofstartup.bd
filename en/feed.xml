@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:39:00 GMT</lastBuildDate>
+    <item>
+      <title>8 things tax officials look at whether income matches lifestyle or not</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-my6nydxscqk</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my6nydxscqk</guid>
+      <pubDate>Mon, 28 Dec 2026 02:39:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>NBR has taken the initiative to audit the returns of one lakh taxpayers to check whether they have given wrong information or not, whether they have paid tax correctly or not.</description>
+    </item>
     <item>
       <title>Hackers breached Samsung Electronics&#39; systems by infiltrating vendor, MP says</title>
       <link>https://www.voiceofstartup.bd/en/read/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 14:48:00 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>The Blockchain and AI Olympiad Bangladesh (BCOLBD) has honoured young innovators for their achievements in national and international competitions, including the Emerging Technologies Olympiad (ETO) 2026 in Hong Kong.</description>
-    </item>
-    <item>
-      <title>AI chatbots abandon safe medical advice under pressure: research</title>
-      <link>https://www.voiceofstartup.bd/en/read/ai-chatbots-abandon-safe-medical-advice-under-pressure-research</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ai-chatbots-abandon-safe-medical-advice-under-pressure-research</guid>
-      <pubDate>Sun, 27 Dec 2026 14:48:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>AI chatbots frequently abandon initially safe medical advice when users challenge their recommendations, according to a study published in the journal Science.</description>
     </item>
   </channel>
 </rss>
