@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/what-trump-s-decision-means-for-us-restrictions-on-china-s-access-to-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:02:06.974Z</news:publication_date>
+      <news:title>এআই চিপগুলিতে চীনের অ্যাক্সেসের উপর মার্কিন নিষেধাজ্ঞার জন্য ট্রাম্পের সিদ্ধান্তের অর্থ কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/what-trump-s-decision-means-for-us-restrictions-on-china-s-access-to-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:02:06.974Z</news:publication_date>
+      <news:title>What Trump&#39;s decision means for US restrictions on China&#39;s access to AI chips</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cash-dollar-sells-for-tk131-80-on-open-market-tk6-40-above-bank-rate</loc>
     <news:news>
       <news:publication>
