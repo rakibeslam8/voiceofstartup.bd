@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/even-economic-firefighting-requires-a-playbook</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:03:05.440Z</news:publication_date>
+      <news:title>এমনকি অর্থনৈতিক অগ্নিনির্বাপণের জন্য একটি প্লেবুক প্রয়োজন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/even-economic-firefighting-requires-a-playbook</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:03:05.440Z</news:publication_date>
+      <news:title>Even economic firefighting requires a playbook</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/china-s-banks-to-boost-cybersecurity-spending-amid-ai-hacking-fears</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:02:07.947Z</news:publication_date>
+      <news:title>এআই হ্যাকিংয়ের আশঙ্কার মধ্যে সাইবার নিরাপত্তা ব্যয় বাড়াতে চায় চীনের ব্যাংকগুলো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/china-s-banks-to-boost-cybersecurity-spending-amid-ai-hacking-fears</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:02:07.947Z</news:publication_date>
+      <news:title>China’s banks to boost cybersecurity spending amid AI hacking fears</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/political-tensions-hit-vegetable-growers-in-the-southwest</loc>
     <news:news>
       <news:publication>
