@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shane-ingram-takes-helm-of-radisson-blu-hotels-in-dhaka-chattogram</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:34:00.172Z</news:publication_date>
+      <news:title>শেন ইনগ্রাম ঢাকা, চট্টগ্রামে রেডিসন ব্লু হোটেলের হাল ধরেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shane-ingram-takes-helm-of-radisson-blu-hotels-in-dhaka-chattogram</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:34:00.172Z</news:publication_date>
+      <news:title>Shane Ingram takes helm of Radisson Blu hotels in Dhaka, Chattogram</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my6s7fylkon</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:34:00.172Z</news:publication_date>
+      <news:title>নিটল-নিলয় গ্রুপে চাকরি পেতে আজই আবেদন করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my6s7fylkon</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:34:00.172Z</news:publication_date>
+      <news:title>Apply today to get a job at Nitl-Niloy Group</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/singapore-charges-5-people-7-firms-over-illegal-nvidia-chip-transfer</loc>
     <news:news>
       <news:publication>
@@ -3342,50 +3386,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T05:05:00.231Z</news:publication_date>
       <news:title>How did hippos cross the sea from Africa to Madagascar? A mystery persists</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/can-banks-undo-decades-of-corporate-lending-dominance-in-a-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T04:35:00.284Z</news:publication_date>
-      <news:title>এক বছরে কি কর্পোরেট ঋণের কয়েক দশকের আধিপত্য ভাঙতে পারবে ব্যাংকগুলো?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/can-banks-undo-decades-of-corporate-lending-dominance-in-a-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T04:35:00.284Z</news:publication_date>
-      <news:title>Can banks undo decades of corporate lending dominance in a year?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my3xbqahxvo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T04:35:00.284Z</news:publication_date>
-      <news:title>নিয়োগ দেবে ব্যাংক এশিয়া, অনলাইনে আজই আবেদন করুন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my3xbqahxvo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T04:35:00.284Z</news:publication_date>
-      <news:title>Bank Asia recruiting for agent banking role; apply online by Jan 3</news:title>
     </news:news>
   </url>
 </urlset>
