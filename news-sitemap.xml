@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/attacks-on-branches-threaten-borrowers-financial-security-says-grameen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:03:03.374Z</news:publication_date>
+      <news:title>গ্রামীণ ব্যাঙ্ক বলছে, শাখাগুলিতে হামলা ঋণগ্রহীতাদের আর্থিক নিরাপত্তাকে হুমকির মুখে ফেলে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/attacks-on-branches-threaten-borrowers-financial-security-says-grameen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:03:03.374Z</news:publication_date>
+      <news:title>Attacks on branches threaten borrowers&#39; financial security, says Grameen Bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/interest-in-buying-flat-plots-has-increased-how-much-sales-are-expecte</loc>
     <news:news>
       <news:publication>
@@ -3518,28 +3540,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T14:05:12.513Z</news:publication_date>
       <news:title>Import-export via Benapole to remain suspended for two days</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/there-is-an-opportunity-to-sit-for-the-exam-but-antu-is-afraid-of-the</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T14:03:11.256Z</news:publication_date>
-      <news:title>পরীক্ষায় বসার সুযোগ মিলছে, তবু মামলার আতঙ্কে অন্তু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/there-is-an-opportunity-to-sit-for-the-exam-but-antu-is-afraid-of-the</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T14:03:11.256Z</news:publication_date>
-      <news:title>Allowed to sit exams, but Antu still fears the lawsuit</news:title>
     </news:news>
   </url>
 </urlset>

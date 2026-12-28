@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:33:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:03:03 GMT</lastBuildDate>
+    <item>
+      <title>গ্রামীণ ব্যাঙ্ক বলছে, শাখাগুলিতে হামলা ঋণগ্রহীতাদের আর্থিক নিরাপত্তাকে হুমকির মুখে ফেলে৷</title>
+      <link>https://www.voiceofstartup.bd/read/attacks-on-branches-threaten-borrowers-financial-security-says-grameen</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/attacks-on-branches-threaten-borrowers-financial-security-says-grameen</guid>
+      <pubDate>Mon, 28 Dec 2026 14:03:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ময়মনসিংহে গ্রামীণ ব্যাংকের তিনটি শাখায় হামলার ফলে অবকাঠামো এবং গুরুত্বপূর্ণ নথিপত্র ক্ষতিগ্রস্ত হয়েছে, যা আর্থিক সহায়তার জন্য প্রতিষ্ঠানের ওপর নির্ভরশীল লাখ লাখ দরিদ্র মানুষের জীবিকা নিয়ে উদ্বেগ তৈরি করেছে।</description>
+    </item>
     <item>
       <title>ফ্ল্যাট–প্লট কিনতে আগ্রহ বেড়েছে, কত বেচাকেনার আশা করছেন আবাসন ব্যবসায়ীরা</title>
       <link>https://www.voiceofstartup.bd/read/interest-in-buying-flat-plots-has-increased-how-much-sales-are-expecte</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 08:06:00 GMT</pubDate>
       <category>ফান্ডিং ও প্রতিযোগিতা</category>
       <description>ব্র্যাক ইউনিভার্সিটি কম্পিউটার ক্লাবের আয়োজনে ‘এইথারমাইন্ড ২০২৬’ জাতীয় উদ্ভাবন চ্যালেঞ্জে প্রায় ২ হাজার অংশগ্রহণকারী যোগ দিয়েছেন।</description>
-    </item>
-    <item>
-      <title>জীবন বীমা করপোরেশনে বেতন–ভাতা ও বোনাস নিয়মে পরিবর্তন, পরিবর্তনগুলো কী</title>
-      <link>https://www.voiceofstartup.bd/read/post-my6zphw1haj</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my6zphw1haj</guid>
-      <pubDate>Mon, 28 Dec 2026 08:06:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সম্প্রতি জীবন বীমা করপোরেশনের জারি করা এক প্রজ্ঞাপনে এসব পরিবর্তনের কথা জানানো হয়েছে।</description>
     </item>
   </channel>
 </rss>
