@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/political-tensions-hit-vegetable-growers-in-the-southwest</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:35:07.127Z</news:publication_date>
+      <news:title>রাজনৈতিক উত্তেজনা দক্ষিণ-পশ্চিমাঞ্চলের সবজি চাষিদের ক্ষতি করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/political-tensions-hit-vegetable-growers-in-the-southwest</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:35:07.127Z</news:publication_date>
+      <news:title>Political tensions hit vegetable growers in the southwest</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/women-hold-just-14-of-farmland-rights</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:32:05.041Z</news:publication_date>
+      <news:title>নারীদের আছে মাত্র ১৪% কৃষিজমির অধিকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/women-hold-just-14-of-farmland-rights</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:32:05.041Z</news:publication_date>
+      <news:title>Women hold just 14% of farmland rights</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bb-eases-rules-to-help-banks-clean-up-books</loc>
     <news:news>
       <news:publication>
