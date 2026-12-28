@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:32:05 GMT</lastBuildDate>
+    <item>
+      <title>Samsung&#39;s new gaming display to push OLED refresh rates beyond 1,000Hz: report</title>
+      <link>https://www.voiceofstartup.bd/en/read/samsung-s-new-gaming-display-to-push-oled-refresh-rates-beyond-1-000hz</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/samsung-s-new-gaming-display-to-push-oled-refresh-rates-beyond-1-000hz</guid>
+      <pubDate>Mon, 28 Dec 2026 20:32:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Samsung&#39;s new gaming display to push OLED refresh rates beyond 1,000Hz: report</description>
+    </item>
     <item>
       <title>What Trump&#39;s decision means for US restrictions on China&#39;s access to AI chips</title>
       <link>https://www.voiceofstartup.bd/en/read/what-trump-s-decision-means-for-us-restrictions-on-china-s-access-to-a</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 11:05:09 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Confidence Power and Energy seeks Tk400 crore through book-building, while Alliance Finance and Brain Station plan to raise Tk34.65 crore and Tk5 crore, respectively.</description>
-    </item>
-    <item>
-      <title>A photo&#39;s birth certificate: what Content Credentials tell you, and what they don&#39;t</title>
-      <link>https://www.voiceofstartup.bd/en/read/photo-birth-certificate-what-content-credentials-say-what-they-don-t-s</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/photo-birth-certificate-what-content-credentials-say-what-they-don-t-s</guid>
-      <pubDate>Mon, 28 Dec 2026 11:04:04 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Tutorial: Part 80</description>
     </item>
   </channel>
 </rss>
