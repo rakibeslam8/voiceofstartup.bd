@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/which-type-of-smartphone-touchscreen-is-more-effective</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:33:08.012Z</news:publication_date>
+      <news:title>স্মার্টফোনের কোন ধরনের টাচস্ক্রিন বেশি কার্যকর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/which-type-of-smartphone-touchscreen-is-more-effective</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:33:08.012Z</news:publication_date>
+      <news:title>Which type of smartphone touchscreen is more effective?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/adequate-stocks-of-daily-commodities-during-ramadan-coordinated-initia</loc>
     <news:news>
       <news:publication>
@@ -3408,50 +3430,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T09:39:00.487Z</news:publication_date>
       <news:title>Al-Hazis Perfumes opens first outlet in Bangladesh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/amcham-brings-back-business-awards-after-20-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:34:00.373Z</news:publication_date>
-      <news:title>২০ বছর পর ফিরছে অ্যামচেম বিজনেস অ্যাওয়ার্ড</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/amcham-brings-back-business-awards-after-20-years</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:34:00.373Z</news:publication_date>
-      <news:title>AmCham brings back business awards after 20 years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my480bpuad4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:34:00.373Z</news:publication_date>
-      <news:title>দুই দশক পর আবার অ্যামচেম বিজনেস অ্যাওয়ার্ড, পাঁচ শ্রেণিতে পুরস্কার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my480bpuad4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:34:00.373Z</news:publication_date>
-      <news:title>AmCham revives Business Award after two decades, with five categories</news:title>
     </news:news>
   </url>
 </urlset>
