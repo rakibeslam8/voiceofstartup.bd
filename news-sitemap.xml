@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my6vdx91rpm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:07:00.206Z</news:publication_date>
+      <news:title>বিয়ে ঠিক হলে কি মেয়েদের ত্বক সত্যিই ‘গ্লো’ করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my6vdx91rpm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:07:00.206Z</news:publication_date>
+      <news:title>Does the skin of girls really &#39;glow&#39; if the marriage is right?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/housing-fair-exposes-widening-gap-between-buyers-budgets-and-flat-pric</loc>
     <news:news>
       <news:publication>
