@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:33:00 GMT</lastBuildDate>
+    <item>
+      <title>Google rolls out Gemini safeguards to curb cryptography risks</title>
+      <link>https://www.voiceofstartup.bd/en/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</guid>
+      <pubDate>Mon, 28 Dec 2026 03:33:00 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Google rolls out Gemini safeguards to curb cryptography risks</description>
+    </item>
     <item>
       <title>First from Buet to Foreign Cadre: The Story of Noor Alam Dipoo&#39;s Silent Struggle</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my6oyg8r73x</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 15:36:00 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>Aula&#39;s G7, G7 Pro V2 and A700 tri-mode wireless gaming headsets compared, and what each step up in price gets you.</description>
-    </item>
-    <item>
-      <title>From Kaduna to Daffodil: Salisu&#39;s football journey</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-my5y5xgu0ry</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my5y5xgu0ry</guid>
-      <pubDate>Sun, 27 Dec 2026 14:49:00 GMT</pubDate>
-      <category>Lifestyle</category>
-      <description>He scored seven goals in six matches and won the tournament&#39;s best player award. Masud Alam tells the story of Nigeria&#39;s Salisu Daouda Ekundayo.</description>
     </item>
   </channel>
 </rss>

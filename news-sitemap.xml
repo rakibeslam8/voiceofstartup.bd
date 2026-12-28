@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:33:00.161Z</news:publication_date>
+      <news:title>ক্রিপ্টোগ্রাফি ঝুঁকি কমাতে গুগল মিথুন সুরক্ষা ব্যবস্থা চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:33:00.161Z</news:publication_date>
+      <news:title>Google rolls out Gemini safeguards to curb cryptography risks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my6oyg8r73x</loc>
     <news:news>
       <news:publication>
@@ -3254,72 +3276,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T04:05:00.925Z</news:publication_date>
       <news:title>Why Muntasir and his friends have spent 20 years cleaning Bangladesh&#39;s beaches</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my3v6l78k0c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:36:00.354Z</news:publication_date>
-      <news:title>সেলস অফিসার নিয়োগ দেবে স্কয়ার গ্রুপ, আবেদন শেষ ৭ জানুয়ারি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my3v6l78k0c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:36:00.354Z</news:publication_date>
-      <news:title>Square Group to hire sales officers; applications close January 7</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my3v5cjpn4s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:36:00.354Z</news:publication_date>
-      <news:title>রাতে হাসপাতালের নাইট ডিউটি, দিনে বিসিএসের প্রস্তুতিতে যেভাবে সফল ডা. ছাব্বির</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my3v5cjpn4s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:36:00.354Z</news:publication_date>
-      <news:title>Night shifts at the hospital, BCS prep by day: how Dr Chhabbir made it</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-s-lab-grown-diamond-boom-fading-demand-squeeze-global-industry</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:36:00.354Z</news:publication_date>
-      <news:title>চীনের ল্যাবে তৈরি হীরার জোয়ার, চাহিদা কমায় চাপে বৈশ্বিক শিল্প</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-s-lab-grown-diamond-boom-fading-demand-squeeze-global-industry</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:36:00.354Z</news:publication_date>
-      <news:title>China&#39;s lab-grown diamond boom, fading demand squeeze global industry</news:title>
     </news:news>
   </url>
 </urlset>
