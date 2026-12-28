@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/adequate-stocks-of-daily-commodities-during-ramadan-coordinated-initia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:32:10.466Z</news:publication_date>
+      <news:title>রমজানে নিত্যপণ্যের পর্যাপ্ত মজুত রয়েছে, দাম সহনীয় রাখতে সমন্বিত উদ্যোগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/adequate-stocks-of-daily-commodities-during-ramadan-coordinated-initia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:32:10.466Z</news:publication_date>
+      <news:title>Adequate stocks of daily commodities during Ramadan, coordinated initiative to keep prices affordable</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/signed-mtb-payroll-banking-agreement-with-hellenic-sourcing-hong-kong</loc>
     <news:news>
       <news:publication>
