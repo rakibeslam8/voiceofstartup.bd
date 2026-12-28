@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:05:07 GMT</lastBuildDate>
+    <item>
+      <title>রিহ্যাব মেলা ভিড় টানে, কিন্তু ক্রেতারা সতর্ক থাকেন</title>
+      <link>https://www.voiceofstartup.bd/read/rehab-fair-draws-crowds-but-buyers-stay-cautious</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/rehab-fair-draws-crowds-but-buyers-stay-cautious</guid>
+      <pubDate>Mon, 28 Dec 2026 22:05:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>পাঁচ দিনের রিহ্যাব মেলা গতকাল রাজনৈতিক অনিশ্চয়তা এবং মন্থর অর্থনৈতিক কর্মকাণ্ডের মধ্যে শেষ হয়েছে, ডেভেলপাররা কিছু বুকিং রিপোর্ট করেছেন কিন্তু ব্যাঙ্ক এবং প্রদর্শকরা বলছেন যে আগের সংস্করণগুলির তুলনায় গুরুতর ক্রেতা কম ছিল৷</description>
+    </item>
     <item>
       <title>এমনকি অর্থনৈতিক অগ্নিনির্বাপণের জন্য একটি প্লেবুক প্রয়োজন</title>
       <link>https://www.voiceofstartup.bd/read/even-economic-firefighting-requires-a-playbook</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 12:02:14 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>২০২৬ সালজুড়ে ছেলেদের ফ্যাশনে দেখা গেছে নানা পরিবর্তন। তরুণদের পোশাকের তালিকায় ছিল গোরখা প্যান্ট, ওয়াইড লেগ প্যান্ট আর রঙিন রিসোর্ট শার্ট।</description>
-    </item>
-    <item>
-      <title>টিউশন ফির অভাবে ছাড়লেন পড়াশোনা, আজ মালয়েশিয়ায়  ২০ সুপারমার্কেটের মালিক</title>
-      <link>https://www.voiceofstartup.bd/read/dropped-out-of-school-due-to-lack-of-tuition-fees-now-owns-20-supermar</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/dropped-out-of-school-due-to-lack-of-tuition-fees-now-owns-20-supermar</guid>
-      <pubDate>Mon, 28 Dec 2026 11:47:00 GMT</pubDate>
-      <category>ফাউন্ডার স্টোরি</category>
-      <description>উচ্চশিক্ষার স্বপ্ন নিয়ে মালয়েশিয়ায় পাড়ি জমিয়েছিলেন বাংলাদেশের মো. বিল্লাল হোসেন ভূঁইয়া। কিন্তু পরিবারের পক্ষে টিউশন ফি জোগাড় করা সম্ভব না হওয়ায় মাঝপথেই থেমে যায় তাঁর পড়াশোনা।</description>
     </item>
   </channel>
 </rss>
