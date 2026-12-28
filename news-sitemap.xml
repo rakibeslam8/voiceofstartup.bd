@@ -3520,48 +3520,4 @@
       <news:title>Bean farming transforms two Moulvibazar villages</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nrbc-bank-opens-customer-care-centre</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:36:02.821Z</news:publication_date>
-      <news:title>মতিঝিলে গ্রাহক সেবা কেন্দ্র চালু করেছে এনআরবিসি ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nrbc-bank-opens-customer-care-centre</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:36:02.821Z</news:publication_date>
-      <news:title>NRBC Bank opens customer care centre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/experts-urge-shift-to-responsible-pesticide-use</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:35:06.109Z</news:publication_date>
-      <news:title>দায়িত্বশীল কীটনাশক ব্যবহারে অগ্রসর হওয়ার আহ্বান বিশেষজ্ঞদের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/experts-urge-shift-to-responsible-pesticide-use</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:35:06.109Z</news:publication_date>
-      <news:title>Experts urge shift to responsible pesticide use</news:title>
-    </news:news>
-  </url>
 </urlset>
