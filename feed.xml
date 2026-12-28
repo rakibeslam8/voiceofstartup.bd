@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:31:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:02:03 GMT</lastBuildDate>
+    <item>
+      <title>বাংলাদেশী পাটপণ্যে ভর্তুকি বিরোধী শুল্ক আরোপ করেছে ভারত</title>
+      <link>https://www.voiceofstartup.bd/read/india-slaps-anti-subsidy-duties-on-bangladeshi-jute-goods</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/india-slaps-anti-subsidy-duties-on-bangladeshi-jute-goods</guid>
+      <pubDate>Mon, 28 Dec 2026 15:02:03 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>শনিবার তার রাজস্ব বিভাগ কর্তৃক জারি করা এক বিজ্ঞপ্তিতে বলা হয়েছে, ভারত বাংলাদেশ ও নেপাল থেকে পাঁচ বছরের জন্য আমদানি করা পাটজাত পণ্যের উপর কাউন্টারভেলিং বা ভর্তুকি বিরোধী শুল্ক আরোপ করেছে।</description>
+    </item>
     <item>
       <title>দেশ-বিদেশ থেকে ছুটে আসছেন প্রাক্তন শিক্ষার্থীরা</title>
       <link>https://www.voiceofstartup.bd/read/ex-students-are-coming-from-all-over-the-country</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 09:32:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আসন্ন পবিত্র রমজানে নিত্যপ্রয়োজনীয় পণ্যের সরবরাহ স্বাভাবিক ও মূল্য সাধারণ মানুষের ক্রয়ক্ষমতার মধ্যে রাখতে আগাম ও সমন্বিত উদ্যোগ নিচ্ছে...</description>
-    </item>
-    <item>
-      <title>হেলেনিক সোর্সিং হংকং লি.-এর সঙ্গে এমটিবির পেরোল ব্যাংকিং চুক্তি স্বাক্ষর</title>
-      <link>https://www.voiceofstartup.bd/read/signed-mtb-payroll-banking-agreement-with-hellenic-sourcing-hong-kong</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/signed-mtb-payroll-banking-agreement-with-hellenic-sourcing-hong-kong</guid>
-      <pubDate>Mon, 28 Dec 2026 09:04:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>মিউচুয়াল ট্রাস্ট ব্যাংক পিএলসি (এমটিবি) গত ২১ ডিসেম্বর ঢাকার গুলশান-১-এ অবস্থিত এমটিবি সেন্টারে হেলেনিক সোর্সিং হংকং লিমিটেডের সঙ্গে একটি...</description>
     </item>
   </channel>
 </rss>

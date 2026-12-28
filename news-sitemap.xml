@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/india-slaps-anti-subsidy-duties-on-bangladeshi-jute-goods</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T15:02:03.595Z</news:publication_date>
+      <news:title>বাংলাদেশী পাটপণ্যে ভর্তুকি বিরোধী শুল্ক আরোপ করেছে ভারত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/india-slaps-anti-subsidy-duties-on-bangladeshi-jute-goods</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T15:02:03.595Z</news:publication_date>
+      <news:title>India slaps anti-subsidy duties on Bangladeshi jute goods</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ex-students-are-coming-from-all-over-the-country</loc>
     <news:news>
       <news:publication>
@@ -3562,28 +3584,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T15:32:06.821Z</news:publication_date>
       <news:title>Smart glasses&#39; battery life depends on the feature preference, cameras and displays: report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-builders-congress-held-at-daffodil-on-artificial-intelligence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T15:02:12.590Z</news:publication_date>
-      <news:title>কৃত্রিম বুদ্ধিমত্তা নিয়ে ড্যাফোডিলে এআই বিল্ডার্স কংগ্রেস অনুষ্ঠিত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-builders-congress-held-at-daffodil-on-artificial-intelligence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T15:02:12.590Z</news:publication_date>
-      <news:title>International AI Builders Congress 2026 held at Daffodil International University</news:title>
     </news:news>
   </url>
 </urlset>
