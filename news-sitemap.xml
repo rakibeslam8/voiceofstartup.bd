@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/our-picks-for-budget-headphones-under-bdt-3k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:35:05.865Z</news:publication_date>
+      <news:title>3K টাকার নিচে বাজেট হেডফোনের জন্য আমাদের বাছাই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/our-picks-for-budget-headphones-under-bdt-3k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:35:05.865Z</news:publication_date>
+      <news:title>Our picks for budget headphones under BDT 3K</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/stocks-of-ramadan-staples-are-sufficient-says-minister-muktadir</loc>
     <news:news>
       <news:publication>
