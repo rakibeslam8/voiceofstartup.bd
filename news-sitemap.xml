@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:33:04.264Z</news:publication_date>
+      <news:title>মার্কিন পণ্য বাণিজ্য ঘাটতি এআই-নেতৃত্বাধীন আমদানি বৃদ্ধির রেকর্ডে আঘাত করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:33:04.264Z</news:publication_date>
+      <news:title>US goods trade deficit hits a record on AI-led imports surge</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/no-business-can-thrive-on-13-14-interest-loans-commerce-minister</loc>
     <news:news>
       <news:publication>
