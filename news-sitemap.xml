@@ -19,7 +19,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T07:36:00.179Z</news:publication_date>
-      <news:title>ACI company will give job, apply both male and female</news:title>
+      <news:title>ACI PLC invites applications for social media and content manager; men and women can apply</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +41,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T07:06:00.508Z</news:publication_date>
-      <news:title>Eastern Bank will open a branch in China</news:title>
+      <news:title>Eastern Bank to open branch in China</news:title>
     </news:news>
   </url>
   <url>
@@ -63,7 +63,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T07:06:00.508Z</news:publication_date>
-      <news:title>The name of a cadre of BCS has changed</news:title>
+      <news:title>Cabinet renames BCS livestock cadre</news:title>
     </news:news>
   </url>
   <url>
@@ -3452,50 +3452,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T08:05:00.183Z</news:publication_date>
       <news:title>AmCham Business Award returns after 22 years, nominations open</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/simple-steps-to-keep-personal-information-safe-from-hackers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T07:45:00.448Z</news:publication_date>
-      <news:title>হ্যাকারদের হাত থেকে ব্যক্তিগত তথ্য রক্ষার সহজ উপায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/simple-steps-to-keep-personal-information-safe-from-hackers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T07:45:00.448Z</news:publication_date>
-      <news:title>Simple steps to keep personal information safe from hackers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my43r7fspjh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T07:45:00.448Z</news:publication_date>
-      <news:title>চাকরি দেবে ইবনে সিনা, যারা আবেদন করতে পারবেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my43r7fspjh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T07:45:00.448Z</news:publication_date>
-      <news:title>Ibn Sina Trust Recruiting Medical Technologists for CT Scan and MRI; Apply by 31 December</news:title>
     </news:news>
   </url>
 </urlset>
