@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/regent-textiles-is-looking-for-investors-not-acquisitions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:32:06.602Z</news:publication_date>
+      <news:title>অধিগ্রহণ নয়, বিনিয়োগকারী খুঁজছে রিজেন্ট টেক্সটাইল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/regent-textiles-is-looking-for-investors-not-acquisitions</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:32:06.602Z</news:publication_date>
+      <news:title>Regent Textiles is looking for investors, not acquisitions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/gold-slips-back-below-tk-200-000-a-bhori-in-bangladesh</loc>
     <news:news>
       <news:publication>
@@ -3408,28 +3430,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T11:02:06.471Z</news:publication_date>
       <news:title>Over 100 diploma students land jobs through industrial attachment programme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my4a5gwqrxx</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:34:00.171Z</news:publication_date>
-      <news:title>এই ৬ ধরনের খাবার হাড়–সন্ধির জন্য অস্বাস্থ্যকর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my4a5gwqrxx</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:34:00.171Z</news:publication_date>
-      <news:title>Six types of food that can harm your bones and joints</news:title>
     </news:news>
   </url>
 </urlset>

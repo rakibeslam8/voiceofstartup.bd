@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:04:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:32:06 GMT</lastBuildDate>
+    <item>
+      <title>Regent Textiles is looking for investors, not acquisitions</title>
+      <link>https://www.voiceofstartup.bd/en/read/regent-textiles-is-looking-for-investors-not-acquisitions</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/regent-textiles-is-looking-for-investors-not-acquisitions</guid>
+      <pubDate>Mon, 28 Dec 2026 10:32:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Various news have been published recently about the change of ownership or acquisition of Regent Textile Mills, a company listed in the textile sector in the stock market. But...</description>
+    </item>
     <item>
       <title>Gold slips back below Tk 200,000 a Bhori in Bangladesh</title>
       <link>https://www.voiceofstartup.bd/en/read/gold-slips-back-below-tk-200-000-a-bhori-in-bangladesh</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 03:38:00 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>China&#39;s Highlander Digital Technology operates two commercial data centers, one powered by the grid and the other by nearby offshore wind turbines.</description>
-    </item>
-    <item>
-      <title>Google rolls out Gemini safeguards to curb cryptography risks</title>
-      <link>https://www.voiceofstartup.bd/en/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</guid>
-      <pubDate>Mon, 28 Dec 2026 03:33:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Google rolls out Gemini safeguards to curb cryptography risks</description>
     </item>
   </channel>
 </rss>
