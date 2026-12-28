@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/no-business-can-thrive-on-13-14-interest-loans-commerce-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:32:05.967Z</news:publication_date>
+      <news:title>১৩-১৪% সুদে ঋণে কোনো ব্যবসাই বাড়তে পারে না: বাণিজ্যমন্ত্রী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/no-business-can-thrive-on-13-14-interest-loans-commerce-minister</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:32:05.967Z</news:publication_date>
+      <news:title>No business can thrive on 13-14% interest loans: Commerce minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/india-should-use-its-influence-over-hasina-to-prevent-further-escalati</loc>
     <news:news>
       <news:publication>
