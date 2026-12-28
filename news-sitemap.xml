@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/rising-wages-fail-to-ease-food-worries-pprc-survey-finds</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:39:07.535Z</news:publication_date>
+      <news:title>ক্রমবর্ধমান মজুরি খাদ্য উদ্বেগ কমাতে ব্যর্থ হয়েছে, পিপিআরসি সমীক্ষায় দেখা গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rising-wages-fail-to-ease-food-worries-pprc-survey-finds</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:39:07.535Z</news:publication_date>
+      <news:title>Rising wages fail to ease food worries, PPRC survey finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-unveils-integrated-sustainability-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:38:04.486Z</news:publication_date>
+      <news:title>প্রাইম ব্যাংক সমন্বিত টেকসই প্রতিবেদন প্রকাশ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-unveils-integrated-sustainability-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:38:04.486Z</news:publication_date>
+      <news:title>Prime Bank unveils integrated sustainability report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/firm-dollar-keeps-gold-under-pressure</loc>
     <news:news>
       <news:publication>
