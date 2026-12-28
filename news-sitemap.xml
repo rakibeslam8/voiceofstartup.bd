@@ -3586,26 +3586,4 @@
       <news:title>India summons Samsung executives over alleged TV tax evasion</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/housing-companies-look-at-luxury-projects-for-wealthy-customers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:02:10.017Z</news:publication_date>
-      <news:title>ধনী গ্রাহকের জন্য বিলাসী প্রকল্পে নজর আবাসন কোম্পানিগুলোর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/housing-companies-look-at-luxury-projects-for-wealthy-customers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:02:10.017Z</news:publication_date>
-      <news:title>Housing developers target wealthy buyers with luxury projects</news:title>
-    </news:news>
-  </url>
 </urlset>
