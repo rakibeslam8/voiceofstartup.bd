@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/india-should-use-its-influence-over-hasina-to-prevent-further-escalati</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:04:06.118Z</news:publication_date>
+      <news:title>বাংলাদেশে আরও উত্তেজনা ঠেকাতে হাসিনার ওপর ভারতের প্রভাব ব্যবহার করা উচিত: ইন্টারন্যাশনাল ক্রাইসিস গ্রুপ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/india-should-use-its-influence-over-hasina-to-prevent-further-escalati</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:04:06.118Z</news:publication_date>
+      <news:title>India should use its influence over Hasina to prevent further escalation in Bangladesh: International Crisis Group</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/tk-125-cash-dollar-price-not-open-market-legal-advice-to-buy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:02:08.090Z</news:publication_date>
+      <news:title>১২৫ টাকা ছাড়াল নগদ ডলারের দর : খোলাবাজার নয়, বৈধ পথে কেনার পরামর্শ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tk-125-cash-dollar-price-not-open-market-legal-advice-to-buy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:02:08.090Z</news:publication_date>
+      <news:title>Tk 125 cash dollar price: not open market, legal advice to buy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/india-slaps-anti-subsidy-duties-on-bangladeshi-jute-goods</loc>
     <news:news>
       <news:publication>
@@ -3518,28 +3562,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T17:02:10.017Z</news:publication_date>
       <news:title>Housing developers target wealthy buyers with luxury projects</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/1-lakh-35-thousand-applications-for-4-thousand-800-seats-in-freelancin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T16:02:05.420Z</news:publication_date>
-      <news:title>ফ্রিল্যান্সিং প্রশিক্ষণে ৪ হাজার ৮০০ আসনে আবেদন ১ লাখ ৩৫ হাজার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/1-lakh-35-thousand-applications-for-4-thousand-800-seats-in-freelancin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T16:02:05.420Z</news:publication_date>
-      <news:title>135,000 apply for 4,800 places in freelancing training programme</news:title>
     </news:news>
   </url>
 </urlset>
