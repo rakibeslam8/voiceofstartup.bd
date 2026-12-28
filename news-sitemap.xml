@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/stocks-of-ramadan-staples-are-sufficient-says-minister-muktadir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:34:03.435Z</news:publication_date>
+      <news:title>মন্ত্রী মুক্তাদির বলেছেন, রমজানের প্রধান মজুদ পর্যাপ্ত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/stocks-of-ramadan-staples-are-sufficient-says-minister-muktadir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:34:03.435Z</news:publication_date>
+      <news:title>Stocks of Ramadan staples are sufficient, says Minister Muktadir</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/google-adds-gemini-safeguards-against-ai-assisted-cryptanalysis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:33:05.196Z</news:publication_date>
+      <news:title>Google এআই-সহায়তা ক্রিপ্টানালাইসিসের বিরুদ্ধে জেমিনি সুরক্ষা ব্যবস্থা যোগ করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/google-adds-gemini-safeguards-against-ai-assisted-cryptanalysis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:33:05.196Z</news:publication_date>
+      <news:title>Google adds Gemini safeguards against AI-assisted cryptanalysis</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-eases-lawsuit-rule-for-bad-loan-write-offs-above-tk5-lakh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:32:07.009Z</news:publication_date>
+      <news:title>BB ৫ লক্ষ টাকার উপরে খারাপ ঋণের রিট-অফের জন্য মামলার নিয়ম সহজ করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-eases-lawsuit-rule-for-bad-loan-write-offs-above-tk5-lakh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:32:07.009Z</news:publication_date>
+      <news:title>BB eases lawsuit rule for bad loan write-offs above Tk5 lakh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-to-update-your-driving-licence-and-tax-token-online</loc>
     <news:news>
       <news:publication>
@@ -3496,94 +3562,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T13:03:21.821Z</news:publication_date>
       <news:title>Madhumita&#39;s preppy winter look in sweater, mini skirt and glasses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/vasha-foundation-disburses-tk100cr-in-loans-targets-skills-training-fo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:35:07.985Z</news:publication_date>
-      <news:title>১০০ কোটি টাকার বেশি ঋণ বিতরণ ভাশা ফাউন্ডেশনের, ৯ হাজার ৬০০ নারীকে দক্ষতা প্রশিক্ষণের লক্ষ্য</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/vasha-foundation-disburses-tk100cr-in-loans-targets-skills-training-fo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:35:07.985Z</news:publication_date>
-      <news:title>VASHA Foundation disburses Tk100cr in loans, targets skills training for 9,600 women</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/50-of-the-ipo-to-repay-the-loan-ban-on-defaulted-loans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:34:07.239Z</news:publication_date>
-      <news:title>আইপিওর ৫০ শতাংশ দিয়ে ঋণ পরিশোধের সুযোগ, খেলাপি ঋণে নিষেধাজ্ঞা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/50-of-the-ipo-to-repay-the-loan-ban-on-defaulted-loans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:34:07.239Z</news:publication_date>
-      <news:title>BSEC lets firms use up to 50% of IPO proceeds to repay loans, bars defaulted debt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ncc-bank-recruitment-graduate-application</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:33:03.452Z</news:publication_date>
-      <news:title>এনসিসি ব্যাংকে নিয়োগ, স্নাতকে আবেদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ncc-bank-recruitment-graduate-application</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:33:03.452Z</news:publication_date>
-      <news:title>NCC Bank hiring business development officers and managers; graduates can apply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/this-resort-of-mirsarai-has-the-country-s-first-miyawaki-forest-how-mu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:32:10.007Z</news:publication_date>
-      <news:title>মিরসরাইয়ের এই রিসোর্টে আছে দেশের প্রথম ‘মিয়াওয়াকি ফরেস্ট’, থাকতে খরচ কত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/this-resort-of-mirsarai-has-the-country-s-first-miyawaki-forest-how-mu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:32:10.007Z</news:publication_date>
-      <news:title>Mirsarai resort built around Bangladesh&#39;s first Miyawaki forest: what a stay costs</news:title>
     </news:news>
   </url>
 </urlset>
