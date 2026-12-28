@@ -3410,26 +3410,4 @@
       <news:title>Bangladesh has Asia&#39;s highest bad-loan ratio for a third straight year</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my3yd2mjlqp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T05:05:00.231Z</news:publication_date>
-      <news:title>সাগর পাড়ি দিয়ে আফ্রিকা থেকে জলহস্তীর মাদাগাস্কারে যাওয়া নিয়ে রহস্য</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my3yd2mjlqp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T05:05:00.231Z</news:publication_date>
-      <news:title>How did hippos cross the sea from Africa to Madagascar? A mystery persists</news:title>
-    </news:news>
-  </url>
 </urlset>
