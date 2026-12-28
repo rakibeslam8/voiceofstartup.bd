@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my6oyg8r73x</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:04:00.249Z</news:publication_date>
+      <news:title>বুয়েট থেকে পররাষ্ট্র ক্যাডারে প্রথম: নুরে আলম দিপুর নীরব লড়াইয়ের গল্প</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my6oyg8r73x</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:04:00.249Z</news:publication_date>
+      <news:title>First from Buet to Foreign Cadre: The Story of Noor Alam Dipoo&#39;s Silent Struggle</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my6nydxscqk</loc>
     <news:news>
       <news:publication>
@@ -3298,28 +3320,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T03:36:00.354Z</news:publication_date>
       <news:title>China&#39;s lab-grown diamond boom, fading demand squeeze global industry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my3u2qf6l4d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:06:00.427Z</news:publication_date>
-      <news:title>আড়ংয়ে অভিজ্ঞতা ছাড়াই চাকরি পেতে দ্রুত আবেদন করুন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my3u2qf6l4d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T03:06:00.427Z</news:publication_date>
-      <news:title>Aarong hiring e-commerce assistants, no experience required; apply by January 2</news:title>
     </news:news>
   </url>
 </urlset>

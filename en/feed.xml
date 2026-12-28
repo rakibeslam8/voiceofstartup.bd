@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:39:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:04:00 GMT</lastBuildDate>
+    <item>
+      <title>First from Buet to Foreign Cadre: The Story of Noor Alam Dipoo&#39;s Silent Struggle</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-my6oyg8r73x</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-my6oyg8r73x</guid>
+      <pubDate>Mon, 28 Dec 2026 03:04:00 GMT</pubDate>
+      <category>Founder Stories</category>
+      <description>Nure Alam Dipu 50th BCS 1st place, continues teaching and BCS preparation, considers consistency key.</description>
+    </item>
     <item>
       <title>Eight lifestyle checks tax officials use to test whether income matches spending</title>
       <link>https://www.voiceofstartup.bd/en/read/post-my6nydxscqk</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 14:49:00 GMT</pubDate>
       <category>Lifestyle</category>
       <description>He scored seven goals in six matches and won the tournament&#39;s best player award. Masud Alam tells the story of Nigeria&#39;s Salisu Daouda Ekundayo.</description>
-    </item>
-    <item>
-      <title>Young innovators recognised at Bangladesh Blockchain and AI Olympiad</title>
-      <link>https://www.voiceofstartup.bd/en/read/young-innovators-recognised-at-bangladesh-blockchain-and-ai-olympiad</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/young-innovators-recognised-at-bangladesh-blockchain-and-ai-olympiad</guid>
-      <pubDate>Sun, 27 Dec 2026 14:48:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>The Blockchain and AI Olympiad Bangladesh (BCOLBD) has honoured young innovators for their achievements in national and international competitions, including the Emerging Technologies Olympiad (ETO) 2026 in Hong Kong.</description>
     </item>
   </channel>
 </rss>
