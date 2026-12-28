@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:08:00 GMT</lastBuildDate>
+    <item>
+      <title>সিঙ্গাপুর অবৈধ এনভিডিয়া চিপ স্থানান্তরের জন্য ৫ জন, ৭টি সংস্থার বিরুদ্ধে অভিযোগ করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/singapore-charges-5-people-7-firms-over-illegal-nvidia-chip-transfer</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/singapore-charges-5-people-7-firms-over-illegal-nvidia-chip-transfer</guid>
+      <pubDate>Mon, 28 Dec 2026 04:08:00 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>মামলায় এনভিডিয়া চিপস সম্বলিত ৫৭৬ সার্ভারের অবৈধ স্থানান্তর জড়িত, তারা একটি বিবৃতিতে বলেছে।</description>
+    </item>
+    <item>
+      <title>মেরী স্টোপসে চাকরি, আবেদন শেষ ৯ জানুয়ারি</title>
+      <link>https://www.voiceofstartup.bd/read/post-my6r65kmckg</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my6r65kmckg</guid>
+      <pubDate>Mon, 28 Dec 2026 04:08:00 GMT</pubDate>
+      <category>সুযোগ ও কাজের তথ্য</category>
+      <description>মেরী স্টোপস বাংলাদেশ নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ করেছে। স্বাস্থ্যসেবা প্রতিষ্ঠানটি ক্লিনিক ম্যানেজার পদে জনবল নিয়োগের লক্ষ্যে এ বিজ্ঞপ্তি দিয়েছে। গতকাল...</description>
+    </item>
     <item>
       <title>অর্থবছরের প্রথম প্রান্তিকে পোশাক রপ্তানিতে মূল্য সংয়োজন বেড়েছে</title>
       <link>https://www.voiceofstartup.bd/read/post-my6r3l87evw</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 27 Dec 2026 16:30:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ঢাকা স্টক এক্সচেঞ্জে (ডিএসই) প্রকাশিত নিরীক্ষকের প্রতিবেদন অনুসারে, ২০২৬ সালের ৩০ জুন পর্যন্ত বাংলাদেশ সার্ভিসেসের পুঞ্জীভূত লোকসান দাঁড়িয়েছে ৭৫২.৯৬ কোটি টাকা।</description>
-    </item>
-    <item>
-      <title>পাঁচ দিনব্যাপী রিহ্যাব ফেয়ারের পর্দা নামছে কাল</title>
-      <link>https://www.voiceofstartup.bd/read/post-my5x3cdmwlk</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-my5x3cdmwlk</guid>
-      <pubDate>Sun, 27 Dec 2026 16:30:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>পাঁচ দিনব্যাপী নানা আয়োজন, আবাসন প্রকল্পের প্রদর্শনী, বিশেষ মূল্যছাড় এবং ক্রেতা-দর্শনার্থীদের অংশগ্রহণের মধ্য দিয়ে আগামীকাল সোমবার শেষ হচ্ছে রিহ্যাব ফেয়ার...</description>
-    </item>
-    <item>
-      <title>প্রবৃদ্ধি ধীর হলেও নভেম্বরে চীনের শিল্প মুনাফা বেড়েছে ৪.৯%</title>
-      <link>https://www.voiceofstartup.bd/read/china-s-industrial-profits-rise-4-9-as-growth-slows</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/china-s-industrial-profits-rise-4-9-as-growth-slows</guid>
-      <pubDate>Sun, 27 Dec 2026 16:30:00 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>কম্পিউটার, যোগাযোগসরঞ্জাম ও অন্যান্য ইলেকট্রনিক্স প্রস্তুতকারকদের মুনাফা প্রথম ১১ মাসে ১০৩.১% বেড়েছে, যা এ খাতকে সবচেয়ে ভালো ফলাফলকারী খাত করেছে।</description>
     </item>
   </channel>
 </rss>
