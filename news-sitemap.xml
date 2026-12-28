@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my6wgj2v861</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:37:00.132Z</news:publication_date>
+      <news:title>নারায়ণগঞ্জ কারখানায় নিয়োগ দেবে মেঘনা গ্রুপ, অনলাইনে আবেদন শুরু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my6wgj2v861</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:37:00.132Z</news:publication_date>
+      <news:title>Meghna group will hire in Narayanganj factory, online application starts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-my6whrf2183</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:37:00.132Z</news:publication_date>
+      <news:title>বিআইআইএসএসে ইন্টার্ন নেওয়া হবে, মাসিক ভাতা ১০ হাজার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-my6whrf2183</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:37:00.132Z</news:publication_date>
+      <news:title>BIISS will take interns, monthly allowance 10 thousand</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-my6vdx91rpm</loc>
     <news:news>
       <news:publication>
@@ -3408,28 +3452,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T07:03:00.455Z</news:publication_date>
       <news:title>UGC Recruiting 50 Officers and Staff Across Grades Including Grade 9; Apply by Post or in Person</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my41kso5wk3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:34:00.171Z</news:publication_date>
-      <news:title>আজকের পত্রিকায় নিয়োগ বিজ্ঞপ্তি, দ্রুত আবেদন করুন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my41kso5wk3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T06:34:00.171Z</news:publication_date>
-      <news:title>Dainik Ajker Patrika Invites Applications for Digital Ad Operations Executives</news:title>
     </news:news>
   </url>
 </urlset>
