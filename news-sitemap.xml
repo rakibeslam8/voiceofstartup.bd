@@ -30,7 +30,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:33:05.628Z</news:publication_date>
-      <news:title>কোন মূল প্রবণতা ২০২৭ সালে বিশ্বব্যাপী শক্তির বাজারকে রূপ দেবে?</news:title>
+      <news:title>২০২৭ সালে বৈশ্বিক জ্বালানি বাজারকে কোন প্রবণতাগুলো রূপ দেবে?</news:title>
     </news:news>
   </url>
   <url>
@@ -63,7 +63,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:32:08.867Z</news:publication_date>
-      <news:title>That was the request</news:title>
+      <news:title>This is exactly what we wanted</news:title>
     </news:news>
   </url>
   <url>
@@ -74,7 +74,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:30:00.000Z</news:publication_date>
-      <news:title>বিদেশে ভাষার বাধা ও ভ্রমণের বাজেট: বাংলাতেই সমাধান দিচ্ছে টেলট্রিপসের ‘ভয়েস ট্রান্সলেটর’ ও ‘টেলি এআই’</news:title>
+      <news:title>ভাষার বাধা এবং বিদেশে ভ্রমণের বাজেট: টেলট্রিপস &#39;ভয়েস ট্রান্সলেটর&#39; এবং &#39;টেলি এআই&#39; বাংলায় সমাধান প্রদান করে</news:title>
     </news:news>
   </url>
   <url>
@@ -85,7 +85,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:30:00.000Z</news:publication_date>
-      <news:title>Language barrier and travel budget abroad: Teltrips&#39; &#39;Voice Translator&#39; and &#39;Tele AI&#39; provide solution in Bengali</news:title>
+      <news:title>Language barrier and travel budget abroad: Telltrips&#39; &#39;Voice Translator&#39; and &#39;Tele AI&#39; provide solution in Bengali</news:title>
     </news:news>
   </url>
   <url>
@@ -129,7 +129,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:06:07.818Z</news:publication_date>
-      <news:title>All Umrah and Saudi travel services are available in one website</news:title>
+      <news:title>Darbiya website brings Umrah and Saudi travel services together in Bangla</news:title>
     </news:news>
   </url>
   <url>
@@ -140,7 +140,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:05:07.085Z</news:publication_date>
-      <news:title>তিনটি প্ল্যাটফর্ম বাংলাদেশের বাণিজ্য পরিষেবা সহজ করার জন্য নতুন ডিজিটাল পুশ চালনা করে</news:title>
+      <news:title>বাণিজ্য সেবা সহজ করতে তিনটি নতুন ডিজিটাল প্ল্যাটফর্ম চালু</news:title>
     </news:news>
   </url>
   <url>
@@ -173,7 +173,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:04:03.863Z</news:publication_date>
-      <news:title>Chattogram Customs is auctioning perishable goods worth Tk 13 crore</news:title>
+      <news:title>Chattogram Customs to auction perishable goods worth Tk 13 crore</news:title>
     </news:news>
   </url>
   <url>
@@ -3848,138 +3848,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T14:03:00.169Z</news:publication_date>
       <news:title>REHAB Fair 2026: Ashian City offers special discounts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dollar-crosses-tk-125-in-interbank-trade-for-the-first-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>আন্তঃব্যাংকে প্রথমবারের মতো ১২৫ টাকা ছাড়াল ডলারের দর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dollar-crosses-tk-125-in-interbank-trade-for-the-first-time</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>Dollar crosses Tk 125 in interbank trade for the first time</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5uy7mbf5w</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>পাবনা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে শিক্ষকসহ বিভিন্ন পদে চাকরি, পদ ১৩</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5uy7mbf5w</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>Pabna University of Science and Technology hiring teachers and staff, 13 posts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/sheltech-dutch-bangla-bank-launch-co-branded-cards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>শেলটেক ও ডাচ-বাংলা ব্যাংকের কো-ব্র্যান্ডেড কার্ড চালু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/sheltech-dutch-bangla-bank-launch-co-branded-cards</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>Sheltech, Dutch-Bangla Bank launch co-branded cards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5w3ccj2a6</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>গুটিকয়েক ঠিকাদারের হাত থেকে বের হচ্ছে সরকারি কাজ, কমছে জামানতের হার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5w3ccj2a6</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>Government contracts move beyond a handful of contractors as security deposit rates fall</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5w5wvg1bk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>ইউটিউবে এআই ভিডিও, আয় বন্ধ অনেক চ্যানেলের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5w5wvg1bk</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>YouTube cuts off earnings of many channels over AI-made videos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5w0t4beyd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>ভি-নেক কামিজে পারসা ইভানার রাজকীয় সাজ, দেখুন ৫ ছবি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5w0t4beyd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
-      <news:title>Parsa Evana in regal V-neck kameez: see 5 photos</news:title>
     </news:news>
   </url>
 </urlset>
