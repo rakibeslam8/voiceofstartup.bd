@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/strong-banks-can-now-spend-up-to-tk-1-5-crore-for-chairmen-ceos-cars</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:41:29.158Z</news:publication_date>
+      <news:title>শক্তিশালী ব্যাঙ্কগুলি এখন চেয়ারম্যান, সিইও-দের গাড়ির জন্য সর্বোচ্চ ১.৫ কোটি টাকা খরচ করতে পারবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/strong-banks-can-now-spend-up-to-tk-1-5-crore-for-chairmen-ceos-cars</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:41:29.158Z</news:publication_date>
+      <news:title>Strong banks can now spend up to Tk 1.5 crore for chairmen, CEOs’ cars</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/maheshkhali-master-plan-targets-creating-150-000-direct-jobs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:39:24.284Z</news:publication_date>
+      <news:title>মহেশখালী মাস্টার প্ল্যানের লক্ষ্যমাত্রা ১৫০,০০০ সরাসরি কর্মসংস্থান সৃষ্টি করা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/maheshkhali-master-plan-targets-creating-150-000-direct-jobs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:39:24.284Z</news:publication_date>
+      <news:title>Maheshkhali master plan targets creating 150,000 direct jobs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-dat</loc>
     <news:news>
       <news:publication>
