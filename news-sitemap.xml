@@ -3740,26 +3740,4 @@
       <news:title>Satellites and AI at sea to find hilsa and keep fishers safe</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/coinbase-says-a-bug-allowed-hackers-to-take-corporate-cash</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:10:00.315Z</news:publication_date>
-      <news:title>বাগের সুযোগে কয়েনবেসের কর্পোরেট তহবিল হাতিয়ে নিয়েছে হ্যাকাররা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/coinbase-says-a-bug-allowed-hackers-to-take-corporate-cash</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:10:00.315Z</news:publication_date>
-      <news:title>Coinbase says a bug allowed hackers to take corporate cash</news:title>
-    </news:news>
-  </url>
 </urlset>
