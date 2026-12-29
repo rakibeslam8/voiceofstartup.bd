@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:03:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:03:06 GMT</lastBuildDate>
+    <item>
+      <title>Transaction settlement disrupted due to technical issues, DSE regrets</title>
+      <link>https://www.voiceofstartup.bd/en/read/transaction-settlement-disrupted-due-to-technical-issues-dse-regrets</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/transaction-settlement-disrupted-due-to-technical-issues-dse-regrets</guid>
+      <pubDate>Tue, 29 Dec 2026 16:03:06 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Due to technical problems, there was a temporary disruption in the trading settlement of Dhaka Stock Exchange (DSE), the main stock market of the country, on Tuesday (December 29)...</description>
+    </item>
     <item>
       <title>After Bigg Boss lockdown, Manami enjoys Nepal&#39;s open skies: 10 photos</title>
       <link>https://www.voiceofstartup.bd/en/read/manami-under-the-open-sky-of-nepal-from-the-closed-house-of-bigg-boss</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 10:32:07 GMT</pubDate>
       <category>Lifestyle</category>
       <description>The hospital and the National Pension Authority have signed a memorandum of understanding, a corporate health agreement, to this end.</description>
-    </item>
-    <item>
-      <title>Bangladesh&#39;s population may reach 200.9 million by 2037: BBS</title>
-      <link>https://www.voiceofstartup.bd/en/read/population-in-2037-may-be-200-9-lakh-10-thousand-bbs</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/population-in-2037-may-be-200-9-lakh-10-thousand-bbs</guid>
-      <pubDate>Tue, 29 Dec 2026 10:03:07 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The Bangladesh Bureau of Statistics has released its report &#39;Population Projection of Bangladesh 2022-2072&#39;, saying the country can reap a demographic dividend until 2055.</description>
     </item>
   </channel>
 </rss>
