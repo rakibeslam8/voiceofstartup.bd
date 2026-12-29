@@ -3784,26 +3784,4 @@
       <news:title>Income tax return deadline looms: penalty after Thursday, will it be extended?</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/awami-league-s-vandalism-violence-is-affecting-business-and-commerce-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:02:12.450Z</news:publication_date>
-      <news:title>দক্ষিণাঞ্চলে আওয়ামী লীগের নাশকতা–সহিংসতায় ক্ষতিগ্রস্ত হচ্ছে ব্যবসা–বাণিজ্য</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/awami-league-s-vandalism-violence-is-affecting-business-and-commerce-i</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:02:12.450Z</news:publication_date>
-      <news:title>Banned Awami League&#39;s arson and violence hits business in southern Bangladesh</news:title>
-    </news:news>
-  </url>
 </urlset>
