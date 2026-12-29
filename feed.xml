@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:35:12 GMT</lastBuildDate>
+    <item>
+      <title>ইউনাইটেড ইন্স্যুরেন্স UIU-তে বীমা সাক্ষরতা সেমিনার করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/united-insurance-holds-insurance-literacy-seminar-at-uiu</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/united-insurance-holds-insurance-literacy-seminar-at-uiu</guid>
+      <pubDate>Tue, 29 Dec 2026 06:35:12 GMT</pubDate>
+      <category>ইভেন্ট ও ওয়ার্কশপ</category>
+      <description>ইউনাইটেড ইন্স্যুরেন্স ইউনাইটেড ইন্টারন্যাশনাল ইউনিভার্সিটিতে শিক্ষার্থীদের বীমা কভারেজ, আর্থিক ঝুঁকি এবং দাবির পদ্ধতি সম্পর্কে বোঝার উন্নতি করতে একটি সেমিনারের আয়োজন করে।</description>
+    </item>
     <item>
       <title>কিউবার নিরাপদ আশ্রয়ের দাবি তুলে নেওয়ায় ইয়েন দীর্ঘস্থায়ী হওয়ায় ডলার শক্তিশালী হয়ে দাঁড়িয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lin</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 22:35:03 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>দুই দিনের রাজস্ব নীতি সম্মেলন শেষে দেওয়া এক বিবৃতিতে চীনের অর্থ মন্ত্রণালয় জানিয়েছে, ২০২৭ সালে অর্থনৈতিক প্রবৃদ্ধিতে ‘জোরালো সহায়তা’ দিতে সরকারি ব্যয় বাড়ানো হবে।</description>
-    </item>
-    <item>
-      <title>তারল্য বিধি সংস্কার থেকে সরে এল মার্কিন ব্যাংক নিয়ন্ত্রকেরা</title>
-      <link>https://www.voiceofstartup.bd/read/us-bank-regulators-shelve-long-awaited-liquidity-rules</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/us-bank-regulators-shelve-long-awaited-liquidity-rules</guid>
-      <pubDate>Mon, 28 Dec 2026 22:33:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>২০২৩ সালে সিলিকন ভ্যালি ব্যাংকসহ কয়েকটি ঋণদাতা প্রতিষ্ঠানের পতনের পর ফেডারেল রিজার্ভ জানিয়েছিল, ২০০৭-০৯ সালের আর্থিক সংকটের পর চালু হওয়া তারল্য বিধি সংস্কার করা হবে। এখন সেই উদ্যোগ থমকে গেছে।</description>
     </item>
   </channel>
 </rss>
