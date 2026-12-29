@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/quicket-wins-south-asia-ai-innovation-ict-award-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:07:17.833Z</news:publication_date>
+      <news:title>Quicket সাউথ এশিয়া এআই ইনোভেশন আইসিটি অ্যাওয়ার্ড ২০২৬ জিতেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/quicket-wins-south-asia-ai-innovation-ict-award-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:07:17.833Z</news:publication_date>
+      <news:title>Quicket wins South Asia AI Innovation ICT Award 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/daraz-bangladesh-confirms-fresh-job-cuts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:06:05.669Z</news:publication_date>
+      <news:title>দারাজ বাংলাদেশ নতুন চাকরি ছাঁটাই নিশ্চিত করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/daraz-bangladesh-confirms-fresh-job-cuts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:06:05.669Z</news:publication_date>
+      <news:title>Daraz Bangladesh confirms fresh job cuts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/rancon-has-successfully-added-china-s-wuling-brand-cars-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:05:06.089Z</news:publication_date>
+      <news:title>বাংলাদেশে চীনের উলিং ব্র্যান্ডের গাড়ি সফলভাবে সংযোজন করেছে র‍্যানকন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rancon-has-successfully-added-china-s-wuling-brand-cars-in-bangladesh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:05:06.089Z</news:publication_date>
+      <news:title>Rancon has successfully added China&#39;s Wuling brand cars in Bangladesh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/how-5g-technology-works</loc>
     <news:news>
       <news:publication>
