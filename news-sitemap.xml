@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/rancon-rolls-out-locally-assembled-wuling-cars-starting-at-tk-25-lakh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:05:06.377Z</news:publication_date>
+      <news:title>Rancon ২৫ লাখ টাকা থেকে শুরু করে স্থানীয়ভাবে অ্যাসেম্বল করা উলিং গাড়িগুলি বের করে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/rancon-rolls-out-locally-assembled-wuling-cars-starting-at-tk-25-lakh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:05:06.377Z</news:publication_date>
+      <news:title>Rancon rolls out locally assembled Wuling cars starting at Tk 25 lakh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/recruitment-of-700-officers-at-300-marks-in-special-bcs-check-subject</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:04:06.045Z</news:publication_date>
+      <news:title>বিশেষ বিসিএসে ৩০০ নম্বরে ৭০০ কর্মকর্তা নিয়োগ, বিষয়ভিত্তিক নম্বর বণ্টন দেখুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/recruitment-of-700-officers-at-300-marks-in-special-bcs-check-subject</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:04:06.045Z</news:publication_date>
+      <news:title>Recruitment of 700 Officers at 300 Marks in Special BCS, Check Subject Wise Mark Distribution</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/recruitment-in-dhaka-south-city-corporation-on-daily-wage-basis-post-1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:03:05.676Z</news:publication_date>
+      <news:title>ঢাকা দক্ষিণ সিটি করপোরেশনে দৈনিক মজুরি ভিত্তিতে নিয়োগ, পদ ১৮১০</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/recruitment-in-dhaka-south-city-corporation-on-daily-wage-basis-post-1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:03:05.676Z</news:publication_date>
+      <news:title>Recruitment in Dhaka South City Corporation on daily wage basis, post 1810</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/pdf-files-could-be-secretly-sent-to-iphone-due-to-an-ios-bug</loc>
     <news:news>
       <news:publication>
@@ -3870,28 +3936,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T07:32:06.514Z</news:publication_date>
       <news:title>Will 19th teacher recruitment circular be out by 31 December?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-does-gps-determine-location</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:03:10.549Z</news:publication_date>
-      <news:title>জিপিএস কীভাবে অবস্থান নির্ধারণ করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-does-gps-determine-location</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:03:10.549Z</news:publication_date>
-      <news:title>How GPS pinpoints your location</news:title>
     </news:news>
   </url>
 </urlset>
