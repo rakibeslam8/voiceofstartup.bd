@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/tk-2-lakh-profit-in-3-years-on-tk-8-lakh-investment-why-so-much-intere</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:33:10.654Z</news:publication_date>
+      <news:title>৮ লাখ টাকা বিনিয়োগে ৩ বছরে ২ লাখ টাকা মুনাফা, ব্র্যাক ব্যাংকের বন্ডে এত আগ্রহ কেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/tk-2-lakh-profit-in-3-years-on-tk-8-lakh-investment-why-so-much-intere</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:33:10.654Z</news:publication_date>
+      <news:title>Tk 2 lakh profit in 3 years on Tk 8 lakh investment, why so much interest in BRAC Bank bonds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/apply-for-jobs-in-lankabangla-besides-experience</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:32:05.783Z</news:publication_date>
+      <news:title>লংকাবাংলায় চাকরি, অভিজ্ঞতা ছাড়াও আবেদন করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/apply-for-jobs-in-lankabangla-besides-experience</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:32:05.783Z</news:publication_date>
+      <news:title>Apply for jobs in Lankabangla, besides experience</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/51st-bcs-results-start-what-is-the-result-this-week</loc>
     <news:news>
       <news:publication>
@@ -3782,50 +3826,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T02:35:07.906Z</news:publication_date>
       <news:title>BRAC Recruiting Associate Officers; Apply by January 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/scientists-have-detected-the-first-radio-signal-from-aliens</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:33:06.627Z</news:publication_date>
-      <news:title>ভিনগ্রহ থেকে প্রথম বেতারসংকেত শনাক্ত করলেন বিজ্ঞানীরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/scientists-have-detected-the-first-radio-signal-from-aliens</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:33:06.627Z</news:publication_date>
-      <news:title>Astronomers Detect First Direct Radio Signal From a Planet Beyond Our Solar System</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/302-jobs-in-the-ministry-of-lands-know-the-complete-application-rules</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:32:04.632Z</news:publication_date>
-      <news:title>ভূমি মন্ত্রণালয়ে ৩০২ পদে চাকরি, জেনে নিন আবেদনের পূর্ণাঙ্গ নিয়ম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/302-jobs-in-the-ministry-of-lands-know-the-complete-application-rules</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:32:04.632Z</news:publication_date>
-      <news:title>Ministry of Lands to Hire 302 Surveyors; Here Is How to Apply</news:title>
     </news:news>
   </url>
 </urlset>
