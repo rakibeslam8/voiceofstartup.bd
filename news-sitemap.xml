@@ -3696,26 +3696,4 @@
       <news:title>1,407 investors use scrip netting on first day in Dhaka market, Tk 25 crore traded</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-receives-69-of-maldives-outward-remittances-in-2025</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T16:35:00.217Z</news:publication_date>
-      <news:title>২০২৫ সালে মালদ্বীপ থেকে পাঠানো রেমিট্যান্সের ৬৯ শতাংশই গেছে বাংলাদেশে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-receives-69-of-maldives-outward-remittances-in-2025</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T16:35:00.217Z</news:publication_date>
-      <news:title>Bangladesh receives 69% of Maldives&#39; outward remittances in 2025</news:title>
-    </news:news>
-  </url>
 </urlset>
