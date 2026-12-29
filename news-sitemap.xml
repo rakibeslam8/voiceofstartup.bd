@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/domestic-companies-investing-in-the-production-of-solar-power-equipmen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:04:09.918Z</news:publication_date>
+      <news:title>সৌরবিদ্যুতের সরঞ্জাম উৎপাদনে বিনিয়োগে দেশীয় প্রতিষ্ঠান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/domestic-companies-investing-in-the-production-of-solar-power-equipmen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:04:09.918Z</news:publication_date>
+      <news:title>Domestic companies investing in the production of solar power equipment</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/akiz-group-will-recruit-apply-even-if-you-are-35-years-old</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:03:05.106Z</news:publication_date>
+      <news:title>নিয়োগ দেবে আকিজ গ্রুপ, বয়স ৩৫ হলেও আবেদন করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/akiz-group-will-recruit-apply-even-if-you-are-35-years-old</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:03:05.106Z</news:publication_date>
+      <news:title>Akiz Group will recruit, apply even if you are 35 years old</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/sara-ali-khan-bought-the-house-take-a-look-inside</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:02:08.443Z</news:publication_date>
+      <news:title>বাড়ি কিনেছেন সারা আলী খান, ঘুরে দেখুন অন্দর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/sara-ali-khan-bought-the-house-take-a-look-inside</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:02:08.443Z</news:publication_date>
+      <news:title>Sara Ali Khan bought the house, take a look inside</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bank-asia-will-hire-for-the-post-of-internal-auditor</loc>
     <news:news>
       <news:publication>
@@ -3716,50 +3782,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T05:02:16.089Z</news:publication_date>
       <news:title>AI offers solutions but raises the risk of error. Who is accountable?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/n-risers-internship-program-will-hire-cash-2-days-off-per-week</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:03:16.010Z</news:publication_date>
-      <news:title>এন-রাইজার্স ইন্টার্নশিপ প্রোগ্রামে নিয়োগ দেবে নগদ, সপ্তাহে ২দিন ছুটি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/n-risers-internship-program-will-hire-cash-2-days-off-per-week</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:03:16.010Z</news:publication_date>
-      <news:title>Nagad Hiring Interns for N-Risers Programme, With Two Days Off a Week</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/9-skills-that-will-come-in-handy-to-stay-ahead-at-work-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:02:13.052Z</news:publication_date>
-      <news:title>২০২৭ সালে কর্মক্ষেত্রে এগিয়ে থাকতে যে ৯ দক্ষতা কাজে আসবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/9-skills-that-will-come-in-handy-to-stay-ahead-at-work-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:02:13.052Z</news:publication_date>
-      <news:title>Nine Skills to Keep You Ahead at Work in 2027</news:title>
     </news:news>
   </url>
 </urlset>
