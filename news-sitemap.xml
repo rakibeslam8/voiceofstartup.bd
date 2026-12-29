@@ -8,7 +8,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T08:33:05.288Z</news:publication_date>
-      <news:title>ক্রেতারা এমন ব্র্যান্ডগুলি খুঁজে বের করে যা খুব AI-তৈরি মনে হয়, মানুষের স্পর্শের দিকে ঝুঁকে পড়ে: অধ্যয়ন৷</news:title>
+      <news:title>এআই-নির্ভর ব্র্যান্ডে আগ্রহ হারাচ্ছেন ক্রেতারা, ঝুঁকছেন মানবিক ছোঁয়ার দিকে: সমীক্ষা</news:title>
     </news:news>
   </url>
   <url>
@@ -195,7 +195,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T07:04:06.045Z</news:publication_date>
-      <news:title>Recruitment of 700 Officers at 300 Marks in Special BCS, Check Subject Wise Mark Distribution</news:title>
+      <news:title>Govt to recruit 700 officers through special BCS with 300-mark exam; see mark distribution</news:title>
     </news:news>
   </url>
   <url>
@@ -217,7 +217,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T07:03:05.676Z</news:publication_date>
-      <news:title>Recruitment in Dhaka South City Corporation on daily wage basis, post 1810</news:title>
+      <news:title>Dhaka South City Corporation to hire 1,810 daily-wage workers</news:title>
     </news:news>
   </url>
   <url>
@@ -3848,50 +3848,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T09:06:00.308Z</news:publication_date>
       <news:title>Trust Bank Job Circular: Applications Open Online</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/rooppur-nuclear-power-plant-s-first-unit-in-pabna-receives-licence-for</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:46:00.198Z</news:publication_date>
-      <news:title>রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের প্রথম ইউনিট পেল পরীক্ষামূলক পরিচালনার লাইসেন্স</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/rooppur-nuclear-power-plant-s-first-unit-in-pabna-receives-licence-for</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:46:00.198Z</news:publication_date>
-      <news:title>Rooppur nuclear power plant’s first unit in Pabna receives licence for trial operation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/singer-launches-beko-flatbed-microwave-oven</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:46:00.198Z</news:publication_date>
-      <news:title>সিঙ্গারের বাজারে বেকো ফ্ল্যাটবেড মাইক্রোওয়েভ ওভেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/singer-launches-beko-flatbed-microwave-oven</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:46:00.198Z</news:publication_date>
-      <news:title>Singer launches Beko flatbed microwave oven</news:title>
     </news:news>
   </url>
 </urlset>
