@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:02:07 GMT</lastBuildDate>
+    <item>
+      <title>Google says hacker stole code of two Gemini AI models in data breach</title>
+      <link>https://www.voiceofstartup.bd/en/read/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach</guid>
+      <pubDate>Tue, 29 Dec 2026 21:02:07 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Google says hacker stole code of two Gemini AI models in data breach</description>
+    </item>
     <item>
       <title>Garment workers&#39; minimum wage raised by Tk 4,500; notification issued</title>
       <link>https://www.voiceofstartup.bd/en/read/minimum-wage-of-garment-workers-increased-by-tk-4-500-notification-iss</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 12:34:20 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bhutan&#39;s minister of industry, commerce and employment meets Bangladesh’s commerce ministry</description>
-    </item>
-    <item>
-      <title>Quicket wins South Asia AI Innovation ICT Award 2026</title>
-      <link>https://www.voiceofstartup.bd/en/read/quicket-wins-south-asia-ai-innovation-ict-award-2026</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/quicket-wins-south-asia-ai-innovation-ict-award-2026</guid>
-      <pubDate>Tue, 29 Dec 2026 12:07:17 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Quicket Limited, a Dhaka-based event ticketing platform, has won the South Asia AI Innovation ICT Award 2026. The award was presented at The Soaltee, Kathmandu, during the 11th inDrive ICT Award, organised by Living with ICT and ICT Foundation Nepal, according to a press release.</description>
     </item>
   </channel>
 </rss>
