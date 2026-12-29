@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/under-the-guise-of-growth-the-garment-industry-is-under-various-pressu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:32:16.038Z</news:publication_date>
+      <news:title>প্রবৃদ্ধির আড়ালে বছরজুড়ে নানামুখী চাপে পোশাকশিল্প</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/under-the-guise-of-growth-the-garment-industry-is-under-various-pressu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:32:16.038Z</news:publication_date>
+      <news:title>Under the guise of growth, the garment industry is under various pressures throughout the year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/new-recruitment-circular-in-forest-department-will-take-345-people</loc>
     <news:news>
       <news:publication>
