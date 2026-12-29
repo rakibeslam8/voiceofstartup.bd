@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:04:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:32:05 GMT</lastBuildDate>
+    <item>
+      <title>সেনব্যাংকের হস্তক্ষেপ সত্ত্বেও রেমিট্যান্স ডলারের হার ১২৬ টাকার উপরে রয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/remittance-dollar-rate-stays-above-tk126-despite-cenbank-intervention</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/remittance-dollar-rate-stays-above-tk126-despite-cenbank-intervention</guid>
+      <pubDate>Tue, 29 Dec 2026 04:32:05 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>ব্যাংকের বাইরে নগদ ডলারের দাম ৬.৪০ টাকা পর্যন্ত বেশি।</description>
+    </item>
     <item>
       <title>সৌরবিদ্যুতের সরঞ্জাম উৎপাদনে বিনিয়োগে দেশীয় প্রতিষ্ঠান</title>
       <link>https://www.voiceofstartup.bd/read/domestic-companies-investing-in-the-production-of-solar-power-equipmen</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 19:32:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বাণিজ্যিক ব্যাংকে নগদ ডলারের ঘাটতি এবং বিদেশ থেকে আনা বৈদেশিক মুদ্রা জমায় বিধিনিষেধের কারণে ব্যাংকিং চ্যানেল ও খোলাবাজারের দামের ব্যবধান বাড়ছে।</description>
-    </item>
-    <item>
-      <title>নিরাপত্তার মান কমানোর চেষ্টার বিস্তারিত বিবরণ দিলেন ওপেনএআই ও অ্যানথ্রপিকের সাবেক গবেষকেরা, আদালতের নথিতে উঠে এসেছে</title>
-      <link>https://www.voiceofstartup.bd/read/former-openai-anthropic-researchers-detail-effort-to-lower-safety-stan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/former-openai-anthropic-researchers-detail-effort-to-lower-safety-stan</guid>
-      <pubDate>Mon, 28 Dec 2026 19:02:08 GMT</pubDate>
-      <category>আন্তর্জাতিক স্টার্টআপ</category>
-      <description>চার অঙ্গরাজ্যের অ্যাটর্নি জেনারেলের দায়ের করা মামলায় জমা পড়া হলফনামায় সাত এআই গবেষক বড় এআই কোম্পানিগুলোর নিরাপত্তা-ঘাটতির বিস্তারিত তুলে ধরেছেন। ওপেনএআই ও অ্যানথ্রপিক অভিযোগ অস্বীকার করেছে।</description>
     </item>
   </channel>
 </rss>
