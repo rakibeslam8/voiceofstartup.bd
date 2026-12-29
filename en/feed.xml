@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:01:08 GMT</lastBuildDate>
+    <item>
+      <title>Bezos Academy is developing an AI app to give advice on parenting</title>
+      <link>https://www.voiceofstartup.bd/en/read/bezos-academy-is-developing-an-ai-app-to-give-advice-on-parenting</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bezos-academy-is-developing-an-ai-app-to-give-advice-on-parenting</guid>
+      <pubDate>Tue, 29 Dec 2026 05:01:08 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>The artificial intelligence (AI)-powered app will suggest what kind of sports parents can play with their children to help them grow and learn.</description>
+    </item>
     <item>
       <title>Remittance dollar rate stays above Tk126 despite cenbank intervention</title>
       <link>https://www.voiceofstartup.bd/en/read/remittance-dollar-rate-stays-above-tk126-despite-cenbank-intervention</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 20:02:06 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>What Trump&#39;s decision means for US restrictions on China&#39;s access to AI chips</description>
-    </item>
-    <item>
-      <title>Cash dollar sells for Tk131.80 on open market, Tk6.40 above bank rate</title>
-      <link>https://www.voiceofstartup.bd/en/read/cash-dollar-sells-for-tk131-80-on-open-market-tk6-40-above-bank-rate</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cash-dollar-sells-for-tk131-80-on-open-market-tk6-40-above-bank-rate</guid>
-      <pubDate>Mon, 28 Dec 2026 19:32:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Cash dollar shortages at commercial banks and restrictions on deposits of foreign currency brought from abroad widen the gap between banking-channel and open-market rates.</description>
     </item>
   </channel>
 </rss>

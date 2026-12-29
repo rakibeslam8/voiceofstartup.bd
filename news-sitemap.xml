@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bezos-academy-is-developing-an-ai-app-to-give-advice-on-parenting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:01:08.182Z</news:publication_date>
+      <news:title>সন্তান লালনপালনের পরামর্শ দিতে এআই অ্যাপ তৈরি করছে বেজোস একাডেমি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bezos-academy-is-developing-an-ai-app-to-give-advice-on-parenting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:01:08.182Z</news:publication_date>
+      <news:title>Bezos Academy is developing an AI app to give advice on parenting</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/remittance-dollar-rate-stays-above-tk126-despite-cenbank-intervention</loc>
     <news:news>
       <news:publication>
@@ -3782,28 +3804,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T05:32:04.060Z</news:publication_date>
       <news:title>SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-is-providing-solutions-increasing-the-risk-of-mistakes-who-is-respo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:02:16.089Z</news:publication_date>
-      <news:title>এআই সমাধান দিচ্ছে, ভুলের আশঙ্কাও বাড়াচ্ছে, দায় কার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-is-providing-solutions-increasing-the-risk-of-mistakes-who-is-respo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:02:16.089Z</news:publication_date>
-      <news:title>AI offers solutions but raises the risk of error. Who is accountable?</news:title>
     </news:news>
   </url>
 </urlset>
