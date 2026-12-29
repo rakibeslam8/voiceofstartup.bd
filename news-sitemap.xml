@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shoppers-tune-out-brands-that-feel-too-ai-made-lean-towards-a-human-to</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:33:05.288Z</news:publication_date>
+      <news:title>ক্রেতারা এমন ব্র্যান্ডগুলি খুঁজে বের করে যা খুব AI-তৈরি মনে হয়, মানুষের স্পর্শের দিকে ঝুঁকে পড়ে: অধ্যয়ন৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shoppers-tune-out-brands-that-feel-too-ai-made-lean-towards-a-human-to</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:33:05.288Z</news:publication_date>
+      <news:title>Shoppers tune out brands that feel too AI-made, lean towards a human touch: study</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/butterflies-at-kanye-bianca-s-wedding-reception-more-surprises-in-stor</loc>
     <news:news>
       <news:publication>
@@ -3870,28 +3892,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T08:46:00.198Z</news:publication_date>
       <news:title>Singer launches Beko flatbed microwave oven</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5layi9i9s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:33:00.429Z</news:publication_date>
-      <news:title>২০২৭ সালে বিশ্ব অর্থনীতি ও প্রযুক্তি বদলে দেবে যে ১২ প্রবণতা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5layi9i9s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:33:00.429Z</news:publication_date>
-      <news:title>12 Trends That Will Reshape the Global Economy and Technology in 2027</news:title>
     </news:news>
   </url>
 </urlset>
