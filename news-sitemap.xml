@@ -1,6 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/make-2027-the-year-of-the-cockroach</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:36:04.822Z</news:publication_date>
+      <news:title>২০২৭ কে তেলাপোকার বছর করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/make-2027-the-year-of-the-cockroach</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:36:04.822Z</news:publication_date>
+      <news:title>Make 2027 the year of the cockroach</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/will-your-job-look-the-same-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:35:07.700Z</news:publication_date>
+      <news:title>আপনার চাকরি কি ২০২৭ সালে একই রকম দেখাবে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/will-your-job-look-the-same-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:35:07.700Z</news:publication_date>
+      <news:title>Will your job look the same in 2027?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-ai-squeeze-is-coming</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:34:08.873Z</news:publication_date>
+      <news:title>AI স্কুইজ আসছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-ai-squeeze-is-coming</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:34:08.873Z</news:publication_date>
+      <news:title>The AI squeeze is coming</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/nabil-group-plans-to-invest-tk-1-200cr-in-solar-power</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:33:06.037Z</news:publication_date>
+      <news:title>নাবিল গ্রুপ সৌরবিদ্যুতে ১,২০০ কোটি টাকা বিনিয়োগের পরিকল্পনা করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nabil-group-plans-to-invest-tk-1-200cr-in-solar-power</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:33:06.037Z</news:publication_date>
+      <news:title>Nabil Group plans to invest Tk 1,200cr in solar power</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/dhaka-south-city-corporation-recruitment-circular-will-take-1-810-peop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:32:06.635Z</news:publication_date>
+      <news:title>ঢাকা দক্ষিণ সিটি কর্পোরেশনে নিয়োগ বিজ্ঞপ্তি, নেবে ১,৮১০ জন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dhaka-south-city-corporation-recruitment-circular-will-take-1-810-peop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:32:06.635Z</news:publication_date>
+      <news:title>Dhaka South City Corporation recruitment circular, will take 1,810 people</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/rancon-rolls-out-locally-assembled-wuling-cars-starting-at-tk-25-lakh</loc>
     <news:news>
       <news:publication>
@@ -3804,138 +3914,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T08:02:13.404Z</news:publication_date>
       <news:title>15 Talking Points From the Fashion World in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-aims-to-be-among-the-top-50-in-the-global-investment-compet</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:37:05.991Z</news:publication_date>
-      <news:title>বৈশ্বিক বিনিয়োগ প্রতিযোগিতায় শীর্ষ ৫০-এ আসার লক্ষ্য বাংলাদেশের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-aims-to-be-among-the-top-50-in-the-global-investment-compet</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:37:05.991Z</news:publication_date>
-      <news:title>Bangladesh aims to break into top 50 on ease of doing business</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/mutual-trust-bank-will-hire-manpower-in-dhaka</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:36:05.821Z</news:publication_date>
-      <news:title>ঢাকায় জনবল নিয়োগ দেবে মিউচুয়াল ট্রাস্ট ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/mutual-trust-bank-will-hire-manpower-in-dhaka</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:36:05.821Z</news:publication_date>
-      <news:title>Mutual Trust Bank recruiting in Dhaka for Assistant Manager to Senior Manager posts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/anwar-landmark-showcases-projects-at-rehab-fair-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:35:07.995Z</news:publication_date>
-      <news:title>রিহ্যাব ফেয়ার ২০২৬-এ প্রকল্প তুলে ধরেছে আনোয়ার ল্যান্ডমার্ক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/anwar-landmark-showcases-projects-at-rehab-fair-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:35:07.995Z</news:publication_date>
-      <news:title>Anwar Landmark showcases projects at REHAB Fair 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-eyes-shock-responsive-social-protection-system-says-social-welfar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:34:06.167Z</news:publication_date>
-      <news:title>আকস্মিক সংকটে সাড়া দেওয়ার মতো সামাজিক সুরক্ষা ব্যবস্থা ভাবছে সরকার: সমাজকল্যাণ সচিব</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-eyes-shock-responsive-social-protection-system-says-social-welfar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:34:06.167Z</news:publication_date>
-      <news:title>Govt eyes shock-responsive social protection system, says Social Welfare Secy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/fortress-showcases-luxury-residences-penthouses-at-rehab-fair</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:33:04.876Z</news:publication_date>
-      <news:title>রিহ্যাব ফেয়ারে বিলাসবহুল আবাসন ও পেন্টহাউস নিয়ে ফরট্রেস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/fortress-showcases-luxury-residences-penthouses-at-rehab-fair</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:33:04.876Z</news:publication_date>
-      <news:title>FORTRESS showcases luxury residences, penthouses at REHAB Fair</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/will-the-notification-for-19th-teacher-recruitment-be-published-by-31s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:32:06.514Z</news:publication_date>
-      <news:title>৩১ ডিসেম্বরের মধ্যে ১৯তম শিক্ষক নিয়োগে বিজ্ঞপ্তি প্রকাশ হবে কি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/will-the-notification-for-19th-teacher-recruitment-be-published-by-31s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:32:06.514Z</news:publication_date>
-      <news:title>Will 19th teacher recruitment circular be out by 31 December?</news:title>
     </news:news>
   </url>
 </urlset>
