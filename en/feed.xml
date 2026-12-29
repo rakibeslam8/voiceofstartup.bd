@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:35:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:02:07 GMT</lastBuildDate>
+    <item>
+      <title>PDF files could be secretly sent to iPhone due to an iOS bug</title>
+      <link>https://www.voiceofstartup.bd/en/read/pdf-files-could-be-secretly-sent-to-iphone-due-to-an-ios-bug</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/pdf-files-could-be-secretly-sent-to-iphone-due-to-an-ios-bug</guid>
+      <pubDate>Tue, 29 Dec 2026 07:02:07 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>A security flaw in iOS certificates could have been used to impersonate iPhone owners and secretly send PDF files via AirDrop, according to cyber security firm Calif.</description>
+    </item>
     <item>
       <title>United Insurance holds insurance literacy seminar at UIU</title>
       <link>https://www.voiceofstartup.bd/en/read/united-insurance-holds-insurance-literacy-seminar-at-uiu</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 28 Dec 2026 22:36:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Gold prices fell more ‌than 1 percent on Monday, pressured by a firmer dollar and expectations of further policy tightening by the US Federal Reserve.</description>
-    </item>
-    <item>
-      <title>China plans to boost spending next year to prop up economy</title>
-      <link>https://www.voiceofstartup.bd/en/read/china-plans-to-boost-spending-next-year-to-prop-up-economy</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/china-plans-to-boost-spending-next-year-to-prop-up-economy</guid>
-      <pubDate>Mon, 28 Dec 2026 22:35:03 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>China’s finance ministry plans to increase spending in 2027 to provide “strong support” for ‌economic growth, according to a statement issued after a two-day fiscal work conference.</description>
     </item>
   </channel>
 </rss>
