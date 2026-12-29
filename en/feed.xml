@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:34:40 GMT</lastBuildDate>
+    <item>
+      <title>Future Startup Quarterly Update: October to December 2026</title>
+      <link>https://www.voiceofstartup.bd/en/read/future-startup-quarterly-update-october-to-december-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/future-startup-quarterly-update-october-to-december-2026</guid>
+      <pubDate>Tue, 29 Dec 2026 13:34:40 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>This is our first quarterly update after quite a long time. I used to write these updates on an irregular cadence in the past, but stopped doing so a couple</description>
+    </item>
     <item>
       <title>Which key trends will shape global energy markets in 2027?</title>
       <link>https://www.voiceofstartup.bd/en/read/which-key-trends-will-shape-global-energy-markets-in-2027</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 07:35:07 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>In 2027, the most significant workplace transformations may not necessarily involve the disappearance of entire professions, but rather a fundamental shift in how existing jobs are performed.</description>
-    </item>
-    <item>
-      <title>The AI squeeze is coming</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-ai-squeeze-is-coming</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-ai-squeeze-is-coming</guid>
-      <pubDate>Tue, 29 Dec 2026 07:34:08 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>. Instead of triggering a massive wave of redundancies, international reports say AI mostly gave companies a fresh way to frame restructuring.</description>
     </item>
   </channel>
 </rss>

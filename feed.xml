@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:34:40 GMT</lastBuildDate>
+    <item>
+      <title>ভবিষ্যত স্টার্টআপ ত্রৈমাসিক আপডেট: অক্টোবর থেকে ডিসেম্বর ২০২৬</title>
+      <link>https://www.voiceofstartup.bd/read/future-startup-quarterly-update-october-to-december-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/future-startup-quarterly-update-october-to-december-2026</guid>
+      <pubDate>Tue, 29 Dec 2026 13:34:40 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অনেকদিন পর এটি আমাদের প্রথম ত্রৈমাসিক আপডেট। আমি অতীতে একটি অনিয়মিত ক্যাডেন্সের উপর এই আপডেটগুলি লিখতাম, কিন্তু এক দম্পতি তা করা বন্ধ করে দিয়েছিলাম</description>
+    </item>
     <item>
       <title>কোন মূল প্রবণতা ২০২৭ সালে বিশ্বব্যাপী শক্তির বাজারকে রূপ দেবে?</title>
       <link>https://www.voiceofstartup.bd/read/which-key-trends-will-shape-global-energy-markets-in-2027</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 07:35:07 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>২০২৭ সালে কর্মক্ষেত্রের সবচেয়ে বড় রূপান্তর হয়তো কোনো পেশার বিলুপ্তি নয়, বরং বিদ্যমান কাজ যেভাবে সম্পন্ন হয়, তার মৌলিক পরিবর্তন।</description>
-    </item>
-    <item>
-      <title>এআইয়ের চাপ আসছে</title>
-      <link>https://www.voiceofstartup.bd/read/the-ai-squeeze-is-coming</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-ai-squeeze-is-coming</guid>
-      <pubDate>Tue, 29 Dec 2026 07:34:08 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>ব্যাপক ছাঁটাইয়ের ঢেউ তোলার বদলে আন্তর্জাতিক প্রতিবেদনগুলোর ভাষ্য, এআই মূলত প্রতিষ্ঠানগুলোকে পুনর্গঠনের নতুন একটি উপলক্ষ দিয়েছে।</description>
     </item>
   </channel>
 </rss>
