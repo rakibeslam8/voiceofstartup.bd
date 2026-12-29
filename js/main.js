@@ -5,6 +5,9 @@
   const MD = window.VOSB_MD;
   let POSTS = [];                 // live posts (list view, no body)
   let postsState = API && API.configured ? "loading" : "ready"; // loading | ready | error
+  let EXTRA = [];                 // Back from an article: stories that were open beyond the newest ones (see snapUse)
+  let needHref = null;            // Back from an article: the story the reader was at (the list opens far enough to show it)
+  const navKind = () => { try { return (performance.getEntriesByType("navigation")[0] || {}).type || ""; } catch (e) { return ""; } };   // navigate | reload | back_forward
   const renderers = [];
   let lang = "bn";
   try { lang = localStorage.getItem("vosb-lang") || "bn"; } catch (e) {}
@@ -603,7 +606,7 @@
     if (!cat || cat === "all" || CATP[cat] || !API || !API.configured || !API.listByCat) return;
     const e = CATP[cat] = { state: "busy", rows: [] };
     API.listByCat(cat, 24).then((rows) => { e.rows = rows; e.state = "done"; }).catch(() => { e.state = "error"; })
-      .then(() => { if (document.getElementById("news-list")) renderNews(); });
+      .then(() => { if (document.getElementById("news-list")) keepPlace(renderNews); });
   }
 
   /* News listing with filters */
@@ -666,6 +669,10 @@
     ensureCatPage(active);
     const cp = active !== "all" ? CATP[active] : null;
     let inCat = POSTS.filter((p) => active === "all" || p.cat === active);
+    if (EXTRA.length) {                                                                 // Back from an article: the stories that were open beyond the first ones
+      const have = new Set(inCat.map((p) => p.slug)), more = EXTRA.filter((p) => (active === "all" || p.cat === active) && !have.has(p.slug));
+      if (more.length) inCat = inCat.concat(more).sort((a, b) => toDate(b.date) - toDate(a.date));
+    }
     if (cp && cp.rows.length) {                                                         // add this topic's own newest stories that are not in the first 200
       const have = new Set(inCat.map((p) => p.slug));
       const extra = cp.rows.filter((p) => !have.has(p.slug));
@@ -691,16 +698,23 @@
     inCat.forEach((p) => { const k = mKey(p.date); months[k] = (months[k] || 0) + 1; });
     const dayCount = { today: 0, yesterday: 0 };
     inCat.forEach((p) => { const d = dKey(p.date); if (d === DAY.today) dayCount.today++; else if (d === DAY.yesterday) dayCount.yesterday++; });
-    if (ST.month && !isDay(ST.month) && !months[ST.month]) ST.month = "";
+    const full = ready && (OLD.done || OLD.tried || POSTS.length < 200);                  // every story that will come has come
+    if (full && ST.month && !isDay(ST.month) && !months[ST.month]) ST.month = "";
     if (isDay(ST.month)) items = items.filter((p) => dKey(p.date) === DAY[ST.month]);
     else if (ST.month) items = items.filter((p) => mKey(p.date) === ST.month);
     if (ST.sort === "top") items = items.slice().sort((a, b) => (b.views || 0) - (a.views || 0) || toDate(b.date) - toDate(a.date));
     const num = (n) => (lang === "bn" ? Number(n).toLocaleString("bn-BD") : String(n));
     const PER = 12;
     const pages = Math.max(1, Math.ceil(items.length / PER));
-    ST.page = Math.min(Math.max(1, ST.page), pages);
+    /* ST.page = batches the reader opened (kept in the address as ?page=N); ST.cur = batches that can be drawn right now. While stories are still
+       loading there is less to draw, so ST.page must not be cut down: cutting it made Back show only the first 12 stories and land at the footer. */
+    if (ready && needHref) { const k = items.findIndex((p) => readUrl(p) === needHref); if (k >= 0) ST.page = Math.max(ST.page, Math.ceil((k + 1) / PER)); }
+    ST.page = Math.max(1, ST.page);
+    if (full && !(cp && cp.state === "busy") && !ST.pend) ST.page = Math.min(ST.page, pages);
+    ST.cur = Math.min(ST.page, pages);
     currentItemsCount = () => items.length;
-    const pageItems = items.slice(0, ST.page * PER);                 // "Read more" adds the next batch under the ones already shown
+    const pageItems = items.slice(0, ST.cur * PER);                 // "Read more" adds the next batch under the ones already shown
+    ST.open = ready ? pageItems : [];
     const filtered = !!(ST.q || ST.month);
 
     mountListTools(list, num);
@@ -744,7 +758,7 @@
     }
 
     const searchWait = ready && !!ST.q && !!ST.pend && ST.pend === ST.q && !items.length;
-    const waiting = searchWait || (ready && !inCat.length && !!cp && (cp.state === "busy" || (cp.state === "error" && OLD.busy)));   // a finished topic answer is final; only a failed one falls back on the older-stories loader
+    const waiting = searchWait || (ready && !!ST.month && !items.length && !full) || (ready && !inCat.length && !!cp && (cp.state === "busy" || (cp.state === "error" && OLD.busy)));   // a finished topic answer is final; only a failed one falls back on the older-stories loader
     const lead = ready && !filtered && ST.sort === "new" && items.length >= 4 && window.matchMedia("(max-width: 760px)").matches;   // phones: newest story gets the big lead card; larger screens show equal cards
     list.classList.toggle("post-grid", (!(ready && !items.length) || waiting) && postsState !== "error");
     list.innerHTML = ready && items.length
@@ -758,13 +772,14 @@
     }
     const more = $("#load-more");
     if (more) {
-      const left = ready && (ST.page < pages || (!OLD.done && POSTS.length >= 200));   // after the loaded stories, "Read more" fetches older ones from the server
+      const left = ready && (ST.cur < pages || (!OLD.done && POSTS.length >= 200));   // after the loaded stories, "Read more" fetches older ones from the server
       more.hidden = !left;
       more.textContent = T("আরও পড়ুন", "Read more");
       if (!more.dataset.wired) {
         more.dataset.wired = "1";
         more.addEventListener("click", async () => {
-          if (ST.page * PER_PAGE < currentItemsCount() || OLD.done || OLD.busy) { ST.page += 1; syncUrl(); renderNews(); return; }
+          ST.page = ST.cur;
+          if (ST.page * PER_PAGE < currentItemsCount() || OLD.done || OLD.busy) { ST.page += 1; syncUrl(); keepPlace(renderNews); return; }
           OLD.busy = true; more.disabled = true;
           try {
             const oldest = POSTS.reduce((m, p) => (toDate(p.date) < m ? toDate(p.date) : m), new Date());
@@ -774,17 +789,27 @@
             if (rows.length < 60) OLD.done = true;
           } catch (e) { /* try again on the next click */ }
           OLD.busy = false; more.disabled = false;
-          ST.page += 1; syncUrl(); renderNews();
+          ST.page += 1; syncUrl(); keepPlace(renderNews);
         });
       }
     }
     const pg = $("#pager"); if (pg) { pg.hidden = true; pg.innerHTML = ""; }
   }
   if (!window.__vosbMq) { window.__vosbMq = window.matchMedia("(max-width: 760px)"); const f = () => { if (document.getElementById("news-list")) renderNews(); }; (window.__vosbMq.addEventListener ? window.__vosbMq.addEventListener("change", f) : window.__vosbMq.addListener(f)); }
-  const OLD = { done: false, busy: false };      // older stories beyond the first 200 are fetched on demand
+  /* redraw the list without moving the reader: the story that is on screen stays where it is, even if something above it changes height */
+  function keepPlace(draw) {
+    const list = document.getElementById("news-list"), vis = () => Array.prototype.slice.call(list ? list.querySelectorAll("a[href].nc, a[href].pt") : []);
+    const a = (window.pageYOffset || 0) > 40 ? vis().find((e) => { const r = e.getBoundingClientRect(); return r.bottom > 80 && r.top < window.innerHeight - 60; }) : null;
+    const h = a && a.getAttribute("href"), top = a && a.getBoundingClientRect().top;
+    draw();
+    if (!a) return;
+    const b = vis().find((e) => e.getAttribute("href") === h), d = b ? b.getBoundingClientRect().top - top : 0;
+    if (Math.abs(d) > 1) { const de = document.documentElement, o = de.style.scrollBehavior; de.style.scrollBehavior = "auto"; window.scrollBy(0, d); de.style.scrollBehavior = o; }
+  }
+  const OLD = { done: false, busy: false, tried: false };      // older stories beyond the first 200 are fetched on demand
   const PER_PAGE = 12;
   let currentItemsCount = () => 0;
-  const ST = { init: false, q: "", sort: "new", month: "", page: 1, server: [], serverQ: "", pend: "", panel: false };
+  const ST = { init: false, q: "", sort: "new", month: "", page: 1, cur: 1, open: [], server: [], serverQ: "", pend: "", panel: false };
   const searchEmpty = () => `<div class="empty-state"><div class="es-ic" aria-hidden="true">🔍</div>
       <h3>${T("কোনো ফলাফল পাওয়া যায়নি", "No matching stories")}</h3>
       <p>${T("অন্য শব্দ দিয়ে খুঁজুন, অথবা ফিল্টার মুছে সব খবর দেখুন।", "Try different words, or clear the filters to see every story.")}</p>
@@ -1338,8 +1363,38 @@
     observeAds();
   }
 
+  /* Back from an article: the News page, the topic pages and the home page are drawn at once from a copy of the list as it was left
+     (also after "Read more"), so nothing has to load before the reader is back at the same story. Used only on Back/Forward, for 30 minutes. */
+  const SNAP = "vosb-list-v1:", snapPage = () => !!(document.getElementById("news-list") || document.getElementById("home-cats"));
+  function snapSave() {
+    if (postsState !== "ready" || !POSTS.length || !snapPage()) return;
+    try {
+      const posts = POSTS.slice(0, 240), have = new Set(posts.map((p) => p.slug)), cat = {};
+      Object.keys(CATP).forEach((k) => { if (CATP[k].state === "done") cat[k] = CATP[k].rows; });
+      const v = JSON.stringify({ t: Date.now(), posts, extra: ST.open.filter((p) => !have.has(p.slug)).slice(0, 600), old: OLD.done && POSTS.length <= 240, cat, catx: catxState === "done" ? CATX : null });
+      const keys = Object.keys(sessionStorage).filter((k) => k.indexOf(SNAP) === 0 && k !== SNAP + location.pathname);
+      const age = (k) => { try { return +(/^\{"t":(\d+)/.exec(sessionStorage.getItem(k)) || [0, 0])[1]; } catch (e) { return 0; } };
+      keys.sort((a, b) => age(b) - age(a)).slice(2).forEach((k) => sessionStorage.removeItem(k));             // keep the last three lists
+      try { sessionStorage.setItem(SNAP + location.pathname, v); }
+      catch (e) { keys.forEach((k) => sessionStorage.removeItem(k)); sessionStorage.setItem(SNAP + location.pathname, v); }
+    } catch (e) { /* no room: Back simply loads the list again */ }
+  }
+  window.addEventListener("pagehide", snapSave);
+  function snapUse() {
+    if (navKind() !== "back_forward" || !snapPage()) return false;
+    try {
+      const c = JSON.parse(sessionStorage.getItem(SNAP + location.pathname) || "null");
+      if (!c || !Array.isArray(c.posts) || !c.posts.length || Date.now() - c.t > 30 * 60 * 1000) return false;
+      POSTS = c.posts; EXTRA = Array.isArray(c.extra) ? c.extra : []; OLD.done = !!c.old;
+      Object.keys(c.cat || {}).forEach((k) => { CATP[k] = { state: "done", rows: c.cat[k] || [] }; });
+      if (c.catx) { Object.assign(CATX, c.catx); catxState = "done"; }
+      postsState = "ready"; return true;
+    } catch (e) { return false; }
+  }
+
   async function loadPosts() {
     if (!API || !API.configured) { postsState = "ready"; refresh(); return; }
+    if (postsState === "loading" && snapUse()) { refresh(); if (ST.q) runServerSearch(); loadAllOlder(); return; }
     postsState = "loading";
     { const fixed = document.body.dataset.cat; if (fixed) { if (CATP[fixed] && CATP[fixed].state === "error") delete CATP[fixed]; ensureCatPage(fixed); } }   // topic pages: ask for the topic's own stories in parallel
     try { POSTS = await API.listPosts(); postsState = "ready"; }
@@ -1362,8 +1417,8 @@
         if (rows.length < 100 || !added) OLD.done = true;
       }
     } catch (e) { /* the "Read more" button keeps working as a fallback */ }
-    OLD.busy = false;
-    if (document.getElementById("news-list")) renderNews();
+    OLD.busy = false; OLD.tried = true;
+    if (document.getElementById("news-list")) keepPlace(renderNews);
   }
 
   document.addEventListener("click", (e) => { if (e.target.closest("[data-retry]")) loadPosts(); });
@@ -1396,8 +1451,8 @@
      from the top of the screen it was), plus the plain pixel position as a fallback. On Back/Forward we keep that item at the same
      place on screen until the layout is calm (or the reader touches the page). Jumps are instant (no smooth scrolling). */
   (function () {
-    if (!("scrollRestoration" in history) || /^#\//.test(location.hash)) return;           // hash-route apps (competition, account, admin, PR) manage their own scrolling
-    const KEY = "vosb-scroll-v2", id = () => location.pathname + location.search;
+    if (!("scrollRestoration" in history) || /^\/admin/.test(location.pathname)) return;     // the admin app has its own (js/admin.js)
+    const KEY = "vosb-scroll-v2", id = () => location.pathname + location.search + (/^#\//.test(location.hash) ? location.hash : "");   // "#/..." = a page inside the competition app
     const read = () => { try { return JSON.parse(sessionStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } };
     const root = () => document.querySelector("main") || document.body;
     const links = (h) => Array.prototype.filter.call(root().querySelectorAll("a[href]"), (a) => a.getAttribute("href") === h);
@@ -1424,10 +1479,23 @@
     window.addEventListener("scroll", () => { clearTimeout(timer); timer = setTimeout(save, 120); }, { passive: true });
     window.addEventListener("pagehide", save);
     document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") save(); });
-    document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href]")) save(); }, true);   // save right before leaving through a link
+    const jump = (v) => {
+      const de = document.documentElement, old = de.style.scrollBehavior;
+      de.style.scrollBehavior = "auto"; window.scrollTo(0, Math.max(0, v)); de.style.scrollBehavior = old;
+    };
+    document.addEventListener("click", (e) => {                                            // save right before leaving through a link
+      const a = e.target.closest && e.target.closest("a[href]"); if (!a) return;
+      save();
+      /* on Back we place the page ourselves; the browser's own attempt ends at the footer when the list is not drawn yet */
+      if (!e.button && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey && a.target !== "_blank" && a.origin === location.origin && (a.pathname !== location.pathname || a.search !== location.search)) { try { history.scrollRestoration = "manual"; } catch (x) {} }
+    }, true);
+    window.addEventListener("pageshow", (e) => {                                           // the browser kept the whole page in memory: only make sure it is at the same place
+      if (!e.persisted) return;
+      try { history.scrollRestoration = "auto"; } catch (x) {}
+      const s = read()[id()]; if (s && s.y > 40 && Math.abs((window.pageYOffset || 0) - s.y) > 40) jump(s.y);
+    });
 
-    let back = false;
-    try { const n = performance.getEntriesByType("navigation")[0]; back = !!n && n.type === "back_forward"; } catch (e) {}
+    const back = navKind() === "back_forward" || navKind() === "reload";
     const want = back ? (read()[id()] || null) : null;
     if (!want || !(want.y > 40) || Date.now() - want.t > 6 * 3600 * 1000) {
       armed = true;
@@ -1450,37 +1518,41 @@
     }
     try { history.scrollRestoration = "manual"; } catch (e) {}
     const y = want.y, t0 = Date.now();
-    let done = false, lastFix = 0, iv, ro, mo;
-    const jump = (v) => {
-      const de = document.documentElement, old = de.style.scrollBehavior;
-      de.style.scrollBehavior = "auto"; window.scrollTo(0, Math.max(0, v)); de.style.scrollBehavior = old;
-    };
+    let done = false, placed = false, lastFix = 0, iv, ro, mo;
+    if (want.a) needHref = want.a.h;
     const maxY = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
     const stop = () => {
-      if (done) return; done = true;
+      if (done) return; done = true; needHref = null;
       clearInterval(iv); if (mo) mo.disconnect(); if (ro) ro.disconnect();
-      ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => window.removeEventListener(ev, stop, true));
+      ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => window.removeEventListener(ev, touched, true));
+      window.removeEventListener("hashchange", stop);
       armed = true;
     };
-    ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => window.addEventListener(ev, stop, { capture: true, passive: true }));
+    function touched() { if (placed || Date.now() - t0 > 6000) stop(); }                    // a tap while the list is still loading must not cancel the return
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach((ev) => window.addEventListener(ev, touched, { capture: true, passive: true }));
+    window.addEventListener("hashchange", stop);
+    const loading = () => snapPage() && (postsState === "loading" || (OLD.busy && !!document.getElementById("news-list")));   // the list is not complete yet
+    const endY = () => Math.max(0, Math.min(maxY(), (window.pageYOffset || 0) + root().getBoundingClientRect().bottom - window.innerHeight));   // end of the content, never the footer
     const target = () => {                                                                 // where the page should be scrolled to right now, or null if not ready
       if (want.a) {
         const el = links(want.a.h)[want.a.n];
         if (el) return (window.pageYOffset || 0) + el.getBoundingClientRect().top - want.a.off;
       }
-      return maxY() >= y - 2 ? y : null;
+      if (want.a && loading()) return null;
+      return maxY() >= y - 2 ? (want.a && snapPage() ? Math.min(y, endY()) : y) : null;
     };
     const tick = () => {
       if (done) return;
       const elapsed = Date.now() - t0, tg = target();
       if (tg !== null) {
+        placed = true;
         if (Math.abs((window.pageYOffset || 0) - tg) > 2 && tg <= maxY() + 2) { jump(tg); lastFix = Date.now(); }
         if (!lastFix) lastFix = Date.now();
         // calm = nothing had to be corrected for 2 s, and the web fonts have arrived
         const fontsOk = !document.fonts || document.fonts.status === "loaded";
         if (Date.now() - lastFix > 2000 && fontsOk && document.readyState === "complete") stop();
-      } else if (elapsed > 7000) { jump(maxY()); stop(); }                                // the page never got that tall: go as far as we can
-      if (elapsed > 12000) stop();
+      } else if (elapsed > (loading() ? 20000 : 7000)) { jump(endY()); stop(); }          // the story is gone or the page never got that tall: go to the end of the list
+      if (elapsed > (loading() ? 20000 : 12000)) stop();
     };
     iv = setInterval(tick, 80);
     try { mo = new MutationObserver(tick); mo.observe(document.documentElement, { childList: true, subtree: true }); } catch (e) {}
