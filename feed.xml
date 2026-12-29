@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:04:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:32:24 GMT</lastBuildDate>
+    <item>
+      <title>কিয়ামত দিবসের সতর্কতা এবং ডেটা সেন্টারগুলির বিরোধ সত্ত্বেও ২০২৬ সালে AI এগিয়ে যায়</title>
+      <link>https://www.voiceofstartup.bd/read/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-dat</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-dat</guid>
+      <pubDate>Tue, 29 Dec 2026 14:32:24 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>কিয়ামত সংক্রান্ত সতর্কবার্তা এবং ডেটা সেন্টারগুলির বিরুদ্ধে বিরোধ সত্ত্বেও ২০২৬ সালে AI দ্রুত এগিয়ে যায়</description>
+    </item>
     <item>
       <title>বাণিজ্য ও বিনিয়োগ নিয়ে আলোচনা করতে ব্রুনাইয়ের হাই কমিশনার প্রিমিয়ার ব্যাংকে সফর করেন</title>
       <link>https://www.voiceofstartup.bd/read/brunei-high-commissioner-visits-premier-bank-to-discuss-trade-and-inve</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 09:02:09 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>এক দিনের ব্যবধানে তা বেড়ে ১২৫ টাকা ৩৪ পয়সায় উঠেছে। কেন্দ্রীয় ব্যাংকের তথ্য অনুযায়ী, এদিন আন্তব্যাংক লেনদেনে ডলারের সর্বোচ্চ দর উঠেছিল ১২৫ টাকা ৩৬ পয়সা।</description>
-    </item>
-    <item>
-      <title>এআই-নির্ভর ব্র্যান্ডে আগ্রহ হারাচ্ছেন ক্রেতারা, ঝুঁকছেন মানবিক ছোঁয়ার দিকে: সমীক্ষা</title>
-      <link>https://www.voiceofstartup.bd/read/shoppers-tune-out-brands-that-feel-too-ai-made-lean-towards-a-human-to</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/shoppers-tune-out-brands-that-feel-too-ai-made-lean-towards-a-human-to</guid>
-      <pubDate>Tue, 29 Dec 2026 08:33:05 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>অতিমাত্রায় এআই-নির্ভর মনে হলে ব্র্যান্ডের প্রতি আগ্রহ হারান ক্রেতারা। হাতে গড়া ও মানবিক কনটেন্টের প্রতি তাঁদের আকর্ষণ বেশি, বলছে ক্যানভার সমীক্ষা।</description>
     </item>
   </channel>
 </rss>
