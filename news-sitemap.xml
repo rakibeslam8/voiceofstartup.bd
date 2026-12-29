@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/fresh-political-uncertainty-again-sparks-concerns-for-business-investm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:33:05.994Z</news:publication_date>
+      <news:title>নতুন রাজনৈতিক অনিশ্চয়তা আবার ব্যবসা, বিনিয়োগের জন্য উদ্বেগ সৃষ্টি করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/fresh-political-uncertainty-again-sparks-concerns-for-business-investm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:33:05.994Z</news:publication_date>
+      <news:title>Fresh political uncertainty again sparks concerns for business, investment</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/brac-university-will-provide-jobs-only-after-passing-hsc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:32:05.942Z</news:publication_date>
+      <news:title>এইচএসসি পাসেই চাকরি দেবে ব্র্যাক ইউনিভার্সিটি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brac-university-will-provide-jobs-only-after-passing-hsc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:32:05.942Z</news:publication_date>
+      <news:title>BRAC University will provide jobs only after passing HSC</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/shahjalal-islami-bank-opens-145th-branch-in-kuril</loc>
     <news:news>
       <news:publication>
@@ -3760,28 +3804,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T02:02:12.956Z</news:publication_date>
       <news:title>The Mystery of the White Jackal on the Banks of the Shitalakshya</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/jobs-in-dhaka-ahchaniya-mission-application-deadline-is-january-11</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:32:06.551Z</news:publication_date>
-      <news:title>ঢাকা আহ্‌ছানিয়া মিশনে চাকরি, আবেদন শেষ ১১ জানুয়ারি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/jobs-in-dhaka-ahchaniya-mission-application-deadline-is-january-11</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:32:06.551Z</news:publication_date>
-      <news:title>Dhaka Ahsania Mission hiring Monitoring Officer; applications close 11 January</news:title>
     </news:news>
   </url>
 </urlset>
