@@ -8,7 +8,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T14:41:29.158Z</news:publication_date>
-      <news:title>শক্তিশালী ব্যাঙ্কগুলি এখন চেয়ারম্যান, সিইও-দের গাড়ির জন্য সর্বোচ্চ ১.৫ কোটি টাকা খরচ করতে পারবে</news:title>
+      <news:title>আর্থিকভাবে শক্তিশালী ব্যাংকের চেয়ারম্যান ও সিইওর গাড়িতে ব্যয়সীমা বেড়ে ১.৫ কোটি টাকা</news:title>
     </news:news>
   </url>
   <url>
@@ -30,7 +30,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T14:39:24.284Z</news:publication_date>
-      <news:title>মহেশখালী মাস্টার প্ল্যানের লক্ষ্যমাত্রা ১৫০,০০০ সরাসরি কর্মসংস্থান সৃষ্টি করা</news:title>
+      <news:title>মহেশখালী মহাপরিকল্পনায় ১ লাখ ৫০ হাজার প্রত্যক্ষ কর্মসংস্থানের লক্ষ্য</news:title>
     </news:news>
   </url>
   <url>
@@ -52,7 +52,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T14:32:24.364Z</news:publication_date>
-      <news:title>কিয়ামত দিবসের সতর্কতা এবং ডেটা সেন্টারগুলির বিরোধ সত্ত্বেও ২০২৬ সালে AI এগিয়ে যায়</news:title>
+      <news:title>প্রলয়ের সতর্কবার্তা ও ডেটা সেন্টারবিরোধী আন্দোলন সত্ত্বেও ২০২৬ সালে ছুটেছে এআই</news:title>
     </news:news>
   </url>
   <url>
@@ -74,7 +74,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T14:04:14.180Z</news:publication_date>
-      <news:title>বাণিজ্য ও বিনিয়োগ নিয়ে আলোচনা করতে ব্রুনাইয়ের হাই কমিশনার প্রিমিয়ার ব্যাংকে সফর করেন</news:title>
+      <news:title>বাণিজ্য ও বিনিয়োগ নিয়ে আলোচনায় প্রিমিয়ার ব্যাংকে ব্রুনেইয়ের হাইকমিশনার</news:title>
     </news:news>
   </url>
   <url>
@@ -107,7 +107,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T14:03:12.004Z</news:publication_date>
-      <news:title>The Chairman and MDs of the bank can buy cars worth one and a half crore rupees</news:title>
+      <news:title>Bangladesh Bank raises car spending cap for chairmen, CEOs of stronger banks to Tk 1.5 crore</news:title>
     </news:news>
   </url>
   <url>
@@ -3804,94 +3804,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T15:36:00.139Z</news:publication_date>
       <news:title>A look at Aula&#39;s G7, G7 Pro V2, and A700 gaming headsets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5y5xgu0ry</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:49:00.168Z</news:publication_date>
-      <news:title>কাদুনা থেকে ড্যাফোডিল, সালিসুর ফুটবল–যাত্রা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5y5xgu0ry</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:49:00.168Z</news:publication_date>
-      <news:title>From Kaduna to Daffodil: Salisu&#39;s football journey</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/young-innovators-recognised-at-bangladesh-blockchain-and-ai-olympiad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:48:00.283Z</news:publication_date>
-      <news:title>ব্লকচেইন ও এআই অলিম্পিয়াডে সম্মানিত তরুণ উদ্ভাবকেরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/young-innovators-recognised-at-bangladesh-blockchain-and-ai-olympiad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:48:00.283Z</news:publication_date>
-      <news:title>Young innovators recognised at Bangladesh Blockchain and AI Olympiad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-chatbots-abandon-safe-medical-advice-under-pressure-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:48:00.283Z</news:publication_date>
-      <news:title>চাপের মুখে নিরাপদ চিকিৎসা পরামর্শ থেকে সরে আসে এআই চ্যাটবট: গবেষণা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-chatbots-abandon-safe-medical-advice-under-pressure-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:48:00.283Z</news:publication_date>
-      <news:title>AI chatbots abandon safe medical advice under pressure: research</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/teton-s-portable-ecg-secures-two-apicta-awards-in-jakarta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:48:00.283Z</news:publication_date>
-      <news:title>জাকার্তায় এপিক্টায় দুটি পুরস্কার জিতল টেটনের পোর্টেবল ইসিজি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/teton-s-portable-ecg-secures-two-apicta-awards-in-jakarta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:48:00.283Z</news:publication_date>
-      <news:title>TETON&#39;s portable ECG secures two APICTA awards in Jakarta</news:title>
     </news:news>
   </url>
 </urlset>
