@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/population-in-2037-may-be-200-9-lakh-10-thousand-bbs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:03:07.477Z</news:publication_date>
+      <news:title>২০৩৭ সালে জনসংখ্যা হতে পারে ২০ কোটি ৯ লাখ ১০ হাজার: বিবিএস</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/population-in-2037-may-be-200-9-lakh-10-thousand-bbs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:03:07.477Z</news:publication_date>
+      <news:title>Population in 2037 may be 200.9 lakh 10 thousand: BBS</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/why-is-the-child-having-frequent-cold-and-fever-what-to-do</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:02:06.871Z</news:publication_date>
+      <news:title>শিশুর ঘন ঘন সর্দি–জ্বর কেন হচ্ছে, কী করবেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/why-is-the-child-having-frequent-cold-and-fever-what-to-do</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:02:06.871Z</news:publication_date>
+      <news:title>Why is the child having frequent cold and fever, what to do</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/under-the-guise-of-growth-the-garment-industry-is-under-various-pressu</loc>
     <news:news>
       <news:publication>
@@ -3716,72 +3760,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:10:00.315Z</news:publication_date>
       <news:title>Coinbase says a bug allowed hackers to take corporate cash</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5oipkmnh9</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
-      <news:title>৪৬তম বিসিএস শিক্ষা ক্যাডারের ২৩৬ প্রভাষকের পদায়ন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5oipkmnh9</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
-      <news:title>236 lecturers of 46th BCS education cadre get postings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5ok0e4kyr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
-      <news:title>ফ্যামিলি কার্ডে উপকারভোগী বাছাইয়ে ভুল ৩–৪ শতাংশ: সমাজকল্যাণসচিব</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5ok0e4kyr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
-      <news:title>Family card beneficiary selection has 3-4% error, says social welfare secretary</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/old-age-allowance-rises-but-buys-9-less-than-five-years-ago-sanem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
-      <news:title>পাঁচ বছরে বয়স্ক ভাতা বেড়েছে, কিন্তু ক্রয়ক্ষমতা কমেছে ৯%: সানেম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/old-age-allowance-rises-but-buys-9-less-than-five-years-ago-sanem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:05:00.583Z</news:publication_date>
-      <news:title>Old-age allowance rises, but buys 9% less than five years ago: SANEM</news:title>
     </news:news>
   </url>
 </urlset>
