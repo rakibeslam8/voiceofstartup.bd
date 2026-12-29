@@ -19,7 +19,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T15:03:09.465Z</news:publication_date>
-      <news:title>Manami under the open sky of Nepal from the closed house of Bigg Boss, see 10 pictures</news:title>
+      <news:title>After Bigg Boss lockdown, Manami enjoys Nepal&#39;s open skies: 10 photos</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +41,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T15:02:06.466Z</news:publication_date>
-      <news:title>If the defaulted loan is less than 10%, the chairman-MD of the bank will get a car worth one and a half crore rupees</news:title>
+      <news:title>Banks with NPLs below 10% can buy Tk 1.5 crore cars for chairman, CEO</news:title>
     </news:news>
   </url>
   <url>
@@ -349,7 +349,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:03:06.620Z</news:publication_date>
-      <news:title>52nd BCS: Candidates who have been removed from service are also eligible to apply</news:title>
+      <news:title>52nd BCS: Candidates dismissed or resigned from service can also apply</news:title>
     </news:news>
   </url>
   <url>
@@ -371,7 +371,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:02:06.138Z</news:publication_date>
-      <news:title>One and a half lakh people will get work in Maheshkhali of Cox&#39;s Bazar, there will be employment in four sectors</news:title>
+      <news:title>Maheshkhali master plan targets 150,000 direct jobs across four sectors</news:title>
     </news:news>
   </url>
   <url>
@@ -525,7 +525,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T12:03:04.057Z</news:publication_date>
-      <news:title>When AI Confidently Says It&#39;s Wrong…</news:title>
+      <news:title>When AI Is Confidently Wrong...</news:title>
     </news:news>
   </url>
   <url>
@@ -3760,72 +3760,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T16:30:00.303Z</news:publication_date>
       <news:title>China&#39;s industrial profits rise 4.9% as growth slows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
-      <news:title>অস্ট্রেলিয়ায় অনলাইন স্টোরে সাইবার হামলা, ঝুঁকিতে ১৮ হাজার গ্রাহক: ইলেকট্রোলাক্স</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
-      <news:title>Electrolux says cyberattack on Australian online stores may impact 18,000 customers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5z8j1g01q</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
-      <news:title>ভূমিকম্প-সহনশীল সবুজ ভবন নির্মাণে জোর, আবাসন খাতে পিপিপির সম্ভাবনা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5z8j1g01q</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
-      <news:title>REHAB Fair seminars stress earthquake-resilient green buildings, PPP potential in real estate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/banks-in-bangladesh-resume-online-services</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
-      <news:title>অনলাইন সেবা চালু করছে দেশের ব্যাংকগুলো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/banks-in-bangladesh-resume-online-services</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:48:00.425Z</news:publication_date>
-      <news:title>Banks in Bangladesh resume online services</news:title>
     </news:news>
   </url>
 </urlset>
