@@ -3828,26 +3828,4 @@
       <news:title>Banks in Bangladesh resume online services</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/a-look-at-aula-s-g7-g7-pro-v2-and-a700-gaming-headsets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:36:00.139Z</news:publication_date>
-      <news:title>Aula-র তিন গেমিং হেডসেট: G7, G7 Pro V2 ও A700 যাচাই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/a-look-at-aula-s-g7-g7-pro-v2-and-a700-gaming-headsets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T15:36:00.139Z</news:publication_date>
-      <news:title>A look at Aula&#39;s G7, G7 Pro V2, and A700 gaming headsets</news:title>
-    </news:news>
-  </url>
 </urlset>
