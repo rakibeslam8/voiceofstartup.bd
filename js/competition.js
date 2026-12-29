@@ -106,24 +106,43 @@
   const batchById = (id) => (st.batches || []).find((b) => b.id === id);
 
   /* ---------- data ---------- */
+  /* Public reads go straight to the database over plain web requests, with a time limit and retries. They do not wait for the sign-in library
+     (and its tab lock), which could leave the page on the grey loading boxes with no end. */
+  async function pub(path, body) {
+    const S = (window.VOSB || {}).supabase || {};
+    let last;
+    for (let i = 0; i < 3; i++) {
+      const ac = new AbortController(), t = setTimeout(() => ac.abort(), 7000);
+      try {
+        const res = await fetch(S.url + "/rest/v1/" + path, { method: body ? "POST" : "GET", signal: ac.signal, headers: Object.assign({ apikey: S.anonKey }, body ? { "content-type": "application/json" } : {}), body: body ? JSON.stringify(body) : undefined });
+        if (!res.ok) throw new Error("request failed " + res.status);
+        return await res.json();
+      } catch (e) { last = e; await new Promise((r) => setTimeout(r, 500 * (i + 1))); } finally { clearTimeout(t); }
+    }
+    throw last;
+  }
+  const readRpc = (name, args) => (A().isIn() ? rpc(name, args) : pub("rpc/" + name, args || {}));   // signed in: the answer also says what this person voted for
+  /* the batch list as last seen on this device: drawn at once, then replaced by the fresh one */
+  const CACHE = "vosb-comp-v1";
+  function fromCache() {
+    try { const c = JSON.parse(localStorage.getItem(CACHE) || "null"); if (c && Array.isArray(c.batches) && c.batches.length && Date.now() - c.t < 24 * 3600 * 1000) { st.batches = c.batches; if (c.info) st.info = c.info; st.stale = true; } } catch (e) {}
+  }
+  function toCache() { try { localStorage.setItem(CACHE, JSON.stringify({ t: Date.now(), batches: (st.batches || []).filter((b) => b.stage !== "draft"), info: st.info })); } catch (e) {} }
   async function loadBatches() {
     try {
-      const c = await sb();
-      const { data, error } = await c.from("comp_batches").select("*").is("deleted_at", null).order("starts_on", { ascending: true });
-      if (error) throw error;
-      st.batches = data || []; st.err = "";
+      st.batches = (await pub("comp_batches?select=*&deleted_at=is.null&order=starts_on.asc")) || []; st.err = "";
     } catch (e) { st.err = friendly(e); if (!st.batches) st.batches = null; }
   }
-  async function loadInfo() { if (st.info) return; try { st.info = (await rpc("comp_public_info")) || {}; } catch (e) { st.info = {}; } }
-  async function loadStats(b) { if (st.stats[b.id] || RANK[b.stage] < 2) return; try { st.stats[b.id] = (await rpc("comp_batch_stats", { p_batch: b.id })) || {}; } catch (e) { st.stats[b.id] = {}; } }
-  async function loadCrit(b) { if (st.crit[b.id]) return; try { const c = await sb(); const { data } = await c.from("comp_criteria").select("*").eq("batch_id", b.id).eq("active", true).order("sort"); st.crit[b.id] = data || []; } catch (e) { st.crit[b.id] = []; } }
+  async function loadInfo() { if (st.info && !st.stale) return; try { st.info = (await pub("rpc/comp_public_info", {})) || {}; } catch (e) { st.info = st.info || {}; } }
+  async function loadStats(b) { if (st.stats[b.id] || RANK[b.stage] < 2) return; try { st.stats[b.id] = (await pub("rpc/comp_batch_stats", { p_batch: b.id })) || {}; } catch (e) { st.stats[b.id] = {}; } }
+  async function loadCrit(b) { if (st.crit[b.id]) return; try { st.crit[b.id] = (await pub("comp_criteria?select=*&batch_id=eq." + encodeURIComponent(b.id) + "&active=eq.true&order=sort.asc")) || []; } catch (e) { st.crit[b.id] = []; } }
   async function loadMyVotes(b) { if (!A().isIn() || RANK[b.stage] < 4) { st.myv[b.id] = null; return; } try { st.myv[b.id] = await rpc("comp_my_votes", { p_batch: b.id }); } catch (e) { st.myv[b.id] = null; } }
   async function loadList(b, more) {
     const L = st.list;
     if (!L || L.id !== b.id) return;
     L.busy = true; if (!more) { L.items = []; }
     try {
-      const r = await rpc("comp_public_apps", { p_batch: b.id, p_sort: L.sort, p_q: L.q || null, p_limit: 24, p_offset: more ? L.items.length : 0 });
+      const r = await readRpc("comp_public_apps", { p_batch: b.id, p_sort: L.sort, p_q: L.q || null, p_limit: 24, p_offset: more ? L.items.length : 0 });
       L.total = r.total || 0; L.visible = r.visible !== false; L.votingOpen = !!r.voting_open;
       L.items = more ? L.items.concat(r.items || []) : r.items || []; L.err = ""; L.t = Date.now();
     } catch (e) { L.err = err(e); }
@@ -194,12 +213,13 @@
   function heroSide() {
     const el = $("#cp-hero-side"); if (!el) return;
     const fact = (n, bn, en) => `<div><b>${esc(n)}</b><small>${esc(T(bn, en))}</small></div>`;
-    el.innerHTML = `<div class="cp-nat" role="note">
+    const side = `<div class="cp-nat" role="note">
       <span class="cp-nat-badge">🇧🇩 ${T("জাতীয় পর্যায়", "National level")}</span>
       <h2>${T("বাংলাদেশের সবচেয়ে বড় জাতীয় স্টার্টআপ প্ল্যাটফর্ম", "Bangladesh's biggest national startup platform")}</h2>
       <p>${T("এটি কোনো স্থানীয় বা ক্যাম্পাস প্রতিযোগিতা নয়। সারা দেশের স্টার্টআপ এক মঞ্চে — একটিই জাতীয় প্ল্যাটফর্ম।", "This is not a local or campus contest. Startups from all over the country on one stage — one national platform.")}</p>
       <div class="cp-nat-facts">${fact(num(6), "ব্যাচ প্রতি বছর", "batches a year")}${fact(num(64), "জেলা থেকে আবেদন", "districts can apply")}${fact(num(2), "রাউন্ড", "rounds")}${fact(num(30) + "K+", "মানুষের কাছে পৌঁছানো", "people reached")}</div>
       <ol class="cp-nat-track" aria-label="${T("দুই রাউন্ড", "Two rounds")}"><li><span>1</span><b>${T("প্রাথমিক বাছাই", "Preliminary selection")}</b></li><li><span>2</span><b>${T("ফাইনাল", "The final")}</b><small>${T("ভোট + পিচ", "votes + pitch")}</small></li><li><span>🏆</span><b>${T("বিজয়ী", "Winners")}</b></li></ol></div>`;
+    if (side !== st.sideH || !el.firstChild) { el.innerHTML = side; st.sideH = side; }
   }
   function whyStrip() {
     const items = [["🇧🇩", "একটিই জাতীয় মঞ্চ", "One national stage", "সারা বাংলাদেশের স্টার্টআপের জন্য একটিই বড় প্ল্যাটফর্ম — শুধু একটি শহর বা ক্যাম্পাসের জন্য নয়।", "One big platform for startups across Bangladesh — not just one city or campus."],
@@ -348,7 +368,7 @@
   }
   async function startupView(r) {
     if (!st.detail || st.detail.id !== r.id) { st.detail = { id: r.id, d: undefined }; loading();
-      try { st.detail.d = await rpc("comp_public_app", { p_id: r.id }); } catch (e) { st.detail.err = err(e); st.detail.d = null; }
+      try { st.detail.d = await readRpc("comp_public_app", { p_id: r.id }); } catch (e) { st.detail.err = err(e); st.detail.d = null; }
       if (route().v !== "startup" || route().id !== r.id) return; }
     const d = st.detail.d;
     if (!d) { root.innerHTML = `<div class="ac-card ac-center"><div class="ac-big" aria-hidden="true">🤔</div><p>${esc(st.detail.err || T("এই স্টার্টআপটি পাওয়া যায়নি বা এখনও প্রকাশ হয়নি।", "This startup was not found or is not published yet."))}</p><p><a class="btn btn-orange" href="#/">${T("প্রতিযোগিতা", "Competition")}</a></p></div>`; return; }
@@ -625,7 +645,7 @@
     document.body.classList.toggle("cp-inner", r.v !== "home");
     if (st.batches == null && !st.err) { loading(); return; }
     if (st.batches == null) return errCard(st.err);
-    if (r.v === "home") { root.innerHTML = homeHtml(); st.batches.forEach((b) => { if (RANK[b.stage] >= 2 && !st.stats[b.id]) loadStats(b).then(() => { if (route().v === "home") render(true); }); }); }
+    if (r.v === "home") { const h = homeHtml(); if (h !== st.homeH || !root.querySelector(".cp-why")) { root.innerHTML = h; st.homeH = h; } st.batches.forEach((b) => { if (RANK[b.stage] >= 2 && !st.stats[b.id]) loadStats(b).then(() => { if (route().v === "home") render(true); }); }); }
     else if (r.v === "batch") { const b = batchBySlug(r.slug); if (b && !st.crit[b.id]) { loadCrit(b).then(() => { if (route().v === "batch") render(true); }); } if (b && !st.stats[b.id]) loadStats(b); batchView(r); }
     else if (r.v === "startup") startupView(r);
     else if (r.v === "verify") { root.innerHTML = verifyHtml(); if (r.code && !st.verify.res && !st.verify.busy && st.verify.auto !== r.code) { st.verify.auto = r.code; doVerify(r.code); } }
@@ -669,7 +689,7 @@
     if (d.trm !== undefined && st.form) { st.form.vals.team_members.splice(+d.trm, 1); persistDraft(); render(true); return; }
     switch (d.act) {
       case "login": A().open("login"); break;
-      case "retry": st.err = ""; st.batches = null; loading(); await loadBatches(); render(); break;
+      case "retry": st.err = ""; st.batches = null; loading(); await Promise.all([loadBatches(), loadInfo()]); render(); break;
       case "more": if (st.list) { const b = batchBySlug(route().slug); if (b) { loadList(b, true); render(true); } } break;
       case "coupon": applyCoupon(); break;
       case "coupon-off": if (st.form) { st.form.quote = null; st.form.pay.coupon = ""; render(true); } break;
@@ -724,7 +744,12 @@
   document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href^='#']")) st.fwdAt = Date.now(); }, true);
   window.addEventListener("hashchange", () => { st.hcAt = Date.now(); const viaForward = st.fwdAt && Date.now() - st.fwdAt < 800; st.back = !viaForward && st.pos[location.hash] != null && st.pos[location.hash] > 40 ? st.pos[location.hash] : null; const r = route(); if (r.v !== "startup") st.detail = null; if (r.v !== "apply" && r.v !== "edit" && st.form && !st.form.done) st.form = null; if (st.form && st.form.done && r.v !== "apply" && r.v !== "edit") st.form = null; if (r.v !== "batch" && r.v !== "startup") st.list = null;   /* keep the loaded startups while one startup page is open, so Back shows the same list (also after "Show more") at once */ if (r.v === "my") st.my = null; if (r.v === "verify") { st.verify.res = null; st.verify.auto = null; } render(); });
 
-  async function boot() { await Promise.all([loadBatches(), loadInfo()]); render(); }
+  async function boot() {
+    await Promise.all([loadBatches(), loadInfo()]); st.stale = false;
+    if (st.batches && !st.err) toCache();
+    render(st.lastHash === location.hash);   // already drawn from the saved copy: update in place, do not move the reader
+  }
+  fromCache();
   whenReady(() => {
     A().onChange(async () => { st.my = null; st.myv = {}; if (st.form && !st.form.done) st.form = null; st.list = null; render(true); });
     U().onRender(() => { render(true); });
