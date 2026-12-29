@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/this-time-funds-of-tk-1500-crore-are-coming-for-the-tea-industry</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:02:09.592Z</news:publication_date>
+      <news:title>এবার চা–শিল্পের জন্য ১৫০০ কোটি টাকার তহবিল আসছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/this-time-funds-of-tk-1500-crore-are-coming-for-the-tea-industry</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:02:09.592Z</news:publication_date>
+      <news:title>This time, funds of Tk 1500 crore are coming for the tea industry</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/transaction-settlement-disrupted-due-to-technical-issues-dse-regrets</loc>
     <news:news>
       <news:publication>
@@ -3672,28 +3694,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T17:34:00.173Z</news:publication_date>
       <news:title>Why smartphone users may face bigger, more frequent system updates: report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my63iumc1jz</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:05:00.255Z</news:publication_date>
-      <news:title>ঢাকার বাজারে স্কিপ নেটিং সুবিধা নিলেন ১৪০৭ বিনিয়োগকারী, ২৫ কোটি টাকার লেনদেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my63iumc1jz</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:05:00.255Z</news:publication_date>
-      <news:title>1,407 investors use scrip netting on first day in Dhaka market, Tk 25 crore traded</news:title>
     </news:news>
   </url>
 </urlset>

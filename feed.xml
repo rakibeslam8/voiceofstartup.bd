@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:02:09 GMT</lastBuildDate>
+    <item>
+      <title>এবার চা–শিল্পের জন্য ১৫০০ কোটি টাকার তহবিল আসছে</title>
+      <link>https://www.voiceofstartup.bd/read/this-time-funds-of-tk-1500-crore-are-coming-for-the-tea-industry</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/this-time-funds-of-tk-1500-crore-are-coming-for-the-tea-industry</guid>
+      <pubDate>Tue, 29 Dec 2026 17:02:09 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>কেন্দ্রীয় ব্যাংকের পরিচালনা পর্ষদের সভায় এই তহবিল গঠনের প্রস্তাব অনুমোদন করা হয়েছে। বাংলাদেশ ব্যাংকের গভর্নর মোস্তাকুর রহমানের সভাপতিত্বে গতকাল মঙ্গলবার এ সভা অনুষ্ঠিত হয়।</description>
+    </item>
     <item>
       <title>কারিগরি সমস্যায় লেনদেন নিষ্পত্তিতে বিঘ্ন, ডিএসইর দুঃখ প্রকাশ</title>
       <link>https://www.voiceofstartup.bd/read/transaction-settlement-disrupted-due-to-technical-issues-dse-regrets</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 11:02:06 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>মাছ চাষে প্রযুক্তির ব্যবহার বাড়ানো এবং নিবিড় পদ্ধতিতে মাছ উৎপাদন ব্যবস্থাপনাকে আরও কার্যকর করতে একসঙ্গে কাজ করার উদ্যোগ নিয়েছে...</description>
-    </item>
-    <item>
-      <title>সর্বজনীন পেনশন স্কিমের গ্রাহকেরা ইউনিভার্সেল মেডিকেল কলেজ হাসপাতালে ছাড়ে চিকিৎসা পাবেন</title>
-      <link>https://www.voiceofstartup.bd/read/universal-pension-scheme-subscribers-will-get-treatment-at-universal-m</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/universal-pension-scheme-subscribers-will-get-treatment-at-universal-m</guid>
-      <pubDate>Tue, 29 Dec 2026 10:32:07 GMT</pubDate>
-      <category>লাইফস্টাইল</category>
-      <description>এ জন্য হাসপাতাল ও জাতীয় পেনশন কর্তৃপক্ষ একটি সমঝোতা স্মারক (করপোরেট স্বাস্থ্যচুক্তি) সই করেছে।</description>
     </item>
   </channel>
 </rss>
