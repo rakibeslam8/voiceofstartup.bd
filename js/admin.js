@@ -612,12 +612,58 @@
     { const mo = $("#bnMore"); if (mo) mo.classList.toggle("on", !!$("#bnSheet [data-r].on")); const tmb = $("#tabsMoreBtn"); if (tmb) tmb.classList.toggle("on", !!$("#tabsMenu [data-r].on")); }
   }
 
+  /* Back in the admin app: every page remembers how far it was scrolled. Browser Back, a "← ..." link, leaving the editor for the Articles list, and a redraw of
+     the same page (after Hide, Delete ...) return to that place; opening a page from the menu starts at the top. Admin pages load their data first, so we wait
+     until the page is tall enough (max 10 s) and stop as soon as the person scrolls or taps. NAV.back also tells a list to open with the same filters and rows. */
+  const NAV = window.VOSB_NAV = { back: false, pos: {}, at: {}, cur: null, link: 0, busy: 0, end: null, n: 0 };
+  try { history.scrollRestoration = "manual"; } catch (e) {}
+  window.addEventListener("scroll", () => { if (NAV.cur && NAV.cur === location.hash && !NAV.busy) NAV.pos[NAV.cur] = window.scrollY; }, { passive: true });
+  document.addEventListener("click", (e) => { const a = e.target.closest && e.target.closest("a[href^='#/']"); if (a) { if (NAV.cur && NAV.cur === location.hash && !NAV.busy) NAV.pos[NAV.cur] = window.scrollY; if (/^\s*←/.test(a.textContent)) NAV.link = Date.now(); } }, true);
+  /* the first row on screen (its link or id) and how far from the top it is: row heights are only estimated until a row is drawn, so pixels alone are not exact */
+  const NAVSEL = "#view a[href^='#/'], #view [data-id]", navKey = (e) => e.getAttribute("href") || "id:" + e.dataset.id;
+  function navAnchor() {
+    const all = $$(NAVSEL);
+    for (let i = 0; i < all.length; i++) {
+      const r = all[i].getBoundingClientRect();
+      if (r.height > 4 && r.top > 70 && r.top < window.innerHeight - 90) { const k = navKey(all[i]); return { k, n: all.filter((e) => navKey(e) === k).indexOf(all[i]), off: Math.round(r.top) }; }
+    }
+    return null;
+  }
+  function navStart() {
+    const to = location.hash, from = NAV.cur;
+    if (from && !NAV.busy) NAV.at[from] = navAnchor();
+    let seen = false; try { seen = !!(history.state && history.state.adm); if (!seen) history.replaceState(Object.assign({}, history.state, { adm: ++NAV.n }), "", location.href); } catch (e) {}
+    const same = from === to, y = same && !NAV.busy ? window.scrollY : NAV.pos[to] || 0;
+    NAV.back = from !== null && (same || seen || Date.now() - NAV.link < 1500 || (/^#\/edit\//.test(from) && to === "#/posts"));
+    NAV.link = 0; NAV.cur = to; NAV.busy = 1; if (NAV.end) NAV.end();
+    return NAV.back && y > 40 ? y : 0;
+  }
+  function navSettle(y, to) {
+    const evs = ["wheel", "touchstart", "keydown", "mousedown"], jump = (v) => { const d = document.documentElement, p = d.style.scrollBehavior; d.style.scrollBehavior = "auto"; window.scrollTo(0, v); d.style.scrollBehavior = p; };
+    if (NAV.cur !== to) return;
+    if (!y) { NAV.busy = 0; return; }
+    const t0 = Date.now(); let ok = 0;
+    const end = NAV.end = () => { clearInterval(iv); evs.forEach((e) => window.removeEventListener(e, end, true)); NAV.end = null; if (NAV.cur === to) NAV.busy = 0; };
+    const step = () => {
+      if (NAV.cur !== to) return end();
+      const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight), at = NAV.at[to];
+      const el = at ? $$(NAVSEL).filter((e) => navKey(e) === at.k)[at.n] : null;
+      const want = el ? Math.max(0, Math.min(max, window.scrollY + el.getBoundingClientRect().top - at.off)) : y;
+      if (el || max >= y - 2) { if (Math.abs(window.scrollY - want) > 2) { jump(want); ok = 0; } if (!ok) ok = Date.now(); if (Date.now() - ok > 900 || Date.now() - t0 > 10000) end(); }
+      else if (Date.now() - t0 > 10000) { jump(max); end(); }
+    };
+    const iv = setInterval(step, 70);
+    evs.forEach((e) => window.addEventListener(e, end, { capture: true, passive: true }));
+    step();
+  }
+
   async function router() {
     if (!session) return;
     if (!shellOn) shell();
     let h = (location.hash || homeRoute()).replace(/^#\/?/, "") || homeRoute().slice(2);
     if (ROLE === "editor" && !(h === "posts" || h === "inbox" || h.startsWith("edit/"))) { location.hash = "#/posts"; h = "posts"; }
     if (ROLE === "support" && !(h === "help" || h.startsWith("help/t/"))) { location.hash = "#/help"; h = "help"; }   // Support agents: conversations only
+    const navTo = location.hash, navY = navStart();
     const old = $("#view");
     const view = old.cloneNode(false);   // fresh container so event listeners never pile up
     old.replaceWith(view);
@@ -652,6 +698,7 @@
       view.innerHTML = `<div class="card"><div class="msg err">Something went wrong: ${esc(e.message || e)}</div><button class="b b-orange" data-reload>Reload</button></div>`;
       const rb = view.querySelector("[data-reload]"); if (rb) rb.addEventListener("click", () => location.reload());
     }
+    navSettle(navY, navTo);
   }
 
   /* ---------------- dashboard ---------------- */
@@ -959,6 +1006,7 @@
     });
   }
   async function refreshList() { await loadPosts(true); router(); }
+  let postsKeep = null;                                                                  // how the Articles list was left (filters + rows shown)
 
   async function viewPosts(view) {
     /* Fast list: shown at once from the copy already in memory (or the newest 120 articles on the first visit); the full list is read quietly behind it.
@@ -971,8 +1019,9 @@
       posts = r.data || [];
     }
     if (!view.isConnected) return;
-    const f = { q: "", st: "all", cat: "all", sort: "new" };
-    let shown = 40, io = null;
+    const keep0 = NAV.back && postsKeep ? postsKeep : null;                              // Back from an article: same search, filters and number of rows
+    const f = keep0 ? Object.assign({}, keep0.f) : { q: "", st: "all", cat: "all", sort: "new" };
+    let shown = keep0 ? keep0.shown : 40, io = null;
     view.innerHTML = `
       <div class="page-h"><h1>Articles <span class="muted" style="font-size:1rem" id="pcount">(${posts.length}${wasLoaded ? "" : "+"})</span></h1><span style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="b b-line" id="fixtr" title="Translate a missing English or Bangla version (title, summary, text) and picture captions that were left in the other language">🌐 Repair translations</button><a class="b b-orange" href="#/edit/new">✍️ Write new article</a></span></div>
       <div class="filters">
@@ -995,6 +1044,7 @@
       if (io) { io.disconnect(); io = null; }
       const box = $("#rows"); if (!box) return;
       const n = Math.min(shown, items.length);
+      postsKeep = { f: Object.assign({}, f), shown };
       box.innerHTML = items.length ? items.slice(0, n).map(rowHtml).join("") + (n < items.length ? `<div class="more-row" id="more"><button type="button" class="b b-line" id="moreb">Show more (${items.length - n} left)</button></div>` : "") : `<div class="card empty"><b>${posts.length ? "No matching articles" : "No articles yet"}</b>${posts.length ? "Try a different search or filter." : "Click “Write new article” to publish your first one."}</div>`;
       const mb = $("#moreb");
       if (mb) {
@@ -1004,6 +1054,7 @@
       }
     };
     let qt = 0;
+    if (keep0) { $("#q").value = f.q; $("#st").value = f.st; $("#ct").value = f.cat; $("#so").value = f.sort; }
     $("#q").oninput = (e) => { f.q = e.target.value; clearTimeout(qt); qt = setTimeout(() => draw(), 140); };
     $("#st").onchange = (e) => { f.st = e.target.value; draw(); };
     $("#ct").onchange = (e) => { f.cat = e.target.value; draw(); };
@@ -1066,7 +1117,7 @@
       if (go && go.isConnected) { go.disabled = false; go.textContent = "🌐 Translate them now"; }
     };
     $("#fixtr").onclick = fixTranslations; const trgo = $("#trgo"); if (trgo) trgo.onclick = fixTranslations;
-    draw();
+    draw(!!keep0);
     wireRows($("#rows"));
     // read the full list quietly, then update the count and the rows (keeps the filters and how far you scrolled)
     loadPosts(true).then(() => { if (!view.isConnected || !$("#rows")) return; const c = $("#pcount"); if (c) c.textContent = "(" + posts.length + ")"; draw(true); }).catch(() => {});

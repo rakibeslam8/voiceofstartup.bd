@@ -294,10 +294,10 @@ window.VOSB_ADMIN_MAIL = function (X) {
       <label class="chk" id="ms-emrow" style="margin:4px 0 12px"><input type="checkbox" id="ms-em" checked> <span><b>Also send by e-mail</b> <span class="muted" id="ms-emhint">— uncheck to send only the bell message</span></span></label>
       <div class="msg" id="ms-fc" aria-live="polite" hidden></div>
       <div class="ml-prev" id="ms-prev" aria-live="polite"></div>
-      <div class="acts"><button type="button" class="b b-orange b-lg" id="ms-go">Send update</button><button type="button" class="b b-lg" id="ms-urgent" style="margin-left:8px;background:#c0392b;color:#fff;border:1px solid #c0392b" title="Skips the queue: leaves within about a minute">⚡ Send urgent</button><button type="button" class="b b-line b-lg" id="ms-test" hidden>Send a test to me</button><button type="button" class="b b-line b-lg" id="ms-save">Save draft</button></div>
+      <div class="acts"><button type="button" class="b b-orange b-lg" id="ms-go">Send update</button><button type="button" class="b b-lg" id="ms-urgent" style="margin-left:8px;background:#c0392b;color:#fff;border:1px solid #c0392b" title="Skips the queue: starts within about a minute">⚡ Send urgent</button><button type="button" class="b b-line b-lg" id="ms-test" hidden>Send a test to me</button><button type="button" class="b b-line b-lg" id="ms-save">Save draft</button></div>
       <p class="hint muted" id="ms-dcur" style="margin:8px 0 0" hidden></p>
-      <p class="hint muted" id="ms-urghint" style="margin:8px 0 0"><b>Urgent</b> skips the whole queue (even invoices) and leaves within about a minute. For up to 100 people. The free sender still stops at its daily limit, and addresses that bounced or asked to stop are never mailed.</p>
-      <p class="hint muted" style="margin-top:10px">The free e-mail sender allows about 300 e-mails a day for the whole site, and the last 100 slots are kept for important mail. If a send is bigger than the room that is left, the rest go out by themselves over the next days (a mail waits up to 14 days). Up to 2000 people in one send (1000 chosen members). Pasted addresses get a letter e-mail (no bell) and a “stop mail from us” link; bounced, spam-marked or stopped addresses are skipped for good.</p></div>
+      <p class="hint muted" id="ms-urghint" style="margin:8px 0 0"><b>Urgent</b> skips the whole queue (even invoices) and starts within about a minute, for any number of people. The free sender still stops at its daily limit; the rest leave by themselves after the next daily reset. Addresses that bounced or asked to stop are never mailed.</p>
+      <p class="hint muted" style="margin-top:10px">The free e-mail sender allows about 300 e-mails a day for the whole site, and the last 100 slots are kept for important mail. If a send is bigger than the room that is left, the rest go out by themselves over the next days. There is no limit on how many people you send to. Pasted addresses get a letter e-mail (no bell) and a “stop mail from us” link; bounced, spam-marked or stopped addresses are skipped for good.</p></div>
       <div class="card" style="margin-top:16px"><h2>Your address lists</h2><div id="ms-llist"></div></div>
       <div class="card" style="margin-top:16px"><h2>Your drafts</h2><div id="ms-dlist"></div></div>
       <div class="card" style="margin-top:16px"><h2>Updates you sent</h2>${histHtml(hist)}</div>`;
@@ -492,7 +492,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
     if (view._mlSend) view.removeEventListener("click", view._mlSend);
     view._mlSend = (e) => {
       const a = e.target.closest("[data-add]");
-      if (a) { if (picked.size >= 1000) { toast("At most 1000 chosen members", "err"); return; } picked.set(a.dataset.add, { name: a.dataset.name, email: a.dataset.email }); a.disabled = true; drawPicked(); applyAud(); return; }
+      if (a) { picked.set(a.dataset.add, { name: a.dataset.name, email: a.dataset.email }); a.disabled = true; drawPicked(); applyAud(); return; }
       const rm = e.target.closest("[data-rm]"); if (rm) { picked.delete(rm.dataset.rm); drawPicked(); applyAud(); return; }
       const lad = e.target.closest("[data-ladd]");
       if (lad) { (async () => { try { const t = await rpc("admin_mail_list_get", { p_id: lad.dataset.ladd }); paste.value = (paste.value.trim() ? paste.value.trim() + "\n" : "") + t; audSel.value = "selected"; applyAud(); await checkPaste(); toast("List added to the paste box", "ok"); window.scrollTo({ top: 0, behavior: "smooth" }); } catch (err) { toast(errMsg(err), "err"); } })(); return; }
@@ -527,6 +527,13 @@ window.VOSB_ADMIN_MAIL = function (X) {
       for (const id of ids) { const u = await rpc("admin_mail_make_urgent", { p_broadcast: id }); urgent += u.urgent || 0; skipped += u.skipped || 0; room = u.room_today; }
       return { urgent, skipped, room };
     };
+    /* what Send urgent will do for n e-mails: the free sender has a hard daily limit, so a big urgent send also uses the room of invoices and order mails */
+    const urgentTxt = (n) => {
+      const room = Math.max(0, Number(MS && MS.room) || 0), lim = Number(MS && MS.limit) || window.VOSB_MAIL_LIMIT;
+      if (n <= room) return ` It skips the queue and starts within about a minute (the free sender has ${fmtN(room)} left today, so all of them can leave now${room - n < 60 ? `; only ${fmtN(room - n)} are then left today for invoices and order e-mails` : ""}).`;
+      const days = Math.ceil((n - room) / Math.max(1, lim));
+      return ` It skips the queue, but the free sender has only ${fmtN(room)} left today: ${fmtN(room)} leave now and the other ${fmtN(n - room)} follow by themselves over the next ${days === 1 ? "day" : days + " days"}. Until they are gone, invoices and order e-mails wait behind them.`;
+    };
     const rushToast = (u) => u.urgent
       ? `Urgent ✓ ${fmtN(u.urgent)} e-mail${u.urgent === 1 ? " is" : "s are"} on the way now${u.room != null && u.room < u.urgent ? `. The free sender has only ${fmtN(u.room)} left today, so the rest leave first thing when room frees up` : ""}.`
       : "Sent ✓ (there were no e-mails to rush)";
@@ -550,14 +557,13 @@ window.VOSB_ADMIN_MAIL = function (X) {
         }
         const mails = (wantM ? picked.size : 0) + L;
         if (urgent && !mails) { toast("Urgent needs an e-mail: tick “Also send by e-mail” or paste addresses", "err"); return; }
-        if (urgent && mails > 100) { toast(`Urgent is for up to 100 e-mails at a time (this is ${fmtN(mails)}). Use the Faster speed for bigger lists.`, "err"); return; }
         let lk = val("ms-ln"); if (lk === "__other") lk = val("ms-lv").trim();
         const parts = [];
         if (picked.size) parts.push(`${fmtN(picked.size)} member${picked.size === 1 ? "" : "s"} (${wantM ? "bell + e-mail" : "bell only"})`);
         if (L) parts.push(`${fmtN(L)} pasted ${L === 1 ? "address" : "addresses"} (letter e-mail only, no bell)`);
         const speedT = urgent ? "" : L ? ($("#ms-spd", view).value === "fast" ? " Faster: they go out first today and the newsletter waits." : " Normal: they use the spare room of each day, so a big list can take several days.") : "";
         const atTxt = at ? ` It is scheduled for ${at.toLocaleString("en-GB", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: "Asia/Dhaka" })} (Dhaka time) and will not leave before then.` : "";
-        const fcT = atTxt ? atTxt : urgent ? ` It skips the queue and leaves within about a minute (the free sender has ${fmtN(Math.max(0, Number(MS && MS.room) || 0))} left today).` : mails ? " " + window.VOSB_MAIL_FORECAST(MS, mails, fmtN, picked.size > 0) : "";
+        const fcT = atTxt ? atTxt : urgent ? urgentTxt(mails) : mails ? " " + window.VOSB_MAIL_FORECAST(MS, mails, fmtN, picked.size > 0) : "";
         const people = picked.size + L;
         const okS = await modal({ title: `${urgent ? "⚡ Send URGENT to" : "Send to"} ${fmtN(people)} ${people === 1 ? "person" : "people"}?`, body: `“${(L && !picked.size && sj) || te || tb}” goes to ${parts.join(" and ")}.${speedT}${fcT} You cannot take it back after it is sent (waiting e-mails can still be cancelled).`, ok: urgent ? "Send urgent now" : at ? "Schedule it" : "Send now", cancel: "Not yet", danger: !!urgent });
         if (!okS) return;
@@ -602,8 +608,7 @@ window.VOSB_ADMIN_MAIL = function (X) {
       let link = val("ms-ln"); if (link === "__other") link = val("ms-lv").trim();
       const n = counts[aud] || 0, wantMail = $("#ms-em", view).checked;
       if (urgent && !wantMail) { toast("Urgent needs an e-mail: tick “Also send by e-mail”", "err"); return; }
-      if (urgent && n > 100) { toast(`Urgent is for up to 100 people at a time (this group has ${fmtN(n)}). Send it normally, or pick people by name.`, "err"); return; }
-      const ok = await modal({ title: `${urgent ? "⚡ Send URGENT to" : "Send to"} ${fmtN(n)} ${n === 1 ? "person" : "people"}?`, body: `${audName(aud)} will get “${te || tb}”${wantMail ? " by e-mail and in the bell" : " in the bell only"}.${urgent ? ` It skips the queue and leaves within about a minute (the free sender has ${fmtN(Math.max(0, Number(MS && MS.room) || 0))} left today).` : wantMail ? " " + window.VOSB_MAIL_FORECAST(MS, n, fmtN) : ""} You cannot take it back after it is sent (waiting e-mails can still be cancelled in Sent & waiting).`, ok: urgent ? "Send urgent now" : "Send now", cancel: "Not yet", danger: !!urgent });
+      const ok = await modal({ title: `${urgent ? "⚡ Send URGENT to" : "Send to"} ${fmtN(n)} ${n === 1 ? "person" : "people"}?`, body: `${audName(aud)} will get “${te || tb}”${wantMail ? " by e-mail and in the bell" : " in the bell only"}.${urgent ? urgentTxt(n) : wantMail ? " " + window.VOSB_MAIL_FORECAST(MS, n, fmtN) : ""} You cannot take it back after it is sent (waiting e-mails can still be cancelled in Sent & waiting).`, ok: urgent ? "Send urgent now" : "Send now", cancel: "Not yet", danger: !!urgent });
       if (!ok) return;
       const r = await rpc("admin_mail_send", { p_aud: aud, p_ids: null, p_title_en: te, p_title_bn: tb, p_body_en: val("ms-be"), p_body_bn: val("ms-bb"), p_link: link || null, p_email: wantMail });
       await dropDraft();
