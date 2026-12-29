@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/city-bank-launches-unionpay-splendorplus-credit-card</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:44:19.177Z</news:publication_date>
+      <news:title>সিটি ব্যাংক ইউনিয়নপে স্প্লেন্ডারপ্লাস ক্রেডিট কার্ড চালু করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/city-bank-launches-unionpay-splendorplus-credit-card</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:44:19.177Z</news:publication_date>
+      <news:title>City Bank launches UnionPay SplendorPlus credit card</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/china-scoops-up-us-soybeans-nears-25m-tonne-purchase-target</loc>
     <news:news>
       <news:publication>
