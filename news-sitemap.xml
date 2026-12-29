@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/all-umrah-and-saudi-travel-services-are-available-in-one-website</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:06:07.818Z</news:publication_date>
+      <news:title>এক ওয়েবসাইটেই পাওয়া যাচ্ছে ওমরাহ ও সৌদি ভ্রমণের সব সেবা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/all-umrah-and-saudi-travel-services-are-available-in-one-website</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:06:07.818Z</news:publication_date>
+      <news:title>All Umrah and Saudi travel services are available in one website</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/three-platforms-drive-fresh-digital-push-to-simplify-bangladesh-s-trad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:05:07.085Z</news:publication_date>
+      <news:title>তিনটি প্ল্যাটফর্ম বাংলাদেশের বাণিজ্য পরিষেবা সহজ করার জন্য নতুন ডিজিটাল পুশ চালনা করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/three-platforms-drive-fresh-digital-push-to-simplify-bangladesh-s-trad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:05:07.085Z</news:publication_date>
+      <news:title>Three platforms drive fresh digital push to simplify Bangladesh’s trade services</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/chattogram-customs-is-auctioning-perishable-goods-worth-tk-13-crore</loc>
     <news:news>
       <news:publication>
