@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bank-asia-will-hire-for-the-post-of-internal-auditor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T03:32:04.412Z</news:publication_date>
+      <news:title>ইন্টারনাল অডিটর পদে নিয়োগ দেবে ব্যাংক এশিয়া</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-will-hire-for-the-post-of-internal-auditor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T03:32:04.412Z</news:publication_date>
+      <news:title>Bank Asia will hire for the post of Internal Auditor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/tk-2-lakh-profit-in-3-years-on-tk-8-lakh-investment-why-so-much-intere</loc>
     <news:news>
       <news:publication>
@@ -3738,50 +3760,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T04:02:13.052Z</news:publication_date>
       <news:title>Nine Skills to Keep You Ahead at Work in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/rupayaan-group-recruitment-circular-published-application-deadline-15t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:34:05.746Z</news:publication_date>
-      <news:title>রূপায়ন গ্রুপে নিয়োগ বিজ্ঞপ্তি প্রকাশ, আবেদন শেষ ১৫ জানুয়ারি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/rupayaan-group-recruitment-circular-published-application-deadline-15t</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:34:05.746Z</news:publication_date>
-      <news:title>Rupayan Group invites applications for senior executive/executive post, deadline 15 January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/penalty-for-not-filing-income-tax-return-by-thursday-time-will-increas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:33:07.443Z</news:publication_date>
-      <news:title>বৃহস্পতিবারের মধ্যে আয়কর রিটার্ন না দিলে জরিমানা, সময় বাড়বে কি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/penalty-for-not-filing-income-tax-return-by-thursday-time-will-increas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:33:07.443Z</news:publication_date>
-      <news:title>Income tax return deadline looms: penalty after Thursday, will it be extended?</news:title>
     </news:news>
   </url>
 </urlset>
