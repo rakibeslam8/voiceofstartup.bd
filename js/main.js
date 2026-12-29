@@ -970,9 +970,18 @@
   function drawRelated(p) {
     const box = $("#related");
     if (!box) return;
-    const rel = POSTS.filter((x) => x.slug !== p.slug && x.cat === p.cat).slice(0, 3);
-    const more = rel.length < 3 ? POSTS.filter((x) => x.slug !== p.slug && x.cat !== p.cat).slice(0, 3 - rel.length) : [];
-    const all = [...rel, ...more];
+    /* Back/Forward or refresh: show the same "Read more" stories as before. New stories arrive all day, so picking again could drop the very one the reader opened. */
+    const key = "vosb-rel:" + p.slug, kind = navKind();
+    let all = null;
+    if (kind === "back_forward" || kind === "reload") {
+      try { const c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 6 * 3600 * 1000 && Array.isArray(c.rows) && c.rows.length) all = c.rows; } catch (e) {}
+    }
+    if (!all) {
+      const rel = POSTS.filter((x) => x.slug !== p.slug && x.cat === p.cat).slice(0, 3);
+      const more = rel.length < 3 ? POSTS.filter((x) => x.slug !== p.slug && x.cat !== p.cat).slice(0, 3 - rel.length) : [];
+      all = [...rel, ...more];
+      if (all.length) try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), rows: all })); } catch (e) {}
+    }
     box.innerHTML = all.length ? `<h2 class="related-h">${T("আরও পড়ুন", "Read more")}</h2><div class="post-grid related-grid">${all.map(newsCard).join("")}</div>` : "";
   }
 
@@ -1443,6 +1452,37 @@
       }
     };
     document.head.appendChild(s);
+  })();
+
+  /* ---------- on-page "back" links ("← All news" under a story, "← batch" in the competition) ----------
+     A plain link opens the list again from the top. When the reader came from one of our lists, the link now does what the browser's Back button does. */
+  (function () {
+    const isStory = (path) => /^\/(en\/)?read\//.test(path) || /^\/article(\.html)?$/.test(path);
+    const lists = ["", "/news", "/en", "/en/news"].concat((C.categories || []).reduce((a, c) => a.concat("/" + c.slug, "/en/" + c.slug), []));
+    const isList = (path) => lists.includes(path.replace(/\.html$/, "").replace(/\/(index)?$/, ""));
+    let depth = 0;                                          // how many stories deep the reader is from the list
+    if (isStory(location.pathname)) {
+      try {
+        if (history.state && history.state.vosbDepth !== undefined) depth = +history.state.vosbDepth || 0;
+        else {
+          const r = document.referrer && navKind() === "navigate" ? new URL(document.referrer) : null;
+          if (r && r.origin === location.origin) {
+            if (isList(r.pathname)) depth = 1;
+            else if (isStory(r.pathname)) { const d = +sessionStorage.getItem("vosb-depth:" + r.pathname); if (d) depth = d + 1; }
+          }
+          history.replaceState(Object.assign({}, history.state, { vosbDepth: depth }), "");
+        }
+        sessionStorage.setItem("vosb-depth:" + location.pathname, String(depth));
+      } catch (e) {}
+    }
+    let prevUrl = "";                                       // competition pages: the "#/..." page the reader just came from
+    window.addEventListener("hashchange", (e) => { prevUrl = e.oldURL || ""; });
+    document.addEventListener("click", (e) => {
+      if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !e.target.closest) return;
+      if (depth > 0 && history.length > depth && e.target.closest('#article a.btn[href="/news"]')) { e.preventDefault(); history.go(-depth); return; }
+      const a = e.target.closest("a.cp-back");
+      if (a && prevUrl && a.href === prevUrl) { e.preventDefault(); history.back(); }
+    });
   })();
 
   /* ---------- Back button: return to the exact place you were reading ----------
