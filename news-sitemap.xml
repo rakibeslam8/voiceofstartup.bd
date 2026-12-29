@@ -19,7 +19,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T10:32:07.763Z</news:publication_date>
-      <news:title>Universal Pension Scheme subscribers will get treatment at Universal Medical College Hospital at a discount</news:title>
+      <news:title>Universal Pension Scheme subscribers to get discounted treatment at Universal Medical College Hospital</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +41,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T10:03:07.477Z</news:publication_date>
-      <news:title>Population in 2037 may be 200.9 lakh 10 thousand: BBS</news:title>
+      <news:title>Bangladesh&#39;s population may reach 200.9 million by 2037: BBS</news:title>
     </news:news>
   </url>
   <url>
@@ -63,7 +63,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T10:02:06.871Z</news:publication_date>
-      <news:title>Why is the child having frequent cold and fever, what to do</news:title>
+      <news:title>Why does your child keep getting colds and fevers, and what should you do?</news:title>
     </news:news>
   </url>
   <url>
@@ -85,7 +85,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T09:32:16.038Z</news:publication_date>
-      <news:title>Under the guise of growth, the garment industry is under various pressures throughout the year</news:title>
+      <news:title>Behind the growth figures, garment industry faces pressure on many fronts all year</news:title>
     </news:news>
   </url>
   <url>
@@ -3672,94 +3672,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T11:49:00.490Z</news:publication_date>
       <news:title>Ctg Port yard occupancy reaches 80%, congestion threatens vessel surcharges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5pnvu88qs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
-      <news:title>ওয়েবসাইটেই মিলবে আন্তর্জাতিক জনসংযোগ সেবা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5pnvu88qs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
-      <news:title>Times PR launches international PR services online</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/most-banks-restore-digital-banking-services-bkash-nagad-fully-operatio</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
-      <news:title>বেশির ভাগ ব্যাংকে ডিজিটাল সেবা চালু; পুরোপুরি সচল বিকাশ ও নগদ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/most-banks-restore-digital-banking-services-bkash-nagad-fully-operatio</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
-      <news:title>Most banks restore digital banking services; bKash, Nagad fully operational</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5plaqb13y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
-      <news:title>ডার্ক চকলেট কি সত্যিই বয়স বাড়ার গতি কমাতে পারে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5plaqb13y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
-      <news:title>Can dark chocolate really slow ageing?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5pp5kckp9</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
-      <news:title>ইলিশের সন্ধানে আর জেলের নিরাপত্তায়—সাগরে স্যাটেলাইট ও এআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5pp5kckp9</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:48:00.156Z</news:publication_date>
-      <news:title>Satellites and AI at sea to find hilsa and keep fishers safe</news:title>
     </news:news>
   </url>
 </urlset>
