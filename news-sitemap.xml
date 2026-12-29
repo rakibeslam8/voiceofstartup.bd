@@ -8,7 +8,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T12:37:20.307Z</news:publication_date>
-      <news:title>বেস্ট হোল্ডিংস ২০২৫-২৬ অর্থবছরের জন্য ২.৫% নগদ লভ্যাংশ ঘোষণা করেছে</news:title>
+      <news:title>২০২৫-২৬ অর্থবছরের জন্য ২.৫% নগদ লভ্যাংশ ঘোষণা বেস্ট হোল্ডিংসের</news:title>
     </news:news>
   </url>
   <url>
@@ -30,7 +30,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T12:34:20.228Z</news:publication_date>
-      <news:title>এফটিএ স্বাক্ষর করতে আগ্রহী বাংলাদেশ-ভুটান</news:title>
+      <news:title>মুক্ত বাণিজ্য চুক্তি সইয়ে আগ্রহী বাংলাদেশ ও ভুটান</news:title>
     </news:news>
   </url>
   <url>
@@ -52,7 +52,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T12:07:17.833Z</news:publication_date>
-      <news:title>Quicket সাউথ এশিয়া এআই ইনোভেশন আইসিটি অ্যাওয়ার্ড ২০২৬ জিতেছে</news:title>
+      <news:title>সাউথ এশিয়া এআই ইনোভেশন আইসিটি অ্যাওয়ার্ড ২০২৬ জিতল কুইকেট</news:title>
     </news:news>
   </url>
   <url>
@@ -74,7 +74,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T12:06:05.669Z</news:publication_date>
-      <news:title>দারাজ বাংলাদেশ নতুন চাকরি ছাঁটাই নিশ্চিত করেছে</news:title>
+      <news:title>আবারও কর্মী ছাঁটাই করছে দারাজ বাংলাদেশ</news:title>
     </news:news>
   </url>
   <url>
@@ -107,7 +107,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T12:05:06.089Z</news:publication_date>
-      <news:title>Rancon has successfully added China&#39;s Wuling brand cars in Bangladesh</news:title>
+      <news:title>Rancon assembles two Wuling models in Bangladesh</news:title>
     </news:news>
   </url>
   <url>
@@ -129,7 +129,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T12:04:06.375Z</news:publication_date>
-      <news:title>How 5G technology works</news:title>
+      <news:title>How 5G works</news:title>
     </news:news>
   </url>
   <url>
@@ -3760,94 +3760,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T13:49:00.287Z</news:publication_date>
       <news:title>Parsa Evana in regal V-neck kameez: see 5 photos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5ty5r2jem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
-      <news:title>ভুটানে ডিম রপ্তানির পর এবার সৌদি-আমিরাতে মুরগির মাংস রপ্তানির পরিকল্পনা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5ty5r2jem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
-      <news:title>After Bhutan egg exports, Bangladesh poultry sector eyes chicken meat shipments to Saudi Arabia and UAE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5st0dp7ht</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
-      <news:title>নগদে পেমেন্ট করে স্কুটি ও এয়ার টিকিট জিতলেন ২৮ গ্রাহক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5st0dp7ht</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
-      <news:title>28 customers win e-scooters and air tickets by paying with Nagad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5tvly3qh8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
-      <news:title>এস আলম গ্রুপের জব্দ ৬৬৩ ব্যাংক হিসাব অবমুক্ত করার প্রতিবাদে মানববন্ধন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5tvly3qh8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
-      <news:title>Human chain protests release of 663 frozen S Alam Group bank accounts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5rrpsenox</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
-      <news:title>ভূতাত্ত্বিক জরিপ অধিদপ্তরে ১৪তম থেকে ২০তম গ্রেডে চাকরি, পদ ৩৫</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5rrpsenox</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
-      <news:title>Geological Survey of Bangladesh to recruit 35 staff in grades 14 to 20</news:title>
     </news:news>
   </url>
 </urlset>
