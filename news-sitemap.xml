@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/brunei-high-commissioner-visits-premier-bank-to-discuss-trade-and-inve</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:04:14.180Z</news:publication_date>
+      <news:title>বাণিজ্য ও বিনিয়োগ নিয়ে আলোচনা করতে ব্রুনাইয়ের হাই কমিশনার প্রিমিয়ার ব্যাংকে সফর করেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brunei-high-commissioner-visits-premier-bank-to-discuss-trade-and-inve</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:04:14.180Z</news:publication_date>
+      <news:title>Brunei high commissioner visits Premier Bank to discuss trade and investment</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-chairman-and-mds-of-the-bank-can-buy-cars-worth-one-and-a-half-cro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:03:12.004Z</news:publication_date>
+      <news:title>দেড় কোটি টাকার গাড়ি কিনতে পারবেন ব্যাংকের চেয়ারম্যান ও এমডিরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-chairman-and-mds-of-the-bank-can-buy-cars-worth-one-and-a-half-cro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:03:12.004Z</news:publication_date>
+      <news:title>The Chairman and MDs of the bank can buy cars worth one and a half crore rupees</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/future-startup-quarterly-update-october-to-december-2026</loc>
     <news:news>
       <news:publication>
@@ -3826,28 +3870,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T14:33:00.413Z</news:publication_date>
       <news:title>Kim Kardashian wears 100-carat diamond necklace on Christmas Eve, centre stone alone worth about Tk 19 crore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5qnuonnko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:03:00.169Z</news:publication_date>
-      <news:title>রিহ্যাব মেলা ২০২৬ : আশিয়ান সিটির বিশেষ মূল্য ছাড়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5qnuonnko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:03:00.169Z</news:publication_date>
-      <news:title>REHAB Fair 2026: Ashian City offers special discounts</news:title>
     </news:news>
   </url>
 </urlset>
