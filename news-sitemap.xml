@@ -67,6 +67,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/read/language-barrier-and-travel-budget-abroad-teltrips-voice-translator-an</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:30:00.000Z</news:publication_date>
+      <news:title>বিদেশে ভাষার বাধা ও ভ্রমণের বাজেট: বাংলাতেই সমাধান দিচ্ছে টেলট্রিপসের ‘ভয়েস ট্রান্সলেটর’ ও ‘টেলি এআই’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/language-barrier-and-travel-budget-abroad-teltrips-voice-translator-an</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:30:00.000Z</news:publication_date>
+      <news:title>Language barrier and travel budget abroad: Teltrips&#39; &#39;Voice Translator&#39; and &#39;Tele AI&#39; provide solution in Bengali</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/chattogram-s-zootopia-is-building-a-sustainable-future-with-golden-fib</loc>
     <news:news>
       <news:publication>
