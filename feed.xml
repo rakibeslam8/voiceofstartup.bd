@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:36:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:32:11 GMT</lastBuildDate>
+    <item>
+      <title>কানিয়ে–বিয়াঙ্কার বিয়ের ভোজে প্রজাপতি, আয়োজনে আরও যত চমক</title>
+      <link>https://www.voiceofstartup.bd/read/butterflies-at-kanye-bianca-s-wedding-reception-more-surprises-in-stor</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/butterflies-at-kanye-bianca-s-wedding-reception-more-surprises-in-stor</guid>
+      <pubDate>Tue, 29 Dec 2026 08:32:11 GMT</pubDate>
+      <category>লাইফস্টাইল</category>
+      <description>সুইমিং পুলের ওপর বিশাল সাদা গম্বুজ, বিশেষ নকশার করসেট আর প্রাচীন সুমেরীয় পুরাণ থেকে অনুপ্রাণিত পরিবেশনা। সব মিলিয়ে অন্য রকম এক বিয়ের আয়োজন।</description>
+    </item>
     <item>
       <title>২০২৭ হোক তেলাপোকার বছর</title>
       <link>https://www.voiceofstartup.bd/read/make-2027-the-year-of-the-cockroach</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 02:02:12 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>কী পেলেন, কী হারালেন, কী শিখলেন? নতুন বছরের পরিকল্পনা করার আগে একটু সময় নিয়ে ফিরে দেখুন নিজের জীবন।</description>
-    </item>
-    <item>
-      <title>নতুন রাজনৈতিক অনিশ্চয়তায় ফের উদ্বেগে ব্যবসা-বিনিয়োগ</title>
-      <link>https://www.voiceofstartup.bd/read/fresh-political-uncertainty-again-sparks-concerns-for-business-investm</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/fresh-political-uncertainty-again-sparks-concerns-for-business-investm</guid>
-      <pubDate>Tue, 29 Dec 2026 01:33:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>সহিংসতা, যানবাহনে অগ্নিসংযোগ ও আইনশৃঙ্খলার অবনতিসহ সাম্প্রতিক অস্থিরতা বাণিজ্য ব্যাহত করছে, সরবরাহ ব্যবস্থায় বিঘ্ন ঘটাচ্ছে এবং বিনিয়োগ-আস্থা আরও দুর্বল করছে বলে সতর্ক করেছেন ব্যবসায়ী ও অর্থনীতিবিদেরা।</description>
     </item>
   </channel>
 </rss>

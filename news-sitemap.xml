@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/butterflies-at-kanye-bianca-s-wedding-reception-more-surprises-in-stor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:32:11.905Z</news:publication_date>
+      <news:title>কানিয়ে–বিয়াঙ্কার বিয়ের ভোজে প্রজাপতি, আয়োজনে আরও যত চমক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/butterflies-at-kanye-bianca-s-wedding-reception-more-surprises-in-stor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:32:11.905Z</news:publication_date>
+      <news:title>Butterflies at Kanye-Bianca&#39;s wedding reception, more surprises in store</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/make-2027-the-year-of-the-cockroach</loc>
     <news:news>
       <news:publication>
