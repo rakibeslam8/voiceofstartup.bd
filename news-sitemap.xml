@@ -19,7 +19,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T11:33:06.796Z</news:publication_date>
-      <news:title>Chinese companies will invest Tk 200 crore in Mongla EPZ</news:title>
+      <news:title>Chinese firm to invest Tk 200 crore in Mongla EPZ</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +41,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T11:32:06.505Z</news:publication_date>
-      <news:title>Tatini with black eyes, see 9 photos</news:title>
+      <news:title>Tatini in kohl-rimmed eyes: see 9 photos</news:title>
     </news:news>
   </url>
   <url>
@@ -63,7 +63,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T11:02:06.737Z</news:publication_date>
-      <news:title>Agreement between BRAC Fisheries and DITech on Smart Fish Farming</news:title>
+      <news:title>BRAC Fisheries, DITech sign MoU on smart fish farming</news:title>
     </news:news>
   </url>
   <url>
@@ -272,7 +272,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T07:35:07.700Z</news:publication_date>
-      <news:title>আপনার চাকরি কি ২০২৭ সালে একই রকম দেখাবে?</news:title>
+      <news:title>২০২৭ সালেও কি আপনার চাকরি আগের মতোই থাকবে?</news:title>
     </news:news>
   </url>
   <url>
@@ -294,7 +294,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T07:34:08.873Z</news:publication_date>
-      <news:title>AI স্কুইজ আসছে</news:title>
+      <news:title>এআইয়ের চাপ আসছে</news:title>
     </news:news>
   </url>
   <url>
@@ -437,7 +437,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T07:02:07.833Z</news:publication_date>
-      <news:title>PDF files could be secretly sent to iPhone due to an iOS bug</news:title>
+      <news:title>iOS flaw let attackers secretly send PDFs to iPhones via AirDrop</news:title>
     </news:news>
   </url>
   <url>
@@ -3672,72 +3672,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T12:49:00.479Z</news:publication_date>
       <news:title>Geological Survey of Bangladesh to recruit 35 staff in grades 14 to 20</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/71-lakh-poor-households-need-tk68-376cr-a-year-to-afford-nutritious-fo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:49:00.490Z</news:publication_date>
-      <news:title>পুষ্টিকর খাবার জোগাতে ৭১ লাখ দরিদ্র পরিবারের বছরে প্রয়োজন ৬৮,৩৭৬ কোটি টাকা: গবেষণা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/71-lakh-poor-households-need-tk68-376cr-a-year-to-afford-nutritious-fo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:49:00.490Z</news:publication_date>
-      <news:title>71 lakh poor households need Tk68,376cr a year to afford nutritious food: Study</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my5ruaxw1bv</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:49:00.490Z</news:publication_date>
-      <news:title>ধারণক্ষমতার ৮২ শতাংশই এফসিএল কনটেইনার, দ্রুত ডেলিভারির আহ্বান চেম্বারের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my5ruaxw1bv</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:49:00.490Z</news:publication_date>
-      <news:title>Undelivered FCL containers fill 82% of Chattogram Port yard capacity; chamber urges swift delivery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ctg-port-yard-occupancy-reaches-80-congestion-threatens-vessel-surchar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:49:00.490Z</news:publication_date>
-      <news:title>চট্টগ্রাম বন্দরের ইয়ার্ড ৮০ শতাংশ ভরা, জটের কারণে জাহাজে সারচার্জের শঙ্কা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ctg-port-yard-occupancy-reaches-80-congestion-threatens-vessel-surchar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:49:00.490Z</news:publication_date>
-      <news:title>Ctg Port yard occupancy reaches 80%, congestion threatens vessel surcharges</news:title>
     </news:news>
   </url>
 </urlset>
