@@ -3674,26 +3674,4 @@
       <news:title>New registration system for importers and exporters on the way</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/why-smartphone-users-may-face-bigger-more-frequent-system-updates-repo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:34:00.173Z</news:publication_date>
-      <news:title>এআইয়ের কারণে স্মার্টফোনে আরও বড় ও ঘন ঘন সিস্টেম আপডেটের আশঙ্কা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/why-smartphone-users-may-face-bigger-more-frequent-system-updates-repo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:34:00.173Z</news:publication_date>
-      <news:title>Why smartphone users may face bigger, more frequent system updates: report</news:title>
-    </news:news>
-  </url>
 </urlset>
