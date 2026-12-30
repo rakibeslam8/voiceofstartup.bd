@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bsti-will-carry-out-intelligence-activities-to-prevent-fake-and-adulte</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:34:16.150Z</news:publication_date>
+      <news:title>নকল ও ভেজাল পণ্য ঠেকাতে গোয়েন্দা কার্যক্রম চালাবে বিএসটিআই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsti-will-carry-out-intelligence-activities-to-prevent-fake-and-adulte</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:34:16.150Z</news:publication_date>
+      <news:title>BSTI will carry out intelligence activities to prevent fake and adulterated products</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-country-s-first-sukuk-period-has-been-completed-the-construction-o</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:33:05.154Z</news:publication_date>
+      <news:title>দেশের প্রথম সুকুকের মেয়াদ পূর্ণ হলো, বন্ডের টাকায় বিভিন্ন স্কুলের ৩৭ হাজার শ্রেণিকক্ষ নির্মাণ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-country-s-first-sukuk-period-has-been-completed-the-construction-o</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:33:05.154Z</news:publication_date>
+      <news:title>The country&#39;s first sukuk period has been completed, the construction of 37 thousand classrooms of various schools with the bond money</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/chatgpt-will-make-the-app-of-choice-on-the-iphone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:32:07.649Z</news:publication_date>
+      <news:title>আইফোনে পছন্দের অ্যাপ তৈরি করে দেবে চ্যাটজিপিটি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/chatgpt-will-make-the-app-of-choice-on-the-iphone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:32:07.649Z</news:publication_date>
+      <news:title>ChatGPT will make the app of choice on the iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/thursday-is-a-bank-holiday-transactions-will-be-closed</loc>
     <news:news>
       <news:publication>
@@ -3870,28 +3936,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T15:02:03.595Z</news:publication_date>
       <news:title>India slaps anti-subsidy duties on Bangladeshi jute goods</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ex-students-are-coming-from-all-over-the-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:31:08.468Z</news:publication_date>
-      <news:title>দেশ-বিদেশ থেকে ছুটে আসছেন প্রাক্তন শিক্ষার্থীরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ex-students-are-coming-from-all-over-the-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:31:08.468Z</news:publication_date>
-      <news:title>Alumni flock in from home and abroad</news:title>
     </news:news>
   </url>
 </urlset>
