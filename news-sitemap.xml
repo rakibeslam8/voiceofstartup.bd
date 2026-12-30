@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/job-in-laz-pharma-overtime-allowance-is-available</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:02:14.864Z</news:publication_date>
+      <news:title>লাজ ফার্মায় চাকরি, রয়েছে ওভারটাইম ভাতা সুবিধা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/job-in-laz-pharma-overtime-allowance-is-available</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:02:14.864Z</news:publication_date>
+      <news:title>Job in Laz Pharma, Overtime Allowance is available</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/akiz-food-will-hire-in-the-digital-marketing-department</loc>
     <news:news>
       <news:publication>

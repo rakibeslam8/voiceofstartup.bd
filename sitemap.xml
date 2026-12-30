@@ -145,6 +145,26 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/read/job-in-laz-pharma-overtime-allowance-is-available</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/job-in-laz-pharma-overtime-allowance-is-available"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/job-in-laz-pharma-overtime-allowance-is-available"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/job-in-laz-pharma-overtime-allowance-is-available"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/cropped/202612/my9hq8l54g2f.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/job-in-laz-pharma-overtime-allowance-is-available</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/job-in-laz-pharma-overtime-allowance-is-available"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/job-in-laz-pharma-overtime-allowance-is-available"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/job-in-laz-pharma-overtime-allowance-is-available"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/cropped/202612/my9hq8l54g2f.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/akiz-food-will-hire-in-the-digital-marketing-department</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -39927,8 +39947,14 @@
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/edition/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/edition/2026-12-30</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
