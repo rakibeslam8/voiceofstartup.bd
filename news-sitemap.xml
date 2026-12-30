@@ -4048,26 +4048,4 @@
       <news:title>City Bank, Friendship partner to bring healthcare to remote char communities</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/rising-wages-fail-to-ease-food-worries-pprc-survey-finds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T22:39:07.535Z</news:publication_date>
-      <news:title>মজুরি বাড়লেও খাদ্য নিয়ে দুশ্চিন্তা কাটছে না: পিপিআরসির জরিপ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/rising-wages-fail-to-ease-food-worries-pprc-survey-finds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T22:39:07.535Z</news:publication_date>
-      <news:title>Rising wages fail to ease food worries, PPRC survey finds</news:title>
-    </news:news>
-  </url>
 </urlset>
