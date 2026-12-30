@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/businessmen-who-finance-fascism-must-be-held-accountable-nahid-islam</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:04:11.503Z</news:publication_date>
+      <news:title>ফ্যাসিবাদকে অর্থায়ন করা ব্যবসায়ীদের জবাবদিহির আওতায় আনতে হবে : নাহিদ ইসলাম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/businessmen-who-finance-fascism-must-be-held-accountable-nahid-islam</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:04:11.503Z</news:publication_date>
+      <news:title>Businessmen who finance fascism must be held accountable: Nahid Islam</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/seven-year-old-computer-worm-resurfaces-with-new-malware</loc>
     <news:news>
       <news:publication>
@@ -3738,28 +3760,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:32:07.009Z</news:publication_date>
       <news:title>BB eases lawsuit rule for bad loan write-offs above Tk5 lakh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/how-to-update-your-driving-licence-and-tax-token-online</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:05:09.825Z</news:publication_date>
-      <news:title>অনলাইনে ড্রাইভিং লাইসেন্স ও ট্যাক্স টোকেন নবায়নের পদ্ধতি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/how-to-update-your-driving-licence-and-tax-token-online</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:05:09.825Z</news:publication_date>
-      <news:title>How to update your driving licence and tax token online</news:title>
     </news:news>
   </url>
 </urlset>

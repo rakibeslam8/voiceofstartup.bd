@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:03:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:04:11 GMT</lastBuildDate>
+    <item>
+      <title>ফ্যাসিবাদকে অর্থায়ন করা ব্যবসায়ীদের জবাবদিহির আওতায় আনতে হবে : নাহিদ ইসলাম</title>
+      <link>https://www.voiceofstartup.bd/read/businessmen-who-finance-fascism-must-be-held-accountable-nahid-islam</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/businessmen-who-finance-fascism-must-be-held-accountable-nahid-islam</guid>
+      <pubDate>Wed, 30 Dec 2026 12:04:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>জাতীয় নাগরিক পার্টির (এনসিপি) আহ্বায়ক ও বিরোধী দলীয় চিফ হুইপ নাহিদ ইসলাম বলেছেন, ‘আদানির সঙ্গে চুক্তি বাতিল করা হয়নি। এটা...</description>
+    </item>
     <item>
       <title>সাত বছর বয়সী কম্পিউটার ওয়ার্ম নতুন ম্যালওয়্যারের সাথে পুনরুত্থিত হয়</title>
       <link>https://www.voiceofstartup.bd/read/seven-year-old-computer-worm-resurfaces-with-new-malware</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 07:37:06 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>বিশ্বজুড়ে সাইবার হামলার ঢেউয়ে কৃত্রিম বুদ্ধিমত্তা-নির্ভর বিনিয়োগের স্থায়িত্ব নিয়ে উদ্বেগে প্রযুক্তি খাতের শেয়ারের দরপতনে বুধবার এশিয়ার শেয়ারবাজারগুলো নিম্নমুখী ছিল।</description>
-    </item>
-    <item>
-      <title>পরিচালনা পর্ষদে সদস্য ও অনুমোদিত মূলধন বাড়াবে সিটি ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/city-bank-will-increase-the-members-of-the-board-of-directors-and-the</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/city-bank-will-increase-the-members-of-the-board-of-directors-and-the</guid>
-      <pubDate>Wed, 30 Dec 2026 07:36:04 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>পরিচালনা পর্ষদের সদস্য সংখ্যা বাড়ানোর পাশাপাশি অনুমোদিত মূলধনেও বড় পরিবর্তন আনতে যাচ্ছে শেয়ারবাজারে তালিকাভুক্ত সিটি ব্যাংক পিএলসি। ব্যাংকটির পরিচালনা...</description>
     </item>
   </channel>
 </rss>
