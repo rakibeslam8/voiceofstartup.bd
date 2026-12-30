@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/dollar-hovers-near-22-month-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:06:05.591Z</news:publication_date>
+      <news:title>ডলার ২২ মাসের উচ্চতার কাছাকাছি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/dollar-hovers-near-22-month-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:06:05.591Z</news:publication_date>
+      <news:title>Dollar hovers near 22-month high</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/china-s-diesel-exports-may-surge-in-january</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:03:04.357Z</news:publication_date>
+      <news:title>জানুয়ারিতে চীনের ডিজেল রপ্তানি বাড়তে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/china-s-diesel-exports-may-surge-in-january</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:03:04.357Z</news:publication_date>
+      <news:title>China’s diesel exports may surge in January</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-get-more-time-to-process-pending-applications-and-collect-repaym</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:02:05.925Z</news:publication_date>
+      <news:title>ব্যাঙ্কগুলি মুলতুবি থাকা আবেদনগুলি প্রক্রিয়া করতে এবং ঋণ পরিশোধের জন্য আরও সময় পায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-get-more-time-to-process-pending-applications-and-collect-repaym</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:02:05.925Z</news:publication_date>
+      <news:title>Banks get more time to process pending applications and collect repayments</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/41-and-a-half-lakhs-have-been-deposited-in-returns-penalty-for-deposit</loc>
     <news:news>
       <news:publication>
