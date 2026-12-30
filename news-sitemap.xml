@@ -3542,48 +3542,4 @@
       <news:title>Value Addition in Garment Exports Rises in First Quarter of Fiscal Year</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/singapore-charges-megaspeed-with-financial-crimes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
-      <news:title>আর্থিক অপরাধের অভিযোগে মেগাস্পিডের বিরুদ্ধে সিঙ্গাপুরে মামলা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/singapore-charges-megaspeed-with-financial-crimes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
-      <news:title>Singapore charges Megaspeed with financial crimes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
-      <news:title>চীনের চিপ প্রাপ্তি সীমিত করতে মার্কিন বিলের ছায়া, দ্বিধায় শেয়ারবাজার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
-      <news:title>Stocks hesitant as US bill to curb China&#39;s chip access casts shadow</news:title>
-    </news:news>
-  </url>
 </urlset>
