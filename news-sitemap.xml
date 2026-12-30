@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/why-ai-thinks-before-answering-the-mystery-of-reasoning-models</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:34:06.817Z</news:publication_date>
+      <news:title>উত্তর দেওয়ার আগে এআই কেন ‘ভাবে’, রিজনিং মডেলের রহস্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/why-ai-thinks-before-answering-the-mystery-of-reasoning-models</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:34:06.817Z</news:publication_date>
+      <news:title>Why AI &#39;thinks&#39; before answering, the mystery of reasoning models</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/complete-2026-audit-before-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:33:12.808Z</news:publication_date>
+      <news:title>২০২৭-এর আগে সেরে নিন ২০২৬-এর ‘অডিট’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/complete-2026-audit-before-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:33:12.808Z</news:publication_date>
+      <news:title>Complete 2026 &#39;audit&#39; before 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/pilot-operated-electric-passenger-plane-takes-to-the-skies-for-the-fir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:32:08.502Z</news:publication_date>
+      <news:title>চীনে প্রথমবারের মতো আকাশে উড়ল পাইলটচালিত বৈদ্যুতিক যাত্রীবাহী বিমান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pilot-operated-electric-passenger-plane-takes-to-the-skies-for-the-fir</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:32:08.502Z</news:publication_date>
+      <news:title>Pilot-operated electric passenger plane takes to the skies for the first time in China</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/chattogram-customs-to-shift-22-more-units-to-wtc-from-10-jan</loc>
     <news:news>
       <news:publication>
@@ -3716,28 +3782,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T11:02:05.712Z</news:publication_date>
       <news:title>Final results out for 866 officer (cash) posts in 7 banks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/regent-textiles-is-looking-for-investors-not-acquisitions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:32:06.602Z</news:publication_date>
-      <news:title>অধিগ্রহণ নয়, বিনিয়োগকারী খুঁজছে রিজেন্ট টেক্সটাইল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/regent-textiles-is-looking-for-investors-not-acquisitions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:32:06.602Z</news:publication_date>
-      <news:title>Regent Textile Mills seeks investors, not a takeover</news:title>
     </news:news>
   </url>
 </urlset>
