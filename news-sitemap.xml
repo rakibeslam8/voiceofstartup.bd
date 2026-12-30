@@ -3586,26 +3586,4 @@
       <news:title>Google rolls out Gemini safeguards to curb cryptography risks</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6oyg8r73x</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:04:00.249Z</news:publication_date>
-      <news:title>বুয়েট থেকে পররাষ্ট্র ক্যাডারে প্রথম: নুরে আলম দিপুর নীরব লড়াইয়ের গল্প</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6oyg8r73x</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:04:00.249Z</news:publication_date>
-      <news:title>First in Foreign Cadre from BUET: The Quiet Struggle of Nure Alam Dipu</news:title>
-    </news:news>
-  </url>
 </urlset>
