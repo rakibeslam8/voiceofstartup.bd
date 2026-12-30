@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:06:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:33:05 GMT</lastBuildDate>
+    <item>
+      <title>Workplace deaths drop, injuries rise in 2026</title>
+      <link>https://www.voiceofstartup.bd/en/read/workplace-deaths-drop-injuries-rise-in-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/workplace-deaths-drop-injuries-rise-in-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 11:33:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The Bangladesh Occupational Safety, Health and Environment Foundation (OSHE Foundation) unveiled the findings in its monitoring report, &quot;Workplace Accidents in Bangladesh in 2026: An Overview&quot;</description>
+    </item>
     <item>
       <title>The government will buy 70 thousand tons of urea fertilizer</title>
       <link>https://www.voiceofstartup.bd/en/read/the-government-will-buy-70-thousand-tons-of-urea-fertilizer</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 07:34:09 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>See you back in 2026</description>
-    </item>
-    <item>
-      <title>Why QR codes are worth using</title>
-      <link>https://www.voiceofstartup.bd/en/read/advantages-of-using-qr-code</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/advantages-of-using-qr-code</guid>
-      <pubDate>Wed, 30 Dec 2026 07:33:07 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>QR (quick response) codes are spreading fast because they store information, scan in seconds and give instant access to digital services.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/workplace-deaths-drop-injuries-rise-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:33:05.008Z</news:publication_date>
+      <news:title>কর্মক্ষেত্রে মৃত্যু কমেছে, ২০২৬ সালে আঘাত বেড়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/workplace-deaths-drop-injuries-rise-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:33:05.008Z</news:publication_date>
+      <news:title>Workplace deaths drop, injuries rise in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-government-will-buy-70-thousand-tons-of-urea-fertilizer</loc>
     <news:news>
       <news:publication>
@@ -3782,50 +3804,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T11:43:00.154Z</news:publication_date>
       <news:title>Banks allowed to write off defaulted loans above Tk 5 lakh without filing suit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/when-the-taxpayer-is-ready-but-the-system-is-not-who-should-bear-the-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:34:08.445Z</news:publication_date>
-      <news:title>করদাতা প্রস্তুত, ব্যবস্থা প্রস্তুত নয়: মাশুল দেবে কে?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/when-the-taxpayer-is-ready-but-the-system-is-not-who-should-bear-the-c</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:34:08.445Z</news:publication_date>
-      <news:title>When the taxpayer is ready, but the system is not: who should bear the cost?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nextjob-s-job-fest-in-ar-technology-5-thousand-job-opportunities</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:32:08.083Z</news:publication_date>
-      <news:title>এআর প্রযুক্তিতে নেক্সটজবজের জব ফেস্ট, ৫ হাজার চাকরির সুযোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nextjob-s-job-fest-in-ar-technology-5-thousand-job-opportunities</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:32:08.083Z</news:publication_date>
-      <news:title>Nextjobz to hold AR-powered job fest with over 5,000 vacancies</news:title>
     </news:news>
   </url>
 </urlset>

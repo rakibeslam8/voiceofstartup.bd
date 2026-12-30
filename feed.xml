@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:06:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:33:05 GMT</lastBuildDate>
+    <item>
+      <title>কর্মক্ষেত্রে মৃত্যু কমেছে, ২০২৬ সালে আঘাত বেড়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/workplace-deaths-drop-injuries-rise-in-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/workplace-deaths-drop-injuries-rise-in-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 11:33:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশ অকুপেশনাল সেফটি, হেলথ অ্যান্ড এনভায়রনমেন্ট ফাউন্ডেশন (ওএসএইচই ফাউন্ডেশন) তার পর্যবেক্ষণ প্রতিবেদন, &quot;২০২৬ সালে বাংলাদেশে কর্মক্ষেত্রে দুর্ঘটনা: একটি সংক্ষিপ্ত বিবরণ&quot; এ ফলাফলগুলি উন্মোচন করেছে।</description>
+    </item>
     <item>
       <title>৭০ হাজার টন ইউরিয়া সার কিনবে সরকার</title>
       <link>https://www.voiceofstartup.bd/read/the-government-will-buy-70-thousand-tons-of-urea-fertilizer</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 07:34:09 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ফিরে দেখা ২০২৬</description>
-    </item>
-    <item>
-      <title>কিউআর কোড ব্যবহারের সুবিধা</title>
-      <link>https://www.voiceofstartup.bd/read/advantages-of-using-qr-code</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/advantages-of-using-qr-code</guid>
-      <pubDate>Wed, 30 Dec 2026 07:33:07 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>তথ্য সংরক্ষণ, দ্রুত স্ক্যানিং এবং তাৎক্ষণিক ডিজিটাল সেবায় প্রবেশের সুযোগ থাকায় সর্বত্র কিউআর (কুইক রেসপন্স) কোডের ব্যবহার দ্রুত বাড়ছে।</description>
     </item>
   </channel>
 </rss>
