@@ -145,6 +145,26 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-changes-seen-in-the-health-sector-in-2026</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/the-changes-seen-in-the-health-sector-in-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/the-changes-seen-in-the-health-sector-in-2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/the-changes-seen-in-the-health-sector-in-2026"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2026/12/my9vmhnrnhn8.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-changes-seen-in-the-health-sector-in-2026</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/the-changes-seen-in-the-health-sector-in-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/the-changes-seen-in-the-health-sector-in-2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/the-changes-seen-in-the-health-sector-in-2026"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2026/12/my9vmhnrnhn8.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>

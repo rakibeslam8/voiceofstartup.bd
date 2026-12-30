@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:32:11 GMT</lastBuildDate>
+    <item>
+      <title>স্বাস্থ্য খাতে ২০২৬ সালে যেসব পরিবর্তন দেখা গেল</title>
+      <link>https://www.voiceofstartup.bd/read/the-changes-seen-in-the-health-sector-in-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-changes-seen-in-the-health-sector-in-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 08:32:11 GMT</pubDate>
+      <category>লাইফস্টাইল</category>
+      <description>২০২৬ সালে এআই, স্মার্ট প্রযুক্তি, ব্যক্তিনির্ভর চিকিৎসা ও প্রাকৃতিক খাদ্যাভ্যাসের জনপ্রিয়তা স্বাস্থ্যসেবাকে নতুন রূপ দিয়েছে। বড় চ্যালেঞ্জ হয়ে উঠেছিল সংক্রামক রোগের পুনরুত্থান।</description>
+    </item>
     <item>
       <title>ভারত ব্যাংকগুলিকে সাইবার আক্রমণের অনুকরণ করতে বলেছে কারণ এআই-চালিত হুমকি মাউন্ট হচ্ছে, সূত্র বলছে</title>
       <link>https://www.voiceofstartup.bd/read/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 01:32:07 GMT</pubDate>
       <category>সুযোগ ও কাজের তথ্য</category>
       <description>আকিজ ফুড অ্যান্ড বেভারেজ লিমিটেড নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ করেছে। প্রতিষ্ঠানটির ডিজিটাল মার্কেটিং (রিপোর্টিং ও অ্যানালিটিক্স) বিভাগ এক্সিকিউটিভ পদে জনবল...</description>
-    </item>
-    <item>
-      <title>জেমিনির দুটি এআই মডেলের কোড চুরি, ডেটা লঙ্ঘনের কথা জানাল গুগল</title>
-      <link>https://www.voiceofstartup.bd/read/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach</guid>
-      <pubDate>Tue, 29 Dec 2026 21:02:07 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>গুগলের সম্প্রতি প্রকাশিত দুটি এআই মডেল জেমিনি ৪ হাইড্রোজেন ও জেমিনি ৪ কার্বনের সফটওয়্যার কোড হ্যাকারের হাতে চুরি হয়েছে বলে জানিয়েছে প্রতিষ্ঠানটি। বড় কোনো সিলিকন ভ্যালি কোম্পানির এআই প্রযুক্তি চুরির প্রকাশিত প্রথম ঘটনা এটি বলে মনে করছেন বিশেষজ্ঞরা।</description>
     </item>
   </channel>
 </rss>
