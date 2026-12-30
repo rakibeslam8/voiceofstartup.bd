@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bb-extends-loan-settlement-deadline-under-special-exit-facility</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:04:04.419Z</news:publication_date>
+      <news:title>বিবি বিশেষ প্রস্থান সুবিধার অধীনে ঋণ নিষ্পত্তির সময়সীমা বাড়িয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bb-extends-loan-settlement-deadline-under-special-exit-facility</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:04:04.419Z</news:publication_date>
+      <news:title>BB extends loan settlement deadline under special exit facility</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/no-fresh-applications-will-be-taken-from-defaulters-under-the-special</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:02:06.771Z</news:publication_date>
+      <news:title>বিশেষ সুবিধায় খেলাপিদের নতুন আবেদন নেওয়া হবে না, ঋণ পরিশোধের সময় বাড়ল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/no-fresh-applications-will-be-taken-from-defaulters-under-the-special</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:02:06.771Z</news:publication_date>
+      <news:title>No fresh applications will be taken from defaulters under the special facility, the repayment period is extended</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-changes-seen-in-the-health-sector-in-2026</loc>
     <news:news>
       <news:publication>
@@ -3606,72 +3650,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T09:32:10.466Z</news:publication_date>
       <news:title>Ample stocks of essentials for Ramadan; govt coordinates effort to keep prices affordable</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/signed-mtb-payroll-banking-agreement-with-hellenic-sourcing-hong-kong</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:04:04.938Z</news:publication_date>
-      <news:title>হেলেনিক সোর্সিং হংকং লি.-এর সঙ্গে এমটিবির পেরোল ব্যাংকিং চুক্তি স্বাক্ষর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/signed-mtb-payroll-banking-agreement-with-hellenic-sourcing-hong-kong</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:04:04.938Z</news:publication_date>
-      <news:title>MTB signs payroll banking agreement with Hellenic Sourcing Hong Kong Ltd</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/singer-will-hire-for-the-post-of-sales-coordinator</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:03:04.542Z</news:publication_date>
-      <news:title>সেলস কোঅর্ডিনেটর পদে নিয়োগ দেবে সিঙ্গার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/singer-will-hire-for-the-post-of-sales-coordinator</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:03:04.542Z</news:publication_date>
-      <news:title>Singer Bangladesh to hire sales coordinator</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/creative-juniors-and-usimus-bangladesh-to-develop-intellectual-and-tec</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:02:09.541Z</news:publication_date>
-      <news:title>শিশুদের মেধা ও প্রযুক্তি দক্ষতা বিকাশে ক্রিয়েটিভ জুনিয়র্স ও ইউসিমাস বাংলাদেশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/creative-juniors-and-usimus-bangladesh-to-develop-intellectual-and-tec</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:02:09.541Z</news:publication_date>
-      <news:title>Creative Juniors, USIMUS Bangladesh join hands to build children&#39;s skills</news:title>
     </news:news>
   </url>
 </urlset>
