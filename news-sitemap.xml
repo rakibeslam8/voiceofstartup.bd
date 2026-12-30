@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/qatar-charity-will-recruit-workplace-in-dhaka</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:02:05.295Z</news:publication_date>
+      <news:title>নিয়োগ দেবে কাতার চ্যারিটি, কর্মস্থল ঢাকায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/qatar-charity-will-recruit-workplace-in-dhaka</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:02:05.295Z</news:publication_date>
+      <news:title>Qatar Charity will recruit, workplace in Dhaka</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-price-of-gold-has-dropped-by-tk-1000</loc>
     <news:news>
       <news:publication>
@@ -3474,28 +3496,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T05:38:00.255Z</news:publication_date>
       <news:title>Dollar prices rise in formal, informal markets amid strong demand</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6t8twd3x6</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:03:00.365Z</news:publication_date>
-      <news:title>হোয়াটসঅ্যাপে ভিডিও কলের সময় ফোনের পর্দা শেয়ার করবেন যেভাবে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6t8twd3x6</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:03:00.365Z</news:publication_date>
-      <news:title>How to share your phone screen during a WhatsApp video call</news:title>
     </news:news>
   </url>
 </urlset>
