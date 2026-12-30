@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/inauguration-of-midland-bank-branch-in-amishapara</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:32:04.626Z</news:publication_date>
+      <news:title>আমিশাপাড়ায় মিডল্যান্ড ব্যাংকের শাখা উদ্বোধন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/inauguration-of-midland-bank-branch-in-amishapara</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:32:04.626Z</news:publication_date>
+      <news:title>Inauguration of Midland Bank branch in Amishapara</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/gold-sheds-tk-3-674-a-bhori-with-three-price-cuts-in-four-days</loc>
     <news:news>
       <news:publication>
@@ -3672,28 +3694,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T09:33:08.012Z</news:publication_date>
       <news:title>Resistive or capacitive: which smartphone touchscreen works better?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/adequate-stocks-of-daily-commodities-during-ramadan-coordinated-initia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:32:10.466Z</news:publication_date>
-      <news:title>রমজানে নিত্যপণ্যের পর্যাপ্ত মজুত রয়েছে, দাম সহনীয় রাখতে সমন্বিত উদ্যোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/adequate-stocks-of-daily-commodities-during-ramadan-coordinated-initia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:32:10.466Z</news:publication_date>
-      <news:title>Ample stocks of essentials for Ramadan; govt coordinates effort to keep prices affordable</news:title>
     </news:news>
   </url>
 </urlset>

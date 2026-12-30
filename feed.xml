@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:06:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:32:04 GMT</lastBuildDate>
+    <item>
+      <title>আমিশাপাড়ায় মিডল্যান্ড ব্যাংকের শাখা উদ্বোধন</title>
+      <link>https://www.voiceofstartup.bd/read/inauguration-of-midland-bank-branch-in-amishapara</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/inauguration-of-midland-bank-branch-in-amishapara</guid>
+      <pubDate>Wed, 30 Dec 2026 09:32:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অনুষ্ঠানে ব্যাংকের এমডি ইমতিয়াজ উদ্দিন আহমেদ উপস্থিত সবাইকে হিসাব খোলার মাধ্যমে ব্যাংকের সঙ্গে সম্পর্ক গড়ে তোলার আহ্বান জানান।</description>
+    </item>
     <item>
       <title>চার দিনে তিনটি দাম কমানোয় প্রতি ভরিতে সোনার দাম কমেছে ৩,৬৭৪ টাকা</title>
       <link>https://www.voiceofstartup.bd/read/gold-sheds-tk-3-674-a-bhori-with-three-price-cuts-in-four-days</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 02:34:08 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>পোষা প্রাণীর খাবার, চিকিৎসা, পরিচর্যা ও প্রযুক্তিপণ্য ঘিরে বাজারের আকার দাঁড়িয়েছে সাড়ে ২২৪ বিলিয়ন ডলার।</description>
-    </item>
-    <item>
-      <title>টেস্টোস্টেরন কমে যাওয়ার ৭ লক্ষণ, জেনে নিন কারণ ও করণীয়</title>
-      <link>https://www.voiceofstartup.bd/read/7-symptoms-of-low-testosterone-know-the-causes-and-what-to-do</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/7-symptoms-of-low-testosterone-know-the-causes-and-what-to-do</guid>
-      <pubDate>Wed, 30 Dec 2026 02:33:11 GMT</pubDate>
-      <category>লাইফস্টাইল</category>
-      <description>বয়স বাড়লেই যে টেস্টোস্টেরনের ঘাটতি দেখা দেবে, তা নয়। কম বয়সেও নানা কারণে এই হরমোনের মাত্রা কমে যেতে পারে।</description>
     </item>
   </channel>
 </rss>
