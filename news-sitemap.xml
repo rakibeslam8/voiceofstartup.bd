@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/reckitt-benckiser-will-invest-in-new-software</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:35:06.621Z</news:publication_date>
+      <news:title>নতুন সফটওয়্যারে বিনিয়োগ করবে রেকিট বেনকিজার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/reckitt-benckiser-will-invest-in-new-software</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:35:06.621Z</news:publication_date>
+      <news:title>Reckitt Benckiser will invest in new software</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/war-tariffs-and-ai-big-five-events-for-global-trade-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:34:09.078Z</news:publication_date>
+      <news:title>যুদ্ধ, শুল্ক ও এআই: ২০২৬ সালে বিশ্ববাণিজ্যের বড় পাঁচটি ঘটনা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/war-tariffs-and-ai-big-five-events-for-global-trade-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:34:09.078Z</news:publication_date>
+      <news:title>War, Tariffs and AI: Big Five Events for Global Trade in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/advantages-of-using-qr-code</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:33:07.034Z</news:publication_date>
+      <news:title>কিউআর কোড ব্যবহারের সুবিধা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/advantages-of-using-qr-code</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:33:07.034Z</news:publication_date>
+      <news:title>Advantages of using QR code</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/application-period-for-the-post-of-desco-managing-director-has-been-ex</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:32:05.846Z</news:publication_date>
+      <news:title>ডেসকোর ব্যবস্থাপনা পরিচালক পদে আবেদনের সময় বাড়ল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/application-period-for-the-post-of-desco-managing-director-has-been-ex</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:32:05.846Z</news:publication_date>
+      <news:title>Application period for the post of DESCO Managing Director has been extended</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/city-bank-to-raise-authorised-capital-to-tk3-000-crore-expand-board</loc>
     <news:news>
       <news:publication>
