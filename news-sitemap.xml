@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-sells-another-125mn-to-banks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:11:00.334Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংক ব্যাংকের কাছে আরও ১২৫ মিলিয়ন ডলার বিক্রি করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-sells-another-125mn-to-banks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:11:00.334Z</news:publication_date>
+      <news:title>Bangladesh Bank sells another $125mn to banks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:11:00.334Z</news:publication_date>
+      <news:title>বছরের শেষের আক্রমণের তরঙ্গের মধ্যে ব্যাংকগুলি সাইবার প্রতিরক্ষাকে কঠোর করে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:11:00.334Z</news:publication_date>
+      <news:title>Banks tighten cyber defences amid wave of year-end attacks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/global-trade-looks-up-but-bangladesh-faces-a-steep-climb</loc>
     <news:news>
       <news:publication>

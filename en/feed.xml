@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:11:00 GMT</lastBuildDate>
+    <item>
+      <title>Bangladesh Bank sells another $125mn to banks</title>
+      <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-sells-another-125mn-to-banks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-bank-sells-another-125mn-to-banks</guid>
+      <pubDate>Wed, 30 Dec 2026 18:11:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh Bank sells another $125mn to banks</description>
+    </item>
+    <item>
+      <title>Banks tighten cyber defences amid wave of year-end attacks</title>
+      <link>https://www.voiceofstartup.bd/en/read/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks</guid>
+      <pubDate>Wed, 30 Dec 2026 18:11:00 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Growing threat leading some financial executives to redirect technology spending towards cybersecurity, prompting regulators to step up scrutiny</description>
+    </item>
     <item>
       <title>Global trade looks up, but Bangladesh faces a steep climb</title>
       <link>https://www.voiceofstartup.bd/en/read/global-trade-looks-up-but-bangladesh-faces-a-steep-climb</link>
@@ -230,22 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 13:33:06 GMT</pubDate>
       <category>International Startups</category>
       <description>What is Europe&#39;s anti-deforestation law and how will it affect coffee and cocoa?</description>
-    </item>
-    <item>
-      <title>Is it safe to delay your period with pills while travelling?</title>
-      <link>https://www.voiceofstartup.bd/en/read/is-it-safe-to-take-period-pills-while-traveling</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/is-it-safe-to-take-period-pills-while-traveling</guid>
-      <pubDate>Wed, 30 Dec 2026 13:32:06 GMT</pubDate>
-      <category>Lifestyle</category>
-      <description>Menstruation is a natural physiological process, but in special circumstances, a doctor may advise postponing a period temporarily.</description>
-    </item>
-    <item>
-      <title>US declares state of emergency after series of cyberattacks</title>
-      <link>https://www.voiceofstartup.bd/en/read/us-declares-state-of-emergency-after-series-of-cyberattacks</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/us-declares-state-of-emergency-after-series-of-cyberattacks</guid>
-      <pubDate>Wed, 30 Dec 2026 13:12:05 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>US state Wyoming has joined Maryland, Missouri and Kansas in declaring a state of emergency this month following a series of cyberattacks targeting government systems across the United States.</description>
     </item>
   </channel>
 </rss>
