@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/hot-skin-trends-of-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T04:02:08.914Z</news:publication_date>
+      <news:title>২০২৬ সালের আলোচিত ত্বকের ধারা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/hot-skin-trends-of-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T04:02:08.914Z</news:publication_date>
+      <news:title>Hot Skin Trends of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/pran-group-will-recruit-in-2-districts-who-can-apply</loc>
     <news:news>
       <news:publication>
@@ -3518,28 +3540,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T04:08:00.206Z</news:publication_date>
       <news:title>Marie Stopes Bangladesh Hiring Clinic Manager; Applications Close January 9</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6r3l87evw</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:03:00.205Z</news:publication_date>
-      <news:title>অর্থবছরের প্রথম প্রান্তিকে পোশাক রপ্তানিতে মূল্য সংয়োজন বেড়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6r3l87evw</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:03:00.205Z</news:publication_date>
-      <news:title>Value Addition in Garment Exports Rises in First Quarter of Fiscal Year</news:title>
     </news:news>
   </url>
 </urlset>

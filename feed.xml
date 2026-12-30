@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:33:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:02:08 GMT</lastBuildDate>
+    <item>
+      <title>২০২৬ সালের আলোচিত ত্বকের ধারা</title>
+      <link>https://www.voiceofstartup.bd/read/hot-skin-trends-of-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/hot-skin-trends-of-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 04:02:08 GMT</pubDate>
+      <category>লাইফস্টাইল</category>
+      <description>২০২৬ সালে সৌন্দর্যচর্চায় গুরুত্ব পেয়েছে নিজের পছন্দ ও স্বাভাবিক সাজ। ত্বকের যত্নে নতুন উপাদানের ব্যবহার বেড়েছে। অন্যদিকে চুলের যত্নে গুরুত্ব পেয়েছে মাথার ত্বকের সুস্থতা।</description>
+    </item>
     <item>
       <title>২ জেলায় নিয়োগ দেবে প্রাণ গ্রুপ, আবেদন করতে পারবেন যারা</title>
       <link>https://www.voiceofstartup.bd/read/pran-group-will-recruit-in-2-districts-who-can-apply</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 13:32:08 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>টুর্নামেন্ট নিয়ে আগ্রহটা প্রতিবছরই বাড়ছে। বাড়ছে এর কলেবরও। ২০২৩ সালে ৩২টি দল নিয়ে শুরু হওয়া টুর্নামেন্টে এখন দলসংখ্যা ৫০।</description>
-    </item>
-    <item>
-      <title>ভাষার বাধা এবং বিদেশে ভ্রমণের বাজেট: টেলট্রিপস &#39;ভয়েস ট্রান্সলেটর&#39; এবং &#39;টেলি এআই&#39; বাংলায় সমাধান প্রদান করে</title>
-      <link>https://www.voiceofstartup.bd/read/language-barrier-and-travel-budget-abroad-teltrips-voice-translator-an</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/language-barrier-and-travel-budget-abroad-teltrips-voice-translator-an</guid>
-      <pubDate>Tue, 29 Dec 2026 13:30:00 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>বিদেশের দোকানে পছন্দের জিনিসটি হাতে নিয়ে দাম জিজ্ঞেস করতে চাইলেন, কিন্তু ভাষা মিলল না। ট্যাক্সিতে উঠে গন্তব্যের ঠিকানা বোঝাতেও পড়তে হলো একই বিপত্তিতে।</description>
     </item>
   </channel>
 </rss>
