@@ -1,14 +1,9 @@
 name: PR article covers
 
 # Draws the cover picture for each ordered article (assets/pr-covers/<id>.jpg). Started by build-static when one is missing.
-# Uses the BACKUP_TOKEN secret to read the job list (it holds customers' folder links). The log never prints a link or file name.
+# No secrets: it reads the public RPC get_pr_cover_jobs with the public anon key.
 on:
   workflow_dispatch:
-    inputs:
-      probe:
-        description: "Test only: report whether logo and photo can be read for open orders (saves nothing)"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -30,18 +25,9 @@ jobs:
         run: |
           npm install --no-save --no-package-lock playwright
           npx playwright install --with-deps chromium
-      - name: Test reading customers' pictures
-        if: inputs.probe
-        env:
-          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
-        run: node tools/pr-covers/render.cjs --probe
       - name: Draw missing covers
-        if: ${{ !inputs.probe }}
-        env:
-          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
         run: node tools/pr-covers/render.cjs
       - name: Commit changes
-        if: ${{ !inputs.probe }}
         run: |
           git add assets/pr-covers
           if git diff --cached --quiet; then
@@ -53,8 +39,3 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
-      - name: Show the saved photos inside their articles
-        if: ${{ !inputs.probe }}
-        env:
-          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
-        run: node tools/pr-covers/render.cjs --add-photos

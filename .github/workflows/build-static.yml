@@ -74,8 +74,6 @@ jobs:
       - name: PR article covers - start the drawing job when an ordered article has no cover yet
         if: always()
         continue-on-error: true
-        env:
-          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
         run: |
           out=$(node tools/pr-covers/render.cjs --check) || { echo "$out"; exit 0; }
           echo "$out" | grep -q "todo=true" || exit 0
