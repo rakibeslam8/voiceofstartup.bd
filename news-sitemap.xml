@@ -1277,28 +1277,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.voiceofstartup.bd/read/from-abroad-to-families-back-home-new-entrepreneur-mr-alamin-khan-s-on</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:37:23.335Z</news:publication_date>
-      <news:title>প্রবাস থেকে দেশের পরিবারের পাশে — নতুন উদ্যোক্তা আলামিন খানের অনলাইন শপ গ্র্যান্ড মার্ট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/from-abroad-to-families-back-home-new-entrepreneur-mr-alamin-khan-s-on</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:37:23.335Z</news:publication_date>
-      <news:title>From Abroad to Families Back Home: New Entrepreneur MR. ALAMIN KHAN&#39;s Online Shop GRAND MART</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.voiceofstartup.bd/read/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes</loc>
     <news:news>
       <news:publication>
@@ -1318,6 +1296,28 @@
       </news:publication>
       <news:publication_date>2026-12-30T07:37:06.939Z</news:publication_date>
       <news:title>Asia shares stumble, dollar steady ahead of Fed minutes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/from-abroad-to-families-back-home-new-entrepreneur-mr-alamin-khan-s-on</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:37:00.000Z</news:publication_date>
+      <news:title>প্রবাস থেকে দেশের পরিবারের পাশে — নতুন উদ্যোক্তা আলামিন খানের অনলাইন শপ গ্র্যান্ড মার্ট</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/from-abroad-to-families-back-home-new-entrepreneur-mr-alamin-khan-s-on</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:37:00.000Z</news:publication_date>
+      <news:title>From Abroad to Families Back Home: New Entrepreneur MR. ALAMIN KHAN&#39;s Online Shop GRAND MART</news:title>
     </news:news>
   </url>
   <url>
