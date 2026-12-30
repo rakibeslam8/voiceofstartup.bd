@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/foodie-is-hiring-apply-online-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:04:05.730Z</news:publication_date>
+      <news:title>নিয়োগ দেবে ফুডি, আজই অনলাইনে আবেদন করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/foodie-is-hiring-apply-online-today</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:04:05.730Z</news:publication_date>
+      <news:title>Foodie is hiring, apply online today</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/banks-to-trade-dollars-unseen-on-bangladesh-bank-s-new-platform</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:03:05.947Z</news:publication_date>
+      <news:title>বাংলাদেশ ব্যাংকের নতুন প্ল্যাটফর্মে ব্যাংকগুলো অদেখা ডলার লেনদেন করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/banks-to-trade-dollars-unseen-on-bangladesh-bank-s-new-platform</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:03:05.947Z</news:publication_date>
+      <news:title>Banks to trade dollars unseen on Bangladesh Bank’s new platform</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/he-sold-the-jewelry-to-fulfill-his-husband-s-dream-the-husband-was-bes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:02:10.546Z</news:publication_date>
+      <news:title>স্বামীর স্বপ্নপূরণে বিক্রি করেছিলেন গয়না, স্ত্রীর ক্যানসারে পাশে সেই স্বামী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/he-sold-the-jewelry-to-fulfill-his-husband-s-dream-the-husband-was-bes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:02:10.546Z</news:publication_date>
+      <news:title>He sold the jewelry to fulfill his husband&#39;s dream, the husband was beside his wife with cancer</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/nvidia-s-grip-on-ai-market-loosens-as-huang-s-troubles-persist</loc>
     <news:news>
       <news:publication>
@@ -3452,28 +3518,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T06:37:00.132Z</news:publication_date>
       <news:title>BIISS to Recruit 10 Interns With Tk 10,000 Monthly Allowance</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6vdx91rpm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:07:00.206Z</news:publication_date>
-      <news:title>বিয়ে ঠিক হলে কি মেয়েদের ত্বক সত্যিই ‘গ্লো’ করে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6vdx91rpm</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:07:00.206Z</news:publication_date>
-      <news:title>Do Women&#39;s Skin Really &#39;Glow&#39; After an Engagement?</news:title>
     </news:news>
   </url>
 </urlset>
