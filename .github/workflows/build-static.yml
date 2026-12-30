@@ -71,6 +71,16 @@ jobs:
           fi
           gh workflow run media-kit.yml --ref main -f force=true
 
+      - name: PR article covers - start the drawing job when an ordered article has no cover yet
+        if: always()
+        continue-on-error: true
+        run: |
+          out=$(node tools/pr-covers/render.cjs --check) || { echo "$out"; exit 0; }
+          echo "$out" | grep -q "todo=true" || exit 0
+          st=$(gh run list --workflow pr-covers.yml --limit 1 --json status --jq '.[0].status // "completed"')
+          if [ "$st" != "completed" ]; then echo "A cover job is already queued/running."; exit 0; fi
+          gh workflow run pr-covers.yml --ref main
+
       - name: E-paper - start the file job when an issue still needs its PDF / pictures / layout (GitHub's own timer for that job is unreliable)
         if: always()
         continue-on-error: true

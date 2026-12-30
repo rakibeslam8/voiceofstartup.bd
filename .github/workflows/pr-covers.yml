@@ -1,0 +1,41 @@
+name: PR article covers
+
+# Draws the cover picture for each ordered article (assets/pr-covers/<id>.jpg). Started by build-static when one is missing.
+# No secrets: it reads the public RPC get_pr_cover_jobs with the public anon key.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pr-covers
+  cancel-in-progress: false
+
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "20"
+      - name: Install the drawing browser
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Draw missing covers
+        run: node tools/pr-covers/render.cjs
+      - name: Commit changes
+        run: |
+          git add assets/pr-covers
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git config user.name "VOSB Builder"
+            git config user.email "actions@users.noreply.github.com"
+            git commit -m "PR article covers [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
