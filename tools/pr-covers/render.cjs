@@ -6,7 +6,6 @@ const sandbox = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, "js/config.js"), "utf8"), sandbox);
 const C = sandbox.window.VOSB.supabase;
 
-const CATS = { founder: "ফাউন্ডার স্টোরি", business: "ব্যবসা", tech: "প্রযুক্তি", market: "বাজার", events: "ইভেন্ট", guide: "গাইড", funding: "ফান্ডিং", international: "আন্তর্জাতিক", interview: "সাক্ষাৎকার", lifestyle: "লাইফস্টাইল", opportunity: "সুযোগ" };
 const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const privateIp = (ip) => net.isIPv4(ip) ? /^(0|10|127|169\.254|172\.(1[6-9]|2\d|3[01])|192\.168|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7]))\./.test(ip + ".") : /^(::1|fc|fd|fe80|::ffff:)/i.test(ip);
 
@@ -120,33 +119,18 @@ async function assetsOf(job, note) {
   return { logo, photo: photo === logo ? "" : photo };
 }
 
-function html(job, logo, photo, wide) {
-  const font = (w, f) => `@font-face{font-family:H;font-weight:${w};src:url(data:font/woff2;base64,${fs.readFileSync(path.join(ROOT, "tools/media-kit/fonts", f)).toString("base64")})}`;
-  const vosb = "data:image/png;base64," + fs.readFileSync(path.join(ROOT, "assets/ep-logo.png")).toString("base64");
-  const fonts = ["bengali", "latin"].map((s) => [600, 700].map((w) => font(w, `hind-siliguri-${s}-${w}-normal.woff2`).replace("family:H", "family:H" + s)).join("")).join("");
-  const css = `<!doctype html><meta charset="utf-8"><style>${fonts}*{box-sizing:border-box;margin:0;padding:0}
-body{width:1600px;height:970px;overflow:hidden;font-family:Hlatin,Hbengali,sans-serif;color:#1d1710;background:linear-gradient(120deg,#fffaf2,#fff0db 60%,#ffdfbb)}
-.o{position:absolute;border-radius:50%}.a{right:-220px;top:-300px;width:900px;height:900px;background:#f26a1b;opacity:.13}.b{left:-180px;bottom:-330px;width:640px;height:640px;background:#0a8f4f;opacity:.07}
-.bar{position:absolute;left:0;bottom:0;width:100%;height:20px;background:linear-gradient(90deg,#f26a1b 0 50%,#0a8f4f 50% 80%,#e4262b 80%)}
-.ph{position:absolute;right:0;top:0;width:580px;height:950px;object-fit:cover;object-position:50% 20%}
-.w{position:relative;height:100%;width:${photo ? 1020 : 1600}px;padding:80px ${photo ? 70 : 100}px 100px 100px;display:flex;flex-direction:column;justify-content:space-between}
-.top{display:flex;justify-content:space-between;align-items:center}.top img{height:120px}
-.cat{font-weight:700;font-size:36px;color:#a63f06;background:#ffe0c2;border:2px solid #f6b98a;border-radius:99px;padding:8px 36px}
-h1{font-weight:700;line-height:1.32;text-wrap:balance}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:30px;min-height:170px}
-.br{display:flex;align-items:center;gap:26px;font-weight:700;font-size:${photo ? 36 : 46}px;min-width:0}
-.br i{display:flex;flex:none;align-items:center;justify-content:center;background:#fff;border:2px solid #efd9bd;border-radius:28px;width:${photo ? 250 : 300}px;height:170px;padding:20px;box-shadow:0 8px 24px rgba(120,70,20,.12)}
-.br i img{max-width:100%;max-height:100%}
-.sp{font-weight:600;font-size:${photo ? 24 : 30}px;color:#6b5f50;white-space:nowrap}</style>`;
-  if (photo && wide) return css + `<style>.bn{display:block;width:1600px;height:590px;object-fit:contain;background:#fff}
-.lo{display:flex;flex-direction:column;height:380px;padding:26px 70px 46px}.lo .top img{height:80px}.lo .cat{font-size:28px;padding:4px 28px}
-.lo .h{flex:1;display:flex;align-items:center}.lo .sp{font-size:26px}</style>
-<div class="o a"></div><img class="bn" src="${photo}" alt=""><div class="lo"><div class="top"><img src="${vosb}" alt=""><span class="sp">${esc(job.brand)} · স্পনসর্ড</span><span class="cat">${CATS[job.category] || "ব্যবসা"}</span></div>
-<div class="h"><h1 id="h">${esc(job.title)}</h1></div></div><div class="bar"></div>`;
-  return css + `
-<div class="o a"></div><div class="o b"></div>${photo ? `<img class="ph" id="ph" src="${photo}" alt="">` : ""}<div class="w"><div class="top"><img src="${vosb}" alt=""><span class="cat">${CATS[job.category] || "ব্যবসা"}</span></div>
-<h1 id="h">${esc(job.title)}</h1>
-<div class="foot"><div class="br">${logo ? `<i><img src="${logo}" alt=""></i>` : ""}<span>${esc(job.brand)}</span></div><div class="sp">স্পনসর্ড${photo ? "" : " · voiceofstartup.bd"}</div></div></div><div class="bar"></div>`;
+/* a clean picture, like the other article covers: no headline or labels drawn on it (the page shows the headline) */
+function html(job, logo, photo, size) {
+  const font = (f) => `@font-face{font-family:H;src:url(data:font/woff2;base64,${fs.readFileSync(path.join(ROOT, "tools/media-kit/fonts", f)).toString("base64")})}`;
+  const css = `<!doctype html><meta charset="utf-8"><style>${font("hind-siliguri-latin-700-normal.woff2")}*{box-sizing:border-box;margin:0;padding:0}
+body{width:1600px;height:970px;overflow:hidden;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:50px;font-family:H,sans-serif;color:#1d1710}
+.full{width:1600px;height:970px;object-fit:cover;object-position:50% 25%}.fit{max-width:1480px;max-height:890px}
+.logo{width:760px;height:520px;object-fit:contain}.name{font-size:80px;text-align:center;max-width:1400px}</style>`;
+  const ratio = photo && size ? size.w / size.h : 0;
+  if (ratio >= 1.25 && ratio < 2) return css + `<img class="full" src="${photo}" alt="">`;   // an ordinary landscape photo
+  if (logo) return css + `<img class="logo" src="${logo}" alt=""><div class="name">${esc(job.brand)}</div>`;
+  if (photo) return css + `<img class="fit" src="${photo}" alt="">`;   // banner or portrait: shown whole on white
+  return css + `<div class="name">${esc(job.brand)}</div>`;
 }
 
 const rpc = async (name, body) => {
@@ -197,13 +181,7 @@ const rpc = async (name, body) => {
       await (await page.$("#x")).screenshot({ path: path.join(OUT, job.id + "-photo.jpg"), type: "jpeg", quality: 86 });
       photos.push(job.id);
     }
-    const wide = !!photo && size.w / size.h >= 1.5;
-    await page.setContent(html(job, logo, photo, wide), { waitUntil: "load" });
-    /* largest headline size that still fits */
-    for (let s = wide ? 60 : 92; s >= (wide ? 36 : 44); s -= 4) {
-      const h = await page.evaluate((v) => { const e = document.getElementById("h"); e.style.fontSize = v + "px"; return e.offsetHeight; }, s);
-      if (h <= (wide ? 190 : 520)) break;
-    }
+    await page.setContent(html(job, logo, photo, size), { waitUntil: "load" });
     await page.screenshot({ path: path.join(OUT, job.id + ".jpg"), type: "jpeg", quality: 88 });
     console.log("drawn", job.id);
   }
