@@ -4312,26 +4312,4 @@
       <news:title>BB eases rules to help banks clean up books</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/samsung-s-new-gaming-display-to-push-oled-refresh-rates-beyond-1-000hz</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T20:32:05.194Z</news:publication_date>
-      <news:title>১,০০০ হার্টজ ছাড়াচ্ছে স্যামসাংয়ের নতুন গেমিং ডিসপ্লে, OLED-এ প্রথম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/samsung-s-new-gaming-display-to-push-oled-refresh-rates-beyond-1-000hz</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T20:32:05.194Z</news:publication_date>
-      <news:title>Samsung&#39;s new gaming display to push OLED refresh rates beyond 1,000Hz: report</news:title>
-    </news:news>
-  </url>
 </urlset>
