@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-gets-go-ahead-to-buy-sugar-directly-from-pakistan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:36:05.267Z</news:publication_date>
+      <news:title>বাংলাদেশ সরাসরি পাকিস্তান থেকে চিনি কিনতে এগিয়ে যাচ্ছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-gets-go-ahead-to-buy-sugar-directly-from-pakistan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:36:05.267Z</news:publication_date>
+      <news:title>Bangladesh gets go-ahead to buy sugar directly from Pakistan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/investors-eye-space-as-extension-of-ai-infrastructure-bets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:35:07.674Z</news:publication_date>
+      <news:title>AI পরিকাঠামো বাজির সম্প্রসারণ হিসাবে বিনিয়োগকারীদের চোখ স্থান</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/investors-eye-space-as-extension-of-ai-infrastructure-bets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:35:07.674Z</news:publication_date>
+      <news:title>Investors eye space as extension of AI infrastructure bets</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bsti-will-carry-out-intelligence-activities-to-prevent-fake-and-adulte</loc>
     <news:news>
       <news:publication>
