@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main   # a queued run must see what the run before it committed
       - uses: actions/setup-node@v7
         with:
           node-version: "20"
@@ -50,7 +52,7 @@ jobs:
             git config user.name "VOSB Builder"
             git config user.email "actions@users.noreply.github.com"
             git commit -m "PR article covers [skip ci]"
-            git pull --rebase origin main
+            git pull --rebase -X theirs origin main   # two runs at once: the newer files win
             git push origin HEAD:main
           fi
       - name: Show the saved photos inside their articles

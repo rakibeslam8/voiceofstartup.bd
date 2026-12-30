@@ -116,7 +116,6 @@ async function assetsOf(job, note) {
     } catch (e) { note("website not readable: " + why(e)); }
   }
   if (!logo && job.logo) { try { logo = await picture(job.logo); } catch (e) { note("logo skipped: " + why(e)); } }
-  if (!photo && job.photo) { try { photo = await picture(job.photo); } catch (e) { note("article picture skipped: " + why(e)); } }
   return { logo, photo: photo === logo ? "" : photo };
 }
 
