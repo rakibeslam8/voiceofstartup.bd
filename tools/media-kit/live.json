@@ -1,6 +1,6 @@
 {
- "hash": "b8385069032d45cab03a148dadd48d768052ec9aac65bfa865a00b86ca249613",
- "asOf": "2026-12-28",
+ "hash": "a9e4c3e7125e1171da7fcf4e958b2deaceedc6e487dc8825977b2da593251b8b",
+ "asOf": "2026-12-30",
  "stats": {
   "avgViews": 30000,
   "peakMin": 70000,
@@ -342,10 +342,6 @@
     ],
     [
      1,
-     "reel"
-    ],
-    [
-     1,
      "funding_listing"
     ]
    ],
@@ -381,7 +377,7 @@
      "post"
     ],
     [
-     2,
+     1,
      "reel"
     ],
     [
