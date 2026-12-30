@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:34:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:02:04 GMT</lastBuildDate>
+    <item>
+      <title>Thursday is a &#39;bank holiday&#39;, transactions will be closed</title>
+      <link>https://www.voiceofstartup.bd/en/read/thursday-is-a-bank-holiday-transactions-will-be-closed</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/thursday-is-a-bank-holiday-transactions-will-be-closed</guid>
+      <pubDate>Wed, 30 Dec 2026 14:02:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Tomorrow Thursday (December 31) is a bank holiday. On this occasion, all transactions of the bank will be closed. Closed today...</description>
+    </item>
     <item>
       <title>Bangladesh Bank to announce monetary policy for Jan-Mar tomorrow</title>
       <link>https://www.voiceofstartup.bd/en/read/bangladesh-bank-to-announce-monetary-policy-for-jan-mar-tomorrow</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 10:32:08 GMT</pubDate>
       <category>International Startups</category>
       <description>China has successfully completed the first test flight of a piloted, fully electric passenger aircraft.</description>
-    </item>
-    <item>
-      <title>Chattogram Customs to shift 22 more units to WTC from 10 Jan</title>
-      <link>https://www.voiceofstartup.bd/en/read/chattogram-customs-to-shift-22-more-units-to-wtc-from-10-jan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/chattogram-customs-to-shift-22-more-units-to-wtc-from-10-jan</guid>
-      <pubDate>Wed, 30 Dec 2026 10:07:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Second-phase relocation follows November move of seven assessment groups as CMID project construction progresses at existing premises</description>
     </item>
   </channel>
 </rss>

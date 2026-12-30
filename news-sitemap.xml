@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/thursday-is-a-bank-holiday-transactions-will-be-closed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:02:04.559Z</news:publication_date>
+      <news:title>বৃহস্পতিবার ‘ব্যাংক হলিডে’, বন্ধ থাকবে লেনদেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/thursday-is-a-bank-holiday-transactions-will-be-closed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:02:04.559Z</news:publication_date>
+      <news:title>Thursday is a &#39;bank holiday&#39;, transactions will be closed</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-to-announce-monetary-policy-for-jan-mar-tomorrow</loc>
     <news:news>
       <news:publication>
@@ -3870,94 +3892,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T14:31:08.468Z</news:publication_date>
       <news:title>Alumni flock in from home and abroad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/as-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-con</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:06:07.917Z</news:publication_date>
-      <news:title>এআইয়ের কারণে আর্থিক প্রতিষ্ঠানে সাইবার ঝুঁকি বাড়ছে, গ্রাহকের জন্য এর অর্থ কী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/as-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-con</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:06:07.917Z</news:publication_date>
-      <news:title>As AI raises cyber risks for financial firms, what does it mean for consumers?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ppr-2026-introduces-district-and-category-based-enlistment-for-ltm-ten</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:05:08.106Z</news:publication_date>
-      <news:title>পিপিআর ২০২৬: এলটিএম দরদাতাদের জন্য জেলা ও ক্যাটাগরিভিত্তিক তালিকাভুক্তি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ppr-2026-introduces-district-and-category-based-enlistment-for-ltm-ten</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:05:08.106Z</news:publication_date>
-      <news:title>PPR 2026 introduces district- and category-based enlistment for LTM tenderers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/saifur-rahman-was-reappointed-as-md-of-cse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:04:05.563Z</news:publication_date>
-      <news:title>সিএসইর এমডি পদে পুনর্নিয়োগ পেলেন সাইফুর রহমান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/saifur-rahman-was-reappointed-as-md-of-cse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:04:05.563Z</news:publication_date>
-      <news:title>Saifur Rahman reappointed CSE managing director</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/attacks-on-branches-threaten-borrowers-financial-security-says-grameen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:03:03.374Z</news:publication_date>
-      <news:title>শাখায় হামলা ঋণগ্রহীতাদের আর্থিক নিরাপত্তার জন্য হুমকি: গ্রামীণ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/attacks-on-branches-threaten-borrowers-financial-security-says-grameen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:03:03.374Z</news:publication_date>
-      <news:title>Attacks on branches threaten borrowers&#39; financial security, says Grameen Bank</news:title>
     </news:news>
   </url>
 </urlset>

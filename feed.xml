@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:34:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:02:04 GMT</lastBuildDate>
+    <item>
+      <title>বৃহস্পতিবার ‘ব্যাংক হলিডে’, বন্ধ থাকবে লেনদেন</title>
+      <link>https://www.voiceofstartup.bd/read/thursday-is-a-bank-holiday-transactions-will-be-closed</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/thursday-is-a-bank-holiday-transactions-will-be-closed</guid>
+      <pubDate>Wed, 30 Dec 2026 14:02:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আগামীকাল বৃহস্পতিবার (৩১ ডিসেম্বর) ব্যাংক হলিডে। এ উপলক্ষ্যে ব্যাংকের সব ধরনের লেনদেন বন্ধ থাক‌বে। এ দিন বন্ধ...</description>
+    </item>
     <item>
       <title>আগামীকাল ২০২৭ সালের জানুয়ারি–মার্চ প্রান্তিকের মুদ্রানীতি ঘোষণা করবে বাংলাদেশ ব্যাংক</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-bank-to-announce-monetary-policy-for-jan-mar-tomorrow</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 10:32:08 GMT</pubDate>
       <category>আন্তর্জাতিক স্টার্টআপ</category>
       <description>চীনে পাইলটচালিত সম্পূর্ণ বৈদ্যুতিক যাত্রীবাহী বিমানের প্রথম পরীক্ষামূলক উড্ডয়ন সফলভাবে সম্পন্ন হয়েছে।</description>
-    </item>
-    <item>
-      <title>১০ জানুয়ারি থেকে আরও ২২ শাখা ডব্লিউটিসিতে সরাবে চট্টগ্রাম কাস্টম হাউস</title>
-      <link>https://www.voiceofstartup.bd/read/chattogram-customs-to-shift-22-more-units-to-wtc-from-10-jan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/chattogram-customs-to-shift-22-more-units-to-wtc-from-10-jan</guid>
-      <pubDate>Wed, 30 Dec 2026 10:07:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বন্দর ভবনের কাছে বিদ্যমান কার্যালয়ে সিএমআইডি প্রকল্পের নির্মাণকাজ এগিয়ে যাওয়ায় নভেম্বরে সাতটি এসেসমেন্ট গ্রুপ স্থানান্তরের পর এবার দ্বিতীয় ধাপে আরও ২২টি শাখা সরানো হচ্ছে।</description>
     </item>
   </channel>
 </rss>
