@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/city-bank-to-raise-authorised-capital-to-tk3-000-crore-expand-board</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:04:02.949Z</news:publication_date>
+      <news:title>সিটি ব্যাংক অনুমোদিত মূলধন ৩ হাজার কোটি টাকায় উন্নীত করবে, বোর্ড সম্প্রসারণ করবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/city-bank-to-raise-authorised-capital-to-tk3-000-crore-expand-board</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:04:02.949Z</news:publication_date>
+      <news:title>City Bank to raise authorised capital to Tk3,000 crore, expand board</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/131-people-will-take-jobs-in-chattogram-customs-house-including-sepoys</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:03:06.177Z</news:publication_date>
+      <news:title>চট্টগ্রাম কাস্টমস হাউসে চাকরি, সিপাই-সহ নেবে ১৩১ জন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/131-people-will-take-jobs-in-chattogram-customs-house-including-sepoys</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:03:06.177Z</news:publication_date>
+      <news:title>131 people will take jobs in Chattogram Customs House, including sepoys</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-special-exit-application-period-is-not-extended-but-the-payment-wi</loc>
     <news:news>
       <news:publication>
@@ -3452,50 +3496,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T07:36:00.179Z</news:publication_date>
       <news:title>ACI PLC invites applications for social media and content manager; men and women can apply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6xke4l4yo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:06:00.508Z</news:publication_date>
-      <news:title>চীনে শাখা খুলবে ইস্টার্ন ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6xke4l4yo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:06:00.508Z</news:publication_date>
-      <news:title>Eastern Bank to open branch in China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6xj2p4hv7</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:06:00.508Z</news:publication_date>
-      <news:title>বদলে গেল বিসিএসের একটি ক্যাডারের নাম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6xj2p4hv7</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:06:00.508Z</news:publication_date>
-      <news:title>Cabinet renames BCS livestock cadre</news:title>
     </news:news>
   </url>
 </urlset>
