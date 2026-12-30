@@ -771,6 +771,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shafiul-azam-elected-bafeda-vice-chairman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:36:19.689Z</news:publication_date>
+      <news:title>বাফেডার ভাইস চেয়ারম্যান নির্বাচিত হয়েছেন শফিউল আজম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shafiul-azam-elected-bafeda-vice-chairman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:36:19.689Z</news:publication_date>
+      <news:title>Shafiul Azam elected BAFEDA vice-chairman</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/mutual-trust-bank-berger-paints-partner-to-offer-customer-privileges</loc>
     <news:news>
       <news:publication>
@@ -2550,6 +2572,28 @@
       </news:publication>
       <news:publication_date>2026-12-28T22:35:03.998Z</news:publication_date>
       <news:title>China plans to boost spending next year to prop up economy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/china-says-us-trade-policies-undermining-interests-of-its-own-allies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:34:03.879Z</news:publication_date>
+      <news:title>চীন বলেছে মার্কিন বাণিজ্য নীতি তার নিজের মিত্রদের স্বার্থকে ক্ষুণ্ন করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/china-says-us-trade-policies-undermining-interests-of-its-own-allies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:34:03.879Z</news:publication_date>
+      <news:title>China says US trade policies undermining interests of its own allies</news:title>
     </news:news>
   </url>
   <url>
