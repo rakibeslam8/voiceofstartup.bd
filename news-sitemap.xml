@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/gold-sheds-tk-3-674-a-bhori-with-three-price-cuts-in-four-days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:06:04.819Z</news:publication_date>
+      <news:title>চার দিনে তিনটি দাম কমানোয় প্রতি ভরিতে সোনার দাম কমেছে ৩,৬৭৪ টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/gold-sheds-tk-3-674-a-bhori-with-three-price-cuts-in-four-days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:06:04.819Z</news:publication_date>
+      <news:title>Gold sheds Tk 3,674 a Bhori with three price cuts in four days</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-international-trade-fair-is-starting-on-january-1-there-are-378-st</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:05:08.260Z</news:publication_date>
+      <news:title>১ জানুয়ারি শুরু হচ্ছে আন্তর্জাতিক বাণিজ্য মেলা, থাকছে ৩৭৮টি স্টল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-international-trade-fair-is-starting-on-january-1-there-are-378-st</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:05:08.260Z</news:publication_date>
+      <news:title>The international trade fair is starting on January 1, there are 378 stalls</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bb-extends-loan-settlement-deadline-under-special-exit-facility</loc>
     <news:news>
       <news:publication>

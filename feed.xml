@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:04:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:06:04 GMT</lastBuildDate>
+    <item>
+      <title>চার দিনে তিনটি দাম কমানোয় প্রতি ভরিতে সোনার দাম কমেছে ৩,৬৭৪ টাকা</title>
+      <link>https://www.voiceofstartup.bd/read/gold-sheds-tk-3-674-a-bhori-with-three-price-cuts-in-four-days</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/gold-sheds-tk-3-674-a-bhori-with-three-price-cuts-in-four-days</guid>
+      <pubDate>Wed, 30 Dec 2026 09:06:04 GMT</pubDate>
+      <category>মার্কেট ইনসাইট</category>
+      <description>চার দিনে তিনটি দাম কমানোয় প্রতি ভরিতে সোনার দাম কমেছে ৩,৬৭৪ টাকা</description>
+    </item>
+    <item>
+      <title>১ জানুয়ারি শুরু হচ্ছে আন্তর্জাতিক বাণিজ্য মেলা, থাকছে ৩৭৮টি স্টল</title>
+      <link>https://www.voiceofstartup.bd/read/the-international-trade-fair-is-starting-on-january-1-there-are-378-st</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-international-trade-fair-is-starting-on-january-1-there-are-378-st</guid>
+      <pubDate>Wed, 30 Dec 2026 09:05:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>নতুন বছরের প্রথম দিন (১ জানুয়ারি) শুরু হচ্ছে ৩১তম ঢাকা আন্তর্জাতিক বাণিজ্য মেলা (ডিআইটিএফ) ২০২৭। পূর্বাচলের বাংলাদেশ-চায়না ফ্রেন্ডশিপ এক্সিবিশন সেন্টারে...</description>
+    </item>
     <item>
       <title>বিবি বিশেষ প্রস্থান সুবিধার অধীনে ঋণ নিষ্পত্তির সময়সীমা বাড়িয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/bb-extends-loan-settlement-deadline-under-special-exit-facility</link>
@@ -230,22 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 02:33:11 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>বয়স বাড়লেই যে টেস্টোস্টেরনের ঘাটতি দেখা দেবে, তা নয়। কম বয়সেও নানা কারণে এই হরমোনের মাত্রা কমে যেতে পারে।</description>
-    </item>
-    <item>
-      <title>যুক্তরাষ্ট্রের বিভিন্ন অঙ্গরাজ্যে ভয়াবহ সাইবার হামলার কারণে জরুরি অবস্থা জারি</title>
-      <link>https://www.voiceofstartup.bd/read/a-state-of-emergency-has-been-declared-in-various-states-of-the-united</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/a-state-of-emergency-has-been-declared-in-various-states-of-the-united</guid>
-      <pubDate>Wed, 30 Dec 2026 02:32:05 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>একটির পর একটি সাইবার হামলায় যুক্তরাষ্ট্রের গুরুত্বপূর্ণ সরকারি ওয়েবসাইটগুলো অচল হয়ে পড়ছে।</description>
-    </item>
-    <item>
-      <title>২০২৬ সালে রেকর্ড ৭০০ কোটি ডলারের ক্রিপ্টো চুরি করেছে উত্তর কোরিয়া: সিউল</title>
-      <link>https://www.voiceofstartup.bd/read/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul</guid>
-      <pubDate>Wed, 30 Dec 2026 02:08:18 GMT</pubDate>
-      <category>আন্তর্জাতিক স্টার্টআপ</category>
-      <description>৯ দশমিক ৩ ট্রিলিয়ন ওয়ানের সমান এই অঙ্ক উত্তর কোরিয়ার ইতিহাসে ক্রিপ্টোকারেন্সি থেকে সর্বোচ্চ আয়, মঙ্গলবার প্রকাশিত এক বিবৃতিতে জানিয়েছে দক্ষিণ কোরিয়ার গোয়েন্দা সংস্থা।</description>
     </item>
   </channel>
 </rss>
