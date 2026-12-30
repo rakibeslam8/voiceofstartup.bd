@@ -3498,48 +3498,4 @@
       <news:title>Nitol-Niloy Group Is Hiring: Apply Today</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/singapore-charges-5-people-7-firms-over-illegal-nvidia-chip-transfer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:08:00.206Z</news:publication_date>
-      <news:title>অবৈধভাবে এনভিডিয়ার চিপ স্থানান্তর: সিঙ্গাপুরে ৫ ব্যক্তি ও ৭ প্রতিষ্ঠানের বিরুদ্ধে অভিযোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/singapore-charges-5-people-7-firms-over-illegal-nvidia-chip-transfer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:08:00.206Z</news:publication_date>
-      <news:title>Singapore charges 5 people, 7 firms over illegal Nvidia chip transfer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6r65kmckg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:08:00.206Z</news:publication_date>
-      <news:title>মেরী স্টোপসে চাকরি, আবেদন শেষ ৯ জানুয়ারি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6r65kmckg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:08:00.206Z</news:publication_date>
-      <news:title>Marie Stopes Bangladesh Hiring Clinic Manager; Applications Close January 9</news:title>
-    </news:news>
-  </url>
 </urlset>
