@@ -4202,48 +4202,4 @@
       <news:title>REHAB Fair draws crowds, but buyers stay cautious</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/even-economic-firefighting-requires-a-playbook</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T22:03:05.440Z</news:publication_date>
-      <news:title>অর্থনীতির ‘অগ্নিনির্বাপণ’-এও চাই একটি পরিকল্পনা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/even-economic-firefighting-requires-a-playbook</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T22:03:05.440Z</news:publication_date>
-      <news:title>Even economic firefighting requires a playbook</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-s-banks-to-boost-cybersecurity-spending-amid-ai-hacking-fears</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T22:02:07.947Z</news:publication_date>
-      <news:title>এআই হ্যাকিংয়ের শঙ্কায় সাইবার নিরাপত্তা ব্যয় বাড়াচ্ছে চীনের ব্যাংকগুলো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-s-banks-to-boost-cybersecurity-spending-amid-ai-hacking-fears</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T22:02:07.947Z</news:publication_date>
-      <news:title>China’s banks to boost cybersecurity spending amid AI hacking fears</news:title>
-    </news:news>
-  </url>
 </urlset>
