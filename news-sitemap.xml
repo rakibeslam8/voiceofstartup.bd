@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/in-principle-approval-for-construction-of-second-bridge-on-kaliganga-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:35:05.117Z</news:publication_date>
+      <news:title>কালীগঙ্গা ও মেঘনায় দ্বিতীয় সেতু নির্মাণে নীতিগত অনুমোদন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/in-principle-approval-for-construction-of-second-bridge-on-kaliganga-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:35:05.117Z</news:publication_date>
+      <news:title>In-principle approval for construction of second bridge on Kaliganga and Meghna</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/year-end-cyber-attack-amid-efforts-to-deal-with-crisis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:34:10.210Z</news:publication_date>
+      <news:title>সংকট সামালের চেষ্টার মধ্যে বছর শেষে সাইবার হামলা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/year-end-cyber-attack-amid-efforts-to-deal-with-crisis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:34:10.210Z</news:publication_date>
+      <news:title>Year-end cyber attack amid efforts to deal with crisis</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/inauguration-of-midland-bank-branch-in-amishapara</loc>
     <news:news>
       <news:publication>
@@ -3672,28 +3716,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T10:02:09.632Z</news:publication_date>
       <news:title>From Hrithik Roshan to Tama Mirza: how the stars celebrated Christmas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/which-type-of-smartphone-touchscreen-is-more-effective</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:33:08.012Z</news:publication_date>
-      <news:title>স্মার্টফোনের কোন ধরনের টাচস্ক্রিন বেশি কার্যকর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/which-type-of-smartphone-touchscreen-is-more-effective</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:33:08.012Z</news:publication_date>
-      <news:title>Resistive or capacitive: which smartphone touchscreen works better?</news:title>
     </news:news>
   </url>
 </urlset>
