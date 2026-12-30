@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:04:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:32:05 GMT</lastBuildDate>
+    <item>
+      <title>AI agents become more capable in 2026, raising concerns over security and human control</title>
+      <link>https://www.voiceofstartup.bd/en/read/ai-agents-become-more-capable-in-2026-raising-concerns-over-security-a</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/ai-agents-become-more-capable-in-2026-raising-concerns-over-security-a</guid>
+      <pubDate>Wed, 30 Dec 2026 15:32:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>AI agents become more capable in 2026, raising concerns over security and human control</description>
+    </item>
     <item>
       <title>Taka loses 2.6% against dollar in 2026</title>
       <link>https://www.voiceofstartup.bd/en/read/taka-loses-2-6-against-dollar-in-2026</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 11:06:06 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The government will purchase 70,000 tonnes of urea fertiliser from a local company and a Saudi Arabian firm at a total cost of more than Tk 333 crore.</description>
-    </item>
-    <item>
-      <title>Govt to buy 42 million jute sacks for Food Directorate</title>
-      <link>https://www.voiceofstartup.bd/en/read/the-government-will-buy-42-million-jute-sacks-for-the-food-department</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-government-will-buy-42-million-jute-sacks-for-the-food-department</guid>
-      <pubDate>Wed, 30 Dec 2026 11:05:05 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The government is buying 42 million jute sacks to store and distribute food grains, at a cost of about Tk 371 crore.</description>
     </item>
   </channel>
 </rss>
