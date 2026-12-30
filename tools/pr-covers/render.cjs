@@ -116,6 +116,7 @@ async function assetsOf(job, note) {
     } catch (e) { note("website not readable: " + why(e)); }
   }
   if (!logo && job.logo) { try { logo = await picture(job.logo); } catch (e) { note("logo skipped: " + why(e)); } }
+  if (!photo && job.photo) { try { photo = await picture(job.photo); } catch (e) { note("article picture skipped: " + why(e)); } }
   return { logo, photo: photo === logo ? "" : photo };
 }
 
@@ -183,6 +184,7 @@ const rpc = async (name, body) => {
     }
     await page.setContent(html(job, logo, photo, size), { waitUntil: "load" });
     await page.screenshot({ path: path.join(OUT, job.id + ".jpg"), type: "jpeg", quality: 88 });
+    if (fs.statSync(path.join(OUT, job.id + ".jpg")).size < 8000) throw new Error("no visible cover drawn");   // fails the run, so GitHub tells the owner
     console.log("drawn", job.id);
   }
   await browser.close();
