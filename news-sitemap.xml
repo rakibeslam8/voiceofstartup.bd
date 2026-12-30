@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/pran-group-will-recruit-in-2-districts-who-can-apply</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:33:06.247Z</news:publication_date>
+      <news:title>২ জেলায় নিয়োগ দেবে প্রাণ গ্রুপ, আবেদন করতে পারবেন যারা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pran-group-will-recruit-in-2-districts-who-can-apply</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:33:06.247Z</news:publication_date>
+      <news:title>Pran Group will recruit in 2 districts, who can apply</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ifc-donates-2-lakh-dollars-to-improve-the-efficiency-of-the-stock-mark</loc>
     <news:news>
       <news:publication>
@@ -3562,50 +3584,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T03:39:00.169Z</news:publication_date>
       <news:title>Stocks hesitant as US bill to curb China&#39;s chip access casts shadow</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tech-firms-turn-to-high-seas-to-set-up-data-centers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:38:00.219Z</news:publication_date>
-      <news:title>ডেটা সেন্টার বসাতে মহাসাগরের দিকে ঝুঁকছে প্রযুক্তি প্রতিষ্ঠানগুলো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tech-firms-turn-to-high-seas-to-set-up-data-centers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:38:00.219Z</news:publication_date>
-      <news:title>Tech firms turn to high seas to set up data centers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:33:00.161Z</news:publication_date>
-      <news:title>ক্রিপ্টোগ্রাফি ঝুঁকি ঠেকাতে জেমিনিতে নতুন সুরক্ষাব্যবস্থা চালু করল গুগল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:33:00.161Z</news:publication_date>
-      <news:title>Google rolls out Gemini safeguards to curb cryptography risks</news:title>
     </news:news>
   </url>
 </urlset>
