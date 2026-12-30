@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nvidia-s-grip-on-ai-market-loosens-as-huang-s-troubles-persist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:34:10.803Z</news:publication_date>
+      <news:title>হুয়াংয়ের সমস্যা অব্যাহত থাকায় এআই বাজারে এনভিডিয়ার দখল শিথিল হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nvidia-s-grip-on-ai-market-loosens-as-huang-s-troubles-persist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:34:10.803Z</news:publication_date>
+      <news:title>Nvidia&#39;s grip on AI market loosens as Huang&#39;s troubles persist</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/qatar-charity-will-recruit-workplace-in-dhaka</loc>
     <news:news>
       <news:publication>
@@ -3452,50 +3474,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T06:07:00.206Z</news:publication_date>
       <news:title>Do Women&#39;s Skin Really &#39;Glow&#39; After an Engagement?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/housing-fair-exposes-widening-gap-between-buyers-budgets-and-flat-pric</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:38:00.255Z</news:publication_date>
-      <news:title>হাউজিং মেলায় ক্রেতার বাজেট ও ফ্ল্যাটের দামের ব্যবধান স্পষ্ট</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/housing-fair-exposes-widening-gap-between-buyers-budgets-and-flat-pric</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:38:00.255Z</news:publication_date>
-      <news:title>Housing fair exposes widening gap between buyers&#39; budgets and flat prices</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dollar-prices-rise-in-formal-informal-markets-amid-strong-demand</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:38:00.255Z</news:publication_date>
-      <news:title>আমদানির চাপে আনুষ্ঠানিক ও খোলা বাজারে ডলারের দাম বেড়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dollar-prices-rise-in-formal-informal-markets-amid-strong-demand</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:38:00.255Z</news:publication_date>
-      <news:title>Dollar prices rise in formal, informal markets amid strong demand</news:title>
     </news:news>
   </url>
 </urlset>
