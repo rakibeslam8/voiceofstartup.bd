@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/seven-year-old-computer-worm-resurfaces-with-new-malware</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:03:05.032Z</news:publication_date>
+      <news:title>সাত বছর বয়সী কম্পিউটার ওয়ার্ম নতুন ম্যালওয়্যারের সাথে পুনরুত্থিত হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/seven-year-old-computer-worm-resurfaces-with-new-malware</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:03:05.032Z</news:publication_date>
+      <news:title>Seven-year-old computer worm resurfaces with new malware</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bisik-art-fair-at-agargaon-products-of-64-districts-under-one-roof</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:02:10.701Z</news:publication_date>
+      <news:title>আগারগাঁওয়ে বিসিক শিল্প মেলা, এক ছাদের নিচে ৬৪ জেলার পণ্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bisik-art-fair-at-agargaon-products-of-64-districts-under-one-roof</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:02:10.701Z</news:publication_date>
+      <news:title>Bisik Art Fair at Agargaon, products of 64 districts under one roof</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/workplace-deaths-drop-injuries-rise-in-2026</loc>
     <news:news>
       <news:publication>
@@ -3716,50 +3760,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:05:09.825Z</news:publication_date>
       <news:title>How to update your driving licence and tax token online</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nbr-may-extend-tax-return-filing-deadline-by-a-month</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:04:03.947Z</news:publication_date>
-      <news:title>রিটার্ন দাখিলের সময় এক মাস বাড়াতে পারে এনবিআর</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nbr-may-extend-tax-return-filing-deadline-by-a-month</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:04:03.947Z</news:publication_date>
-      <news:title>NBR may extend tax return filing deadline by a month</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/6-styles-that-will-catch-the-eye-in-boys-clothing-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:02:14.560Z</news:publication_date>
-      <news:title>২০২৬ সালে ছেলেদের পোশাকে নজর কেড়েছে যে ৬ স্টাইল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/6-styles-that-will-catch-the-eye-in-boys-clothing-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:02:14.560Z</news:publication_date>
-      <news:title>Six Styles That Defined Men&#39;s Fashion in 2026</news:title>
     </news:news>
   </url>
 </urlset>
