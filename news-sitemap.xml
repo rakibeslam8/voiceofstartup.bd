@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/defaulters-file-nearly-52-000-applications-for-one-time-exit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:02:14.998Z</news:publication_date>
+      <news:title>এককালীন প্রস্থান করার জন্য প্রায় ৫২,০০০ আবেদন জমা দিয়েছেন খেলাপিরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/defaulters-file-nearly-52-000-applications-for-one-time-exit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:02:14.998Z</news:publication_date>
+      <news:title>Defaulters file nearly 52,000 applications for one-time exit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/prime-bank-epyllion-partner-for-sailor-s-banking-services</loc>
     <news:news>
       <news:publication>

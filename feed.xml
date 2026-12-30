@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:40:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:02:14 GMT</lastBuildDate>
+    <item>
+      <title>এককালীন প্রস্থান করার জন্য প্রায় ৫২,০০০ আবেদন জমা দিয়েছেন খেলাপিরা</title>
+      <link>https://www.voiceofstartup.bd/read/defaulters-file-nearly-52-000-applications-for-one-time-exit</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/defaulters-file-nearly-52-000-applications-for-one-time-exit</guid>
+      <pubDate>Wed, 30 Dec 2026 18:02:14 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বাংলাদেশ ব্যাংকের বিশেষ এককালীন এক্সিট পলিসির আওতায় খেলাপি ঋণগ্রহীতারা প্রায় ৫২,০০০ আবেদন জমা দিয়েছেন যাতে প্রায় ৫১,৪৫০ কোটি টাকার খেলাপি ঋণ নিষ্পত্তি করা যায়। এই নীতি অনুযায়ী, এককালীন অর্থ পরিশোধের বিনিময়ে ব্যাংকগুলি সুদ মকুব করতে পারে।</description>
+    </item>
     <item>
       <title>সেইলরের ব্যাংকিং সেবায় প্রাইম ব্যাংক ও এপিলিয়নের চুক্তি</title>
       <link>https://www.voiceofstartup.bd/read/prime-bank-epyllion-partner-for-sailor-s-banking-services</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 13:10:10 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>পাঁচ বছর মেয়াদি শরিয়াহসম্মত এই বিনিয়োগ উপকরণের অর্থে ৭ হাজার ৯০৩টি বিদ্যালয়ে ওয়াশব্লক এবং ৭ হাজার ৯৮২টি বিদ্যালয়ে নিরাপদ পানীয় জলের সুবিধাও তৈরি হয়েছে।</description>
-    </item>
-    <item>
-      <title>আরেফিন জামানের সাথে আমাদের কথোপকথনের ১০টি উপায়, সহ-প্রতিষ্ঠাতা এবং সিইও, মেডইজি (প্রথম পর্ব)</title>
-      <link>https://www.voiceofstartup.bd/read/10-takeaways-from-our-conversation-with-arefin-zaman-co-founder-and-ce</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/10-takeaways-from-our-conversation-with-arefin-zaman-co-founder-and-ce</guid>
-      <pubDate>Wed, 30 Dec 2026 13:07:15 GMT</pubDate>
-      <category>ফাউন্ডার স্টোরি</category>
-      <description>আমরা সম্প্রতি ঢাকা-ভিত্তিক স্বাস্থ্যসেবা প্ল্যাটফর্ম মেডইজির সহ-প্রতিষ্ঠাতা এবং সিইও আরেফিন জামানের সাথে একটি দীর্ঘ এবং আকর্ষণীয় কথোপকথন প্রকাশ করেছি, যা সরবরাহ করে</description>
     </item>
   </channel>
 </rss>
