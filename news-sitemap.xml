@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:03:04.905Z</news:publication_date>
+      <news:title>ভারত ব্যাংকগুলিকে সাইবার আক্রমণের অনুকরণ করতে বলেছে কারণ এআই-চালিত হুমকি মাউন্ট হচ্ছে, সূত্র বলছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:03:04.905Z</news:publication_date>
+      <news:title>India asks banks to simulate cyberattacks as AI-powered threats mount, sources say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/seven-most-viewed-star-business-news-of-2026</loc>
     <news:news>
       <news:publication>
@@ -3606,50 +3628,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T08:32:11.124Z</news:publication_date>
       <news:title>A Dozen Stories From On and Off the Pitch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/brac-university-computer-club-holds-national-innovation-challenge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T08:06:00.375Z</news:publication_date>
-      <news:title>ব্র্যাক ইউনিভার্সিটি কম্পিউটার ক্লাবের জাতীয় উদ্ভাবন চ্যালেঞ্জে প্রায় ২ হাজার অংশগ্রহণকারী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/brac-university-computer-club-holds-national-innovation-challenge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T08:06:00.375Z</news:publication_date>
-      <news:title>BRAC University computer club holds national innovation challenge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6zphw1haj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T08:06:00.375Z</news:publication_date>
-      <news:title>জীবন বীমা করপোরেশনে বেতন–ভাতা ও বোনাস নিয়মে পরিবর্তন, পরিবর্তনগুলো কী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6zphw1haj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T08:06:00.375Z</news:publication_date>
-      <news:title>Jiban Bima Corporation Revises Pay, Allowance and Bonus Rules: What Has Changed</news:title>
     </news:news>
   </url>
 </urlset>

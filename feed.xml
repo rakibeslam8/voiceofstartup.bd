@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:38:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:03:04 GMT</lastBuildDate>
+    <item>
+      <title>ভারত ব্যাংকগুলিকে সাইবার আক্রমণের অনুকরণ করতে বলেছে কারণ এআই-চালিত হুমকি মাউন্ট হচ্ছে, সূত্র বলছে</title>
+      <link>https://www.voiceofstartup.bd/read/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount</guid>
+      <pubDate>Wed, 30 Dec 2026 08:03:04 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ব্যাংকগুলোর প্রতি কেন্দ্রীয় ব্যাংকের এডভাইসারি আগে রিপোর্ট করা হয়নি।</description>
+    </item>
     <item>
       <title>২০২৬ সালে স্টার বিজনেসের সবচেয়ে বেশি পঠিত সাত খবর</title>
       <link>https://www.voiceofstartup.bd/read/seven-most-viewed-star-business-news-of-2026</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 29 Dec 2026 21:02:07 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>গুগলের সম্প্রতি প্রকাশিত দুটি এআই মডেল জেমিনি ৪ হাইড্রোজেন ও জেমিনি ৪ কার্বনের সফটওয়্যার কোড হ্যাকারের হাতে চুরি হয়েছে বলে জানিয়েছে প্রতিষ্ঠানটি। বড় কোনো সিলিকন ভ্যালি কোম্পানির এআই প্রযুক্তি চুরির প্রকাশিত প্রথম ঘটনা এটি বলে মনে করছেন বিশেষজ্ঞরা।</description>
-    </item>
-    <item>
-      <title>পোশাকশ্রমিকের ন্যূনতম মজুরি বাড়ল ৪ হাজার ৫০০ টাকা, প্রজ্ঞাপন জারি</title>
-      <link>https://www.voiceofstartup.bd/read/minimum-wage-of-garment-workers-increased-by-tk-4-500-notification-iss</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/minimum-wage-of-garment-workers-increased-by-tk-4-500-notification-iss</guid>
-      <pubDate>Tue, 29 Dec 2026 20:32:06 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>তৈরি পোশাকশিল্পের শ্রমিকদের জন্য নতুন মজুরিকাঠামো চূড়ান্ত করে প্রজ্ঞাপন দিয়েছে সরকার।</description>
     </item>
   </channel>
 </rss>
