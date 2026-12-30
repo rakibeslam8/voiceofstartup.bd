@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/job-as-officer-cadet-in-bangladesh-army</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:06:05.585Z</news:publication_date>
+      <news:title>বাংলাদেশ সেনাবাহিনীতে অফিসার ক্যাডেট পদে চাকরি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/job-as-officer-cadet-in-bangladesh-army</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:06:05.585Z</news:publication_date>
+      <news:title>Job as officer cadet in Bangladesh Army</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-government-will-buy-sugar-oil-and-pulses-for-tk-249-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:05:06.050Z</news:publication_date>
+      <news:title>২৪৯ কোটি টাকায় চিনি, তেল ও ডাল কিনবে সরকার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-government-will-buy-sugar-oil-and-pulses-for-tk-249-crore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:05:06.050Z</news:publication_date>
+      <news:title>The government will buy sugar, oil and pulses for Tk 249 crore</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-price-per-unit-of-manpura-solar-power-plant-has-reduced-by-3-tk-79</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:04:05.740Z</news:publication_date>
+      <news:title>মনপুরা সোলার বিদ্যুৎকেন্দ্রের প্রতি ইউনিটের দাম কমল ৩ টাকা ৭৯ পয়সা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-price-per-unit-of-manpura-solar-power-plant-has-reduced-by-3-tk-79</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:04:05.740Z</news:publication_date>
+      <news:title>The price per unit of Manpura solar power plant has reduced by 3 Tk 79 paisa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/in-principle-approval-for-construction-of-second-bridge-on-kaliganga-a</loc>
     <news:news>
       <news:publication>
@@ -3650,72 +3716,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T10:32:06.602Z</news:publication_date>
       <news:title>Regent Textile Mills seeks investors, not a takeover</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gold-slips-back-below-tk-200-000-a-bhori-in-bangladesh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:04:04.826Z</news:publication_date>
-      <news:title>সোনার দাম ভরিতে আবার ২ লাখ টাকার নিচে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gold-slips-back-below-tk-200-000-a-bhori-in-bangladesh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:04:04.826Z</news:publication_date>
-      <news:title>Gold slips back below Tk 200,000 a Bhori in Bangladesh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/city-bank-friendship-hospital-will-deliver-health-care-to-remote-grass</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:03:04.455Z</news:publication_date>
-      <news:title>দুর্গম চরাঞ্চলে স্বাস্থ্যসেবা পৌঁছে দেবে সিটি ব্যাংক ফ্রেন্ডশিপ হাসপাতাল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/city-bank-friendship-hospital-will-deliver-health-care-to-remote-grass</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:03:04.455Z</news:publication_date>
-      <news:title>City Bank and Friendship to bring healthcare to remote char areas by hospital boat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/from-hrithik-roshan-to-tama-mirza-how-stars-spent-christmas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:02:09.632Z</news:publication_date>
-      <news:title>হৃতিক রোশান থেকে তমা মির্জা, বড়দিন যেভাবে কাটালেন তারকারা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/from-hrithik-roshan-to-tama-mirza-how-stars-spent-christmas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:02:09.632Z</news:publication_date>
-      <news:title>From Hrithik Roshan to Tama Mirza: how the stars celebrated Christmas</news:title>
     </news:news>
   </url>
 </urlset>
