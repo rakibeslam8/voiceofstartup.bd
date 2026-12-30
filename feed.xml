@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:04:04 GMT</lastBuildDate>
+    <item>
+      <title>২০২৬ সালে ডলারের বিপরীতে টাকা ২.৬% হারায়</title>
+      <link>https://www.voiceofstartup.bd/read/taka-loses-2-6-against-dollar-in-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/taka-loses-2-6-against-dollar-in-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 15:04:04 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আন্তঃব্যাংক লেনদেনে আজ একটি মার্কিন ডলার ১২৫.৫২ টাকায় লেনদেন হয়েছে, যা এক বছর আগের একই দিনে ১২২.২৯ টাকা থেকে ২.৬৪ শতাংশ বেশি</description>
+    </item>
     <item>
       <title>দেশের স্বাস্থ্য খাতে আলোচিত ৫ রোগ</title>
       <link>https://www.voiceofstartup.bd/read/5-diseases-discussed-in-the-health-sector-of-the-country</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 11:05:05 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>খাদ্যশস্য সংরক্ষণ ও সরবরাহের কাজে ব্যবহারের জন্য ৪ কোটি ২০ লাখ পিস পাটের বস্তা কিনছে সরকার। এতে ব্যয় হবে...</description>
-    </item>
-    <item>
-      <title>জমির মৌজাভিত্তিক মূল্যতালিকা তৈরির সময় বাড়ল ১৫ জানুয়ারি পর্যন্ত</title>
-      <link>https://www.voiceofstartup.bd/read/time-for-preparation-of-land-price-list-extended-till-january-15</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/time-for-preparation-of-land-price-list-extended-till-january-15</guid>
-      <pubDate>Wed, 30 Dec 2026 11:04:06 GMT</pubDate>
-      <category>মার্কেট ইনসাইট</category>
-      <description>জমি ও ফ্ল্যাটের মৌজাভিত্তিক নতুন বাজারমূল্য নির্ধারণের সময় ১৫ জানুয়ারি পর্যন্ত বাড়িয়েছে সরকার। কমিটিগুলোকে ১৩ জানুয়ারির মধ্যে তালিকা নিবন্ধন অধিদপ্তরে পাঠাতে হবে।</description>
     </item>
   </channel>
 </rss>

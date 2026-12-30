@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:04:04 GMT</lastBuildDate>
+    <item>
+      <title>Taka loses 2.6% against dollar in 2026</title>
+      <link>https://www.voiceofstartup.bd/en/read/taka-loses-2-6-against-dollar-in-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/taka-loses-2-6-against-dollar-in-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 15:04:04 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>A US dollar was traded at Tk 125.52 in interbank transactions today, up 2.64 percent from Tk 122.29 on the same day a year ago</description>
+    </item>
     <item>
       <title>5 diseases discussed in the health sector of the country</title>
       <link>https://www.voiceofstartup.bd/en/read/5-diseases-discussed-in-the-health-sector-of-the-country</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 11:05:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The government is buying 42 million jute sacks to store and distribute food grains, at a cost of about Tk 371 crore.</description>
-    </item>
-    <item>
-      <title>Deadline for mouza-wise land price lists extended to January 15</title>
-      <link>https://www.voiceofstartup.bd/en/read/time-for-preparation-of-land-price-list-extended-till-january-15</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/time-for-preparation-of-land-price-list-extended-till-january-15</guid>
-      <pubDate>Wed, 30 Dec 2026 11:04:06 GMT</pubDate>
-      <category>Market Insights</category>
-      <description>The government has extended the deadline for fixing new market values of land and flats until January 15. Committees must send their lists to the Directorate of Registration by January 13.</description>
     </item>
   </channel>
 </rss>
