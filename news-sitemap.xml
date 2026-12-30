@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-price-of-gold-has-dropped-by-tk-1000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T04:35:06.777Z</news:publication_date>
+      <news:title>ভরিতে এক হাজার টাকা কমল সোনার দাম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-price-of-gold-has-dropped-by-tk-1000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T04:35:06.777Z</news:publication_date>
+      <news:title>The price of gold has dropped by Tk 1000</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/standard-islami-bank-published-new-recruitment-circular</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T04:33:06.668Z</news:publication_date>
+      <news:title>স্ট্যান্ডার্ড ইসলামী ব্যাংকে নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/standard-islami-bank-published-new-recruitment-circular</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T04:33:06.668Z</news:publication_date>
+      <news:title>Standard Islami Bank published new recruitment circular</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-is-trying-to-control-prices-with-reserve-dollars</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T04:32:12.092Z</news:publication_date>
+      <news:title>রিজার্ভের ডলার দিয়ে দাম নিয়ন্ত্রণের চেষ্টা বাংলাদেশ ব্যাংকের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-is-trying-to-control-prices-with-reserve-dollars</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T04:32:12.092Z</news:publication_date>
+      <news:title>Bangladesh Bank is trying to control prices with reserve dollars</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/hot-skin-trends-of-2026</loc>
     <news:news>
       <news:publication>
@@ -3452,50 +3518,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T04:49:00.215Z</news:publication_date>
       <news:title>How to Style a Simple, Uncluttered Home: Take Inspiration From Uditi&#39;s Residence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/shane-ingram-takes-helm-of-radisson-blu-hotels-in-dhaka-chattogram</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:34:00.172Z</news:publication_date>
-      <news:title>ঢাকা ও চট্টগ্রামের রেডিসন ব্লু হোটেলের দায়িত্বে শেন ইনগ্রাম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/shane-ingram-takes-helm-of-radisson-blu-hotels-in-dhaka-chattogram</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:34:00.172Z</news:publication_date>
-      <news:title>Shane Ingram takes helm of Radisson Blu hotels in Dhaka, Chattogram</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6s7fylkon</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:34:00.172Z</news:publication_date>
-      <news:title>নিটল-নিলয় গ্রুপে চাকরি পেতে আজই আবেদন করুন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6s7fylkon</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:34:00.172Z</news:publication_date>
-      <news:title>Nitol-Niloy Group Is Hiring: Apply Today</news:title>
     </news:news>
   </url>
 </urlset>
