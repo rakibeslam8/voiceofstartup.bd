@@ -1,6 +1,6 @@
 name: Media kit (auto-update from /pr)
 
-# Keeps /media-kit-en.pdf and /media-kit-bn.pdf in step with the PR page by itself.
+# Keeps /media-kit-en.pdf, /media-kit-bn.pdf and the three e-paper ad pictures (assets/ads/epaper-*.jpg) in step with the PR page by itself.
 # Every hour it reads the public PR data (services + prices, monthly plans, "Our work", stat tiles — the same data /pr shows),
 # and only when something really changed it rebuilds both PDFs and commits them. No secrets are used (public anon key from js/config.js).
 # Run it by hand any time: GitHub -> Actions -> "Media kit (auto-update from /pr)" -> Run workflow (tick "force" to rebuild even if nothing changed).
@@ -18,6 +18,8 @@ on:
     paths:
       - "tools/media-kit/build.cjs"
       - "tools/media-kit/sync.cjs"
+      - "tools/epaper-ads/banners.html"
+      - "tools/epaper-ads/render.cjs"
       - ".github/workflows/media-kit.yml"
 
 permissions:
@@ -44,12 +46,14 @@ jobs:
         run: |
           npm install --no-save --no-package-lock playwright
           npx playwright install --with-deps chromium
-      - name: Rebuild both PDFs
+      - name: Rebuild both PDFs and the e-paper ad pictures
         if: steps.sync.outputs.changed == 'true' || github.event_name == 'push' || inputs.force == true
-        run: node tools/media-kit/build.cjs
+        run: |
+          node tools/media-kit/build.cjs
+          node tools/epaper-ads/render.cjs
       - name: Commit changes
         run: |
-          git add tools/media-kit/live.json media-kit-en.pdf media-kit-bn.pdf
+          git add tools/media-kit/live.json media-kit-en.pdf media-kit-bn.pdf assets/ads/epaper-monthly-plans.jpg assets/ads/epaper-company-listing.jpg assets/ads/epaper-facebook-reels.jpg
           if git diff --cached --quiet; then
             echo "No changes."
           else

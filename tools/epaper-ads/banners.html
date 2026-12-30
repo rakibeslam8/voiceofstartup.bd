@@ -30,27 +30,54 @@ svg.ic{width:30px;height:30px;flex:none;fill:none;stroke:#f26a1b;stroke-width:1.
 </style></head><body>
 <!-- use ?n=1|2|3 -->
 <div class="ad" id="a1"><div class="lg"><img src="../../assets/ep-logo.png" alt=""></div>
- <div class="tx"><span class="kick">মাসিক সার্ভিস প্ল্যান — ৳২,৭০০ থেকে শুরু</span>
+ <div class="tx"><span class="kick" id="k1">মাসিক সার্ভিস প্ল্যান — ৳২,৭০০ থেকে শুরু</span>
  <h1>আপনার ব্যবসার গল্প নিয়মিত পৌঁছে দিন <em>হাজারো মানুষের কাছে</em></h1>
- <div class="sub">আর্টিকেল · ফেসবুক পোস্ট প্রতি মাসে — Premium-এ রিলসও</div></div>
+ <div class="sub" id="s1">আর্টিকেল · ফেসবুক পোস্ট প্রতি মাসে — Premium-এ রিলসও</div></div>
  <div class="rt">
-  <div class="chip"><b>৩০ হাজার+</b><span>গড় ভিউ<br>প্রতি ফেসবুক পোস্টে</span></div>
+  <div class="chip"><b id="c1">৩০ হাজার+</b><span>গড় ভিউ<br>প্রতি ফেসবুক পোস্টে</span></div>
   <div class="cta">প্ল্যান দেখুন →</div><div class="url">voiceofstartup.bd/pr</div></div><div class="dots"></div></div>
 
 <div class="ad hide" id="a2"><div class="lg"><img src="../../assets/ep-logo.png" alt=""></div>
- <div class="tx"><span class="kick">ফান্ডিংয়ের জন্য কোম্পানি লিস্টিং — মাত্র ৳১,০০০</span>
+ <div class="tx"><span class="kick" id="k2">ফান্ডিংয়ের জন্য কোম্পানি লিস্টিং — মাত্র ৳১,০০০</span>
  <h1>আপনার কোম্পানিকে তুলে ধরুন <em>দেশের বিনিয়োগ মঞ্চে</em></h1>
  <div class="sub">VOSB কোম্পানি ডিরেক্টরিতে আপনার নিজস্ব প্রোফাইল পেজ</div></div>
  <div class="rt">
-  <div class="chip"><b>২০ হাজার+</b><span>মাসিক ওয়েবসাইট<br>ভিজিটর</span></div>
+  <div class="chip"><b id="c2">৩০ হাজার+</b><span>মাসিক ওয়েবসাইট<br>ভিজিটর</span></div>
   <div class="cta">কোম্পানি লিস্ট করুন →</div><div class="url">voiceofstartup.bd/list-your-company</div></div><div class="dots"></div></div>
 
 <div class="ad hide" id="a3"><div class="lg"><img src="../../assets/ep-logo.png" alt=""></div>
- <div class="tx"><span class="kick">ফেসবুক পোস্ট ৳৩,০০০ · ভিডিও/রিলস ৳৫,০০০</span>
+ <div class="tx"><span class="kick" id="k3">ফেসবুক পোস্ট ৳৩,০০০ · ভিডিও/রিলস ৳৫,০০০</span>
  <h1>আপনার পণ্য, সেবা বা ইভেন্টের প্রচার করুন <em>VOSB-এর সাথে</em></h1>
- <div class="sub">ভালো পোস্টে ৭০ হাজার থেকে ১.৩ লাখ পর্যন্ত ভিউ · রিলস-ভিডিওতে ২ লাখ+ ভিউ</div></div>
+ <div class="sub" id="s3">ভালো পোস্টে ৭০ হাজার থেকে ১.৩ লাখ পর্যন্ত ভিউ · রিলস-ভিডিওতে ২ লাখ+ ভিউ</div></div>
  <div class="rt">
-  <div class="chip"><b>১৫ হাজার+</b><span>সোশ্যাল মিডিয়ায়<br>ফলোয়ার</span></div>
+  <div class="chip"><b id="c3">১৫ হাজার+</b><span>সোশ্যাল মিডিয়ায়<br>ফলোয়ার</span></div>
   <div class="cta">অর্ডার করুন →</div><div class="url">voiceofstartup.bd/pr</div></div><div class="dots"></div></div>
-<script>var n=new URLSearchParams(location.search).get("n")||"1";document.querySelectorAll(".ad").forEach(function(e){e.classList.toggle("hide",e.id!=="a"+n)});</script>
+<script>
+/* tools/epaper-ads/render.cjs calls fill() with tools/media-kit/live.json, so prices, plan items and numbers follow /pr.
+   The text typed above is only what shows when this file is opened by hand. */
+window.fill=function(d){
+  var bn=new Intl.NumberFormat("bn-BD",{maximumFractionDigits:1});
+  function taka(x){return "৳"+bn.format(x)}
+  function short(x){return x>=1e7?bn.format(x/1e7)+" কোটি":x>=1e5?bn.format(x/1e5)+" লাখ":x>=1e3?bn.format(x/1e3)+" হাজার":bn.format(x)}
+  function set(id,t){if(t)document.getElementById(id).textContent=t}
+  var plans=d.plans||[],st=d.stats||{},price={};
+  (d.svc||[]).forEach(function(s){if(s.price&&!s.hidden)price[s.k]=s.price});
+  var low=plans.map(function(p){return Number(p.price)}).filter(function(x){return x>0});
+  set("k1","মাসিক সার্ভিস প্ল্যান"+(low.length?" — "+taka(Math.min.apply(null,low))+" থেকে শুরু":""));
+  var base=[],extra=[];
+  [["article","আর্টিকেল"],["post","ফেসবুক পোস্ট"],["reel","রিলস"]].forEach(function(x){
+    var has=plans.filter(function(p){return (p.items||[]).some(function(i){return i[1]===x[0]&&i[0]>0})});
+    if(!has.length)return;
+    if(has.length===plans.length)base.push(x[1]);else extra.push(has.map(function(p){return p.bn}).join(" ও ")+"-এ "+x[1]+"ও");
+  });
+  if(base.length)set("s1",base.join(" · ")+" প্রতি মাসে"+(extra.length?" — "+extra.join(", "):""));
+  set("k2","ফান্ডিংয়ের জন্য কোম্পানি লিস্টিং"+(price.funding_listing?" — মাত্র "+taka(price.funding_listing):""));
+  var k3=[];if(price.post)k3.push("ফেসবুক পোস্ট "+taka(price.post));if(price.reel)k3.push("ভিডিও/রিলস "+taka(price.reel));
+  set("k3",k3.join(" · ")||"ফেসবুক পোস্ট ও ভিডিও/রিলস");
+  if(st.avgViews)set("c1",short(st.avgViews)+"+");
+  if(st.visitors)set("c2",short(st.visitors)+"+");
+  if(st.followers)set("c3",short(st.followers)+"+");
+  if(st.peakMin&&st.peakMax&&st.videoViews)set("s3","ভালো পোস্টে "+short(st.peakMin)+" থেকে "+short(st.peakMax)+" পর্যন্ত ভিউ · রিলস-ভিডিওতে "+short(st.videoViews)+"+ ভিউ");
+};
+var n=new URLSearchParams(location.search).get("n")||"1";document.querySelectorAll(".ad").forEach(function(e){e.classList.toggle("hide",e.id!=="a"+n)});</script>
 </body></html>

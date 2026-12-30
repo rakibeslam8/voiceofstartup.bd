@@ -315,7 +315,7 @@ function html(lang) {
   const dirHtml = `<div class="logos">${DATA.dir.map(([k, n]) => `<div class="lg"><img src="logos/${k}.png" alt=""><span>${esc(n)}</span></div>`).join("")}</div>`;
   const how = t.how.map((h, i) => `<li><b>${t.n(i + 1)}</b><span>${esc(h)}</span></li>`).join("");
   const siteAsof = t.date(DATA.siteAsOf || DATA.asOf, { day: "numeric", month: "long", year: "numeric" });
-  const notes = t.notes.map((n) => `<li>${esc(n.replace(/\{ASOF\}/g, siteAsof).replace("20,000+", t.n(S.visitors) + "+").replace("২০,০০০+", t.n(S.visitors) + "+"))}</li>`).join("");
+  const notes = t.notes.map((n) => `<li>${esc(n.replace(/\{ASOF\}/g, siteAsof).replace("20,000+", t.n(S.visitors) + "+").replace("২০,০০০+", t.n(S.visitors) + "+").replace("30K+", t.compact(S.avgViews) + "+").replace("200K+", t.compact(S.videoViews) + "+").replace("৩০ হাজার+", t.compact(S.avgViews) + "+").replace("২ লাখ+", t.compact(S.videoViews) + "+"))}</li>`).join("");
   // plans
   const worth = (p) => p.items.reduce((a, [q, k]) => a + q * (SP[k].price || 0), 0);
   const planHtml = DATA.plans.map((p) => {
