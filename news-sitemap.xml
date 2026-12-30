@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/snap-to-pay-up-to-500mn-overhaul-platform-in-us-teen-safety-harm-settl</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:35:00.253Z</news:publication_date>
+      <news:title>মার্কিন কিশোর-কিশোরীদের নিরাপত্তা ক্ষতির নিষ্পত্তিতে প্ল্যাটফর্ম ওভারহল, $৫০০ মিলিয়ন পর্যন্ত অর্থ প্রদানের জন্য স্ন্যাপ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/snap-to-pay-up-to-500mn-overhaul-platform-in-us-teen-safety-harm-settl</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:35:00.253Z</news:publication_date>
+      <news:title>Snap to pay up to $500mn, overhaul platform in US teen safety harm settlement</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/meta-abandons-challenge-to-25mn-italian-election-data-fine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:33:03.765Z</news:publication_date>
+      <news:title>মেটা €২৫ মিলিয়ন ইতালীয় নির্বাচনী তথ্য জরিমানা চ্যালেঞ্জ পরিত্যাগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/meta-abandons-challenge-to-25mn-italian-election-data-fine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:33:03.765Z</news:publication_date>
+      <news:title>Meta abandons challenge to €25mn Italian election data fine</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-sells-another-125mn-to-banks</loc>
     <news:news>
       <news:publication>
