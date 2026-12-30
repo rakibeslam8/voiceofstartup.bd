@@ -1,5 +1,5 @@
 {
- "hash": "46e8f83f7510248b337ff19c8de45802b9fb177349eaab214536658adde217ff",
+ "hash": "8535e8f7f59f3737c2cb1ae49dcc6dffda8d18d2be1efea0be2ed45ebc37192a",
  "asOf": "2026-12-30",
  "stats": {
   "avgViews": 30000,
@@ -274,13 +274,13 @@
    "k": "top_story",
    "price": null,
    "en": [
-    "Top story / homepage placement",
-    "Keep your article visible as a top story on the homepage for longer.",
+    "Top story (5 hours on homepage)",
+    "Your article stays as the homepage top story for 5 hours, on one day.",
     "On request"
    ],
    "bn": [
-    "টপ স্টোরি / হোমপেজ প্লেসমেন্ট",
-    "আপনার আর্টিকেল হোমপেজের টপ স্টোরি হিসেবে বেশি সময় দৃশ্যমান।",
+    "টপ স্টোরি (হোমপেজে ৫ ঘণ্টা)",
+    "আপনার আর্টিকেল এক দিনে টানা ৫ ঘণ্টা হোমপেজের টপ স্টোরিতে থাকবে।",
     "অনুরোধে"
    ]
   }
