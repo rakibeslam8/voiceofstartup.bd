@@ -66,7 +66,7 @@ const DATA = {
     { k: "hiring", price: null, en: ["Job & hiring promotion", "Promote your job openings on the website and the page.", "On request"], bn: ["নিয়োগ / চাকরির প্রচার", "আপনার নিয়োগ বিজ্ঞপ্তি ওয়েবসাইট ও পেজে প্রচার।", "অনুরোধে"] },
     { k: "newsletter", price: null, en: ["Newsletter sponsorship", "Your message to our newsletter subscribers.", "On request"], bn: ["নিউজলেটার স্পনসরশিপ", "আমাদের নিউজলেটার সাবস্ক্রাইবারদের কাছে আপনার মেসেজ।", "অনুরোধে"] },
     { k: "banner", price: null, en: ["Website banner ads", "A monthly banner ad in a chosen spot on the website.", "On request"], bn: ["ওয়েবসাইট ব্যানার বিজ্ঞাপন", "ওয়েবসাইটের নির্দিষ্ট জায়গায় মাসিক ব্যানার বিজ্ঞাপন।", "অনুরোধে"] },
-    { k: "top_story", price: null, en: ["Top story / homepage placement", "Keep your article visible as a top story on the homepage for longer.", "On request"], bn: ["টপ স্টোরি / হোমপেজ প্লেসমেন্ট", "আপনার আর্টিকেল হোমপেজের টপ স্টোরি হিসেবে বেশি সময় দৃশ্যমান।", "অনুরোধে"] },
+    { k: "top_story", price: null, en: ["Top story (5 hours on homepage)", "Your article stays as the homepage top story for 5 hours, on one day.", "On request"], bn: ["টপ স্টোরি (হোমপেজে ৫ ঘণ্টা)", "আপনার আর্টিকেল এক দিনে টানা ৫ ঘণ্টা হোমপেজের টপ স্টোরিতে থাকবে।", "অনুরোধে"] },
   ],
   // live monthly plans (pr_plans) + rules (site_settings.pr_subs). items = [qty, service key]
   plans: [
