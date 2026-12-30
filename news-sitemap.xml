@@ -19,7 +19,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T04:35:06.777Z</news:publication_date>
-      <news:title>The price of gold has dropped by Tk 1000</news:title>
+      <news:title>Gold price cut by up to Tk 1,050 per bhori</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +41,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T04:33:06.668Z</news:publication_date>
-      <news:title>Standard Islami Bank published new recruitment circular</news:title>
+      <news:title>Standard Islami Bank announces recruitment for IT Security Analyst</news:title>
     </news:news>
   </url>
   <url>
@@ -63,7 +63,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T04:32:12.092Z</news:publication_date>
-      <news:title>Bangladesh Bank is trying to control prices with reserve dollars</news:title>
+      <news:title>Bangladesh Bank dips into reserves to hold dollar rate</news:title>
     </news:news>
   </url>
   <url>
@@ -3496,28 +3496,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T05:03:00.365Z</news:publication_date>
       <news:title>How to share your phone screen during a WhatsApp video call</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-my6r4xh5pgp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:49:00.215Z</news:publication_date>
-      <news:title>ছিমছাম ঘর কীভাবে সুন্দর করে সাজাবেন, অনুপ্রেরণা হতে পারে উদিতির বাড়ি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-my6r4xh5pgp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T04:49:00.215Z</news:publication_date>
-      <news:title>How to Style a Simple, Uncluttered Home: Take Inspiration From Uditi&#39;s Residence</news:title>
     </news:news>
   </url>
 </urlset>
