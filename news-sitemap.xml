@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/acc-s-initiative-to-form-a-joint-task-force-to-recover-smuggled-assets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:36:04.872Z</news:publication_date>
+      <news:title>পাচারকৃত সম্পদ উদ্ধারে যৌথ টাস্কফোর্স গঠনের উদ্যোগ দুদকের</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/acc-s-initiative-to-form-a-joint-task-force-to-recover-smuggled-assets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:36:04.872Z</news:publication_date>
+      <news:title>ACC&#39;s initiative to form a joint task force to recover smuggled assets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ucb-chairman-associates-to-buy-tk-180-crore-worth-shares-of-the-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:35:09.374Z</news:publication_date>
+      <news:title>ইউসিবি চেয়ারম্যান, সহযোগীরা ব্যাংকের ১৮০ কোটি টাকার শেয়ার কিনবেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ucb-chairman-associates-to-buy-tk-180-crore-worth-shares-of-the-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:35:09.374Z</news:publication_date>
+      <news:title>UCB chairman, associates to buy Tk 180 crore worth shares of the bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/why-ai-thinks-before-answering-the-mystery-of-reasoning-models</loc>
     <news:news>
       <news:publication>
