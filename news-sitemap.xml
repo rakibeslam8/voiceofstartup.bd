@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/after-a-year-of-high-hopes-uncertainty-lingers-when-will-the-economy-r</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:35:00.440Z</news:publication_date>
+      <news:title>উচ্চ আশার এক বছর পরে, অনিশ্চয়তা দীর্ঘস্থায়ী হয়। কবে অর্থনীতি তার গতি ফিরে পাবে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/after-a-year-of-high-hopes-uncertainty-lingers-when-will-the-economy-r</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:35:00.440Z</news:publication_date>
+      <news:title>After a year of high hopes, uncertainty lingers. When will the economy regain its momentum?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/snap-to-pay-up-to-500mn-overhaul-platform-in-us-teen-safety-harm-settl</loc>
     <news:news>
       <news:publication>

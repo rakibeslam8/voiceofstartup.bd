@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:35:00 GMT</lastBuildDate>
+    <item>
+      <title>After a year of high hopes, uncertainty lingers. When will the economy regain its momentum?</title>
+      <link>https://www.voiceofstartup.bd/en/read/after-a-year-of-high-hopes-uncertainty-lingers-when-will-the-economy-r</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/after-a-year-of-high-hopes-uncertainty-lingers-when-will-the-economy-r</guid>
+      <pubDate>Wed, 30 Dec 2026 19:35:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>After a year of high hopes, uncertainty lingers. When will the economy regain its momentum?</description>
+    </item>
     <item>
       <title>Snap to pay up to $500mn, overhaul platform in US teen safety harm settlement</title>
       <link>https://www.voiceofstartup.bd/en/read/snap-to-pay-up-to-500mn-overhaul-platform-in-us-teen-safety-harm-settl</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 14:32:07 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>OpenAI has introduced a feature that lets people create new iPhone apps with the help of ChatGPT.</description>
-    </item>
-    <item>
-      <title>Banks to observe annual closing holiday on Thursday; transactions suspended</title>
-      <link>https://www.voiceofstartup.bd/en/read/thursday-is-a-bank-holiday-transactions-will-be-closed</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/thursday-is-a-bank-holiday-transactions-will-be-closed</guid>
-      <pubDate>Wed, 30 Dec 2026 14:02:04 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Tomorrow, Thursday (December 31), is a bank holiday, and all banking transactions will be suspended. Stock market trading will also remain closed.</description>
     </item>
   </channel>
 </rss>
