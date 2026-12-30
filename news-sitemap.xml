@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/what-is-europe-s-anti-deforestation-law-and-how-will-it-affect-coffee</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:33:06.471Z</news:publication_date>
+      <news:title>ইউরোপের বন উজাড় বিরোধী আইন কী এবং এটি কফি এবং কোকোকে কীভাবে প্রভাবিত করবে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/what-is-europe-s-anti-deforestation-law-and-how-will-it-affect-coffee</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:33:06.471Z</news:publication_date>
+      <news:title>What is Europe&#39;s anti-deforestation law and how will it affect coffee and cocoa?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/is-it-safe-to-take-period-pills-while-traveling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:32:06.427Z</news:publication_date>
+      <news:title>ভ্রমণে পিরিয়ড বন্ধের ওষুধ সেবন কি নিরাপদ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/is-it-safe-to-take-period-pills-while-traveling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:32:06.427Z</news:publication_date>
+      <news:title>Is it safe to take period pills while traveling?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-declares-state-of-emergency-after-series-of-cyberattacks</loc>
     <news:news>
       <news:publication>
@@ -3892,50 +3936,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T14:03:03.374Z</news:publication_date>
       <news:title>Attacks on branches threaten borrowers&#39; financial security, says Grameen Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/interest-in-buying-flat-plots-has-increased-how-much-sales-are-expecte</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:33:13.287Z</news:publication_date>
-      <news:title>ফ্ল্যাট–প্লট কিনতে আগ্রহ বেড়েছে, কত বেচাকেনার আশা করছেন আবাসন ব্যবসায়ীরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/interest-in-buying-flat-plots-has-increased-how-much-sales-are-expecte</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:33:13.287Z</news:publication_date>
-      <news:title>Flat and Plot Buyers Return as Developers Eye Big Sales at Rehab Fair</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-was-the-fashion-and-style-of-bangladesh-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:32:15.192Z</news:publication_date>
-      <news:title>বাংলাদেশের ফ্যাশন আর স্টাইলে কী ছিল ২০২৬ সালে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-was-the-fashion-and-style-of-bangladesh-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:32:15.192Z</news:publication_date>
-      <news:title>What was the fashion and style of Bangladesh in 2026</news:title>
     </news:news>
   </url>
 </urlset>
