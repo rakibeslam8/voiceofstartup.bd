@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/appointment-of-consultant-for-construction-of-kalurghat-bridge-cost-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:02:06.730Z</news:publication_date>
+      <news:title>কালুরঘাট সেতু নির্মাণে পরামর্শক নিয়োগ, ব্যয় ৩০২ কোটি টাকা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/appointment-of-consultant-for-construction-of-kalurghat-bridge-cost-30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:02:06.730Z</news:publication_date>
+      <news:title>Appointment of consultant for construction of Kalurghat bridge, cost 302 crores</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/acc-s-initiative-to-form-a-joint-task-force-to-recover-smuggled-assets</loc>
     <news:news>
       <news:publication>
@@ -3782,50 +3804,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T11:04:04.677Z</news:publication_date>
       <news:title>A photo&#39;s birth certificate: what Content Credentials tell you, and what they don&#39;t</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-recruitment-process-for-one-post-of-lged-is-suspended</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:03:08.400Z</news:publication_date>
-      <news:title>এলজিইডির একটি পদের নিয়োগ কার্যক্রম স্থগিত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-recruitment-process-for-one-post-of-lged-is-suspended</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:03:08.400Z</news:publication_date>
-      <news:title>LGED Suspends Recruitment for Senior Assistant Posts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/7-bank-866-officer-cash-post-final-results-released</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:02:05.712Z</news:publication_date>
-      <news:title>৭ ব্যাংকের ৮৬৬ অফিসার ক্যাশ পদের চূড়ান্ত ফলাফল প্রকাশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/7-bank-866-officer-cash-post-final-results-released</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:02:05.712Z</news:publication_date>
-      <news:title>Final results out for 866 officer (cash) posts in 7 banks</news:title>
     </news:news>
   </url>
 </urlset>
