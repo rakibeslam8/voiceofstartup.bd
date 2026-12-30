@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/the-special-exit-application-period-is-not-extended-but-the-payment-wi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:02:06.529Z</news:publication_date>
+      <news:title>বিশেষ এক্সিটে আবেদনের সময় বাড়ছে না, তবে ফেব্রুয়ারি পর্যন্ত মিলবে পরিশোধের সুযোগ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-special-exit-application-period-is-not-extended-but-the-payment-wi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:02:06.529Z</news:publication_date>
+      <news:title>The special exit application period is not extended, but the payment will be available until February</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/foodie-is-hiring-apply-online-today</loc>
     <news:news>
       <news:publication>
