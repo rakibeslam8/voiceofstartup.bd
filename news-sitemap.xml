@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/apply-quickly-for-citibank-jobs-without-experience</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:04:05.100Z</news:publication_date>
+      <news:title>অভিজ্ঞতা ছাড়াও সিটি ব্যাংকে চাকরি পেতে দ্রুত আবেদন করুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/apply-quickly-for-citibank-jobs-without-experience</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:04:05.100Z</news:publication_date>
+      <news:title>Apply quickly for Citibank jobs without experience</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/two-prices-at-the-beginning-and-end-of-the-year-how-much-the-cost-of-f</loc>
     <news:news>
       <news:publication>
@@ -3980,50 +4002,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T07:32:06.635Z</news:publication_date>
       <news:title>DSCC to Recruit 1,810 Workers; Circular Issued</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/rancon-rolls-out-locally-assembled-wuling-cars-starting-at-tk-25-lakh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:05:06.377Z</news:publication_date>
-      <news:title>স্থানীয়ভাবে সংযোজিত উলিং গাড়ি বাজারে আনল রানকন, দাম শুরু ২৫ লাখ টাকা থেকে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/rancon-rolls-out-locally-assembled-wuling-cars-starting-at-tk-25-lakh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:05:06.377Z</news:publication_date>
-      <news:title>Rancon rolls out locally assembled Wuling cars starting at Tk 25 lakh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/recruitment-of-700-officers-at-300-marks-in-special-bcs-check-subject</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:04:06.045Z</news:publication_date>
-      <news:title>বিশেষ বিসিএসে ৩০০ নম্বরে ৭০০ কর্মকর্তা নিয়োগ, বিষয়ভিত্তিক নম্বর বণ্টন দেখুন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/recruitment-of-700-officers-at-300-marks-in-special-bcs-check-subject</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:04:06.045Z</news:publication_date>
-      <news:title>Govt to recruit 700 officers through special BCS with 300-mark exam; see mark distribution</news:title>
     </news:news>
   </url>
 </urlset>
