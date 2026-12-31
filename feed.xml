@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:11:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:32:07 GMT</lastBuildDate>
+    <item>
+      <title>প্রবাসী আয় কমায় ও ডলার বিক্রির কারণে রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে</title>
+      <link>https://www.voiceofstartup.bd/read/reserves-fell-to-28-billion-at-home-due-to-lower-expatriate-income-and</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/reserves-fell-to-28-billion-at-home-due-to-lower-expatriate-income-and</guid>
+      <pubDate>Thu, 31 Dec 2026 20:32:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আন্তর্জাতিক মুদ্রা তহবিলের (আইএমএফ) হিসাবপদ্ধতি বিপিএম৬ অনুযায়ী গত ২৪ ডিসেম্বর রিজার্ভের পরিমাণ ছিল ২ হাজার ৯২৫ কোটি মার্কিন ডলার।</description>
+    </item>
     <item>
       <title>প্রাইম ব্যাংকের ক্লায়েন্টরা ফোর্টেস ডেভেলপমেন্ট থেকে পরিষেবার সুবিধা পাবেন</title>
       <link>https://www.voiceofstartup.bd/read/prime-bank-clients-to-get-service-benefits-from-fortress-developments</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 12:38:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>মার্কিন নিষেধাজ্ঞা ও জ্বালানি অবরোধে বিপর্যস্ত কিউবার অর্থনীতি। খাদ্য, জ্বালানি ও বাণিজ্যে ক্রমেই যুক্তরাষ্ট্রের ওপর নির্ভরশীল হয়ে পড়ছে দেশটি।</description>
-    </item>
-    <item>
-      <title>এমআরপির বেশি দামে সিগারেট বিক্রিতে সরকারের ৫,৫১১ কোটি টাকার রাজস্ব ক্ষতি: সমীক্ষা</title>
-      <link>https://www.voiceofstartup.bd/read/cigarette-sales-above-mrp-could-cost-govt-tk5-511cr-in-taxes-study</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/cigarette-sales-above-mrp-could-cost-govt-tk5-511cr-in-taxes-study</guid>
-      <pubDate>Thu, 31 Dec 2026 12:38:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>২৪ জেলার ৯৬টি দোকানে জরিপ করা সব ব্র্যান্ডই ছাপা দামের চেয়ে বেশি দামে বিক্রি হয়েছে; প্রতি ২০ শলাকার প্যাকে ক্রেতাকে বাড়তি দিতে হয়েছে ১৫ থেকে ৪০ টাকা।</description>
     </item>
   </channel>
 </rss>
