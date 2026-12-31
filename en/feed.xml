@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:32:28 GMT</lastBuildDate>
+    <item>
+      <title>Invest Bangladesh confirms over $670m in FDI as pipeline tops $2b</title>
+      <link>https://www.voiceofstartup.bd/en/read/invest-bangladesh-confirms-over-670m-in-fdi-as-pipeline-tops-2b</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/invest-bangladesh-confirms-over-670m-in-fdi-as-pipeline-tops-2b</guid>
+      <pubDate>Thu, 31 Dec 2026 01:32:28 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The agency’s investment pipeline exceeded $2 billion during the year, while it took action on 21 of the 28 issues raised by the private sector.</description>
+    </item>
     <item>
       <title>After a year of high hopes, uncertainty lingers. When will the economy regain its momentum?</title>
       <link>https://www.voiceofstartup.bd/en/read/after-a-year-of-high-hopes-uncertainty-lingers-when-will-the-economy-r</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 14:33:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>The government issued a Tk 5,000 crore sukuk on December 30, 2021 to develop infrastructure at government primary schools.</description>
-    </item>
-    <item>
-      <title>OpenAI lets users build iPhone apps with ChatGPT</title>
-      <link>https://www.voiceofstartup.bd/en/read/chatgpt-will-make-the-app-of-choice-on-the-iphone</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/chatgpt-will-make-the-app-of-choice-on-the-iphone</guid>
-      <pubDate>Wed, 30 Dec 2026 14:32:07 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>OpenAI has introduced a feature that lets people create new iPhone apps with the help of ChatGPT.</description>
     </item>
   </channel>
 </rss>
