@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/cenbank-statement-creates-confusion-over-foreign-currency-deposits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:03:05.692Z</news:publication_date>
+      <news:title>সেনব্যাঙ্কের বিবৃতি বৈদেশিক মুদ্রা জমা নিয়ে বিভ্রান্তি তৈরি করে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cenbank-statement-creates-confusion-over-foreign-currency-deposits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:03:05.692Z</news:publication_date>
+      <news:title>Cenbank statement creates confusion over foreign currency deposits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-month-long-dhaka-international-trade-fair-starts-tomorrow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:02:08.890Z</news:publication_date>
+      <news:title>মাসব্যাপী ঢাকা আন্তর্জাতিক বাণিজ্য মেলা শুরু হচ্ছে কাল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-month-long-dhaka-international-trade-fair-starts-tomorrow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:02:08.890Z</news:publication_date>
+      <news:title>The month-long Dhaka International Trade Fair starts tomorrow</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mybucuu75t5</loc>
     <news:news>
       <news:publication>
