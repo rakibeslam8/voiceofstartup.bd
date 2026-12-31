@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-to-liquidate-padma-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:05:00.580Z</news:publication_date>
+      <news:title>পদ্মা ব্যাংক অবলুপ্তির সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-to-liquidate-padma-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:05:00.580Z</news:publication_date>
+      <news:title>Bangladesh Bank to liquidate Padma Bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mybdcnx2971</loc>
     <news:news>
       <news:publication>
@@ -4090,50 +4112,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T10:32:07.763Z</news:publication_date>
       <news:title>Universal Pension Scheme subscribers to get discounted treatment at Universal Medical College Hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/population-in-2037-may-be-200-9-lakh-10-thousand-bbs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:03:07.477Z</news:publication_date>
-      <news:title>২০৩৭ সালে জনসংখ্যা হতে পারে ২০ কোটি ৯ লাখ ১০ হাজার: বিবিএস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/population-in-2037-may-be-200-9-lakh-10-thousand-bbs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:03:07.477Z</news:publication_date>
-      <news:title>Bangladesh&#39;s population may reach 200.9 million by 2037: BBS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/why-is-the-child-having-frequent-cold-and-fever-what-to-do</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:02:06.871Z</news:publication_date>
-      <news:title>শিশুর ঘন ঘন সর্দি–জ্বর কেন হচ্ছে, কী করবেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/why-is-the-child-having-frequent-cold-and-fever-what-to-do</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:02:06.871Z</news:publication_date>
-      <news:title>Why does your child keep getting colds and fevers, and what should you do?</news:title>
     </news:news>
   </url>
 </urlset>
