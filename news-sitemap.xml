@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-myay8rlr421</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:38:00.197Z</news:publication_date>
+      <news:title>বছরের শেষে স্থিতিশীল রয়েছে কম্পিউটার পণ্যের দাম</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-myay8rlr421</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:38:00.197Z</news:publication_date>
+      <news:title>Computer product prices remained stable at the end of the year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-myay9zaiat7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:37:00.137Z</news:publication_date>
+      <news:title>আউটলেট ইনচার্জ পদে নিয়োগ দেবে আগোরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-myay9zaiat7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:37:00.137Z</news:publication_date>
+      <news:title>Agora will appoint the post of outlet in charge</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026</loc>
     <news:news>
       <news:publication>
@@ -3848,50 +3892,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T03:32:04.412Z</news:publication_date>
       <news:title>Bank Asia Invites Applications for Internal Auditor Posts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/tk-2-lakh-profit-in-3-years-on-tk-8-lakh-investment-why-so-much-intere</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T02:33:10.654Z</news:publication_date>
-      <news:title>৮ লাখ টাকা বিনিয়োগে ৩ বছরে ২ লাখ টাকা মুনাফা, ব্র্যাক ব্যাংকের বন্ডে এত আগ্রহ কেন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/tk-2-lakh-profit-in-3-years-on-tk-8-lakh-investment-why-so-much-intere</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T02:33:10.654Z</news:publication_date>
-      <news:title>Tk 2 lakh profit in three years on Tk 8 lakh: why BRAC Bank&#39;s bond is drawing so much interest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/apply-for-jobs-in-lankabangla-besides-experience</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T02:32:05.783Z</news:publication_date>
-      <news:title>লংকাবাংলায় চাকরি, অভিজ্ঞতা ছাড়াও আবেদন করুন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/apply-for-jobs-in-lankabangla-besides-experience</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T02:32:05.783Z</news:publication_date>
-      <news:title>Lankabangla Finance hiring: apply even without experience</news:title>
     </news:news>
   </url>
 </urlset>
