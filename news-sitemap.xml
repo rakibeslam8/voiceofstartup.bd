@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/two-prices-at-the-beginning-and-end-of-the-year-how-much-the-cost-of-f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:02:08.587Z</news:publication_date>
+      <news:title>বছরের শুরু ও শেষে দুই দাম, পাঁচ নিত্যপণ্যে খরচ কত বাড়ল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/two-prices-at-the-beginning-and-end-of-the-year-how-much-the-cost-of-f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:02:08.587Z</news:publication_date>
+      <news:title>Two prices at the beginning and end of the year, how much the cost of five daily products increased</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/you-will-get-provident-fund-with-job-insurance-and-allowance-in-walton</loc>
     <news:news>
       <news:publication>
@@ -4002,50 +4024,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T07:04:06.045Z</news:publication_date>
       <news:title>Govt to recruit 700 officers through special BCS with 300-mark exam; see mark distribution</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/recruitment-in-dhaka-south-city-corporation-on-daily-wage-basis-post-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:03:05.676Z</news:publication_date>
-      <news:title>ঢাকা দক্ষিণ সিটি করপোরেশনে দৈনিক মজুরি ভিত্তিতে নিয়োগ, পদ ১৮১০</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/recruitment-in-dhaka-south-city-corporation-on-daily-wage-basis-post-1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:03:05.676Z</news:publication_date>
-      <news:title>Dhaka South City Corporation to hire 1,810 daily-wage workers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/pdf-files-could-be-secretly-sent-to-iphone-due-to-an-ios-bug</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:02:07.833Z</news:publication_date>
-      <news:title>আইওএসের ত্রুটির কারণে আইফোনে গোপনে পাঠানো যেত পিডিএফ ফাইল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/pdf-files-could-be-secretly-sent-to-iphone-due-to-an-ios-bug</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:02:07.833Z</news:publication_date>
-      <news:title>iOS flaw let attackers secretly send PDFs to iPhones via AirDrop</news:title>
     </news:news>
   </url>
 </urlset>
