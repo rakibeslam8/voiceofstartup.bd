@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-cuts-policy-rate-drops-credit-growth-targets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:47:00.464Z</news:publication_date>
+      <news:title>নীতি সুদহার কমাল বাংলাদেশ ব্যাংক, বাদ দিল ঋণপ্রবাহের লক্ষ্যমাত্রা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-cuts-policy-rate-drops-credit-growth-targets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:47:00.464Z</news:publication_date>
+      <news:title>Bangladesh Bank cuts policy rate, drops credit growth targets</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/pm-urges-exporters-to-diversify-products-markets-ahead-of-trade-fair</loc>
     <news:news>
       <news:publication>
@@ -8,7 +30,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T15:42:00.151Z</news:publication_date>
-      <news:title>প্রধানমন্ত্রী বাণিজ্য মেলা শুরুর আগে রপ্তানিকারীদের পণ্য, বাজারের বৈচিত্র্য আনার আহ্বান জানিয়েছেন</news:title>
+      <news:title>বাণিজ্য মেলার আগে পণ্য ও বাজার বহুমুখী করতে রপ্তানিকারকদের প্রধানমন্ত্রীর আহ্বান</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +63,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T15:39:00.188Z</news:publication_date>
-      <news:title>Bangladesh has received a commitment of $500 million in foreign investment in 2026</news:title>
+      <news:title>Bangladesh secures over $500m in FDI commitments in 2026: Invest Bangladesh</news:title>
     </news:news>
   </url>
   <url>
@@ -173,7 +195,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T14:06:00.210Z</news:publication_date>
-      <news:title>Scientists warn about 2026 climate disaster</news:title>
+      <news:title>Scientists warn of climate disaster as 2026 extremes mount</news:title>
     </news:news>
   </url>
   <url>
@@ -250,7 +272,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T13:31:26.340Z</news:publication_date>
-      <news:title>বাংলাদেশের অর্থনৈতিক ও ব্যবসায়িক ল্যান্ডস্কেপ: ২০২৭ সালে নজর রাখার মতো ১০টি উন্নয়ন</news:title>
+      <news:title>বাংলাদেশের অর্থনীতি ও ব্যবসা: ২০২৭ সালে নজর রাখার মতো ১০ ঘটনা</news:title>
     </news:news>
   </url>
   <url>
@@ -305,7 +327,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T12:38:00.136Z</news:publication_date>
-      <news:title>Cuba is becoming economically dependent on the United States, why?</news:title>
+      <news:title>Why Cuba is growing ever more economically dependent on the US</news:title>
     </news:news>
   </url>
   <url>
