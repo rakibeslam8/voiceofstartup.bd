@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/economic-recovery-possible-by-late-2027-if-reforms-quicken</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:34:07.665Z</news:publication_date>
+      <news:title>সংস্কার দ্রুত হলে ২০২৭ সালের শেষের দিকে অর্থনৈতিক পুনরুদ্ধার সম্ভব</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/economic-recovery-possible-by-late-2027-if-reforms-quicken</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:34:07.665Z</news:publication_date>
+      <news:title>Economic recovery possible by late 2027 if reforms quicken</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/who-is-making-you-old</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:32:05.198Z</news:publication_date>
+      <news:title>কে তোমাকে বুড়ো করছে?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/who-is-making-you-old</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:32:05.198Z</news:publication_date>
+      <news:title>Who is making you old?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cenbank-statement-creates-confusion-over-foreign-currency-deposits</loc>
     <news:news>
       <news:publication>
@@ -4090,72 +4134,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T19:36:19.689Z</news:publication_date>
       <news:title>Shafiul Azam elected BAFEDA vice-chairman</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/mutual-trust-bank-berger-paints-partner-to-offer-customer-privileges</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:35:22.201Z</news:publication_date>
-      <news:title>গ্রাহকদের বিশেষ সুবিধা দিতে মিউচুয়াল ট্রাস্ট ব্যাংক ও বার্জার পেইন্টসের চুক্তি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/mutual-trust-bank-berger-paints-partner-to-offer-customer-privileges</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:35:22.201Z</news:publication_date>
-      <news:title>Mutual Trust Bank, Berger Paints partner to offer customer privileges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/nrbc-bank-partners-with-brac-healthcare-for-health-benefits</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:33:18.766Z</news:publication_date>
-      <news:title>কার্ডধারী ও কর্মীদের স্বাস্থ্যসেবায় ব্র্যাক হেলথকেয়ারের সঙ্গে এনআরবিসি ব্যাংকের চুক্তি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/nrbc-bank-partners-with-brac-healthcare-for-health-benefits</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:33:18.766Z</news:publication_date>
-      <news:title>NRBC Bank partners with BRAC Healthcare for health benefits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/midland-bank-opens-amishapara-islami-banking-branch-in-noakhali</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:32:05.415Z</news:publication_date>
-      <news:title>নোয়াখালীতে আমিশাপাড়া ইসলামী ব্যাংকিং শাখা চালু করল মিডল্যান্ড ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/midland-bank-opens-amishapara-islami-banking-branch-in-noakhali</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:32:05.415Z</news:publication_date>
-      <news:title>Midland Bank opens Amishapara Islami banking branch in Noakhali</news:title>
     </news:news>
   </url>
 </urlset>
