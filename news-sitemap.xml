@@ -4224,26 +4224,4 @@
       <news:title>When AI Is Confidently Wrong...</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/new-guidelines-on-diabetes-treatment-what-is-the-message-for-banglades</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:02:08.930Z</news:publication_date>
-      <news:title>ডায়াবেটিস চিকিৎসায় নতুন নির্দেশিকা, বাংলাদেশের জন্য কী বার্তা?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/new-guidelines-on-diabetes-treatment-what-is-the-message-for-banglades</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:02:08.930Z</news:publication_date>
-      <news:title>New diabetes treatment guidelines: what do they mean for Bangladesh?</news:title>
-    </news:news>
-  </url>
 </urlset>
