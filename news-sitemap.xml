@@ -3784,26 +3784,4 @@
       <news:title>What puts you in a bad mood at the office?</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/banks-new-no-1-priority-keeping-hackers-out-whatever-it-costs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T05:35:07.253Z</news:publication_date>
-      <news:title>ব্যাংকগুলোর এখন প্রথম অগ্রাধিকার হ্যাকার ঠেকানো, খরচ যা-ই হোক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/banks-new-no-1-priority-keeping-hackers-out-whatever-it-costs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T05:35:07.253Z</news:publication_date>
-      <news:title>Banks’ new No. 1 priority: Keeping hackers out, whatever it costs</news:title>
-    </news:news>
-  </url>
 </urlset>
