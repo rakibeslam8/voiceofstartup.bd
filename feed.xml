@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:35:00 GMT</lastBuildDate>
+    <item>
+      <title>সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন</title>
+      <link>https://www.voiceofstartup.bd/read/post-mybucuu75t5</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mybucuu75t5</guid>
+      <pubDate>Thu, 31 Dec 2026 17:35:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বেসরকারি খাতের ঋণপ্রবাহ বাড়াতে নীতি সুদহার কমিয়েছে বাংলাদেশ ব্যাংক। তবে বিনিয়োগ বাড়াতে ব্যবসার পরিবেশের উন্নয়নও জরুরি।</description>
+    </item>
     <item>
       <title>নানা আয়োজনে রিমার্ক সপ্তাহ উদযাপন, দুর্বার গতিতে এগিয়ে যাওয়া প্রত্যয়</title>
       <link>https://www.voiceofstartup.bd/read/post-mybta93xz35</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 10:49:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>২০২৬-২৭ অর্থবছরের জুলাই-নভেম্বরে দেশ ১.৩৫ বিলিয়ন ডলার বিদেশি ঋণ পেলেও আসল ও সুদ বাবদ পরিশোধ করেছে ২.০২ বিলিয়ন ডলার।</description>
-    </item>
-    <item>
-      <title>পদ্মা ব্যাংক বন্ধ হচ্ছে: বাংলাদেশ ব্যাংক</title>
-      <link>https://www.voiceofstartup.bd/read/padma-bank-will-close-bangladesh-bank</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/padma-bank-will-close-bangladesh-bank</guid>
-      <pubDate>Thu, 31 Dec 2026 10:49:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ফার্মার্স ব্যাংক নামে পরিচিত বেসরকারি পদ্মা ব্যাংক বন্ধের সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক।</description>
     </item>
   </channel>
 </rss>
