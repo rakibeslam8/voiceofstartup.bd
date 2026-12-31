@@ -3894,26 +3894,4 @@
       <news:title>Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-things-in-the-office-make-you-moody</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:02:11.803Z</news:publication_date>
-      <news:title>অফিসে কোন বিষয়গুলো আপনার মেজাজ খারাপ করে দেয়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-things-in-the-office-make-you-moody</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:02:11.803Z</news:publication_date>
-      <news:title>What puts you in a bad mood at the office?</news:title>
-    </news:news>
-  </url>
 </urlset>
