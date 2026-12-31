@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/trump-hits-refined-copper-imports-with-15-tariff</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:03:05.422Z</news:publication_date>
+      <news:title>ট্রাম্প ১৫% শুল্ক সহ পরিশোধিত তামা আমদানিতে আঘাত করেছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/trump-hits-refined-copper-imports-with-15-tariff</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:03:05.422Z</news:publication_date>
+      <news:title>Trump hits refined copper imports with 15% tariff</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-rese</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:02:05.389Z</news:publication_date>
+      <news:title>হ্যাকাররা অস্ত্র চালানোর দৌড়ে সম্প্রতি iOS দুর্বলতা আবিষ্কার করেছে, গবেষকরা বলছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-rese</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:02:05.389Z</news:publication_date>
+      <news:title>Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/reserves-projected-to-nearly-double-to-62-6b-by-2029</loc>
     <news:news>
       <news:publication>

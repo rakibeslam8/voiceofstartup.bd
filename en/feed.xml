@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:03:05 GMT</lastBuildDate>
+    <item>
+      <title>Trump hits refined copper imports with 15% tariff</title>
+      <link>https://www.voiceofstartup.bd/en/read/trump-hits-refined-copper-imports-with-15-tariff</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/trump-hits-refined-copper-imports-with-15-tariff</guid>
+      <pubDate>Thu, 31 Dec 2026 22:03:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Trump hits refined copper imports with 15% tariff</description>
+    </item>
+    <item>
+      <title>Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say</title>
+      <link>https://www.voiceofstartup.bd/en/read/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-rese</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-rese</guid>
+      <pubDate>Thu, 31 Dec 2026 22:02:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say</description>
+    </item>
     <item>
       <title>Reserves projected to nearly double to $62.6b by 2029</title>
       <link>https://www.voiceofstartup.bd/en/read/reserves-projected-to-nearly-double-to-62-6b-by-2029</link>
@@ -230,22 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 13:33:23 GMT</pubDate>
       <category>International Startups</category>
       <description>Applications are open until January 7, 2027, for the program run under the KOICA-supported Creative Bangladesh project.</description>
-    </item>
-    <item>
-      <title>Bangladesh&#39;s economic and business landscape: 10 developments to watch in 2027</title>
-      <link>https://www.voiceofstartup.bd/en/read/bangladesh-s-economic-and-business-landscape-10-developments-to-watch</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bangladesh-s-economic-and-business-landscape-10-developments-to-watch</guid>
-      <pubDate>Thu, 31 Dec 2026 13:31:26 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh&#39;s economy is going through a difficult period, from macroeconomic management to the banking sector, and from the investment climate to foreign trade. The difficulties began around three years ago amid the twin challenges of rising inflation and slowing GDP growth.</description>
-    </item>
-    <item>
-      <title>Chattogram Customs launches automated risk management system</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-mybkqv7rige</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mybkqv7rige</guid>
-      <pubDate>Thu, 31 Dec 2026 13:08:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>An AI-driven automated risk management system has gone live at Chattogram Customs House to ease trade, cut clearance time and costs, and detect revenue evasion and fraud.</description>
     </item>
   </channel>
 </rss>
