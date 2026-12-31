@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mybkqv7rige</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:08:00.139Z</news:publication_date>
+      <news:title>চট্টগ্রাম কাস্টমসে চালু হলো স্বয়ংক্রিয় ঝুঁকি ব্যবস্থাপনা পদ্ধতি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mybkqv7rige</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:08:00.139Z</news:publication_date>
+      <news:title>Automatic risk management system has been launched in Chattogram Customs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mybjoauf0sy</loc>
     <news:news>
       <news:publication>
@@ -4024,72 +4046,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T13:13:00.000Z</news:publication_date>
       <news:title>Chattogram&#39;s &#39;Zootopia&#39; is building a sustainable future with golden fibers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/all-umrah-and-saudi-travel-services-are-available-in-one-website</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:06:07.818Z</news:publication_date>
-      <news:title>এক ওয়েবসাইটেই পাওয়া যাচ্ছে ওমরাহ ও সৌদি ভ্রমণের সব সেবা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/all-umrah-and-saudi-travel-services-are-available-in-one-website</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:06:07.818Z</news:publication_date>
-      <news:title>Darbiya website brings Umrah and Saudi travel services together in Bangla</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/three-platforms-drive-fresh-digital-push-to-simplify-bangladesh-s-trad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:05:07.085Z</news:publication_date>
-      <news:title>বাণিজ্য সেবা সহজ করতে তিনটি নতুন ডিজিটাল প্ল্যাটফর্ম চালু</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/three-platforms-drive-fresh-digital-push-to-simplify-bangladesh-s-trad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:05:07.085Z</news:publication_date>
-      <news:title>Three platforms drive fresh digital push to simplify Bangladesh’s trade services</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/chattogram-customs-is-auctioning-perishable-goods-worth-tk-13-crore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:04:03.863Z</news:publication_date>
-      <news:title>১৩ কোটি টাকার পচনশীল পণ্য নিলামে তুলছে চট্টগ্রাম কাস্টমস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/chattogram-customs-is-auctioning-perishable-goods-worth-tk-13-crore</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:04:03.863Z</news:publication_date>
-      <news:title>Chattogram Customs to auction perishable goods worth Tk 13 crore</news:title>
     </news:news>
   </url>
 </urlset>

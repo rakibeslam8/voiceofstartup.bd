@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:08:00 GMT</lastBuildDate>
+    <item>
+      <title>Automatic risk management system has been launched in Chattogram Customs</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mybkqv7rige</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mybkqv7rige</guid>
+      <pubDate>Thu, 31 Dec 2026 13:08:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Automated...</description>
+    </item>
     <item>
       <title>Cuba is becoming economically dependent on the United States, why?</title>
       <link>https://www.voiceofstartup.bd/en/read/post-mybjoauf0sy</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 07:33:05 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>IT and software company Brain Station 23 PLC is set to list on the stock market&#39;s SME platform, raising Tk 5 crore through a qualified investor offer.</description>
-    </item>
-    <item>
-      <title>Anthropic to Retain Claude API Data for 30 Days</title>
-      <link>https://www.voiceofstartup.bd/en/read/cloud-users-data-will-be-stored-by-anthropic-but</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/cloud-users-data-will-be-stored-by-anthropic-but</guid>
-      <pubDate>Thu, 31 Dec 2026 07:32:09 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Anthropic, which had assured users it would not store their data, is changing its policy and will now retain data from businesses and developers using Claude for up to 30 days.</description>
     </item>
   </channel>
 </rss>
