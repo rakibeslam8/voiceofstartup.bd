@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mybr52vuzgi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:06:00.185Z</news:publication_date>
+      <news:title>এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mybr52vuzgi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:06:00.185Z</news:publication_date>
+      <news:title>The world&#39;s rich are wary of AI, interested in the stock market and gold</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-cuts-policy-rate-drops-credit-growth-targets</loc>
     <news:news>
       <news:publication>

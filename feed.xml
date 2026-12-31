@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:47:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:06:00 GMT</lastBuildDate>
+    <item>
+      <title>এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা</title>
+      <link>https://www.voiceofstartup.bd/read/post-mybr52vuzgi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mybr52vuzgi</guid>
+      <pubDate>Thu, 31 Dec 2026 16:06:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>২০২৭ সালে উন্নত অর্থনীতির শেয়ারবাজার, অবকাঠামো ও সোনায় বিনিয়োগ বাড়াতে চান বিশ্বের ধনীরা। এআইয়ে সতর্কতা ও প্রাইভেট ক্রেডিটে বিনিয়োগ কমানোর প্রবণতা রয়েছে।</description>
+    </item>
     <item>
       <title>নীতি সুদহার কমাল বাংলাদেশ ব্যাংক, বাদ দিল ঋণপ্রবাহের লক্ষ্যমাত্রা</title>
       <link>https://www.voiceofstartup.bd/read/bangladesh-bank-cuts-policy-rate-drops-credit-growth-targets</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 09:41:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>মূল্যস্ফীতি কিছুটা কমলেও সামনে আবার তা বাড়ার ঝুঁকি রয়েছে। এখনো কাটেনি অর্থনীতির দুর্বলতা। বিনিয়োগে ধীরগতি, ব্যবসায়িক আস্থার সংকট এবং বেসরকারি...</description>
-    </item>
-    <item>
-      <title>একটি ব্যাংক অবসায়নের সিদ্ধান্ত জানালেন গভর্নর</title>
-      <link>https://www.voiceofstartup.bd/read/post-mybddxmvt8s</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mybddxmvt8s</guid>
-      <pubDate>Thu, 31 Dec 2026 09:41:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশ ব্যাংকের ইতিহাসে নজিরবিহীন এক পদক্ষেপ হিসেবে একটি ব্যাংক অবসায়নের (লিকুইডেশন) সিদ্ধান্ত নেওয়া হয়েছে বলে জানিয়েছেন কেন্দ্রীয় ব্যাংকের গভর্নর...</description>
     </item>
   </channel>
 </rss>
