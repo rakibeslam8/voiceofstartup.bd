@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/prime-bank-clients-to-get-service-benefits-from-fortress-developments</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:11:04.272Z</news:publication_date>
+      <news:title>প্রাইম ব্যাংকের ক্লায়েন্টরা ফোর্টেস ডেভেলপমেন্ট থেকে পরিষেবার সুবিধা পাবেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/prime-bank-clients-to-get-service-benefits-from-fortress-developments</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:11:04.272Z</news:publication_date>
+      <news:title>Prime Bank clients to get service benefits from Fortress Developments</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/shwapno-s-prospects-brighten</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:10:09.795Z</news:publication_date>
+      <news:title>স্বপ্নের সম্ভাবনা উজ্জ্বল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shwapno-s-prospects-brighten</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:10:09.795Z</news:publication_date>
+      <news:title>Shwapno’s prospects brighten</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/china-s-factory-slump-persists-in-december-as-demand-sags</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:08:08.285Z</news:publication_date>
+      <news:title>চাহিদা কমে যাওয়ায় ডিসেম্বরে চীনের কারখানার মন্দা অব্যাহত রয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/china-s-factory-slump-persists-in-december-as-demand-sags</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:08:08.285Z</news:publication_date>
+      <news:title>China’s factory slump persists in December as demand sags</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/stocks-rebound-in-2026-as-daily-turnover-climbs-59</loc>
     <news:news>
       <news:publication>
