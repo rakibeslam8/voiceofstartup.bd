@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/pm-urges-exporters-to-diversify-products-markets-ahead-of-trade-fair</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:42:00.151Z</news:publication_date>
+      <news:title>প্রধানমন্ত্রী বাণিজ্য মেলা শুরুর আগে রপ্তানিকারীদের পণ্য, বাজারের বৈচিত্র্য আনার আহ্বান জানিয়েছেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/pm-urges-exporters-to-diversify-products-markets-ahead-of-trade-fair</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:42:00.151Z</news:publication_date>
+      <news:title>PM urges exporters to diversify products, markets ahead of trade fair</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mybq51aah8k</loc>
     <news:news>
       <news:publication>
