@@ -4092,48 +4092,4 @@
       <news:title>City Bank launches UnionPay SplendorPlus credit card</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/china-scoops-up-us-soybeans-nears-25m-tonne-purchase-target</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:37:24.233Z</news:publication_date>
-      <news:title>মার্কিন সয়াবিন কিনল চীন, ২ কোটি ৫০ লাখ টনের লক্ষ্যের কাছাকাছি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/china-scoops-up-us-soybeans-nears-25m-tonne-purchase-target</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:37:24.233Z</news:publication_date>
-      <news:title>China scoops up US soybeans, nears 25m-tonne purchase target</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/shafiul-azam-elected-bafeda-vice-chairman</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:36:19.689Z</news:publication_date>
-      <news:title>বাফেডার ভাইস চেয়ারম্যান নির্বাচিত হলেন শফিউল আজম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/shafiul-azam-elected-bafeda-vice-chairman</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:36:19.689Z</news:publication_date>
-      <news:title>Shafiul Azam elected BAFEDA vice-chairman</news:title>
-    </news:news>
-  </url>
 </urlset>
