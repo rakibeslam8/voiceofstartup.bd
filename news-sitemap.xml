@@ -4070,26 +4070,4 @@
       <news:title>Maheshkhali master plan targets creating 150,000 direct jobs</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-dat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:32:24.364Z</news:publication_date>
-      <news:title>প্রলয়ের সতর্কবার্তা ও ডেটা সেন্টারবিরোধী আন্দোলন সত্ত্বেও ২০২৬ সালে ছুটেছে এআই</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-dat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:32:24.364Z</news:publication_date>
-      <news:title>AI raced ahead in 2026 despite doomsday warnings and opposition to data centers</news:title>
-    </news:news>
-  </url>
 </urlset>
