@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-myb5qrmgpd0</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:04:00.185Z</news:publication_date>
+      <news:title>ছাব্বিশে ২৬</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-myb5qrmgpd0</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:04:00.185Z</news:publication_date>
+      <news:title>26 in twenty six</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/why-some-people-prefer-plastic-trees-over-real-ones</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:02:14.241Z</news:publication_date>
+      <news:title>কেউ কেউ আসল গাছের চেয়ে প্লাস্টিকের গাছ বেশি পছন্দ করেন কেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/why-some-people-prefer-plastic-trees-over-real-ones</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:02:14.241Z</news:publication_date>
+      <news:title>Why some people prefer plastic trees over real ones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-myb2kb0wri7</loc>
     <news:news>
       <news:publication>
@@ -3870,28 +3914,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T06:35:12.533Z</news:publication_date>
       <news:title>United Insurance holds insurance literacy seminar at UIU</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:03:05.855Z</news:publication_date>
-      <news:title>কিউবায় হামলায় নিরাপদ বিনিয়োগের চাহিদা বাড়ায় ডলার শক্তিশালী, ইয়েন দুর্বল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:03:05.855Z</news:publication_date>
-      <news:title>Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers</news:title>
     </news:news>
   </url>
 </urlset>
