@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-repays-150-for-every-100-in-foreign-loan-disbursements-in-j</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:49:00.269Z</news:publication_date>
+      <news:title>জুলাই-নভেম্বরে বিদেশি ঋণ ছাড়ের প্রতি ১০০ ডলারের বিপরীতে ১৫০ ডলার শোধ করেছে বাংলাদেশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-repays-150-for-every-100-in-foreign-loan-disbursements-in-j</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:49:00.269Z</news:publication_date>
+      <news:title>Bangladesh repays $150 for every $100 in foreign loan disbursements in Jul-Nov</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/padma-bank-will-close-bangladesh-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:49:00.269Z</news:publication_date>
+      <news:title>পদ্মা ব্যাংক বন্ধ হচ্ছে: বাংলাদেশ ব্যাংক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/padma-bank-will-close-bangladesh-bank</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:49:00.269Z</news:publication_date>
+      <news:title>Padma Bank will close: Bangladesh Bank</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mybfhulk9ep</loc>
     <news:news>
       <news:publication>
@@ -206,7 +250,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>দ্বিগুণ জ্বালানি আমদানি বিল চাপ দিচ্ছে টাকা, ডলারের মজুদের ওপর</news:title>
+      <news:title>জ্বালানি আমদানির ব্যয় দ্বিগুণ, চাপে টাকা ও ডলারের রিজার্ভ</news:title>
     </news:news>
   </url>
   <url>
