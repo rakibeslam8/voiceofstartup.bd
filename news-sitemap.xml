@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mybs7n4n4gn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:36:00.173Z</news:publication_date>
+      <news:title>খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে বিইউবিটিতে দোয়া মাহফিল অনুষ্ঠিত</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mybs7n4n4gn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:36:00.173Z</news:publication_date>
+      <news:title>A doa mahfil was held at BUBT on the occasion of Khaleda Zia&#39;s death anniversary</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/smartphone-innovations-that-stood-out-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:36:00.173Z</news:publication_date>
+      <news:title>স্মার্টফোনের উদ্ভাবন যা ২০২৬ সালে দাঁড়িয়েছিল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/smartphone-innovations-that-stood-out-in-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:36:00.173Z</news:publication_date>
+      <news:title>Smartphone innovations that stood out in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mybr52vuzgi</loc>
     <news:news>
       <news:publication>
