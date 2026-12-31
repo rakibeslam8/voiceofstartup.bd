@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mybnxbg5gg9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:37:00.133Z</news:publication_date>
+      <news:title>বন্ধ হচ্ছে পদ্মা ব্যাংক, জানুয়ারির মধ্যে টাকা ফেরত পাবেন ৮৯% আমানতকারী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mybnxbg5gg9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:37:00.133Z</news:publication_date>
+      <news:title>Padma Bank is closing, 89% depositors will get their money back by January</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mybn158dxpd</loc>
     <news:news>
       <news:publication>
