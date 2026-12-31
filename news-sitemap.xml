@@ -4048,26 +4048,4 @@
       <news:title>Bangladesh Bank to set up Tk 1,500 crore refinance fund for tea industry</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/transaction-settlement-disrupted-due-to-technical-issues-dse-regrets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:03:06.713Z</news:publication_date>
-      <news:title>কারিগরি সমস্যায় লেনদেন নিষ্পত্তিতে বিঘ্ন, ডিএসইর দুঃখ প্রকাশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/transaction-settlement-disrupted-due-to-technical-issues-dse-regrets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:03:06.713Z</news:publication_date>
-      <news:title>DSE apologises after technical glitch disrupts trade settlement</news:title>
-    </news:news>
-  </url>
 </urlset>
