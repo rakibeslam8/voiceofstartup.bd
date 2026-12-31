@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/economic-recovery-to-remain-fragile-warns-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
+      <news:title>অর্থনৈতিক পুনরুদ্ধার ভঙ্গুর থাকবে, বিবি সতর্ক করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/economic-recovery-to-remain-fragile-warns-bb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
+      <news:title>Economic recovery to remain fragile, warns BB</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/policy-rate-cut-fails-to-boost-private-credit-growth-lending-rate-rema</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
+      <news:title>পলিসি রেট কাট ব্যক্তিগত ঋণের বৃদ্ধি বাড়াতে ব্যর্থ, ঋণের হার ১১.৭১% এ রয়ে গেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/policy-rate-cut-fails-to-boost-private-credit-growth-lending-rate-rema</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
+      <news:title>Policy rate cut fails to boost private credit growth, lending rate remains at 11.71%</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/doubled-fuel-import-bill-piles-pressure-on-taka-dollar-reserves</loc>
     <news:news>
       <news:publication>
@@ -4002,28 +4046,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T09:32:16.038Z</news:publication_date>
       <news:title>Behind the growth figures, garment industry faces pressure on many fronts all year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/new-recruitment-circular-in-forest-department-will-take-345-people</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:03:08.203Z</news:publication_date>
-      <news:title>বন অধিদপ্তরে নতুন নিয়োগ বিজ্ঞপ্তি, নেবে ৩৪৫ জন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/new-recruitment-circular-in-forest-department-will-take-345-people</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:03:08.203Z</news:publication_date>
-      <news:title>Forest Department to recruit 345 staff in new job circular</news:title>
     </news:news>
   </url>
 </urlset>
