@@ -3982,26 +3982,4 @@
       <news:title>Sara Ali Khan Buys Her First Home; Take a Look Inside</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bank-asia-will-hire-for-the-post-of-internal-auditor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T03:32:04.412Z</news:publication_date>
-      <news:title>ইন্টারনাল অডিটর পদে নিয়োগ দেবে ব্যাংক এশিয়া</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bank-asia-will-hire-for-the-post-of-internal-auditor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T03:32:04.412Z</news:publication_date>
-      <news:title>Bank Asia Invites Applications for Internal Auditor Posts</news:title>
-    </news:news>
-  </url>
 </urlset>
