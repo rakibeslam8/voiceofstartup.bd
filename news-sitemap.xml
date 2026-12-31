@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mybjoauf0sy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:38:00.136Z</news:publication_date>
+      <news:title>যুক্তরাষ্ট্রের ওপর অর্থনৈতিকভাবে নির্ভরশীল হয়ে পড়ছে কিউবা, কেন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mybjoauf0sy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:38:00.136Z</news:publication_date>
+      <news:title>Cuba is becoming economically dependent on the United States, why?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/cigarette-sales-above-mrp-could-cost-govt-tk5-511cr-in-taxes-study</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:38:00.136Z</news:publication_date>
+      <news:title>এমআরপির বেশি সিগারেট বিক্রি করলে সরকারকে ট্যাক্সে ৫,৫১১ কোটি টাকা খরচ হতে পারে: সমীক্ষা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/cigarette-sales-above-mrp-could-cost-govt-tk5-511cr-in-taxes-study</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:38:00.136Z</news:publication_date>
+      <news:title>Cigarette sales above MRP could cost govt Tk5,511cr in taxes: Study</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mybjn1k6rr8</loc>
     <news:news>
       <news:publication>
@@ -4090,28 +4134,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T13:02:06.138Z</news:publication_date>
       <news:title>Maheshkhali master plan targets 150,000 direct jobs across four sectors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/best-holdings-declares-2-5-cash-dividend-for-fy-2025-26</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:37:20.307Z</news:publication_date>
-      <news:title>২০২৫-২৬ অর্থবছরের জন্য ২.৫% নগদ লভ্যাংশ ঘোষণা বেস্ট হোল্ডিংসের</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/best-holdings-declares-2-5-cash-dividend-for-fy-2025-26</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:37:20.307Z</news:publication_date>
-      <news:title>Best Holdings declares 2.5% cash dividend for FY 2025–26</news:title>
     </news:news>
   </url>
 </urlset>
