@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:02:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:05:08 GMT</lastBuildDate>
+    <item>
+      <title>দৈনিক টার্নওভার ৫৯% বেড়ে যাওয়ায় ২০২৬ সালে স্টক রিবাউন্ড</title>
+      <link>https://www.voiceofstartup.bd/read/stocks-rebound-in-2026-as-daily-turnover-climbs-59</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/stocks-rebound-in-2026-as-daily-turnover-climbs-59</guid>
+      <pubDate>Thu, 31 Dec 2026 20:05:08 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>দেশের স্টক মার্কেট ২০২৬ সালে একটি উল্লেখযোগ্য পুনরুদ্ধার প্রত্যক্ষ করেছে, প্রতিদিনের গড় টার্নওভার প্রায় ৫৯ শতাংশ বৃদ্ধি পেয়েছে, যা রাজনৈতিক স্থিতিশীলতা, নীতির ধারাবাহিকতা এবং অর্থনৈতিক সংস্কারের প্রত্যাশার মধ্যে বর্ধিত বাণিজ্য কার্যকলাপ এবং বিনিয়োগকারীদের আস্থার উন্নতিকে প্রতিফলিত করে।</description>
+    </item>
     <item>
       <title>কার্ড-টু-এমএফএস নিরাপত্তা জোরদার করতে ব্যাঙ্কগুলি আরও সময় পায়</title>
       <link>https://www.voiceofstartup.bd/read/banks-get-more-time-to-strengthen-card-to-mfs-security</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 11:39:00 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>‘ব্ল্যাক ইজ দ্য লুক, গোল্ডেন ইজ দ্য মুড’ শিরোনামে সামাজিক মাধ্যমে বেশ কিছু ছবি শেয়ার করেছেন সাফা কবির। চলুন দেখে নিই ছবিগুলো।</description>
-    </item>
-    <item>
-      <title>যুদ্ধ, হ্যাকিং ও এআই প্রতিযোগিতা: ২০২৭ সালের শীর্ষ ঝুঁকি দেখছেন বিনিয়োগকারীরা</title>
-      <link>https://www.voiceofstartup.bd/read/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchl</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchl</guid>
-      <pubDate>Thu, 31 Dec 2026 11:34:07 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>যুদ্ধ, সাইবার হামলা, এআইসংশ্লিষ্ট ধাক্কা কিংবা অপ্রত্যাশিত কোনো ঘটনা বাজারকে এলোমেলো করে দিতে পারে—এমন আশঙ্কা নিয়েই ২০২৭ সালের দিকে তাকিয়ে আছেন বিনিয়োগকারীরা।</description>
     </item>
   </channel>
 </rss>
