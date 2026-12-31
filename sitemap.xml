@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/technology-ai</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -143,6 +143,26 @@
     <loc>https://www.voiceofstartup.bd/editorial-policy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2026/12/myax3j3tos4d.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2026/12/myax3j3tos4d.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/read/invest-bangladesh-confirms-over-670m-in-fdi-as-pipeline-tops-2b</loc>
@@ -42167,8 +42187,14 @@
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/edition/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/edition/2026-12-31</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>

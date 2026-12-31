@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:32:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:01:27 GMT</lastBuildDate>
+    <item>
+      <title>২০২৬ সালেই শেষ হচ্ছে যেসব পরিচিত জিনিসের যুগ</title>
+      <link>https://www.voiceofstartup.bd/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-era-of-familiar-things-is-coming-to-an-end-in-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 02:01:27 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>কোনোটির সঙ্গে জড়িয়ে আছে শৈশবের স্মৃতি, কোনোটি বদলে দিয়েছিল মানুষের জীবনযাপন। বিদায়ী বছরের সঙ্গে বিদায় নিচ্ছে সেগুলোও।</description>
+    </item>
     <item>
       <title>৬৭০ মিলিয়ন ডলারের বেশি এফডিআই নিশ্চিত করেছে ইনভেস্ট বাংলাদেশ, পাইপলাইনে ২ বিলিয়ন ডলার ছাড়িয়েছে</title>
       <link>https://www.voiceofstartup.bd/read/invest-bangladesh-confirms-over-670m-in-fdi-as-pipeline-tops-2b</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 30 Dec 2026 14:34:16 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>নকল ও ভেজাল পণ্যের উৎস শনাক্ত, অবৈধ সরবরাহব্যবস্থা চিহ্নিত এবং গোয়েন্দা তথ্যের ভিত্তিতে অভিযান পরিচালনার জন্য বিশেষায়িত শাখা গঠন করছে বিএসটিআই।</description>
-    </item>
-    <item>
-      <title>দেশের প্রথম সুকুকের মেয়াদ পূর্ণ হলো, বন্ডের টাকায় বিভিন্ন স্কুলের ৩৭ হাজার শ্রেণিকক্ষ নির্মাণ</title>
-      <link>https://www.voiceofstartup.bd/read/the-country-s-first-sukuk-period-has-been-completed-the-construction-o</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-country-s-first-sukuk-period-has-been-completed-the-construction-o</guid>
-      <pubDate>Wed, 30 Dec 2026 14:33:05 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>২০২১ সালের ৩০ ডিসেম্বর সরকারি প্রাথমিক বিদ্যালয়ের অবকাঠামো উন্নয়নে পাঁচ হাজার কোটি টাকার সুকুক ইস্যু করা হয়েছিল।</description>
     </item>
   </channel>
 </rss>
