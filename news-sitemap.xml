@@ -3256,48 +3256,4 @@
       <news:title>Meta abandons challenge to €25mn Italian election data fine</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bangladesh-bank-sells-another-125mn-to-banks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:11:00.334Z</news:publication_date>
-      <news:title>ব্যাংকগুলোর কাছে আরও ১২ কোটি ৫০ লাখ ডলার বিক্রি করল বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-bank-sells-another-125mn-to-banks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:11:00.334Z</news:publication_date>
-      <news:title>Bangladesh Bank sells another $125mn to banks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:11:00.334Z</news:publication_date>
-      <news:title>বছরশেষে সাইবার হামলার ঢেউ, নিরাপত্তা জোরদার করছে ব্যাংকগুলো</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:11:00.334Z</news:publication_date>
-      <news:title>Banks tighten cyber defences amid wave of year-end attacks</news:title>
-    </news:news>
-  </url>
 </urlset>
