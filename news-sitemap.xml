@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/binance-wallet-suspends-crypto-relay-services-after-security-incident</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:05:00.400Z</news:publication_date>
+      <news:title>বিনান্স ওয়ালেট নিরাপত্তা ঘটনার পর ক্রিপ্টো রিলে পরিষেবা স্থগিত করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/binance-wallet-suspends-crypto-relay-services-after-security-incident</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:05:00.400Z</news:publication_date>
+      <news:title>Binance Wallet suspends crypto relay services after security incident</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-myd4fsfgth9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:05:00.400Z</news:publication_date>
+      <news:title>চট্টগ্রাম বন্দর দিয়ে কনটেইনার পরিবহন বেড়েছে ৩ শতাংশ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-myd4fsfgth9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:05:00.400Z</news:publication_date>
+      <news:title>Container transport through Chattogram Port has increased by 3 percent</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-myd3d79livw</loc>
     <news:news>
       <news:publication>
@@ -3606,72 +3650,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T15:32:05.835Z</news:publication_date>
       <news:title>AI agents become more capable in 2026, raising concerns over security and human control</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/taka-loses-2-6-against-dollar-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:04:04.558Z</news:publication_date>
-      <news:title>২০২৬ সালে ডলারের বিপরীতে টাকার মান কমেছে ২.৬ শতাংশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/taka-loses-2-6-against-dollar-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:04:04.558Z</news:publication_date>
-      <news:title>Taka loses 2.6% against dollar in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/5-diseases-discussed-in-the-health-sector-of-the-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:03:06.291Z</news:publication_date>
-      <news:title>দেশের স্বাস্থ্য খাতে আলোচিত ৫ রোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/5-diseases-discussed-in-the-health-sector-of-the-country</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:03:06.291Z</news:publication_date>
-      <news:title>Five diseases that dominated Bangladesh&#39;s health sector in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/what-is-the-wage-for-any-grade-of-garment-workers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:02:08.852Z</news:publication_date>
-      <news:title>পোশাক শ্রমিকদের কোন গ্রেডে কত মজুরি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/what-is-the-wage-for-any-grade-of-garment-workers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:02:08.852Z</news:publication_date>
-      <news:title>New garment worker wages: what each grade will earn</news:title>
     </news:news>
   </url>
 </urlset>

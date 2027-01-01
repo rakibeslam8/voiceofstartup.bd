@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:36:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:05:00 GMT</lastBuildDate>
+    <item>
+      <title>বিনান্স ওয়ালেট নিরাপত্তা ঘটনার পর ক্রিপ্টো রিলে পরিষেবা স্থগিত করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/binance-wallet-suspends-crypto-relay-services-after-security-incident</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/binance-wallet-suspends-crypto-relay-services-after-security-incident</guid>
+      <pubDate>Fri, 01 Jan 2027 15:05:00 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>Binance Wallet এর ক্রস-চেইন ব্রিজ পরিষেবা রিলে দ্বারা প্রদত্ত রুট স্থগিত করেছে এবং প্রভাবিত চুক্তিগুলিকে কালো তালিকাভুক্ত করেছে, ব্যবহারকারীদের তাদের নতুন অনুমোদন দেওয়া থেকে বাধা দিচ্ছে৷</description>
+    </item>
+    <item>
+      <title>চট্টগ্রাম বন্দর দিয়ে কনটেইনার পরিবহন বেড়েছে ৩ শতাংশ</title>
+      <link>https://www.voiceofstartup.bd/read/post-myd4fsfgth9</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-myd4fsfgth9</guid>
+      <pubDate>Fri, 01 Jan 2027 15:05:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিদায়ী ২০২৬ সালে চট্টগ্রাম বন্দর দিয়ে কনটেইনারের পাশাপাশি পণ্য পরিবহনও বেড়েছে। এ ছাড়া রাজস্ব আয় বেড়েছে প্রায় সাড়ে ৩৮ শতাংশ।</description>
+    </item>
     <item>
       <title>মূল্যস্ফীতি স্বস্তিদায়ক পর্যায়ে নেমে আসুক</title>
       <link>https://www.voiceofstartup.bd/read/post-myd3d79livw</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 06:10:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>নতুন বছরের শুরুতে ব্যবসায়ী নেতারা তিনটি সমস্যার কথা বলছেন, যেগুলোর সমাধান ছাড়া অর্থনীতি ঘুরে দাঁড়াবে না: আইনশৃঙ্খলা, জ্বালানি সরবরাহ ও ব্যাংকিং খাত।</description>
-    </item>
-    <item>
-      <title>২০২৭ সালে করতে পারেন এই ২৭ কাজ</title>
-      <link>https://www.voiceofstartup.bd/read/post-mycl5eeea38</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mycl5eeea38</guid>
-      <pubDate>Fri, 01 Jan 2027 06:05:00 GMT</pubDate>
-      <category>লাইফস্টাইল</category>
-      <description>নতুন বছরের লক্ষ্য মানেই পেশাগত উন্নতি কিংবা আর্থিক সাফল্য নয়। নিজের জন্য, প্রিয়জনের জন্য আর নতুন কিছু করার আনন্দেও থাকুক কিছু পরিকল্পনা।</description>
-    </item>
-    <item>
-      <title>মানুষের সম্ভাবনা নিয়ে নতুন ভাবনা</title>
-      <link>https://www.voiceofstartup.bd/read/post-mycl6nrqk58</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mycl6nrqk58</guid>
-      <pubDate>Fri, 01 Jan 2027 06:05:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>কৃত্রিম বুদ্ধিমত্তা</description>
     </item>
   </channel>
 </rss>
