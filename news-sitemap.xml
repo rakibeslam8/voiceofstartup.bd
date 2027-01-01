@@ -3740,26 +3740,4 @@
       <news:title>Country&#39;s first sukuk matures, funding 37,000 school classrooms</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/chatgpt-will-make-the-app-of-choice-on-the-iphone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T14:32:07.649Z</news:publication_date>
-      <news:title>আইফোনে পছন্দের অ্যাপ তৈরি করে দেবে চ্যাটজিপিটি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/chatgpt-will-make-the-app-of-choice-on-the-iphone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T14:32:07.649Z</news:publication_date>
-      <news:title>OpenAI lets users build iPhone apps with ChatGPT</news:title>
-    </news:news>
-  </url>
 </urlset>
