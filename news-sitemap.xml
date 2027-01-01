@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T04:37:00.405Z</news:publication_date>
+      <news:title>কিছু অনুগত Gucci গ্রাহকরা ব্র্যান্ড এড়িয়ে চলেন কারণ কোম্পানিটি সিইওর পাশে থাকে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T04:37:00.405Z</news:publication_date>
+      <news:title>Some loyal Gucci customers shun brand as company stands by CEO</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mychxln68c4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T04:37:00.405Z</news:publication_date>
+      <news:title>২০২৭ সালে নতুন যেসব মডেলের আইফোন আনতে পারে অ্যাপল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mychxln68c4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T04:37:00.405Z</news:publication_date>
+      <news:title>Apple may bring new iPhone models in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beatin</loc>
     <news:news>
       <news:publication>
