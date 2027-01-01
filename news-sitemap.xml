@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mycsnf52wl7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:35:00.915Z</news:publication_date>
+      <news:title>সম্ভাবনার দুয়ারে ওষুধশিল্প, দরকার পাঁচ পদক্ষেপ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mycsnf52wl7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:35:00.915Z</news:publication_date>
+      <news:title>Pharmaceutical industry at the door of possibilities, need five steps</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mycsons3l7x</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:35:00.915Z</news:publication_date>
+      <news:title>বিলুপ্ত মানবপ্রজাতি হোমো নালেডির নতুন তথ্য</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mycsons3l7x</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:35:00.915Z</news:publication_date>
+      <news:title>New information on the extinct hominin Homo naledi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mycrkuc349i</loc>
     <news:news>
       <news:publication>
@@ -4134,50 +4178,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T10:04:05.740Z</news:publication_date>
       <news:title>Govt cuts Manpura solar plant tariff by Tk 3.79 per unit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/in-principle-approval-for-construction-of-second-bridge-on-kaliganga-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:35:05.117Z</news:publication_date>
-      <news:title>কালীগঙ্গা ও মেঘনায় দ্বিতীয় সেতু নির্মাণে নীতিগত অনুমোদন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/in-principle-approval-for-construction-of-second-bridge-on-kaliganga-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:35:05.117Z</news:publication_date>
-      <news:title>Govt gives in-principle nod to second bridges over Kaliganga and Meghna</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/year-end-cyber-attack-amid-efforts-to-deal-with-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:34:10.210Z</news:publication_date>
-      <news:title>সংকট সামালের চেষ্টার মধ্যে বছর শেষে সাইবার হামলা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/year-end-cyber-attack-amid-efforts-to-deal-with-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:34:10.210Z</news:publication_date>
-      <news:title>Year-end cyber attack hits banks already struggling to contain crisis</news:title>
     </news:news>
   </url>
 </urlset>
