@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:05:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:34:00 GMT</lastBuildDate>
+    <item>
+      <title>২০২৬ সালের ১২টি গ্যাজেট যা প্রযুক্তি কোন দিকে যাচ্ছে তার একটি আভাস দেয়</title>
+      <link>https://www.voiceofstartup.bd/read/12-gadgets-of-2026-that-offered-a-glimpse-of-where-technology-is-headi</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/12-gadgets-of-2026-that-offered-a-glimpse-of-where-technology-is-headi</guid>
+      <pubDate>Fri, 01 Jan 2027 03:34:00 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>২০২৬ সালের ১২টি গ্যাজেট যা প্রযুক্তি কোন দিকে যাচ্ছে তার একটি আভাস দেয়</description>
+    </item>
     <item>
       <title>২০২৭ হোক ঘুরে দাঁড়ানোর বছর</title>
       <link>https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 15:39:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বিদেশি বিনিয়োগ আকর্ষণে ২০২৬ সালে বড় সাফল্যের দাবি করেছে ইনভেস্ট বাংলাদেশ। সংস্থাটির হিসাবে, এ বছর দেশে ৫০...</description>
-    </item>
-    <item>
-      <title>বন্ধ হচ্ছে পদ্মা ব্যাংক, জানুয়ারির মধ্যে টাকা ফেরত পাবেন ৮৯% আমানতকারী</title>
-      <link>https://www.voiceofstartup.bd/read/post-mybnxbg5gg9</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mybnxbg5gg9</guid>
-      <pubDate>Thu, 31 Dec 2026 14:37:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>আজ সন্ধ্যায় বাংলাদেশ ব্যাংকের এক বিজ্ঞপ্তিতে জানানো হয়, আগামী ৩ জানুয়ারি ব্যক্তিশ্রেণির আমানতকারীদের দুই লাখ টাকা পর্যন্ত আমানত ফেরত দেওয়ার কাজ শুরু হবে।</description>
     </item>
   </channel>
 </rss>
