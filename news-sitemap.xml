@@ -3608,26 +3608,4 @@
       <news:title>UCB chair, associates plan to buy 19.65cr shares worth Tk179cr</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-purchase-committee-did-not-approve-the-proposal-to-purchase-sugar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:02:09.248Z</news:publication_date>
-      <news:title>চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-purchase-committee-did-not-approve-the-proposal-to-purchase-sugar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:02:09.248Z</news:publication_date>
-      <news:title>Procurement committee turns down proposals to buy sugar, oil and lentils</news:title>
-    </news:news>
-  </url>
 </urlset>
