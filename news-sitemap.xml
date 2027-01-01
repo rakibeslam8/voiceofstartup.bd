@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/is-doctor-s-shoe-really-good-for-feet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:03:12.433Z</news:publication_date>
+      <news:title>ডক্টরস শু কি সত্যিই পায়ের জন্য ভালো</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/is-doctor-s-shoe-really-good-for-feet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:03:12.433Z</news:publication_date>
+      <news:title>Is Doctor&#39;s Shoe really good for feet?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/trump-bans-the-import-of-chinese-cars</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:02:08.851Z</news:publication_date>
+      <news:title>চীনা গাড়ি আমদানি নিষিদ্ধ করলেন ট্রাম্প</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/trump-bans-the-import-of-chinese-cars</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:02:08.851Z</news:publication_date>
+      <news:title>Trump bans the import of Chinese cars</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ai-technology-introduced-at-chattogram-customs-to-detect-fraud-and-tax</loc>
     <news:news>
       <news:publication>
@@ -3826,50 +3870,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T13:04:04.959Z</news:publication_date>
       <news:title>BSTI to make lithium-ion batteries and rice cookers subject to mandatory certification</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/government-employees-hospital-s-o-t-nursing-written-examination-schedu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:03:06.971Z</news:publication_date>
-      <news:title>সরকারি কর্মচারী হাসপাতালের ‘ও.টি. নার্সে’র লিখিত পরীক্ষার সময়সূচি প্রকাশ, দেখুন নির্দেশনা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/government-employees-hospital-s-o-t-nursing-written-examination-schedu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:03:06.971Z</news:publication_date>
-      <news:title>Government Employees Hospital announces written test schedule for OT nurse recruitment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/oral-examination-for-the-post-of-senior-health-education-officer-on-ja</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:02:10.242Z</news:publication_date>
-      <news:title>সিনিয়র স্বাস্থ্যশিক্ষা অফিসার পদের মৌখিক পরীক্ষা ১৪ জানুয়ারি, ২১৬ জনের প্রার্থিতা বাতিল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/oral-examination-for-the-post-of-senior-health-education-officer-on-ja</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:02:10.242Z</news:publication_date>
-      <news:title>Oral test for Senior Health Education Officer on 14 January; 216 candidates disqualified</news:title>
     </news:news>
   </url>
 </urlset>
