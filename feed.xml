@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:33:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:33:12 GMT</lastBuildDate>
+    <item>
+      <title>জালিয়াতি ও রাজস্ব ফাঁকি সনাক্তে চট্টগ্রাম কাস্টমসে এআই প্রযুক্তি চালু</title>
+      <link>https://www.voiceofstartup.bd/read/ai-technology-introduced-at-chattogram-customs-to-detect-fraud-and-tax</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ai-technology-introduced-at-chattogram-customs-to-detect-fraud-and-tax</guid>
+      <pubDate>Fri, 01 Jan 2027 12:33:12 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>আমদানি ও রপ্তানি পণ্যের জালিয়াতি, কম মূল্য ঘোষণা এবং ভুল শ্রেণিবিন্যাসের মাধ্যমে রাজস্ব ফাঁকি শনাক্ত করতে কৃত্রিম বুদ্ধিমত্তা (এআই) প্রযুক্তি...</description>
+    </item>
+    <item>
+      <title>অস্ত্রোপচারের পর ত্বকের উঁচু দাগ কি বিপজ্জনক, সমাধান কী</title>
+      <link>https://www.voiceofstartup.bd/read/are-raised-scars-on-the-skin-after-surgery-dangerous-what-is-the-solut</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/are-raised-scars-on-the-skin-after-surgery-dangerous-what-is-the-solut</guid>
+      <pubDate>Fri, 01 Jan 2027 12:32:13 GMT</pubDate>
+      <category>লাইফস্টাইল</category>
+      <description>অস্ত্রোপচারের ক্ষত থেকে তৈরি হওয়া লালচে, উঁচু দাগকে বলে কেলয়েড বা হাইপারট্রফিক স্কার। এই দাগকে অনেকেই ধারণ ক্ষতচিহ্ন ভেবে অবহেলা করেন।</description>
+    </item>
     <item>
       <title>রেকর্ড ৩৫ লাখ টিইইউ হ্যান্ডলিং চট্টগ্রাম বন্দরে, রাজস্ব উদ্বৃত্ত বেড়েছে ৬৭%</title>
       <link>https://www.voiceofstartup.bd/read/ctg-port-handles-record-3-5m-teus-as-revenue-surplus-jumps-67</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 04:37:00 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>২০২৭ সালের শুরুতেই বাজারে আসতে পারে আইফোন ১৮ ও আইফোন ১৮ই। তুলনামূলক কম দামের এই দুটি মডেল ঘিরে ইতিমধ্যে বিভিন্ন তথ্য প্রকাশিত হয়েছে।</description>
-    </item>
-    <item>
-      <title>২০২৬ সালে পণ্যগুলির মধ্যে তেলের শীর্ষ লাভকারী, মূল্যবান ধাতুগুলি মারধর করে৷</title>
-      <link>https://www.voiceofstartup.bd/read/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beatin</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beatin</guid>
-      <pubDate>Fri, 01 Jan 2027 04:08:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>২০২৬ সালে পণ্যগুলির মধ্যে তেলের শীর্ষ লাভকারী, মূল্যবান ধাতুগুলি মারধর করে৷</description>
-    </item>
-    <item>
-      <title>গুচি-মালিক কেরিং ২০২৫ সালে ১৫৭,০০০ ব্যাগ, কয়েক মিলিয়ন মূল্যের জুতা বাতিল করেছিলেন</title>
-      <link>https://www.voiceofstartup.bd/read/gucci-owner-kering-discarded-157-000-bags-shoes-worth-tens-of-millions</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/gucci-owner-kering-discarded-157-000-bags-shoes-worth-tens-of-millions</guid>
-      <pubDate>Fri, 01 Jan 2027 04:08:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>গুচি-মালিক কেরিং ২০২৫ সালে ১৫৭,০০০ ব্যাগ, কয়েক মিলিয়ন মূল্যের জুতা বাতিল করেছিলেন</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ai-technology-introduced-at-chattogram-customs-to-detect-fraud-and-tax</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:33:12.958Z</news:publication_date>
+      <news:title>জালিয়াতি ও রাজস্ব ফাঁকি সনাক্তে চট্টগ্রাম কাস্টমসে এআই প্রযুক্তি চালু</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ai-technology-introduced-at-chattogram-customs-to-detect-fraud-and-tax</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:33:12.958Z</news:publication_date>
+      <news:title>AI technology introduced at Chattogram Customs to detect fraud and tax evasion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/are-raised-scars-on-the-skin-after-surgery-dangerous-what-is-the-solut</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:32:13.633Z</news:publication_date>
+      <news:title>অস্ত্রোপচারের পর ত্বকের উঁচু দাগ কি বিপজ্জনক, সমাধান কী</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/are-raised-scars-on-the-skin-after-surgery-dangerous-what-is-the-solut</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:32:13.633Z</news:publication_date>
+      <news:title>Are raised scars on the skin after surgery dangerous? What is the solution?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ctg-port-handles-record-3-5m-teus-as-revenue-surplus-jumps-67</loc>
     <news:news>
       <news:publication>
@@ -3870,50 +3914,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T12:36:08.214Z</news:publication_date>
       <news:title>Merging lower and middle cigarette price tiers could bring in Tk 11,500 crore in revenue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/meta-faces-billions-in-penalties-over-privacy-and-teen-safety-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:34:05.111Z</news:publication_date>
-      <news:title>গোপনীয়তা ও কিশোর সুরক্ষা ইস্যুতে ২০২৬ সালে মেটার সামনে বিলিয়ন ডলারের জরিমানার ঝুঁকি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/meta-faces-billions-in-penalties-over-privacy-and-teen-safety-in-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:34:05.111Z</news:publication_date>
-      <news:title>Meta faces billions in penalties over privacy and teen safety in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/govt-repays-tk-5-000-crore-as-first-sukuk-matures</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:32:05.193Z</news:publication_date>
-      <news:title>প্রথম সুকুকের মেয়াদ শেষে ৫ হাজার কোটি টাকা পরিশোধ করল সরকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/govt-repays-tk-5-000-crore-as-first-sukuk-matures</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:32:05.193Z</news:publication_date>
-      <news:title>Govt repays Tk 5,000 crore as first sukuk matures</news:title>
     </news:news>
   </url>
 </urlset>
