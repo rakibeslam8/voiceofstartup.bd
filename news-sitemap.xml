@@ -3630,26 +3630,4 @@
       <news:title>Procurement committee turns down proposals to buy sugar, oil and lentils</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ai-agents-become-more-capable-in-2026-raising-concerns-over-security-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:32:05.835Z</news:publication_date>
-      <news:title>২০২৬ সালে এআই এজেন্টের সক্ষমতা বেড়েছে, নিরাপত্তা ও মানুষের নিয়ন্ত্রণ নিয়ে বাড়ছে উদ্বেগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ai-agents-become-more-capable-in-2026-raising-concerns-over-security-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:32:05.835Z</news:publication_date>
-      <news:title>AI agents become more capable in 2026, raising concerns over security and human control</news:title>
-    </news:news>
-  </url>
 </urlset>
