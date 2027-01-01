@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:35:00 GMT</lastBuildDate>
+    <item>
+      <title>US chip curbs on China set to become law, risking renewed trade tensions</title>
+      <link>https://www.voiceofstartup.bd/en/read/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tension</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tension</guid>
+      <pubDate>Fri, 01 Jan 2027 19:35:00 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>US chip curbs on China set to become law, risking renewed trade tensions</description>
+    </item>
     <item>
       <title>Anthropic to audit data practices, vendor ties after privacy incidents</title>
       <link>https://www.voiceofstartup.bd/en/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 07:08:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bangladesh can lift goods exports from $48 billion towards $100 billion by building on its garment strength, entering new sectors and markets, and backing them with investment, trade deals and coordinated policy.</description>
-    </item>
-    <item>
-      <title>Swift Claims Settlement Is Key to Restoring Trust in Insurance</title>
-      <link>https://www.voiceofstartup.bd/en/read/swift-settlement-of-claims-is-essential-to-restore-confidence-in-insur</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/swift-settlement-of-claims-is-essential-to-restore-confidence-in-insur</guid>
-      <pubDate>Fri, 01 Jan 2027 07:03:22 GMT</pubDate>
-      <category>Interviews &amp; Opinion</category>
-      <description>The insurance sector faces a crisis of confidence, unhealthy competition and questions over financial strength. Pragati Insurance Chairman Syed M. Altaf Hossain speaks to Fakhrul Islam on the sector&#39;s problems and prospects.</description>
     </item>
   </channel>
 </rss>

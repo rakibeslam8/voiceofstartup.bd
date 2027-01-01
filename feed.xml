@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:35:00 GMT</lastBuildDate>
+    <item>
+      <title>চীনের উপর মার্কিন চিপ নিষেধাজ্ঞা আইনে পরিণত হতে চলেছে, যা নতুন করে বাণিজ্য উত্তেজনার ঝুঁকিতে রয়েছে</title>
+      <link>https://www.voiceofstartup.bd/read/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tension</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tension</guid>
+      <pubDate>Fri, 01 Jan 2027 19:35:00 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>চীনের উপর মার্কিন চিপ নিষেধাজ্ঞা আইনে পরিণত হতে চলেছে, যা নতুন করে বাণিজ্য উত্তেজনার ঝুঁকিতে রয়েছে</description>
+    </item>
     <item>
       <title>নৃতাত্ত্বিক তথ্য অভ্যাস অডিট, গোপনীয়তা ঘটনা পরে বিক্রেতা বন্ধন</title>
       <link>https://www.voiceofstartup.bd/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 07:08:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>রপ্তানি খাত</description>
-    </item>
-    <item>
-      <title>বিমায় আস্থা ফেরাতে দ্রুত দাবি নিষ্পত্তি জরুরি</title>
-      <link>https://www.voiceofstartup.bd/read/swift-settlement-of-claims-is-essential-to-restore-confidence-in-insur</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/swift-settlement-of-claims-is-essential-to-restore-confidence-in-insur</guid>
-      <pubDate>Fri, 01 Jan 2027 07:03:22 GMT</pubDate>
-      <category>সাক্ষাৎকার ও মতামত</category>
-      <description>দেশের বিমা খাতে আস্থার সংকট, অসুস্থ প্রতিযোগিতা ও আর্থিক সক্ষমতা নিয়ে নানা প্রশ্ন রয়েছে। এসব চ্যালেঞ্জের মধ্যেও সাধারণ বিমা খাতে নিজেদের অবস্থান ধরে রেখেছে প্রগতি ইনস্যুরেন্স। বিমা খাতের নানা সংকট ও সম্ভাবনা তিনি কথা বলেছেন প্রতিষ্ঠানটির চেয়ারম্যান সৈয়দ এম আলতাফ হোসেন।</description>
     </item>
   </channel>
 </rss>
