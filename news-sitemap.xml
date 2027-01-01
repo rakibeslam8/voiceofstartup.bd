@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:10:00.204Z</news:publication_date>
+      <news:title>২০২৭ সালে বাংলাদেশের অর্থনীতিকে পুনরুজ্জীবিত করতে যা যা লাগবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:10:00.204Z</news:publication_date>
+      <news:title>What it takes to revive Bangladesh’s economy in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mycl5eeea38</loc>
     <news:news>
       <news:publication>

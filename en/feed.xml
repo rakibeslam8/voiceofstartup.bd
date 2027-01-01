@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:10:00 GMT</lastBuildDate>
+    <item>
+      <title>What it takes to revive Bangladesh’s economy in 2027</title>
+      <link>https://www.voiceofstartup.bd/en/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 06:10:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>As a new year begins, business leaders point to three problems they say must be tackled to revive the economy: law and order, energy supply, and banking.</description>
+    </item>
     <item>
       <title>You can do these 27 things in 2027</title>
       <link>https://www.voiceofstartup.bd/en/read/post-mycl5eeea38</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 20:11:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Prime Bank PLC has signed a memorandum of understanding (MoU) with Fortress Developments Ltd, a Dhaka-based real estate company, to offer preferential pricing and special service benefits to the bank’s customers and employees.</description>
-    </item>
-    <item>
-      <title>Shwapno’s prospects brighten</title>
-      <link>https://www.voiceofstartup.bd/en/read/shwapno-s-prospects-brighten</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/shwapno-s-prospects-brighten</guid>
-      <pubDate>Thu, 31 Dec 2026 20:10:09 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Bangladesh’s largest retail chain, Shwapno, was once seen as a problem child of ACI PLC. But its operating profit rose sharply and its pre-tax loss narrowed in the first quarter of FY2026-27, showing an improvement in its financial position.</description>
     </item>
   </channel>
 </rss>

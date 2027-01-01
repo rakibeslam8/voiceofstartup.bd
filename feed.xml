@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:10:00 GMT</lastBuildDate>
+    <item>
+      <title>২০২৭ সালে বাংলাদেশের অর্থনীতিকে পুনরুজ্জীবিত করতে যা যা লাগবে</title>
+      <link>https://www.voiceofstartup.bd/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 06:10:00 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>একটি নতুন বছর শুরু হওয়ার সাথে সাথে, ব্যবসায়ী নেতারা তিনটি সমস্যার দিকে ইঙ্গিত করেন যা তারা বলে যে অর্থনীতিকে পুনরুজ্জীবিত করার জন্য অবশ্যই মোকাবেলা করতে হবে: আইন-শৃঙ্খলা, শক্তি সরবরাহ এবং ব্যাংকিং।</description>
+    </item>
     <item>
       <title>২০২৭ সালে করতে পারেন এই ২৭ কাজ</title>
       <link>https://www.voiceofstartup.bd/read/post-mycl5eeea38</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 20:11:04 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>ঢাকাভিত্তিক রিয়েল এস্টেট প্রতিষ্ঠান ফোর্টেস ডেভেলপমেন্টস লিমিটেডের সঙ্গে সমঝোতা স্মারক (এমওইউ) সই করেছে প্রাইম ব্যাংক পিএলসি। এর ফলে ব্যাংকের গ্রাহক ও কর্মীরা অগ্রাধিকারমূলক মূল্য এবং বিশেষ সেবা সুবিধা পাবেন।</description>
-    </item>
-    <item>
-      <title>স্বপ্নের সম্ভাবনা উজ্জ্বল</title>
-      <link>https://www.voiceofstartup.bd/read/shwapno-s-prospects-brighten</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/shwapno-s-prospects-brighten</guid>
-      <pubDate>Thu, 31 Dec 2026 20:10:09 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বাংলাদেশের বৃহত্তম খুচরা বিক্রয় শৃঙ্খল স্বপ্নকে একসময় এসিআই পিএলসির ‘সমস্যাজনক সন্তান’ হিসেবে দেখা হতো। কিন্তু ২০২৬-২৭ অর্থবছরের প্রথম প্রান্তিকে প্রতিষ্ঠানটির পরিচালন মুনাফা উল্লেখযোগ্য হারে বেড়েছে এবং করপূর্ব লোকসান কমেছে, যা এর আর্থিক অবস্থার উন্নতি নির্দেশ করে।</description>
     </item>
   </channel>
 </rss>
