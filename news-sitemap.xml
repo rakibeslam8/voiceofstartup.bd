@@ -3300,26 +3300,4 @@
       <news:title>Banks tighten cyber defences amid wave of year-end attacks</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/global-trade-looks-up-but-bangladesh-faces-a-steep-climb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:06:00.183Z</news:publication_date>
-      <news:title>বৈশ্বিক বাণিজ্যে ঊর্ধ্বমুখী হাওয়া, তবু বাংলাদেশের সামনে কঠিন পথ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/global-trade-looks-up-but-bangladesh-faces-a-steep-climb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:06:00.183Z</news:publication_date>
-      <news:title>Global trade looks up, but Bangladesh faces a steep climb</news:title>
-    </news:news>
-  </url>
 </urlset>
