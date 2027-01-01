@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/reserve-buffer-shrinks-as-2027-begins-with-rising-imports-weak-inflows</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:09:00.252Z</news:publication_date>
+      <news:title>ক্রমবর্ধমান আমদানি, দুর্বল প্রবাহের সাথে ২০২৭ শুরু হওয়ায় রিজার্ভ বাফার সঙ্কুচিত হয়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/reserve-buffer-shrinks-as-2027-begins-with-rising-imports-weak-inflows</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:09:00.252Z</news:publication_date>
+      <news:title>Reserve buffer shrinks as 2027 begins with rising imports, weak inflows</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-myctrap8sev</loc>
     <news:news>
       <news:publication>
@@ -4134,28 +4156,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T10:32:08.502Z</news:publication_date>
       <news:title>China&#39;s first piloted all-electric passenger plane takes to the skies</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/chattogram-customs-to-shift-22-more-units-to-wtc-from-10-jan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:07:05.739Z</news:publication_date>
-      <news:title>১০ জানুয়ারি থেকে আরও ২২ শাখা ডব্লিউটিসিতে সরাবে চট্টগ্রাম কাস্টম হাউস</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/chattogram-customs-to-shift-22-more-units-to-wtc-from-10-jan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:07:05.739Z</news:publication_date>
-      <news:title>Chattogram Customs to shift 22 more units to WTC from 10 Jan</news:title>
     </news:news>
   </url>
 </urlset>
