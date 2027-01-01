@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:05:01 GMT</lastBuildDate>
+    <item>
+      <title>নতুন বছরকে স্বাগত জানিয়ে গুগলের বিশেষ ডুডল</title>
+      <link>https://www.voiceofstartup.bd/read/post-mycrkuc349i</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mycrkuc349i</guid>
+      <pubDate>Fri, 01 Jan 2027 09:05:01 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>আজকে ক্যালেন্ডারের পাতা বদলে যাওয়ার পাশাপাশি ইন্টারনেটের সবচেয়ে পরিচিত ঠিকানা গুগলের হোমপেজে উঁকি দিচ্ছে অন্য রকম দৃশ্য।</description>
+    </item>
     <item>
       <title>চট্টগ্রাম বন্দরে রেকর্ড ৩৫ লাখের বেশি কনটেইনার হ্যান্ডলিং</title>
       <link>https://www.voiceofstartup.bd/read/chittagong-port-handles-record-3-5mn-containers</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 02:02:11 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>টাইমজোনের ভিন্নতার প্রাথমিক ভিত্তি হলো পৃথিবীর নিজ অক্ষের চারদিকে ঘোরার ধরন। পৃথিবী প্রতি ২৪ ঘণ্টায় ৩৬০ ডিগ্রি ঘুরে আসে; ফলে গ্রহের বিভিন্ন অঞ্চলে ভিন্ন ভিন্ন সময়ে দিন ও রাত হয়।</description>
-    </item>
-    <item>
-      <title>জ্বালানি সমস্যা সমাধানে পথনকশা দরকার: একে আজাদ</title>
-      <link>https://www.voiceofstartup.bd/read/roadmap-needed-to-solve-energy-problem-ak-azad</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/roadmap-needed-to-solve-energy-problem-ak-azad</guid>
-      <pubDate>Fri, 01 Jan 2027 01:33:07 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>ব্যবসা-বাণিজ্যের ক্ষেত্রে বিদায়ী বছরটি নানা প্রতিকূলতার মধ্য দিয়ে পার করেছি আমরা। ২০২৬ ছিল নির্বাচনের বছর। বছরজুড়েই ছিল রাজনৈতিক নানা অনিশ্চয়তা।</description>
     </item>
   </channel>
 </rss>

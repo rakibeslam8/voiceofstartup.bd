@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mycrkuc349i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:05:01.075Z</news:publication_date>
+      <news:title>নতুন বছরকে স্বাগত জানিয়ে গুগলের বিশেষ ডুডল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mycrkuc349i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:05:01.075Z</news:publication_date>
+      <news:title>Google&#39;s special doodle to welcome the new year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/chittagong-port-handles-record-3-5mn-containers</loc>
     <news:news>
       <news:publication>
@@ -4178,28 +4200,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T09:32:04.626Z</news:publication_date>
       <news:title>Midland Bank opens Islamic banking branch in Amishapara</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/gold-sheds-tk-3-674-a-bhori-with-three-price-cuts-in-four-days</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:06:04.819Z</news:publication_date>
-      <news:title>চার দিনে তিন দফা কমে ভরিতে সোনার দাম কমল ৩,৬৭৪ টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/gold-sheds-tk-3-674-a-bhori-with-three-price-cuts-in-four-days</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:06:04.819Z</news:publication_date>
-      <news:title>Gold sheds Tk 3,674 a Bhori with three price cuts in four days</news:title>
     </news:news>
   </url>
 </urlset>
