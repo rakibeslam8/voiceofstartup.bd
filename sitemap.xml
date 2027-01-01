@@ -145,6 +145,26 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/let-2027-be-the-year-of-turning-around"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2027/01/myccol80yx48.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/let-2027-be-the-year-of-turning-around</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.voiceofstartup.bd/en/read/let-2027-be-the-year-of-turning-around"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around"/>
+    <image:image><image:loc>https://hpanuojuazdqolgkafqg.supabase.co/storage/v1/object/public/post-images/import/2027/01/myccol80yx48.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/relief-in-reserves-growth-in-exports-and-expatriate-income-but-chronic</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -306,7 +326,7 @@
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/read/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-rese</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-rese"/>
@@ -316,7 +336,7 @@
   </url>
   <url>
     <loc>https://www.voiceofstartup.bd/en/read/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-rese</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="bn" href="https://www.voiceofstartup.bd/read/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-rese"/>

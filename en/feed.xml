@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:04:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:05:16 GMT</lastBuildDate>
+    <item>
+      <title>Let 2027 be the year of turning around</title>
+      <link>https://www.voiceofstartup.bd/en/read/let-2027-be-the-year-of-turning-around</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/let-2027-be-the-year-of-turning-around</guid>
+      <pubDate>Fri, 01 Jan 2027 02:05:16 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Written by Devapriya Bhattacharya</description>
+    </item>
     <item>
       <title>Relief in reserves, growth in exports and expatriate income, but chronic weakness within the economy</title>
       <link>https://www.voiceofstartup.bd/en/read/relief-in-reserves-growth-in-exports-and-expatriate-income-but-chronic</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 14:37:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Bangladesh Bank said in a press release this evening that payouts of deposits of up to Tk 2 lakh to individual depositors will begin on 3 January.</description>
-    </item>
-    <item>
-      <title>Liberation War story competition held at Bashundhara Public School and College</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-mybn158dxpd</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mybn158dxpd</guid>
-      <pubDate>Thu, 31 Dec 2026 14:12:00 GMT</pubDate>
-      <category>Founder Stories</category>
-      <description>Memories of the war years heard from grandparents, tales of the freedom fighters&#39; courage told by fathers, or the events of 1971 read in history books: all of these are now being voiced and written by children.</description>
     </item>
   </channel>
 </rss>

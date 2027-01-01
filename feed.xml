@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:04:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:05:16 GMT</lastBuildDate>
+    <item>
+      <title>২০২৭ হোক ঘুরে দাঁড়ানোর বছর</title>
+      <link>https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around</guid>
+      <pubDate>Fri, 01 Jan 2027 02:05:16 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>দেবপ্রিয় ভট্টাচার্যের লেখা</description>
+    </item>
     <item>
       <title>রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতা</title>
       <link>https://www.voiceofstartup.bd/read/relief-in-reserves-growth-in-exports-and-expatriate-income-but-chronic</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 14:37:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>আজ সন্ধ্যায় বাংলাদেশ ব্যাংকের এক বিজ্ঞপ্তিতে জানানো হয়, আগামী ৩ জানুয়ারি ব্যক্তিশ্রেণির আমানতকারীদের দুই লাখ টাকা পর্যন্ত আমানত ফেরত দেওয়ার কাজ শুরু হবে।</description>
-    </item>
-    <item>
-      <title>বসুন্ধরা পাবলিক স্কুল এন্ড কলেজে আয়োজিত মুক্তিযুদ্ধের গল্প প্রতিযোগিতা</title>
-      <link>https://www.voiceofstartup.bd/read/post-mybn158dxpd</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mybn158dxpd</guid>
-      <pubDate>Thu, 31 Dec 2026 14:12:00 GMT</pubDate>
-      <category>ফাউন্ডার স্টোরি</category>
-      <description>দাদা-দাদির মুখে শোনা যুদ্ধদিনের স্মৃতি, বাবার কাছে জানা বীর মুক্তিযোদ্ধাদের সাহসিকতার গল্প কিংবা ইতিহাসের বইয়ে পড়া একাত্তরের ঘটনা—সব মিলিয়ে...</description>
     </item>
   </channel>
 </rss>

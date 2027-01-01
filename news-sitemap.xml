@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/let-2027-be-the-year-of-turning-around</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:05:16.087Z</news:publication_date>
+      <news:title>২০২৭ হোক ঘুরে দাঁড়ানোর বছর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/let-2027-be-the-year-of-turning-around</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:05:16.087Z</news:publication_date>
+      <news:title>Let 2027 be the year of turning around</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/relief-in-reserves-growth-in-exports-and-expatriate-income-but-chronic</loc>
     <news:news>
       <news:publication>
@@ -4288,28 +4310,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T02:32:05.677Z</news:publication_date>
       <news:title>US states declare emergencies as wave of cyber attacks hits government systems</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:08:18.869Z</news:publication_date>
-      <news:title>২০২৬ সালে রেকর্ড ৭০০ কোটি ডলারের ক্রিপ্টো চুরি করেছে উত্তর কোরিয়া: সিউল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:08:18.869Z</news:publication_date>
-      <news:title>North Korea stole record $7 billion in cryptocurrency in 2026: Seoul</news:title>
     </news:news>
   </url>
 </urlset>
