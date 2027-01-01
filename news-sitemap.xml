@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:07:00.546Z</news:publication_date>
+      <news:title>নৃতাত্ত্বিক তথ্য অভ্যাস অডিট, গোপনীয়তা ঘটনা পরে বিক্রেতা বন্ধন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:07:00.546Z</news:publication_date>
+      <news:title>Anthropic to audit data practices, vendor ties after privacy incidents</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-myd6l0c2e5h</loc>
     <news:news>
       <news:publication>

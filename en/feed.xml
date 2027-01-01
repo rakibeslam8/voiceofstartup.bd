@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:07:00 GMT</lastBuildDate>
+    <item>
+      <title>Anthropic to audit data practices, vendor ties after privacy incidents</title>
+      <link>https://www.voiceofstartup.bd/en/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</guid>
+      <pubDate>Fri, 01 Jan 2027 19:07:00 GMT</pubDate>
+      <category>International Startups</category>
+      <description>Anthropic to audit data practices, vendor ties after privacy incidents</description>
+    </item>
     <item>
       <title>Check the price of smartphones in the market now</title>
       <link>https://www.voiceofstartup.bd/en/read/post-myd6l0c2e5h</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 07:03:22 GMT</pubDate>
       <category>Interviews &amp; Opinion</category>
       <description>The insurance sector faces a crisis of confidence, unhealthy competition and questions over financial strength. Pragati Insurance Chairman Syed M. Altaf Hossain speaks to Fakhrul Islam on the sector&#39;s problems and prospects.</description>
-    </item>
-    <item>
-      <title>How Padma Bank Sank</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-mycnalspjsu</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mycnalspjsu</guid>
-      <pubDate>Fri, 01 Jan 2027 07:03:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>How a bank approved on political considerations collapsed after its promised foreign investment never arrived.</description>
     </item>
   </channel>
 </rss>
