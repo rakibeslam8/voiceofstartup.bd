@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/roadmap-needed-to-solve-energy-problem-ak-azad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:33:07.146Z</news:publication_date>
+      <news:title>জ্বালানি সমস্যা সমাধানে পথনকশা দরকার: একে আজাদ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/roadmap-needed-to-solve-energy-problem-ak-azad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:33:07.146Z</news:publication_date>
+      <news:title>Roadmap needed to solve energy problem: AK Azad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/electric-cars-made-in-bangladesh-will-be-a-surprise-in-the-new-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:32:12.268Z</news:publication_date>
+      <news:title>নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়ি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/electric-cars-made-in-bangladesh-will-be-a-surprise-in-the-new-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:32:12.268Z</news:publication_date>
+      <news:title>Electric cars made in Bangladesh will be a surprise in the new year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/wanting-harmonized-aviation-policy-abdullah-al-mamun</loc>
     <news:news>
       <news:publication>
@@ -4222,28 +4266,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T02:02:14.864Z</news:publication_date>
       <news:title>Laz Pharma hiring branch managers, offers overtime allowance</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/akiz-food-will-hire-in-the-digital-marketing-department</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T01:32:07.618Z</news:publication_date>
-      <news:title>ডিজিটাল মার্কেটিং বিভাগে নিয়োগ দেবে আকিজ ফুড</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/akiz-food-will-hire-in-the-digital-marketing-department</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T01:32:07.618Z</news:publication_date>
-      <news:title>Akij Food Seeks Digital Marketing Executive</news:title>
     </news:news>
   </url>
 </urlset>

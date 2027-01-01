@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:03:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:33:07 GMT</lastBuildDate>
+    <item>
+      <title>জ্বালানি সমস্যা সমাধানে পথনকশা দরকার: একে আজাদ</title>
+      <link>https://www.voiceofstartup.bd/read/roadmap-needed-to-solve-energy-problem-ak-azad</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/roadmap-needed-to-solve-energy-problem-ak-azad</guid>
+      <pubDate>Fri, 01 Jan 2027 01:33:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্যবসা-বাণিজ্যের ক্ষেত্রে বিদায়ী বছরটি নানা প্রতিকূলতার মধ্য দিয়ে পার করেছি আমরা। ২০২৬ ছিল নির্বাচনের বছর। বছরজুড়েই ছিল রাজনৈতিক নানা অনিশ্চয়তা।</description>
+    </item>
+    <item>
+      <title>নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়ি</title>
+      <link>https://www.voiceofstartup.bd/read/electric-cars-made-in-bangladesh-will-be-a-surprise-in-the-new-year</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/electric-cars-made-in-bangladesh-will-be-a-surprise-in-the-new-year</guid>
+      <pubDate>Fri, 01 Jan 2027 01:32:12 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>অটোমোবাইল</description>
+    </item>
     <item>
       <title>সামঞ্জস্যপূর্ণ এভিয়েশন নীতিমালা চাই: আবদুল্লাহ আল মামুন</title>
       <link>https://www.voiceofstartup.bd/read/wanting-harmonized-aviation-policy-abdullah-al-mamun</link>
@@ -230,22 +246,6 @@
       <pubDate>Thu, 31 Dec 2026 14:07:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>প্রতিটি লেনদেনে টু-ফ্যাক্টর অথেনটিকেশন বাধ্যতামূলক করেছে বাংলাদেশ ব্যাংক</description>
-    </item>
-    <item>
-      <title>২০২৬ সালের জলবায়ু বিপর্যয় নিয়ে বিজ্ঞানীদের সতর্কতা</title>
-      <link>https://www.voiceofstartup.bd/read/post-mybmym0zcme</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mybmym0zcme</guid>
-      <pubDate>Thu, 31 Dec 2026 14:06:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>জলবায়ু পরিবর্তন মোকাবিলায় বিশ্বের হাতে আর বেশি সময় নেই বলে সতর্ক করেছেন বিজ্ঞানীরা।</description>
-    </item>
-    <item>
-      <title>ডিসেম্বরে রেমিট্যান্স প্রায় ২৫ শতাংশ কমেছে, ১৬ মাসের সর্বনিম্নের পথে</title>
-      <link>https://www.voiceofstartup.bd/read/december-remittance-inflow-drops-by-nearly-a-quarter-from-a-year-earli</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/december-remittance-inflow-drops-by-nearly-a-quarter-from-a-year-earli</guid>
-      <pubDate>Thu, 31 Dec 2026 14:06:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>টানা কয়েক মাস ৩০০ কোটি ডলারের বেশি রেমিট্যান্স আসার পর ডিসেম্বরে প্রবাসী আয় প্রায় ২৫ শতাংশ কমেছে। মাসটি ১৬ মাসের মধ্যে সবচেয়ে কম রেমিট্যান্সের মাস হতে পারে।</description>
     </item>
   </channel>
 </rss>
