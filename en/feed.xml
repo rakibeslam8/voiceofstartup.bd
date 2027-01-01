@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:04:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:00 GMT</lastBuildDate>
+    <item>
+      <title>Bisik Shilpa Mela, a fashion show combining local tradition and modernity</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-myd16qb9864</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-myd16qb9864</guid>
+      <pubDate>Fri, 01 Jan 2027 13:32:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>A colorful fashion show was held in the capital, combining native traditions, rural handicrafts and modern fashion. It includes sarees, lehengas, gowns, blazers...</description>
+    </item>
     <item>
       <title>NBR rolls out AI-powered system to speed up cargo clearance</title>
       <link>https://www.voiceofstartup.bd/en/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 05:35:00 GMT</pubDate>
       <category>International Startups</category>
       <description>Oil surges 7% as Trump weighs resuming Iran strikes</description>
-    </item>
-    <item>
-      <title>How Padma Bank collapsed</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-myck3zzjqoe</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-myck3zzjqoe</guid>
-      <pubDate>Fri, 01 Jan 2027 05:35:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>During the A. League government, the bank was sustained by bringing money from government institutions. Even with investment and policy concessions, the end was not saved.</description>
     </item>
   </channel>
 </rss>
