@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/wanting-harmonized-aviation-policy-abdullah-al-mamun</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:03:07.742Z</news:publication_date>
+      <news:title>সামঞ্জস্যপূর্ণ এভিয়েশন নীতিমালা চাই: আবদুল্লাহ আল মামুন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/wanting-harmonized-aviation-policy-abdullah-al-mamun</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:03:07.742Z</news:publication_date>
+      <news:title>Wanting Harmonized Aviation Policy: Abdullah Al Mamun</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/domestic-production-of-import-dependent-products-should-be-encouraged</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:02:08.479Z</news:publication_date>
+      <news:title>আমদানিনির্ভর পণ্য দেশে উৎপাদনের উৎসাহ দিতে হবে: আমীর আলিহোসাইন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/domestic-production-of-import-dependent-products-should-be-encouraged</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:02:08.479Z</news:publication_date>
+      <news:title>Domestic production of import-dependent products should be encouraged: Amir Alihossain</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/trump-hits-refined-copper-imports-with-15-tariff</loc>
     <news:news>
       <news:publication>
