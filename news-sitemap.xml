@@ -3212,48 +3212,4 @@
       <news:title>After a year of high hopes, uncertainty lingers. When will the economy regain its momentum?</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/snap-to-pay-up-to-500mn-overhaul-platform-in-us-teen-safety-harm-settl</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:35:00.253Z</news:publication_date>
-      <news:title>কিশোর নিরাপত্তা মামলা নিষ্পত্তিতে ৫০ কোটি ডলার পর্যন্ত দেবে স্ন্যাপ, বদলাবে প্ল্যাটফর্মের নিয়ম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/snap-to-pay-up-to-500mn-overhaul-platform-in-us-teen-safety-harm-settl</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:35:00.253Z</news:publication_date>
-      <news:title>Snap to pay up to $500mn, overhaul platform in US teen safety harm settlement</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/meta-abandons-challenge-to-25mn-italian-election-data-fine</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:33:03.765Z</news:publication_date>
-      <news:title>ইতালিতে নির্বাচনী তথ্য সংগ্রহের জরিমানার আপিল প্রত্যাহার মেটার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/meta-abandons-challenge-to-25mn-italian-election-data-fine</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:33:03.765Z</news:publication_date>
-      <news:title>Meta abandons challenge to €25mn Italian election data fine</news:title>
-    </news:news>
-  </url>
 </urlset>
