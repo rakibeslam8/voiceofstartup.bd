@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/swift-settlement-of-claims-is-essential-to-restore-confidence-in-insur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:03:22.062Z</news:publication_date>
+      <news:title>বিমায় আস্থা ফেরাতে দ্রুত দাবি নিষ্পত্তি জরুরি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/swift-settlement-of-claims-is-essential-to-restore-confidence-in-insur</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:03:22.062Z</news:publication_date>
+      <news:title>Swift settlement of claims is essential to restore confidence in insurance</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mycnalspjsu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:03:00.454Z</news:publication_date>
+      <news:title>পদ্মা ব্যাংক কীভাবে ডুবল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mycnalspjsu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:03:00.454Z</news:publication_date>
+      <news:title>How Padma Bank Failed</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</loc>
     <news:news>
       <news:publication>
@@ -4310,72 +4354,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T07:32:05.846Z</news:publication_date>
       <news:title>Desco extends deadline for managing director applications to 4 January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/city-bank-to-raise-authorised-capital-to-tk3-000-crore-expand-board</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:04:02.949Z</news:publication_date>
-      <news:title>সিটি ব্যাংকের অনুমোদিত মূলধন ৩ হাজার কোটি টাকায় উন্নীত হচ্ছে, বাড়ছে পর্ষদের আকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/city-bank-to-raise-authorised-capital-to-tk3-000-crore-expand-board</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:04:02.949Z</news:publication_date>
-      <news:title>City Bank to raise authorised capital to Tk3,000 crore, expand board</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/131-people-will-take-jobs-in-chattogram-customs-house-including-sepoys</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:03:06.177Z</news:publication_date>
-      <news:title>চট্টগ্রাম কাস্টমস হাউসে চাকরি, সিপাই-সহ নেবে ১৩১ জন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/131-people-will-take-jobs-in-chattogram-customs-house-including-sepoys</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:03:06.177Z</news:publication_date>
-      <news:title>Chattogram Customs House to hire 131, including sepoys</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/the-special-exit-application-period-is-not-extended-but-the-payment-wi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:02:06.529Z</news:publication_date>
-      <news:title>বিশেষ এক্সিটে আবেদনের সময় বাড়ছে না, তবে ফেব্রুয়ারি পর্যন্ত মিলবে পরিশোধের সুযোগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/the-special-exit-application-period-is-not-extended-but-the-payment-wi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:02:06.529Z</news:publication_date>
-      <news:title>Special exit window closes, but borrowers get until February to repay</news:title>
     </news:news>
   </url>
 </urlset>
