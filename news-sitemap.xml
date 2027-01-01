@@ -3938,48 +3938,4 @@
       <news:title>Businessmen who financed fascism must be held accountable: Nahid Islam</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/seven-year-old-computer-worm-resurfaces-with-new-malware</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:03:05.032Z</news:publication_date>
-      <news:title>নতুন ম্যালওয়্যার নিয়ে সাত বছর পর ফিরল কম্পিউটার ওয়ার্ম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/seven-year-old-computer-worm-resurfaces-with-new-malware</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:03:05.032Z</news:publication_date>
-      <news:title>Seven-year-old computer worm resurfaces with new malware</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bisik-art-fair-at-agargaon-products-of-64-districts-under-one-roof</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:02:10.701Z</news:publication_date>
-      <news:title>আগারগাঁওয়ে বিসিক শিল্প মেলা, এক ছাদের নিচে ৬৪ জেলার পণ্য</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bisik-art-fair-at-agargaon-products-of-64-districts-under-one-roof</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:02:10.701Z</news:publication_date>
-      <news:title>BSCIC Industrial Fair at Agargaon Brings Products From 64 Districts Under One Roof</news:title>
-    </news:news>
-  </url>
 </urlset>
