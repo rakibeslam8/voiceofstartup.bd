@@ -4290,26 +4290,4 @@
       <news:title>Seven Signs of Low Testosterone: Causes and What to Do</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/a-state-of-emergency-has-been-declared-in-various-states-of-the-united</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:32:05.677Z</news:publication_date>
-      <news:title>যুক্তরাষ্ট্রের বিভিন্ন অঙ্গরাজ্যে ভয়াবহ সাইবার হামলার কারণে জরুরি অবস্থা জারি</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/a-state-of-emergency-has-been-declared-in-various-states-of-the-united</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:32:05.677Z</news:publication_date>
-      <news:title>US states declare emergencies as wave of cyber attacks hits government systems</news:title>
-    </news:news>
-  </url>
 </urlset>
