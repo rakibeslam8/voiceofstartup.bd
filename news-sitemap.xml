@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-myd6l0c2e5h</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:04:00.235Z</news:publication_date>
+      <news:title>বাজারে স্মার্টফোনের দাম এখন কত, দেখে নিন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-myd6l0c2e5h</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:04:00.235Z</news:publication_date>
+      <news:title>Check the price of smartphones in the market now</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/binance-wallet-suspends-crypto-relay-services-after-security-incident</loc>
     <news:news>
       <news:publication>
@@ -3540,72 +3562,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T16:32:08.523Z</news:publication_date>
       <news:title>4.15 million tax returns filed so far; penalties from January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/beximco-pharma-shareholders-approve-fy26-fy25-dividends</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:05:05.519Z</news:publication_date>
-      <news:title>বেক্সিমকো ফার্মার শেয়ারহোল্ডারদের অনুমোদন: ২০২৫-২৬ অর্থবছরে ৬০%, ২০২৪-২৫ অর্থবছরে ৪৭.৫০% লভ্যাংশ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/beximco-pharma-shareholders-approve-fy26-fy25-dividends</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:05:05.519Z</news:publication_date>
-      <news:title>Beximco Pharma shareholders approve FY26, FY25 dividends</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/garment-workers-to-get-minimum-tk2-000-pay-rise-across-all-grades</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:04:05.343Z</news:publication_date>
-      <news:title>সব গ্রেডে গার্মেন্টস শ্রমিকদের মজুরি বাড়বে কমপক্ষে ২ হাজার টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/garment-workers-to-get-minimum-tk2-000-pay-rise-across-all-grades</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:04:05.343Z</news:publication_date>
-      <news:title>Garment workers to get minimum Tk2,000 pay rise across all grades</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/ucb-chair-associates-plan-to-buy-19-65cr-shares-worth-tk179cr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:03:05.491Z</news:publication_date>
-      <news:title>১৭৯ কোটি টাকায় ১৯.৬৫ কোটি শেয়ার কিনবেন ইউসিবি চেয়ারম্যান ও তাঁর সহযোগীরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/ucb-chair-associates-plan-to-buy-19-65cr-shares-worth-tk179cr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:03:05.491Z</news:publication_date>
-      <news:title>UCB chair, associates plan to buy 19.65cr shares worth Tk179cr</news:title>
     </news:news>
   </url>
 </urlset>

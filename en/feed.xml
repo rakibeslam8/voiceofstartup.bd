@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:04:00 GMT</lastBuildDate>
+    <item>
+      <title>Check the price of smartphones in the market now</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-myd6l0c2e5h</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-myd6l0c2e5h</guid>
+      <pubDate>Fri, 01 Jan 2027 16:04:00 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>market price</description>
+    </item>
     <item>
       <title>Binance Wallet suspends crypto relay services after security incident</title>
       <link>https://www.voiceofstartup.bd/en/read/binance-wallet-suspends-crypto-relay-services-after-security-incident</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 07:03:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>How a bank approved on political considerations collapsed after its promised foreign investment never arrived.</description>
-    </item>
-    <item>
-      <title>What it takes to revive Bangladesh’s economy in 2027</title>
-      <link>https://www.voiceofstartup.bd/en/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/what-it-takes-to-revive-bangladesh-s-economy-in-2027</guid>
-      <pubDate>Fri, 01 Jan 2027 06:10:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>As a new year begins, business leaders point to three problems they say must be tackled to revive the economy: law and order, energy supply, and banking.</description>
     </item>
   </channel>
 </rss>
