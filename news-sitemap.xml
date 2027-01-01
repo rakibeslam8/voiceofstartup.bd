@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/no-more-long-wait-you-can-start-your-business-in-just-14-days-from-jan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:07:00.200Z</news:publication_date>
+      <news:title>আর দীর্ঘ অপেক্ষা নয়। আপনি জানুয়ারি থেকে মাত্র ১৪ দিনের মধ্যে আপনার ব্যবসা শুরু করতে পারেন!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/no-more-long-wait-you-can-start-your-business-in-just-14-days-from-jan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:07:00.200Z</news:publication_date>
+      <news:title>No more long wait. You can start your business in just 14 days from January!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/ctg-port-sets-records-in-2026-but-growth-remains-below-3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:07:00.200Z</news:publication_date>
+      <news:title>সিটিজি পোর্ট ২০২৬ সালে রেকর্ড স্থাপন করেছে, তবে প্রবৃদ্ধি ৩% এর নিচে রয়েছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ctg-port-sets-records-in-2026-but-growth-remains-below-3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:07:00.200Z</news:publication_date>
+      <news:title>Ctg port sets records in 2026, but growth remains below 3%</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-mycod252nf6</loc>
     <news:news>
       <news:publication>
@@ -4200,28 +4244,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T08:32:11.064Z</news:publication_date>
       <news:title>How healthcare changed in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:03:04.905Z</news:publication_date>
-      <news:title>এআই-চালিত হুমকি বাড়ায় ব্যাংকগুলোকে সাইবার হামলার মহড়া চালাতে বলেছে ভারত: সূত্র</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:03:04.905Z</news:publication_date>
-      <news:title>India asks banks to simulate cyberattacks as AI-powered threats mount, sources say</news:title>
     </news:news>
   </url>
 </urlset>
