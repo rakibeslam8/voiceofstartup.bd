@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mycj06mfmkt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T05:06:00.201Z</news:publication_date>
+      <news:title>দুর্বল ব্যাংক বাঁচিয়ে রেখে লাভ নেই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mycj06mfmkt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T05:06:00.201Z</news:publication_date>
+      <news:title>There is no point in keeping weak banks alive</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo</loc>
     <news:news>
       <news:publication>
@@ -4266,28 +4288,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T05:34:10.803Z</news:publication_date>
       <news:title>Nvidia&#39;s grip on AI market loosens as Huang&#39;s troubles persist</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/qatar-charity-will-recruit-workplace-in-dhaka</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T05:02:05.295Z</news:publication_date>
-      <news:title>নিয়োগ দেবে কাতার চ্যারিটি, কর্মস্থল ঢাকায়</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/qatar-charity-will-recruit-workplace-in-dhaka</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T05:02:05.295Z</news:publication_date>
-      <news:title>Qatar Charity Recruiting in Dhaka</news:title>
     </news:news>
   </url>
 </urlset>
