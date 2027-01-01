@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/relief-in-reserves-growth-in-exports-and-expatriate-income-but-chronic</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:04:12.676Z</news:publication_date>
+      <news:title>রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/relief-in-reserves-growth-in-exports-and-expatriate-income-but-chronic</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:04:12.676Z</news:publication_date>
+      <news:title>Relief in reserves, growth in exports and expatriate income, but chronic weakness within the economy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/how-will-the-year-2027-go-for-any-zodiac-sign</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:03:18.972Z</news:publication_date>
+      <news:title>২০২৭ সাল কোন রাশির জাতকের কেমন যাবে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/how-will-the-year-2027-go-for-any-zodiac-sign</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:03:18.972Z</news:publication_date>
+      <news:title>How will the year 2027 go for any zodiac sign?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/why-does-the-christian-new-year-come-at-different-times-in-different-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:02:11.464Z</news:publication_date>
+      <news:title>কেন খ্রিষ্টীয় নববর্ষ একেক দেশে একেক সময়ে আসে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/why-does-the-christian-new-year-come-at-different-times-in-different-c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:02:11.464Z</news:publication_date>
+      <news:title>Why does the Christian New Year come at different times in different countries?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/roadmap-needed-to-solve-energy-problem-ak-azad</loc>
     <news:news>
       <news:publication>
@@ -4244,28 +4310,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T02:08:18.869Z</news:publication_date>
       <news:title>North Korea stole record $7 billion in cryptocurrency in 2026: Seoul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/job-in-laz-pharma-overtime-allowance-is-available</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:02:14.864Z</news:publication_date>
-      <news:title>লাজ ফার্মায় চাকরি, রয়েছে ওভারটাইম ভাতা সুবিধা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/job-in-laz-pharma-overtime-allowance-is-available</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T02:02:14.864Z</news:publication_date>
-      <news:title>Laz Pharma hiring branch managers, offers overtime allowance</news:title>
     </news:news>
   </url>
 </urlset>
