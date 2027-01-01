@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mycnd3aqfix</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:08:00.157Z</news:publication_date>
+      <news:title>১০০ বিলিয়ন ডলার: বাংলাদেশের রপ্তানির পরবর্তী অধ্যায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mycnd3aqfix</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:08:00.157Z</news:publication_date>
+      <news:title>$100 Billion: The Next Chapter of Bangladesh&#39;s Exports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/swift-settlement-of-claims-is-essential-to-restore-confidence-in-insur</loc>
     <news:news>
       <news:publication>
