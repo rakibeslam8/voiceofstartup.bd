@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:33:00 GMT</lastBuildDate>
+    <item>
+      <title>A financial system based on trust</title>
+      <link>https://www.voiceofstartup.bd/en/read/post-mycusk8dh6b</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mycusk8dh6b</guid>
+      <pubDate>Fri, 01 Jan 2027 10:33:00 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Banking sector</description>
+    </item>
     <item>
       <title>Reserve buffer shrinks as 2027 begins with rising imports, weak inflows</title>
       <link>https://www.voiceofstartup.bd/en/read/reserve-buffer-shrinks-as-2027-begins-with-rising-imports-weak-inflows</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 04:08:00 GMT</pubDate>
       <category>Lifestyle</category>
       <description>Matcha-based dishes were among the trendiest recipes of 2026. Selina Akhter shares her recipe for a matcha latte.</description>
-    </item>
-    <item>
-      <title>The plan is to collect additional revenue of 50 thousand crore rupees annually without increasing the tax</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-mycgv3itfy1</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mycgv3itfy1</guid>
-      <pubDate>Fri, 01 Jan 2027 04:08:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>The government is going to formulate the &#39;Non-Tax Revenue (NTR) and Other Tax Revenue Management Policy, 2026&#39; to meet the target of additional revenue collection.</description>
     </item>
   </channel>
 </rss>

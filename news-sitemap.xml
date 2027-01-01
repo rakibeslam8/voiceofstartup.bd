@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/post-mycusk8dh6b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:33:00.217Z</news:publication_date>
+      <news:title>আস্থার ওপর দাঁড়াক আর্থিক ব্যবস্থা</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/post-mycusk8dh6b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:33:00.217Z</news:publication_date>
+      <news:title>A financial system based on trust</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/reserve-buffer-shrinks-as-2027-begins-with-rising-imports-weak-inflows</loc>
     <news:news>
       <news:publication>
@@ -4090,72 +4112,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T10:35:09.374Z</news:publication_date>
       <news:title>UCB chairman, associates to buy Tk 180 crore worth shares of the bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/why-ai-thinks-before-answering-the-mystery-of-reasoning-models</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:34:06.817Z</news:publication_date>
-      <news:title>উত্তর দেওয়ার আগে এআই কেন ‘ভাবে’, রিজনিং মডেলের রহস্য</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/why-ai-thinks-before-answering-the-mystery-of-reasoning-models</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:34:06.817Z</news:publication_date>
-      <news:title>Why AI &#39;thinks&#39; before it answers: inside reasoning models</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/complete-2026-audit-before-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:33:12.808Z</news:publication_date>
-      <news:title>২০২৭-এর আগে সেরে নিন ২০২৬-এর ‘অডিট’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/complete-2026-audit-before-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:33:12.808Z</news:publication_date>
-      <news:title>Audit Your 2026 Before 2027 Begins</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/pilot-operated-electric-passenger-plane-takes-to-the-skies-for-the-fir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:32:08.502Z</news:publication_date>
-      <news:title>চীনে প্রথমবারের মতো আকাশে উড়ল পাইলটচালিত বৈদ্যুতিক যাত্রীবাহী বিমান</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/pilot-operated-electric-passenger-plane-takes-to-the-skies-for-the-fir</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:32:08.502Z</news:publication_date>
-      <news:title>China&#39;s first piloted all-electric passenger plane takes to the skies</news:title>
     </news:news>
   </url>
 </urlset>
