@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:03:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:04:12 GMT</lastBuildDate>
+    <item>
+      <title>NBR rolls out AI-powered system to speed up cargo clearance</title>
+      <link>https://www.voiceofstartup.bd/en/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</guid>
+      <pubDate>Fri, 01 Jan 2027 13:04:12 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>The system uses artificial intelligence, machine learning and automated profiling to identify risky consignments</description>
+    </item>
     <item>
       <title>Is Doctor&#39;s Shoe really good for feet?</title>
       <link>https://www.voiceofstartup.bd/en/read/is-doctor-s-shoe-really-good-for-feet</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 05:35:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>During the A. League government, the bank was sustained by bringing money from government institutions. Even with investment and policy concessions, the end was not saved.</description>
-    </item>
-    <item>
-      <title>There is no point in keeping weak banks alive</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-mycj06mfmkt</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-mycj06mfmkt</guid>
-      <pubDate>Fri, 01 Jan 2027 05:06:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>On the winding up of Padma Bank</description>
     </item>
   </channel>
 </rss>

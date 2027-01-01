@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:04:12.600Z</news:publication_date>
+      <news:title>জাতীয় রাজস্ব বোর্ড (NBR) কার্গো ছাড়ের প্রক্রিয়া দ্রুত করতে AI-চালিত সিস্টেম চালু করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:04:12.600Z</news:publication_date>
+      <news:title>NBR rolls out AI-powered system to speed up cargo clearance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/is-doctor-s-shoe-really-good-for-feet</loc>
     <news:news>
       <news:publication>
@@ -3804,72 +3826,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T13:10:10.745Z</news:publication_date>
       <news:title>Govt redeems Tk5,000cr Sukuk that funded 37,335 classrooms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/10-takeaways-from-our-conversation-with-arefin-zaman-co-founder-and-ce</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:07:15.923Z</news:publication_date>
-      <news:title>আরেফিন জামানের সাথে আমাদের কথোপকথনের ১০টি উপায়, সহ-প্রতিষ্ঠাতা এবং সিইও, মেডইজি (প্রথম পর্ব)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/10-takeaways-from-our-conversation-with-arefin-zaman-co-founder-and-ce</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:07:15.923Z</news:publication_date>
-      <news:title>10 Takeaways from Our Conversation with Arefin Zaman, Co-Founder and CEO, MedEasy (Part One)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/khaleda-zia-was-a-true-friend-of-the-garment-industry-bgmea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:06:06.862Z</news:publication_date>
-      <news:title>খালেদা জিয়া পোশাকশিল্পের সত্যিকারের বন্ধু ছিলেন : বিজিএমইএ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/khaleda-zia-was-a-true-friend-of-the-garment-industry-bgmea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:06:06.862Z</news:publication_date>
-      <news:title>Khaleda Zia was a true friend of the garment industry, says BGMEA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/batteries-and-rice-cookers-are-added-to-bsti-s-list-of-mandatory-produ</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:04:04.959Z</news:publication_date>
-      <news:title>বিএসটিআইয়ের বাধ্যতামূলক পণ্যের তালিকায় যুক্ত হচ্ছে ব্যাটারি ও রাইস কুকার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/batteries-and-rice-cookers-are-added-to-bsti-s-list-of-mandatory-produ</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:04:04.959Z</news:publication_date>
-      <news:title>BSTI to make lithium-ion batteries and rice cookers subject to mandatory certification</news:title>
     </news:news>
   </url>
 </urlset>
