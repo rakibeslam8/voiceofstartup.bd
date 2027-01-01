@@ -4180,26 +4180,4 @@
       <news:title>Year-end cyber attack hits banks already struggling to contain crisis</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/inauguration-of-midland-bank-branch-in-amishapara</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:32:04.626Z</news:publication_date>
-      <news:title>আমিশাপাড়ায় মিডল্যান্ড ব্যাংকের শাখা উদ্বোধন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/inauguration-of-midland-bank-branch-in-amishapara</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:32:04.626Z</news:publication_date>
-      <news:title>Midland Bank opens Islamic banking branch in Amishapara</news:title>
-    </news:news>
-  </url>
 </urlset>
