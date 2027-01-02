@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:32:07 GMT</lastBuildDate>
+    <item>
+      <title>BSEC has removed the condition of taking prior permission for foreclosure of mortgage shares</title>
+      <link>https://www.voiceofstartup.bd/en/read/bsec-has-removed-the-condition-of-taking-prior-permission-for-foreclos</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/bsec-has-removed-the-condition-of-taking-prior-permission-for-foreclos</guid>
+      <pubDate>Sat, 02 Jan 2027 09:32:07 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Bangladesh Securities and Exchange Commission in the case of confiscation and transfer of shares mortgaged to banks and financial institutions due to default...</description>
+    </item>
     <item>
       <title>Iran war puts Dubai&#39;s crypto hub, Bitcoin to the test</title>
       <link>https://www.voiceofstartup.bd/en/read/iran-war-puts-dubai-s-crypto-hub-bitcoin-to-the-test</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 02 Jan 2027 02:07:00 GMT</pubDate>
       <category>Lifestyle</category>
       <description>Horoscope</description>
-    </item>
-    <item>
-      <title>US chip curbs on China set to become law, risking renewed trade tensions</title>
-      <link>https://www.voiceofstartup.bd/en/read/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tension</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tension</guid>
-      <pubDate>Fri, 01 Jan 2027 19:35:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>US chip curbs on China set to become law, risking renewed trade tensions</description>
     </item>
   </channel>
 </rss>

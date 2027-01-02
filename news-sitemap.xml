@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bsec-has-removed-the-condition-of-taking-prior-permission-for-foreclos</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:32:07.499Z</news:publication_date>
+      <news:title>বন্ধকী শেয়ার বাজেয়াপ্তে পূর্বানুমতি নেওয়ার শর্ত তুলে নিল বিএসইসি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bsec-has-removed-the-condition-of-taking-prior-permission-for-foreclos</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:32:07.499Z</news:publication_date>
+      <news:title>BSEC has removed the condition of taking prior permission for foreclosure of mortgage shares</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/iran-war-puts-dubai-s-crypto-hub-bitcoin-to-the-test</loc>
     <news:news>
       <news:publication>
