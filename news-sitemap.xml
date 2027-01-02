@@ -3036,26 +3036,4 @@
       <news:title>Anthropic to Retain Claude API Data for 30 Days</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/apply-quickly-for-citibank-jobs-without-experience</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:04:05.100Z</news:publication_date>
-      <news:title>অভিজ্ঞতা ছাড়াও সিটি ব্যাংকে চাকরি পেতে দ্রুত আবেদন করুন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/apply-quickly-for-citibank-jobs-without-experience</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:04:05.100Z</news:publication_date>
-      <news:title>City Bank Hiring Assistant Officers; No Experience Required</news:title>
-    </news:news>
-  </url>
 </urlset>
