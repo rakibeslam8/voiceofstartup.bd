@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/bangladesh-s-rajendra-has-jumped-700-times-from-an-airplane</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:03:18.478Z</news:publication_date>
+      <news:title>উড়োজাহাজ থেকে ৭০০ বার ঝাঁপ দিয়েছেন বাংলাদেশের রাজেন্দ্র</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/bangladesh-s-rajendra-has-jumped-700-times-from-an-airplane</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:03:18.478Z</news:publication_date>
+      <news:title>Bangladesh&#39;s Rajendra has jumped 700 times from an airplane</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/in-2027-we-want-to-reduce-the-defaulted-loans-by-8-10-percent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:02:13.920Z</news:publication_date>
+      <news:title>২০২৭ সালে খেলাপি ঋণ ৮–১০ শতাংশ কমিয়ে আনতে চাই</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/in-2027-we-want-to-reduce-the-defaulted-loans-by-8-10-percent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:02:13.920Z</news:publication_date>
+      <news:title>In 2027, we want to reduce the defaulted loans by 8-10 percent</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/shipping-corporation-wants-to-buy-39-more-ships-to-transport-goods-by</loc>
     <news:news>
       <news:publication>

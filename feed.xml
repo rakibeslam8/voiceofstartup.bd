@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:02:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:03:18 GMT</lastBuildDate>
+    <item>
+      <title>উড়োজাহাজ থেকে ৭০০ বার ঝাঁপ দিয়েছেন বাংলাদেশের রাজেন্দ্র</title>
+      <link>https://www.voiceofstartup.bd/read/bangladesh-s-rajendra-has-jumped-700-times-from-an-airplane</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/bangladesh-s-rajendra-has-jumped-700-times-from-an-airplane</guid>
+      <pubDate>Sat, 02 Jan 2027 04:03:18 GMT</pubDate>
+      <category>লাইফস্টাইল</category>
+      <description>পাখির ডানার মতো বিশেষ পোশাক পরে উড়োজাহাজ থেকে শূন্যে ঝাঁপ দেন রাজেন্দ্র সরকার—কখনো সদলে, কখনো একা। এ সময় তাঁর স্যুটে লেখা থাকে—অ, আ, ক, খ।</description>
+    </item>
+    <item>
+      <title>২০২৭ সালে খেলাপি ঋণ ৮–১০ শতাংশ কমিয়ে আনতে চাই</title>
+      <link>https://www.voiceofstartup.bd/read/in-2027-we-want-to-reduce-the-defaulted-loans-by-8-10-percent</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/in-2027-we-want-to-reduce-the-defaulted-loans-by-8-10-percent</guid>
+      <pubDate>Sat, 02 Jan 2027 04:02:13 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>বিশেষ সাক্ষাৎকার: আমির খসরু মাহমুদ চৌধুরী</description>
+    </item>
     <item>
       <title>সমুদ্রপথে পণ্য পরিবহনে আরও ৩৯ জাহাজ কিনতে চায় শিপিং করপোরেশন</title>
       <link>https://www.voiceofstartup.bd/read/shipping-corporation-wants-to-buy-39-more-ships-to-transport-goods-by</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 08:35:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>বিদায়ী ২০২৬ সালে এক ক্যালেন্ডার বছরে প্রথমবারের মতো ৩৫ লাখ টিইইউ ছাড়িয়েছে দেশের প্রধান সমুদ্রবন্দর।</description>
-    </item>
-    <item>
-      <title>সম্ভাবনা আছে, বাধা শুধু নিয়মকানুনে</title>
-      <link>https://www.voiceofstartup.bd/read/post-mycqi8hoqyz</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-mycqi8hoqyz</guid>
-      <pubDate>Fri, 01 Jan 2027 08:35:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>নতুন উদ্যোক্তা</description>
-    </item>
-    <item>
-      <title>আর দীর্ঘ অপেক্ষা নয়: জানুয়ারি থেকে ১৪ দিনেই শুরু করা যাবে ব্যবসা</title>
-      <link>https://www.voiceofstartup.bd/read/no-more-long-wait-you-can-start-your-business-in-just-14-days-from-jan</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/no-more-long-wait-you-can-start-your-business-in-just-14-days-from-jan</guid>
-      <pubDate>Fri, 01 Jan 2027 08:07:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বর্তমানে ব্যবসা শুরুর ছাড়পত্র পেতে ৩৫৫ দিন পর্যন্ত সময় লাগতে পারে। নতুন ব্যবস্থায় এ অপেক্ষা কমিয়ে দুই সপ্তাহে নামিয়ে আনার লক্ষ্য রাখা হয়েছে।</description>
     </item>
   </channel>
 </rss>
