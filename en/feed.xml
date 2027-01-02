@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:06:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:33:19 GMT</lastBuildDate>
+    <item>
+      <title>From Madhu Mela to Ras Mela, when to go to any festival, keep the dates at the beginning of the year</title>
+      <link>https://www.voiceofstartup.bd/en/read/from-madhu-mela-to-ras-mela-when-to-go-to-any-festival-keep-the-dates</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/from-madhu-mela-to-ras-mela-when-to-go-to-any-festival-keep-the-dates</guid>
+      <pubDate>Sat, 02 Jan 2027 08:33:19 GMT</pubDate>
+      <category>Lifestyle</category>
+      <description>The interest of travelers has been created around these events in different parts of the country. Whenever there will be a festival, you can mark the possible dates in the calendar at the beginning of the new year.</description>
+    </item>
+    <item>
+      <title>You speak in Bengali, foreigners listen in English</title>
+      <link>https://www.voiceofstartup.bd/en/read/you-speak-in-bengali-foreigners-listen-in-english</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/you-speak-in-bengali-foreigners-listen-in-english</guid>
+      <pubDate>Sat, 02 Jan 2027 08:32:09 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Tutorial: Episode – 85</description>
+    </item>
     <item>
       <title>Ctg port sets new cargo, vessel handling records</title>
       <link>https://www.voiceofstartup.bd/en/read/ctg-port-sets-new-cargo-vessel-handling-records</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 19:07:00 GMT</pubDate>
       <category>International Startups</category>
       <description>Anthropic to audit data practices, vendor ties after privacy incidents</description>
-    </item>
-    <item>
-      <title>Check the price of smartphones in the market now</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-myd6l0c2e5h</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-myd6l0c2e5h</guid>
-      <pubDate>Fri, 01 Jan 2027 16:04:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>market price</description>
-    </item>
-    <item>
-      <title>Binance Wallet suspends crypto relay services after security incident</title>
-      <link>https://www.voiceofstartup.bd/en/read/binance-wallet-suspends-crypto-relay-services-after-security-incident</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/binance-wallet-suspends-crypto-relay-services-after-security-incident</guid>
-      <pubDate>Fri, 01 Jan 2027 15:05:00 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>Binance Wallet&#39;s cross-chain bridge service suspended the route provided by Relay and blacklisted the affected contracts, preventing users from granting new approvals to them.</description>
     </item>
   </channel>
 </rss>

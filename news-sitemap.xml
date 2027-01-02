@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/from-madhu-mela-to-ras-mela-when-to-go-to-any-festival-keep-the-dates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:33:19.099Z</news:publication_date>
+      <news:title>মধুমেলা থেকে রাসমেলা কোন উৎসবে কখন যাবেন, বছরের শুরুতেই টুকে রাখুন তারিখ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/from-madhu-mela-to-ras-mela-when-to-go-to-any-festival-keep-the-dates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:33:19.099Z</news:publication_date>
+      <news:title>From Madhu Mela to Ras Mela, when to go to any festival, keep the dates at the beginning of the year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/you-speak-in-bengali-foreigners-listen-in-english</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:32:09.440Z</news:publication_date>
+      <news:title>আপনি বাংলায় বলবেন, বিদেশিরা শুনবেন ইংরেজিতে...</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/you-speak-in-bengali-foreigners-listen-in-english</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:32:09.440Z</news:publication_date>
+      <news:title>You speak in Bengali, foreigners listen in English</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/ctg-port-sets-new-cargo-vessel-handling-records</loc>
     <news:news>
       <news:publication>
@@ -2990,94 +3034,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
       <news:title>Policy rate cut fails to boost private credit growth, lending rate remains at 11.71%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/doubled-fuel-import-bill-piles-pressure-on-taka-dollar-reserves</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>জ্বালানি আমদানির ব্যয় দ্বিগুণ, চাপে টাকা ও ডলারের রিজার্ভ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/doubled-fuel-import-bill-piles-pressure-on-taka-dollar-reserves</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>Doubled fuel import bill piles pressure on taka, dollar reserves</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mybb2ephazs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>ত্বকের যত্নে কী করেন ‘দার-ই-নিজাত’-এর জারিয়াব</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mybb2ephazs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>Skin care and style secrets of ‘Dar-e-Nijat’ star Dur-e-Fishan Saleem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/5-lakh-suzuki-bikes-now-on-bangladesh-s-roads</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>বাংলাদেশের সড়কে এখন ৫ লাখ সুজুকি মোটরসাইকেল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/5-lakh-suzuki-bikes-now-on-bangladesh-s-roads</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>5 lakh Suzuki bikes now on Bangladesh’s roads</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/bb-eases-monetary-policy-further-to-support-fragile-recovery</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>ভঙ্গুর পুনরুদ্ধারে সহায়তায় মুদ্রানীতি আরও শিথিল করল বাংলাদেশ ব্যাংক</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/bb-eases-monetary-policy-further-to-support-fragile-recovery</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:37:00.191Z</news:publication_date>
-      <news:title>BB eases monetary policy further to support fragile recovery</news:title>
     </news:news>
   </url>
 </urlset>
