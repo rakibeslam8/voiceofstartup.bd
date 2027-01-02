@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:33:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:02:05 GMT</lastBuildDate>
+    <item>
+      <title>ইরান যুদ্ধ দুবাইয়ের ক্রিপ্টো হাব, বিটকয়েনকে পরীক্ষায় ফেলেছে</title>
+      <link>https://www.voiceofstartup.bd/read/iran-war-puts-dubai-s-crypto-hub-bitcoin-to-the-test</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/iran-war-puts-dubai-s-crypto-hub-bitcoin-to-the-test</guid>
+      <pubDate>Sat, 02 Jan 2027 09:02:05 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ইরান যুদ্ধ দুবাইয়ের ক্রিপ্টো হাব, বিটকয়েনকে পরীক্ষায় ফেলেছে</description>
+    </item>
     <item>
       <title>মধুমেলা থেকে রাসমেলা কোন উৎসবে কখন যাবেন, বছরের শুরুতেই টুকে রাখুন তারিখ</title>
       <link>https://www.voiceofstartup.bd/read/from-madhu-mela-to-ras-mela-when-to-go-to-any-festival-keep-the-dates</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 19:35:00 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>সংবেদনশীল মার্কিন চিপ প্রযুক্তিতে চীনের প্রবেশাধিকার সীমিত করার নতুন বিধিনিষেধ আইনে পরিণত হতে চলেছে। এতে বিশ্বের দুই বৃহত্তম অর্থনীতির মধ্যে বাণিজ্য উত্তেজনা আবার বাড়ার ঝুঁকি দেখা দিয়েছে।</description>
-    </item>
-    <item>
-      <title>গোপনীয়তা-সংক্রান্ত দুই ঘটনার পর ডেটা সংগ্রহ ও সরবরাহকারীদের সঙ্গে সম্পর্ক নিরীক্ষা করবে অ্যানথ্রপিক</title>
-      <link>https://www.voiceofstartup.bd/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</guid>
-      <pubDate>Fri, 01 Jan 2027 19:07:00 GMT</pubDate>
-      <category>আন্তর্জাতিক স্টার্টআপ</category>
-      <description>গত এক সপ্তাহে ব্যবহারকারীর গোপনীয়তা-সংক্রান্ত দুটি ঘটনা প্রকাশের পর নিজেদের ডেটা সংগ্রহের চর্চা ও সরবরাহকারী প্রতিষ্ঠানের সঙ্গে সম্পর্ক নিরীক্ষার ঘোষণা দিয়েছে অ্যানথ্রপিক।</description>
     </item>
   </channel>
 </rss>

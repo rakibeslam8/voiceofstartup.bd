@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/iran-war-puts-dubai-s-crypto-hub-bitcoin-to-the-test</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:02:05.940Z</news:publication_date>
+      <news:title>ইরান যুদ্ধ দুবাইয়ের ক্রিপ্টো হাব, বিটকয়েনকে পরীক্ষায় ফেলেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/iran-war-puts-dubai-s-crypto-hub-bitcoin-to-the-test</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:02:05.940Z</news:publication_date>
+      <news:title>Iran war puts Dubai&#39;s crypto hub, Bitcoin to the test</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/from-madhu-mela-to-ras-mela-when-to-go-to-any-festival-keep-the-dates</loc>
     <news:news>
       <news:publication>
@@ -2990,50 +3012,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T09:36:00.191Z</news:publication_date>
       <news:title>Qawmi Job Fair 2027 to open job opportunities for madrasa graduates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/economic-recovery-to-remain-fragile-warns-bb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
-      <news:title>অর্থনৈতিক পুনরুদ্ধার ধীরগতির ও ভঙ্গুর থাকবে: বাংলাদেশ ব্যাংকের সতর্কবার্তা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/economic-recovery-to-remain-fragile-warns-bb</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
-      <news:title>Economic recovery to remain fragile, warns BB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/policy-rate-cut-fails-to-boost-private-credit-growth-lending-rate-rema</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
-      <news:title>নীতি সুদহার কমালেও বাড়েনি বেসরকারি ঋণ প্রবৃদ্ধি, ঋণের সুদহার ১১.৭১%-এ অপরিবর্তিত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/policy-rate-cut-fails-to-boost-private-credit-growth-lending-rate-rema</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T09:06:00.171Z</news:publication_date>
-      <news:title>Policy rate cut fails to boost private credit growth, lending rate remains at 11.71%</news:title>
     </news:news>
   </url>
 </urlset>

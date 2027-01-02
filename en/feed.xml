@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:33:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:02:05 GMT</lastBuildDate>
+    <item>
+      <title>Iran war puts Dubai&#39;s crypto hub, Bitcoin to the test</title>
+      <link>https://www.voiceofstartup.bd/en/read/iran-war-puts-dubai-s-crypto-hub-bitcoin-to-the-test</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/iran-war-puts-dubai-s-crypto-hub-bitcoin-to-the-test</guid>
+      <pubDate>Sat, 02 Jan 2027 09:02:05 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Iran war puts Dubai&#39;s crypto hub, Bitcoin to the test</description>
+    </item>
     <item>
       <title>From Madhu Mela to Ras Utsab: Festival Dates to Note Down at the Start of the Year</title>
       <link>https://www.voiceofstartup.bd/en/read/from-madhu-mela-to-ras-mela-when-to-go-to-any-festival-keep-the-dates</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 19:35:00 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>US chip curbs on China set to become law, risking renewed trade tensions</description>
-    </item>
-    <item>
-      <title>Anthropic to audit data practices, vendor ties after privacy incidents</title>
-      <link>https://www.voiceofstartup.bd/en/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents</guid>
-      <pubDate>Fri, 01 Jan 2027 19:07:00 GMT</pubDate>
-      <category>International Startups</category>
-      <description>Anthropic to audit data practices, vendor ties after privacy incidents</description>
     </item>
   </channel>
 </rss>
