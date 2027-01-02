@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/foreign-airlines-shun-ctg-airport-amid-infrastructure-gaps-commercial</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:34:06.318Z</news:publication_date>
+      <news:title>বিদেশী এয়ারলাইন্সগুলি অবকাঠামোগত ঘাটতি, বাণিজ্যিক সীমাবদ্ধতার মধ্যে Ctg বিমানবন্দর এড়িয়ে চলে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/foreign-airlines-shun-ctg-airport-amid-infrastructure-gaps-commercial</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:34:06.318Z</news:publication_date>
+      <news:title>Foreign airlines shun Ctg airport amid infrastructure gaps, commercial constraints</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/oil-prices-at-90-a-barrel-may-rise-further-after-iran-attack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:33:09.208Z</news:publication_date>
+      <news:title>তেলের দাম ব্যারেলপ্রতি ৯০ ডলার, ইরানে হামলার পর আরও বাড়তে পারে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/oil-prices-at-90-a-barrel-may-rise-further-after-iran-attack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:33:09.208Z</news:publication_date>
+      <news:title>Oil prices at $90 a barrel, may rise further after Iran attack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/brtc-ed-bus-captain-jobs-post-100</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:32:09.399Z</news:publication_date>
+      <news:title>বিআরটিসিতে ইডি বাস ক্যাপ্টেন পদে চাকরি, পদ ১০০</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/brtc-ed-bus-captain-jobs-post-100</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:32:09.399Z</news:publication_date>
+      <news:title>BRTC ED Bus Captain Jobs, Post 100</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices</loc>
     <news:news>
       <news:publication>
@@ -2990,94 +3056,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T07:02:08.587Z</news:publication_date>
       <news:title>Year-start vs year-end prices: how much more five staples now cost</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/you-will-get-provident-fund-with-job-insurance-and-allowance-in-walton</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:35:05.863Z</news:publication_date>
-      <news:title>ওয়ালটনে চাকরি, বিমা-ভাতাসহ পাবেন প্রভিডেন্ট ফান্ড</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/you-will-get-provident-fund-with-job-insurance-and-allowance-in-walton</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:35:05.863Z</news:publication_date>
-      <news:title>Walton Hiring Sales Coordinator; Package Includes Provident Fund, Insurance, Allowances</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/no-one-was-ready-ai-powered-hacks-rattle-governments-businesses-in-202</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:34:06.111Z</news:publication_date>
-      <news:title>‘কেউ প্রস্তুত ছিল না’: ২০২৬ সালে এআই-চালিত সাইবার হামলায় নাড়া খেল সরকার ও ব্যবসা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/no-one-was-ready-ai-powered-hacks-rattle-governments-businesses-in-202</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:34:06.111Z</news:publication_date>
-      <news:title>‘No one was ready’: AI-powered hacks rattle governments, businesses in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/investing-in-banking-sector-shares-is-the-least-risky-in-the-stock-mar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:33:05.462Z</news:publication_date>
-      <news:title>শেয়ারবাজারে ব্যাংক খাতের শেয়ারে বিনিয়োগ সবচেয়ে কম ঝুঁকিপূর্ণ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/investing-in-banking-sector-shares-is-the-least-risky-in-the-stock-mar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:33:05.462Z</news:publication_date>
-      <news:title>Bank Shares Carry the Least Valuation Risk on the Stock Market</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/umrah-holiday-not-seen-in-a-year-and-a-half-dismissed-joint-commission</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:32:06.327Z</news:publication_date>
-      <news:title>ওমরাহর ছুটিতে দেড় বছরেও দেখা নেই, বরখাস্ত কাস্টমসের যুগ্ম কমিশনার</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/umrah-holiday-not-seen-in-a-year-and-a-half-dismissed-joint-commission</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:32:06.327Z</news:publication_date>
-      <news:title>Customs Joint Commissioner Dismissed After Failing to Return From Umrah Leave for Over a Year</news:title>
     </news:news>
   </url>
 </urlset>
