@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:02:05.389Z</news:publication_date>
+      <news:title>দক্ষিণ কোরিয়ার রপ্তানি AI বুমের জন্য অর্ধ শতাব্দীরও বেশি সময়ে সেরা বছর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:02:05.389Z</news:publication_date>
+      <news:title>South Korea exports post best year in more than half a century on AI boom</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/foreign-airlines-shun-ctg-airport-amid-infrastructure-gaps-commercial</loc>
     <news:news>
       <news:publication>
@@ -3034,28 +3056,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T07:04:05.100Z</news:publication_date>
       <news:title>City Bank Hiring Assistant Officers; No Experience Required</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/two-prices-at-the-beginning-and-end-of-the-year-how-much-the-cost-of-f</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:02:08.587Z</news:publication_date>
-      <news:title>বছরের শুরু ও শেষে দুই দাম, পাঁচ নিত্যপণ্যে খরচ কত বাড়ল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/two-prices-at-the-beginning-and-end-of-the-year-how-much-the-cost-of-f</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:02:08.587Z</news:publication_date>
-      <news:title>Year-start vs year-end prices: how much more five staples now cost</news:title>
     </news:news>
   </url>
 </urlset>

@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:34:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:02:05 GMT</lastBuildDate>
+    <item>
+      <title>South Korea exports post best year in more than half a century on AI boom</title>
+      <link>https://www.voiceofstartup.bd/en/read/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-b</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-b</guid>
+      <pubDate>Sat, 02 Jan 2027 07:02:05 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Exports from Asia&#39;s fourth-largest economy, a bellwether for global trade, rose in December 103.3 percent from a year earlier</description>
+    </item>
     <item>
       <title>Foreign airlines shun Ctg airport amid infrastructure gaps, commercial constraints</title>
       <link>https://www.voiceofstartup.bd/en/read/foreign-airlines-shun-ctg-airport-amid-infrastructure-gaps-commercial</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 13:04:12 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>The system uses artificial intelligence, machine learning and automated profiling to identify risky consignments</description>
-    </item>
-    <item>
-      <title>Are &#39;doctor&#39;s shoes&#39; really good for your feet?</title>
-      <link>https://www.voiceofstartup.bd/en/read/is-doctor-s-shoe-really-good-for-feet</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/is-doctor-s-shoe-really-good-for-feet</guid>
-      <pubDate>Fri, 01 Jan 2027 13:03:12 GMT</pubDate>
-      <category>Lifestyle</category>
-      <description>Doctors recommend specially designed footwear to ease foot pain, but one type of shoe does not suit every foot.</description>
     </item>
   </channel>
 </rss>

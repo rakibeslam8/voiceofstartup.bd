@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:34:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:02:05 GMT</lastBuildDate>
+    <item>
+      <title>দক্ষিণ কোরিয়ার রপ্তানি AI বুমের জন্য অর্ধ শতাব্দীরও বেশি সময়ে সেরা বছর</title>
+      <link>https://www.voiceofstartup.bd/read/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-b</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-b</guid>
+      <pubDate>Sat, 02 Jan 2027 07:02:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>এশিয়ার চতুর্থ বৃহত্তম অর্থনীতির রপ্তানি, বৈশ্বিক বাণিজ্যের জন্য একটি বেলওয়েদার, ডিসেম্বরে এক বছরের আগের তুলনায় ১০৩.৩ শতাংশ বেড়েছে</description>
+    </item>
     <item>
       <title>বিদেশী এয়ারলাইন্সগুলি অবকাঠামোগত ঘাটতি, বাণিজ্যিক সীমাবদ্ধতার মধ্যে Ctg বিমানবন্দর এড়িয়ে চলে</title>
       <link>https://www.voiceofstartup.bd/read/foreign-airlines-shun-ctg-airport-amid-infrastructure-gaps-commercial</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 13:04:12 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>ঝুঁকিপূর্ণ চালান শনাক্তে ব্যবস্থাটি কৃত্রিম বুদ্ধিমত্তা, মেশিন লার্নিং ও স্বয়ংক্রিয় প্রোফাইলিং ব্যবহার করে।</description>
-    </item>
-    <item>
-      <title>ডক্টরস শু কি সত্যিই পায়ের জন্য ভালো</title>
-      <link>https://www.voiceofstartup.bd/read/is-doctor-s-shoe-really-good-for-feet</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/is-doctor-s-shoe-really-good-for-feet</guid>
-      <pubDate>Fri, 01 Jan 2027 13:03:12 GMT</pubDate>
-      <category>লাইফস্টাইল</category>
-      <description>পায়ের ব্যথা কমাতে বিশেষ ধরনের জুতা ব্যবহারের পরামর্শ দেন চিকিৎসকেরা। তবে সবার পায়ের জন্য একই ধরনের জুতা উপযোগী নয়।</description>
     </item>
   </channel>
 </rss>
