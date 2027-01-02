@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:03:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:32:08 GMT</lastBuildDate>
+    <item>
+      <title>Is it necessary to learn all the skills to build a career?</title>
+      <link>https://www.voiceofstartup.bd/en/read/is-it-necessary-to-learn-all-the-skills-to-build-a-career</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/is-it-necessary-to-learn-all-the-skills-to-build-a-career</guid>
+      <pubDate>Sat, 02 Jan 2027 04:32:08 GMT</pubDate>
+      <category>Opportunities &amp; Resources</category>
+      <description>Need to get better at a skill, learn new skills to move into a new career, or add skills in another area to existing skills.</description>
+    </item>
     <item>
       <title>Bangladesh&#39;s Rajendra has jumped 700 times from an airplane</title>
       <link>https://www.voiceofstartup.bd/en/read/bangladesh-s-rajendra-has-jumped-700-times-from-an-airplane</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 09:05:01 GMT</pubDate>
       <category>Technology &amp; AI</category>
       <description>As the calendar turns, a different scene greets visitors to Google&#39;s homepage, the internet&#39;s most familiar address.</description>
-    </item>
-    <item>
-      <title>Chittagong Port handles record 3.5mn containers</title>
-      <link>https://www.voiceofstartup.bd/en/read/chittagong-port-handles-record-3-5mn-containers</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/chittagong-port-handles-record-3-5mn-containers</guid>
-      <pubDate>Fri, 01 Jan 2027 08:35:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>Chittagong Port handles record 3.5mn containers</description>
     </item>
   </channel>
 </rss>

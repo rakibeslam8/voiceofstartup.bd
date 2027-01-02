@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/is-it-necessary-to-learn-all-the-skills-to-build-a-career</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:32:08.764Z</news:publication_date>
+      <news:title>ক্যারিয়ার গড়তে সব দক্ষতা শেখার প্রয়োজন আছে কি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/is-it-necessary-to-learn-all-the-skills-to-build-a-career</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:32:08.764Z</news:publication_date>
+      <news:title>Is it necessary to learn all the skills to build a career?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/bangladesh-s-rajendra-has-jumped-700-times-from-an-airplane</loc>
     <news:news>
       <news:publication>
