@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/looking-at-the-world-market-for-egg-and-meat-exports-the-target-is-100</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:33:09.116Z</news:publication_date>
+      <news:title>ডিম-মাংস রপ্তানিতে বিশ্ববাজারের দিকে নজর, লক্ষ্য ১০০ কোটি ডলার</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/looking-at-the-world-market-for-egg-and-meat-exports-the-target-is-100</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:33:09.116Z</news:publication_date>
+      <news:title>Looking at the world market for egg and meat exports, the target is 100 million dollars</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/alo-talk-is-a-new-app-for-talking-on-the-internet</loc>
     <news:news>
       <news:publication>
@@ -2880,28 +2902,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T11:39:00.174Z</news:publication_date>
       <news:title>Safa Kabir in regal black: five pictures</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchl</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:34:07.913Z</news:publication_date>
-      <news:title>যুদ্ধ, হ্যাকিং ও এআই প্রতিযোগিতা: ২০২৭ সালের শীর্ষ ঝুঁকি দেখছেন বিনিয়োগকারীরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchl</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:34:07.913Z</news:publication_date>
-      <news:title>Wars, hacks and the AI race top investors&#39; 2027 geopolitical risk watchlist</news:title>
     </news:news>
   </url>
 </urlset>
