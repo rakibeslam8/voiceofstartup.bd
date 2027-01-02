@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/us-raises-tariff-on-canadian-autos-intensifying-trade-war</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:35:08.407Z</news:publication_date>
+      <news:title>মার্কিন যুক্তরাষ্ট্র কানাডিয়ান অটোর উপর শুল্ক বাড়াচ্ছে, বাণিজ্য যুদ্ধ তীব্রতর করছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/us-raises-tariff-on-canadian-autos-intensifying-trade-war</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:35:08.407Z</news:publication_date>
+      <news:title>US raises tariff on Canadian autos, intensifying trade war</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/govt-considering-5-tax-cut-easy-loans-to-push-industries-towards-lpg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:34:04.996Z</news:publication_date>
+      <news:title>সরকার ৫% ট্যাক্স কমানোর কথা বিবেচনা করছে, শিল্পগুলিকে এলপিজির দিকে ঠেলে দেওয়ার জন্য সহজ ঋণ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/govt-considering-5-tax-cut-easy-loans-to-push-industries-towards-lpg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:34:04.996Z</news:publication_date>
+      <news:title>Govt considering 5% tax cut, easy loans to push industries towards LPG</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/5-tricks-to-keep-private-information-private-on-chatgpt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:33:07.105Z</news:publication_date>
+      <news:title>চ্যাটজিপিটিতে ব্যক্তিগত তথ্য গোপন রাখার ৫ কৌশল</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/5-tricks-to-keep-private-information-private-on-chatgpt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:33:07.105Z</news:publication_date>
+      <news:title>5 tricks to keep private information private on chatgpt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/is-it-necessary-to-learn-all-the-skills-to-build-a-career</loc>
     <news:news>
       <news:publication>
