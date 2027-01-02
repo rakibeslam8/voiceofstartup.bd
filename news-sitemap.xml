@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/ctg-port-sets-new-cargo-vessel-handling-records</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:06:05.223Z</news:publication_date>
+      <news:title>Ctg পোর্ট নতুন কার্গো, জাহাজ পরিচালনার রেকর্ড স্থাপন করেছে</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/ctg-port-sets-new-cargo-vessel-handling-records</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:06:05.223Z</news:publication_date>
+      <news:title>Ctg port sets new cargo, vessel handling records</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/s-p-500-advances-for-2026-despite-losses-in-final-four-months</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:05:07.613Z</news:publication_date>
+      <news:title>শেষ চার মাসে ক্ষতি সত্ত্বেও ২০২৬-এর জন্য S&amp;P ৫০০ অগ্রসর হয়েছে৷</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/s-p-500-advances-for-2026-despite-losses-in-final-four-months</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:05:07.613Z</news:publication_date>
+      <news:title>S&amp;P 500 advances for 2026 despite losses in final four months</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/what-is-neuralis-what-is-its-function</loc>
     <news:news>
       <news:publication>

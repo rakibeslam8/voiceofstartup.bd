@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:04:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:06:05 GMT</lastBuildDate>
+    <item>
+      <title>Ctg পোর্ট নতুন কার্গো, জাহাজ পরিচালনার রেকর্ড স্থাপন করেছে</title>
+      <link>https://www.voiceofstartup.bd/read/ctg-port-sets-new-cargo-vessel-handling-records</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/ctg-port-sets-new-cargo-vessel-handling-records</guid>
+      <pubDate>Sat, 02 Jan 2027 08:06:05 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>চট্টগ্রাম বন্দর ২০২৬ সালে রেকর্ড পরিমাণ কন্টেইনার, কার্গো এবং জাহাজ পরিচালনা করেছে, যদিও তিনটি সূচকেই প্রবৃদ্ধি তিন শতাংশের নিচে ছিল।</description>
+    </item>
+    <item>
+      <title>শেষ চার মাসে ক্ষতি সত্ত্বেও ২০২৬-এর জন্য S&amp;P ৫০০ অগ্রসর হয়েছে৷</title>
+      <link>https://www.voiceofstartup.bd/read/s-p-500-advances-for-2026-despite-losses-in-final-four-months</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/s-p-500-advances-for-2026-despite-losses-in-final-four-months</guid>
+      <pubDate>Sat, 02 Jan 2027 08:05:07 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>শুক্রবার, S&amp;P ৫০০ তার চতুর্থ টানা দৈনিক পতনের জন্য ০.৯০ শতাংশ কমেছে</description>
+    </item>
     <item>
       <title>নিউরালিস কী, এর কাজ আসলে কী</title>
       <link>https://www.voiceofstartup.bd/read/what-is-neuralis-what-is-its-function</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 15:05:00 GMT</pubDate>
       <category>প্রযুক্তি ও এআই</category>
       <description>বিনান্স ওয়ালেট রিলে প্রোটোকলের রুট স্থগিত করেছে এবং ক্ষতিগ্রস্ত স্মার্ট কন্ট্রাক্ট ব্ল্যাকলিস্ট করেছে। ফলে ব্যবহারকারীরা এসব কন্ট্রাক্টে নতুন করে অনুমোদন দিতে পারছেন না।</description>
-    </item>
-    <item>
-      <title>চট্টগ্রাম বন্দর দিয়ে কনটেইনার পরিবহন বেড়েছে ৩ শতাংশ</title>
-      <link>https://www.voiceofstartup.bd/read/post-myd4fsfgth9</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-myd4fsfgth9</guid>
-      <pubDate>Fri, 01 Jan 2027 15:05:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>বিদায়ী ২০২৬ সালে চট্টগ্রাম বন্দর দিয়ে কনটেইনারের পাশাপাশি পণ্য পরিবহনও বেড়েছে। এ ছাড়া রাজস্ব আয় বেড়েছে প্রায় সাড়ে ৩৮ শতাংশ।</description>
-    </item>
-    <item>
-      <title>মূল্যস্ফীতি স্বস্তিদায়ক পর্যায়ে নেমে আসুক</title>
-      <link>https://www.voiceofstartup.bd/read/post-myd3d79livw</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-myd3d79livw</guid>
-      <pubDate>Fri, 01 Jan 2027 14:36:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>নতুন বছরের প্রত্যাশা</description>
     </item>
   </channel>
 </rss>
