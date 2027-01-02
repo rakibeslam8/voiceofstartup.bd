@@ -41,7 +41,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-02T05:02:06.651Z</news:publication_date>
-      <news:title>Half of the bank&#39;s deposits are now FDRs</news:title>
+      <news:title>Half of all bank deposits now held in FDRs</news:title>
     </news:news>
   </url>
   <url>
@@ -3144,94 +3144,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T05:54:00.147Z</news:publication_date>
       <news:title>The fireworks that light up New Year skies: how big is the global industry?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-myb3kbsrfpf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
-      <news:title>নিয়োগ দেবে ইবনে সিনা, ২৩ থেকে ৩২ বছর হলেই আবেদন করুন</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-myb3kbsrfpf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
-      <news:title>Ibne Sina hiring: apply if you are aged 23 to 32</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
-      <news:title>রিয়াদে নতুন হুতি হামলার পর তেলের দাম ২ শতাংশের বেশি বেড়েছে</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
-      <news:title>Oil prices rise more than 2% after fresh Houthi strikes on Riyadh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-myb4mxtmv2n</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
-      <news:title>আনুষ্ঠানিক চাকরিতে মাসিক গড় আয় সাড়ে ২৭ হাজার, অনানুষ্ঠানিক চাকরিতে ১৬ হাজার টাকা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-myb4mxtmv2n</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
-      <news:title>Formal jobs pay Tk 27,500 a month on average, informal jobs Tk 16,000</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-myb3lkz9kx8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
-      <news:title>এআই নিয়ে জিওফ্রে হিন্টনের ভয়ংকর ভবিষ্যদ্বাণী</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-myb3lkz9kx8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
-      <news:title>Geoffrey Hinton issues grim warning on AI&#39;s future</news:title>
     </news:news>
   </url>
 </urlset>
