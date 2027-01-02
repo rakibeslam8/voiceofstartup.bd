@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/where-is-the-way-to-increase-the-government-s-income</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:02:08.854Z</news:publication_date>
+      <news:title>সরকারের আয় বাড়ানোর পথ কোথায়</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/where-is-the-way-to-increase-the-government-s-income</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:02:08.854Z</news:publication_date>
+      <news:title>Where is the way to increase the government&#39;s income?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/cheating-in-the-name-of-income-tax-refund-nbr-warns</loc>
     <news:news>
       <news:publication>
@@ -2902,50 +2924,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T11:09:00.132Z</news:publication_date>
       <news:title>Bangladesh Krishi Bank wins remittance award in Florida</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mybgfahqpxj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:04:00.326Z</news:publication_date>
-      <news:title>২০২৬ সালের শেষ সন্ধ্যা নিয়ে গুগলের বিশেষ ডুডল</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mybgfahqpxj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:04:00.326Z</news:publication_date>
-      <news:title>Google marks the last evening of 2026 with a special doodle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-mybggj8twx3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:04:00.326Z</news:publication_date>
-      <news:title>২০২৭ সালের ব্যবসায়িক কৌশল চূড়ান্ত করল নাবিল গ্রুপ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-mybggj8twx3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:04:00.326Z</news:publication_date>
-      <news:title>Nabil Group finalises 2027 business strategy</news:title>
     </news:news>
   </url>
 </urlset>
