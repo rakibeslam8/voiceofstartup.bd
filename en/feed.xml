@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:32:07 GMT</lastBuildDate>
+    <item>
+      <title>Alo Talk is a new app for talking on the Internet</title>
+      <link>https://www.voiceofstartup.bd/en/read/alo-talk-is-a-new-app-for-talking-on-the-internet</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/alo-talk-is-a-new-app-for-talking-on-the-internet</guid>
+      <pubDate>Sat, 02 Jan 2027 11:32:07 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>The country&#39;s internet service provider and IPTSP operator Alo Communications Limited has launched an IP phone calling app named &#39;Alo Talk&#39; to give an opportunity to talk through the Internet.</description>
+    </item>
     <item>
       <title>Where is the way to increase the government&#39;s income?</title>
       <link>https://www.voiceofstartup.bd/en/read/where-is-the-way-to-increase-the-government-s-income</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 02 Jan 2027 04:34:04 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Under the draft policy, the incentives will remain in force for a maximum of five years, after which the government will review whether to extend, amend, or withdraw them based on an assessment by the Hydrocarbon Unit.</description>
-    </item>
-    <item>
-      <title>5 ChatGPT Settings to Keep Your Personal Information Private</title>
-      <link>https://www.voiceofstartup.bd/en/read/5-tricks-to-keep-private-information-private-on-chatgpt</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/5-tricks-to-keep-private-information-private-on-chatgpt</guid>
-      <pubDate>Sat, 02 Jan 2027 04:33:07 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>ChatGPT can remember personal details, likes and dislikes, habits and sensitive information shared during conversations, leaving many users worried about privacy.</description>
     </item>
   </channel>
 </rss>

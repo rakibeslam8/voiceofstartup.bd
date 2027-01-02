@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/alo-talk-is-a-new-app-for-talking-on-the-internet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:32:07.509Z</news:publication_date>
+      <news:title>ইন্টারনেটে কথা বলার নতুন অ্যাপ আলো টক</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/alo-talk-is-a-new-app-for-talking-on-the-internet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:32:07.509Z</news:publication_date>
+      <news:title>Alo Talk is a new app for talking on the Internet</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/where-is-the-way-to-increase-the-government-s-income</loc>
     <news:news>
       <news:publication>
