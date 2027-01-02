@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/shipping-corporation-wants-to-buy-39-more-ships-to-transport-goods-by</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T03:02:11.575Z</news:publication_date>
+      <news:title>সমুদ্রপথে পণ্য পরিবহনে আরও ৩৯ জাহাজ কিনতে চায় শিপিং করপোরেশন</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/shipping-corporation-wants-to-buy-39-more-ships-to-transport-goods-by</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T03:02:11.575Z</news:publication_date>
+      <news:title>Shipping Corporation wants to buy 39 more ships to transport goods by sea</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/read/beyond-staffing-profacility-manages-about-2-000-personnel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T03:00:00.000Z</news:publication_date>
+      <news:title>কর্মী দিয়েই দায়িত্ব শেষ নয়: প্রায় ২ হাজার জনবল ব্যবস্থাপনায় প্রোফ্যাসিলিটি</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/beyond-staffing-profacility-manages-about-2-000-personnel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T03:00:00.000Z</news:publication_date>
+      <news:title>Beyond Staffing: ProFacility Manages About 2,000 Personnel</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/post-myds0j7tfhm</loc>
     <news:news>
       <news:publication>
@@ -3122,50 +3166,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T03:12:00.165Z</news:publication_date>
       <news:title>Walton&#39;s washing machine sales jump 46 percent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/megahut-making-shopping-from-home-easier-pick-love-repeat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T03:00:00.000Z</news:publication_date>
-      <news:title>ঘরে বসে কেনাকাটা সহজ করতে মেগাহাট — পিক. লাভ. রিপিট.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/megahut-making-shopping-from-home-easier-pick-love-repeat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T03:00:00.000Z</news:publication_date>
-      <news:title>MegaHut: Making shopping from home easier — Pick. Love. Repeat.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/a-sustainable-future-woven-in-jute-sirajus-salekin-and-chattogram-s-ju</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T03:00:00.000Z</news:publication_date>
-      <news:title>পাটে টেকসই ভবিষ্যতের স্বপ্ন: উদ্যোক্তা সিরাজুস সালেকিন ও চট্টগ্রামের জুটোপিয়া</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/a-sustainable-future-woven-in-jute-sirajus-salekin-and-chattogram-s-ju</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T03:00:00.000Z</news:publication_date>
-      <news:title>A sustainable future woven in jute: Sirajus Salekin and Chattogram&#39;s JUTOPIA</news:title>
     </news:news>
   </url>
 </urlset>
