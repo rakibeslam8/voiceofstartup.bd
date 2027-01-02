@@ -3168,48 +3168,4 @@
       <news:title>A sustainable future woven in jute: Sirajus Salekin and Chattogram&#39;s JUTOPIA</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-myay8rlr421</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:38:00.197Z</news:publication_date>
-      <news:title>বছরের শেষে স্থিতিশীল রয়েছে কম্পিউটার পণ্যের দাম</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-myay8rlr421</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:38:00.197Z</news:publication_date>
-      <news:title>Computer Component Prices Hold Steady at Year-End</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-myay9zaiat7</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:37:00.137Z</news:publication_date>
-      <news:title>আউটলেট ইনচার্জ পদে নিয়োগ দেবে আগোরা</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-myay9zaiat7</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:37:00.137Z</news:publication_date>
-      <news:title>Agora Hiring Outlet Incharges</news:title>
-    </news:news>
-  </url>
 </urlset>
