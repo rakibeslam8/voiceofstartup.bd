@@ -3102,48 +3102,4 @@
       <news:title>Why some people prefer artificial plants to real ones</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-myb2kb0wri7</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:54:00.147Z</news:publication_date>
-      <news:title>বন্দরে কনটেইনার ওঠানামায় রেকর্ড, ইয়ার্ডের জটে সংকটে পণ্য সরবরাহ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-myb2kb0wri7</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:54:00.147Z</news:publication_date>
-      <news:title>Chattogram Port Breaks Container Records, but Yard Congestion Threatens Cargo Flow</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-myb1gg058ax</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:54:00.147Z</news:publication_date>
-      <news:title>নববর্ষের আকাশ রাঙায় যে আতশবাজি, বিশ্বজুড়ে আতশবাজির ব্যবসা কত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-myb1gg058ax</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:54:00.147Z</news:publication_date>
-      <news:title>The fireworks that light up New Year skies: how big is the global industry?</news:title>
-    </news:news>
-  </url>
 </urlset>
