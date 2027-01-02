@@ -8,7 +8,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2027-01-02T04:35:08.407Z</news:publication_date>
-      <news:title>মার্কিন যুক্তরাষ্ট্র কানাডিয়ান অটোর উপর শুল্ক বাড়াচ্ছে, বাণিজ্য যুদ্ধ তীব্রতর করছে</news:title>
+      <news:title>কানাডার গাড়ির ওপর শুল্ক বাড়াল যুক্তরাষ্ট্র, তীব্র হচ্ছে বাণিজ্যযুদ্ধ</news:title>
     </news:news>
   </url>
   <url>
@@ -30,7 +30,7 @@
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>2027-01-02T04:34:04.996Z</news:publication_date>
-      <news:title>সরকার ৫% ট্যাক্স কমানোর কথা বিবেচনা করছে, শিল্পগুলিকে এলপিজির দিকে ঠেলে দেওয়ার জন্য সহজ ঋণ</news:title>
+      <news:title>শিল্পকে এলপিজিতে নিতে ৫% কর ছাড় ও সহজ ঋণ বিবেচনা করছে সরকার</news:title>
     </news:news>
   </url>
   <url>
@@ -63,7 +63,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-02T04:33:07.105Z</news:publication_date>
-      <news:title>5 tricks to keep private information private on chatgpt</news:title>
+      <news:title>5 ChatGPT Settings to Keep Your Personal Information Private</news:title>
     </news:news>
   </url>
   <url>
@@ -85,7 +85,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-02T04:32:08.764Z</news:publication_date>
-      <news:title>Is it necessary to learn all the skills to build a career?</news:title>
+      <news:title>Do You Need to Learn Every Skill to Build a Career?</news:title>
     </news:news>
   </url>
   <url>
@@ -107,7 +107,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-02T04:03:18.478Z</news:publication_date>
-      <news:title>Bangladesh&#39;s Rajendra has jumped 700 times from an airplane</news:title>
+      <news:title>Bangladeshi Engineer Rajendra Sarkar Has Leapt From Planes More Than 700 Times</news:title>
     </news:news>
   </url>
   <url>
@@ -3188,50 +3188,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T05:48:00.150Z</news:publication_date>
       <news:title>Geoffrey Hinton issues grim warning on AI&#39;s future</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/post-myb2j1ykwa3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T04:49:00.203Z</news:publication_date>
-      <news:title>শরীর চাঙা, তবু মন কেন ক্লান্ত</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/post-myb2j1ykwa3</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T04:49:00.203Z</news:publication_date>
-      <news:title>Body Rested, Mind Still Tired: Why Mental Fatigue Sets In</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/read/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>bn</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T04:48:00.136Z</news:publication_date>
-      <news:title>শেয়ারবাজারে পতন, ডলার শক্ত; ২০২৭ সালে এআই নিয়ে উদ্বেগ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.voiceofstartup.bd/en/read/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Voice of Startup Bangladesh</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T04:48:00.136Z</news:publication_date>
-      <news:title>Stocks dip, dollar stands tall as AI worries loom over 2027</news:title>
     </news:news>
   </url>
 </urlset>
