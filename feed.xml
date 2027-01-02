@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:32:11 GMT</lastBuildDate>
+    <item>
+      <title>গ্রাহকদের অর্থ নিরাপদ রাখা</title>
+      <link>https://www.voiceofstartup.bd/read/keeping-customers-money-safe</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/keeping-customers-money-safe</guid>
+      <pubDate>Sat, 02 Jan 2027 05:32:11 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>হ্যাকাররা ডিসেম্বরে বেশ কয়েকটি ব্যাঙ্কে আঘাত করেছিল, পরিষেবাগুলি ব্যাহত করেছিল এবং লোকসানের কারণ হয়েছিল৷</description>
+    </item>
     <item>
       <title>ব্যাংকের অর্ধেক আমানতই এখন এফডিআর</title>
       <link>https://www.voiceofstartup.bd/read/half-of-the-bank-s-deposits-are-now-fdrs</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 10:09:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>কয়েক মাসের স্বস্তির পর বাংলাদেশের বৈদেশিক মুদ্রার রিজার্ভ আবার কমছে। আমদানি ব্যয় বৃদ্ধি, রেমিট্যান্স হ্রাস ও বাংলাদেশ ব্যাংকের ডলার বিক্রিতে ২০২৭ সালের শুরুতেই নতুন উদ্বেগ তৈরি হয়েছে।</description>
-    </item>
-    <item>
-      <title>দোকানে তো ডিম বাইরে থাকে, তবে বাসায় কেন ফ্রিজে রাখতে হয়</title>
-      <link>https://www.voiceofstartup.bd/read/post-myctrap8sev</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-myctrap8sev</guid>
-      <pubDate>Fri, 01 Jan 2027 10:04:00 GMT</pubDate>
-      <category>লাইফস্টাইল</category>
-      <description>বাজার বা মুদিদোকানে ডিম সাধারণ তাপমাত্রায় রাখা হলেও বাড়িতে আনার পর তা ফ্রিজে রাখা হয়। কিন্তু কখনো কি মনে হয়েছে, কেন এমনটি করা হয়?</description>
     </item>
   </channel>
 </rss>

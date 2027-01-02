@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:32:11 GMT</lastBuildDate>
+    <item>
+      <title>Keeping customers’ money safe</title>
+      <link>https://www.voiceofstartup.bd/en/read/keeping-customers-money-safe</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/keeping-customers-money-safe</guid>
+      <pubDate>Sat, 02 Jan 2027 05:32:11 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>Hackers hit several banks in December, disrupting services and triggering losses</description>
+    </item>
     <item>
       <title>Half of the bank&#39;s deposits are now FDRs</title>
       <link>https://www.voiceofstartup.bd/en/read/half-of-the-bank-s-deposits-are-now-fdrs</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 10:09:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>Reserve buffer shrinks as 2027 begins with rising imports, weak inflows</description>
-    </item>
-    <item>
-      <title>Why eggs sit on shop shelves but belong in the fridge at home</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-myctrap8sev</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-myctrap8sev</guid>
-      <pubDate>Fri, 01 Jan 2027 10:04:00 GMT</pubDate>
-      <category>Lifestyle</category>
-      <description>Eggs are sold at room temperature in markets and grocery stores, yet we rush to refrigerate them at home. Why?</description>
     </item>
   </channel>
 </rss>
