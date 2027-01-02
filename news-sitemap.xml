@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.voiceofstartup.bd/read/half-of-the-bank-s-deposits-are-now-fdrs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>bn</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:02:06.651Z</news:publication_date>
+      <news:title>ব্যাংকের অর্ধেক আমানতই এখন এফডিআর</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.voiceofstartup.bd/en/read/half-of-the-bank-s-deposits-are-now-fdrs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Voice of Startup Bangladesh</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:02:06.651Z</news:publication_date>
+      <news:title>Half of the bank&#39;s deposits are now FDRs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.voiceofstartup.bd/read/us-raises-tariff-on-canadian-autos-intensifying-trade-war</loc>
     <news:news>
       <news:publication>

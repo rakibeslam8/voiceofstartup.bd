@@ -6,7 +6,15 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:35:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:02:06 GMT</lastBuildDate>
+    <item>
+      <title>ব্যাংকের অর্ধেক আমানতই এখন এফডিআর</title>
+      <link>https://www.voiceofstartup.bd/read/half-of-the-bank-s-deposits-are-now-fdrs</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/half-of-the-bank-s-deposits-are-now-fdrs</guid>
+      <pubDate>Sat, 02 Jan 2027 05:02:06 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>ব্যাংক খাত</description>
+    </item>
     <item>
       <title>কানাডার গাড়ির ওপর শুল্ক বাড়াল যুক্তরাষ্ট্র, তীব্র হচ্ছে বাণিজ্যযুদ্ধ</title>
       <link>https://www.voiceofstartup.bd/read/us-raises-tariff-on-canadian-autos-intensifying-trade-war</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 10:04:00 GMT</pubDate>
       <category>লাইফস্টাইল</category>
       <description>বাজার বা মুদিদোকানে ডিম সাধারণ তাপমাত্রায় রাখা হলেও বাড়িতে আনার পর তা ফ্রিজে রাখা হয়। কিন্তু কখনো কি মনে হয়েছে, কেন এমনটি করা হয়?</description>
-    </item>
-    <item>
-      <title>ক্রিকেটের মাঠে অদৃশ্য কোচ, বল ট্র্যাকিং থেকে চোট ঠেকানো</title>
-      <link>https://www.voiceofstartup.bd/read/post-myctpza2dvi</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-myctpza2dvi</guid>
-      <pubDate>Fri, 01 Jan 2027 10:04:00 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>টিউটোরিয়াল: পর্ব–৮৪</description>
     </item>
   </channel>
 </rss>
