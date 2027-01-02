@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Verified Bangladesh startup, business and investment news</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:33:10 GMT</lastBuildDate>
+    <item>
+      <title>The price of past borrowing is squeezing today&#39;s economy</title>
+      <link>https://www.voiceofstartup.bd/en/read/the-price-of-past-borrowing-is-squeezing-today-s-economy</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/the-price-of-past-borrowing-is-squeezing-today-s-economy</guid>
+      <pubDate>Sat, 02 Jan 2027 07:33:10 GMT</pubDate>
+      <category>Business, Investment &amp; Policy</category>
+      <description>The government may also have to rely more heavily on domestic borrowing to meet its financing requirements.</description>
+    </item>
+    <item>
+      <title>Anthropic Apologizes, Concerns About Data Security Of Claude Users</title>
+      <link>https://www.voiceofstartup.bd/en/read/anthropic-apologizes-concerns-about-data-security-of-claude-users</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/anthropic-apologizes-concerns-about-data-security-of-claude-users</guid>
+      <pubDate>Sat, 02 Jan 2027 07:32:08 GMT</pubDate>
+      <category>Technology &amp; AI</category>
+      <description>Claude Chatbot mistakenly sent user information to a third-party organization, Anthropic</description>
+    </item>
     <item>
       <title>South Korea exports post best year in more than half a century on AI boom</title>
       <link>https://www.voiceofstartup.bd/en/read/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-b</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 14:06:00 GMT</pubDate>
       <category>Business, Investment &amp; Policy</category>
       <description>New year expectations</description>
-    </item>
-    <item>
-      <title>Fashion show at BSCIC fair blends local heritage with modern design</title>
-      <link>https://www.voiceofstartup.bd/en/read/post-myd16qb9864</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/post-myd16qb9864</guid>
-      <pubDate>Fri, 01 Jan 2027 13:32:00 GMT</pubDate>
-      <category>Business, Investment &amp; Policy</category>
-      <description>A fashion show blending local heritage, rural craftsmanship and modern fashion was held in the capital, with sarees, lehengas, gowns, blazers, jackets and kurtas reflecting Bangladesh&#39;s folk culture.</description>
-    </item>
-    <item>
-      <title>NBR rolls out AI-powered system to speed up cargo clearance</title>
-      <link>https://www.voiceofstartup.bd/en/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/en/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</guid>
-      <pubDate>Fri, 01 Jan 2027 13:04:12 GMT</pubDate>
-      <category>Technology &amp; AI</category>
-      <description>The system uses artificial intelligence, machine learning and automated profiling to identify risky consignments</description>
     </item>
   </channel>
 </rss>

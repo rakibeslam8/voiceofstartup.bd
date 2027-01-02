@@ -6,7 +6,23 @@
     <atom:link href="https://www.voiceofstartup.bd/feed.xml" rel="self" type="application/rss+xml"/>
     <description>বাংলাদেশের স্টার্টআপ, ব্যবসা ও বিনিয়োগের যাচাইকৃত খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:02:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:33:10 GMT</lastBuildDate>
+    <item>
+      <title>অতীতের ঋণের মূল্য আজকের অর্থনীতিকে চেপে ধরছে</title>
+      <link>https://www.voiceofstartup.bd/read/the-price-of-past-borrowing-is-squeezing-today-s-economy</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/the-price-of-past-borrowing-is-squeezing-today-s-economy</guid>
+      <pubDate>Sat, 02 Jan 2027 07:33:10 GMT</pubDate>
+      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
+      <description>সরকারকে তার অর্থায়নের প্রয়োজনীয়তা মেটানোর জন্য দেশীয় ঋণের উপর আরও বেশি নির্ভর করতে হতে পারে।</description>
+    </item>
+    <item>
+      <title>ক্লড ব্যবহারকারীদের তথ্যের নিরাপত্তা নিয়ে শঙ্কা, ক্ষমা চাইল অ্যানথ্রোপিক</title>
+      <link>https://www.voiceofstartup.bd/read/anthropic-apologizes-concerns-about-data-security-of-claude-users</link>
+      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/anthropic-apologizes-concerns-about-data-security-of-claude-users</guid>
+      <pubDate>Sat, 02 Jan 2027 07:32:08 GMT</pubDate>
+      <category>প্রযুক্তি ও এআই</category>
+      <description>ক্লড চ্যাটবট ব্যবহারকারীদের তথ্য ভুল করে তৃতীয় পক্ষের একটি প্রতিষ্ঠানের কাছে পাঠিয়েছে অ্যানথ্রোপিক</description>
+    </item>
     <item>
       <title>দক্ষিণ কোরিয়ার রপ্তানি AI বুমের জন্য অর্ধ শতাব্দীরও বেশি সময়ে সেরা বছর</title>
       <link>https://www.voiceofstartup.bd/read/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-b</link>
@@ -230,22 +246,6 @@
       <pubDate>Fri, 01 Jan 2027 14:06:00 GMT</pubDate>
       <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
       <description>নতুন বছরের প্রত্যাশা</description>
-    </item>
-    <item>
-      <title>বিসিক শিল্পমেলায় দেশীয় ঐতিহ্য ও আধুনিকতার মেলবন্ধনে ফ্যাশন শো</title>
-      <link>https://www.voiceofstartup.bd/read/post-myd16qb9864</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/post-myd16qb9864</guid>
-      <pubDate>Fri, 01 Jan 2027 13:32:00 GMT</pubDate>
-      <category>ব্যবসা, বিনিয়োগ ও নীতিমালা</category>
-      <description>দেশীয় ঐতিহ্য, গ্রামীণ কারুশিল্প ও আধুনিক ফ্যাশনের মেলবন্ধনে রাজধানীতে অনুষ্ঠিত হয়েছে বর্ণাঢ্য ফ্যাশন শো। এতে শাড়ি, লেহেঙ্গা, গাউন, ব্লেজার...</description>
-    </item>
-    <item>
-      <title>কার্গো ছাড় দ্রুত করতে এআই-চালিত ব্যবস্থা চালু করল এনবিআর</title>
-      <link>https://www.voiceofstartup.bd/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</link>
-      <guid isPermaLink="true">https://www.voiceofstartup.bd/read/nbr-rolls-out-ai-powered-system-to-speed-up-cargo-clearance</guid>
-      <pubDate>Fri, 01 Jan 2027 13:04:12 GMT</pubDate>
-      <category>প্রযুক্তি ও এআই</category>
-      <description>ঝুঁকিপূর্ণ চালান শনাক্তে ব্যবস্থাটি কৃত্রিম বুদ্ধিমত্তা, মেশিন লার্নিং ও স্বয়ংক্রিয় প্রোফাইলিং ব্যবহার করে।</description>
     </item>
   </channel>
 </rss>
